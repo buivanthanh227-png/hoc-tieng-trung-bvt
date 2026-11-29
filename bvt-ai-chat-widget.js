@@ -64,7 +64,7 @@
 
   function renderMessageContent(container, source) {
     container.replaceChildren();
-    const lines = String(source || "").replace(/\\r\\n?/g, "\\n").split("\\n");
+    const lines = String(source || "").replace(/\r\n?/g, "\n").split("\n");
     let paragraph = [];
     let list = null;
     let listKind = "";
@@ -99,7 +99,7 @@
         container.appendChild(document.createElement("hr"));
         continue;
       }
-      const heading = /^(#{1,3})\\s+(.+)$/.exec(line);
+      const heading = /^(#{1,3})\s+(.+)$/.exec(line);
       if (heading) {
         flushParagraph(); closeList();
         const h = document.createElement("h3");
@@ -107,11 +107,11 @@
         container.appendChild(h);
         continue;
       }
-      const bullet = /^[-*•]\\s+(.+)$/.exec(line);
+      const bullet = /^[-*•]\s+(.+)$/.exec(line);
       if (bullet) { addListItem("ul", bullet[1]); continue; }
-      const numbered = /^\\d+[.)]\\s+(.+)$/.exec(line);
+      const numbered = /^\d+[.)]\s+(.+)$/.exec(line);
       if (numbered) { addListItem("ol", numbered[1]); continue; }
-      const quote = /^>\\s?(.*)$/.exec(line);
+      const quote = /^>\s?(.*)$/.exec(line);
       if (quote) {
         flushParagraph(); closeList();
         const blockquote = document.createElement("blockquote");
