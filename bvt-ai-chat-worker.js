@@ -2,10 +2,10 @@
  * BVT AI Tutor — Cloudflare Worker.
  * Required Secret: GEMINI_API_KEY
  * Optional variables: GEMINI_MODEL, ALLOWED_ORIGIN
- * Recommended binding: CHAT_RATE_LIMITER (15 requests / 60 seconds per IP).
+ * Recommended binding: CHAT_RATE_LIMITER (20 requests / 60 seconds per IP).
  */
 const DEFAULT_ORIGIN = "https://buivanthanh227-png.github.io";
-const DEFAULT_MODEL = "gemini-3.8-flash";
+const DEFAULT_MODEL = "gemini-3.5-flash-lite";
 const MAX_MESSAGE_CHARS = 1600;
 const MAX_HISTORY_ITEMS = 8;
 const MAX_HISTORY_CHARS = 7000;
