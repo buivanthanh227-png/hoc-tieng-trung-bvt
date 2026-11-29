@@ -92,11 +92,12 @@ export default {
     if (!env.GEMINI_API_KEY) return json({ error: { message: "Máy chủ chưa cấu hình GEMINI_API_KEY." } }, 503, corsOrigin);
 
     const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-    if (env.CHAT_RATE_LIMITER && typeof env.CHAT_RATE_LIMITER.limit === "function") {
-      const verdict = await env.CHAT_RATE_LIMITER.limit({ key: ip });
-      if (!verdict.success) {
-        return json({ error: { message: "Bạn đang gửi câu hỏi quá nhanh. Vui lòng chờ một chút rồi thử lại." } }, 429, corsOrigin);
-      }
+    if (!env.CHAT_RATE_LIMITER || typeof env.CHAT_RATE_LIMITER.limit !== "function") {
+      return json({ error: { message: "Máy chủ chưa cấu hình giới hạn tốc độ an toàn." } }, 503, corsOrigin);
+    }
+    const verdict = await env.CHAT_RATE_LIMITER.limit({ key: ip });
+    if (!verdict.success) {
+      return json({ error: { message: "Bạn đang gửi câu hỏi quá nhanh. Vui lòng chờ một chút rồi thử lại." } }, 429, corsOrigin);
     }
 
     let body;
