@@ -16,7 +16,10 @@ test('BVT AI widget is isolated and does not expose an API key', () => {
 });
 test('BVT AI widget uses a separate endpoint and bounded local history', () => {
   assert.ok(widget.includes("endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev'"));
-  assert.match(widget, /history\.slice\(0, -1\)\.slice\(-6\)/);
+  assert.match(widget, /function completedPairs\(entries\)/);
+  assert.match(widget, /user\.state !== 'ok'/);
+  assert.match(widget, /function buildApiHistory\(entries\)/);
+  assert.match(widget, /function fromStored\(raw, max\)/);
   assert.match(widget, /maxStoredMessages: 30/);
   assert.match(widget, /AbortController/);
   assert.match(widget, /Trợ lý AI học tiếng Trung/);
