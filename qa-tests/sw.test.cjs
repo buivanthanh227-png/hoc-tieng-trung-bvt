@@ -167,7 +167,7 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421023-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
-test('Service Worker cache namespace is bumped for the Menu 1 radical-analysis fix', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128/);
-  assert.doesNotMatch(SOURCE, /hoc-trung-app-shell-v42-10-26-menu3-speech-fix-20261124/);
+test('Service Worker cache namespace is bumped for the Menu 214 radical-study update', () => {
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-study-nav-20261129/);
+  assert.doesNotMatch(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128/);
 });
