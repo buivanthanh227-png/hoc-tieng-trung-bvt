@@ -167,7 +167,14 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421023-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
-test('Service Worker cache namespace is bumped for the Menu 214 radical-study update', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-study-nav-20261129/);
-  assert.doesNotMatch(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128/);
+test('Service Worker cache namespace is bumped for the isolated AI tutor widget', () => {
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v1-20261129/);
+  assert.match(SOURCE, /bvt-ai-chat-widget\\.js/);
+  assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
+});
+
+
+test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
+  assert.match(SOURCE, /const aiWidgetUrl = new URL\\('bvt-ai-chat-widget\\.js/);
+  assert.match(SOURCE, /if \\(!updated\\.includes\\('bvt-ai-chat-widget-runtime'\\)/);
 });
