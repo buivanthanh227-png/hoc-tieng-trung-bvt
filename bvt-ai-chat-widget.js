@@ -218,7 +218,7 @@
     };
   }
 
-  if (typeof globalThis.__BVT_AI_TEST_HOOK__ === 'function') {
+  if (globalThis.__BVT_AI_TEST_MODE__ === true && typeof globalThis.__BVT_AI_TEST_HOOK__ === 'function') {
     globalThis.__BVT_AI_TEST_HOOK__({
       completedPairs: completedPairs,
       fromStored: fromStored,
