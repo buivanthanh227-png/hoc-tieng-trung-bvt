@@ -58,22 +58,76 @@ function extractText(payload) {
     .map(part => part.text).join("\n").trim();
 }
 
-function cleanHistory(history) {
+// Chẩn đoán an toàn: không ghi API key, câu hỏi hoặc nội dung lịch sử.
+function diag(event, fields) {
+  try { console.log(JSON.stringify(Object.assign({ src: "bvt-ai-tutor", event: event }, fields))); }
+  catch (_) {}
+}
+function providerCodeOf(body) {
+  const error = body && body.error;
+  if (error && typeof error.status === "string") return error.status.slice(0, 80);
+  if (error && (typeof error.code === "string" || typeof error.code === "number")) return String(error.code).slice(0, 80);
+  return "UNKNOWN";
+}
+function fieldHintOf(body) {
+  const message = body && body.error && typeof body.error.message === "string" ? body.error.message : "";
+  const path = message.match(/contents\[\d+\](?:\.parts\[\d+\]\.[A-Za-z_]+)*/);
+  if (path) return path[0].slice(0, 80);
+  const key = /systemInstruction|generationConfig|safetySettings/.exec(message);
+  return key ? key[0] : null;
+}
+function roleList(contents) { return contents.map(item => item.role); }
+
+// Chỉ ghép các phần tử LIỀN KỀ user→model; mục lỗi làm ngắt cặp, không ghép xuyên qua.
+function cleanHistory(history, stats) {
+  stats = stats || {};
   if (!Array.isArray(history)) return [];
-  let total = 0;
-  const cleaned = [];
-  for (const item of history.slice(-MAX_HISTORY_ITEMS)) {
-    if (!item || !["user", "model"].includes(item.role) || typeof item.text !== "string") continue;
-    const text = item.text.trim().slice(0, 1800);
-    if (!text) continue;
-    total += text.length;
-    if (total > MAX_HISTORY_CHARS) break;
-    if (cleaned.length === 0 && item.role !== "user") continue;
-    if (cleaned.length && cleaned[cleaned.length - 1].role === item.role) continue;
-    cleaned.push({ role: item.role, parts: [{ text }] });
+  const source = history.slice(-MAX_HISTORY_ITEMS);
+  const pairs = [];
+  let pendingUser = null;
+  let orphans = 0;
+  for (const item of source) {
+    const valid = item && (item.role === "user" || item.role === "model") &&
+      typeof item.text === "string" && item.text.trim() !== "";
+    if (!valid) {
+      if (pendingUser) { orphans++; pendingUser = null; }
+      orphans++;
+      continue;
+    }
+    const cleanItem = { role: item.role, text: item.text.trim().slice(0, 1800) };
+    if (!cleanItem.text) {
+      if (pendingUser) { orphans++; pendingUser = null; }
+      orphans++;
+      continue;
+    }
+    if (cleanItem.role === "user") {
+      if (pendingUser) orphans++;
+      pendingUser = cleanItem;
+    } else if (pendingUser) {
+      pairs.push(pendingUser, cleanItem);
+      pendingUser = null;
+    } else orphans++;
   }
-  if (cleaned.length && cleaned[cleaned.length - 1].role === "user") cleaned.pop();
-  return cleaned;
+  if (pendingUser) orphans++;
+  let total = 0;
+  const kept = [];
+  for (let i = pairs.length - 2; i >= 0; i -= 2) {
+    const cost = pairs[i].text.length + pairs[i + 1].text.length;
+    if (total + cost > MAX_HISTORY_CHARS) break;
+    total += cost;
+    kept.unshift(pairs[i], pairs[i + 1]);
+  }
+  stats.pairsKept = kept.length / 2;
+  stats.orphans = orphans;
+  return kept.map(item => ({ role: item.role, parts: [{ text: item.text }] }));
+}
+function isWellFormed(contents) {
+  if (!Array.isArray(contents) || !contents.length || contents[0].role !== "user") return false;
+  for (let i = 0; i < contents.length; i++) {
+    const expected = i % 2 === 0 ? "user" : "model";
+    if (!contents[i] || contents[i].role !== expected) return false;
+  }
+  return contents[contents.length - 1].role === "user";
 }
 
 export default {
@@ -132,11 +186,19 @@ export default {
       pageTitle ? "Tiêu đề trang: " + pageTitle : "",
       activeMenu ? "Menu đang mở: " + activeMenu : ""
     ].filter(Boolean).join("\n");
-    const contents = cleanHistory(body.history);
-    contents.push({
+    const historyStats = {};
+    let contents = cleanHistory(body.history, historyStats);
+    const currentContent = {
       role: "user",
       parts: [{ text: (contextNote ? "Ngữ cảnh giao diện (chỉ dùng khi liên quan):\n" + contextNote + "\n\n" : "") + message }]
-    });
+    };
+    contents.push(currentContent);
+    if (!isWellFormed(contents)) {
+      diag("history_rejected", { pairsKept: historyStats.pairsKept || 0 });
+      contents = [currentContent];
+    } else if (historyStats.orphans) {
+      diag("history_orphans_dropped", { orphans: historyStats.orphans, pairsKept: historyStats.pairsKept || 0 });
+    }
 
     const model = String(env.GEMINI_MODEL || DEFAULT_MODEL).trim();
     const url = "https://generativelanguage.googleapis.com/v1beta/models/" +
@@ -160,51 +222,54 @@ export default {
     }
 
     let upstream;
+    let result = null;
+    let firstStatus = null, firstCode = null, firstHint = null;
+    let retried = false;
+    let finalContents = contents;
     try {
       upstream = await requestGemini(contents);
-      // A malformed/oversized historical turn can make Gemini reject the whole
-      // conversation with INVALID_ARGUMENT. Retry the latest question alone once.
-      if (upstream.status === 400 && contents.length > 1) {
-        console.warn("Gemini rejected chat history; retrying latest question without history.", { model });
-        upstream = await requestGemini([contents[contents.length - 1]]);
+      firstStatus = upstream.status;
+      if (!upstream.ok) {
+        result = await upstream.json().catch(() => ({}));
+        firstCode = providerCodeOf(result);
+        firstHint = fieldHintOf(result);
+        if (upstream.status === 400 && contents.length > 1) {
+          retried = true;
+          finalContents = [contents[contents.length - 1]];
+          upstream = await requestGemini(finalContents);
+          result = null;
+        }
       }
     } catch (_) {
+      diag("chat_network_error", {
+        model: model, firstStatus: firstStatus, firstCode: firstCode, firstHint: firstHint,
+        retried: retried, contentsCount: contents.length, roles: roleList(contents)
+      });
       return json({ error: { message: "Không kết nối được dịch vụ AI. Vui lòng thử lại." } }, 502, corsOrigin);
     }
-
-    const result = await upstream.json().catch(() => ({}));
+    if (result === null) result = await upstream.json().catch(() => ({}));
+    const finalCode = upstream.ok ? "NONE" : providerCodeOf(result);
+    const finalHint = upstream.ok ? null : fieldHintOf(result);
+    diag("chat_result", {
+      ok: upstream.ok, model: model,
+      firstStatus: firstStatus, firstCode: firstCode, firstHint: firstHint,
+      retried: retried, finalStatus: upstream.status, finalCode: finalCode, finalHint: finalHint,
+      contentsCount: contents.length, roles: roleList(contents),
+      finalContentsCount: finalContents.length, finalRoles: roleList(finalContents)
+    });
     if (!upstream.ok) {
-      // Temporary safe diagnostics: reveal provider status/message, never credentials.
-      const providerMessage = String(
-        result && result.error && result.error.message
-          ? result.error.message
-          : "Gemini không trả về thông tin lỗi."
-      ).slice(0, 500);
-      const providerCode = String(
-        result && result.error && result.error.status
-          ? result.error.status
-          : "UNKNOWN"
-      ).slice(0, 80);
-      console.error("Gemini upstream error", {
-        model,
-        httpStatus: upstream.status,
-        providerCode,
-        providerMessage
-      });
       const status = upstream.status === 429 ? 429 : 502;
-      const safeMessage = upstream.status === 429
-        ? "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau."
-        : upstream.status === 400
-          ? "Gemini vẫn từ chối định dạng câu hỏi sau khi hệ thống đã thử lại không kèm lịch sử hội thoại. Hãy gửi câu hỏi ngắn hơn hoặc thử lại sau. (" + providerCode + ")"
-          : "Gemini tạm thời gặp lỗi " + upstream.status + " (" + providerCode + "). Vui lòng thử lại sau.";
-      return json({
-        error: {
-          message: safeMessage,
-          providerStatus: upstream.status,
-          providerCode,
-          model
-        }
-      }, status, corsOrigin);
+      let safeMessage;
+      if (upstream.status === 429) {
+        safeMessage = "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau.";
+      } else if (upstream.status === 400 && retried) {
+        safeMessage = "Gemini vẫn từ chối định dạng câu hỏi sau khi hệ thống đã thử lại không kèm lịch sử hội thoại. Hãy gửi câu hỏi ngắn hơn hoặc thử lại sau. (" + finalCode + ")";
+      } else if (upstream.status === 400) {
+        safeMessage = "Gemini từ chối định dạng câu hỏi. Hãy thử gửi lại câu hỏi ngắn hơn. (" + finalCode + ")";
+      } else {
+        safeMessage = "Gemini tạm thời gặp lỗi " + upstream.status + " (" + finalCode + "). Vui lòng thử lại sau.";
+      }
+      return json({ error: { message: safeMessage, providerStatus: upstream.status, providerCode: finalCode, model } }, status, corsOrigin);
     }
 
     const answer = extractText(result);
