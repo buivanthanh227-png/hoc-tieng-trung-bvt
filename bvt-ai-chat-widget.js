@@ -96,7 +96,12 @@
       const response = await fetch(CONFIG.endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text, history: history.slice(-9, -1), context: currentContext() }),
+        body: JSON.stringify({ message: text, history: (() => {
+            const prior = history.slice(0, -1).slice(-10);
+            while (prior.length && prior[0].role !== 'user') prior.shift();
+            if (prior.length && prior[prior.length - 1].role === 'user') prior.pop();
+            return prior.slice(-8);
+          })(), context: currentContext() }),
         signal: controller.signal
       });
       const data = await response.json().catch(() => ({}));
