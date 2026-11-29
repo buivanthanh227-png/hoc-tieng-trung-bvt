@@ -55,7 +55,7 @@ Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm `m
 
 ## Tích hợp GitHub Pages
 
-Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Sau khi Worker Gemini đã được triển khai, cập nhật giá trị `endpoint` ở đầu tệp `bvt-ai-chat-widget.js` bằng URL Worker thực tế; không đặt API key ở đây. Sau đó chạy regression tests và deploy GitHub Pages. Không sửa trực tiếp logic của 17 menu.
+Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint của Cloudflare Worker đã được cấu hình sẵn trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.buivanthanh227.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
 
 
 ## Dữ liệu và quyền riêng tư
