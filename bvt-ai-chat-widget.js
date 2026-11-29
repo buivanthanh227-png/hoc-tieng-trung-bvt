@@ -4,7 +4,7 @@
   if (window.__BVT_AI_TUTOR_WIDGET__) return;
   window.__BVT_AI_TUTOR_WIDGET__ = true;
   const CONFIG = Object.assign({
-    endpoint: '',
+    endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev',
     title: 'Trợ lý AI Học Tiếng Trung!',
     storageKey: 'bvt-ai-tutor-history-v1',
     maxStoredMessages: 30
