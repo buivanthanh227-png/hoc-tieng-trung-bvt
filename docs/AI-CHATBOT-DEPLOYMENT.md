@@ -56,3 +56,11 @@ Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm \`
 ## Tích hợp GitHub Pages
 
 Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Sau khi Worker Gemini đã được triển khai, cập nhật giá trị `endpoint` ở đầu tệp `bvt-ai-chat-widget.js` bằng URL Worker thực tế; không đặt API key ở đây. Sau đó chạy regression tests và deploy GitHub Pages. Không sửa trực tiếp logic của 17 menu.
+
+
+## Dữ liệu và quyền riêng tư
+
+- Lịch sử hội thoại của widget được lưu trong localStorage của trình duyệt hiện tại; người dùng có thể xóa bằng nút **Xóa hội thoại**. Không có cơ chế đồng bộ giữa các thiết bị ở bản đầu.
+- Không gửi mật khẩu, số điện thoại, địa chỉ, thông tin tài chính hoặc dữ liệu nhạy cảm vào chatbot.
+- Theo điều khoản Gemini API, dữ liệu gửi qua Free Tier có thể được Google sử dụng để cải thiện sản phẩm; Paid Tier có điều kiện xử lý dữ liệu khác. Nếu triển khai cho người dùng rộng rãi hoặc xử lý nội dung riêng tư, hãy xem chính sách dữ liệu và cân nhắc Paid Tier trước khi bật dịch vụ.
+- CORS chỉ kiểm soát trình duyệt; nó không phải xác thực người dùng và không ngăn được gọi API trực tiếp bằng script. Rate limit theo IP giảm spam nhưng có tính gần đúng và có thể gom nhiều người dùng chung mạng di động vào cùng một hạn mức. Có thể bổ sung Turnstile hoặc Durable Objects nếu lưu lượng tăng.
