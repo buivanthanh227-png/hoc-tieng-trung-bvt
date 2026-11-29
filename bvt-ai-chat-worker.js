@@ -157,11 +157,35 @@ export default {
 
     const result = await upstream.json().catch(() => ({}));
     if (!upstream.ok) {
-      const status = upstream.status === 429 ? 429 : (upstream.status >= 500 ? 502 : 400);
+      // Temporary safe diagnostics: reveal provider status/message, never credentials.
+      const providerMessage = String(
+        result && result.error && result.error.message
+          ? result.error.message
+          : "Gemini không trả về thông tin lỗi."
+      ).slice(0, 500);
+      const providerCode = String(
+        result && result.error && result.error.status
+          ? result.error.status
+          : "UNKNOWN"
+      ).slice(0, 80);
+      console.error("Gemini upstream error", {
+        model,
+        httpStatus: upstream.status,
+        providerCode,
+        providerMessage
+      });
+      const status = upstream.status === 429 ? 429 : 502;
       const safeMessage = upstream.status === 429
         ? "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau."
-        : "Dịch vụ Gemini chưa xử lý được yêu cầu. Vui lòng thử lại.";
-      return json({ error: { message: safeMessage } }, status, corsOrigin);
+        : "Gemini trả về lỗi " + upstream.status + " (" + providerCode + "): " + providerMessage;
+      return json({
+        error: {
+          message: safeMessage,
+          providerStatus: upstream.status,
+          providerCode,
+          model
+        }
+      }, status, corsOrigin);
     }
 
     const answer = extractText(result);
