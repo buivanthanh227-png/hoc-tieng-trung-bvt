@@ -75,7 +75,7 @@
   async function sendMessage() {
     const text = input.value.trim();
     if (!text || sendButton.disabled) return;
-    if (!CONFIG.endpoint || !/^https:\\/\\/.+/i.test(CONFIG.endpoint)) {
+    if (!CONFIG.endpoint || !/^https:\/\/.+/i.test(CONFIG.endpoint)) {
       addMessage('model', 'Giao diện đã sẵn sàng nhưng chưa kết nối máy chủ Gemini. Cần triển khai Cloudflare Worker và cấu hình endpoint trước khi sử dụng.', true);
       return;
     }
