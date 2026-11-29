@@ -16,7 +16,10 @@ test('BVT AI widget is isolated and does not expose an API key', () => {
 });
 test('BVT AI widget uses a separate endpoint and bounded local history', () => {
   assert.ok(widget.includes("endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev'"));
-  assert.match(widget, /history\.slice\(0, -1\)\.slice\(-6\)/);
+  assert.match(widget, /function completedPairs\(entries\)/);
+  assert.match(widget, /user\.state !== 'ok'/);
+  assert.match(widget, /function buildApiHistory\(entries\)/);
+  assert.match(widget, /function fromStored\(raw, max\)/);
   assert.match(widget, /maxStoredMessages: 30/);
   assert.match(widget, /AbortController/);
   assert.match(widget, /Trợ lý AI học tiếng Trung/);
@@ -45,7 +48,8 @@ test('Gemini Worker bounds user input, conversation history and output tokens', 
 
 test('Gemini Worker retries a 400 response without conversation history', () => {
   assert.match(worker, /upstream\.status === 400 && contents\.length > 1/);
-  assert.match(worker, /requestGemini\(\[contents\[contents\.length - 1\]\]\)/);
+  assert.match(worker, /finalContents = \[contents\[contents\.length - 1\]\]/);
+  assert.match(worker, /requestGemini\(finalContents\)/);
 });
 test('Gemini teaching prompt requires complete, consistent Hanzi and Pinyin examples', () => {
   assert.match(worker, /không để trống một dòng hoặc thiếu chữ Hán/);

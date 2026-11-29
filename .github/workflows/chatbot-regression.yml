@@ -1,0 +1,32 @@
+name: Chatbot conversation regression
+
+on:
+  push:
+    branches:
+      - fix/chatbot-conversation-state-20261129
+  pull_request:
+    branches: [main]
+    paths:
+      - 'bvt-ai-chat-widget.js'
+      - 'bvt-ai-chat-worker.js'
+      - 'qa-tests/ai-chatbot*.test.cjs'
+
+permissions:
+  contents: read
+
+jobs:
+  chatbot-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          node --check bvt-ai-chat-widget.js
+          node --check bvt-ai-chat-worker.js
+          node --check qa-tests/ai-chatbot.test.cjs
+          node --check qa-tests/ai-chatbot-behavior.test.cjs
+      - name: Run repository tests
+        run: node --test qa-tests/*.test.cjs
