@@ -48,7 +48,8 @@ test('Gemini Worker bounds user input, conversation history and output tokens', 
 
 test('Gemini Worker retries a 400 response without conversation history', () => {
   assert.match(worker, /upstream\.status === 400 && contents\.length > 1/);
-  assert.match(worker, /requestGemini\(\[contents\[contents\.length - 1\]\]\)/);
+  assert.match(worker, /finalContents = \[contents\[contents\.length - 1\]\]/);
+  assert.match(worker, /requestGemini\(finalContents\)/);
 });
 test('Gemini teaching prompt requires complete, consistent Hanzi and Pinyin examples', () => {
   assert.match(worker, /không để trống một dòng hoặc thiếu chữ Hán/);
