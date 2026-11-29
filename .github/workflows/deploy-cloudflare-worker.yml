@@ -25,6 +25,29 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Validate deployment settings
+        env:
+          CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RATE_LIMIT_NAMESPACE_ID: ${{ vars.CLOUDFLARE_RATE_LIMIT_NAMESPACE_ID }}
+        run: |
+          test -n "$CF_API_TOKEN" || { echo "::error::Missing CLOUDFLARE_API_TOKEN repository secret"; exit 1; }
+          test -n "$CF_ACCOUNT_ID" || { echo "::error::Missing CLOUDFLARE_ACCOUNT_ID repository secret"; exit 1; }
+          python3 - <<'PY'
+          import os, re
+          path = "wrangler.toml"
+          namespace_id = os.environ.get("RATE_LIMIT_NAMESPACE_ID", "").strip()
+          if not re.fullmatch(r"[1-9][0-9]*", namespace_id):
+              raise SystemExit("Missing or invalid repository variable CLOUDFLARE_RATE_LIMIT_NAMESPACE_ID")
+          with open(path, "r", encoding="utf-8") as f:
+              config = f.read()
+          if 'namespace_id = "71001"' not in config:
+              raise SystemExit("Expected rate-limit namespace placeholder was not found; review wrangler.toml before deployment")
+          config = config.replace('namespace_id = "71001"', f'namespace_id = "{namespace_id}"', 1)
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(config)
+          PY
+
       - name: Deploy Worker to Cloudflare
         uses: cloudflare/wrangler-action@v3
         with:
