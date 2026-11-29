@@ -13,6 +13,8 @@ function loadWidgetCore() {
   let api;
   const sandbox = {};
   sandbox.globalThis = sandbox;
+  sandbox.setTimeout = setTimeout;
+  sandbox.clearTimeout = clearTimeout;
   sandbox.__BVT_AI_TEST_HOOK__ = value => { api = value; };
   vm.runInNewContext(widgetSource, sandbox, { filename: 'bvt-ai-chat-widget.js' });
   assert.ok(api, 'widget test hook should be registered');
@@ -66,7 +68,7 @@ test('localStorage cũ không ghép user và model qua một phần tử hỏng'
   ], 30);
   assert.deepEqual(clone(restored), [
     { role: 'user', text: 'Câu B', state: 'ok' },
-    { role: 'model', text: 'Đáp B', state: 'ok' }
+    { role: 'model', text: 'Đáp B' }
   ]);
 });
 
@@ -198,6 +200,66 @@ test('Worker giữ cặp user mới nhất khi nhận hai user liên tiếp', as
   assert.match(sent.contents[0].parts[0].text, /Câu B$/);
   assert.match(sent.contents[1].parts[0].text, /Đáp B$/);
   assert.match(sent.contents[2].parts[0].text, /Câu C$/);
+});
+
+
+async function invokeWorkerWithSequence(worker, payload, upstreamResponses) {
+  const captured = [];
+  const logs = [];
+  const originalFetch = globalThis.fetch;
+  const originalLog = console.log;
+  globalThis.fetch = async (_url, init) => {
+    captured.push(JSON.parse(init.body));
+    const next = upstreamResponses.shift();
+    return new Response(JSON.stringify(next.body), {
+      status: next.status,
+      headers: { 'Content-Type': 'application/json' }
+    });
+  };
+  console.log = (...args) => logs.push(args.join(' '));
+  try {
+    const request = new Request('https://worker.test/', {
+      method: 'POST',
+      headers: { Origin: 'https://buivanthanh227-png.github.io', 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const response = await worker.fetch(request, {
+      GEMINI_API_KEY: 'TEST-ONLY-NOT-A-SECRET',
+      CHAT_RATE_LIMITER: { limit: async () => ({ success: true }) }
+    });
+    return { status: response.status, body: await response.json(), captured, logs: logs.join('\n') };
+  } finally {
+    globalThis.fetch = originalFetch;
+    console.log = originalLog;
+  }
+}
+
+test('Worker giữ retry 400 một lần và log metadata không chứa nội dung hội thoại', async () => {
+  const worker = await loadWorker();
+  const result = await invokeWorkerWithSequence(worker, {
+    message: 'Câu hỏi mới bí mật',
+    history: [
+      { role: 'user', text: 'Câu cũ bí mật' },
+      { role: 'model', text: 'Đáp cũ bí mật' }
+    ]
+  }, [
+    { status: 400, body: { error: {
+      code: 400,
+      status: 'INVALID_ARGUMENT',
+      message: 'Invalid value at contents[1].parts[0].text'
+    } } },
+    { status: 200, body: { candidates: [{ content: { parts: [{ text: 'Đáp án retry' }] } }] } }
+  ]);
+
+  assert.equal(result.status, 200);
+  assert.equal(result.captured.length, 2);
+  assert.deepEqual(result.captured[0].contents.map(item => item.role), ['user', 'model', 'user']);
+  assert.deepEqual(result.captured[1].contents.map(item => item.role), ['user']);
+  assert.match(result.captured[1].contents[0].parts[0].text, /Câu hỏi mới bí mật$/);
+  assert.match(result.logs, /"firstStatus":400/);
+  assert.match(result.logs, /"retried":true/);
+  assert.match(result.logs, /"finalStatus":200/);
+  assert.doesNotMatch(result.logs, /Câu hỏi mới bí mật|Câu cũ bí mật|Đáp cũ bí mật|TEST-ONLY-NOT-A-SECRET/);
 });
 
 test('Worker giữ cặp gần nhất khi vượt ngân sách lịch sử', async () => {
