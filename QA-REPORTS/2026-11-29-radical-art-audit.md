@@ -20,7 +20,7 @@ Các SVG vẽ lại nằm trong `RADICAL_ART_AUDIT_OVERRIDES`, giữ chung hệ 
 ## Nâng cấp trải nghiệm xem bộ thủ
 
 - Thêm nút **Bộ trước** / **Bộ tiếp** trong modal. Nút đi theo đúng thứ tự danh sách Khang Hy và tự khóa ở #1/#214, không vòng ngược sang đầu kia.
-- Tách riêng **phiên âm** và **nghĩa tiếng Việt**: phiên âm dùng màu tím và cỡ chữ lớn hơn, nghĩa hiển thị nhỏ hơn bên dưới/riêng để người học dễ ghi nhớ.
+- Tách riêng **phiên âm** và **nghĩa tiếng Việt**: phiên âm màu tím 27px (24px trên điện thoại); nghĩa màu teal đậm, cỡ 16px và đậm 700, nhỏ hơn phiên âm.
 - Hiển thị số thứ tự hiện tại (`#n / 214`) và nhãn truy cập cho điều khiển; bố cục điều chỉnh trên màn hình điện thoại.
 - Bump cache namespace của service worker để cài đặt offline nhận được trang chính đã cập nhật.
 

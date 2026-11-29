@@ -41,8 +41,13 @@ test('radical modal binds pronunciation and Vietnamese meaning separately and ex
   assert.match(html, /previousButton\.disabled=!previous;nextButton\.disabled=!next/);
   assert.match(html, /radical-modal-prev'\)\?\.addEventListener\('click',\(\)=>navigateRadical\(-1\)\)/);
   assert.match(html, /radical-modal-next'\)\?\.addEventListener\('click',\(\)=>navigateRadical\(1\)\)/);
-  const pinyinStyle = html.match(/radical-study-pinyin strong\{[^}]*font-size:(\d+)px/);
-  const meaningStyle = html.match(/radical-study-meaning p\{[^}]*font-size:(\d+)px/);
+  const pinyinStyle = html.match(/radical-study-pinyin strong\{[^}]*color:(#[0-9a-f]+);font-size:(\d+)px/);
+  const meaningStyle = html.match(/radical-study-meaning p\{[^}]*color:(#[0-9a-f]+);font-size:(\d+)px;font-weight:(\d+)/);
   assert.ok(pinyinStyle && meaningStyle, 'pronunciation and meaning must have distinct typography');
-  assert.ok(Number(pinyinStyle[1]) > Number(meaningStyle[1]), 'pronunciation must be larger than Vietnamese meaning');
+  assert.equal(pinyinStyle[1], '#6d28d9', 'pronunciation must stay purple');
+  assert.equal(meaningStyle[1], '#0f766e', 'Vietnamese meaning must use a distinct teal color');
+  assert.notEqual(pinyinStyle[1], meaningStyle[1]);
+  assert.ok(Number(pinyinStyle[2]) > Number(meaningStyle[2]), 'pronunciation must remain larger than Vietnamese meaning');
+  assert.ok(Number(meaningStyle[2]) >= 16, 'Vietnamese meaning must be slightly larger than before');
+  assert.ok(Number(meaningStyle[3]) >= 600, 'Vietnamese meaning must be emphasized in bold');
 });
