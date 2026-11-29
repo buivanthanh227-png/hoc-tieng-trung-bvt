@@ -280,6 +280,23 @@
 #panel-dict .related-item strong{font-size:15px;line-height:1.25;color:#991b1b}
 #panel-dict .related-item small{font-size:10px;line-height:1.3;overflow-wrap:anywhere}
 #panel-dict .related-empty{font-size:11px;color:#667085;line-height:1.4}
+#panel-dict .radical-word-panel{display:grid;gap:9px;min-width:0;overflow-wrap:anywhere}
+#panel-dict .radical-word-group{display:grid;gap:6px;min-width:0}
+#panel-dict .radical-word-group h4{margin:0;color:#344054;font-size:12px}
+#panel-dict .radical-word-list{display:grid;gap:7px;min-width:0}
+#panel-dict .radical-word-row{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:start;gap:8px;padding:8px;border:1px solid #e2e8f0;border-radius:9px;background:#fff}
+#panel-dict .radical-word-char{font-size:21px;line-height:1.25;text-align:center}
+#panel-dict .radical-word-content{display:grid;gap:5px;min-width:0;font-size:11px;line-height:1.4}
+#panel-dict .radical-analysis-primary,.radical-analysis-secondary,.radical-analysis-ids{display:grid;gap:4px;min-width:0}
+#panel-dict .radical-component-chips,.radical-component-chips,.ids-component-list{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+#panel-dict .ids-component-chip{display:inline-flex;flex-direction:column;gap:2px;max-width:100%;padding:4px 7px;border:1px solid #d1fae5;border-radius:7px;background:#f0fdf4}
+#panel-dict .ids-component-chip b{font-size:15px;color:#065f46}
+#panel-dict .ids-component-chip small,#panel-dict .ids-component-chip em{font-size:9px;color:#475467;font-style:normal;overflow-wrap:anywhere}
+#panel-dict .ids-component-chip.unmapped{border-color:#fed7aa;background:#fff7ed}
+#panel-dict .ids-structure-warning,#panel-dict .radical-source-warning{padding:7px;border-radius:7px;background:#fff7ed;color:#9a3412;font-size:10px;line-height:1.45}
+#panel-dict .radical-analysis-source,#panel-dict .radical-analysis-count{display:block;color:#667085;font-size:9px;line-height:1.45;overflow-wrap:anywhere}
+#panel-dict .radical-retry-button{justify-self:start;min-height:32px}
+@media(max-width:700px){#panel-dict .radical-word-row{grid-template-columns:26px minmax(0,1fr);gap:6px;padding:7px}}
 @media(max-width:380px){#panel-dict .word{padding:6px 7px;gap:5px}#panel-dict .word-main{gap:5px}#panel-dict .hanzi{font-size:18px}#panel-dict .pinyin{font-size:10px}#panel-dict .meaning{font-size:10.5px}#panel-dict .word-actions{gap:4px}#panel-dict .word-actions .related-word-button{font-size:9.5px;padding:3px 6px}}
 
 
@@ -1278,10 +1295,10 @@
 
 
 <style id="v4275-dictionary-action-row-and-hanzi-font">
-/* Menu 1: keep four action buttons on one row on phones, tablets and desktops. */
+/* Menu 1: show all five dictionary actions with readable responsive columns. */
 #panel-dict .word-actions{
  display:grid!important;
- grid-template-columns:repeat(4,minmax(0,1fr))!important;
+ grid-template-columns:repeat(5,minmax(0,1fr))!important;
  flex-wrap:nowrap!important;
  align-items:stretch!important;
  gap:7px!important;
@@ -1345,7 +1362,7 @@
 #panel-dict .pinyin{margin-right:2px!important}
 #panel-dict .meaning{margin-left:2px!important}
 @media(max-width:700px){
- #panel-dict .word-actions{gap:5px!important}
+ #panel-dict .word-actions{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}
  #panel-dict .word-actions > .dict-action-btn,
  #panel-dict .word-actions > .related-word-button{
   min-height:58px!important;
@@ -3449,7 +3466,7 @@ function relatedWordIndices(index){
 function renderDictionary(){
  const container=$('dict-list');container.innerHTML='';const total=filteredIndices.length;const pages=Math.max(1,Math.ceil(total/pageSize));currentPage=Math.min(currentPage,pages);const start=(currentPage-1)*pageSize;const ids=filteredIndices.slice(start,start+pageSize);
  if(!ids.length){container.innerHTML='<div class="empty">Không tìm thấy từ phù hợp. Thử Pinyin, chữ phồn thể hoặc một nghĩa gần đúng.</div>';}
- else{for(const i of ids){const [simp,trad,py,meaning,hsk]=dictionary[i];const card=document.createElement('article');card.className='word';card.innerHTML=`<div class="word-main"><div class="hanzi">${escapeHTML(simp)}${simp!==trad?` <span class="word-traditional">${escapeHTML(trad)}</span>`:''}</div><div class="pinyin">${escapeHTML(py)}</div><div class="meaning" title="${escapeHTML(meaning)}">${escapeHTML(meaning)}</div></div><div class="word-actions"><button type="button" class="dict-action-btn" title="Nghe phát âm tiếng Trung" aria-label="Nghe phát âm" data-speak="${escapeHTML(simp)}"><span class="dict-action-icon" aria-hidden="true">🔊</span><span class="dict-action-label">Nghe phát âm</span></button><button type="button" class="dict-action-btn" title="Xem thứ tự nét và luyện viết" aria-label="Luyện viết" data-write="${i}"><span class="dict-action-icon" aria-hidden="true">✍️</span><span class="dict-action-label">Luyện viết</span></button><button type="button" class="dict-action-btn" title="Thêm vào ghép câu" aria-label="Thêm vào ghép câu" data-add="${i}"><span class="dict-action-icon" aria-hidden="true">＋</span><span class="dict-action-label">Thêm vào ghép câu</span></button><button type="button" class="dict-action-btn related-word-button" title="Hiện các từ có liên quan" aria-label="Liên kết từ vựng" data-related="${i}"><span class="dict-action-icon" aria-hidden="true">🔗</span><span class="dict-action-label">Liên kết từ vựng</span></button></div><div class="related-words" data-related-panel="${i}" hidden></div>`;container.appendChild(card);}}
+ else{for(const i of ids){const [simp,trad,py,meaning,hsk]=dictionary[i];const card=document.createElement('article');card.className='word';card.innerHTML=`<div class="word-main"><div class="hanzi">${escapeHTML(simp)}${simp!==trad?` <span class="word-traditional">${escapeHTML(trad)}</span>`:''}</div><div class="pinyin">${escapeHTML(py)}</div><div class="meaning" title="${escapeHTML(meaning)}">${escapeHTML(meaning)}</div></div><div class="word-actions"><button type="button" class="dict-action-btn" title="Nghe phát âm tiếng Trung" aria-label="Nghe phát âm" data-speak="${escapeHTML(simp)}"><span class="dict-action-icon" aria-hidden="true">🔊</span><span class="dict-action-label">Nghe phát âm</span></button><button type="button" class="dict-action-btn" title="Xem thứ tự nét và luyện viết" aria-label="Luyện viết" data-write="${i}"><span class="dict-action-icon" aria-hidden="true">✍️</span><span class="dict-action-label">Luyện viết</span></button><button type="button" class="dict-action-btn" title="Phân tích bộ thủ và cấu tạo từng chữ" aria-label="Phân tích bộ thủ" aria-expanded="false" data-radical-word="${i}"><span class="dict-action-icon" aria-hidden="true">部</span><span class="dict-action-label">Phân tích bộ thủ</span></button><button type="button" class="dict-action-btn" title="Thêm vào ghép câu" aria-label="Thêm vào ghép câu" data-add="${i}"><span class="dict-action-icon" aria-hidden="true">＋</span><span class="dict-action-label">Thêm vào ghép câu</span></button><button type="button" class="dict-action-btn related-word-button" title="Hiện các từ có liên quan" aria-label="Liên kết từ vựng" data-related="${i}"><span class="dict-action-icon" aria-hidden="true">🔗</span><span class="dict-action-label">Liên kết từ vựng</span></button></div><div class="related-words" data-related-panel="${i}" hidden></div><div class="related-words radical-word-panel" data-radical-panel="${i}" aria-label="Phân tích bộ thủ cho ${escapeHTML(simp)}" hidden></div>`;container.appendChild(card);}}
  const info=`Trang ${total?currentPage:0}/${total?pages:0}`;
  ['page-info','page-info-top'].forEach(id=>{const el=$(id);if(el)el.textContent=info;});
  ['prev-page','prev-page-top'].forEach(id=>{const el=$(id);if(el)el.disabled=currentPage<=1;});
@@ -3688,7 +3705,22 @@ if('speechSynthesis'in window){
  else speechSynthesis.onvoiceschanged=refreshBvtVoices;
 }
 
-document.addEventListener('click',e=>{const rw=e.target.closest('[data-radical-word]');if(rw){const i=Number(rw.dataset.radicalWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(!row||!panel)return;if(!panel.hidden){panel.hidden=true;return;}renderWordRadicals(row[0],panel);return;}const ro=e.target.closest('[data-open-radical]');if(ro){const number=Number(ro.dataset.openRadical);const fromStrokeModal=!!ro.closest('#stroke-modal')&&!$('stroke-modal')?.hidden;const returnContext=fromStrokeModal&&activeStrokeRow?{row:activeStrokeRow,char:activeStrokeChar}:null;if(!$('stroke-modal')?.hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';}document.querySelector('.tab[data-tab="radicals"]')?.click();setTimeout(()=>{window.setRadicalReturnContext?.(returnContext);window.selectRadical?.(number);},80);return;}const relatedOpen=e.target.closest('[data-related-open]');if(relatedOpen){const row=dictionary[Number(relatedOpen.dataset.relatedOpen)];if(row){$('dict-search').value=row[0];applyFilter();window.scrollTo({top:0,behavior:'smooth'});}return;}const relatedBtn=e.target.closest('[data-related]');if(relatedBtn){const i=Number(relatedBtn.dataset.related),panel=document.querySelector(`[data-related-panel="${i}"]`);if(!panel)return;if(!panel.hidden){panel.hidden=true;return;}const matches=relatedWordIndices(i);if(!matches.length){panel.innerHTML='<div class="related-empty">Chưa tìm thấy từ liên quan trong bộ từ điển hiện có.</div>';}else{panel.innerHTML='<div class="related-heading">Các từ vựng liên quan (bấm vào từ để tra cứu):</div><div class="related-list">'+matches.map(j=>{const r=dictionary[j];return `<button type="button" class="related-item" data-related-open="${j}"><strong>${escapeHTML(r[0])}${r[0]!==r[1]?` <span style="font-size:10px;color:#98a2b3">${escapeHTML(r[1])}</span>`:''}</strong><small class="related-pinyin">${escapeHTML(r[2])}</small><small class="related-meaning">${escapeHTML(r[3])}</small></button>`;}).join('')+'</div>';}panel.hidden=false;return;}const speakBtn=e.target.closest('[data-speak]');if(speakBtn){speakAuto(speakBtn.dataset.speak,speakBtn);return;}const addBtn=e.target.closest('[data-add]');if(addBtn){addToCombine(Number(addBtn.dataset.add));switchTab('combine');return;}const writeBtn=e.target.closest('[data-write]');if(writeBtn){const row=dictionary[Number(writeBtn.dataset.write)];if(row){openStrokeModal(row);}return;}const addCombine=e.target.closest('[data-combine-add]');if(addCombine){const row=dictionary[Number(addCombine.dataset.combineAdd)];if(row)addCombineRow(row);}});
+document.addEventListener('click',e=>{
+ const retryWord=e.target.closest('[data-radical-retry-word]');
+ if(retryWord){const i=Number(retryWord.dataset.radicalRetryWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(row&&panel)renderWordRadicals(row[0],panel,row[1],i,true);return;}
+ const retryStroke=e.target.closest('[data-radical-retry-stroke]');
+ if(retryStroke){if(activeStrokeChar)updateStrokeRadicalInfo(activeStrokeChar,true);return;}
+ const rw=e.target.closest('[data-radical-word]');
+ if(rw){const i=Number(rw.dataset.radicalWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(!row||!panel)return;if(!panel.hidden){panel.hidden=true;panel.dataset.radicalRequest=String((Number(panel.dataset.radicalRequest)||0)+1);rw.setAttribute('aria-expanded','false');return;}rw.setAttribute('aria-expanded','true');renderWordRadicals(row[0],panel,row[1],i);return;}
+ const ro=e.target.closest('[data-open-radical]');
+ if(ro){const number=Number(ro.dataset.openRadical);const fromStrokeModal=!!ro.closest('#stroke-modal')&&!$('stroke-modal')?.hidden;const returnContext=fromStrokeModal&&activeStrokeRow?{row:activeStrokeRow,char:activeStrokeChar}:null;if(!$('stroke-modal')?.hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';}document.querySelector('.tab[data-tab="radicals"]')?.click();window.setRadicalReturnContext?.(returnContext);window.selectRadical?.(number);return;}
+ const relatedOpen=e.target.closest('[data-related-open]');if(relatedOpen){const row=dictionary[Number(relatedOpen.dataset.relatedOpen)];if(row){$('dict-search').value=row[0];applyFilter();window.scrollTo({top:0,behavior:'smooth'});}return;}
+ const relatedBtn=e.target.closest('[data-related]');if(relatedBtn){const i=Number(relatedBtn.dataset.related),panel=document.querySelector(`[data-related-panel="${i}"]`);if(!panel)return;if(!panel.hidden){panel.hidden=true;return;}const matches=relatedWordIndices(i);if(!matches.length){panel.innerHTML='<div class="related-empty">Chưa tìm thấy từ liên quan trong bộ từ điển hiện có.</div>';}else{panel.innerHTML='<div class="related-heading">Các từ vựng liên quan (bấm vào từ để tra cứu):</div><div class="related-list">'+matches.map(j=>{const r=dictionary[j];return `<button type="button" class="related-item" data-related-open="${j}"><strong>${escapeHTML(r[0])}${r[0]!==r[1]?` <span style="font-size:10px;color:#98a2b3">${escapeHTML(r[1])}</span>`:''}</strong><small class="related-pinyin">${escapeHTML(r[2])}</small><small class="related-meaning">${escapeHTML(r[3])}</small></button>`;}).join('')+'</div>';}panel.hidden=false;return;}
+ const speakBtn=e.target.closest('[data-speak]');if(speakBtn){speakAuto(speakBtn.dataset.speak,speakBtn);return;}
+ const addBtn=e.target.closest('[data-add]');if(addBtn){addToCombine(Number(addBtn.dataset.add));switchTab('combine');return;}
+ const writeBtn=e.target.closest('[data-write]');if(writeBtn){const row=dictionary[Number(writeBtn.dataset.write)];if(row){openStrokeModal(row);}return;}
+ const addCombine=e.target.closest('[data-combine-add]');if(addCombine){const row=dictionary[Number(addCombine.dataset.combineAdd)];if(row)addCombineRow(row);}
+});
 function openStrokeModal(row,preferredChar=''){activeStrokeRow=row;const chars=[...String(row[0]||'')].filter(ch=>/[\u3400-\u9fff]/.test(ch));activeStrokeChar=(preferredChar&&chars.includes(preferredChar)?preferredChar:chars[0])||String(row[0]||'')[0]||'汉';$('stroke-word-title').textContent=row[0]||'Luyện viết chữ Hán';$('stroke-word-detail').textContent=(row[2]?row[2]+' · ':'')+(row[3]||'');$('stroke-char-picker').innerHTML='';chars.forEach(ch=>{const b=document.createElement('button');b.type='button';b.className='stroke-char-button'+(ch===activeStrokeChar?' active':'');b.textContent=ch;b.addEventListener('click',()=>loadStrokeCharacter(ch));$('stroke-char-picker').appendChild(b);});$('stroke-modal').hidden=false;document.body.style.overflow='hidden';loadStrokeCharacter(activeStrokeChar);}
 function closeStrokeModal(){if(!$('stroke-modal').hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';try{strokeQuizWriter?.cancelQuiz?.();strokeModelWriter?.pauseAnimation?.();}catch(e){}strokeQuizWriter=null;strokeModelWriter=null;}}
 document.querySelectorAll('[data-close-stroke]').forEach(el=>el.addEventListener('click',closeStrokeModal));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeStrokeModal();});
@@ -7925,10 +7957,13 @@ $('radical-modal-replay')?.addEventListener('click',()=>{
   if(radicalWriter===writer)$('radical-modal-replay').disabled=false;
  });
 });
-const variants=[['氵','水'],['氺','水'],['亻','人'],['扌','手'],['忄','心'],['讠','言'],['訁','言'],['艹','艸'],['辶','辵'],['钅','金'],['釒','金'],['刂','刀'],['灬','火'],['犭','犬'],['礻','示'],['衤','衣'],['饣','食'],['纟','糸'],['糹','糸'],['车','車'],['门','門'],['马','馬'],['鸟','鳥'],['鱼','魚'],['贝','貝'],['见','見'],['页','頁'],['风','風'],['长','長'],['⺮','竹'],['⺡','水'],['⺗','心'],['⺼','肉'],['阝','邑']];
-const RADICAL_DATA_URL='https://raw.githubusercontent.com/skishore/makemeahanzi/master/dictionary.txt';
-// v2 stores the official radical AND the IDS component breakdown from Make Me a Hanzi.
-const RADICAL_CACHE_KEY='bvt-character-radicals-makemeahanzi-v2-components';
+const variants=[['氵','水'],['氺','水'],['亻','人'],['扌','手'],['忄','心'],['讠','言'],['訁','言'],['艹','艸'],['辶','辵'],['钅','金'],['釒','金'],['刂','刀'],['灬','火'],['犭','犬'],['礻','示'],['衤','衣'],['饣','食'],['纟','糸'],['糹','糸'],['车','車'],['门','門'],['马','馬'],['鸟','鳥'],['鱼','魚'],['贝','貝'],['见','見'],['页','頁'],['风','風'],['长','長'],['⺮','竹'],['⺡','水'],['⺗','心'],['⺼','肉'],['⻊','足'],['⺩','玉'],['⺾','艸'],['⺌','小'],['⺍','小'],['⺏','寸'],['⺕','彐'],['⺖','心'],['⺘','手'],['⺨','犬'],['⺭','示'],['⺯','糸'],['⺰','糸'],['⺲','网'],['⺶','羊'],['⺷','羊'],['⺹','老'],['⺾','艸'],['⻂','衣'],['⻃','襾'],['⻄','襾'],['⻊','足'],['⻌','辵'],['⻍','辵'],['⻏','邑'],['⻖','阜'],['⻗','雨'],['⻘','青'],['⻝','食'],['⻟','食'],['⻢','馬'],['⻥','魚'],['⻦','鳥'],['⻨','麥'],['⻩','黃'],['⻫','齊'],['⻬','齊'],['⻭','齒'],['⻮','齒'],['⻰','龍'],['⻲','龜']];
+const RADICAL_DATA_COMMIT='bddc96d41bef78427ed0e034e9f7e31d71fd1b92';
+const RADICAL_DATA_VERSION='makemeahanzi-'+RADICAL_DATA_COMMIT;
+const RADICAL_DATA_URL='https://raw.githubusercontent.com/skishore/makemeahanzi/'+RADICAL_DATA_COMMIT+'/dictionary.txt';
+const RADICAL_CACHE_SCHEMA=3;
+const RADICAL_CACHE_KEY='bvt-character-radicals-'+RADICAL_DATA_VERSION+'-schema-'+RADICAL_CACHE_SCHEMA;
+const RADICAL_MIN_CHARACTER_COUNT=9000;
 const LOCAL_RADICAL_FALLBACK={
  '银':{radical:'钅',decomposition:'⿰钅艮',semantic:'钅',phonetic:'艮',hint:'money',type:'pictophonetic'},
  '銀':{radical:'釒',decomposition:'⿰釒艮',semantic:'釒',phonetic:'艮',hint:'money',type:'pictophonetic'},
@@ -7939,147 +7974,193 @@ const IDS_TERNARY_OPERATORS=new Set([...'⿲⿳']);
 const IDS_ALL_OPERATORS=new Set([...IDS_BINARY_OPERATORS,...IDS_TERNARY_OPERATORS]);
 const isHanComponent=ch=>/^[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u2e80-\u2eff\u31c0-\u31ef\u{20000}-\u{323af}]$/u.test(ch);
 let characterRadicalMap=null,characterRadicalPromise=null,characterRadicalSource='';
-let characterAnalysisCache=new Map();
-function resolveRadicalForm(form,contextRadical=''){
- if(!form)return null;
- let r=RADICALS.find(x=>x.char===form);if(r)return {record:r,form};
- const direct=RADICALS.find(x=>String(x.variant||'').split(/[·,，；;]/).some(v=>v.trim().replace(/（.*?）/g,'').replace(/\s*\(.*?\)/g,'').trim()===form));
- if(direct)return {record:direct,form};
- // 阝 has two different historical positions: left-side 阜 and right-side 邑.
- if(form==='阝'){
-  const ctx=RADICALS.find(x=>x.char===contextRadical)||RADICALS.find(x=>variants.find(v=>v[0]===contextRadical)?.[1]===x.char);
-  if(ctx?.no===170)return {record:ctx,form};
-  if(ctx?.no===163)return {record:ctx,form};
-  const rightSideDefault=RADICALS.find(x=>x.no===163);
-  return rightSideDefault?{record:rightSideDefault,form}:null;
- }
- const alias=variants.find(x=>x[0]===form)?.[1];
- r=RADICALS.find(x=>x.char===alias);
- return r?{record:r,form}:null;
+let characterAnalysisCache=new Map(),strokeRadicalInfoToken=0,characterRadicalNextRetryAt=0;
+function idsChildPosition(operator,index){
+ const labels={
+  '⿰':['left','right'],'⿱':['top','bottom'],'⿲':['left','middle','right'],'⿳':['top','middle','bottom'],
+  '⿴':['enclosure','inside'],'⿵':['upper-enclosure','inside'],'⿶':['lower-enclosure','inside'],
+  '⿷':['left-enclosure','inside'],'⿸':['upper-left-enclosure','inside'],'⿹':['upper-right-enclosure','inside'],
+  '⿺':['lower-left-enclosure','inside'],'⿻':['overlap','overlap']
+ };
+ return (labels[operator]||[])[index]||'component-'+(index+1);
 }
-function extractIdsComponents(decomposition){
+function parseIdsDecomposition(decomposition){
  const raw=String(decomposition||'').trim();
- if(!raw||raw==='？'||raw==='?')return [];
- // Make Me a Hanzi uses prefix IDS operators (⿰, ⿱, ⿲, etc.); every remaining Han character is a leaf component.
- const leaves=[];
- for(const ch of [...raw]){
-  if(IDS_ALL_OPERATORS.has(ch)||ch==='？'||ch==='?'||/\s/.test(ch)||/[\uFE00-\uFE0F]/u.test(ch))continue;
-  if(isHanComponent(ch))leaves.push(ch);
+ if(!raw)return {status:'missing',raw,root:null,leaves:[],error:''};
+ const tokens=[...raw].filter(ch=>!/[\s\uFE00-\uFE0F]/u.test(ch));let cursor=0,placeholder=false,error='';
+ function parseNode(depth=0){
+  if(depth>64){error='Độ sâu IDS vượt giới hạn an toàn.';return null;}
+  if(cursor>=tokens.length){error='IDS thiếu cấu phần so với số toán hạng yêu cầu.';return null;}
+  const token=tokens[cursor++];
+  if(IDS_ALL_OPERATORS.has(token)){
+   const arity=IDS_TERNARY_OPERATORS.has(token)?3:2,children=[];
+   for(let i=0;i<arity;i++){const child=parseNode(depth+1);if(!child)return null;children.push(child);}
+   return {type:'operator',operator:token,children};
+  }
+  if(token==='？'||token==='?'){placeholder=true;return {type:'placeholder',form:token};}
+  if(isHanComponent(token))return {type:'component',form:token};
+  error='Ký tự không hợp lệ trong IDS: '+token;return null;
  }
- return leaves;
+ const root=parseNode();
+ if(!error&&cursor<tokens.length)error='IDS còn ký tự thừa sau khi đọc xong cây cấu trúc.';
+ if(error)return {status:'malformed',raw,root:null,leaves:[],error};
+ function collect(node,path=[]){
+  if(node.type==='component'||node.type==='placeholder')return [{...node,path}];
+  return node.children.flatMap((child,index)=>collect(child,[...path,{operator:node.operator,childIndex:index,position:idsChildPosition(node.operator,index)}]));
+ }
+ const leaves=collect(root);
+ return {status:placeholder?'incomplete':'valid',raw,root,leaves,error:''};
+}
+function extractIdsComponents(decomposition){return parseIdsDecomposition(decomposition).leaves.filter(x=>x.type==='component').map(x=>x.form);}
+function idsPositionLabel(position){return ({left:'bên trái',right:'bên phải',top:'phía trên',bottom:'phía dưới',middle:'ở giữa',inside:'bên trong',enclosure:'bao quanh', 'upper-enclosure':'bao phía trên','lower-enclosure':'bao phía dưới','left-enclosure':'bao bên trái','upper-left-enclosure':'bao góc trên trái','upper-right-enclosure':'bao góc trên phải','lower-left-enclosure':'bao góc dưới trái',overlap:'chồng lấp'})[position]||'cấu phần';}
+function idsRadicalContext(leaf){
+ if(!leaf?.path?.length)return {};
+ const relation=[...leaf.path].reverse().find(x=>x.operator==='⿰'&&(x.position==='left'||x.position==='right'));
+ return relation?{idsPosition:relation.position}:{};
+}
+function radicalVariantForms(record){
+ return String(record?.variant||'').split(/[·,，；;\/／|]+/).map(v=>v.trim().replace(/（.*?）/g,'').replace(/\s*\(.*?\)/g,'').trim()).filter(Boolean);
+}
+function resolveRadicalForm(form,context={}){
+ const raw=String(form||'').trim();if(!raw)return null;
+ const ctx=context&&typeof context==='object'?context:{};
+ if(raw==='阝'){
+  const pos=ctx.idsPosition||ctx.position;
+  if(pos==='left')return {record:RADICALS.find(x=>x.no===170)||null,form:raw,positionResolved:true};
+  if(pos==='right')return {record:RADICALS.find(x=>x.no===163)||null,form:raw,positionResolved:true};
+  return null;
+ }
+ let record=RADICALS.find(x=>x.char===raw);if(record)return {record,form:raw,positionResolved:false};
+ const variantMatches=RADICALS.filter(x=>radicalVariantForms(x).includes(raw));
+ if(variantMatches.length===1)return {record:variantMatches[0],form:raw,positionResolved:false};
+ if(variantMatches.length>1)return null;
+ const aliasMatches=[...new Set(variants.filter(x=>x[0]===raw).map(x=>x[1]).flatMap(alias=>RADICALS.filter(x=>x.char===alias)))];
+ return aliasMatches.length===1?{record:aliasMatches[0],form:raw,positionResolved:false}:null;
 }
 function buildCharacterRadicalAnalysis(ch,item){
  if(!item)return null;
- const primaryForm=String(item.radical||item.semantic||'').trim();
- const primaryResolved=resolveRadicalForm(primaryForm,primaryForm);
+ const raw=String(item.radical||'').trim(),decomposition=parseIdsDecomposition(item.decomposition);
+ const leaves=decomposition.leaves.filter(x=>x.type==='component');
+ const primaryLeaf=leaves.find(x=>x.form===raw);
+ const primaryResolved=resolveRadicalForm(raw,idsRadicalContext(primaryLeaf));
+ const semantic=String(item.semantic||'').trim(),phonetic=String(item.phonetic||'').trim();
+ const idsComponents=leaves.map((leaf,index)=>{
+  const resolved=resolveRadicalForm(leaf.form,idsRadicalContext(leaf));
+  const roles=[];if(semantic&&leaf.form===semantic)roles.push('biểu nghĩa theo nguồn');if(phonetic&&leaf.form===phonetic)roles.push('phiên âm theo nguồn');
+  const lastStep=leaf.path.length?leaf.path[leaf.path.length-1]:null;
+  return {form:leaf.form,index:index+1,path:leaf.path,position:lastStep?.position||'',positionLabel:idsPositionLabel(lastStep?.position||''),radical:resolved?.record||null,roles};
+ });
  const found=new Map();
- const add=(form,role='thành phần cấu tạo')=>{
-  const raw=String(form||'').trim();if(!raw)return;
-  const resolved=resolveRadicalForm(raw,primaryForm);if(!resolved)return;
+ const add=(form,resolved,roles=[],isPrimary=false)=>{
+  if(!resolved?.record)return;
   const record=resolved.record,existing=found.get(record.no);
-  if(existing){
-   if(!existing.rawForms.includes(raw))existing.rawForms.push(raw);
-   if(!existing.roles.includes(role))existing.roles.push(role);
-   existing.count+=1;
-  }else found.set(record.no,{no:record.no,char:record.char,pinyin:record.pinyin,strokes:record.strokes,record,rawForms:[raw],roles:[role],count:1,isPrimary:!!primaryResolved&&record.no===primaryResolved.record.no});
+  if(existing){if(!existing.rawForms.includes(form))existing.rawForms.push(form);for(const role of roles)if(role&&!existing.roles.includes(role))existing.roles.push(role);existing.count+=1;existing.isPrimary=existing.isPrimary||isPrimary;}
+  else found.set(record.no,{no:record.no,char:record.char,pinyin:record.pinyin,strokes:record.strokes,record,rawForms:[form],roles:[...roles],count:1,isPrimary});
  };
- if(primaryResolved)add(primaryForm,'bộ thủ chính theo dữ liệu Make Me a Hanzi');
- const decompositionLeaves=extractIdsComponents(item.decomposition);
- const phonetic=String(item.phonetic||'').trim();
- const semantic=String(item.semantic||'').trim();
- for(const token of decompositionLeaves){
-  let role='thành phần cấu tạo';
-  if(phonetic&&token===phonetic)role='thành phần phiên âm';
-  else if(semantic&&token===semantic)role='thành phần biểu nghĩa';
-  add(token,role);
- }
- if(semantic)add(semantic,'thành phần biểu nghĩa');
- if(phonetic)add(phonetic,'thành phần phiên âm');
+ add(raw,primaryResolved,['bộ thủ phân loại theo nguồn'],true);
+ for(const leaf of idsComponents)add(leaf.form,leaf.radical?{record:leaf.radical}:null,leaf.roles.length?leaf.roles:['lá IDS']);
  const components=[...found.values()].sort((a,b)=>(Number(b.isPrimary)-Number(a.isPrimary))||a.no-b.no);
- return {
-  character:ch,rawRadical:primaryForm,record:primaryResolved?.record||null,
-  primary:components.find(x=>x.isPrimary)||null,
-  components,secondaryComponents:components.filter(x=>!x.isPrimary),
-  decomposition:String(item.decomposition||''),semantic,phonetic,
-  hint:String(item.hint||''),type:String(item.type||''),
-  source:characterRadicalSource||'Make Me a Hanzi'
- };
+ const primary=components.find(x=>x.isPrimary)||null;let componentIndex=0;
+ const idsLeaves=decomposition.leaves.map(leaf=>leaf.type==='component'?idsComponents[componentIndex++]:leaf);
+ return {character:ch,rawRadical:raw,record:primaryResolved?.record||null,primary,components,secondaryComponents:components.filter(x=>!x.isPrimary),decomposition:String(item.decomposition||''),decompositionStatus:decomposition.status,decompositionError:decomposition.error,idsLeaves,idsComponents,unmappedComponents:idsComponents.filter(x=>!x.radical),mappedLeafOccurrences:idsComponents.filter(x=>x.radical).length,semantic,phonetic,hint:String(item.hint||''),type:String(item.type||''),source:characterRadicalSource||'Make Me a Hanzi snapshot '+RADICAL_DATA_COMMIT.slice(0,7)};
 }
 function precomputeCharacterAnalyses(map){
- const cache=new Map();
- for(const [ch,item] of Object.entries(map||{})){
-  const info=buildCharacterRadicalAnalysis(ch,item);
-  if(info)cache.set(ch,info);
- }
- characterAnalysisCache=cache;
+ const cache=new Map();for(const [ch,item] of Object.entries(map||{})){const info=buildCharacterRadicalAnalysis(ch,item);if(info)cache.set(ch,info);}characterAnalysisCache=cache;
 }
-async function loadCharacterRadicalMap(){
- if(characterRadicalMap)return characterRadicalMap;
+function isValidCharacterRadicalMap(value){
+ if(!value||typeof value!=='object'||Array.isArray(value))return false;
+ const entries=Object.entries(value);if(entries.length<RADICAL_MIN_CHARACTER_COUNT)return false;
+ return entries.every(([ch,item])=>[...ch].length===1&&isHanComponent(ch)&&item&&typeof item.radical==='string'&&item.radical.trim()&&typeof item.decomposition==='string');
+}
+function readCharacterRadicalCache(){
+ try{const cached=JSON.parse(localStorage.getItem(RADICAL_CACHE_KEY)||'null');if(cached?.schema===RADICAL_CACHE_SCHEMA&&cached?.version===RADICAL_DATA_VERSION&&isValidCharacterRadicalMap(cached.data))return cached.data;}catch(_){}
+ return null;
+}
+function activateCharacterRadicalMap(map,source){characterRadicalMap=map;characterRadicalSource=source;if(!source.startsWith('dữ liệu dự phòng'))characterRadicalNextRetryAt=0;precomputeCharacterAnalyses(map);return map;}
+async function loadCharacterRadicalMap({forceRefresh=false}={}){
+ if(!forceRefresh&&characterRadicalMap&&characterRadicalSource.startsWith('dữ liệu dự phòng')&&Date.now()<characterRadicalNextRetryAt)return characterRadicalMap;
+ if(!forceRefresh&&characterRadicalMap&&!characterRadicalSource.startsWith('dữ liệu dự phòng'))return characterRadicalMap;
  if(characterRadicalPromise)return characterRadicalPromise;
- characterRadicalPromise=(async()=>{
-  let map={};
-  try{const cached=localStorage.getItem(RADICAL_CACHE_KEY);if(cached){const obj=JSON.parse(cached);if(obj&&Object.keys(obj).length>500)map=obj;}}catch(_){}
-  if(Object.keys(map).length){characterRadicalMap=map;characterRadicalSource='dữ liệu Make Me a Hanzi đã lưu trên thiết bị';precomputeCharacterAnalyses(map);return map;}
+ const cached=readCharacterRadicalCache();
+ if(cached&&!forceRefresh)return activateCharacterRadicalMap(cached,'Make Me a Hanzi snapshot '+RADICAL_DATA_COMMIT.slice(0,7)+' · cache đã xác thực');
+ const pending=(async()=>{
   try{
    const response=await fetch(RADICAL_DATA_URL,{cache:'force-cache'});if(!response.ok)throw new Error('HTTP '+response.status);
-   const raw=await response.text();
+   const raw=await response.text(),map={};let validLines=0;
    for(const line of raw.split(/\r?\n/)){
     if(!line.trim())continue;
-    try{
-     const item=JSON.parse(line);if(!item.character||!item.radical)continue;
-     map[item.character]={radical:item.radical,decomposition:item.decomposition||'',semantic:item.etymology?.semantic||'',phonetic:item.etymology?.phonetic||'',hint:item.etymology?.hint||'',type:item.etymology?.type||''};
-    }catch(_){}
+    try{const item=JSON.parse(line);if(!item.character||[...String(item.character)].length!==1||!item.radical)continue;map[item.character]={radical:String(item.radical),decomposition:String(item.decomposition||''),semantic:String(item.etymology?.semantic||''),phonetic:String(item.etymology?.phonetic||''),hint:String(item.etymology?.hint||''),type:String(item.etymology?.type||'')};validLines++;}catch(_){}
    }
-   if(Object.keys(map).length>500){
-    try{localStorage.setItem(RADICAL_CACHE_KEY,JSON.stringify(map));}catch(err){console.warn('Không thể lưu cache phân tích bộ thủ:',err);}
-    characterRadicalMap=map;characterRadicalSource='Make Me a Hanzi (radical + decomposition IDS)';precomputeCharacterAnalyses(map);return map;
-   }
-  }catch(err){console.warn('Không tải được dữ liệu bộ thủ và cấu tạo:',err);}
-  characterRadicalMap={...LOCAL_RADICAL_FALLBACK};characterRadicalSource='dữ liệu dự phòng cục bộ';precomputeCharacterAnalyses(characterRadicalMap);return characterRadicalMap;
+   if(validLines<RADICAL_MIN_CHARACTER_COUNT||!isValidCharacterRadicalMap(map))throw new Error('Snapshot không đủ bản ghi hợp lệ ('+validLines+').');
+   const envelope={schema:RADICAL_CACHE_SCHEMA,version:RADICAL_DATA_VERSION,savedAt:new Date().toISOString(),data:map};
+   try{localStorage.setItem(RADICAL_CACHE_KEY,JSON.stringify(envelope));}catch(err){console.warn('Không thể lưu cache phân tích bộ thủ:',err);}
+   return activateCharacterRadicalMap(map,'Make Me a Hanzi snapshot '+RADICAL_DATA_COMMIT.slice(0,7)+' · tải trực tuyến');
+  }catch(err){
+   console.warn('Không tải được snapshot phân tích bộ thủ:',err);
+   if(cached)return activateCharacterRadicalMap(cached,'Make Me a Hanzi snapshot '+RADICAL_DATA_COMMIT.slice(0,7)+' · cache dùng ngoại tuyến');
+   const fallback={...LOCAL_RADICAL_FALLBACK};characterRadicalNextRetryAt=Date.now()+30000;
+   return activateCharacterRadicalMap(fallback,'dữ liệu dự phòng cục bộ (3 chữ; nguồn trực tuyến chưa tải được)');
+  }
  })();
- return characterRadicalPromise;
+ characterRadicalPromise=pending;
+ try{return await pending;}finally{if(characterRadicalPromise===pending)characterRadicalPromise=null;}
 }
 function guessRadicalForWord(word){
- const cs=[...String(word||'')];
- for(const ch of cs){const v=variants.find(x=>x[0]===ch);if(v){const r=RADICALS.find(x=>x.char===v[1]);if(r)return {...r,note:'dạng biến thể '+v[0]};}}
+ const cs=[...String(word||'')];for(const ch of cs){const v=variants.find(x=>x[0]===ch);if(v){const r=RADICALS.find(x=>x.char===v[1]);if(r)return {...r,note:'dạng biến thể '+v[0]};}}
  const priority=['人','口','女','子','宀','山','巾','心','手','日','月','木','水','火','田','目','石','禾','竹','米','糸','肉','言','足','金','雨','馬','魚','鳥'];
  for(const radical of priority){if(cs.includes(radical)){const r=RADICALS.find(x=>x.char===radical);if(r)return {...r,note:'gợi ý theo thành phần nhìn thấy, chưa phải phân loại từ điển'};}}
  return null;
 }
-async function getCharacterRadicalInfo(ch){
- const map=await loadCharacterRadicalMap();
- if(characterAnalysisCache.has(ch))return characterAnalysisCache.get(ch);
- const item=map[ch];if(!item)return null;
- const info=buildCharacterRadicalAnalysis(ch,item);if(info)characterAnalysisCache.set(ch,info);return info;
+async function getCharacterRadicalInfo(ch,loadedMap=null){
+ const map=loadedMap||await loadCharacterRadicalMap();if(characterAnalysisCache.has(ch))return characterAnalysisCache.get(ch);
+ const item=map[ch];if(!item)return null;const info=buildCharacterRadicalAnalysis(ch,item);if(info)characterAnalysisCache.set(ch,info);return info;
 }
 function radicalComponentButtonHtml(component){
- const label=component.isPrimary?'BỘ CHÍNH':(component.roles.includes('thành phần phiên âm')?'PHIÊN ÂM':(component.roles.includes('thành phần biểu nghĩa')?'BIỂU NGHĨA':'CẤU TẠO'));
+ const label=component.isPrimary?'BỘ CHÍNH':(component.roles.includes('phiên âm theo nguồn')?'PHIÊN ÂM':(component.roles.includes('biểu nghĩa theo nguồn')?'BIỂU NGHĨA':'CẤU TẠO'));
  const form=component.rawForms.join(' / ');
  return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}" title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)} <small>${label}</small><em>${escapeHTML(form)}</em></button>`;
 }
 function radicalAnalysisHtml(info,compact=false){
- if(!info)return '<span>Chưa có dữ liệu cấu tạo cho chữ này.</span>';
- const primary=info.primary?`<div class="radical-analysis-primary"><b>Bộ thủ chính theo dữ liệu:</b> ${radicalComponentButtonHtml(info.primary)}</div>`:'<div class="radical-analysis-primary"><b>Bộ thủ chính theo dữ liệu:</b> chưa xác định được trong danh sách 214 bộ.</div>';
- const rest=info.secondaryComponents.length?`<div class="radical-analysis-secondary"><b>Thành phần khác trùng với bộ thủ Kangxi:</b><div class="radical-component-chips">${info.secondaryComponents.map(radicalComponentButtonHtml).join('')}</div></div>`:'<div class="radical-analysis-secondary"><b>Thành phần khác:</b> dữ liệu hiện chưa nhận diện thêm thành phần nào trùng với 214 bộ thủ.</div>';
- const extras=info.decomposition?`<small class="radical-analysis-source">Phân tích cấu tạo: <strong>${escapeHTML(info.decomposition)}</strong>${info.type?' · '+escapeHTML(info.type):''}${info.hint?' · '+escapeHTML(info.hint):''}</small>`:'';
- return `<div class="radical-analysis ${compact?'compact':''}">${primary}${rest}${extras}<small class="radical-analysis-source">Nguồn: ${escapeHTML(info.source)}. Bộ thủ chính theo Make Me a Hanzi được tách riêng với thành phần cấu tạo/phiên âm.</small></div>`;
+ if(!info)return '<span>Chưa có bản ghi cho chữ này trong snapshot bộ thủ.</span>';
+ const primary=info.primary?`<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> ${radicalComponentButtonHtml(info.primary)}</div>`:(info.rawRadical==='阝'?'<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> chưa phân biệt được 阜 bên trái và 邑 bên phải từ IDS.</div>':'<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> chưa quy được về một trong 214 bộ Kangxi.</div>');
+ const rest=info.secondaryComponents.length?`<div class="radical-analysis-secondary"><b>Các bộ Kangxi khác có trong dữ liệu:</b><div class="radical-component-chips">${info.secondaryComponents.map(radicalComponentButtonHtml).join('')}</div></div>`:'';
+ let leaves='';
+ if(info.decompositionStatus==='malformed')leaves=`<div class="ids-structure-warning">IDS không hợp lệ hoặc chưa đọc hết: ${escapeHTML(info.decompositionError||'không xác định cấu trúc')}.</div>`;
+ else if(info.decompositionStatus==='missing')leaves='<div class="ids-structure-warning">Nguồn chưa có decomposition IDS cho chữ này.</div>';
+ else if(info.idsLeaves.some(x=>x.type==='component'||x.type==='placeholder'))leaves=`<div class="radical-analysis-ids"><b>Các lá trong cấu trúc IDS:</b><div class="ids-component-list">${info.idsLeaves.map(leaf=>leaf.type==='placeholder'?'<span class="ids-component-chip unmapped"><b>？</b><small>cấu phần chưa có dữ liệu</small></span>':`<span class="ids-component-chip${leaf.radical?'':' unmapped'}"><b>${escapeHTML(leaf.form)}</b><small>${escapeHTML(leaf.positionLabel)} · ${leaf.radical?'#'+leaf.radical.no+' '+escapeHTML(leaf.radical.char):'chưa quy về 214 bộ'}</small>${leaf.roles.length?`<em>${escapeHTML(leaf.roles.join(' · '))}</em>`:''}</span>`).join('')}</div></div>`;
+ const metadata=(info.semantic||info.phonetic)?`<small class="radical-analysis-source">Vai trò etymology do nguồn gắn — biểu nghĩa: <strong>${escapeHTML(info.semantic||'chưa có')}</strong> · phiên âm: <strong>${escapeHTML(info.phonetic||'chưa có')}</strong>. Đây là metadata, không tự xác nhận một lá IDS.</small>`:'';
+ const count=info.decompositionStatus==='valid'||info.decompositionStatus==='incomplete'?`<small class="radical-analysis-count">${info.idsComponents.length} lá IDS; ${info.mappedLeafOccurrences} lá quy được về 214 bộ (${info.components.length} bộ khác nhau, tính cả bộ chính từ nguồn).</small>`:'';
+ const extras=info.decomposition?`<small class="radical-analysis-source">IDS: <strong>${escapeHTML(info.decomposition)}</strong>${info.type?' · '+escapeHTML(info.type):''}${info.hint?' · '+escapeHTML(info.hint):''}</small>`:'';
+ return `<div class="radical-analysis${compact?' compact':''}">${primary}${rest}${leaves}${metadata}${count}${extras}<small class="radical-analysis-source">Nguồn phân tích: ${escapeHTML(info.source)}. Radical phân loại, lá IDS và vai trò nghĩa/âm được trình bày riêng.</small></div>`;
 }
-async function updateStrokeRadicalInfo(ch){
- const el=$('stroke-radical-info');if(!el)return;
+async function updateStrokeRadicalInfo(ch,retry=false){
+ const el=$('stroke-radical-info');if(!el)return;const token=++strokeRadicalInfoToken;
  el.textContent='Đang phân tích bộ thủ và thành phần cấu tạo của chữ '+ch+'…';
- const info=await getCharacterRadicalInfo(ch);
- if(!el.isConnected||activeStrokeChar!==ch)return;
- el.innerHTML=radicalAnalysisHtml(info,true);
+ const map=await loadCharacterRadicalMap({forceRefresh:retry}),info=await getCharacterRadicalInfo(ch,map);
+ if(!el.isConnected||activeStrokeChar!==ch||token!==strokeRadicalInfoToken)return;
+ el.innerHTML=radicalAnalysisHtml(info,true)+(characterRadicalSource.startsWith('dữ liệu dự phòng')?'<button type="button" class="btn secondary tiny radical-retry-button" data-radical-retry-stroke="1">Thử tải lại dữ liệu phân tích</button>':'');
 }
-async function renderWordRadicals(word,panel){
- const chars=[...String(word||'')].filter(isHanComponent);
- panel.hidden=false;panel.innerHTML='<div class="related-heading">Đang đối chiếu bộ thủ và cấu tạo từng chữ Hán…</div>';
- await loadCharacterRadicalMap();
- const rows=await Promise.all(chars.map(ch=>getCharacterRadicalInfo(ch)));
- panel.innerHTML='<div class="related-heading">Kết quả đối chiếu bộ thủ và thành phần cấu tạo</div><div class="radical-word-list">'+rows.map((info,i)=>{
-  const ch=chars[i];
-  return `<div class="radical-word-row"><b class="radical-word-char">${escapeHTML(ch)}</b><div class="radical-word-content">${radicalAnalysisHtml(info)}${info?.components?.length?`<small class="radical-analysis-count">Đã nhận diện ${info.components.length} thành phần tương ứng với bộ thủ Kangxi.</small>`:''}</div></div>`;
- }).join('')+'</div><div class="smallprint">Ứng dụng đối chiếu bộ thủ chính thức với cấu tạo IDS của Make Me a Hanzi. Thành phần phiên âm như 艮 trong 银 được liệt kê riêng, không bị nhầm là bộ thủ chính thức của chữ. Một chữ có thể chứa nhiều thành phần trùng tên bộ thủ; đây không có nghĩa tất cả đều là bộ thủ phân loại chính.</div>';
+function radicalWordForms(simplified,traditional=''){
+ const simp=String(simplified||''),trad=String(traditional||'');
+ if(simp&&trad&&simp!==trad)return [{label:'Giản thể',text:simp},{label:'Phồn thể',text:trad}];
+ const text=simp||trad;if(!text)return [];
+ return [{label:simp&&trad?'Giản thể và phồn thể':'Chữ Hán',text}];
+}
+async function renderWordRadicals(simplified,panel,traditional='',wordIndex='',retry=false){
+ const token=String((Number(panel.dataset.radicalRequest)||0)+1);panel.dataset.radicalRequest=token;
+ const groups=radicalWordForms(simplified,traditional);
+ panel.hidden=false;panel.setAttribute('aria-busy','true');panel.innerHTML='<div class="related-heading">Đang đối chiếu bộ thủ và cấu tạo từng chữ Hán…</div>';
+ const map=await loadCharacterRadicalMap({forceRefresh:retry});
+ const rendered=await Promise.all(groups.map(async group=>{
+  const chars=[...group.text].filter(isHanComponent),infos=await Promise.all(chars.map(ch=>getCharacterRadicalInfo(ch,map)));
+  return `<section class="radical-word-group"><h4>${escapeHTML(group.label)}</h4><div class="radical-word-list">${infos.map((info,i)=>{const ch=chars[i];return `<div class="radical-word-row"><b class="radical-word-char">${escapeHTML(ch)}</b><div class="radical-word-content">${radicalAnalysisHtml(info)}</div></div>`;}).join('')||'<div class="related-empty">Không tìm thấy chữ Hán trong mục từ này.</div>'}</div></section>`;
+ }));
+ if(!panel.isConnected||panel.hidden||panel.dataset.radicalRequest!==token)return;
+ const fallback=characterRadicalSource.startsWith('dữ liệu dự phòng');
+ const status=fallback?'<div class="radical-source-warning" role="status">Đang dùng dữ liệu dự phòng chỉ có 3 chữ; các chữ khác chưa có kết quả. Kết nối mạng rồi thử tải lại.</div>':'';
+ const retryButton=fallback?`<button type="button" class="btn secondary tiny radical-retry-button" data-radical-retry-word="${escapeHTML(String(wordIndex))}">Thử tải lại dữ liệu phân tích</button>`:'';
+ panel.innerHTML=`<div class="related-heading">Phân tích bộ thủ và cấu tạo theo từng dạng chữ</div>${status}${rendered.join('')}${retryButton}<div class="smallprint">Bộ thủ phân loại từ điển, cấu trúc IDS và vai trò biểu nghĩa/phiên âm là các loại thông tin khác nhau; thành phần không thuộc 214 bộ vẫn được giữ trong danh sách lá IDS.</div>`;
+ panel.setAttribute('aria-busy','false');
 }
 window.selectRadical=selectRadical;window.guessRadicalForWord=guessRadicalForWord;window.updateStrokeRadicalInfo=updateStrokeRadicalInfo;window.getCharacterRadicalInfo=getCharacterRadicalInfo;window.renderWordRadicals=renderWordRadicals;renderRadicals();
 // Individual copy controls for the three language fields in dynamic results.

@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-27-menu3-race-fix-20261127';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -167,7 +167,7 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421023-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
-test('Service Worker cache namespace is bumped for the Menu 3 race-condition fix', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-27-menu3-race-fix-20261127/);
+test('Service Worker cache namespace is bumped for the Menu 1 radical-analysis fix', () => {
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128/);
   assert.doesNotMatch(SOURCE, /hoc-trung-app-shell-v42-10-26-menu3-speech-fix-20261124/);
 });
