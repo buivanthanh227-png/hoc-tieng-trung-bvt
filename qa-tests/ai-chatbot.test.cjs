@@ -6,6 +6,7 @@ const path = require('node:path');
 const ROOT = path.join(__dirname, '..');
 const widget = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-widget.js'), 'utf8');
 const worker = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-worker.js'), 'utf8');
+const wrangler = fs.readFileSync(path.join(ROOT, 'wrangler.toml'), 'utf8');
 
 test('BVT AI widget is isolated and does not expose an API key', () => {
   assert.match(widget, /attachShadow\(\{ mode: 'open' \}\)/);
@@ -25,6 +26,11 @@ test('Gemini Worker keeps the key server-side and restricts browser origins', ()
   assert.match(worker, /allowedOrigins\(env\)\.includes\(origin\)/);
   assert.match(worker, /CHAT_RATE_LIMITER/);
   assert.doesNotMatch(worker, /AIza[0-9A-Za-z_-]{20,}/);
+});
+test('Gemini Worker uses the verified model as its safe default and remains configurable', () => {
+  assert.match(worker, /DEFAULT_MODEL = "gemini-3\.5-flash-lite"/);
+  assert.match(wrangler, /GEMINI_MODEL = "gemini-3\.5-flash-lite"/);
+  assert.match(worker, /env\.GEMINI_MODEL \|\| DEFAULT_MODEL/);
 });
 test('Gemini Worker bounds user input, conversation history and output tokens', () => {
   assert.match(worker, /MAX_MESSAGE_CHARS = 1600/);
