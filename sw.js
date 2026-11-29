@@ -53,7 +53,7 @@ async function injectMenu3RuntimeFix(response) {
   }
   // Isolated AI tutor widget: injected independently from all existing menu runtimes.
   if (!updated.includes('bvt-ai-chat-widget-runtime') && !updated.includes(aiWidgetUrl)) {
-    updated = updated.replace(/<\\/body\\s*>/i, aiWidgetTag + '</body>');
+    updated = updated.replace(/<\/body\s*>/i, aiWidgetTag + '</body>');
   }
   const headers = new Headers(response.headers);
   headers.delete('content-length');
@@ -177,8 +177,7 @@ self.addEventListener('fetch', event => {
       const cacheKey = navigationCacheKey(request.url);
       const deliver = response => cacheKey === INDEX_URL ? injectMenu3RuntimeFix(response) : response;
       try {
-        const response = await fetch(new Request(request, { cache: 'no-store' }));
-        if (response.ok) {
+        const response = await fetch(new Request(request, { cache: 'no-store' }));        if (response.ok) {
           const cache = await caches.open(CACHE_NAME);
           cache.put(cacheKey, response.clone()).catch(() => {});
         }
