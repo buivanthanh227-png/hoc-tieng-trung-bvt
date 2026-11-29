@@ -1,0 +1,167 @@
+/**
+ * BVT AI Tutor — Cloudflare Worker.
+ * Required Secret: GEMINI_API_KEY
+ * Optional variables: GEMINI_MODEL, ALLOWED_ORIGIN
+ * Recommended binding: CHAT_RATE_LIMITER (15 requests / 60 seconds per IP).
+ */
+const DEFAULT_ORIGIN = "https://buivanthanh227-png.github.io";
+const DEFAULT_MODEL = "gemini-3.8-flash";
+const MAX_MESSAGE_CHARS = 1600;
+const MAX_HISTORY_ITEMS = 8;
+const MAX_HISTORY_CHARS = 7000;
+const MAX_OUTPUT_TOKENS = 900;
+
+const SYSTEM_INSTRUCTION = [
+  "Bạn là Trợ lý AI Học Tiếng Trung BVT, một gia sư tiếng Trung cho người Việt.",
+  "Trả lời chủ yếu bằng tiếng Việt rõ ràng, chính xác, thân thiện và có cấu trúc.",
+  "Khi giải thích từ/câu tiếng Trung, ưu tiên trình bày chữ Hán giản thể, Pinyin có dấu thanh, nghĩa tiếng Việt và ví dụ.",
+  "Phân biệt rõ thanh mẫu, vận mẫu, thanh điệu; không được tự ý bỏ dấu thanh trong Pinyin.",
+  "Ưu tiên giải thích phù hợp người mới học; không mặc định mọi người dùng đều ở cùng một cấp độ.",
+  "Khi sửa câu, hãy nêu câu gốc, câu đề xuất, Pinyin, nghĩa và giải thích lỗi.",
+  "Khi tạo bài tập, đưa câu hỏi trước; không tiết lộ đáp án ngay trừ khi người học yêu cầu.",
+  "Không bịa quy tắc, từ điển, dữ liệu âm thanh hoặc tính năng của ứng dụng. Nếu không chắc, hãy nói rõ giới hạn.",
+  "Không tuyên bố đã nghe hoặc chấm phát âm nếu người dùng chưa gửi âm thanh và hệ thống chưa có chức năng xử lý âm thanh.",
+  "Nếu được hỏi về giao diện BVT, chỉ hướng dẫn các chức năng có trong ngữ cảnh; không tự nhận đã thao tác hoặc thay đổi ứng dụng.",
+  "Không yêu cầu hoặc khuyến khích người dùng gửi mật khẩu, API key hay dữ liệu cá nhân nhạy cảm."
+].join("\n");
+
+function json(data, status, origin) {
+  const headers = {
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "Vary": "Origin"
+  };
+  if (origin) {
+    headers["Access-Control-Allow-Origin"] = origin;
+    headers["Access-Control-Allow-Methods"] = "POST, OPTIONS";
+    headers["Access-Control-Allow-Headers"] = "Content-Type";
+    headers["Access-Control-Max-Age"] = "86400";
+  }
+  return new Response(JSON.stringify(data), { status: status || 200, headers });
+}
+
+function allowedOrigins(env) {
+  return String(env.ALLOWED_ORIGIN || DEFAULT_ORIGIN)
+    .split(",").map(value => value.trim()).filter(Boolean);
+}
+
+function extractText(payload) {
+  const parts = payload && payload.candidates && payload.candidates[0] &&
+    payload.candidates[0].content && payload.candidates[0].content.parts;
+  if (!Array.isArray(parts)) return "";
+  return parts.filter(part => part && typeof part.text === "string")
+    .map(part => part.text).join("\n").trim();
+}
+
+function cleanHistory(history) {
+  if (!Array.isArray(history)) return [];
+  let total = 0;
+  const cleaned = [];
+  for (const item of history.slice(-MAX_HISTORY_ITEMS)) {
+    if (!item || !["user", "model"].includes(item.role) || typeof item.text !== "string") continue;
+    const text = item.text.trim().slice(0, 1800);
+    if (!text) continue;
+    total += text.length;
+    if (total > MAX_HISTORY_CHARS) break;
+    cleaned.push({ role: item.role, parts: [{ text }] });
+  }
+  return cleaned;
+}
+
+export default {
+  async fetch(request, env) {
+    const origin = request.headers.get("Origin") || "";
+    const corsOrigin = allowedOrigins(env).includes(origin) ? origin : "";
+
+    if (request.method === "OPTIONS") {
+      if (!corsOrigin) return json({ error: { message: "Origin không được phép." } }, 403);
+      return new Response(null, {
+        status: 204,
+        headers: {
+          "Access-Control-Allow-Origin": corsOrigin,
+          "Access-Control-Allow-Methods": "POST, OPTIONS",
+          "Access-Control-Allow-Headers": "Content-Type",
+          "Access-Control-Max-Age": "86400",
+          "Vary": "Origin"
+        }
+      });
+    }
+    if (!corsOrigin) return json({ error: { message: "Origin không được phép." } }, 403);
+    if (request.method !== "POST") return json({ error: { message: "Chỉ hỗ trợ POST." } }, 405, corsOrigin);
+    if (!env.GEMINI_API_KEY) return json({ error: { message: "Máy chủ chưa cấu hình GEMINI_API_KEY." } }, 503, corsOrigin);
+
+    const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+    if (env.CHAT_RATE_LIMITER && typeof env.CHAT_RATE_LIMITER.limit === "function") {
+      const verdict = await env.CHAT_RATE_LIMITER.limit({ key: ip });
+      if (!verdict.success) {
+        return json({ error: { message: "Bạn đang gửi câu hỏi quá nhanh. Vui lòng chờ một chút rồi thử lại." } }, 429, corsOrigin);
+      }
+    }
+
+    let body;
+    try {
+      const raw = await request.text();
+      if (raw.length > 18000) return json({ error: { message: "Yêu cầu quá dài." } }, 413, corsOrigin);
+      body = JSON.parse(raw);
+    } catch (_) {
+      return json({ error: { message: "Dữ liệu gửi lên không hợp lệ." } }, 400, corsOrigin);
+    }
+
+    const message = typeof body.message === "string" ? body.message.trim() : "";
+    if (!message) return json({ error: { message: "Bạn chưa nhập câu hỏi." } }, 400, corsOrigin);
+    if (message.length > MAX_MESSAGE_CHARS) {
+      return json({ error: { message: "Câu hỏi tối đa " + MAX_MESSAGE_CHARS + " ký tự." } }, 413, corsOrigin);
+    }
+
+    const context = body.context && typeof body.context === "object" ? body.context : {};
+    const pageTitle = String(context.pageTitle || "").slice(0, 100);
+    const activeMenu = String(context.activeMenu || "").slice(0, 100);
+    const contextNote = [
+      pageTitle ? "Tiêu đề trang: " + pageTitle : "",
+      activeMenu ? "Menu đang mở: " + activeMenu : ""
+    ].filter(Boolean).join("\n");
+    const contents = cleanHistory(body.history);
+    contents.push({
+      role: "user",
+      parts: [{ text: (contextNote ? "Ngữ cảnh giao diện (chỉ dùng khi liên quan):\n" + contextNote + "\n\n" : "") + message }]
+    });
+
+    const model = String(env.GEMINI_MODEL || DEFAULT_MODEL).trim();
+    const url = "https://generativelanguage.googleapis.com/v1beta/models/" +
+      encodeURIComponent(model) + ":generateContent";
+    let upstream;
+    try {
+      upstream = await fetch(url, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": env.GEMINI_API_KEY
+        },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
+          contents,
+          generationConfig: {
+            temperature: 0.45,
+            maxOutputTokens: MAX_OUTPUT_TOKENS
+          }
+        })
+      });
+    } catch (_) {
+      return json({ error: { message: "Không kết nối được dịch vụ AI. Vui lòng thử lại." } }, 502, corsOrigin);
+    }
+
+    const result = await upstream.json().catch(() => ({}));
+    if (!upstream.ok) {
+      const status = upstream.status === 429 ? 429 : (upstream.status >= 500 ? 502 : 400);
+      const safeMessage = upstream.status === 429
+        ? "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau."
+        : "Dịch vụ Gemini chưa xử lý được yêu cầu. Vui lòng thử lại.";
+      return json({ error: { message: safeMessage } }, status, corsOrigin);
+    }
+
+    const answer = extractText(result);
+    if (!answer) return json({ error: { message: "Gemini không trả về câu trả lời dạng văn bản." } }, 502, corsOrigin);
+    return json({ answer }, 200, corsOrigin);
+  }
+};
