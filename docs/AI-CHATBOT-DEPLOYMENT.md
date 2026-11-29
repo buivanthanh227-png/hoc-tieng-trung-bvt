@@ -44,9 +44,34 @@ window.BVT_AI_CHAT_CONFIG = {
 
 Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm `message`, tối đa 6 tin nhắn lịch sử gần nhất (được rút gọn theo giới hạn ký tự) và ngữ cảnh menu đang mở. Nếu Gemini từ chối ngữ cảnh hội thoại bằng lỗi 400, Worker tự thử lại một lần chỉ với câu hỏi mới nhất. Không gửi dữ liệu cá nhân, thông tin tài khoản hay nội dung từ các ô nhập khác.
 
-## Cập nhật chatbot sau khi chỉnh sửa
+## Triển khai Worker tự động qua GitHub Actions
 
-GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay đổi `bvt-ai-chat-widget.js`, GitHub Actions sẽ triển khai giao diện mới lên Pages. Khi thay đổi `bvt-ai-chat-worker.js`, cần cập nhật mã Worker tại Cloudflare Dashboard → Workers & Pages → `bvt-ai-tutor` → Edit code → dán toàn bộ nội dung file mới → Deploy. Không thay đổi hoặc xóa Secret `GEMINI_API_KEY` và binding `CHAT_RATE_LIMITER` hiện có.
+Workflow `.github/workflows/deploy-cloudflare-worker.yml` sẽ tự chạy khi có commit lên `main` làm thay đổi `bvt-ai-chat-worker.js`, `wrangler.toml` hoặc chính workflow; cũng có thể chạy thủ công bằng **Actions → Deploy Cloudflare Worker → Run workflow**.
+
+### Cấu hình một lần
+
+1. Trong Cloudflare Dashboard, mở **My Profile → API Tokens → Create Token**. Tạo token tùy chỉnh chỉ cấp quyền **Account → Workers Scripts → Edit** và giới hạn đúng tài khoản Cloudflare chứa Worker BVT. Không dùng Global API Key.
+2. Trong GitHub repo, mở **Settings → Secrets and variables → Actions**.
+3. Tạo hai **Repository secrets**:
+   - `CLOUDFLARE_API_TOKEN`: token vừa tạo.
+   - `CLOUDFLARE_ACCOUNT_ID`: Account ID của tài khoản Cloudflare chứa Worker.
+4. Tạo một **Repository variable**:
+   - `CLOUDFLARE_RATE_LIMIT_NAMESPACE_ID`: namespace ID hiện đang gắn với binding `CHAT_RATE_LIMITER` của Worker `bvt-ai-tutor`. Lấy đúng giá trị trong Cloudflare Dashboard → Worker → Settings → Bindings. Không tự đoán hoặc thay bằng ID khác.
+5. Giữ nguyên Cloudflare Secret `GEMINI_API_KEY` và binding `CHAT_RATE_LIMITER` đang hoạt động. Workflow chỉ triển khai mã/config Worker, không đưa Gemini key vào GitHub.
+6. Sau khi lưu đủ 3 giá trị, vào **Actions → Deploy Cloudflare Worker → Run workflow** để chạy lần đầu. Kiểm tra kết quả màu xanh trước khi coi là đã triển khai thành công.
+
+Workflow kiểm tra namespace ID đã được cung cấp, thay giá trị mẫu trong cấu hình bằng namespace ID bạn lưu trong GitHub variable, rồi chạy Wrangler deploy. Nếu thiếu biến hoặc secret, job sẽ dừng thay vì triển khai cấu hình thiếu rate limiter.
+
+### Quyền và bảo mật
+
+- Không dán API Token, Account ID hoặc Gemini API Key vào cuộc trò chuyện.
+- API Token chỉ cần quyền sửa Worker trong đúng Cloudflare Account; không cấp quyền quản trị DNS hoặc tài khoản.
+- Nếu token bị lộ, thu hồi ngay trong Cloudflare và tạo token mới.
+- GitHub Actions chỉ hiển thị trạng thái triển khai; không in token ra log.
+
+### Cập nhật chatbot sau khi chỉnh sửa
+
+GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay đổi `bvt-ai-chat-widget.js`, GitHub Actions Pages triển khai giao diện. Khi thay đổi `bvt-ai-chat-worker.js` hoặc `wrangler.toml`, workflow Cloudflare ở trên sẽ triển khai Worker sau khi các Secrets/Variables đã được cấu hình.
 
 ## Kiểm thử trước khi phát hành
 
@@ -59,7 +84,7 @@ GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay 
 
 ## Tích hợp GitHub Pages
 
-Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint của Cloudflare Worker đã được cấu hình sẵn trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.buivanthanh227.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
+Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint mặc định của Worker trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
 
 
 ## Dữ liệu và quyền riêng tư
