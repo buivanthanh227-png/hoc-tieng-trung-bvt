@@ -128,7 +128,7 @@ jobs:
           print("Manifest, README and Service Worker version synchronization: PASS")
           PY
           # Các tài nguyên PWA cốt lõi phải có mặt; thiếu thì dừng deploy.
-          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js; do
+          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js; do
             if [ ! -f "$required" ]; then
               echo "::error::Thiếu tài nguyên bắt buộc: $required"
               exit 1
@@ -149,7 +149,9 @@ jobs:
 
           cp sw.js site/
           cp menu3-pinyin-fix-v42.10.23.js site/
+          cp bvt-ai-chat-widget.js site/
           node --check menu3-pinyin-fix-v42.10.23.js
+          node --check bvt-ai-chat-widget.js
           python3 tools/test_menu3_runtime_delivery.py site/index.html menu3-pinyin-fix-v42.10.23.js
 
           # Copy optional worker scripts when present so source paths and
@@ -247,6 +249,15 @@ jobs:
                 live_sw="$(curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/sw.js")"
                 if ! grep -Fq "menu3-pinyin-fix-v42.10.23.js" <<< "$live_sw"; then
                   echo "::error::Production Service Worker chưa nạp Menu 3 Pinyin hotfix."
+                  exit 1
+                fi
+                if ! grep -Fq "bvt-ai-chat-widget.js" <<< "$live_sw"; then
+                  echo "::error::Production Service Worker chưa nạp chatbot BVT."
+                  exit 1
+                fi
+                widget_js="$(curl --fail --silent --show-error --location --max-time 15 \"$BASE_URL/bvt-ai-chat-widget.js\")"
+                if ! grep -Fq "bvt-ai-tutor-host" <<< "$widget_js"; then
+                  echo "::error::Production chưa phục vụ chatbot widget BVT."
                   exit 1
                 fi
 
