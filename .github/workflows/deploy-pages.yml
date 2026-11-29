@@ -255,8 +255,7 @@ jobs:
                   echo "::error::Production Service Worker chưa nạp chatbot BVT."
                   exit 1
                 fi
-                widget_js="$(curl --fail --silent --show-error --location --max-time 15 \"$BASE_URL/bvt-ai-chat-widget.js\")"
-                if ! grep -Fq "bvt-ai-tutor-host" <<< "$widget_js"; then
+                if ! curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/bvt-ai-chat-widget.js" | grep -Fq "bvt-ai-tutor-host"; then
                   echo "::error::Production chưa phục vụ chatbot widget BVT."
                   exit 1
                 fi
