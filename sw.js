@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-28-radical-study-nav-20261129';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-28-ai-chat-v1-20261129';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
@@ -26,7 +26,8 @@ const OPTIONAL_APP_FILES = [
   './asr-worker.js',
   './asr-voice-worker.js',
   './asr-cloudflare-worker.js',
-  './ocr-worker.js'
+  './ocr-worker.js',
+  './bvt-ai-chat-widget.js'
 ];
 const APP_FILES = REQUIRED_APP_FILES.concat(OPTIONAL_APP_FILES);
 const INDEX_URL = new URL('index.html', self.registration.scope).href;
@@ -38,6 +39,8 @@ async function injectMenu3RuntimeFix(response) {
   const html = await response.text();
   const patchUrl = new URL('menu3-pinyin-fix-v42.10.23.js?v=42.10.23-racefix-20261127', self.registration.scope).href;
   const scriptTag = '<script id="bvt-v421023-menu3-runtime" src="' + patchUrl + '" defer></script>';
+  const aiWidgetUrl = new URL('bvt-ai-chat-widget.js?v=ai-chat-v1-20261129', self.registration.scope).href;
+  const aiWidgetTag = '<script id="bvt-ai-chat-widget-runtime" src="' + aiWidgetUrl + '" defer></script>';
   const headingStyle = "<style id=\"bvt-fix-right-menu-heading-typography-colors-v2\">\n.panel .section-title[data-function-number],.panel.active .section-title[data-function-number],#panel-pinyin-audio .p16-title,#panel-hanzi-memory .hm-hero h2.section-title{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif!important;font-size:18px!important;font-weight:800!important;line-height:1.3!important;letter-spacing:0!important;max-width:100%!important;overflow-wrap:break-word!important;word-break:normal!important;text-wrap:pretty}\n.panel .section-title[data-function-number]::before{width:25px!important;height:25px!important;flex:0 0 25px!important;font-family:inherit!important;font-size:13px!important;font-weight:900!important;line-height:1!important}\n#panel-translate3 .section-title[data-function-number]{color:#0891b2!important}\n#panel-multilingual-image .ml-heading,#panel-multilingual-voice .ml-heading{background:transparent!important;color:var(--ml-accent)!important;padding:0 0 8px!important}\n#panel-multilingual-image .section-title[data-function-number]{color:var(--ml-image-accent,#E4575D)!important}\n#panel-multilingual-voice .section-title[data-function-number]{color:var(--ml-voice-accent,#2FA66A)!important}\n#panel-pinyin-audio .section-title[data-function-number]{color:#1e3a8a!important}\n#panel-hanzi-memory .section-title[data-function-number]{color:#831843!important}\n@media(max-width:600px){.panel .section-title[data-function-number],.panel.active .section-title[data-function-number],#panel-pinyin-audio .p16-title,#panel-hanzi-memory .hm-hero h2.section-title{font-size:16px!important;line-height:1.3!important}}\n</style>";
   let updated = html;
   if (!updated.includes('bvt-fix-right-menu-heading-typography-colors-v2')) {
@@ -47,6 +50,10 @@ async function injectMenu3RuntimeFix(response) {
   // marker must never suppress loading the current Menu 3 runtime.
   if (!updated.includes('bvt-v421023-menu3-runtime') && !updated.includes(patchUrl)) {
     updated = updated.replace(/<\/body\s*>/i, scriptTag + '</body>');
+  }
+  // Isolated AI tutor widget: injected independently from all existing menu runtimes.
+  if (!updated.includes('bvt-ai-chat-widget-runtime') && !updated.includes(aiWidgetUrl)) {
+    updated = updated.replace(/<\\/body\\s*>/i, aiWidgetTag + '</body>');
   }
   const headers = new Headers(response.headers);
   headers.delete('content-length');
@@ -177,8 +184,7 @@ self.addEventListener('fetch', event => {
         }
         return await deliver(response);
       } catch (_) {
-        // Serve only the matching document. Never substitute the home page for
-        // an unrelated offline URL (for example, the number-practice page).
+        // Serve only the matching document. Never substitute the home page for        // an unrelated offline URL (for example, the number-practice page).
         const fallback = (await caches.match(cacheKey)) || Response.error();
         return await deliver(fallback);
       }
