@@ -15,6 +15,7 @@ function loadWidgetCore() {
   sandbox.globalThis = sandbox;
   sandbox.setTimeout = setTimeout;
   sandbox.clearTimeout = clearTimeout;
+  sandbox.__BVT_AI_TEST_MODE__ = true;
   sandbox.__BVT_AI_TEST_HOOK__ = value => { api = value; };
   vm.runInNewContext(widgetSource, sandbox, { filename: 'bvt-ai-chat-widget.js' });
   assert.ok(api, 'widget test hook should be registered');
