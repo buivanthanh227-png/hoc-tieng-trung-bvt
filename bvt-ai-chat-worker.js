@@ -7,14 +7,18 @@
 const DEFAULT_ORIGIN = "https://buivanthanh227-png.github.io";
 const DEFAULT_MODEL = "gemini-3.5-flash-lite";
 const MAX_MESSAGE_CHARS = 1600;
-const MAX_HISTORY_ITEMS = 8;
-const MAX_HISTORY_CHARS = 7000;
+const MAX_HISTORY_ITEMS = 6;
+const MAX_HISTORY_CHARS = 3600;
 const MAX_OUTPUT_TOKENS = 900;
 
 const SYSTEM_INSTRUCTION = [
   "Bạn là Trợ lý AI Học Tiếng Trung BVT, một gia sư tiếng Trung cho người Việt.",
   "Trả lời chủ yếu bằng tiếng Việt rõ ràng, chính xác, thân thiện và có cấu trúc.",
   "Khi giải thích từ/câu tiếng Trung, ưu tiên trình bày chữ Hán giản thể, Pinyin có dấu thanh, nghĩa tiếng Việt và ví dụ.",
+  "Khi đưa câu ví dụ, phải trình bày đủ và khớp nhau: chữ Hán, Pinyin có dấu thanh, nghĩa tiếng Việt; tuyệt đối không để trống một dòng hoặc thiếu chữ Hán.",
+  "Không trộn tiếng Việt vào bên trong câu chữ Hán. Không chèn từ dịch tiếng Việt/tiếng Anh vào câu Trung Quốc. Nếu chưa chắc câu ví dụ đúng, hãy chọn câu ngắn, thông dụng hơn.",
+  "Khi người học hỏi cách dùng một từ, hãy trả lời đúng trọng tâm: nghĩa, vị trí/cấu trúc, 2-3 câu ví dụ và lỗi dễ nhầm; không tự thêm phân tích thành phần Hán tự không liên quan.",
+  "Dùng tiêu đề ngắn và gạch đầu dòng khi cần. Không tạo nhãn chữ Hán/Pinyin/nghĩa mà bỏ trống nội dung tương ứng.",
   "Phân biệt rõ thanh mẫu, vận mẫu, thanh điệu; không được tự ý bỏ dấu thanh trong Pinyin.",
   "Ưu tiên giải thích phù hợp người mới học; không mặc định mọi người dùng đều ở cùng một cấp độ.",
   "Khi sửa câu, hãy nêu câu gốc, câu đề xuất, Pinyin, nghĩa và giải thích lỗi.",
@@ -108,11 +112,14 @@ export default {
       const raw = await request.text();
       if (raw.length > 18000) return json({ error: { message: "Yêu cầu quá dài." } }, 413, corsOrigin);
       body = JSON.parse(raw);
+      if (!body || typeof body !== "object" || Array.isArray(body)) {
+        return json({ error: { message: "Dữ liệu gửi lên không đúng định dạng." } }, 400, corsOrigin);
+      }
     } catch (_) {
       return json({ error: { message: "Dữ liệu gửi lên không hợp lệ." } }, 400, corsOrigin);
     }
 
-    const message = typeof body.message === "string" ? body.message.trim() : "";
+    const message = typeof body.message === "string" ? body.message.normalize("NFC").trim() : "";
     if (!message) return json({ error: { message: "Bạn chưa nhập câu hỏi." } }, 400, corsOrigin);
     if (message.length > MAX_MESSAGE_CHARS) {
       return json({ error: { message: "Câu hỏi tối đa " + MAX_MESSAGE_CHARS + " ký tự." } }, 413, corsOrigin);
@@ -134,9 +141,8 @@ export default {
     const model = String(env.GEMINI_MODEL || DEFAULT_MODEL).trim();
     const url = "https://generativelanguage.googleapis.com/v1beta/models/" +
       encodeURIComponent(model) + ":generateContent";
-    let upstream;
-    try {
-      upstream = await fetch(url, {
+    async function requestGemini(requestContents) {
+      return fetch(url, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -144,13 +150,24 @@ export default {
         },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
-          contents,
+          contents: requestContents,
           generationConfig: {
             temperature: 0.45,
             maxOutputTokens: MAX_OUTPUT_TOKENS
           }
         })
       });
+    }
+
+    let upstream;
+    try {
+      upstream = await requestGemini(contents);
+      // A malformed/oversized historical turn can make Gemini reject the whole
+      // conversation with INVALID_ARGUMENT. Retry the latest question alone once.
+      if (upstream.status === 400 && contents.length > 1) {
+        console.warn("Gemini rejected chat history; retrying latest question without history.", { model });
+        upstream = await requestGemini([contents[contents.length - 1]]);
+      }
     } catch (_) {
       return json({ error: { message: "Không kết nối được dịch vụ AI. Vui lòng thử lại." } }, 502, corsOrigin);
     }
@@ -177,7 +194,9 @@ export default {
       const status = upstream.status === 429 ? 429 : 502;
       const safeMessage = upstream.status === 429
         ? "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau."
-        : "Gemini trả về lỗi " + upstream.status + " (" + providerCode + "): " + providerMessage;
+        : upstream.status === 400
+          ? "Gemini vẫn từ chối định dạng câu hỏi sau khi hệ thống đã thử lại không kèm lịch sử hội thoại. Hãy gửi câu hỏi ngắn hơn hoặc thử lại sau. (" + providerCode + ")"
+          : "Gemini tạm thời gặp lỗi " + upstream.status + " (" + providerCode + "). Vui lòng thử lại sau.";
       return json({
         error: {
           message: safeMessage,

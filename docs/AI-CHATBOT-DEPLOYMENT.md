@@ -42,7 +42,11 @@ window.BVT_AI_CHAT_CONFIG = {
 };
 ```
 
-Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm `message`, tối đa 8 lượt lịch sử gần nhất và ngữ cảnh menu đang mở. Không gửi dữ liệu cá nhân, thông tin tài khoản hay nội dung từ các ô nhập khác.
+Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm `message`, tối đa 6 tin nhắn lịch sử gần nhất (được rút gọn theo giới hạn ký tự) và ngữ cảnh menu đang mở. Nếu Gemini từ chối ngữ cảnh hội thoại bằng lỗi 400, Worker tự thử lại một lần chỉ với câu hỏi mới nhất. Không gửi dữ liệu cá nhân, thông tin tài khoản hay nội dung từ các ô nhập khác.
+
+## Cập nhật chatbot sau khi chỉnh sửa
+
+GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay đổi `bvt-ai-chat-widget.js`, GitHub Actions sẽ triển khai giao diện mới lên Pages. Khi thay đổi `bvt-ai-chat-worker.js`, cần cập nhật mã Worker tại Cloudflare Dashboard → Workers & Pages → `bvt-ai-tutor` → Edit code → dán toàn bộ nội dung file mới → Deploy. Không thay đổi hoặc xóa Secret `GEMINI_API_KEY` và binding `CHAT_RATE_LIMITER` hiện có.
 
 ## Kiểm thử trước khi phát hành
 

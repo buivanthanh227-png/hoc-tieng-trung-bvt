@@ -16,9 +16,13 @@ test('BVT AI widget is isolated and does not expose an API key', () => {
 });
 test('BVT AI widget uses a separate endpoint and bounded local history', () => {
   assert.ok(widget.includes("endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev'"));
-  assert.match(widget, /prior\.slice\(-8\)/);
+  assert.match(widget, /history\.slice\(0, -1\)\.slice\(-6\)/);
   assert.match(widget, /maxStoredMessages: 30/);
   assert.match(widget, /AbortController/);
+  assert.match(widget, /Trợ lý AI học tiếng Trung/);
+  assert.match(widget, /renderMessageContent/);
+  assert.match(widget, /launcher-sub/);
+  assert.match(widget, /budget = 2600/);
 });
 test('Gemini Worker keeps the key server-side and restricts browser origins', () => {
   assert.match(worker, /env\.GEMINI_API_KEY/);
@@ -34,7 +38,16 @@ test('Gemini Worker uses the verified model as its safe default and remains conf
 });
 test('Gemini Worker bounds user input, conversation history and output tokens', () => {
   assert.match(worker, /MAX_MESSAGE_CHARS = 1600/);
-  assert.match(worker, /MAX_HISTORY_ITEMS = 8/);
+  assert.match(worker, /MAX_HISTORY_ITEMS = 6/);
   assert.match(worker, /MAX_OUTPUT_TOKENS = 900/);
   assert.match(worker, /:generateContent/);
+});
+
+test('Gemini Worker retries a 400 response without conversation history', () => {
+  assert.match(worker, /upstream\.status === 400 && contents\.length > 1/);
+  assert.match(worker, /requestGemini\(\[contents\[contents\.length - 1\]\]\)/);
+});
+test('Gemini teaching prompt requires complete, consistent Hanzi and Pinyin examples', () => {
+  assert.match(worker, /không để trống một dòng hoặc thiếu chữ Hán/);
+  assert.match(worker, /Không trộn tiếng Việt vào bên trong câu chữ Hán/);
 });
