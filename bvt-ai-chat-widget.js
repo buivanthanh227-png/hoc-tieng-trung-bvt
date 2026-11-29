@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const DEFAULT_CONFIG = {
-    endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev',
+    endpoint: 'https://bvt-ai-tutor.workers.dev',
     title: 'Trợ lý AI Học Tiếng Trung!',
     storageKey: 'bvt-ai-tutor-history-v1',
     maxStoredMessages: 30,
