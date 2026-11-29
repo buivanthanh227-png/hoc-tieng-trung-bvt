@@ -176,5 +176,5 @@ test('Service Worker cache namespace is bumped for the isolated AI tutor widget'
 
 test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
   assert.match(SOURCE, /const aiWidgetUrl = new URL\\('bvt-ai-chat-widget\\.js/);
-  assert.match(SOURCE, /if \\(!updated\\.includes\\('bvt-ai-chat-widget-runtime'\\)/);
+  assert.match(SOURCE, /if \(!updated\.includes\('bvt-ai-chat-widget-runtime'\)/);
 });
