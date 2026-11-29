@@ -64,8 +64,11 @@ function cleanHistory(history) {
     if (!text) continue;
     total += text.length;
     if (total > MAX_HISTORY_CHARS) break;
+    if (cleaned.length === 0 && item.role !== "user") continue;
+    if (cleaned.length && cleaned[cleaned.length - 1].role === item.role) continue;
     cleaned.push({ role: item.role, parts: [{ text }] });
   }
+  if (cleaned.length && cleaned[cleaned.length - 1].role === "user") cleaned.pop();
   return cleaned;
 }
 
