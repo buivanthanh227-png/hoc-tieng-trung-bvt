@@ -53,6 +53,6 @@ Thay URL ví dụ bằng URL Worker thực tế. Widget gửi POST JSON gồm \`
 - Xác nhận API key không xuất hiện trong HTML, JS tải về hoặc DevTools Network.
 - Kiểm tra chatbot không chặn thao tác hoặc thay đổi CSS của 17 menu.
 
-## Ghi chú tích hợp
+## Tích hợp GitHub Pages
 
-Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Bước tích hợp vào GitHub Pages cần thêm script loader vào luồng HTML của Service Worker và đưa file widget vào danh sách asset được publish/cache. Chỉ làm bước này sau khi QA trên nhánh tính năng; không sửa trực tiếp logic các menu.
+Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Sau khi Worker Gemini đã được triển khai, cập nhật giá trị `endpoint` ở đầu tệp `bvt-ai-chat-widget.js` bằng URL Worker thực tế; không đặt API key ở đây. Sau đó chạy regression tests và deploy GitHub Pages. Không sửa trực tiếp logic của 17 menu.
