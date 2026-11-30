@@ -286,7 +286,7 @@
   const $ = selector => shadow.querySelector(selector);
   const launcher = $('.launcher'), panel = $('.panel'), messagesEl = $('.messages');
   launcher.innerHTML = "<span class=\"launcher-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5\"/><path d=\"M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3\"/><path d=\"M9 20h6\"/></svg></span><span class=\"launcher-copy\"><span class=\"launcher-title\">Trợ lý AI đa năng BVT</span><span class=\"launcher-sub\">Hỏi đáp · Tra cứu · Học tiếng Trung</span></span>";
-  launcher.setAttribute('aria-label', 'Mở Trợ lý AI học tiếng Trung');
+  launcher.setAttribute('aria-label', 'Mở Trợ lý AI BVT');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
   const cameraInput = $('.camera-input'), fileInput = $('.file-input');
   const attachmentPreview = $('.attachment-preview'), attachmentStatus = $('.attachment-status');
