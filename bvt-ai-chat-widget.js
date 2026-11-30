@@ -58,17 +58,17 @@
       const next = raw[i + 1], text = user.text.trim(), attachments = cleanAttachmentMeta(user.attachments);
       if (!text && !attachments.length) { i++; continue; }
       if (user.state === 'pending') {
-        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments },
+        chunks.push([{ role: 'user', text: text, state: 'failed', ...(attachments.length ? { attachments: attachments } : {}) },
           { role: 'error', text: 'Lượt hỏi trước chưa hoàn tất. Bạn có thể gửi lại câu hỏi.' }]);
         i++;
       } else if (user.state === 'failed') {
         const errorText = next && next.role === 'error' && typeof next.text === 'string' && next.text.trim()
           ? next.text.trim() : 'Lượt hỏi trước chưa hoàn tất. Bạn có thể gửi lại câu hỏi.';
-        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments }, { role: 'error', text: errorText }]);
+        chunks.push([{ role: 'user', text: text, state: 'failed', ...(attachments.length ? { attachments: attachments } : {}) }, { role: 'error', text: errorText }]);
         i += next && next.role === 'error' ? 2 : 1;
       } else if (user.state === 'ok' || typeof user.state === 'undefined') {
         if (next && next.role === 'model' && typeof next.text === 'string' && next.text.trim()) {
-          chunks.push([{ role: 'user', text: text, state: 'ok', attachments: attachments }, { role: 'model', text: next.text.trim() }]);
+          chunks.push([{ role: 'user', text: text, state: 'ok', ...(attachments.length ? { attachments: attachments } : {}) }, { role: 'model', text: next.text.trim() }]);
           i += 2;
         } else i++;
       } else i++;
@@ -89,13 +89,13 @@
       const text = user.text.trim(), attachments = cleanAttachmentMeta(user.attachments);
       if (!text && !attachments.length) { i++; continue; }
       if (user.state === 'pending') {
-        chunks.push([{ role: 'user', text: text, state: 'pending', attachments: attachments }]);
+        chunks.push([{ role: 'user', text: text, state: 'pending', ...(attachments.length ? { attachments: attachments } : {}) }]);
         i++;
       } else if (user.state === 'failed' && next && next.role === 'error' && typeof next.text === 'string') {
-        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments }, { role: 'error', text: next.text }]);
+        chunks.push([{ role: 'user', text: text, state: 'failed', ...(attachments.length ? { attachments: attachments } : {}) }, { role: 'error', text: next.text }]);
         i += 2;
       } else if (user.state === 'ok' && next && next.role === 'model' && typeof next.text === 'string') {
-        chunks.push([{ role: 'user', text: text, state: 'ok', attachments: attachments }, { role: 'model', text: next.text }]);
+        chunks.push([{ role: 'user', text: text, state: 'ok', ...(attachments.length ? { attachments: attachments } : {}) }, { role: 'model', text: next.text }]);
         i += 2;
       } else i++;
     }
