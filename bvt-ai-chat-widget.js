@@ -310,14 +310,25 @@
   });
   function appendInline(target, source) {
     const tick = String.fromCharCode(96);
-    const pattern = new RegExp("(\\*\\*[^*]+?\\*\\*|" + tick + "[^" + tick + "]+" + tick + "|\\*[^*\\n]+?\\*)", "g");
+    const pattern = new RegExp("(\\[[^\\]]+\\]\\(https:\\/\\/[^\\s)]+\\)|\\*\\*[^*]+?\\*\\*|" + tick + "[^" + tick + "]+" + tick + "|\\*[^*\\n]+?\\*)", "g");
     let last = 0;
     let match;
     while ((match = pattern.exec(source))) {
       if (match.index > last) target.appendChild(document.createTextNode(source.slice(last, match.index)));
       const token = match[0];
       let element;
-      if (token.startsWith("**")) {
+      if (token.startsWith("[")) {
+        const link = /^\\[([^\\]]+)\\]\\((https:\\/\\/[^\\s)]+)\\)$/.exec(token);
+        if (link) {
+          element = document.createElement("a");
+          element.textContent = link[1];
+          element.href = link[2];
+          element.target = "_blank";
+          element.rel = "noopener noreferrer";
+        } else {
+          element = document.createTextNode(token);
+        }
+      } else if (token.startsWith("**")) {
         element = document.createElement("strong");
         element.textContent = token.slice(2, -2);
       } else if (token.startsWith(tick)) {
