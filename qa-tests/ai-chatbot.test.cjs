@@ -15,7 +15,7 @@ test('BVT AI widget is isolated and does not expose an API key', () => {
   assert.doesNotMatch(widget, /GEMINI_API_KEY|AIza[0-9A-Za-z_-]{20,}/);
 });
 test('BVT AI widget uses a separate endpoint and bounded local history', () => {
-  assert.ok(widget.includes("endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev'"));
+  assert.ok(widget.includes("endpoint: 'https://bvt-ai-tutor.workers.dev'"));
   assert.match(widget, /function completedPairs\(entries\)/);
   assert.match(widget, /user\.state !== 'ok'/);
   assert.match(widget, /function buildApiHistory\(entries\)/);
