@@ -23,7 +23,8 @@ test('BVT AI widget uses a separate endpoint and bounded local history', () => {
   assert.match(widget, /function fromStored\(raw, max\)/);
   assert.match(widget, /maxStoredMessages: 30/);
   assert.match(widget, /AbortController/);
-  assert.match(widget, /Trợ lý AI đa năng BVT/);
+  assert.match(widget, /Trợ Lý AI Đa Năng/);
+  assert.doesNotMatch(widget, /Trợ giảng tiếng Trung BVT|Trợ lý AI BVT|Trợ lý AI đa năng BVT/);
   assert.match(widget, /renderMessageContent/);
   assert.match(widget, /launcher-sub/);
   assert.match(widget, /budget = 2600/);
