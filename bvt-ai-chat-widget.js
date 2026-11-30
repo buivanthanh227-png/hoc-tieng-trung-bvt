@@ -296,7 +296,8 @@
   launcher.setAttribute('aria-label', 'Mở Trợ Lý AI Đa Năng');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
   const replyContext = $('.reply-context'), replyLabel = $('.reply-label');
-  let replyTarget = '';\n  $('.reply-clear').addEventListener('click', () => { replyTarget = ''; replyContext.classList.remove('show'); });
+  let replyTarget = '';
+  $('.reply-clear').addEventListener('click', () => { replyTarget = ''; replyContext.classList.remove('show'); });
   const cameraInput = $('.camera-input'), fileInput = $('.file-input');
   const attachmentPreview = $('.attachment-preview'), attachmentStatus = $('.attachment-status');
   const cameraButton = $('.camera'), filesButton = $('.files');
