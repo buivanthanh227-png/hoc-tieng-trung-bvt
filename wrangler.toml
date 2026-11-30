@@ -2,6 +2,10 @@ name = "bvt-ai-tutor"
 main = "bvt-ai-chat-worker.js"
 compatibility_date = "2026-11-29"
 
+[placement]
+# Keep the Worker near Google Gemini API infrastructure in the US.
+region = "gcp:us-central1"
+
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 ALLOWED_ORIGIN = "https://buivanthanh227-png.github.io"
