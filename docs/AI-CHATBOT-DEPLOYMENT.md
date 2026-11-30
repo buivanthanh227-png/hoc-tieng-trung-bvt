@@ -73,6 +73,10 @@ Workflow kiểm tra namespace ID đã được cung cấp, thay giá trị mẫu
 
 GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay đổi `bvt-ai-chat-widget.js`, GitHub Actions Pages triển khai giao diện. Khi thay đổi `bvt-ai-chat-worker.js` hoặc `wrangler.toml`, workflow Cloudflare ở trên sẽ triển khai Worker sau khi các Secrets/Variables đã được cấu hình.
 
+## Chẩn đoán lỗi Gemini FAILED_PRECONDITION
+
+Worker phân biệt nguyên nhân từ thông báo lỗi gốc của Gemini thay vì mặc định coi mọi HTTP 400 là sai định dạng câu hỏi. Với `FAILED_PRECONDITION`, phản hồi chẩn đoán được phân loại thành vị trí mạng không được hỗ trợ, Billing/thanh toán, dự án bị hạn chế, quyền API key hoặc điều kiện chưa xác định. Thông báo chi tiết được giới hạn độ dài và che mẫu API key; log không ghi nội dung câu hỏi/hội thoại hoặc giá trị Secret. Nếu nguyên nhân là vị trí mạng, cần kiểm tra địa chỉ egress của Worker và thông báo vị trí Google nhận diện; không tự động bật Billing hoặc đổi model khi chưa có bằng chứng.
+
 ## Kiểm thử trước khi phát hành
 
 - Mở chatbot ở trang chính và trang luyện số độc lập.
