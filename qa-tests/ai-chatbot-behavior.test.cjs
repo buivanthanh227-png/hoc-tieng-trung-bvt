@@ -435,8 +435,8 @@ test('Worker dùng RSS báo Việt Nam cho tin tức mà không gọi Google Sea
     assert.equal(Object.hasOwn(gemini, 'tools'), false);
     assert.match(gemini.contents[0].parts[0].text, /NGUỒN TIN RSS VIỆT NAM/);
     assert.match(body.answer, /Nguồn tin RSS đã kiểm tra/);
-    assert.match(body.answer, /vnexpress.net\\/tin-moi.html/);
-    assert.match(body.answer, /tuoitre.vn\\/tin-moi.html/);
+    assert.ok(body.answer.includes("https://vnexpress.net/tin-moi.html"));
+    assert.ok(body.answer.includes("https://tuoitre.vn/tin-moi.html"));
   } finally { globalThis.fetch = originalFetch; }
 });
 
