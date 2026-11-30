@@ -48,16 +48,16 @@ function shouldUseVietnamNewsFeed(message, history) {
   return /tin tức|tin nổi bật|tin mới|thời sự|báo mới|bài báo|điểm tin|tin trong nước|tin việt nam|news|headlines|hôm nay có những tin|tóm tắt tin/.test(text);
 }
 function decodeXml(value) {
-  return String(value || "").replace(/^<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>$/i, "$1")
+  return String(value || "").replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/i, "$1")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
-    .replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 function rssField(xml, tag) {
-  const match = new RegExp("<" + tag + "(?:\\\\s[^>]*)?>([\\\\s\\\\S]*?)</" + tag + ">", "i").exec(xml);
+  const match = new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i").exec(xml);
   if (!match) return "";
-  return decodeXml(match[1]).replace(/<[^>]*>/g, " ").replace(/\\\\s+/g, " ").trim();
+  return decodeXml(match[1]).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
 async function fetchVietnamNewsFeeds() {
   const feeds = [
@@ -68,14 +68,14 @@ async function fetchVietnamNewsFeeds() {
     const response = await fetch(feed.url, { headers: { Accept: "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.5" }, redirect: "follow" });
     if (!response.ok) throw new Error("RSS HTTP " + response.status);
     const xml = await response.text();
-    const matches = xml.match(/<item(?:\\s[^>]*)?>[\\s\\S]*?<\\/item>/gi) || [];
+    const matches = xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || [];
     const items = [];
     for (const item of matches.slice(0, 6)) {
       const title = rssField(item, "title");
       const link = rssField(item, "link");
       const description = rssField(item, "description").slice(0, 420);
       const pubDate = rssField(item, "pubDate") || rssField(item, "dc:date");
-      if (title && /^https?:\\/\\//i.test(link)) items.push({ publisher: feed.publisher, title, link, description, pubDate });
+      if (title && /^https?:\/\//i.test(link)) items.push({ publisher: feed.publisher, title, link, description, pubDate });
     }
     return items;
   }));
@@ -87,7 +87,6 @@ async function fetchVietnamNewsFeeds() {
   const seen = new Set();
   return items.filter(item => { if (seen.has(item.link)) return false; seen.add(item.link); return true; }).slice(0, 10);
 }
-
 function vietnamCurrentTime() {
   try {
     return new Intl.DateTimeFormat("vi-VN", {
