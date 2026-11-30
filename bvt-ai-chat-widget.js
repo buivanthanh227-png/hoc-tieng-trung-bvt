@@ -277,7 +277,13 @@
     '\n.msg-attachment{display:inline-flex;align-items:center;gap:5px;border-radius:7px;background:#edf3fb;color:#405976;padding:4px 7px;font-size:10px;max-width:100%;overflow-wrap:anywhere}' +
     '\n@media(max-width:520px){.attach-hint{font-size:9px}.attach-btn{height:33px;padding:0 8px}.attachment-chip span{max-width:145px}}' +
     '\n.attachment-preview:empty{display:none}' +
-    '\n.attach-btn:disabled{opacity:.45;cursor:wait}';
+    '\n.attach-btn:disabled{opacity:.45;cursor:wait}' +
+    '\n.head-title{font-family:"Avenir Next","Trebuchet MS",system-ui,sans-serif;font-size:19px;font-weight:850;letter-spacing:.2px;line-height:1.25;color:#fff;text-shadow:0 1px 2px #082d7040}' +
+    '\n.clear{display:inline-flex;align-items:center;justify-content:center;min-height:27px;padding:4px 9px;border:1px solid #dbe3ee;border-radius:8px;background:#f8fafc;color:#64748b;font:650 10px/1.2 system-ui,-apple-system,sans-serif;transition:transform .12s ease,background .12s ease,border-color .12s ease,box-shadow .12s ease; -webkit-tap-highlight-color:transparent}' +
+    '\n.clear:hover{background:#fff1f2;border-color:#fecdd3;color:#be123c}' +
+    '\n.clear:active{transform:scale(.94);background:#ffe4e6;border-color:#fda4af;box-shadow:inset 0 1px 3px #9f123940}' +
+    '\n.clear:focus-visible{outline:2px solid #93b4e8;outline-offset:2px}' +
+    '\n@media(max-width:520px){.head-title{font-size:18px}.clear{min-height:29px;padding:5px 9px}}';
   shadow.appendChild(style);
 
   const markup = document.createElement('div');

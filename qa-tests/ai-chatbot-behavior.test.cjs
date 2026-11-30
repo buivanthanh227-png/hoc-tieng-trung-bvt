@@ -414,7 +414,10 @@ test('Worker dùng RSS báo Việt Nam cho tin tức mà không gọi Google Sea
   const calls = [];
   const originalFetch = globalThis.fetch;
   function sampleRss(publisher, domain) {
-    return '<?xml version="1.0"?><rss><channel><item><title>' + publisher + ': Tin thời sự mới nhất</title><link>https://' + domain + '/tin-moi.html</link><description><![CDATA[Tóm tắt tin thời sự hôm nay.]]></description><pubDate>Mon, 30 Nov 2026 09:00:00 +0700</pubDate></item></channel></rss>';
+    const items = Array.from({ length: 6 }, (_, index) =>
+      '<item><title>' + publisher + ': Tin thời sự số ' + (index + 1) + '</title><link>https://' + domain + '/tin-' + (index + 1) + '.html</link><description><![CDATA[Tóm tắt tin thời sự hôm nay.]]></description><pubDate>Mon, 30 Nov 2026 09:00:00 +0700</pubDate></item>'
+    ).join('');
+    return '<?xml version="1.0"?><rss><channel>' + items + '</channel></rss>';
   }
   globalThis.fetch = async (url, init) => {
     if (String(url).includes('/rss/')) {
@@ -435,8 +438,9 @@ test('Worker dùng RSS báo Việt Nam cho tin tức mà không gọi Google Sea
     assert.equal(Object.hasOwn(gemini, 'tools'), false);
     assert.match(gemini.contents[0].parts[0].text, /NGUỒN TIN RSS VIỆT NAM/);
     assert.match(body.answer, /Nguồn tin RSS đã kiểm tra/);
-    assert.ok(body.answer.includes("https://vnexpress.net/tin-moi.html"));
-    assert.ok(body.answer.includes("https://tuoitre.vn/tin-moi.html"));
+    assert.ok(body.answer.includes("https://vnexpress.net/tin-1.html"));
+    assert.ok(body.answer.includes("https://tuoitre.vn/tin-1.html"));
+    assert.equal((body.answer.match(/^\\d+\\. \\[/gm) || []).length, 7, 'danh sách nguồn RSS phải khớp giới hạn 7 tin');
   } finally { globalThis.fetch = originalFetch; }
 });
 

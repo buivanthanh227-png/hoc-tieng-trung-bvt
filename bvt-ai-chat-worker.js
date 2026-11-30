@@ -85,7 +85,8 @@ async function fetchVietnamNewsFeeds() {
     else diag("news_rss_source_error", { publisher: feeds[index].publisher, reason: String(result.reason && result.reason.message || "fetch_failed").slice(0, 120) });
   });
   const seen = new Set();
-  return items.filter(item => { if (seen.has(item.link)) return false; seen.add(item.link); return true; }).slice(0, 10);
+  // Giới hạn cùng số lượng tin tối đa để danh sách nguồn không dài hơn số tin được cung cấp cho AI.
+  return items.filter(item => { if (seen.has(item.link)) return false; seen.add(item.link); return true; }).slice(0, 7);
 }
 function vietnamCurrentTime() {
   try {
