@@ -3,7 +3,7 @@
   'use strict';
   const DEFAULT_CONFIG = {
     endpoint: 'https://bvt-ai-tutor.buivanthanh227.workers.dev',
-    title: 'Trợ lý AI Học Tiếng Trung!',
+    title: 'Trợ lý AI BVT',
     storageKey: 'bvt-ai-tutor-history-v1',
     maxStoredMessages: 30,
     timeoutMs: 50000
@@ -285,7 +285,7 @@
   shadow.appendChild(markup);
   const $ = selector => shadow.querySelector(selector);
   const launcher = $('.launcher'), panel = $('.panel'), messagesEl = $('.messages');
-  launcher.innerHTML = "<span class=\"launcher-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5\"/><path d=\"M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3\"/><path d=\"M9 20h6\"/></svg></span><span class=\"launcher-copy\"><span class=\"launcher-title\">Trợ lý AI học tiếng Trung</span><span class=\"launcher-sub\">Xin chào! Nhấn để hỏi tôi</span></span>";
+  launcher.innerHTML = "<span class=\"launcher-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5\"/><path d=\"M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3\"/><path d=\"M9 20h6\"/></svg></span><span class=\"launcher-copy\"><span class=\"launcher-title\">Trợ lý AI đa năng BVT</span><span class=\"launcher-sub\">Hỏi đáp · Tra cứu · Học tiếng Trung</span></span>";
   launcher.setAttribute('aria-label', 'Mở Trợ lý AI học tiếng Trung');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
   const cameraInput = $('.camera-input'), fileInput = $('.file-input');
@@ -422,7 +422,7 @@
     const entries = conversation.getEntries();
     sendButton.disabled = conversation.isBusy();
     if (!entries.length) {
-      addMessage("model", "Xin chào! Tôi là **Trợ lý AI Học Tiếng Trung BVT**.\n\nBạn muốn học từ vựng, đặt câu, luyện Pinyin hay tìm hiểu ngữ pháp? Hãy gửi câu hỏi, tôi sẽ hướng dẫn bằng tiếng Việt và kèm chữ Hán, Pinyin cùng ví dụ khi phù hợp.");
+      addMessage("model", "Xin chào! Tôi là **Trợ lý AI BVT**.\n\nTôi có thể hỗ trợ nhiều chủ đề: hỏi đáp kiến thức, tìm kiếm thông tin mới, tóm tắt tin tức, phân tích hình ảnh và tài liệu, lập trình, công việc, dịch thuật và học tiếng Trung.\n\nBạn muốn tìm hiểu điều gì hôm nay?");
     } else {
       entries.forEach(item => {
         if (item.role === 'user') addMessage('user', item.text || (item.attachments && item.attachments.length ? 'Đã gửi tệp đính kèm' : ''), false, item.state === 'failed', item.attachments);
