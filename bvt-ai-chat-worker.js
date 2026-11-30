@@ -426,14 +426,14 @@ export default {
     const grounding = extractGrounding(result);
     const answerParts = [answer];
     if (grounding.sources.length) {
-      answerParts.push("\\n\\n**Nguồn tham khảo**");
+      answerParts.push("\n\n**Nguồn tham khảo**");
       grounding.sources.forEach((source, index) => {
-        answerParts.push((index + 1) + ". " + source.title + "\\n" + source.url);
+        answerParts.push((index + 1) + ". " + source.title + "\n" + source.url);
       });
     }
     if (grounding.queries.length) {
-      answerParts.push("\\n\\n**Truy vấn tìm kiếm**: " + grounding.queries.join(" · "));
+      answerParts.push("\n\n**Truy vấn tìm kiếm**: " + grounding.queries.join(" · "));
     }
-    return json({ answer: answerParts.join("\\n") }, 200, corsOrigin);
+    return json({ answer: answerParts.join("\n") }, 200, corsOrigin);
   }
 };
