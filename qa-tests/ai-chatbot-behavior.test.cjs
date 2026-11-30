@@ -247,7 +247,7 @@ test('FAILED_PRECONDITION trả về nguyên nhân vị trí thay vì báo sai �
     } } }
   ]);
   assert.equal(result.status, 502);
-  assert.ok(result.body.error.providerMessage, 'diagnostic response: ' + JSON.stringify(result.body.error));
+  assert.equal(result.body.error.providerMessage, 'User location is not supported for the API use.');
   assert.equal(result.body.error.providerCause, 'location_unsupported');
   assert.match(result.body.error.message, /vị trí mạng/);
   assert.doesNotMatch(result.body.error.message, /định dạng câu hỏi/);
