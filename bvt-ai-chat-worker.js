@@ -80,10 +80,10 @@ function providerMessageOf(body) {
   const raw = body && body.error && typeof body.error.message === "string" ? body.error.message : "";
   if (!raw) return null;
   return raw
-    .replace(/[\\u0000-\\u001f\\u007f]/g, " ")
+    .replace(/[\u0000-\u001f\u007f]/g, " ")
     .replace(/AIza[0-9A-Za-z_-]{20,}/g, "[đã ẩn]")
-    .replace(/((?:api[_ -]?key|authorization)\\s*[:=]\\s*)[^\\s,;]+/gi, "$1[đã ẩn]")
-    .replace(/\\s+/g, " ")
+    .replace(/((?:api[_ -]?key|authorization)\s*[:=]\s*)[^\s,;]+/gi, "$1[đã ẩn]")
+    .replace(/\s+/g, " ")
     .trim()
     .slice(0, 280) || null;
 }
