@@ -57,3 +57,6 @@ test('Gemini teaching prompt requires complete, consistent Hanzi and Pinyin exam
   assert.match(worker, /không để trống một dòng hoặc thiếu chữ Hán/);
   assert.match(worker, /Không trộn tiếng Việt vào bên trong câu chữ Hán/);
 });
+
+
+test('AI chat widget exposes orange branding and per-answer copy/reply actions', () => {\n  assert.match(widget, /launcher-title/);\n  assert.match(widget, /#ff9a12/);\n  assert.match(widget, /Sao chép tin nhắn/);\n  assert.match(widget, /Trả lời tin nhắn/);\n  assert.match(widget, /replyTarget/);\n});\n
