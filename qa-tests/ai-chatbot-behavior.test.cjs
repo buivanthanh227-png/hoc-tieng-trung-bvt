@@ -407,3 +407,39 @@ test('Worker giữ cặp gần nhất khi vượt ngân sách lịch sử', asyn
   assert.match(sent.contents[0].parts[0].text, /^B/);
   assert.match(sent.contents[2].parts[0].text, /^C/);
 });
+
+
+test('Worker hoạt động như trợ lý đa năng và chỉ bật Google Search cho câu hỏi cần thông tin mới', async () => {
+  const worker = await loadWorker();
+  const general = await invokeWorkerWithSequence(worker, {
+    message: 'Giải thích nguyên lý hoạt động của động cơ điện.'
+  }, [
+    { status: 200, body: { candidates: [{ content: { parts: [{ text: 'Động cơ điện biến đổi điện năng thành cơ năng.' }] } }] } }
+  ]);
+  assert.equal(general.status, 200);
+  assert.equal(Object.hasOwn(general.captured[0], 'tools'), false);
+  assert.match(general.captured[0].contents[0].parts[0].text, /Thời gian hiện tại tại Việt Nam/);
+
+  const current = await invokeWorkerWithSequence(worker, {
+    message: 'Tóm tắt 5 bài báo mới nhất hôm nay trên Báo Mới.'
+  }, [
+    { status: 200, body: { candidates: [{
+      content: { parts: [{ text: 'Tôi tìm được 5 bài báo.' }] },
+      groundingMetadata: {
+        webSearchQueries: ['Báo Mới tin mới nhất hôm nay'],
+        groundingChunks: [
+          { web: { uri: 'https://baomoi.com/tin-1', title: 'Bài báo số 1' } },
+          { web: { uri: 'https://example.com/tin-2', title: 'Bài báo số 2' } },
+          { web: { uri: 'javascript:alert(1)', title: 'Nguồn không an toàn' } }
+        ]
+      }
+    }] } }
+  ]);
+  assert.equal(current.status, 200);
+  assert.deepEqual(current.captured[0].tools, [{ google_search: {} }]);
+  assert.equal(current.captured[0].generationConfig.temperature, 1);
+  assert.match(current.body.answer, /Nguồn tham khảo/);
+  assert.match(current.body.answer, /https:\/\/baomoi.com\/tin-1/);
+  assert.match(current.body.answer, /Truy vấn tìm kiếm/);
+  assert.doesNotMatch(current.body.answer, /javascript:/);
+});
