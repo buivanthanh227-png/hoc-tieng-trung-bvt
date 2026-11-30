@@ -428,7 +428,7 @@ export default {
     if (grounding.sources.length) {
       answerParts.push("\n\n**Nguồn tham khảo**");
       grounding.sources.forEach((source, index) => {
-        answerParts.push((index + 1) + ". " + source.title + "\n" + source.url);
+        answerParts.push((index + 1) + ". [" + source.title.replace(/[\\[\\]()] /g, "").trim() + "](" + source.url + ")");
       });
     }
     if (grounding.queries.length) {
