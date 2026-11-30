@@ -10,6 +10,11 @@
   };
   const API_MAX_ITEMS = 6;
   const API_CLIP_CHARS = 900;
+  const MAX_ATTACHMENTS = 3;
+  const MAX_ATTACHMENT_BYTES = 5 * 1024 * 1024;
+  const MAX_TOTAL_ATTACHMENT_BYTES = 7 * 1024 * 1024;
+  const MAX_TEXT_ATTACHMENT_BYTES = 100 * 1024;
+  const SUPPORTED_BINARY_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'application/pdf'];
 
   // Chỉ cặp user(state=ok) và model LIỀN KỀ mới được dùng làm ngữ cảnh.
   function completedPairs(entries) {
@@ -33,27 +38,37 @@
     return Math.max(2, n - (n % 2));
   }
 
+  function cleanAttachmentMeta(raw) {
+    if (!Array.isArray(raw)) return [];
+    return raw.slice(0, MAX_ATTACHMENTS).filter(item => item && typeof item === 'object')
+      .map(item => ({
+        name: String(item.name || 'Tệp đính kèm').slice(0, 120),
+        mimeType: String(item.mimeType || 'application/octet-stream').slice(0, 80),
+        size: Math.max(0, Number(item.size) || 0)
+      }));
+  }
+
   // Mỗi cặp phải liền kề trong dữ liệu gốc. Phần tử lỗi không được lọc rồi ghép xuyên qua.
   function fromStored(raw, max) {
     if (!Array.isArray(raw)) return [];
     const chunks = [];
     for (let i = 0; i < raw.length;) {
       const user = raw[i];
-      if (!user || typeof user !== 'object' || user.role !== 'user' ||
-          typeof user.text !== 'string' || !user.text.trim()) { i++; continue; }
-      const next = raw[i + 1], text = user.text.trim();
+      if (!user || typeof user !== 'object' || user.role !== 'user' || typeof user.text !== 'string') { i++; continue; }
+      const next = raw[i + 1], text = user.text.trim(), attachments = cleanAttachmentMeta(user.attachments);
+      if (!text && !attachments.length) { i++; continue; }
       if (user.state === 'pending') {
-        chunks.push([{ role: 'user', text: text, state: 'failed' },
+        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments },
           { role: 'error', text: 'Lượt hỏi trước chưa hoàn tất. Bạn có thể gửi lại câu hỏi.' }]);
         i++;
       } else if (user.state === 'failed') {
         const errorText = next && next.role === 'error' && typeof next.text === 'string' && next.text.trim()
           ? next.text.trim() : 'Lượt hỏi trước chưa hoàn tất. Bạn có thể gửi lại câu hỏi.';
-        chunks.push([{ role: 'user', text: text, state: 'failed' }, { role: 'error', text: errorText }]);
+        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments }, { role: 'error', text: errorText }]);
         i += next && next.role === 'error' ? 2 : 1;
       } else if (user.state === 'ok' || typeof user.state === 'undefined') {
         if (next && next.role === 'model' && typeof next.text === 'string' && next.text.trim()) {
-          chunks.push([{ role: 'user', text: text, state: 'ok' }, { role: 'model', text: next.text.trim() }]);
+          chunks.push([{ role: 'user', text: text, state: 'ok', attachments: attachments }, { role: 'model', text: next.text.trim() }]);
           i += 2;
         } else i++;
       } else i++;
@@ -70,16 +85,17 @@
     if (!Array.isArray(entries)) return [];
     for (let i = 0; i < entries.length;) {
       const user = entries[i], next = entries[i + 1];
-      if (!user || user.role !== 'user' || typeof user.text !== 'string' || !user.text.trim()) { i++; continue; }
-      const text = user.text.trim();
+      if (!user || user.role !== 'user' || typeof user.text !== 'string') { i++; continue; }
+      const text = user.text.trim(), attachments = cleanAttachmentMeta(user.attachments);
+      if (!text && !attachments.length) { i++; continue; }
       if (user.state === 'pending') {
-        chunks.push([{ role: 'user', text: text, state: 'pending' }]);
+        chunks.push([{ role: 'user', text: text, state: 'pending', attachments: attachments }]);
         i++;
       } else if (user.state === 'failed' && next && next.role === 'error' && typeof next.text === 'string') {
-        chunks.push([{ role: 'user', text: text, state: 'failed' }, { role: 'error', text: next.text }]);
+        chunks.push([{ role: 'user', text: text, state: 'failed', attachments: attachments }, { role: 'error', text: next.text }]);
         i += 2;
       } else if (user.state === 'ok' && next && next.role === 'model' && typeof next.text === 'string') {
-        chunks.push([{ role: 'user', text: text, state: 'ok' }, { role: 'model', text: next.text }]);
+        chunks.push([{ role: 'user', text: text, state: 'ok', attachments: attachments }, { role: 'model', text: next.text }]);
         i += 2;
       } else i++;
     }
@@ -154,17 +170,21 @@
       if (!answer) throw new Error('AI chưa trả về nội dung. Bạn hãy thử hỏi lại.');
       return answer;
     }
-    async function send(rawText) {
+    async function send(rawText, rawAttachments) {
       const text = String(rawText == null ? '' : rawText).trim();
-      if (!text || busy) return false;
+      const attachments = Array.isArray(rawAttachments) ? rawAttachments.slice(0, MAX_ATTACHMENTS) : [];
+      if ((!text && !attachments.length) || busy) return false;
       if (!opts.endpoint || !/^https:\/\/.+/i.test(opts.endpoint)) {
         entries.push({ role: 'error', text: 'Giao diện đã sẵn sàng nhưng chưa kết nối máy chủ Gemini. Cần triển khai Cloudflare Worker và cấu hình endpoint trước khi sử dụng.' });
         notify();
         return false;
       }
       const requestEpoch = epoch, turnId = ++turnSeq;
-      const payload = { message: text, history: buildApiHistory(entries), context: safeContext() };
-      entries.push({ role: 'user', text: text, state: 'pending', turnId: turnId });
+      const payload = { message: text, history: buildApiHistory(entries), context: safeContext(), attachments: attachments };
+      const attachmentMeta = cleanAttachmentMeta(attachments.map(item => ({
+        name: item.name, mimeType: item.mimeType, size: item.size
+      })));
+      entries.push({ role: 'user', text: text, state: 'pending', turnId: turnId, attachments: attachmentMeta });
       busy = true;
       const controller = new AbortCtor();
       inFlight = controller;
@@ -240,17 +260,36 @@
   const style = document.createElement('style');
   style.textContent = '.launcher{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:2147483000;width:58px;height:58px;border:0;border-radius:50%;background:#1769e0;color:#fff;box-shadow:0 8px 26px #0f3d8b40;display:grid;place-items:center;cursor:pointer;font:600 13px system-ui;transition:transform .18s}.launcher:hover{transform:translateY(-2px)}.launcher svg{width:27px;height:27px}.panel{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 72px);z-index:2147483000;width:min(390px,calc(100vw - 28px));height:min(650px,calc(100dvh - 112px));min-height:360px;background:#fff;border:1px solid #dce5f2;border-radius:18px;box-shadow:0 18px 55px #142b4b30;display:none;overflow:hidden;color:#17243a;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}.panel.open{display:flex;flex-direction:column}.head{display:flex;align-items:center;gap:10px;padding:13px 14px;background:linear-gradient(120deg,#1558c9,#287fe9);color:white}.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#ffffff25}.avatar svg{width:22px;height:22px}.head-copy{min-width:0;flex:1}.head-title{font-size:14px;font-weight:750}.head-sub{font-size:11px;opacity:.88;margin-top:3px}.head-actions{display:flex;gap:5px}.icon-btn{width:32px;height:32px;border:0;border-radius:9px;background:#ffffff1c;color:#fff;display:grid;place-items:center;cursor:pointer;font-size:19px}.messages{flex:1;min-height:0;overflow:auto;padding:14px 12px 10px;background:#f6f8fc;display:flex;flex-direction:column;gap:11px;overscroll-behavior:contain}.msg{max-width:90%;padding:10px 12px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.55}.msg.assistant{align-self:flex-start;background:#fff;border:1px solid #e5eaf2;border-top-left-radius:5px;color:#24344c}.msg.user{align-self:flex-end;background:#1769e0;color:#fff;border-top-right-radius:5px}.msg.error{border-color:#fecaca;background:#fff7f7;color:#991b1b}.suggestions{display:flex;flex-wrap:wrap;gap:7px;padding:0 12px 10px;background:#f6f8fc}.suggestion{border:1px solid #c9daf6;background:#fff;color:#1558c9;border-radius:18px;padding:7px 10px;font:12px system-ui;cursor:pointer}.composer{background:#fff;border-top:1px solid #e8edf4;padding:10px 11px calc(10px + env(safe-area-inset-bottom))}.compose-row{display:flex;align-items:flex-end;gap:8px;border:1px solid #d7dfeb;border-radius:14px;padding:7px 8px 7px 11px}.compose-row:focus-within{border-color:#6da1ef;box-shadow:0 0 0 3px #1769e014}textarea{flex:1;resize:none;min-height:38px;max-height:110px;border:0;outline:0;background:transparent;color:#17243a;font:13px/1.45 system-ui;padding:8px 0}textarea::placeholder{color:#93a0b2}.send{flex:0 0 36px;width:36px;height:36px;border:0;border-radius:11px;background:#1769e0;color:white;display:grid;place-items:center;cursor:pointer}.send:disabled{opacity:.45;cursor:wait}.send svg{width:17px;height:17px}.foot{display:flex;justify-content:space-between;align-items:center;padding:6px 3px 0;color:#8a96a8;font-size:10px}.clear{border:0;background:transparent;color:#64748b;font:11px system-ui;cursor:pointer}.typing{display:inline-flex;gap:4px}.typing i{width:5px;height:5px;border-radius:50%;background:#8ca1bd;animation:bvt-bounce 1s infinite ease-in-out}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}@keyframes bvt-bounce{0%,60%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-4px);opacity:1}}@media(max-width:520px){.panel{right:8px;bottom:calc(max(8px,env(safe-area-inset-bottom)) + 68px);width:calc(100vw - 16px);height:min(72dvh,640px);min-height:340px;border-radius:16px}.launcher{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:54px;height:54px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}';
   style.textContent += "\n.launcher{width:auto;height:58px;min-width:58px;max-width:calc(100vw - 28px);padding:5px 15px 5px 5px;border:1px solid #d7e3f3;border-radius:34px;background:#fff;color:#173052;display:flex;align-items:center;justify-content:flex-start;gap:10px;text-align:left;box-shadow:0 8px 28px #0f3d8b35}\n.launcher-icon{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:#1769e0;color:#fff;display:grid;place-items:center}\n.launcher-icon svg{width:23px;height:23px}\n.launcher-copy{display:flex;flex-direction:column;gap:2px;min-width:0;white-space:nowrap}\n.launcher-title{font-size:12px;font-weight:800;line-height:1.25;color:#173052}\n.launcher-sub{font-size:10px;font-weight:500;line-height:1.25;color:#64748b}\n.msg{white-space:normal}\n.msg p{margin:0 0 7px}\n.msg p:last-child{margin-bottom:0}\n.msg h3{font-size:13px;line-height:1.35;margin:2px 0 7px;font-weight:800;color:#18365d}\n.msg ul,.msg ol{margin:2px 0 8px;padding-left:20px}\n.msg li{margin:3px 0}\n.msg blockquote{margin:3px 0 8px;padding:5px 9px;border-left:3px solid #91b4e8;background:#f4f7fc;color:#52647d;border-radius:0 7px 7px 0}\n.msg code{padding:1px 4px;border-radius:4px;background:#edf2f8;font:12px ui-monospace,SFMono-Regular,Consolas,monospace}\n.msg hr{border:0;border-top:1px solid #e1e7f0;margin:7px 0}\n@media(max-width:520px){.launcher{width:auto;height:56px;max-width:calc(100vw - 24px);padding-right:12px}.launcher-icon{width:44px;height:44px;flex-basis:44px}.launcher-title{font-size:11px}.launcher-sub{font-size:9px}}\n@media(max-height:520px){.panel{height:calc(100dvh - 92px);min-height:260px}}\n";
-  style.textContent += '\n.msg.user.failed{opacity:.82;border:1px dashed #fca5a5}';
+  style.textContent += '\n.msg.user.failed{opacity:.82;border:1px dashed #fca5a5}' +
+    '\n.composer-tools{display:flex;align-items:center;gap:8px;padding:8px 2px 7px}' +
+    '\n.attach-actions{display:flex;align-items:center;gap:7px}' +
+    '\n.attach-btn{height:34px;border:1px solid #dbe4f0;border-radius:10px;background:#f8fafc;color:#24517f;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;font:600 11px system-ui;cursor:pointer}' +
+    '\n.attach-btn:hover{background:#edf4ff;border-color:#b9d0f1}' +
+    '\n.attach-btn svg{width:16px;height:16px;flex:0 0 16px}' +
+    '\n.attach-hint{font-size:10px;color:#8390a2;line-height:1.35}' +
+    '\n.attachment-preview{display:flex;flex-wrap:wrap;gap:6px;padding:7px 2px 2px}' +
+    '\n.attachment-chip{max-width:100%;display:inline-flex;align-items:center;gap:6px;border:1px solid #dbe5f1;border-radius:9px;background:#f8fafc;padding:5px 7px;color:#354b67;font:11px system-ui}' +
+    '\n.attachment-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:190px}' +
+    '\n.attachment-chip button{border:0;background:transparent;color:#75869b;font-size:16px;line-height:1;cursor:pointer;padding:0 1px}' +
+    '\n.attachment-status{min-height:0;padding:0 2px;color:#64748b;font-size:10px}' +
+    '\n.attachment-status.error{color:#b42318}' +
+    '\n.msg-attachments{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}' +
+    '\n.msg-attachment{display:inline-flex;align-items:center;gap:5px;border-radius:7px;background:#edf3fb;color:#405976;padding:4px 7px;font-size:10px;max-width:100%;overflow-wrap:anywhere}' +
+    '\n@media(max-width:520px){.attach-hint{font-size:9px}.attach-btn{height:33px;padding:0 8px}.attachment-chip span{max-width:145px}}';
   shadow.appendChild(style);
 
   const markup = document.createElement('div');
-  markup.innerHTML = '<button class="launcher" type="button" aria-label="Mở Trợ lý AI Học Tiếng Trung" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5"/><path d="M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3"/><path d="M9 20h6"/></svg></button><section class="panel" role="dialog" aria-label="Trợ lý AI Học Tiếng Trung" aria-modal="false"><header class="head"><div class="avatar">AI</div><div class="head-copy"><div class="head-title"></div><div class="head-sub">● Trợ giảng tiếng Trung BVT</div></div><div class="head-actions"><button class="icon-btn minimize" type="button" aria-label="Thu nhỏ">−</button><button class="icon-btn close" type="button" aria-label="Đóng">×</button></div></header><div class="messages" aria-live="polite" aria-relevant="additions"></div><div class="suggestions"><button class="suggestion" type="button">Cách dùng 什么 đặt câu</button><button class="suggestion" type="button">Phân biệt 是 và 有</button><button class="suggestion" type="button">Luyện 4 thanh điệu</button></div><form class="composer"><div class="compose-row"><textarea rows="1" maxlength="1600" placeholder="Nhập câu hỏi tiếng Trung..." aria-label="Nhập câu hỏi"></textarea><button class="send" type="submit" aria-label="Gửi câu hỏi">➤</button></div><div class="foot"><span>AI có thể mắc lỗi; hãy đối chiếu khi cần.</span><button class="clear" type="button">Xóa hội thoại</button></div></form></section>';
+  markup.innerHTML = '<button class="launcher" type="button" aria-label="Mở Trợ lý AI Học Tiếng Trung" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5"/><path d="M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3"/><path d="M9 20h6"/></svg></button><section class="panel" role="dialog" aria-label="Trợ lý AI Học Tiếng Trung" aria-modal="false"><header class="head"><div class="avatar">AI</div><div class="head-copy"><div class="head-title"></div><div class="head-sub">● Trợ giảng tiếng Trung BVT</div></div><div class="head-actions"><button class="icon-btn minimize" type="button" aria-label="Thu nhỏ">−</button><button class="icon-btn close" type="button" aria-label="Đóng">×</button></div></header><div class="messages" aria-live="polite" aria-relevant="additions"></div><form class="composer"><div class="attachment-preview" aria-live="polite"></div><div class="attachment-status" aria-live="polite"></div><div class="composer-tools"><div class="attach-actions"><button class="attach-btn camera" type="button" aria-label="Chụp ảnh hoặc mở camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Chụp ảnh</span></button><button class="attach-btn files" type="button" aria-label="Chọn ảnh hoặc tệp từ thiết bị"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12.5 14.8 5.7a3 3 0 0 1 4.2 4.2l-8.5 8.5a5 5 0 0 1-7.1-7.1l8.5-8.5"/></svg><span>Ảnh / Tệp</span></button><input class="camera-input" type="file" accept="image/*" capture="environment" hidden><input class="file-input" type="file" accept="image/jpeg,image/png,image/webp,application/pdf,text/plain,.txt,.md,.csv" multiple hidden></div><span class="attach-hint">Ảnh, PDF, TXT, MD, CSV · tối đa 3 tệp</span></div><div class="compose-row"><textarea rows="1" maxlength="1600" placeholder="Nhập câu hỏi hoặc gửi ảnh, tài liệu..." aria-label="Nhập câu hỏi"></textarea><button class="send" type="submit" aria-label="Gửi câu hỏi">➤</button></div><div class="foot"><span>AI có thể mắc lỗi; hãy đối chiếu khi cần.</span><button class="clear" type="button">Xóa hội thoại</button></div></form></section>';
   shadow.appendChild(markup);
   const $ = selector => shadow.querySelector(selector);
   const launcher = $('.launcher'), panel = $('.panel'), messagesEl = $('.messages');
   launcher.innerHTML = "<span class=\"launcher-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a8 8 0 0 0-8 8v3a3 3 0 0 0 3 3h1v-6H5\"/><path d=\"M12 3a8 8 0 0 1 8 8v3a3 3 0 0 1-3 3h-1v-6h3\"/><path d=\"M9 20h6\"/></svg></span><span class=\"launcher-copy\"><span class=\"launcher-title\">Trợ lý AI học tiếng Trung</span><span class=\"launcher-sub\">Xin chào! Nhấn để hỏi tôi</span></span>";
   launcher.setAttribute('aria-label', 'Mở Trợ lý AI học tiếng Trung');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
+  const cameraInput = $('.camera-input'), fileInput = $('.file-input');
+  const attachmentPreview = $('.attachment-preview'), attachmentStatus = $('.attachment-status');
+  const cameraButton = $('.camera'), filesButton = $('.files');
+  let pendingFiles = [], preparingFiles = false;
   $('.head-title').textContent = CONFIG.title;
   let localStore = null;
   try { localStore = window.localStorage; } catch (_) {}
@@ -355,11 +394,23 @@
     flushParagraph();
   }
 
-  function addMessage(role, text, error, failed) {
+  function addMessage(role, text, error, failed, attachments) {
     const node = document.createElement('div');
     node.className = 'msg ' + (role === 'user' ? 'user' : 'assistant') +
       (error ? ' error' : '') + (failed ? ' failed' : '');
-    renderMessageContent(node, text);
+    renderMessageContent(node, text || '');
+    if (Array.isArray(attachments) && attachments.length) {
+      const list = document.createElement('div');
+      list.className = 'msg-attachments';
+      attachments.forEach(file => {
+        const chip = document.createElement('span');
+        chip.className = 'msg-attachment';
+        chip.textContent = (file.mimeType === 'application/pdf' ? 'PDF · ' :
+          String(file.mimeType || '').startsWith('image/') ? 'Ảnh · ' : 'Tệp · ') + String(file.name || 'Tệp đính kèm');
+        list.appendChild(chip);
+      });
+      node.appendChild(list);
+    }
     messagesEl.appendChild(node);
     messagesEl.scrollTop = messagesEl.scrollHeight;
     return node;
@@ -372,7 +423,7 @@
       addMessage("model", "Xin chào! Tôi là **Trợ lý AI Học Tiếng Trung BVT**.\n\nBạn muốn học từ vựng, đặt câu, luyện Pinyin hay tìm hiểu ngữ pháp? Hãy gửi câu hỏi, tôi sẽ hướng dẫn bằng tiếng Việt và kèm chữ Hán, Pinyin cùng ví dụ khi phù hợp.");
     } else {
       entries.forEach(item => {
-        if (item.role === 'user') addMessage('user', item.text, false, item.state === 'failed');
+        if (item.role === 'user') addMessage('user', item.text || (item.attachments && item.attachments.length ? 'Đã gửi tệp đính kèm' : ''), false, item.state === 'failed', item.attachments);
         else if (item.role === 'model') addMessage('model', item.text);
         else if (item.role === 'error') addMessage('model', item.text, true);
       });
@@ -403,21 +454,129 @@
   $('.close').addEventListener('click', () => setOpen(false));
   $('.minimize').addEventListener('click', () => setOpen(false));
   $('.clear').addEventListener('click', () => conversation.clear());
-  shadow.querySelectorAll('.suggestion').forEach(button => button.addEventListener('click', () => { input.value = button.textContent; sendMessage(); }));
+  cameraButton.addEventListener('click', () => cameraInput.click());
+  filesButton.addEventListener('click', () => fileInput.click());
+  cameraInput.addEventListener('change', () => { addSelectedFiles(cameraInput.files); cameraInput.value = ''; });
+  fileInput.addEventListener('change', () => { addSelectedFiles(fileInput.files); fileInput.value = ''; });
   input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 110) + 'px'; });
   input.addEventListener('keydown', event => {
     if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); sendMessage(); }
   });
   form.addEventListener('submit', event => { event.preventDefault(); sendMessage(); });
 
-  function sendMessage() {
+  function setAttachmentStatus(message, isError) {
+    attachmentStatus.textContent = message || '';
+    attachmentStatus.classList.toggle('error', !!isError);
+  }
+
+  function fileMimeType(file) {
+    const declared = String(file.type || '').toLowerCase();
+    if (declared) return declared;
+    const ext = String(file.name || '').toLowerCase().split('.').pop();
+    return ({ jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp',
+      pdf: 'application/pdf', txt: 'text/plain', md: 'text/plain', csv: 'text/plain' })[ext] || '';
+  }
+
+  function addSelectedFiles(fileList) {
+    const incoming = Array.from(fileList || []);
+    if (!incoming.length) return;
+    let total = pendingFiles.reduce((sum, file) => sum + file.size, 0);
+    for (const file of incoming) {
+      if (pendingFiles.length >= MAX_ATTACHMENTS) {
+        setAttachmentStatus('Mỗi lượt gửi tối đa 3 tệp.', true);
+        break;
+      }
+      const mimeType = fileMimeType(file);
+      const isText = mimeType === 'text/plain';
+      if (!SUPPORTED_BINARY_TYPES.includes(mimeType) && !isText) {
+        setAttachmentStatus('Chỉ hỗ trợ ảnh JPG/PNG/WEBP, PDF và tệp TXT/MD/CSV. Tệp HEIC hoặc Word/Excel cần chuyển đổi trước.', true);
+        continue;
+      }
+      const limit = isText ? MAX_TEXT_ATTACHMENT_BYTES : MAX_ATTACHMENT_BYTES;
+      if (!file.size || file.size > limit) {
+        setAttachmentStatus(isText ? 'Tệp văn bản tối đa 100 KB.' : 'Mỗi ảnh hoặc PDF tối đa 5 MB.', true);
+        continue;
+      }
+      if (total + file.size > MAX_TOTAL_ATTACHMENT_BYTES) {
+        setAttachmentStatus('Tổng dung lượng tệp trong một lượt gửi tối đa 7 MB.', true);
+        break;
+      }
+      pendingFiles.push(file);
+      total += file.size;
+      setAttachmentStatus('', false);
+    }
+    renderPendingFiles();
+  }
+
+  function renderPendingFiles() {
+    attachmentPreview.replaceChildren();
+    pendingFiles.forEach((file, index) => {
+      const chip = document.createElement('div');
+      chip.className = 'attachment-chip';
+      const label = document.createElement('span');
+      const mime = fileMimeType(file);
+      label.textContent = (mime === 'application/pdf' ? 'PDF · ' : mime === 'text/plain' ? 'TXT · ' : 'Ảnh · ') +
+        file.name + ' (' + (file.size / 1024 / 1024 < 1 ? Math.max(1, Math.round(file.size / 1024)) + ' KB' : (file.size / 1024 / 1024).toFixed(1) + ' MB') + ')';
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.setAttribute('aria-label', 'Bỏ tệp ' + file.name);
+      remove.textContent = '×';
+      remove.addEventListener('click', () => {
+        pendingFiles.splice(index, 1);
+        renderPendingFiles();
+        setAttachmentStatus('', false);
+      });
+      chip.append(label, remove);
+      attachmentPreview.appendChild(chip);
+    });
+  }
+
+  async function fileToBase64(file) {
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    let binary = '';
+    const chunkSize = 0x8000;
+    for (let offset = 0; offset < bytes.length; offset += chunkSize) {
+      binary += String.fromCharCode.apply(null, bytes.subarray(offset, offset + chunkSize));
+    }
+    return btoa(binary);
+  }
+
+  async function prepareAttachments() {
+    const prepared = [];
+    for (const file of pendingFiles) {
+      const mimeType = fileMimeType(file);
+      if (mimeType === 'text/plain') {
+        prepared.push({ name: file.name, mimeType: mimeType, size: file.size, text: await file.text() });
+      } else {
+        prepared.push({ name: file.name, mimeType: mimeType, size: file.size, data: await fileToBase64(file) });
+      }
+    }
+    return prepared;
+  }
+
+  async function sendMessage() {
     const text = input.value.trim();
-    if (!text || conversation.isBusy()) return;
-    input.value = '';
-    input.style.height = 'auto';
-    const sending = conversation.send(text);
-    if (sending && typeof sending.finally === 'function') {
-      sending.finally(() => { if (!conversation.isBusy()) input.focus(); });
+    if ((!text && !pendingFiles.length) || conversation.isBusy() || preparingFiles) return;
+    preparingFiles = true;
+    sendButton.disabled = true;
+    cameraButton.disabled = true;
+    filesButton.disabled = true;
+    try {
+      const attachments = await prepareAttachments();
+      input.value = '';
+      input.style.height = 'auto';
+      pendingFiles = [];
+      renderPendingFiles();
+      setAttachmentStatus('', false);
+      await conversation.send(text, attachments);
+    } catch (_) {
+      setAttachmentStatus('Không đọc được tệp. Hãy chọn lại ảnh hoặc tài liệu rồi thử lại.', true);
+    } finally {
+      preparingFiles = false;
+      cameraButton.disabled = false;
+      filesButton.disabled = false;
+      sendButton.disabled = conversation.isBusy();
+      if (!conversation.isBusy()) input.focus();
     }
   }
   paintHistory();
