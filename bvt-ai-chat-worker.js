@@ -75,7 +75,7 @@ function normalizeAttachments(raw) {
   for (const item of raw) {
     if (!item || typeof item !== "object") return { attachments: [], error: "Thông tin tệp đính kèm không hợp lệ." };
     const mimeType = String(item.mimeType || "").toLowerCase().trim();
-    const name = String(item.name || "Tệp đính kèm").replace(/[\\u0000-\\u001f\\u007f]/g, "").slice(0, 120);
+    const name = String(item.name || "Tệp đính kèm").replace(/[\x00-\x1F\x7F]/g, "").slice(0, 120);
     if (ALLOWED_ATTACHMENT_TYPES.has(mimeType)) {
       const data = item.data;
       if (typeof data !== "string" || !data || data.length % 4 !== 0 ||
