@@ -40,7 +40,7 @@ const SYSTEM_INSTRUCTION = [
 function shouldUseGoogleSearch(message, history) {
   const text = [message].concat(Array.isArray(history) ? history.slice(-4).map(item => item && item.text || "") : [])
     .join(" ").toLowerCase();
-  return /\\b(today|latest|current|recent|news|search|online|internet|web|source|sources|weather|price|pricing|exchange rate|stock|score|schedule|version)\\b|hôm nay|hiện tại|mới nhất|mới đây|tin tức|thời sự|báo mới|bài báo|tìm kiếm|tra cứu|trên mạng|internet|website|nguồn tin|nguồn tham khảo|giá vàng|tỷ giá|thời tiết|giá cổ phiếu|kết quả (trận|thi đấu)|lịch thi đấu|phiên bản mới|cập nhật mới/.test(text);
+  return /\b(today|latest|current|recent|news|search|online|internet|web|source|sources|weather|price|pricing|exchange rate|stock|score|schedule|version)\b|hôm nay|hiện tại|mới nhất|mới đây|tin tức|thời sự|báo mới|bài báo|tìm kiếm|tra cứu|trên mạng|internet|website|nguồn tin|nguồn tham khảo|giá vàng|tỷ giá|thời tiết|giá cổ phiếu|kết quả (trận|thi đấu)|lịch thi đấu|phiên bản mới|cập nhật mới/.test(text);
 }
 
 function vietnamCurrentTime() {
@@ -66,7 +66,7 @@ function extractGrounding(payload) {
   for (const chunk of chunks) {
     const web = chunk && chunk.web;
     const uri = web && typeof web.uri === "string" ? web.uri : "";
-    if (!/^https:\\/\\//i.test(uri) || seen.has(uri)) continue;
+    if (!/^https:\/\//i.test(uri) || seen.has(uri)) continue;
     seen.add(uri);
     sources.push({
       title: String(web.title || new URL(uri).hostname).slice(0, 180),
