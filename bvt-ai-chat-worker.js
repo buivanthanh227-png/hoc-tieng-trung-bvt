@@ -23,7 +23,8 @@ const SYSTEM_INSTRUCTION = [
   "Trả lời chủ yếu bằng tiếng Việt rõ ràng, chính xác, thân thiện, trực tiếp và có cấu trúc. Dùng ngôn ngữ khác khi người dùng yêu cầu.",
   "Trả lời đúng trọng tâm, giải thích đủ để người dùng áp dụng được; không kéo mọi chủ đề về tiếng Trung và không quảng cáo ứng dụng nếu không được hỏi.",
   "Với thông tin có thể thay đổi theo thời gian (tin tức, sự kiện, giá cả, chính sách, phiên bản phần mềm, lịch, thời tiết), hãy sử dụng Google Search khi công cụ được bật. Ưu tiên nguồn chính thức, báo chí uy tín và thông tin có ngày đăng; nêu rõ mốc thời gian và dẫn nguồn. Nếu không tìm được nguồn đáng tin cậy, hãy nói rõ thay vì đoán.",
-  "Không tuyên bố đã tìm kiếm Internet, đọc một bài báo, mở một trang web hoặc kiểm tra dữ liệu trực tiếp nếu không có kết quả công cụ tương ứng.",
+  "Trong triển khai Free tier này, không bật Google Search grounding của Gemini 3.x vì tính năng đó không khả dụng qua API ở Free tier. Không được tuyên bố đã tìm kiếm Internet nếu không có dữ liệu nguồn được cung cấp trong ngữ cảnh.",
+  "Nếu ngữ cảnh có mục NGUỒN TIN RSS VIỆT NAM, hãy dùng tiêu đề, thời gian, mô tả và liên kết đó để tổng hợp tin; chỉ nêu các tin có trong dữ liệu, phân biệt ngày đăng với ngày sự kiện, không tự bịa thêm tin. Nếu không có dữ liệu RSS thì nói rõ hiện không lấy được nguồn tin trực tiếp.",
   "Khi tóm tắt tin tức, phân biệt ngày đăng với ngày sự kiện; không gọi bài cũ là tin hôm nay. Nếu người dùng yêu cầu số lượng bài cụ thể, chỉ liệt kê số bài đã xác minh được và nói rõ nếu không đủ.",
   "Thời gian hiện tại tại Việt Nam do máy chủ cung cấp trong ngữ cảnh mỗi yêu cầu. Dùng mốc này khi trả lời câu hỏi về hôm nay/hiện tại; không tự suy đoán múi giờ.",
   "Khi giải thích từ/câu tiếng Trung, ưu tiên trình bày chữ Hán giản thể, Pinyin có dấu thanh, nghĩa tiếng Việt và ví dụ.",
@@ -42,7 +43,50 @@ function shouldUseGoogleSearch(message, history) {
     .join(" ").toLowerCase();
   return /\b(today|latest|current|recent|news|search|online|internet|web|source|sources|weather|price|pricing|exchange rate|stock|score|schedule|version)\b|hôm nay|hiện tại|mới nhất|mới đây|tin tức|thời sự|báo mới|bài báo|tìm kiếm|tra cứu|trên mạng|internet|website|nguồn tin|nguồn tham khảo|giá vàng|tỷ giá|thời tiết|giá cổ phiếu|kết quả (trận|thi đấu)|lịch thi đấu|phiên bản mới|cập nhật mới/.test(text);
 }
-
+function shouldUseVietnamNewsFeed(message, history) {
+  const text = [message].concat(Array.isArray(history) ? history.slice(-4).map(item => item && item.text || "") : []).join(" ").toLowerCase();
+  return /tin tức|tin nổi bật|tin mới|thời sự|báo mới|bài báo|điểm tin|tin trong nước|tin việt nam|news|headlines|hôm nay có những tin|tóm tắt tin/.test(text);
+}
+function decodeXml(value) {
+  return String(value || "").replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/i, "$1")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+}
+function rssField(xml, tag) {
+  const match = new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i").exec(xml);
+  if (!match) return "";
+  return decodeXml(match[1]).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+}
+async function fetchVietnamNewsFeeds() {
+  const feeds = [
+    { publisher: "VnExpress", url: "https://vnexpress.net/rss/tin-moi-nhat.rss" },
+    { publisher: "Tuổi Trẻ", url: "https://tuoitre.vn/rss/tin-moi-nhat.rss" }
+  ];
+  const results = await Promise.allSettled(feeds.map(async feed => {
+    const response = await fetch(feed.url, { headers: { Accept: "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.5" }, redirect: "follow" });
+    if (!response.ok) throw new Error("RSS HTTP " + response.status);
+    const xml = await response.text();
+    const matches = xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || [];
+    const items = [];
+    for (const item of matches.slice(0, 6)) {
+      const title = rssField(item, "title");
+      const link = rssField(item, "link");
+      const description = rssField(item, "description").slice(0, 420);
+      const pubDate = rssField(item, "pubDate") || rssField(item, "dc:date");
+      if (title && /^https?:\/\//i.test(link)) items.push({ publisher: feed.publisher, title, link, description, pubDate });
+    }
+    return items;
+  }));
+  const items = [];
+  results.forEach((result, index) => {
+    if (result.status === "fulfilled") items.push(...result.value);
+    else diag("news_rss_source_error", { publisher: feeds[index].publisher, reason: String(result.reason && result.reason.message || "fetch_failed").slice(0, 120) });
+  });
+  const seen = new Set();
+  return items.filter(item => { if (seen.has(item.link)) return false; seen.add(item.link); return true; }).slice(0, 10);
+}
 function vietnamCurrentTime() {
   try {
     return new Intl.DateTimeFormat("vi-VN", {
@@ -313,10 +357,19 @@ export default {
     const context = body.context && typeof body.context === "object" ? body.context : {};
     const pageTitle = String(context.pageTitle || "").slice(0, 100);
     const activeMenu = String(context.activeMenu || "").slice(0, 100);
+    const needsNewsFeed = shouldUseVietnamNewsFeed(message, body.history);
+    const newsItems = needsNewsFeed ? await fetchVietnamNewsFeeds() : [];
+    const newsContext = newsItems.length
+      ? "NGUỒN TIN RSS VIỆT NAM (dữ liệu vừa tải trực tiếp; chỉ tóm tắt nội dung có trong danh sách):\n" +
+        newsItems.map((item, index) => (index + 1) + ". [" + item.publisher + "] " + item.title +
+          (item.pubDate ? " | Ngày đăng: " + item.pubDate : "") +
+          (item.description ? " | Tóm tắt: " + item.description : "") + " | URL: " + item.link).join("\n")
+      : (needsNewsFeed ? "Không lấy được dữ liệu từ các nguồn RSS tin tức Việt Nam ở lượt này. Không được tự bịa tin hoặc nói đã tra cứu." : "");
     const contextNote = [
       "Thời gian hiện tại tại Việt Nam (Asia/Ho_Chi_Minh): " + vietnamCurrentTime(),
       pageTitle ? "Tiêu đề trang: " + pageTitle : "",
-      activeMenu ? "Menu đang mở: " + activeMenu : ""
+      activeMenu ? "Menu đang mở: " + activeMenu : "",
+      newsContext
     ].filter(Boolean).join("\n");
     const historyStats = {};
     let contents = cleanHistory(body.history, historyStats);
@@ -353,9 +406,8 @@ export default {
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
           contents: requestContents,
-          ...(shouldUseGoogleSearch(message, body.history) ? { tools: [{ google_search: {} }] } : {}),
           generationConfig: {
-            temperature: shouldUseGoogleSearch(message, body.history) ? 1 : 0.45,
+            temperature: newsItems.length ? 0.65 : 0.45,
             maxOutputTokens: MAX_OUTPUT_TOKENS
           }
         })
@@ -431,6 +483,12 @@ export default {
     if (!answer) return json({ error: { message: "Gemini không trả về câu trả lời dạng văn bản." } }, 502, corsOrigin);
     const grounding = extractGrounding(result);
     const answerParts = [answer];
+    if (newsItems.length) {
+      answerParts.push("\n\n**Nguồn tin RSS đã kiểm tra**");
+      newsItems.forEach((item, index) => {
+        answerParts.push((index + 1) + ". [" + item.publisher + " — " + item.title.replace(/[\[\]()]/g, " ").trim() + "](" + item.link + ")" + (item.pubDate ? " · " + item.pubDate : ""));
+      });
+    }
     if (grounding.sources.length) {
       answerParts.push("\n\n**Nguồn tham khảo**");
       grounding.sources.forEach((source, index) => {
