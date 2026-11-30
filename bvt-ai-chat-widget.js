@@ -318,7 +318,7 @@
       const token = match[0];
       let element;
       if (token.startsWith("[")) {
-        const link = /^\\[([^\\]]+)\\]\\((https:\\/\\/[^\\s)]+)\\)$/.exec(token);
+        const link = /^\[([^\]]+)\]\((https:\/\/[^\s)]+)\)$/.exec(token);
         if (link) {
           element = document.createElement("a");
           element.textContent = link[1];
