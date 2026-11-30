@@ -27,7 +27,7 @@ Mặc định dùng `gemini-3.5-flash-lite`. Có thể thay bằng model Gemini 
    - Limit: 20 requests / 60 seconds.
    Đây là giới hạn tốc độ chống spam, không phải quota ngày. Giới hạn của Cloudflare có tính gần đúng theo từng vị trí mạng.
 6. Deploy lại Worker và kiểm tra endpoint bằng một POST có Origin chính xác của GitHub Pages.
-7. Ghi lại URL Worker dạng `https://bvt-ai-tutor.<ten-tai-khoan>.workers.dev`.
+7. Ghi lại URL Worker dạng `https://bvt-ai-tutor.buivanthanh227.workers.dev`.
 
 Không gửi GEMINI_API_KEY vào GitHub, file JS, HTML hoặc tin nhắn công khai. Nên đặt giới hạn chi tiêu/cảnh báo trong Google AI Studio/Cloud Billing. “Không giới hạn lượt hỏi/ngày” không có nghĩa là không có giới hạn của Gemini, Cloudflare hoặc ngân sách.
 
@@ -37,7 +37,7 @@ Khi widget đã được tích hợp vào BVT, cấu hình endpoint bằng:
 
 ```js
 window.BVT_AI_CHAT_CONFIG = {
-  endpoint: "https://bvt-ai-tutor.<ten-tai-khoan>.workers.dev",
+  endpoint: "https://bvt-ai-tutor.buivanthanh227.workers.dev",
   title: "Trợ lý AI Học Tiếng Trung!"
 };
 ```
@@ -84,7 +84,7 @@ GitHub Pages và Cloudflare Worker là hai phần triển khai riêng. Khi thay 
 
 ## Tích hợp GitHub Pages
 
-Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint mặc định của Worker trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
+Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint mặc định của Worker trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.buivanthanh227.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
 
 
 ## Dữ liệu và quyền riêng tư
