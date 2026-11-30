@@ -108,6 +108,44 @@ test('Câu hỏi thất bại và lỗi vẫn hiển thị sau reload nhưng kh�
   assert.equal(reloaded.getEntries()[0].text, 'Câu A thất bại');
 });
 
+test('Widget gửi ảnh kèm câu hỏi nhưng chỉ lưu tên tệp, không lưu dữ liệu nhị phân', async () => {
+  const api = loadWidgetCore();
+  const storage = memoryStorage();
+  let sent;
+  const conversation = api.createConversation({
+    endpoint: 'https://worker.test/',
+    storage,
+    fetchImpl: async (_url, init) => { sent = JSON.parse(init.body); return okResponse('Tôi đã xem ảnh.'); },
+    AbortCtor: AbortController,
+    timeoutMs: 2000
+  });
+  assert.equal(await conversation.send('Đọc chữ trong ảnh này', [
+    { name: 'bai-tap.png', mimeType: 'image/png', size: 3, data: 'QUJD' }
+  ]), true);
+  assert.equal(sent.attachments.length, 1);
+  assert.equal(sent.attachments[0].data, 'QUJD');
+  const saved = JSON.parse(storage.getItem('bvt-ai-tutor-history-v1'));
+  assert.equal(saved[0].attachments[0].name, 'bai-tap.png');
+  assert.equal(Object.hasOwn(saved[0].attachments[0], 'data'), false);
+  assert.equal(conversation.getEntries()[0].attachments[0].mimeType, 'image/png');
+});
+
+test('Widget cho phép gửi chỉ có tệp đính kèm, không bắt buộc nhập chữ', async () => {
+  const api = loadWidgetCore();
+  let sent;
+  const conversation = api.createConversation({
+    endpoint: 'https://worker.test/',
+    fetchImpl: async (_url, init) => { sent = JSON.parse(init.body); return okResponse('Tôi đã xem tài liệu.'); },
+    AbortCtor: AbortController,
+    timeoutMs: 2000
+  });
+  assert.equal(await conversation.send('', [
+    { name: 'tai-lieu.pdf', mimeType: 'application/pdf', size: 3, data: 'JVBERw==' }
+  ]), true);
+  assert.equal(sent.message, '');
+  assert.equal(sent.attachments[0].mimeType, 'application/pdf');
+});
+
 test('request pending khi reload được chuyển thành thất bại có thông báo', () => {
   const api = loadWidgetCore();
   const restored = api.fromStored([{ role: 'user', text: 'đang chờ', state: 'pending' }], 30);
@@ -234,6 +272,59 @@ async function invokeWorkerWithSequence(worker, payload, upstreamResponses) {
     console.log = originalLog;
   }
 }
+
+test('Worker gửi ảnh và PDF vào Gemini bằng inline_data, kèm nội dung TXT dưới dạng text', async () => {
+  const worker = await loadWorker();
+  const result = await invokeWorkerWithSequence(worker, {
+    message: 'Hãy giải thích nội dung này.',
+    attachments: [
+      { name: 'bai-tap.png', mimeType: 'image/png', data: 'QUJD' },
+      { name: 'de-bai.pdf', mimeType: 'application/pdf', data: 'JVBERw==' },
+      { name: 'ghi-chu.txt', mimeType: 'text/plain', text: '你好 nghĩa là xin chào.' }
+    ]
+  }, [
+    { status: 200, body: { candidates: [{ content: { parts: [{ text: 'Đã đọc tệp.' }] } }] } }
+  ]);
+  assert.equal(result.status, 200);
+  const parts = result.captured[0].contents[0].parts;
+  assert.match(parts[0].text, /Hãy giải thích nội dung này/);
+  assert.deepEqual(parts[1].inline_data, { mime_type: 'image/png', data: 'QUJD' });
+  assert.deepEqual(parts[2].inline_data, { mime_type: 'application/pdf', data: 'JVBERw==' });
+  assert.match(parts[3].text, /你好 nghĩa là xin chào/);
+  assert.match(result.logs, /"attachmentsCount":3/);
+});
+
+test('Worker hỗ trợ lượt gửi chỉ có ảnh, không yêu cầu câu hỏi chữ', async () => {
+  const worker = await loadWorker();
+  const result = await invokeWorkerWithSequence(worker, {
+    message: '',
+    attachments: [{ name: 'anh.jpg', mimeType: 'image/jpeg', data: 'QUJD' }]
+  }, [
+    { status: 200, body: { candidates: [{ content: { parts: [{ text: 'Tôi thấy một bức ảnh.' }] } }] } }
+  ]);
+  assert.equal(result.status, 200);
+  assert.match(result.captured[0].contents[0].parts[0].text, /phân tích nội dung tệp đính kèm/);
+  assert.equal(result.captured[0].contents[0].parts[1].inline_data.mime_type, 'image/jpeg');
+});
+
+test('Worker từ chối định dạng không hỗ trợ và base64 sai trước khi gọi Gemini', async () => {
+  const worker = await loadWorker();
+  const unsupported = await invokeWorkerWithSequence(worker, {
+    message: 'Đọc giúp tôi',
+    attachments: [{ name: 'bang.xlsx', mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', data: 'QUJD' }]
+  }, []);
+  assert.equal(unsupported.status, 400);
+  assert.match(unsupported.body.error.message, /Định dạng tệp chưa được hỗ trợ/);
+  assert.equal(unsupported.captured.length, 0);
+
+  const malformed = await invokeWorkerWithSequence(worker, {
+    message: 'Đọc giúp tôi',
+    attachments: [{ name: 'anh.png', mimeType: 'image/png', data: 'not-base64!' }]
+  }, []);
+  assert.equal(malformed.status, 400);
+  assert.match(malformed.body.error.message, /Dữ liệu ảnh hoặc PDF không hợp lệ/);
+  assert.equal(malformed.captured.length, 0);
+});
 
 test('FAILED_PRECONDITION trả về nguyên nhân vị trí thay vì báo sai định dạng câu hỏi', async () => {
   const worker = await loadWorker();
