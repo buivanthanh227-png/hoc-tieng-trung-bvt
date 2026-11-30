@@ -275,7 +275,9 @@
     '\n.attachment-status.error{color:#b42318}' +
     '\n.msg-attachments{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}' +
     '\n.msg-attachment{display:inline-flex;align-items:center;gap:5px;border-radius:7px;background:#edf3fb;color:#405976;padding:4px 7px;font-size:10px;max-width:100%;overflow-wrap:anywhere}' +
-    '\n@media(max-width:520px){.attach-hint{font-size:9px}.attach-btn{height:33px;padding:0 8px}.attachment-chip span{max-width:145px}}';
+    '\n@media(max-width:520px){.attach-hint{font-size:9px}.attach-btn{height:33px;padding:0 8px}.attachment-chip span{max-width:145px}}' +
+    '\n.attachment-preview:empty{display:none}' +
+    '\n.attach-btn:disabled{opacity:.45;cursor:wait}';
   shadow.appendChild(style);
 
   const markup = document.createElement('div');
@@ -471,10 +473,12 @@
 
   function fileMimeType(file) {
     const declared = String(file.type || '').toLowerCase();
-    if (declared) return declared;
+    if (declared === 'text/csv' || declared === 'text/markdown') return 'text/plain';
+    if (SUPPORTED_BINARY_TYPES.includes(declared) || declared === 'text/plain') return declared;
     const ext = String(file.name || '').toLowerCase().split('.').pop();
-    return ({ jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp',
-      pdf: 'application/pdf', txt: 'text/plain', md: 'text/plain', csv: 'text/plain' })[ext] || '';
+    const byExtension = ({ jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp',
+      pdf: 'application/pdf', txt: 'text/plain', md: 'text/plain', csv: 'text/plain' })[ext];
+    return byExtension || declared;
   }
 
   function addSelectedFiles(fileList) {
