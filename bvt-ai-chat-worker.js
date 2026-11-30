@@ -181,6 +181,8 @@ function providerCauseOf(code, message) {
   const value = String(message || "").toLowerCase();
   if (/user location is not supported|location is not supported/.test(value)) return "location_unsupported";
   if (/billing|payment|prepay|credit balance/.test(value)) return "billing_or_payment";
+  if (code === "RESOURCE_EXHAUSTED" || /quota|rate.?limit|requests per (minute|day)|tokens per (minute|day)|free.?tier.*limit|limit.*free.?tier/.test(value)) return "quota_exhausted";
+  if (/overload|high demand|temporarily unavailable|try again later/.test(value)) return "temporarily_overloaded";
   if (/project.{0,80}(denied access|restricted|unavailable)|denied access.{0,80}project/.test(value)) return "project_restricted";
   if (/api key|api_key|permission denied|not authorized|access denied/.test(value)) return "key_or_permission";
   if (/model.{0,60}(not found|unsupported|not available)/.test(value)) return "model_unavailable";
@@ -402,8 +404,12 @@ export default {
     if (!upstream.ok) {
       const status = upstream.status === 429 ? 429 : 502;
       let safeMessage;
-      if (upstream.status === 429) {
-        safeMessage = "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau.";
+      if (providerCause === "quota_exhausted") {
+        safeMessage = "Gemini đã từ chối yêu cầu vì dự án chạm hạn mức sử dụng API (quota). Nếu dự án của bạn vẫn ở Free tier và không liên kết Cloud Billing thì yêu cầu sẽ không được xử lý cho đến khi quota được làm mới; thông báo này không có nghĩa là bạn bị tính phí. Hãy chờ hạn mức được cấp lại rồi thử lại.";
+      } else if (providerCause === "temporarily_overloaded" || (upstream.status === 503 && providerCause !== "billing_or_payment")) {
+        safeMessage = "Máy chủ Gemini đang quá tải hoặc tạm thời không sẵn sàng. Đây không phải thông báo hết quota; vui lòng đợi một lúc rồi thử lại.";
+      } else if (upstream.status === 429) {
+        safeMessage = "Gemini tạm thời từ chối yêu cầu (HTTP 429). Có thể do giới hạn tốc độ hoặc quota; vui lòng thử lại sau. Nếu lỗi lặp lại, cần kiểm tra mức sử dụng API trong Google AI Studio.";
       } else if (finalCode === "FAILED_PRECONDITION") {
         safeMessage = preconditionUserMessage(providerCause, providerMessage);
       } else if (upstream.status === 400 && retried) {

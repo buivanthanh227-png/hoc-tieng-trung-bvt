@@ -443,3 +443,28 @@ test('Worker hoạt động như trợ lý đa năng và chỉ bật Google Sear
   assert.match(current.body.answer, /Truy vấn tìm kiếm/);
   assert.doesNotMatch(current.body.answer, /javascript:/);
 });
+
+
+test('Worker phân biệt hết quota với Gemini quá tải tạm thời', async () => {
+  const worker = await loadWorker();
+  const quota = await invokeWorkerWithSequence(worker, { message: 'Hỏi kiến thức' }, [
+    { status: 429, body: { error: {
+      code: 429, status: 'RESOURCE_EXHAUSTED',
+      message: 'Quota exceeded for requests per day on free tier.'
+    } } }
+  ]);
+  assert.equal(quota.status, 429);
+  assert.match(quota.body.error.message, /chạm hạn mức sử dụng API/);
+  assert.match(quota.body.error.message, /không có nghĩa là bạn bị tính phí/);
+  assert.equal(quota.body.error.providerCause, 'quota_exhausted');
+
+  const overloaded = await invokeWorkerWithSequence(worker, { message: 'Hỏi kiến thức' }, [
+    { status: 503, body: { error: {
+      code: 503, status: 'UNAVAILABLE', message: 'The model is overloaded. Please try again later.'
+    } } }
+  ]);
+  assert.equal(overloaded.status, 502);
+  assert.match(overloaded.body.error.message, /đang quá tải/);
+  assert.doesNotMatch(overloaded.body.error.message, /chạm hạn mức/);
+  assert.equal(overloaded.body.error.providerCause, 'temporarily_overloaded');
+});
