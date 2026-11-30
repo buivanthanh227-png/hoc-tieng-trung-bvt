@@ -440,7 +440,7 @@ test('Worker dùng RSS báo Việt Nam cho tin tức mà không gọi Google Sea
     assert.match(body.answer, /Nguồn tin RSS đã kiểm tra/);
     assert.ok(body.answer.includes("https://vnexpress.net/tin-1.html"));
     assert.ok(body.answer.includes("https://tuoitre.vn/tin-1.html"));
-    assert.equal((body.answer.match(/^\\d+\\. \\[/gm) || []).length, 7, 'danh sách nguồn RSS phải khớp giới hạn 7 tin');
+    assert.equal((body.answer.match(/^\d+\. \[/gm) || []).length, 7, 'danh sách nguồn RSS phải khớp giới hạn 7 tin');
   } finally { globalThis.fetch = originalFetch; }
 });
 
