@@ -76,6 +76,42 @@ function fieldHintOf(body) {
   const key = /systemInstruction|generationConfig|safetySettings/.exec(message);
   return key ? key[0] : null;
 }
+function providerMessageOf(body) {
+  const raw = body && body.error && typeof body.error.message === "string" ? body.error.message : "";
+  if (!raw) return null;
+  return raw
+    .replace(/[\\u0000-\\u001f\\u007f]/g, " ")
+    .replace(/AIza[0-9A-Za-z_-]{20,}/g, "[đã ẩn]")
+    .replace(/((?:api[_ -]?key|authorization)\\s*[:=]\\s*)[^\\s,;]+/gi, "$1[đã ẩn]")
+    .replace(/\\s+/g, " ")
+    .trim()
+    .slice(0, 280) || null;
+}
+function providerCauseOf(code, message) {
+  const value = String(message || "").toLowerCase();
+  if (/user location is not supported|location is not supported/.test(value)) return "location_unsupported";
+  if (/billing|payment|prepay|credit balance/.test(value)) return "billing_or_payment";
+  if (/project.{0,80}(denied access|restricted|unavailable)|denied access.{0,80}project/.test(value)) return "project_restricted";
+  if (/api key|api_key|permission denied|not authorized|access denied/.test(value)) return "key_or_permission";
+  if (/model.{0,60}(not found|unsupported|not available)/.test(value)) return "model_unavailable";
+  if (code === "FAILED_PRECONDITION") return "precondition_unspecified";
+  return "other";
+}
+function preconditionUserMessage(cause, detail) {
+  if (cause === "location_unsupported") {
+    return "Google Gemini từ chối vì vị trí mạng của máy chủ gọi API bị nhận diện là không được hỗ trợ. Đây không phải lỗi câu hỏi. Chi tiết từ Google: " + detail;
+  }
+  if (cause === "billing_or_payment") {
+    return "Dự án Google Gemini chưa đáp ứng điều kiện Billing/thanh toán. Hãy kiểm tra trạng thái dự án và Billing trước khi bật thanh toán hoặc phát sinh chi phí. Chi tiết từ Google: " + detail;
+  }
+  if (cause === "project_restricted") {
+    return "Dự án Gemini đang bị hạn chế quyền sử dụng. Hãy kiểm tra trạng thái dự án trong Google AI Studio/Cloud Console. Chi tiết từ Google: " + detail;
+  }
+  if (cause === "key_or_permission") {
+    return "Google từ chối API key hoặc quyền gọi Gemini của dự án. Không gửi API key cho người khác; hãy kiểm tra quyền của key trong dự án. Chi tiết từ Google: " + detail;
+  }
+  return "Gemini báo thiếu điều kiện tiên quyết của dự án/tài khoản. Đây không nhất thiết là lỗi định dạng câu hỏi. Chi tiết từ Google: " + (detail || "Google chưa trả về mô tả chi tiết.");
+}
 function roleList(contents) { return contents.map(item => item.role); }
 
 // Chỉ ghép các phần tử LIỀN KỀ user→model; mục lỗi làm ngắt cặp, không ghép xuyên qua.
@@ -250,10 +286,13 @@ export default {
     if (result === null) result = await upstream.json().catch(() => ({}));
     const finalCode = upstream.ok ? "NONE" : providerCodeOf(result);
     const finalHint = upstream.ok ? null : fieldHintOf(result);
+    const providerMessage = upstream.ok ? null : providerMessageOf(result);
+    const providerCause = upstream.ok ? null : providerCauseOf(finalCode, providerMessage);
     diag("chat_result", {
       ok: upstream.ok, model: model,
       firstStatus: firstStatus, firstCode: firstCode, firstHint: firstHint,
       retried: retried, finalStatus: upstream.status, finalCode: finalCode, finalHint: finalHint,
+      providerCause: providerCause, providerMessage: providerMessage,
       contentsCount: contents.length, roles: roleList(contents),
       finalContentsCount: finalContents.length, finalRoles: roleList(finalContents)
     });
@@ -262,14 +301,21 @@ export default {
       let safeMessage;
       if (upstream.status === 429) {
         safeMessage = "Gemini đang quá tải hoặc đã chạm hạn mức. Vui lòng thử lại sau.";
+      } else if (finalCode === "FAILED_PRECONDITION") {
+        safeMessage = preconditionUserMessage(providerCause, providerMessage);
       } else if (upstream.status === 400 && retried) {
-        safeMessage = "Gemini vẫn từ chối định dạng câu hỏi sau khi hệ thống đã thử lại không kèm lịch sử hội thoại. Hãy gửi câu hỏi ngắn hơn hoặc thử lại sau. (" + finalCode + ")";
+        safeMessage = "Gemini từ chối yêu cầu ngay cả khi đã bỏ lịch sử hội thoại. Chi tiết: " + (providerMessage || finalCode) + ".";
       } else if (upstream.status === 400) {
-        safeMessage = "Gemini từ chối định dạng câu hỏi. Hãy thử gửi lại câu hỏi ngắn hơn. (" + finalCode + ")";
+        safeMessage = "Gemini từ chối yêu cầu. Chi tiết: " + (providerMessage || finalCode) + ".";
       } else {
         safeMessage = "Gemini tạm thời gặp lỗi " + upstream.status + " (" + finalCode + "). Vui lòng thử lại sau.";
       }
-      return json({ error: { message: safeMessage, providerStatus: upstream.status, providerCode: finalCode, model } }, status, corsOrigin);
+      return json({
+        error: {
+          message: safeMessage, providerStatus: upstream.status, providerCode: finalCode,
+          providerCause: providerCause, providerMessage: providerMessage, model
+        }
+      }, status, corsOrigin);
     }
 
     const answer = extractText(result);
