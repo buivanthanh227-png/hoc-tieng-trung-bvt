@@ -235,6 +235,43 @@ async function invokeWorkerWithSequence(worker, payload, upstreamResponses) {
   }
 }
 
+test('FAILED_PRECONDITION trả về nguyên nhân vị trí thay vì báo sai định dạng câu hỏi', async () => {
+  const worker = await loadWorker();
+  const result = await invokeWorkerWithSequence(worker, {
+    message: '你好 nghĩa là gì?'
+  }, [
+    { status: 400, body: { error: {
+      code: 400,
+      status: 'FAILED_PRECONDITION',
+      message: 'User location is not supported for the API use.'
+    } } }
+  ]);
+  assert.equal(result.status, 502);
+  assert.equal(result.body.error.providerCause, 'location_unsupported');
+  assert.match(result.body.error.message, /vị trí mạng/);
+  assert.doesNotMatch(result.body.error.message, /định dạng câu hỏi/);
+  assert.match(result.logs, /"providerCause":"location_unsupported"/);
+  assert.match(result.logs, /User location is not supported/);
+});
+
+test('FAILED_PRECONDITION do billing được phân loại riêng và che API key khỏi phản hồi/log', async () => {
+  const worker = await loadWorker();
+  const result = await invokeWorkerWithSequence(worker, {
+    message: '你好'
+  }, [
+    { status: 400, body: { error: {
+      code: 400,
+      status: 'FAILED_PRECONDITION',
+      message: 'Billing is disabled for this project. API key: AIza123456789012345678901234567890'
+    } } }
+  ]);
+  assert.equal(result.body.error.providerCause, 'billing_or_payment');
+  assert.match(result.body.error.message, /Billing/);
+  assert.match(result.body.error.providerMessage, /\\[đã ẩn\\]/);
+  assert.doesNotMatch(result.body.error.message, /AIza123456789012345678901234567890/);
+  assert.doesNotMatch(result.logs, /AIza123456789012345678901234567890/);
+});
+
 test('Worker giữ retry 400 một lần và log metadata không chứa nội dung hội thoại', async () => {
   const worker = await loadWorker();
   const result = await invokeWorkerWithSequence(worker, {
