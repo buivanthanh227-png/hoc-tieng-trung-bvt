@@ -409,39 +409,35 @@ test('Worker giữ cặp gần nhất khi vượt ngân sách lịch sử', asyn
 });
 
 
-test('Worker hoạt động như trợ lý đa năng và chỉ bật Google Search cho câu hỏi cần thông tin mới', async () => {
+test('Worker dùng RSS báo Việt Nam cho tin tức mà không gọi Google Search grounding', async () => {
   const worker = await loadWorker();
-  const general = await invokeWorkerWithSequence(worker, {
-    message: 'Giải thích nguyên lý hoạt động của động cơ điện.'
-  }, [
-    { status: 200, body: { candidates: [{ content: { parts: [{ text: 'Động cơ điện biến đổi điện năng thành cơ năng.' }] } }] } }
-  ]);
-  assert.equal(general.status, 200);
-  assert.equal(Object.hasOwn(general.captured[0], 'tools'), false);
-  assert.match(general.captured[0].contents[0].parts[0].text, /Thời gian hiện tại tại Việt Nam/);
-
-  const current = await invokeWorkerWithSequence(worker, {
-    message: 'Tóm tắt 5 bài báo mới nhất hôm nay trên Báo Mới.'
-  }, [
-    { status: 200, body: { candidates: [{
-      content: { parts: [{ text: 'Tôi tìm được 5 bài báo.' }] },
-      groundingMetadata: {
-        webSearchQueries: ['Báo Mới tin mới nhất hôm nay'],
-        groundingChunks: [
-          { web: { uri: 'https://baomoi.com/tin-1', title: 'Bài báo số 1' } },
-          { web: { uri: 'https://example.com/tin-2', title: 'Bài báo số 2' } },
-          { web: { uri: 'javascript:alert(1)', title: 'Nguồn không an toàn' } }
-        ]
-      }
-    }] } }
-  ]);
-  assert.equal(current.status, 200);
-  assert.deepEqual(current.captured[0].tools, [{ google_search: {} }]);
-  assert.equal(current.captured[0].generationConfig.temperature, 1);
-  assert.match(current.body.answer, /Nguồn tham khảo/);
-  assert.match(current.body.answer, /https:\/\/baomoi.com\/tin-1/);
-  assert.match(current.body.answer, /Truy vấn tìm kiếm/);
-  assert.doesNotMatch(current.body.answer, /javascript:/);
+  const calls = [];
+  const originalFetch = globalThis.fetch;
+  function sampleRss(publisher, domain) {
+    return '<?xml version="1.0"?><rss><channel><item><title>' + publisher + ': Tin thời sự mới nhất</title><link>https://' + domain + '/tin-moi.html</link><description><![CDATA[Tóm tắt tin thời sự hôm nay.]]></description><pubDate>Mon, 30 Nov 2026 09:00:00 +0700</pubDate></item></channel></rss>';
+  }
+  globalThis.fetch = async (url, init) => {
+    if (String(url).includes('/rss/')) {
+      const isVn = String(url).includes('vnexpress');
+      calls.push({ type: 'rss', url: String(url) });
+      return new Response(sampleRss(isVn ? 'VnExpress' : 'Tuổi Trẻ', isVn ? 'vnexpress.net' : 'tuoitre.vn'), { status: 200, headers: { 'Content-Type': 'application/rss+xml' } });
+    }
+    calls.push({ type: 'gemini', body: JSON.parse(init.body) });
+    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'Tóm tắt các tin từ nguồn RSS.' }] } }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+  };
+  try {
+    const request = new Request('https://worker.test/', { method: 'POST', headers: { Origin: 'https://buivanthanh227-png.github.io', 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Hôm nay có những tin tức nổi bật nào ở Việt Nam?' }) });
+    const response = await worker.fetch(request, { GEMINI_API_KEY: 'TEST-ONLY-NOT-A-SECRET', CHAT_RATE_LIMITER: { limit: async () => ({ success: true }) } });
+    const body = await response.json();
+    assert.equal(response.status, 200);
+    assert.equal(calls.filter(call => call.type === 'rss').length, 2);
+    const gemini = calls.find(call => call.type === 'gemini').body;
+    assert.equal(Object.hasOwn(gemini, 'tools'), false);
+    assert.match(gemini.contents[0].parts[0].text, /NGUỒN TIN RSS VIỆT NAM/);
+    assert.match(body.answer, /Nguồn tin RSS đã kiểm tra/);
+    assert.match(body.answer, /vnexpress.net\\/tin-moi.html/);
+    assert.match(body.answer, /tuoitre.vn\\/tin-moi.html/);
+  } finally { globalThis.fetch = originalFetch; }
 });
 
 
