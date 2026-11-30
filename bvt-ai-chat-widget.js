@@ -295,7 +295,8 @@
   launcher.innerHTML = "<span class=\"launcher-icon\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle cx=\"32\" cy=\"32\" r=\"31\" fill=\"#ff9a12\"/><path d=\"M32 7v7\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"6\" r=\"4\" fill=\"#fff\"/><rect x=\"12\" y=\"15\" width=\"40\" height=\"35\" rx=\"14\" fill=\"#fff\"/><rect x=\"17\" y=\"21\" width=\"30\" height=\"21\" rx=\"8\" fill=\"#142b58\"/><path d=\"M24 30q3-5 6 0m5 0q3-5 6 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M27 36q5 4 10 0\" fill=\"none\" stroke=\"#ff9a9a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M8 25h5m38 0h5\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M23 48h18l5 8H18z\" fill=\"#fff\"/></svg></span><span class=\"launcher-copy\"><span class=\"launcher-title\">Trợ lý AI đa năng</span><span class=\"launcher-sub\">Hỏi đáp · Tra cứu · Học tiếng Trung</span></span>";
   launcher.setAttribute('aria-label', 'Mở Trợ Lý AI Đa Năng');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
-  const replyContext = $('.reply-context'), replyLabel = $('.reply-label');\n  let replyTarget = '';\n  $('.reply-clear').addEventListener('click', () => { replyTarget = ''; replyContext.classList.remove('show'); });
+  const replyContext = $('.reply-context'), replyLabel = $('.reply-label');
+  let replyTarget = '';\n  $('.reply-clear').addEventListener('click', () => { replyTarget = ''; replyContext.classList.remove('show'); });
   const cameraInput = $('.camera-input'), fileInput = $('.file-input');
   const attachmentPreview = $('.attachment-preview'), attachmentStatus = $('.attachment-status');
   const cameraButton = $('.camera'), filesButton = $('.files');
