@@ -360,10 +360,10 @@ export default {
     const needsNewsFeed = shouldUseVietnamNewsFeed(message, body.history);
     const newsItems = needsNewsFeed ? await fetchVietnamNewsFeeds() : [];
     const newsContext = newsItems.length
-      ? "NGUỒN TIN RSS VIỆT NAM (dữ liệu vừa tải trực tiếp; chỉ tóm tắt nội dung có trong danh sách):\\n" +
+      ? "NGUỒN TIN RSS VIỆT NAM (dữ liệu vừa tải trực tiếp; chỉ tóm tắt nội dung có trong danh sách):\n" +
         newsItems.map((item, index) => (index + 1) + ". [" + item.publisher + "] " + item.title +
           (item.pubDate ? " | Ngày đăng: " + item.pubDate : "") +
-          (item.description ? " | Tóm tắt: " + item.description : "") + " | URL: " + item.link).join("\\n")
+          (item.description ? " | Tóm tắt: " + item.description : "") + " | URL: " + item.link).join("\n")
       : (needsNewsFeed ? "Không lấy được dữ liệu từ các nguồn RSS tin tức Việt Nam ở lượt này. Không được tự bịa tin hoặc nói đã tra cứu." : "");
     const contextNote = [
       "Thời gian hiện tại tại Việt Nam (Asia/Ho_Chi_Minh): " + vietnamCurrentTime(),
@@ -484,9 +484,9 @@ export default {
     const grounding = extractGrounding(result);
     const answerParts = [answer];
     if (newsItems.length) {
-      answerParts.push("\\n\\n**Nguồn tin RSS đã kiểm tra**");
+      answerParts.push("\n\n**Nguồn tin RSS đã kiểm tra**");
       newsItems.forEach((item, index) => {
-        answerParts.push((index + 1) + ". [" + item.publisher + " — " + item.title.replace(/[\\[\\]()]/g, " ").trim() + "](" + item.link + ")" + (item.pubDate ? " · " + item.pubDate : ""));
+        answerParts.push((index + 1) + ". [" + item.publisher + " — " + item.title.replace(/[\[\]()]/g, " ").trim() + "](" + item.link + ")" + (item.pubDate ? " · " + item.pubDate : ""));
       });
     }
     if (grounding.sources.length) {
