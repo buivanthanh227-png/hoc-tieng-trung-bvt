@@ -267,7 +267,7 @@ test('FAILED_PRECONDITION do billing được phân loại riêng và che API ke
   ]);
   assert.equal(result.body.error.providerCause, 'billing_or_payment');
   assert.match(result.body.error.message, /Billing/);
-  assert.match(result.body.error.providerMessage, /\\[đã ẩn\\]/);
+  assert.match(result.body.error.providerMessage, /\[đã ẩn\]/);
   assert.doesNotMatch(result.body.error.message, /AIza123456789012345678901234567890/);
   assert.doesNotMatch(result.logs, /AIza123456789012345678901234567890/);
 });
