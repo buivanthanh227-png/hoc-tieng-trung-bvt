@@ -180,7 +180,7 @@ test('AI tutor launcher uses a self-contained vector logo', () => {
   assert.match(widget, /Trợ lý AI đa năng/);
   assert.equal(widget.includes('>AI</text>'), false);
   assert.doesNotMatch(widget, /M208 183q3-34/);
-  assert.match(widget, /width:min\\(390px,90vw\\)!important/);
+  assert.ok(widget.includes('width:min(390px,90vw)!important'));
   assert.doesNotMatch(widget, /src="assets\/ai-assistant-logo\.jpg"/);
 });
 
