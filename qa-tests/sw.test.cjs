@@ -178,7 +178,7 @@ test('AI tutor launcher uses a self-contained vector logo', () => {
   const widget = fs.readFileSync(path.join(__dirname, '..', 'bvt-ai-chat-widget.js'), 'utf8');
   assert.match(widget, /class="launcher-logo" viewBox="0 0 960 270"/);
   assert.match(widget, /Trợ lý AI đa năng/);
-  assert.doesNotMatch(widget, /<text[^>]*>AI<\\/text>/);
+  assert.equal(widget.includes('>AI</text>'), false);
   assert.doesNotMatch(widget, /M208 183q3-34/);
   assert.match(widget, /width:min\\(390px,90vw\\)!important/);
   assert.doesNotMatch(widget, /src="assets\/ai-assistant-logo\.jpg"/);
