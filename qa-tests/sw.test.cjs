@@ -167,25 +167,30 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421023-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
-test('Service Worker cache namespace is bumped for the isolated AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v14-20261201/);
+test('Service Worker cache namespace is bumped for the isolated AI tutor widget and logo', () => {
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v15-20261201/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
-  assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
+  assert.match(SOURCE, /ai-chat-v15-20261201/);
+  assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo\.webp/);
 });
 
-test('AI tutor launcher uses a self-contained vector logo', () => {
+test('AI tutor launcher uses the supplied logo at a reduced, responsive size', () => {
   const widget = fs.readFileSync(path.join(__dirname, '..', 'bvt-ai-chat-widget.js'), 'utf8');
-  assert.match(widget, /class="launcher-logo" viewBox="0 0 960 270"/);
-  assert.match(widget, /Trợ lý AI đa năng/);
-  assert.equal(widget.includes('>AI</text>'), false);
-  assert.doesNotMatch(widget, /M208 183q3-34/);
-  assert.ok(widget.includes('width:min(340px,calc(100vw - 24px))!important'));
+  const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo.webp');
+  assert.match(widget, /class="launcher-logo" src="/);
+  assert.match(widget, /alt="Trợ lý AI đa năng"/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo\.webp'/);
+  assert.ok(fs.existsSync(logoPath));
+  assert.ok(fs.statSync(logoPath).size < 500_000);
+  assert.ok(widget.includes('width:min(230px,calc(100vw - 28px))!important'));
+  assert.ok(widget.includes('width:min(200px,calc(100vw - 24px))!important'));
+  assert.match(widget, /aspect-ratio:3472\/1296/);
   assert.ok(widget.includes('position:fixed!important'));
   assert.ok(widget.includes('height:auto!important'));
   assert.ok(widget.includes('right:max(14px,env(safe-area-inset-right))!important'));
   assert.ok(widget.includes('bottom:max(16px,env(safe-area-inset-bottom))!important'));
-  assert.doesNotMatch(widget, /src="assets\/ai-assistant-logo\.jpg"/);
+  assert.doesNotMatch(widget, /class="launcher-logo" viewBox=/);
 });
 
 test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
