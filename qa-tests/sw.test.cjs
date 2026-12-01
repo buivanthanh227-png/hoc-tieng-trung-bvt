@@ -168,9 +168,10 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
 });
 
 test('Service Worker cache namespace is bumped for the isolated AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v10-20261130/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v11-20261201/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
+  assert.match(SOURCE, /assets\/ai-assistant-logo\.jpg/);
 });
 
 test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
