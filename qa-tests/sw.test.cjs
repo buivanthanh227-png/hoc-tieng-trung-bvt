@@ -168,19 +168,22 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
 });
 
 test('Service Worker cache namespace is bumped for the isolated AI tutor widget and logo', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v15-20261201/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v16-20261201/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
-  assert.match(SOURCE, /ai-chat-v15-20261201/);
-  assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo\.webp/);
+  assert.match(SOURCE, /ai-chat-v16-20261201/);
+  assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo-transparent\.webp/);
 });
 
 test('AI tutor launcher uses the supplied logo at a reduced, responsive size', () => {
   const widget = fs.readFileSync(path.join(__dirname, '..', 'bvt-ai-chat-widget.js'), 'utf8');
-  const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo.webp');
+  const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo-transparent.webp');
   assert.match(widget, /class="launcher-logo" src="/);
   assert.match(widget, /alt="Trợ lý AI đa năng"/);
-  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo\.webp'/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v16-20261201'/);
+  assert.ok(widget.includes('.head-title{font-size:25px!important'));
+  assert.ok(widget.includes('.avatar{width:54px!important;height:54px!important'));
+  assert.ok(widget.includes('.avatar svg{width:48px!important;height:48px!important'));
   assert.ok(fs.existsSync(logoPath));
   assert.ok(fs.statSync(logoPath).size < 500_000);
   assert.ok(widget.includes('width:min(230px,calc(100vw - 28px))!important'));

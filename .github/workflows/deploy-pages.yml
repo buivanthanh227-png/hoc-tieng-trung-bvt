@@ -128,7 +128,7 @@ jobs:
           print("Manifest, README and Service Worker version synchronization: PASS")
           PY
           # Các tài nguyên PWA cốt lõi phải có mặt; thiếu thì dừng deploy.
-          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo.webp; do
+          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo-transparent.webp; do
             if [ ! -f "$required" ]; then
               echo "::error::Thiếu tài nguyên bắt buộc: $required"
               exit 1
@@ -151,7 +151,7 @@ jobs:
           cp menu3-pinyin-fix-v42.10.23.js site/
           cp bvt-ai-chat-widget.js site/
           mkdir -p site/assets
-          cp assets/bvt-ai-chat-widget-logo.webp site/assets/
+          cp assets/bvt-ai-chat-widget-logo-transparent.webp site/assets/
           node --check menu3-pinyin-fix-v42.10.23.js
           node --check bvt-ai-chat-widget.js
           python3 tools/test_menu3_runtime_delivery.py site/index.html menu3-pinyin-fix-v42.10.23.js
@@ -262,11 +262,11 @@ jobs:
                   echo "::error::Production chưa phục vụ chatbot widget BVT."
                   exit 1
                 fi
-                if ! grep -Fq "assets/bvt-ai-chat-widget-logo.webp" <<< "$widget_js"; then
+                if ! grep -Fq "assets/bvt-ai-chat-widget-logo-transparent.webp" <<< "$widget_js"; then
                   echo "::error::Production chatbot chưa dùng logo mới."
                   exit 1
                 fi
-                if ! curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/assets/bvt-ai-chat-widget-logo.webp" -o /dev/null; then
+                if ! curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/assets/bvt-ai-chat-widget-logo-transparent.webp" -o /dev/null; then
                   echo "::error::Production chưa phục vụ asset logo chatbot."
                   exit 1
                 fi
