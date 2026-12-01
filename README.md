@@ -10,14 +10,35 @@
 
 ## Tính năng
 
-Ứng dụng chính có 17 menu, được tổ chức theo nhóm công cụ (không phải lộ trình sư phạm):
+Ứng dụng chính có 17 menu công cụ; người học có thể chọn theo nhu cầu thay vì phải đi theo một lộ trình cố định:
 
-1. Từ điển Trung–Việt: tra theo nghĩa, chữ Hán giản thể/phồn thể và Pinyin; dữ liệu CVDICT được tích hợp.
-2. Nhận diện chữ Hán từ hình ảnh (OCR).
-3. Dịch nhanh Việt ⇄ Trung và tra/ánh xạ Pinyin; hiển thị phương án khi có nhiều cách hiểu.
-4–15. Các nhóm công cụ dịch giọng nói, luyện viết và đọc, ghép câu, học từ vựng, luyện số, bộ thủ, thư viện tài liệu và dịch đa ngôn ngữ.
-16. Luyện nghe phiên âm tiếng Trung: thanh mẫu, vận mẫu, âm tiết Pinyin và thanh điệu.
-17. Thử thách ghi nhớ chữ Hán.
+1. **Từ điển tiếng Trung:** tra chữ Hán, Pinyin hoặc nghĩa Việt; mở công cụ phân tích bộ thủ/thành phần chữ ngay từ kết quả từ điển.
+2. **Nhận diện chữ Hán bằng hình ảnh:** trích chữ Trung từ ảnh bằng OCR.
+3. **Dịch nhanh Việt ⇄ Trung:** tra chữ/Pinyin, xem các kết quả và cách đọc; mở chi tiết để đối chiếu chữ Hán, Pinyin và nghĩa.
+4. **Dịch nhanh bằng giọng nói:** nhập lời nói tiếng Việt hoặc tiếng Trung để hỗ trợ dịch.
+5. **Luyện viết Việt → Trung:** thực hành chuyển câu/ý tiếng Việt sang tiếng Trung.
+6. **Luyện viết Trung → Việt:** luyện hiểu và chuyển câu tiếng Trung sang tiếng Việt.
+7. **Luyện viết Hán tự:** thực hành viết chữ Hán theo hướng dẫn trên màn hình.
+8. **Luyện đọc chữ Hán:** hỗ trợ đọc và nghe phát âm chữ/câu tiếng Trung.
+9. **Ghép câu luyện phản xạ:** sắp xếp thành phần để luyện tạo câu.
+10. **Luyện tập từ vựng:** ôn và thực hành từ tiếng Trung.
+11. **Luyện số tiếng Trung:** học và thực hành cách đọc số.
+12. **Danh sách 214 bộ thủ:** xem hình minh họa, phiên âm, nghĩa và chuyển bộ thủ liền trước/liền sau.
+13. **Tài liệu lưu trữ của riêng bạn:** khu vực quản lý tài liệu cá nhân trong ứng dụng.
+14. **Dịch hình ảnh đa ngôn ngữ:** hỗ trợ nhận diện/dịch nội dung từ ảnh.
+15. **Dịch giọng nói đa ngôn ngữ:** hỗ trợ quy trình nhận diện lời nói và dịch.
+16. **Luyện nghe Pinyin:** nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu.
+17. **Thử thách nhớ mặt chữ Hán:** luyện ghi nhớ và nhận diện chữ.
+
+### Điểm nhấn: phân tích bộ thủ và Menu 3
+
+Ở **Menu 1**, người học có thể tra từ điển rồi mở phân tích để xem các bộ thủ/thành phần chữ liên quan; việc nhận diện có ánh xạ các dạng/biến thể bộ thủ về mục chuẩn. Đây là công cụ hỗ trợ học cấu tạo chữ, không thay thế từ điển chuyên khảo về tự nguyên. Menu 12 là nơi học riêng 214 bộ thủ, kèm hình minh họa và điều hướng tuần tự.
+
+**Menu 3** hỗ trợ tra cứu Việt–Trung/Trung–Việt, đối chiếu Pinyin và thanh điệu, xem kết quả theo trang và mở thẻ chi tiết để phân biệt chữ Hán, Pinyin, nghĩa tiếng Việt; các thao tác sao chép và phát âm giúp người học xem/nghe lại từng trường.
+
+### Trợ lý AI trong khung chat
+
+Khung chat **Trợ Lý AI Đa Năng** là công cụ hỗ trợ bổ sung bên cạnh 17 menu: có thể hỏi đáp, giải thích nội dung học tiếng Trung, hỗ trợ dịch/viết, và gửi ảnh hoặc tài liệu được hỗ trợ để nhờ phân tích. Lịch sử hội thoại được lưu trên trình duyệt; kết quả AI cần được đối chiếu khi độ chính xác quan trọng. Khả năng sử dụng phụ thuộc kết nối dịch vụ và loại tệp được chấp nhận.
 
 Một trang luyện số độc lập cũng được xuất bản tại `/luyen-so/`. Một số chức năng cần microphone, camera, giọng đọc do thiết bị cung cấp hoặc kết nối Internet. ASR cục bộ tải mô hình khi cần; OCR, dịch và một số dịch vụ khác dùng các endpoint bên ngoài. Khả năng phát âm/nhận diện phụ thuộc trình duyệt, thiết bị, quyền truy cập và kết nối.
 
@@ -54,6 +75,8 @@ Sau đó mở `http://localhost:8000/`. Không cần cài package Node.js cho b�
 | `tools/` | Script chuẩn bị build, patch/check HTML và test Python; một số được gọi bởi CI, không xóa chỉ dựa trên tên hoặc việc không có import runtime. `build_site.py` là đường build thủ công riêng, không phải workflow Pages hiện hành. |
 | `qa-tests/` | Bộ regression tests Node.js dùng `node:test`. |
 | `QA-REPORTS/README.md` | Hướng dẫn chạy và phạm vi kiểm thử hiện tại. |
+| `QA-REPORTS/2026-12-01-feature-overview.md` | Tổng quan chức năng 17 menu và boxchat; không phải kiểm toán lỗi. |
+| `docs/ZALO-POST-GIOI-THIEU-TINH-NANG-2026-12-01.md` | Bản nội dung giới thiệu tính năng có icon, sẵn sàng biên tập/đăng Zalo. |
 | `QA-REPORTS/archive/` | Hồ sơ QA cũ theo phiên bản; hồ sơ V42.9.3 và bằng chứng ngày 18/11/2026 được lưu trong `2026-11-18-V42.9.3/`. |
 | `docs/REPOSITORY-ABOUT.md` | Mô tả ngắn phục vụ trang thông tin repository. |
 | `LICENSES.txt` | Ghi công và thông tin giấy phép dữ liệu. |
@@ -106,6 +129,8 @@ Dữ liệu từ điển tích hợp dựa trên [ph0ngp/CVDICT](https://github.
 ## Nhật ký cập nhật
 
 - **V42.10.23:** phiên bản ứng dụng được khai báo trong `manifest.webmanifest` và đồng bộ trong quy trình Pages.
+- **2026-12-01 (chatbot):** phóng lớn tiêu đề/avatar trong khung chat và dùng logo launcher nền trong suốt; commit `340dd4e`. Bản giao diện chatbot được xác nhận trên desktop/mobile; workflow Pages thành công.
+- **2026-12-01 (tài liệu):** làm rõ danh sách 17 menu, điểm nhấn Menu 1/Menu 3 và khung chat; bổ sung báo cáo tổng quan chức năng và nội dung đăng Zalo. Đây là phần giới thiệu tính năng, không phải xác nhận mọi luồng runtime trên mọi thiết bị.
 - **2026-11-25 (repository):** sửa bố cục banner để căn giữa cả tiêu đề, hai câu slogan và hai lá cờ; lưu trữ hồ sơ QA cũ theo phiên bản và cập nhật tài liệu/test hướng dẫn. Các thay đổi tài liệu không làm thay đổi số phiên bản ứng dụng.
 
 ## Báo lỗi

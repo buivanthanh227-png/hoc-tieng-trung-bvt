@@ -1,4 +1,11 @@
-# Kiểm thử hồi quy
+# Kiểm thử hồi quy và hồ sơ tổng quan
+
+## Trạng thái gần nhất
+
+- **2026-12-01:** `node --test qa-tests/*.test.cjs` — **113 test pass, 0 fail** trên Node.js 22.
+- Chatbot: kiểm tra giao diện trên Chromium desktop/mobile; logo transparent tải đúng, tiêu đề/avatar theo breakpoint, nút mở/đóng hội thoại hoạt động. Đây là smoke test giao diện, không phải kiểm chứng chất lượng câu trả lời AI.
+- [Tổng quan 17 menu và boxchat](2026-12-01-feature-overview.md) là bản giới thiệu chức năng dựa trên giao diện, mã nguồn và test có sẵn; không phải rà soát lỗi bảo mật/chất lượng toàn diện hay xác nhận mọi dịch vụ bên ngoài.
+- [Bài giới thiệu tính năng để đăng Zalo](../docs/ZALO-POST-GIOI-THIEU-TINH-NANG-2026-12-01.md) tập trung vào boxchat, phân tích bộ thủ trong Menu 1 và các tiện ích Menu 3.
 
 ## Chạy kiểm thử
 
@@ -20,7 +27,7 @@ Kiểm tra cú pháp các công cụ Python:
 python3 -m py_compile tools/*.py
 ```
 
-Tại thời điểm dọn tài liệu (2026-11-25), suite đầy đủ hoàn thành **71 test pass, 0 fail** trên Node.js 22. Kết quả này xác minh các regression test hiện có, không phải kiểm thử đầy đủ trên trình duyệt/thiết bị.
+Tại thời điểm dọn tài liệu (2026-11-25), suite đầy đủ hoàn thành **71 test pass, 0 fail** trên Node.js 22. Đây là kết quả lịch sử tại thời điểm đó; số liệu hiện tại được ghi trong mục “Trạng thái gần nhất” ở trên. Các kết quả xác minh regression tests hiện có, không phải kiểm thử đầy đủ trên trình duyệt/thiết bị.
 
 ## Phạm vi và giới hạn
 
