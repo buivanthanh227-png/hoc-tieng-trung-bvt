@@ -174,7 +174,14 @@ test('Service Worker cache namespace is bumped for the isolated AI tutor widget'
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
 });
 
-test('AI tutor launcher uses a self-contained vector logo', () => {\n  const widget = fs.readFileSync(path.join(__dirname, '..', 'bvt-ai-chat-widget.js'), 'utf8');\n  assert.match(widget, /class=\\"launcher-logo\\" viewBox=\\"0 0 960 270\\"/);\n  assert.match(widget, /Trợ lý AI đa năng/);\n  assert.doesNotMatch(widget, /src=\"assets\/ai-assistant-logo\.jpg\"/);\n});\n\ntest('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
+test('AI tutor launcher uses a self-contained vector logo', () => {
+  const widget = fs.readFileSync(path.join(__dirname, '..', 'bvt-ai-chat-widget.js'), 'utf8');
+  assert.match(widget, /class="launcher-logo" viewBox="0 0 960 270"/);
+  assert.match(widget, /Trợ lý AI đa năng/);
+  assert.doesNotMatch(widget, /src="assets\/ai-assistant-logo\.jpg"/);
+});
+
+test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
   assert.match(SOURCE, /const aiWidgetUrl = new URL\('bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-ai-chat-widget-runtime'\)/);
 });
