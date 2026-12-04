@@ -38,4 +38,4 @@ Các test kiểm tra logic Service Worker, cấu trúc banner và các hồi quy
 
 ## Hồ sơ lịch sử
 
-Các báo cáo, workbook và ảnh bằng chứng được tạo cho phiên QA ngày 18/11/2026, phiên bản **V42.9.3**, đã chuyển vào [`archive/2026-11-18-V42.9.3/`](archive/2026-11-18-V42.9.3/). Đây là tài liệu lịch sử, không phải mô tả hiện trạng V42.10.23; xem README gốc để biết tính năng và triển khai hiện hành.
+Các báo cáo, workbook và ảnh bằng chứng được tạo cho phiên QA ngày 18/11/2026, phiên bản **V42.9.3**, đã chuyển vào [`archive/2026-11-18-V42.9.3/`](archive/2026-11-18-V42.9.3/). Đây là tài liệu lịch sử, không phải mô tả hiện trạng V42.10.24; xem README gốc để biết tính năng và triển khai hiện hành.

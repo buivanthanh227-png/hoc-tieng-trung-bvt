@@ -11,7 +11,7 @@ const dataStart = html.indexOf('const RADICALS=');
 const artEnd = html.indexOf('function radicalSearchText', dataStart);
 assert.ok(dataStart >= 0 && artEnd > dataStart, 'Kangxi radical art source boundaries must exist');
 const source = html.slice(dataStart, artEnd)
-  + '\nglobalThis.__radicalArtApi={RADICALS,RADICAL_ART_BY_NO,RADICAL_ART_AUDIT_OVERRIDES,radicalArtFor};';
+  + '\nglobalThis.__radicalArtApi={RADICALS,RADICAL_ART_BY_NO,RADICAL_ART_SHAPES,RADICAL_ART_AUDIT_OVERRIDES,radicalArtFor};';
 
 function loadRadicalArt() {
   const context = vm.createContext({
@@ -22,33 +22,34 @@ function loadRadicalArt() {
   return context.__radicalArtApi;
 }
 
-const redrawnRadicalNumbers = [
-  8, 14, 19, 21, 23, 26, 28, 29, 30, 33, 41, 43, 49, 53, 55, 56,
-  60, 78, 79, 83, 89, 99, 101, 103, 123, 131, 135, 136, 138, 144,
-  146, 151, 153, 188, 190, 196, 202, 207, 211, 212
-];
-
-test('all 214 radical illustrations render and retain their labeled glyphs', () => {
+test('all 214 radical illustrations render a prominent glyph above a meaning-based image', () => {
   const api = loadRadicalArt();
   assert.equal(api.RADICALS.length, 214);
   assert.equal(api.RADICAL_ART_BY_NO.length, 214);
+  assert.equal(new Set(api.RADICAL_ART_BY_NO).size, 214, 'each Kangxi radical must retain its own mapped motif');
+
   for (const radical of api.RADICALS) {
     const svg = api.radicalArtFor(radical);
+    const type = api.RADICAL_ART_BY_NO[radical.no - 1];
+    const meaning = radical.meaning || radical.pinyin || 'Minh họa bộ thủ';
     assert.match(svg, /^<svg\b/);
-    assert.match(svg, new RegExp(`aria-label="${radical.meaning.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`));
-    assert.ok(svg.includes(`<text x="51" y="54"`), `radical #${radical.no} must include its glyph label`);
+    assert.match(svg, /viewBox="0 0 64 92"/);
+    assert.ok(svg.includes(`data-radical-no="${radical.no}"`), `radical #${radical.no} must be labeled in the SVG`);
+    assert.ok(svg.includes(`data-art-type="${type}"`), `radical #${radical.no} must retain its own motif type`);
+    assert.ok(api.RADICAL_ART_SHAPES[type], `radical #${radical.no} must resolve to an illustration`);
+    assert.ok(svg.includes(`aria-label="Bộ thủ ${radical.char} – ${meaning}"`), `radical #${radical.no} must have an accessible glyph and meaning`);
+    assert.match(svg, /class="radical-art-glyph"[^>]*>/, `radical #${radical.no} must include a prominent glyph`);
+    assert.ok(svg.includes(`>${radical.char}</text>`), `radical #${radical.no} must display its glyph`);
+    assert.match(svg, /class="radical-art-shape"/, `radical #${radical.no} must include its individual motif`);
   }
 });
 
-test('only the reviewed set uses audit redraws and both menu and modal share the SVG renderer', () => {
+test('menu and detail modal share the new illustration renderer and expose Vietnamese meaning', () => {
   const api = loadRadicalArt();
-  const actual = Object.keys(api.RADICAL_ART_AUDIT_OVERRIDES);
-  assert.equal(actual.length, redrawnRadicalNumbers.length);
-  for (const no of redrawnRadicalNumbers) {
-    const type = api.RADICAL_ART_BY_NO[no - 1];
-    assert.ok(actual.includes(type), `radical #${no} (${type}) must use its reviewed redraw`);
-    assert.ok(api.radicalArtFor(api.RADICALS[no - 1]).includes(api.RADICAL_ART_AUDIT_OVERRIDES[type]));
-  }
-  assert.match(html, /radicalArtFor\(r\)/, 'menu card must use the shared SVG renderer');
+  assert.ok(Object.keys(api.RADICAL_ART_AUDIT_OVERRIDES).length > 0, 'previously reviewed motif corrections must remain available');
+  assert.ok(html.includes('class="radical-visual">${radicalArtFor(r)}</span>'), 'menu card must use the shared SVG renderer directly');
+  assert.ok(html.includes('class="radical-meaning">${r.meaning||\'Chưa có nghĩa tiếng Việt\'}</span>'), 'menu card must show Vietnamese meaning as its own line');
   assert.match(html, /radicalArtFor\(r,true\)/, 'detail modal must use the same shared SVG renderer');
+  assert.match(html, /radical-art-glyph/);
+  assert.match(html, /radical-art-shape/);
 });

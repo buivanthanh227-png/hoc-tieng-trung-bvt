@@ -6,7 +6,7 @@
 - **Mã nguồn:** https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
 - **Nền tảng:** GitHub Pages, GitHub Actions và PWA Service Worker
 - **Giao diện:** Tiếng Việt; hỗ trợ màn hình di động và máy tính
-- Phiên bản phát hành hiện tại: **V42.10.23**.
+- Phiên bản phát hành hiện tại: **V42.10.24**.
 
 ## Tính năng
 
@@ -130,6 +130,7 @@ Dữ liệu từ điển tích hợp dựa trên [ph0ngp/CVDICT](https://github.
 
 ## Nhật ký cập nhật
 
+- **V42.10.24:** làm mới cách trình bày đủ 214 hình bộ thủ bằng chữ lớn phía trên motif gợi nghĩa, hiển thị riêng Pinyin/nghĩa tiếng Việt, tối ưu lưới điện thoại và làm mới cache offline.
 - **V42.10.23:** phiên bản ứng dụng được khai báo trong `manifest.webmanifest` và đồng bộ trong quy trình Pages.
 - **2026-12-01 (chatbot):** phóng lớn tiêu đề/avatar trong khung chat và dùng logo launcher nền trong suốt; commit `340dd4e`. Bản giao diện chatbot được xác nhận trên desktop/mobile; workflow Pages thành công.
 - **2026-12-01 (tài liệu):** làm rõ danh sách 17 menu, điểm nhấn Menu 1/Menu 3 và khung chat; bổ sung báo cáo tổng quan chức năng và nội dung đăng Zalo. Đây là phần giới thiệu tính năng, không phải xác nhận mọi luồng runtime trên mọi thiết bị.

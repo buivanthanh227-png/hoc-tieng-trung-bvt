@@ -6,9 +6,9 @@ Học Tiếng Trung BVT là ứng dụng web/PWA tiếng Việt để tự học
 
 ## Website và mã nguồn
 
-- Website: https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/
+- Website: https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt
 - Repository: https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
-- Phiên bản ứng dụng theo manifest: V42.10.23
+- Phiên bản ứng dụng theo manifest: V42.10.24
 
 ## Nền tảng
 

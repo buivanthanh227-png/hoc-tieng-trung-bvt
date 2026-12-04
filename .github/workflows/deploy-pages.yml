@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Áp dụng và commit sửa lỗi V42.10.23 vào nguồn main
+      - name: Áp dụng và commit cập nhật V42.10.24 bộ minh họa bộ thủ vào nguồn main
         shell: bash
         run: |
           set -euo pipefail
@@ -45,7 +45,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add index.html
-            git commit -m "Apply V42.10.23 Menu 1 Menu 3 and responsive layout fixes"
+            git commit -m "Apply V42.10.24 Kangxi radical illustration redesign"
             git push origin HEAD:main
           fi
 
@@ -85,29 +85,29 @@ jobs:
           python3 tools/test_requested_ui_20261123_v2.py site/index.html
           # Verify the dictionary starts empty rather than rendering the first ten entries.
           grep -Fq 'if(!hasQuery){filteredIndices=[];}' site/index.html
-          # Synchronize every visible legacy app version in one anchored pass.
+          # Synchronize visible app-version labels only; keep versioned runtime asset paths intact.
           # The previous chained grep/sed logic matched prefixes such as 42.10.1
           # inside 42.10.13, corrupting the version and aborting deployment.
           python3 - <<'PY'
           import json, pathlib, re
           manifest = json.loads(pathlib.Path("manifest.webmanifest").read_text(encoding="utf-8"))
           target = manifest["name"].rsplit("· ", 1)[-1]
-          if target != "V42.10.23":
+          if target != "V42.10.24":
               raise SystemExit(f"Unexpected release version in manifest: {target}")
           path = pathlib.Path("site/index.html")
           html = path.read_text(encoding="utf-8")
-          version_pattern = re.compile(r"(?<![0-9.])42\.(?:9\.[3-9]|10\.[0-9]+)(?![0-9.])")
-          html, replacements = version_pattern.subn("42.10.23", html)
+          version_pattern = re.compile(r"(?<=V)42\.(?:9\.[3-9]|10\.[0-9]+)(?![0-9.])")
+          html, replacements = version_pattern.subn("42.10.24", html)
           if replacements == 0:
               raise SystemExit("No legacy application version found in built HTML")
-          stale_pattern = re.compile(r"(?<![0-9.])42\.(?:9\.[3-9]|10\.(?:[0-9]|1[0-9]))(?![0-9.])")
+          stale_pattern = re.compile(r"(?<=V)42\.(?:9\.[3-9]|10\.(?:[0-9]|1[0-9]|2[0-3]))(?![0-9.])")
           remaining = sorted(set(stale_pattern.findall(html)))
           if remaining:
               raise SystemExit(f"Legacy version strings remain: {remaining}")
-          if html.count("42.10.23") < 1:
-              raise SystemExit("Built HTML does not expose V42.10.23")
+          if html.count("42.10.24") < 1:
+              raise SystemExit("Built HTML does not expose V42.10.24")
           path.write_text(html, encoding="utf-8")
-          print(f"Version synchronization PASS: {replacements} version occurrence(s) → V42.10.23")
+          print(f"Version synchronization PASS: {replacements} version occurrence(s) → V42.10.24")
           PY
           python3 - <<'PY'
           import json, pathlib
@@ -115,7 +115,7 @@ jobs:
           version = manifest["name"].rsplit("· ", 1)[-1]
           readme = pathlib.Path("README.md").read_text(encoding="utf-8")
           sw = pathlib.Path("sw.js").read_text(encoding="utf-8")
-          if version != "V42.10.23":
+          if version != "V42.10.24":
               raise SystemExit(f"Manifest version mismatch: {version}")
           if f"Phiên bản phát hành hiện tại: **{version}**." not in readme:
               raise SystemExit("README version does not match manifest")

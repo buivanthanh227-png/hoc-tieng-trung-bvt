@@ -22,7 +22,7 @@ function metaValue(name, attribute = 'name') {
 }
 
 test('visible app version remains synchronized with the manifest and README', () => {
-  const expected = 'V42.10.23';
+  const expected = 'V42.10.24';
   assert.equal(manifest.name.split('· ').at(-1), expected);
   assert.match(html, new RegExp(`<title>[^<]*${expected.replaceAll('.', '\\.')}<\\/title>`));
   assert.ok(read('README.md').includes(`Phiên bản phát hành hiện tại: **${expected}**.`));
