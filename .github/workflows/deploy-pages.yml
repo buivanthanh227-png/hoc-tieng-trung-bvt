@@ -128,7 +128,7 @@ jobs:
           print("Manifest, README and Service Worker version synchronization: PASS")
           PY
           # Các tài nguyên PWA cốt lõi phải có mặt; thiếu thì dừng deploy.
-          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo-transparent.webp; do
+          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo-transparent.webp data/cvdict-vi-2024-tones-122523.json robots.txt sitemap.xml; do
             if [ ! -f "$required" ]; then
               echo "::error::Thiếu tài nguyên bắt buộc: $required"
               exit 1
@@ -152,6 +152,9 @@ jobs:
           cp bvt-ai-chat-widget.js site/
           mkdir -p site/assets
           cp assets/bvt-ai-chat-widget-logo-transparent.webp site/assets/
+          mkdir -p site/data
+          cp data/cvdict-vi-2024-tones-122523.json site/data/
+          cp robots.txt sitemap.xml site/
           node --check menu3-pinyin-fix-v42.10.23.js
           node --check bvt-ai-chat-widget.js
           python3 tools/test_menu3_runtime_delivery.py site/index.html menu3-pinyin-fix-v42.10.23.js
@@ -213,7 +216,7 @@ jobs:
                   echo "::error::Production vẫn còn Menu 18."
                   exit 1
                 fi
-                for marker in 'BVT_REQUESTED_UI_20261123_V1' 'id="bvt-menu3-modal-equal-font"' '.homework3x-modal-line.is-pinyin .homework3x-modal-value' 'id="bvt-banner-footer-layout-v1"' 'id="bvt-footer-meta-move-v1"' 'id="bvt-menu1-colored-actions-v1' 'if(!hasQuery){filteredIndices=[];}' 'BVT_REQUESTED_UI_20261123_V2' 'id="bvt-banner-footer-layout-v2"' 'id="bvt-footer-meta-move-v2"' "getElementById('bvt-header-clock')" "window.__menu1DictionaryLoaded=function(count,sourceName)" 'BVT_ANDROID_CHROME_SPEECH_FIX_V1' 'id="bvt-unified-17-menu-headings-v2"' 'id="bvt-unified-17-menu-headings-runtime-v2"'; do
+                for marker in 'BVT_REQUESTED_UI_20261123_V1' 'id="bvt-menu3-modal-equal-font"' '.homework3x-modal-line.is-pinyin .homework3x-modal-value' 'id="bvt-banner-footer-layout-v1"' 'id="bvt-footer-meta-move-v1"' 'id="bvt-menu1-colored-actions-v1' 'if(!hasQuery){filteredIndices=[];}' 'BVT_REQUESTED_UI_20261123_V2' 'id="bvt-banner-footer-layout-v2"' 'id="bvt-footer-meta-move-v2"' "getElementById('bvt-header-clock')" "window.__menu1DictionaryLoaded=function(count,sourceName)" 'BVT_ANDROID_CHROME_SPEECH_FIX_V1' 'id="bvt-unified-17-menu-headings-v2"' 'id="bvt-unified-17-menu-headings-runtime-v2"' 'BUNDLED_DICTIONARY_URL' 'og:title' 'rel="canonical"'; do
                   if ! grep -Fq "$marker" <<< "$html"; then
                     echo "::error::Production thiếu cập nhật giao diện: $marker"
                     exit 1
@@ -225,6 +228,10 @@ jobs:
                     exit 1
                   fi
                 done
+                dictionary_json="$(curl --fail --silent --show-error --location --max-time 30 "$BASE_URL/data/cvdict-vi-2024-tones-122523.json")"
+                python3 -c 'import json,sys; rows=json.load(sys.stdin); assert isinstance(rows,list) and len(rows)>=120000, f"Invalid dictionary count: {len(rows) if isinstance(rows,list) else type(rows).__name__}"' <<< "$dictionary_json"
+                curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/sitemap.xml" | grep -Fq 'https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/'
+                curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/robots.txt" | grep -Fq 'Sitemap:'
                 for marker in 'MENU3_UI_COLOR_AND_LOOKUP_FIX_V1' 'id="menu3-independent-lookup-binding"' "BVT_FUNCTION_COLORS.translate3={main:'#0891b2',alt:'#0e7490'};" "button.addEventListener('click',()=>{lookupHomework3x();});" 'BVT_FLAGS_AND_SPLIT_SLOGANS_V3' '.topbar .brand-slogan>span:first-child{grid-column:1!important;grid-row:2!important' '.topbar .brand-slogan>span:last-child{grid-column:3!important;grid-row:2!important' 'id="bvt-dictionary-count-placement"' '#main-tabs .tab[data-tab="dict"] .count-pill' 'homework3x-output-row' 'homework3x-modal-backdrop'; do
                   if ! grep -Fq "$marker" <<< "$html"; then
                     echo "::error::Production thiếu sửa lỗi Menu 3/banner: $marker"

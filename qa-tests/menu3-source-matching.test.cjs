@@ -7,9 +7,7 @@ const test = require('node:test');
 const vm = require('node:vm');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-const dictionaryMatch = html.match(/<script id="embedded-cvdict-data"[^>]*>([\s\S]*?)<\/script>/);
-assert.ok(dictionaryMatch, 'Embedded CVDICT data must be present');
-const dictionary = JSON.parse(dictionaryMatch[1]);
+const dictionary = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
 const algorithmStart = html.indexOf('function pinyin18ToneFromInput(value){');
 const algorithmEnd = html.indexOf('async function machineTranslate(text,source,target){', algorithmStart);
 assert.ok(algorithmStart >= 0 && algorithmEnd > algorithmStart, 'Menu 3 source matcher must be present');

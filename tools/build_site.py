@@ -1,64 +1,88 @@
 #!/usr/bin/env python3
-"""Build the GitHub Pages site by embedding the upstream CVDICT source in HTML."""
+"""Package the current static GitHub Pages site without embedding the dictionary."""
 from __future__ import annotations
-import hashlib
-import re
+import json
 import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "site"
-SLOT = "<!-- EMBEDDED_CVDICT_DATA_SLOT -->"
-ENTRY_RE = re.compile(r"^\S+\s+\S+\s+\[[^\]]+\]\s+/(.+)/\s*(?:#.*)?$")
+DATASET = Path("data/cvdict-vi-2024-tones-122523.json")
 
 
 def main() -> int:
-    if len(sys.argv) != 2:
-        print("Usage: python tools/build_site.py /path/to/CVDICT.u8", file=sys.stderr)
+    html_path = ROOT / "index.html"
+    data_path = ROOT / DATASET
+    if not html_path.is_file() or not data_path.is_file():
+        print("Thiếu index.html hoặc dataset từ điển đã tách riêng.", file=sys.stderr)
         return 2
-    data_path = Path(sys.argv[1])
-    if not data_path.is_file():
-        print(f"Không tìm thấy dữ liệu từ điển: {data_path}", file=sys.stderr)
-        return 2
-    data = data_path.read_text(encoding="utf-8-sig")
-    entries = sum(1 for line in data.splitlines() if ENTRY_RE.match(line))
-    if entries < 120_000:
-        print(f"TỪ CHỐI XUẤT BẢN: chỉ xác nhận được {entries:,} dòng từ hợp lệ; cần ít nhất 120.000.", file=sys.stderr)
+
+    html = html_path.read_text(encoding="utf-8")
+    if "./data/cvdict-vi-2024-tones-122523.json" not in html:
+        print("index.html chưa tham chiếu dataset CVDICT versioned.", file=sys.stderr)
         return 1
-    if re.search(r"</\s*script", data, flags=re.IGNORECASE):
-        print("TỪ CHỐI XUẤT BẢN: dữ liệu chứa chuỗi có thể đóng thẻ script HTML.", file=sys.stderr)
+    if 'id="embedded-cvdict-data"' in html:
+        print("TỪ CHỐI BUILD: HTML còn nhúng dataset CVDICT lớn.", file=sys.stderr)
         return 1
 
-    template_path = ROOT / "index.html"
-    html = template_path.read_text(encoding="utf-8")
-    if html.count(SLOT) != 1:
-        print("Không tìm thấy đúng một vị trí nhúng dữ liệu trong index.html.", file=sys.stderr)
+    try:
+        entries = json.loads(data_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"Không đọc được dataset từ điển: {exc}", file=sys.stderr)
+        return 1
+    if not isinstance(entries, list) or len(entries) < 120_000:
+        count = len(entries) if isinstance(entries, list) else "không phải mảng"
+        print(f"TỪ CHỐI BUILD: dataset chỉ có {count} mục; cần ít nhất 120.000.", file=sys.stderr)
         return 1
 
-    digest = hashlib.sha256(data.encode("utf-8")).hexdigest()[:20]
-    embedded = (
-        f'<script id="embedded-cvdict-data" type="text/plain" data-version="{digest}">\n'
-        + data
-        + '\n</script>'
+    required_files = (
+        "index.html",
+        "manifest.webmanifest",
+        "sw.js",
+        "menu3-pinyin-fix-v42.10.23.js",
+        "bvt-ai-chat-widget.js",
+        "icon.svg",
+        "icon-v41-192.png",
+        "icon-v41-512.png",
+        "apple-touch-icon-v41.png",
+        "robots.txt",
+        "sitemap.xml",
+        str(DATASET),
+        "assets/bvt-ai-chat-widget-logo-transparent.webp",
+        "luyen-so/index.html",
     )
-    built_html = html.replace(SLOT, embedded, 1)
+    missing = [name for name in required_files if not (ROOT / name).is_file()]
+    if missing:
+        print("Thiếu tệp bắt buộc: " + ", ".join(missing), file=sys.stderr)
+        return 1
 
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
-    (OUT / "index.html").write_text(built_html, encoding="utf-8")
-    for name in ("manifest.webmanifest", "icon.svg", "sw.js"):
-        src = ROOT / name
-        if not src.is_file():
-            print(f"Thiếu tệp PWA bắt buộc: {name}", file=sys.stderr)
-            return 1
-        shutil.copy2(src, OUT / name)
+    for name in required_files:
+        source = ROOT / name
+        target = OUT / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+
+    for worker in ("asr-worker.js", "asr-voice-worker.js", "asr-cloudflare-worker.js", "ocr-worker.js"):
+        source = ROOT / worker
+        if source.is_file():
+            shutil.copy2(source, OUT / worker)
+    if (ROOT / "audio/pinyin").is_dir():
+        (OUT / "audio").mkdir(exist_ok=True)
+        shutil.copytree(ROOT / "audio/pinyin", OUT / "audio/pinyin", dirs_exist_ok=True)
+    shutil.copytree(ROOT / "luyen-so", OUT / "luyen-so", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
-    print(f"Đã xác nhận {entries:,} dòng CVDICT hợp lệ.")
-    print(f"Phiên bản dữ liệu SHA-256: {digest}")
-    print(f"Đã tạo {OUT / 'index.html'} ({(OUT / 'index.html').stat().st_size / 1024 / 1024:.2f} MiB).")
-    print("Từ điển được nhúng trực tiếp trong index.html được xuất bản; không cần tải CVDICT từ nguồn ngoài khi mở ứng dụng.")
+
+    manifest = json.loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))
+    version = manifest.get("name", "").rsplit("· ", 1)[-1]
+    print(f"Đã đóng gói {len(entries):,} mục CVDICT trong JSON riêng.")
+    print(f"Phiên bản ứng dụng: {version}.")
+    print(f"HTML shell: {(OUT / 'index.html').stat().st_size:,} byte.")
+    print(f"JSON từ điển: {(OUT / DATASET).stat().st_size:,} byte.")
+    print(f"Artifact thủ công: {OUT}")
     return 0
 
 

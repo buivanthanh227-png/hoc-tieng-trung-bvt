@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-28-ai-chat-v16-20261201';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-23-dict-lazy-ai-chat-v16-20261204';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
@@ -31,7 +31,11 @@ const OPTIONAL_APP_FILES = [
   './assets/ai-assistant-logo.jpg',
   './assets/bvt-ai-chat-widget-logo-transparent.webp'
 ];
-const APP_FILES = REQUIRED_APP_FILES.concat(OPTIONAL_APP_FILES);
+// Large datasets are cached only when the app requests them, never during SW install.
+const RUNTIME_CACHE_FILES = [
+  './data/cvdict-vi-2024-tones-122523.json'
+];
+const APP_FILES = REQUIRED_APP_FILES.concat(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES);
 const INDEX_URL = new URL('index.html', self.registration.scope).href;
 
 async function injectMenu3RuntimeFix(response) {
@@ -194,7 +198,8 @@ self.addEventListener('fetch', event => {
   }
 
   event.respondWith((async () => {
-    const cached = await caches.match(request);
+    const forceNetwork = request.cache === 'reload' || request.cache === 'no-cache';
+    const cached = forceNetwork ? undefined : await caches.match(request);
     if (cached) return cached;
     const response = await fetch(request);
     if (response.ok && APP_FILES.some(file => new URL(file, self.registration.scope).href === url.href)) {

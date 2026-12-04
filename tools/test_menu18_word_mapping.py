@@ -9,10 +9,12 @@ if len(sys.argv) != 2:
     raise SystemExit("Usage: test_menu18_word_mapping.py <site/index.html>")
 
 html = Path(sys.argv[1]).read_text(encoding="utf-8")
-match = re.search(r'<script id="embedded-cvdict-data"[^>]*>(.*?)</script>', html, re.S)
-if not match:
-    raise SystemExit("Embedded CVDICT dataset not found")
-dictionary = json.loads(match.group(1))
+site_data = Path(sys.argv[1]).resolve().parent / "data/cvdict-vi-2024-tones-122523.json"
+source_data = Path(__file__).resolve().parents[1] / "data/cvdict-vi-2024-tones-122523.json"
+dataset = site_data if site_data.exists() else source_data
+if not dataset.exists():
+    raise SystemExit(f"External CVDICT dataset not found: {dataset}")
+dictionary = json.loads(dataset.read_text(encoding="utf-8"))
 if len(dictionary) < 120_000:
     raise SystemExit(f"Unexpectedly small CVDICT dataset: {len(dictionary)}")
 

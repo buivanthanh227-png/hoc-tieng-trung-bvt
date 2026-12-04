@@ -8,7 +8,7 @@ const vm = require('node:vm');
 
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const dictionary = JSON.parse(html.match(/<script id="embedded-cvdict-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
+const dictionary = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
 
 function sliceBetween(startMarker, endMarker) {
   const start = html.indexOf(startMarker);

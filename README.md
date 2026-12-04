@@ -62,17 +62,19 @@ Sau đó mở `http://localhost:8000/`. Không cần cài package Node.js cho b�
 
 | Đường dẫn | Chức năng / ghi chú |
 |---|---|
-| `index.html` | Entry point ứng dụng chính; giao diện, CSS/JavaScript nhúng và dữ liệu từ điển. |
+| `index.html` | Entry point ứng dụng chính; giao diện, CSS/JavaScript nhúng và bộ từ cơ bản. Dataset đầy đủ được tải nền từ file riêng. |
+| `data/cvdict-vi-2024-tones-122523.json` | Dataset CVDICT hơn 122.000 mục; tải sau first paint, runtime-cache qua Service Worker và lưu IndexedDB theo version. |
 | `menu3-pinyin-fix-v42.10.23.js` | Runtime bổ trợ Menu 3, nạp trực tiếp và qua Service Worker. |
 | `luyen-so/index.html` | Ứng dụng luyện số độc lập, được xuất bản tại `/luyen-so/`. |
-| `sw.js` | PWA Service Worker: shell offline, cache điều hướng, asset và âm thanh Pinyin. |
+| `sw.js` | PWA Service Worker: precache shell nhỏ, cache tài nguyên tùy chọn/dictionary theo request, cache điều hướng và âm thanh Pinyin. |
 | `manifest.webmanifest`, `icon.svg`, `*-v41*.png` | Metadata cài PWA và biểu tượng ứng dụng. |
+| `sitemap.xml`, `robots.txt` | Sitemap/crawler guidance cho URL project trên GitHub Pages; robots ở URL dự án không thay thế robots.txt tại gốc hostname GitHub Pages. |
 | `audio/pinyin/` | Kho MP3 Pinyin; tên tệp được tạo động ở runtime và được dùng làm nguồn local/fallback. Giữ `ATTRIBUTION.txt` cùng corpus. |
 | `asr-worker.js`, `asr-voice-worker.js` | Worker xử lý nhận diện giọng nói cục bộ; worker thứ hai hiện được đóng gói/cache nhưng không tìm thấy call site trực tiếp trong entry point, nên được giữ để tương thích. |
 | `asr-cloudflare-worker.js`, `ocr-worker.js` | Mã nguồn Cloudflare Worker cho dịch vụ ASR/dịch và OCR. |
 | `asr-cloudflare-worker-fixed.js` | Bản nguồn tương thích cũ, không được tham chiếu bởi luồng ứng dụng hoặc workflow Pages hiện tại; giữ nguyên vì chưa xác minh được liệu có được triển khai/quản lý thủ công bên ngoài repo hay không. |
 | `.github/workflows/` | Workflow xuất bản GitHub Pages, kiểm thử Service Worker/Menu 3, kiểm tra mapping và bổ sung audio Pinyin. |
-| `tools/` | Script chuẩn bị build, patch/check HTML và test Python; một số được gọi bởi CI, không xóa chỉ dựa trên tên hoặc việc không có import runtime. `build_site.py` là đường build thủ công riêng, không phải workflow Pages hiện hành. |
+| `tools/` | Script chuẩn bị build, patch/check HTML và test Python; một số được gọi bởi CI, không xóa chỉ dựa trên tên hoặc việc không có import runtime. `build_site.py` đóng gói dataset JSON riêng cho đường build thủ công, không phải workflow Pages hiện hành. |
 | `qa-tests/` | Bộ regression tests Node.js dùng `node:test`. |
 | `QA-REPORTS/README.md` | Hướng dẫn chạy và phạm vi kiểm thử hiện tại. |
 | `QA-REPORTS/2026-12-01-feature-overview.md` | Tổng quan chức năng 17 menu và boxchat; không phải kiểm toán lỗi. |
@@ -95,13 +97,13 @@ Chạy kiểm tra cú pháp toàn bộ script Python trong `tools/`:
 python3 -m py_compile tools/*.py
 ```
 
-GitHub Actions chạy các kiểm tra tương ứng khi thay đổi mã nguồn. Các bài test hiện tại là regression/unit tests, không thay thế việc kiểm thử trực tiếp trên trình duyệt, thiết bị, camera, microphone, accessibility hay HTTP security headers.
+GitHub Actions chạy các kiểm tra tương ứng khi thay đổi mã nguồn, bao gồm đồng bộ phiên bản, dataset/URL/metadata và asset deploy. [Checklist smoke test phát hành V42.10.23](QA-REPORTS/2026-12-04-V42.10.23-release-smoke-checklist.md) ghi các bước cần chạy trên iOS Safari, Android Chrome, mic/camera, offline và accessibility. Các bài test Node là regression/unit tests; không thay thế kiểm thử thiết bị thật, trình đọc màn hình hoặc HTTP security headers.
 
 ## Build và triển khai
 
 ### Website GitHub Pages
 
-Push lên nhánh `main` hoặc chạy thủ công workflow **Build and deploy Học Tiếng Trung** tại `.github/workflows/deploy-pages.yml`. Workflow áp dụng các bước kiểm tra/patch tương thích, chạy regression tests, chuẩn bị thư mục `site/`, xác minh các tệp bắt buộc và triển khai GitHub Pages. Sau triển khai, workflow kiểm tra `build-info.json` để xác nhận commit đang chạy.
+Push lên nhánh `main` hoặc chạy thủ công workflow **Build and deploy Học Tiếng Trung** tại `.github/workflows/deploy-pages.yml`. Workflow áp dụng các bước kiểm tra/patch tương thích, chạy regression tests, chuẩn bị thư mục `site/` (bao gồm JSON từ điển, sitemap và robots), xác minh các tệp bắt buộc và triển khai GitHub Pages. Sau triển khai, workflow kiểm tra `build-info.json`, dataset, sitemap và robots trên production để xác nhận commit/tài nguyên.
 
 Không chỉnh `site/` như nguồn chính: đây là artifact do workflow tạo. Thay đổi ứng dụng cần được thực hiện trên các tệp nguồn ở gốc repo (và cập nhật kiểm thử/cache nếu thích hợp).
 
@@ -118,7 +120,7 @@ GitHub Pages workflow **không triển khai Cloudflare Workers**. Repo không c�
 
 ## PWA, cache và dữ liệu
 
-Service Worker precache shell cốt lõi, cache tài nguyên tùy chọn và dùng cache riêng cho âm thanh Pinyin. Sau khi xuất bản, ứng dụng thường tự nhận phiên bản mới khi Service Worker cập nhật. Nếu vẫn thấy nội dung cũ, thử tải lại trang hoặc đóng/mở ứng dụng; chỉ xóa dữ liệu trang web khi cần thiết vì việc đó có thể xóa dữ liệu lưu cục bộ của người dùng. Không cần deploy lại Cloudflare Worker nếu chỉ sửa giao diện/tài liệu hoặc asset Pages.
+Service Worker precache shell cốt lõi, không precache dataset lớn trong install, và cache dictionary theo request đầu tiên; IndexedDB cũng lưu dataset kèm version để mở nhanh/offline. Lần mở đầu cần mạng để tải dữ liệu đầy đủ; nếu tải lỗi app vẫn có bộ từ cơ bản và nút thử lại. Offline đầy đủ được hỗ trợ sau khi JSON đã được tải/cache trên thiết bị/trình duyệt đó. Sau khi xuất bản, ứng dụng thường tự nhận phiên bản mới khi Service Worker cập nhật. Nếu vẫn thấy nội dung cũ, thử tải lại trang hoặc đóng/mở ứng dụng; chỉ xóa dữ liệu trang web khi cần thiết vì việc đó có thể xóa dữ liệu lưu cục bộ của người dùng. Không cần deploy lại Cloudflare Worker nếu chỉ sửa giao diện/tài liệu hoặc asset Pages.
 
 Ứng dụng không yêu cầu đăng nhập cho các chức năng cốt lõi. Dữ liệu do một tính năng lưu bằng bộ nhớ trình duyệt có thể chỉ tồn tại trên thiết bị/trình duyệt đó. Một số chức năng gửi yêu cầu đến dịch vụ bên ngoài; cân nhắc nội dung đầu vào trước khi sử dụng.
 

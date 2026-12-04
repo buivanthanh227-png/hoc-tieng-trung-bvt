@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for V2 banner/footer and embedded dictionary integrity."""
+"""Regression tests for V2 banner/footer and external dictionary integrity."""
 from pathlib import Path
 import json,sys,subprocess,tempfile
 if len(sys.argv)!=2: raise SystemExit("Usage: test_requested_ui_20261123_v2.py <site/index.html>")
@@ -29,23 +29,25 @@ required=[
  "window.dictionary=dictionary;",
 
  "out[write++]=raw",
- "parsed=null;setDictionary(rows,'CVDICT Trung–Việt nhúng sẵn')",
+ "const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523'",
+ "const BUNDLED_DICTIONARY_URL='./data/cvdict-vi-2024-tones-122523.json'",
+ "async function loadBundledDictionary",
  "init().catch(error=>",
  "setDictionary(buildSeed(),'Bộ từ cơ bản dự phòng')",
 
  "window.__menu1DictionaryLoaded(dictionary.length,'bộ từ cơ bản dự phòng')",
  "window.__menu1DictionaryLoaded=function(count,sourceName)",
  "window.__menu1DictionaryLoadedCount",
- "$('dict-status').hidden=false;",
- 'id="embedded-cvdict-data"',
+ "status.hidden=false;status.className='source-status ok'",
 ]
 for marker in required:
  if marker not in h: raise SystemExit("Missing V2 regression marker: "+marker)
-start=h.index('id="embedded-cvdict-data"')
-tag_end=h.index(">",start)
-end=h.index("</script>",tag_end)
-rows=json.loads(h[tag_end+1:end])
-if len(rows)<120000: raise SystemExit(f"Embedded dictionary has only {len(rows)} rows")
+site_data=Path(sys.argv[1]).resolve().parent/'data/cvdict-vi-2024-tones-122523.json'
+source_data=Path(__file__).resolve().parents[1]/'data/cvdict-vi-2024-tones-122523.json'
+dataset=site_data if site_data.exists() else source_data
+if not dataset.exists(): raise SystemExit(f"External dictionary asset missing: {dataset}")
+rows=json.loads(dataset.read_text(encoding='utf-8'))
+if len(rows)<120000: raise SystemExit(f"External dictionary has only {len(rows)} rows")
 if len([x for x in rows if isinstance(x,list) and len(x)>=4])<120000:
  raise SystemExit("Embedded dictionary contains malformed rows")
 if 'BVT_REQUESTED_UI_20261123_V1' not in h:
@@ -78,4 +80,4 @@ subprocess.run(["node",runtime_path],check=True)
 if h.count('class="brand-flag"')!=2: raise SystemExit("Expected exactly two flag cards")
 if '--bvt-slogan-offset:' in h: raise SystemExit("Legacy offset-based slogan positioning remains")
 if '.topbar .brand .brand-slogan{\n display:flex!important' in h: raise SystemExit("Slogans must be grid children, not a flex container")
-print(f"V2 regression checks PASS: {len(rows):,} embedded dictionary entries.")
+print(f"V2 regression checks PASS: {len(rows):,} external dictionary entries.")

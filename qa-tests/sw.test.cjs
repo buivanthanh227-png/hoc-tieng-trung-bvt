@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-28-radical-analysis-fix-20261128';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-23-dict-lazy-ai-chat-v16-20261204';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -17,6 +17,7 @@ function createHarness(options = {}) {
   const warnings = [];
   const failedAssets = new Set(options.failedAssets || []);
   let offline = Boolean(options.offline);
+  let dictionaryBody = options.dictionaryBody || '["old-dictionary"]';
 
   const toUrl = input => typeof input === 'string'
     ? new URL(input, WORKER_URL).href
@@ -26,12 +27,13 @@ function createHarness(options = {}) {
     const url = toUrl(input);
     if (offline) throw new TypeError('Network unavailable');
     if (failedAssets.has(url)) return new Response('Not Found', { status: 404 });
-    const body = url.includes('/luyen-so/')
-      ? 'LUYEN_SO_DOCUMENT'
-      : (options.homeHtml || 'HOME_DOCUMENT');
+    const isDictionary = url.includes('/data/cvdict-vi-2024-tones-122523.json');
+    const body = isDictionary
+      ? dictionaryBody
+      : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT'));
     return new Response(body, {
       status: 200,
-      headers: { 'Content-Type': 'text/html; charset=utf-8' }
+      headers: { 'Content-Type': isDictionary ? 'application/json' : 'text/html; charset=utf-8' }
     });
   };
 
@@ -100,6 +102,7 @@ function createHarness(options = {}) {
     entries,
     warnings,
     setOffline(value) { offline = Boolean(value); },
+    setDictionaryBody(value) { dictionaryBody = value; },
     async install() {
       let pending;
       listeners.get('install')({ waitUntil(value) { pending = value; } });
@@ -117,6 +120,12 @@ function createHarness(options = {}) {
         request,
         respondWith(value) { pending = value; }
       });
+      return pending;
+    },
+    async requestAsset(url, cache = 'default') {
+      let pending;
+      const request = new Request(url, { method: 'GET', cache });
+      listeners.get('fetch')({ request, respondWith(value) { pending = value; } });
       return pending;
     }
   };
@@ -160,6 +169,29 @@ test('offline navigation serves the matching document and never substitutes home
 });
 
 
+test('large bundled dictionary is lazy-cached, refresh bypasses stale cache, and latest data works offline', async () => {
+  const dictionaryUrl = new URL('data/cvdict-vi-2024-tones-122523.json', SCOPE).href;
+  const harness = createHarness();
+
+  await harness.install();
+  assert.equal(harness.entries.has(dictionaryUrl), false, 'large dictionary must not delay app-shell installation');
+
+  const onlineResponse = await harness.requestAsset(dictionaryUrl);
+  assert.equal(onlineResponse.status, 200);
+  assert.equal(await onlineResponse.text(), '["old-dictionary"]');
+  assert.equal(harness.entries.has(dictionaryUrl), true, 'requested dictionary should be saved to runtime cache');
+
+  harness.setDictionaryBody('["new-dictionary"]');
+  const refreshedResponse = await harness.requestAsset(dictionaryUrl, 'reload');
+  assert.equal(refreshedResponse.status, 200);
+  assert.equal(await refreshedResponse.text(), '["new-dictionary"]', 'cache: reload should fetch the versioned asset from network');
+
+  harness.setOffline(true);
+  const offlineResponse = await harness.requestAsset(dictionaryUrl);
+  assert.equal(offlineResponse.status, 200);
+  assert.equal(await offlineResponse.text(), '["new-dictionary"]');
+});
+
 test('Service Worker keeps Menu 3 runtime injection independent and cache-busted', () => {
   assert.match(SOURCE, /const patchUrl = new URL\('menu3-pinyin-fix-v42\.10\.23\.js\?v=42\.10\.23-racefix-20261127'/);
   assert.match(SOURCE, /const scriptTag = '<script id="bvt-v421023-menu3-runtime" src="'/);
@@ -168,7 +200,9 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
 });
 
 test('Service Worker cache namespace is bumped for the isolated AI tutor widget and logo', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-28-ai-chat-v16-20261201/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-23-dict-lazy-ai-chat-v16-20261204/);
+  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json'/);
+  assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
   assert.match(SOURCE, /ai-chat-v16-20261201/);
