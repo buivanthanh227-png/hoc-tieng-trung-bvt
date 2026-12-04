@@ -24,14 +24,19 @@ function metaValue(name, attribute = 'name') {
 test('visible app version remains synchronized with the manifest and README', () => {
   const expected = 'V42.10.24';
   assert.equal(manifest.name.split('· ').at(-1), expected);
-  assert.match(html, new RegExp(`<title>[^<]*${expected.replaceAll('.', '\\.')}<\\/title>`));
+  const expectedTitle = `Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · ${expected}`;
+  assert.equal(html.match(/<title>([^<]+)<\/title>/)?.[1], expectedTitle);
+  assert.equal(metaValue('og:title', 'property'), expectedTitle);
+  assert.equal(metaValue('twitter:title'), expectedTitle);
   assert.ok(html.includes('<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản V42.10.24</strong></div>'));
   assert.ok(read('README.md').includes(`Phiên bản phát hành hiện tại: **${expected}**.`));
   assert.ok(workflow.includes(`if target != "${expected}"`));
   assert.ok(workflow.includes('title_pattern.subn'));
+  assert.ok(workflow.includes('og_title_pattern.subn'));
+  assert.ok(workflow.includes('twitter_title_pattern.subn'));
   assert.ok(workflow.includes('footer_pattern.subn'));
   assert.ok(!workflow.includes('version_pattern.subn'), 'do not rewrite historical/runtime versions across the whole HTML artifact');
-  assert.ok(html.includes('menu3-pinyin-fix-v42.10.23.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
+  assert.ok(html.includes('menu3-pinyin-fix-v42.10.24.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
 });
 
 test('dictionary is an external versioned asset and not embedded in the HTML', () => {

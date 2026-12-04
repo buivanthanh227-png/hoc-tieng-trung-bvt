@@ -82,7 +82,7 @@ GitHub Actions chạy regression tests và các kiểm tra đóng gói/triển k
 |---|---|
 | `index.html` | Entry point ứng dụng chính; phần lớn giao diện và logic trình duyệt. |
 | `data/cvdict-vi-2024-tones-122523.json` | Dataset từ điển CVDICT (122.523 mục), tải riêng thay vì nhúng vào HTML; Service Worker/IndexedDB lưu dữ liệu đã tải trên thiết bị. |
-| `menu3-pinyin-fix-v42.10.23.js` | Runtime đang dùng cho Menu 3; phiên bản `42.10.23` ở đây là mã thành phần/URL, không phải phiên bản ứng dụng. Được nạp trực tiếp và qua Service Worker; không đổi tên nếu chưa cập nhật mọi tham chiếu và kiểm thử. |
+| `menu3-pinyin-fix-v42.10.24.js` | Runtime đang dùng cho Menu 3; phiên bản `42.10.23` ở đây là mã thành phần/URL, không phải phiên bản ứng dụng. Được nạp trực tiếp và qua Service Worker; không đổi tên nếu chưa cập nhật mọi tham chiếu và kiểm thử. |
 | `sw.js`, `manifest.webmanifest` | Service Worker, cài PWA, precache tài nguyên và cache theo từng nhóm dữ liệu. |
 | `icon.svg`, `icon-v41-192.png`, `icon-v41-512.png`, `apple-touch-icon-v41.png` | Biểu tượng được tham chiếu bởi HTML/manifest/workflow; `v41` là định danh tên tệp tài sản, không phải release hiện tại. |
 | `luyen-so/index.html` | Trang luyện số độc lập được xuất bản tại `/luyen-so/`. |
@@ -125,7 +125,7 @@ Phiên bản phát hành của ứng dụng hiện là **V42.10.24**. Các trư�
 
 Không ép mọi chuỗi số trong repo về V42.10.24:
 
-- `menu3-pinyin-fix-v42.10.23.js` là runtime Menu 3 đang hoạt động với URL được nhiều thành phần kiểm tra; giữ định danh riêng cho đến khi có thay thế được kiểm thử đồng bộ.
+- `menu3-pinyin-fix-v42.10.24.js` là runtime Menu 3 đang hoạt động với URL được nhiều thành phần kiểm tra; giữ định danh riêng cho đến khi có thay thế được kiểm thử đồng bộ.
 - Tên icon `*-v41*`, tên dataset/cache và ngày tương thích Cloudflare định danh tài sản/dữ liệu hoặc cấu hình thành phần, không phải release ứng dụng.
 - Báo cáo/checklist có V42.10.23, V42.10.22 hoặc V42.9.3 ghi lại phiên bản đã kiểm thử; giữ nguyên để bảo toàn lịch sử và phạm vi bằng chứng.
 

@@ -47,7 +47,7 @@ function boot() {
     sliceBetween('function looksLikeVietnamese3x(raw){', 'async function machineTranslate3x(text,source,target,options={}){'),
     sliceBetween('function looksLikePinyin3x(raw,local){', 'async function acceptPinyinComposition3x(')
   ].join('\n'), context, { timeout: 20000 });
-  vm.runInContext(fs.readFileSync(path.join(root, 'menu3-pinyin-fix-v42.10.23.js'), 'utf8'), context, { timeout: 20000 });
+  vm.runInContext(fs.readFileSync(path.join(root, 'menu3-pinyin-fix-v42.10.24.js'), 'utf8'), context, { timeout: 20000 });
   return context;
 }
 

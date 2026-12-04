@@ -6,7 +6,7 @@ const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
 
-const runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.23.js'), 'utf8');
+const runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.24.js'), 'utf8');
 
 function getSpeakText() {
   const start = runtime.indexOf('const speakText=(value,locale)=>{');

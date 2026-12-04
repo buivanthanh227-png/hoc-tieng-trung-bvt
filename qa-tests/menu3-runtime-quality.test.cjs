@@ -5,7 +5,7 @@ const path=require('node:path');
 const vm=require('node:vm');
 const test=require('node:test');
 
-const runtime=fs.readFileSync(path.join(__dirname,'..','menu3-pinyin-fix-v42.10.23.js'),'utf8');
+const runtime=fs.readFileSync(path.join(__dirname,'..','menu3-pinyin-fix-v42.10.24.js'),'utf8');
 
 function loadRuntime(){
   const syllables=new Set(['zuo','tian','zou','ti','an','ni','qing','wo','he','cha','le','nv','nu','nve','lve','lu']);

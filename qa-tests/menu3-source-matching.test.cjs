@@ -142,7 +142,7 @@ test('whole-sentence candidate meanings are not assembled from isolated gloss fr
 });
 
 test('Menu 3 lookup delegates to complete 10-per-page results with sentence-level meanings', () => {
-  const runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.23.js'), 'utf8');
+  const runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.24.js'), 'utf8');
   const renderStart = html.indexOf('async function renderHomework3xCandidates(candidates){');
   const renderEnd = html.indexOf('function looksLikeVietnamese3x(raw){', renderStart);
   assert.ok(renderStart >= 0 && renderEnd > renderStart);

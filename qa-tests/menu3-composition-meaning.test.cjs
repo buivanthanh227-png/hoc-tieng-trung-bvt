@@ -8,7 +8,7 @@ const vm = require('node:vm');
 
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const runtime = fs.readFileSync(path.join(root, 'menu3-pinyin-fix-v42.10.23.js'), 'utf8');
+const runtime = fs.readFileSync(path.join(root, 'menu3-pinyin-fix-v42.10.24.js'), 'utf8');
 
 function extract(start, end) {
   const from = html.indexOf(start);

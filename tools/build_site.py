@@ -40,7 +40,7 @@ def main() -> int:
         "index.html",
         "manifest.webmanifest",
         "sw.js",
-        "menu3-pinyin-fix-v42.10.23.js",
+        "menu3-pinyin-fix-v42.10.24.js",
         "bvt-ai-chat-widget.js",
         "icon.svg",
         "icon-v41-192.png",

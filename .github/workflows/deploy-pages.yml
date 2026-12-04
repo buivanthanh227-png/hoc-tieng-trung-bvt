@@ -73,7 +73,7 @@ jobs:
           # Menu 18, banner, footer hoặc bộ nạp từ điển.
           cp index.html site/
           node --test qa-tests/*.test.cjs
-          python3 tools/test_menu3_full_results.py site/index.html menu3-pinyin-fix-v42.10.23.js
+          python3 tools/test_menu3_full_results.py site/index.html menu3-pinyin-fix-v42.10.24.js
           python3 -m py_compile tools/*.py
           python3 tools/test_menu18_word_mapping.py site/index.html
           python3 tools/test_menu3_clone.py site/index.html
@@ -96,17 +96,24 @@ jobs:
           path = pathlib.Path("site/index.html")
           html = path.read_text(encoding="utf-8")
           title_pattern = re.compile(r"(<title\b[^>]*>[^<]*?)(V\d+\.\d+\.\d+)(</title>)")
+          og_title_pattern = re.compile(r'(<meta property="og:title" content="[^"]*?)(V\d+\.\d+\.\d+)(">)')
+          twitter_title_pattern = re.compile(r'(<meta name="twitter:title" content="[^"]*?)(V\d+\.\d+\.\d+)(">)')
           footer_pattern = re.compile(r'(<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản )V\d+\.\d+\.\d+(</strong></div>)')
           html, title_replacements = title_pattern.subn(lambda match: f"{match.group(1)}{target}{match.group(3)}", html, count=1)
+          html, og_title_replacements = og_title_pattern.subn(lambda match: f"{match.group(1)}{target}{match.group(3)}", html, count=1)
+          html, twitter_title_replacements = twitter_title_pattern.subn(lambda match: f"{match.group(1)}{target}{match.group(3)}", html, count=1)
           html, footer_replacements = footer_pattern.subn(lambda match: f"{match.group(1)}{target}{match.group(2)}", html, count=1)
-          if title_replacements != 1 or footer_replacements != 1:
-              raise SystemExit(f"Expected one visible title and footer version label; got title={title_replacements}, footer={footer_replacements}")
-          if f"<title>HỌC TIẾNG TRUNG · {target}</title>" not in html:
-              raise SystemExit("Built HTML title does not expose the manifest release version")
+          if title_replacements != 1 or og_title_replacements != 1 or twitter_title_replacements != 1 or footer_replacements != 1:
+              raise SystemExit(f"Expected one browser title, two share titles and footer version; got title={title_replacements}, og={og_title_replacements}, twitter={twitter_title_replacements}, footer={footer_replacements}")
+          share_title = f"Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · {target}"
+          if f"<title>{share_title}</title>" not in html:
+              raise SystemExit("Built browser title does not match the manifest release title")
+          if f'property="og:title" content="{share_title}"' not in html or f'name="twitter:title" content="{share_title}"' not in html:
+              raise SystemExit("Built share titles do not match the browser title and manifest release version")
           if f"Phiên bản {target}</strong>" not in html:
               raise SystemExit("Built HTML footer does not expose the manifest release version")
           path.write_text(html, encoding="utf-8")
-          print(f"Visible release labels synchronized to {target}; historical comments and component paths preserved")
+          print(f"Browser/share titles and footer version synchronized to {target}; historical comments and component paths preserved")
           PY
           python3 - <<'PY'
           import json, pathlib
@@ -122,12 +129,12 @@ jobs:
           cache_match = re.search(r"""const CACHE_NAME = ['"]hoc-trung-app-shell-v[0-9][^'"]*['"]""", sw)
           if not cache_match:
               raise SystemExit("Service Worker app-shell cache namespace is missing or invalid")
-          if "menu3-pinyin-fix-v42.10.23.js" not in sw or "injectMenu3RuntimeFix" not in sw:
+          if "menu3-pinyin-fix-v42.10.24.js" not in sw or "injectMenu3RuntimeFix" not in sw:
               raise SystemExit("Service Worker chưa nạp bản sửa Pinyin của Menu 3")
           print("Manifest, README and Service Worker version synchronization: PASS")
           PY
           # Các tài nguyên PWA cốt lõi phải có mặt; thiếu thì dừng deploy.
-          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.23.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo-transparent.webp data/cvdict-vi-2024-tones-122523.json robots.txt sitemap.xml; do
+          for required in manifest.webmanifest sw.js luyen-so/index.html menu3-pinyin-fix-v42.10.24.js bvt-ai-chat-widget.js assets/bvt-ai-chat-widget-logo-transparent.webp data/cvdict-vi-2024-tones-122523.json robots.txt sitemap.xml; do
             if [ ! -f "$required" ]; then
               echo "::error::Thiếu tài nguyên bắt buộc: $required"
               exit 1
@@ -147,16 +154,16 @@ jobs:
           done
 
           cp sw.js site/
-          cp menu3-pinyin-fix-v42.10.23.js site/
+          cp menu3-pinyin-fix-v42.10.24.js site/
           cp bvt-ai-chat-widget.js site/
           mkdir -p site/assets
           cp assets/bvt-ai-chat-widget-logo-transparent.webp site/assets/
           mkdir -p site/data
           cp data/cvdict-vi-2024-tones-122523.json site/data/
           cp robots.txt sitemap.xml site/
-          node --check menu3-pinyin-fix-v42.10.23.js
+          node --check menu3-pinyin-fix-v42.10.24.js
           node --check bvt-ai-chat-widget.js
-          python3 tools/test_menu3_runtime_delivery.py site/index.html menu3-pinyin-fix-v42.10.23.js
+          python3 tools/test_menu3_runtime_delivery.py site/index.html menu3-pinyin-fix-v42.10.24.js
 
           # Copy optional worker scripts when present so source paths and
           # Service Worker precache paths resolve to published files.
@@ -243,7 +250,7 @@ jobs:
                   exit 1
                 fi
 
-                patch_js="$(curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/menu3-pinyin-fix-v42.10.23.js")"
+                patch_js="$(curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/menu3-pinyin-fix-v42.10.24.js")"
                 for marker in 'font-size:clamp(21px,5.2vw,27px)!important' 'window.renderHomework3xCandidatesV421023=renderCandidates' 'const token=++renderToken;let page=0;const pageSize=10' 'translators.push(()=>window.machineTranslate3x(hanzi,'\''zh-CN'\'','\''vi'\''))' 'window.openHomework3xCandidateModal(item,index,complete.length)' 'data-copy="hanzi"' 'data-copy="pinyin"' 'data-copy="meaning"' 'data-menu3-speak="zh"' 'data-menu3-speak="vi"'; do
                   if ! grep -Fq "$marker" <<< "$patch_js"; then
                     echo "::error::Production thiếu hiển thị kết quả đầy đủ hoặc hộp thoại Menu 3: $marker"
@@ -255,7 +262,7 @@ jobs:
                   exit 1
                 fi
                 live_sw="$(curl --fail --silent --show-error --location --max-time 15 "$BASE_URL/sw.js")"
-                if ! grep -Fq "menu3-pinyin-fix-v42.10.23.js" <<< "$live_sw"; then
+                if ! grep -Fq "menu3-pinyin-fix-v42.10.24.js" <<< "$live_sw"; then
                   echo "::error::Production Service Worker chưa nạp Menu 3 Pinyin hotfix."
                   exit 1
                 fi

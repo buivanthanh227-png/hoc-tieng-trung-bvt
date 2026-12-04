@@ -103,5 +103,5 @@ test('Footer clock is centered, enlarged and red without changing release versio
 test('The banner still has two flags and the app version is unchanged',()=>{
  assert.equal((html.match(/class="brand-flag"/g)||[]).length,2);
  assert.equal((html.match(/id="count-pill"/g)||[]).length,1);
- assert.ok(html.includes('<title>HỌC TIẾNG TRUNG · V42.10.24</title>'));
+ assert.ok(html.includes('<title>Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · V42.10.24</title>'));
 });

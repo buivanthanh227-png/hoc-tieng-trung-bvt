@@ -1,0 +1,111 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+const vm = require('node:vm');
+
+const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+const menu3Runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.24.js'), 'utf8');
+
+function sourceFunction(signature, endMarker) {
+  const start = html.indexOf(signature);
+  const end = html.indexOf(endMarker, start);
+  assert.ok(start >= 0 && end > start, `Missing function source: ${signature}`);
+  return html.slice(start, end + 2);
+}
+
+test('primary navigation remains exactly 17 menus and does not add Menu 18', () => {
+  const nav = html.match(/<nav id="main-tabs"[\s\S]*?<\/nav>/)?.[0];
+  assert.ok(nav, 'primary navigation must exist');
+  const buttons = [...nav.matchAll(/<button\b[^>]*class="[^"]*\btab\b[^"]*"[^>]*data-tab="([^"]+)"/g)];
+  assert.equal(buttons.length, 17);
+  assert.deepEqual(buttons.map((match, index) => Number(nav.slice(match.index).match(/<span class="tab-number"[^>]*>(\d+)<\/span>/)?.[1])), Array.from({ length: 17 }, (_, index) => index + 1));
+  assert.doesNotMatch(nav, /Menu\s*18|data-tab="18"/i);
+});
+
+test('the JavaScript notice remains a noscript-only fallback', () => {
+  assert.match(html, /<noscript>\s*<div class="source-status error">Trình duyệt hiện không chạy JavaScript/);
+  assert.equal((html.match(/<noscript>/g) || []).length, 1);
+});
+
+test('Menu 11 keeps its iframe placeholder and lazy-loads embedded HTML only when selected', () => {
+  assert.match(html, /<iframe id="number-practice-frame"[^>]*src="about:blank"[^>]*title="Luyện Số Tiếng Trung"/);
+  const loader = sourceFunction('function loadEmbeddedNumberPractice(){', '\n}\nwindow.returnToDictionaryCharacterStroke');
+  assert.match(loader, /if\(!frame\|\|frame\.dataset\.embeddedLoaded==='true'\)return/);
+  assert.match(loader, /frame\.srcdoc=html;frame\.dataset\.embeddedLoaded='true'/);
+  const switchTab = sourceFunction('function switchTab(tab){', '\n}\n// Initialize the full page palette');
+  assert.match(switchTab, /if\(tab==='number'\)loadEmbeddedNumberPractice\(\)/);
+});
+
+test('Menu 3 and the legacy practice translation are never shown as two active panels', () => {
+  const switchTab = sourceFunction('function switchTab(tab){', '\n}\n// Initialize the full page palette');
+  const panelPractice = { id: 'panel-practice', active: false, classList: { toggle(_name, value) { panelPractice.active = value; } }, style: { setProperty() {} } };
+  const panelTranslate3 = { id: 'panel-translate3', active: false, classList: { toggle(_name, value) { panelTranslate3.active = value; } }, style: { setProperty() {} } };
+  const cards = {
+    'panel-practice': panelPractice,
+    'panel-translate3': panelTranslate3,
+    'quick-translate-card': { hidden: true },
+    'quick-translate-card3': { querySelector: () => ({}) },
+    'practice-exercise-card': { hidden: false },
+    'practice-stats-card': { hidden: false },
+    'practice-back': { hidden: false }
+  };
+  const context = {
+    clearReadAsrStatus() {},
+    PRACTICE_NAV_MODES: new Set(),
+    practiceMode: 'vi-zh',
+    practiceReturnTab: null,
+    BVT_FUNCTION_COLORS: { dict: { main: '#b91c1c', alt: '#dc2626' }, translate3: { main: '#0891b2', alt: '#0e7490' } },
+    $: id => cards[id],
+    bvtSyncFunctionHeading() {},
+    bvtSyncActiveFunctionHeading() {},
+    document: {
+      documentElement: { dataset: {}, style: { setProperty() {} } },
+      querySelectorAll(selector) {
+        if (selector === '.panel') return [panelPractice, panelTranslate3];
+        if (selector === '.tab') return [];
+        return [];
+      }
+    },
+    window: { matchMedia: () => ({ matches: false }), scrollTo() {} }
+  };
+  vm.createContext(context);
+  vm.runInContext(switchTab, context, { timeout: 10000 });
+  context.switchTab('translate3');
+  assert.equal(panelTranslate3.active, true);
+  assert.equal(panelPractice.active, false);
+  assert.equal(cards['quick-translate-card'].hidden, false, 'the legacy card remains inside its inactive panel');
+  assert.equal([panelPractice, panelTranslate3].filter(panel => panel.active).length, 1);
+});
+
+test('the browser title and share titles use the same current release title', () => {
+  const title = 'Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · V42.10.24';
+  assert.ok(html.includes(`<title>${title}</title>`));
+  assert.ok(html.includes(`<meta property="og:title" content="${title}">`));
+  assert.ok(html.includes(`<meta name="twitter:title" content="${title}">`));
+});
+
+test('slogan and Menu 3 icon/text have explicit source whitespace', () => {
+  assert.ok(html.includes('<span>HỌC THÊM MỘT NGÔN NGỮ</span> <span>SỐNG THÊM MỘT CUỘC ĐỜI</span>'));
+  assert.ok(html.includes('<span class="tab-icon translate-icon" aria-hidden="true">文 ⇄ A</span> <span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG</span>'));
+});
+
+test('multilingual voice source and translation target counts are described separately', () => {
+  assert.match(html, /NGÔN NGỮ NGUỒN NHẬN DIỆN \(<span id="bvt-mv-source-count">84<\/span> NGÔN NGỮ\)/);
+  assert.match(html, /DỊCH SANG \(<span id="bvt-mv-target-count">100<\/span> NGÔN NGỮ\)/);
+});
+
+test('Pinyin answer mode has a natural visible label and an accessible group name', () => {
+  assert.match(html, /<span id="p16-answer-mode-label">Chọn phần muốn trả lời<\/span><div class="p16-mode-row" role="group" aria-labelledby="p16-answer-mode-label">/);
+});
+
+test('icon-only speech and close/remove controls have accessible names', () => {
+  assert.match(html, /id="voice-play-transcript"[^>]*aria-label="Đọc nội dung nhận diện"/);
+  assert.match(html, /id="voice-play-result"[^>]*aria-label="Đọc bản dịch"/);
+  assert.match(html, /button\.setAttribute\('aria-label','Phát âm nội dung này'\)/);
+  assert.match(html, /data-hm-remove="\$\{esc\(k\)\}" aria-label="Loại bỏ \$\{esc\(v\.zh\)\} khỏi danh sách từ"/);
+  assert.match(html, /class="homework3x-modal-close" aria-label="Đóng cửa sổ kết quả"/);
+  assert.match(menu3Runtime, /data-detail-close aria-label="Đóng cửa sổ kết quả" title="Đóng cửa sổ kết quả"/);
+});

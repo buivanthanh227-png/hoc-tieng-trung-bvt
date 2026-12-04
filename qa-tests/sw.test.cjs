@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204-a11y1';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -193,14 +193,14 @@ test('large bundled dictionary is lazy-cached, refresh bypasses stale cache, and
 });
 
 test('Service Worker keeps Menu 3 runtime injection independent and cache-busted', () => {
-  assert.match(SOURCE, /const patchUrl = new URL\('menu3-pinyin-fix-v42\.10\.23\.js\?v=42\.10\.23-racefix-20261127'/);
-  assert.match(SOURCE, /const scriptTag = '<script id="bvt-v421023-menu3-runtime" src="'/);
+  assert.match(SOURCE, /const patchUrl = new URL\('menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204'/);
+  assert.match(SOURCE, /const scriptTag = '<script id="bvt-v421024-menu3-runtime" src="'/);
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-fix-right-menu-heading-typography-colors-v2'\)\)/);
-  assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421023-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
+  assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421024-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
 test('Service Worker cache namespace is bumped for the isolated AI tutor widget and logo', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204-a11y1/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);

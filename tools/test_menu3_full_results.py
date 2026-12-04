@@ -9,7 +9,7 @@ html = Path(sys.argv[1]).read_text(encoding="utf-8")
 js = Path(sys.argv[2]).read_text(encoding="utf-8")
 
 checks = {
-    "the original lookup renderer delegates to the V42.10.23 runtime":
+    "the original lookup renderer delegates through the preserved V421023 compatibility API":
         "BVT_MENU3_FULL_RESULTS_RENDERER_BRIDGE_V1" in html
         and "window.renderHomework3xCandidatesV421023" in html,
     "the lookup flow still calls the renderer":
