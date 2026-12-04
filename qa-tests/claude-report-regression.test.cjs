@@ -25,6 +25,13 @@ test('primary navigation remains exactly 17 menus and does not add Menu 18', () 
   assert.doesNotMatch(nav, /Menu\s*18|data-tab="18"/i);
 });
 
+test('the page loads exactly one current Menu 3 runtime and no retired runtime URL', () => {
+  const tags = [...html.matchAll(/<script id="bvt-v\d+-menu3-runtime"[^>]*src="([^"]+)"/g)];
+  assert.equal(tags.length, 1);
+  assert.equal(tags[0][1], './menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204');
+  assert.doesNotMatch(html, /menu3-pinyin-fix-v42\.10\.23\.js/);
+});
+
 test('the JavaScript notice remains a noscript-only fallback', () => {
   assert.match(html, /<noscript>\s*<div class="source-status error">Trình duyệt hiện không chạy JavaScript/);
   assert.equal((html.match(/<noscript>/g) || []).length, 1);
