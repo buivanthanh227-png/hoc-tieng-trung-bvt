@@ -28,7 +28,6 @@ const OPTIONAL_APP_FILES = [
   './asr-cloudflare-worker.js',
   './ocr-worker.js',
   './bvt-ai-chat-widget.js',
-  './assets/ai-assistant-logo.jpg',
   './assets/bvt-ai-chat-widget-logo-transparent.webp'
 ];
 // Large datasets are cached only when the app requests them, never during SW install.

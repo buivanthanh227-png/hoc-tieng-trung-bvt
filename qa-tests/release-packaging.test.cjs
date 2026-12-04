@@ -25,8 +25,13 @@ test('visible app version remains synchronized with the manifest and README', ()
   const expected = 'V42.10.24';
   assert.equal(manifest.name.split('· ').at(-1), expected);
   assert.match(html, new RegExp(`<title>[^<]*${expected.replaceAll('.', '\\.')}<\\/title>`));
+  assert.ok(html.includes('<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản V42.10.24</strong></div>'));
   assert.ok(read('README.md').includes(`Phiên bản phát hành hiện tại: **${expected}**.`));
   assert.ok(workflow.includes(`if target != "${expected}"`));
+  assert.ok(workflow.includes('title_pattern.subn'));
+  assert.ok(workflow.includes('footer_pattern.subn'));
+  assert.ok(!workflow.includes('version_pattern.subn'), 'do not rewrite historical/runtime versions across the whole HTML artifact');
+  assert.ok(html.includes('menu3-pinyin-fix-v42.10.23.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
 });
 
 test('dictionary is an external versioned asset and not embedded in the HTML', () => {

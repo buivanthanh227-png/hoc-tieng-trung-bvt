@@ -207,6 +207,7 @@ test('Service Worker cache namespace is bumped for the isolated AI tutor widget 
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
   assert.match(SOURCE, /ai-chat-v16-20261201/);
   assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo-transparent\.webp/);
+  assert.doesNotMatch(SOURCE, /assets\/ai-assistant-logo\.jpg/, 'do not precache the retired asset omitted from the Pages package');
 });
 
 test('AI tutor launcher uses the supplied logo at a reduced, responsive size', () => {

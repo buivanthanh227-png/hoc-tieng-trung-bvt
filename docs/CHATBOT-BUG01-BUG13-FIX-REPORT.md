@@ -2,12 +2,14 @@
 
 Ngày: 29/11/2026
 
+> **Ngữ cảnh hiện tại (2026-12-04):** Trạng thái bên dưới là ảnh chụp tại ngày lập báo cáo. Sau thời điểm đó, mã widget/worker và regression workflow đã có trên `main`; Pages release V42.10.24 cũng xác nhận widget cùng asset giao diện trên Production. Báo cáo này vẫn chỉ ghi kết quả/giới hạn của nhánh và lần kiểm thử lịch sử, không xác nhận trạng thái Cloudflare Worker hoặc chất lượng Gemini hiện tại.
+
 ## Trạng thái
 
 - Nhánh sửa: `fix/chatbot-conversation-state-20261129`
 - Nhánh nền: `main`, commit gốc `96403dd24edc5dfa896eb76e9b03e284fe5244e2`
 - Phạm vi: BUG-01 (lệch cặp hỏi–đáp sau lượt thất bại), BUG-13 (response cũ quay lại sau khi xóa), và phần xử lý ngân sách lịch sử liên quan BUG-10.
-- Chưa merge vào `main`; chưa deploy GitHub Pages hoặc Cloudflare Worker; chưa thay đổi Production, Secret, cấu hình Cloudflare hay các menu học tập.
+- **Tại ngày 29/11/2026:** chưa merge vào `main`; chưa deploy GitHub Pages hoặc Cloudflare Worker; chưa thay đổi Production, Secret, cấu hình Cloudflare hay các menu học tập.
 
 ## Thay đổi mã
 
