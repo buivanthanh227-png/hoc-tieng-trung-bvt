@@ -36,7 +36,7 @@ jobs:
           set -euo pipefail
           python3 tools/patch_v4222_requested_fixes.py index.html
           python3 tools/patch_android_chrome_speech.py index.html
-          python3 tools/patch_v421023_menu3_runtime.py index.html
+          python3 tools/patch_v421024_menu3_runtime.py index.html
           python3 tools/patch_menu3_tone_selector.py index.html
           python3 tools/patch_menu3_full_results.py index.html
           python3 tools/patch_unified_17_menu_headings.py index.html
