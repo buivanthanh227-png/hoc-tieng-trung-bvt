@@ -2,13 +2,14 @@
 
 Trang này là chỉ mục kết quả QA và cách chạy regression tests. Các báo cáo trong thư mục có ngày/phạm vi riêng; không tự động suy ra kết quả của một bản ghi lịch sử là trạng thái release hiện tại.
 
-## Baseline đã xác minh: V42.10.24
+## Baseline đã xác minh: 05/12/2026
 
-- Release ứng dụng: **V42.10.24**; commit được triển khai: [`b996fbb`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/b996fbb03112a81c1f380143cd149ef2201f7636).
-- Bộ kiểm thử Node.js 22: `node --test qa-tests/*.test.cjs` — **118 đạt, 0 lỗi**.
-- [Workflow GitHub Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47343910205) hoàn tất thành công; bước production xác nhận đúng commit.
-- Sau deploy, HTML, manifest và Service Worker của site trả HTTP 200; manifest nhận diện V42.10.24, HTML có renderer Menu 214 mới và Service Worker dùng cache namespace V42.10.24.
-- Workflow chạy các regression/kiểm tra đóng gói Python liên quan. Kết quả trên là baseline release tại thời điểm kiểm tra, không phải chứng nhận mọi luồng trên mọi thiết bị.
+- Nhãn phiên bản ứng dụng trong manifest: **V42.10.24**. Commit mới nhất trên `main` và được production xác nhận là [`9052ca8`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/9052ca893f1b43b75511256334f76fc6f77579d3); nhãn phiên bản không tự tăng theo từng commit.
+- Bộ kiểm thử Node.js 22.23.4 chạy tại working copy: `node --test qa-tests/*.test.cjs` — **134 đạt, 0 lỗi**.
+- [Workflow GitHub Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47521393451) hoàn tất thành công và log xác nhận production đang phục vụ đúng commit `9052ca8`.
+- [Workflow regression](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47521393441) trên cùng commit hoàn tất thành công.
+- Kiểm tra cục bộ bổ sung: `python3 -m py_compile tools/*.py` đạt; kiểm tra HTML sơ bộ ghi nhận 496 ID và không có ID trùng.
+- Các kết quả này xác nhận build/regression và một số kiểm tra tĩnh; không phải chứng nhận mọi luồng trên mọi thiết bị.
 
 ## Chạy kiểm thử
 
