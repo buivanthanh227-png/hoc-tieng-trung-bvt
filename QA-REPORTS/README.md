@@ -2,12 +2,13 @@
 
 Trang này là chỉ mục kết quả QA và cách chạy regression tests. Các báo cáo trong thư mục có ngày/phạm vi riêng; không tự động suy ra kết quả của một bản ghi lịch sử là trạng thái release hiện tại.
 
-## Kiểm thử tích hợp HSK — working copy, 05/12/2026
+## Tích hợp HSK 3.0 — 05/12/2026
 
 - Bộ kiểm thử Node.js 22.23.4: `node --test qa-tests/*.test.cjs` — **143 đạt, 0 lỗi**.
 - Tĩnh: cú pháp `hsk-dictionary.js` và test mới, JSON dataset hợp lệ, `python3 -m py_compile tools/*.py`, ba kiểm tra Menu 1/UI trong Pages workflow và `git diff --check` đều đạt.
 - Snapshot CTI có 11.000 mục; các nhóm cấp chính lần lượt là 300, 200, 500, 1.000, 1.600, 1.800 và 5.600. Đối chiếu CVDICT cho 10.727 nghĩa khớp chính xác (97,52%); 273 mục chưa có nghĩa đủ chắc chắn nên không tự gán nghĩa.
-- Đây là kết quả working copy. Workflow Pages cho commit tích hợp HSK chưa chạy; chưa kết luận phiên bản HSK đã được xuất bản production.
+- [Workflow regression](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47529152951) và [workflow Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47529152956) hoàn tất thành công cho commit [`c033bdf`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/c033bdff6119172c50ec3eb934b16a910e7cc0db).
+- Sau deploy, HTTP kiểm tra trang chính, `hsk-dictionary.js` và dataset đều đạt; dữ liệu production trả về đúng 11.000 mục snapshot `2026-12-05`.
 
 ## Baseline production trước tích hợp HSK: 05/12/2026
 
