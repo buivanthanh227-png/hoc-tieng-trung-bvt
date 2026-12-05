@@ -555,20 +555,20 @@
 #radical-stroke-modal .radical-modal-art-icon svg{width:112px;height:160px;display:block}
 #radical-stroke-modal .radical-modal-art b{display:block;color:#0f766e;font-size:13px}
 #radical-stroke-modal .radical-modal-art p{margin:3px 0 0;color:#52616f;font-size:12px;line-height:1.45}
-#radical-modal-stroke-stage{width:min(300px,78vw);max-width:100%;aspect-ratio:1/1;margin:10px auto 8px;border:1px solid #99f6e4;border-radius:12px;background-color:#fff;}
-#radical-modal-stroke-stage .stroke-fallback-char{color:#0f766e;font-size:112px}
+#radical-stroke-modal .radical-modal-study{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;min-width:0;margin:0;padding:0;border:0;background:transparent}
+#radical-stroke-modal .radical-modal-study span{display:block;color:#64748b;font-size:11px;font-weight:700}
+#radical-stroke-modal .radical-study-pinyin strong{display:block;margin-top:1px;color:#6d28d9;font-size:25px;line-height:1.15;font-weight:900;letter-spacing:.02em}
+#radical-stroke-modal .radical-study-meaning p{margin:2px 0 0;color:#0f766e;font-size:16px;font-weight:700;line-height:1.35}
+#radical-modal-stroke-stage{width:min(230px,66vw);max-width:100%;aspect-ratio:1/1;margin:8px auto 6px;border:1px solid #99f6e4;border-radius:12px;background-color:#fff;}
+#radical-modal-stroke-stage .stroke-fallback-char{color:#0f766e;font-size:92px}
 #radical-modal-status{min-height:34px;text-align:center;margin:6px 0 10px}
 #radical-stroke-modal .radical-modal-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 #radical-stroke-modal .radical-modal-actions .btn{min-width:145px}
-#radical-stroke-modal .radical-modal-study{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px;margin:10px 0;padding:12px 14px;border:1px solid #ddd6fe;border-radius:13px;background:linear-gradient(135deg,#f5f3ff,#fff)}
-#radical-stroke-modal .radical-modal-study span{display:block;color:#64748b;font-size:11px;font-weight:700}
-#radical-stroke-modal .radical-study-pinyin strong{display:block;margin-top:2px;color:#6d28d9;font-size:27px;line-height:1.2;font-weight:900;letter-spacing:.02em}
-#radical-stroke-modal .radical-study-meaning p{margin:4px 0 0;color:#0f766e;font-size:16px;font-weight:700;line-height:1.45}
 #radical-stroke-modal .radical-modal-navigation{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 12px}
 #radical-stroke-modal .radical-modal-navigation .btn{min-width:112px;min-height:38px}
 #radical-stroke-modal .radical-modal-navigation .btn:disabled{opacity:.45;cursor:not-allowed}
 #radical-modal-order{color:#64748b;font-size:12px;font-weight:800;white-space:nowrap}
-@media(max-width:520px){#radical-stroke-modal .radical-modal-study{grid-template-columns:1fr;gap:7px;padding:10px 12px}#radical-stroke-modal .radical-study-pinyin strong{font-size:24px}#radical-stroke-modal .radical-modal-navigation{gap:5px}#radical-stroke-modal .radical-modal-navigation .btn{flex:1;min-width:0;padding:7px 5px;font-size:11px}#radical-modal-order{font-size:10px}#radical-stroke-modal .stroke-dialog{padding:12px}#radical-stroke-modal .radical-modal-art-icon{width:92px;height:126px}#radical-stroke-modal .radical-modal-art-icon svg{width:82px;height:120px}#radical-modal-stroke-stage{width:min(270px,76vw)}}
+@media(max-width:520px){#radical-stroke-modal .radical-study-pinyin strong{font-size:22px}#radical-stroke-modal .radical-study-meaning p{font-size:14px}#radical-stroke-modal .radical-modal-navigation{gap:5px}#radical-stroke-modal .radical-modal-navigation .btn{flex:1;min-width:0;padding:7px 5px;font-size:11px}#radical-modal-order{font-size:10px}#radical-stroke-modal .stroke-dialog{padding:12px}#radical-stroke-modal .radical-modal-art{gap:9px;padding:8px}#radical-stroke-modal .radical-modal-art-icon{width:82px;height:114px}#radical-stroke-modal .radical-modal-art-icon svg{width:74px;height:108px}#radical-modal-stroke-stage{width:min(210px,62vw)}}
 </style>
 
 
@@ -3063,16 +3063,12 @@ body .panel .section-title * { color: inherit !important; }
    <div class="grow"><h2 id="radical-modal-title" class="section-title" style="font-size:19px;margin:0;color:#0f766e">Thứ tự nét bộ thủ</h2><p id="radical-modal-meta" class="subtle" style="margin:5px 0 0"></p></div>
    <button id="radical-modal-close" class="iconbtn" type="button" aria-label="Đóng">✕</button>
   </div>
-  <div class="radical-modal-study" aria-label="Phiên âm và nghĩa bộ thủ">
-   <div class="radical-study-pinyin"><span>Phiên âm bộ thủ</span><strong id="radical-modal-pinyin">yī</strong></div>
-   <div class="radical-study-meaning"><span>Nghĩa tiếng Việt</span><p id="radical-modal-meaning">một</p></div>
-  </div>
   <div class="radical-modal-navigation" aria-label="Điều hướng theo thứ tự 214 bộ thủ">
    <button id="radical-modal-prev" class="btn secondary" type="button" aria-label="Xem bộ thủ đứng trước">← Bộ trước</button>
    <span id="radical-modal-order" aria-live="polite">#1 / 214</span>
    <button id="radical-modal-next" class="btn secondary" type="button" aria-label="Xem bộ thủ đứng sau">Bộ tiếp →</button>
   </div>
-  <div class="radical-modal-art"><span id="radical-modal-art-icon" class="radical-modal-art-icon"></span><div><b>Ý nghĩa và hình gợi nhớ</b><p id="radical-modal-art-caption"></p></div></div>
+  <div class="radical-modal-art"><span id="radical-modal-art-icon" class="radical-modal-art-icon"></span><div class="radical-modal-study" aria-label="Phiên âm và nghĩa bộ thủ"><div class="radical-study-pinyin"><span>Phiên âm</span><strong id="radical-modal-pinyin">yī</strong></div><div class="radical-study-meaning"><span>Nghĩa tiếng Việt</span><p id="radical-modal-meaning">một</p></div><p id="radical-modal-art-caption"></p></div></div>
   <h3 style="font-size:13px;text-align:center;margin:10px 0 5px">Hoạt ảnh thứ tự nét</h3>
   <div id="radical-modal-stroke-stage" class="stroke-stage"><span id="radical-modal-fallback" class="stroke-fallback-char">一</span></div>
   <p id="radical-modal-status" class="smallprint" role="status" aria-live="polite">Đang chuẩn bị dữ liệu thứ tự nét…</p>

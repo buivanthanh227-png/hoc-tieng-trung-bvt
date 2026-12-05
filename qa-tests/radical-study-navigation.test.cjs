@@ -46,6 +46,14 @@ test('radical art caption only appears for a vocabulary example or the special s
 test('radical modal binds pronunciation and Vietnamese meaning separately and exposes accessible navigation', () => {
   assert.match(html, /id="radical-modal-pinyin"/);
   assert.match(html, /id="radical-modal-meaning"/);
+  const artCard = html.match(/<div class="radical-modal-art">([\s\S]*?)<\/div>\n\s*<h3[^>]*>Hoạt ảnh thứ tự nét<\/h3>/);
+  assert.ok(artCard, 'radical artwork card must remain before the stroke animation');
+  assert.match(artCard[1], /class="radical-modal-study"[\s\S]*id="radical-modal-pinyin"[\s\S]*id="radical-modal-meaning"/,
+    'pronunciation and meaning must sit beside the radical illustration');
+  assert.doesNotMatch(html.slice(html.indexOf('id="radical-modal-title"'), html.indexOf('class="radical-modal-navigation"')), /class="radical-modal-study"/,
+    'pronunciation and meaning must not occupy a separate row above the navigation');
+  assert.match(html, /#radical-modal-stroke-stage\{width:min\(230px,66vw\);max-width:100%;aspect-ratio:1\/1/,
+    'stroke animation should be compact to reduce modal height');
   assert.match(html, /id="radical-modal-order"/);
   assert.match(html, /id="radical-modal-prev"[^>]*aria-label="Xem bộ thủ đứng trước"/);
   assert.match(html, /id="radical-modal-next"[^>]*aria-label="Xem bộ thủ đứng sau"/);
