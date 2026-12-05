@@ -7952,6 +7952,7 @@ function radicalVariantLabel(r){if(r.no===167)return '釒: 8 nét · 钅: 5 nét
 function renderRadicals(){const raw=String($('radical-search')?.value||'').trim(),q=norm(raw).replace(/^bo/,'');const st=$('radical-stroke-filter')?.value||'all';const rows=RADICALS.filter(r=>(st==='all'||r.strokes===Number(st)||r.variantStrokes===Number(st))&&(!q||radicalSearchText(r).includes(q)));$('radical-result-count').textContent=rows.length+' / 214 bộ thủ';$('radical-list').innerHTML=rows.map(r=>`<button type="button" class="radical-item" data-radical-select="${r.no}"><span class="radical-visual">${radicalArtFor(r)}</span><span class="radical-info"><b>#${r.no} · ${r.pinyin}</b><span class="radical-meaning">${r.meaning||'Chưa có nghĩa tiếng Việt'}</span><small>${r.no===167?'8 nét (金 chuẩn) · 5 nét (钅 giản thể)':r.strokes+' nét'}${r.variant?' · '+r.variant:''}${RADICAL_EXAMPLES[r.no]?' · Ví dụ: '+RADICAL_EXAMPLES[r.no]:''}</small></span></button>`).join('')||'<div class="empty" style="grid-column:1/-1">Không tìm thấy bộ thủ phù hợp. Hãy thử chữ biến thể, Pinyin hoặc nghĩa tiếng Việt.</div>';}
 function adjacentRadical(no,offset){const index=RADICALS.findIndex(r=>Number(r.no)===Number(no));return index<0?null:RADICALS[index+Number(offset)]||null;}
 function navigateRadical(offset){const next=adjacentRadical(activeRadicalNo,offset);if(next)selectRadical(next.no);}
+function radicalModalArtCaption(r){const captions=[];if(RADICAL_EXAMPLES[r.no])captions.push('Ví dụ từ vựng: '+RADICAL_EXAMPLES[r.no]);if(r.no===167)captions.push('Dạng giản thể 钅 có 5 nét; dạng chuẩn 金 có 8 nét.');return captions.join(' · ');}
 function openRadicalStrokeModal(r){
  const modal=$('radical-stroke-modal');if(!modal)return;
  try{radicalWriter?.pauseAnimation?.();}catch(_){}
@@ -7968,7 +7969,7 @@ function openRadicalStrokeModal(r){
  nextButton.setAttribute('aria-label',next?`Bộ thủ tiếp theo: #${next.no} ${next.char}`:'Đây là bộ thủ cuối cùng');
  $('radical-modal-meta').textContent=`${r.strokes} nét${r.variant?' · Biến thể: '+(r.no===167?'釒 (8 nét), 钅 (5 nét)':r.variant):''}`;
  $('radical-modal-art-icon').innerHTML=radicalArtFor(r,true);
- $('radical-modal-art-caption').textContent=(RADICAL_EXAMPLES[r.no]?'Ví dụ từ vựng: '+RADICAL_EXAMPLES[r.no]:'Chữ bộ thủ được đặt nổi bật phía trên hình gợi nghĩa.')+(r.no===167?' · Dạng giản thể 钅 có 5 nét; dạng chuẩn 金 có 8 nét.':'');
+ const artCaption=$('radical-modal-art-caption');artCaption.textContent=radicalModalArtCaption(r);artCaption.hidden=!artCaption.textContent;
  $('radical-modal-bishun').href='https://bishun.net/search/'+encodeURIComponent(r.char);
  $('radical-modal-stroke-stage').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(r.char)}</span>`;
  $('radical-modal-status').textContent='Đang tải dữ liệu thứ tự nét…';
