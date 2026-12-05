@@ -82,13 +82,13 @@
     return candidates.find(row => normalizePinyin(row[2]) === pinyin) || null;
   }
 
-  function filterRecords(records, level, query) {
+  function filterRecords(records, level, query, dictionaryIndex) {
     const q = normalizeSearch(query);
     return (Array.isArray(records) ? records : []).filter(record => {
       if (level && level !== 'all' && primaryLevel(record.levelName) !== level) return false;
       if (!q) return true;
       const fields = [record.word, record.pinyin, record.cixing, record.levelName].map(normalizeSearch);
-      return fields.some(value => value.includes(q));
+      return fields.some(value => value.includes(q)) || normalizeSearch(findExactGloss(record, dictionaryIndex)?.[3]).includes(q);
     });
   }
 
@@ -118,10 +118,10 @@
     const status = doc.getElementById('hsk-status');
     const count = doc.getElementById('hsk-result-count');
     const list = doc.getElementById('hsk-vocabulary-list');
-    const prev = doc.getElementById('hsk-prev-page');
-    const next = doc.getElementById('hsk-next-page');
+    const prevButtons = Array.from(details.querySelectorAll('[data-hsk-prev]'));
+    const nextButtons = Array.from(details.querySelectorAll('[data-hsk-next]'));
     const pageLabel = doc.getElementById('hsk-page-label');
-    if (![searchInput, status, count, list, prev, next, pageLabel].every(Boolean) || !levelButtons.length) return;
+    if (![searchInput, status, count, list, pageLabel].every(Boolean) || !levelButtons.length || !prevButtons.length || !nextButtons.length) return;
 
     let records = null;
     let loadPromise = null;
@@ -149,22 +149,21 @@
         page = 1;
         count.textContent = '0 mục';
         pageLabel.textContent = '—';
-        prev.disabled = true;
-        next.disabled = true;
+        prevButtons.forEach(button => { button.disabled = true; });
+        nextButtons.forEach(button => { button.disabled = true; });
         appendText(list, 'p', 'hsk-empty', 'Nhấn một nút HSK phía trên để xem từ vựng.');
         return;
       }
       if (!records) return;
-      const filtered = filterRecords(records, selectedLevel, searchInput.value);
+      const index = ensureDictionaryIndex();
+      const filtered = filterRecords(records, selectedLevel, searchInput.value, index);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
       page = Math.max(1, Math.min(page, pages));
       count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
       pageLabel.textContent = 'Trang ' + page + '/' + pages;
-      prev.disabled = page <= 1;
-      next.disabled = page >= pages;
+      prevButtons.forEach(button => { button.disabled = page <= 1; });
+      nextButtons.forEach(button => { button.disabled = page >= pages; });
 
-      const rows = getDictionaryRows(win);
-      if (rows.length && (!dictionaryIndex || !dictionaryIndex.size)) dictionaryIndex = buildDictionaryIndex(rows);
       for (const record of pageRecords(filtered, page)) {
         const card = doc.createElement('article');
         card.className = 'hsk-word-card';
@@ -172,7 +171,7 @@
         main.className = 'hsk-word-main';
         appendText(main, 'div', 'hsk-word-hanzi', record.word);
         appendText(main, 'div', 'hsk-word-pinyin', record.pinyin);
-        const gloss = findExactGloss(record, ensureDictionaryIndex());
+        const gloss = findExactGloss(record, index);
         const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss?.[3] || 'Chưa khớp nghĩa');
         meaning.title = gloss?.[3] || 'Chưa có nghĩa khớp chính xác trong CVDICT.';
         if (!gloss) meaning.setAttribute('aria-label', 'Chưa có nghĩa khớp chính xác trong CVDICT');
@@ -197,6 +196,7 @@
     async function loadData() {
       if (records) return records;
       if (!loadPromise) {
+        status.hidden = false;
         status.textContent = 'Đang tải danh sách HSK 3.0…';
         loadPromise = win.fetch(DATA_URL).then(response => {
           if (!response.ok) throw new Error('HTTP ' + response.status);
@@ -206,11 +206,13 @@
             throw new Error('Dữ liệu HSK không đầy đủ');
           }
           records = data.records;
-          status.textContent = 'Nguồn CTI · snapshot ' + data.snapshotDate + ' · ' + records.length.toLocaleString('vi-VN') + ' mục. Nhãn cấp trong ngoặc được giữ nguyên theo nguồn.';
+          status.textContent = '';
+          status.hidden = true;
           render();
           return records;
         }).catch(error => {
           loadPromise = null;
+          status.hidden = false;
           status.textContent = 'Không tải được danh sách HSK. Hãy kiểm tra kết nối rồi mở lại mục này.';
           throw error;
         });
@@ -231,8 +233,8 @@
     }
     levelButtons.forEach(button => button.addEventListener('click', () => activateLevel(button.dataset.hskLevel)));
     searchInput.addEventListener('input', () => { page = 1; render(); });
-    prev.addEventListener('click', () => { page = Math.max(1, page - 1); render(); });
-    next.addEventListener('click', () => { page += 1; render(); });
+    prevButtons.forEach(button => button.addEventListener('click', () => { page = Math.max(1, page - 1); render(); }));
+    nextButtons.forEach(button => button.addEventListener('click', () => { page += 1; render(); }));
     render();
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-hsk-lookup]');

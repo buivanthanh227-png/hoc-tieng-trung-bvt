@@ -2487,8 +2487,7 @@ body .panel .section-title * { color: inherit !important; }
 </style>
 <style id="bvt-hsk-dictionary-styles">
 #panel-dict .hsk-browser{margin-top:14px;border:1px solid #dbe4f0;border-radius:12px;background:#f8fafc;overflow:hidden}
-#panel-dict .hsk-browser>summary{cursor:pointer;padding:13px 15px;font-weight:800;color:#1d3557;list-style-position:inside}
-#panel-dict .hsk-browser[open]>summary{border-bottom:1px solid #dbe4f0;background:#eff6ff}
+#panel-dict .hsk-browser-title{margin:0;padding:13px 15px;border-bottom:1px solid #dbe4f0;background:#eff6ff;font-size:15px;font-weight:800;color:#1d3557}
 #panel-dict .hsk-browser-content{padding:12px}
 #panel-dict .hsk-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0}
 #panel-dict .hsk-controls label{display:grid;gap:5px;font-size:13px;font-weight:700;color:#344054}
@@ -2519,6 +2518,8 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-lookup-button:hover{background:#1e293b}
 #panel-dict .hsk-empty{margin:8px 0;color:#667085}
 #panel-dict .hsk-pagination{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
+#panel-dict .hsk-pagination-top{justify-content:space-between;margin:8px 0}
+#panel-dict .hsk-pagination-top #hsk-page-label{min-width:76px;text-align:center}
 #panel-dict .hsk-pagination button{min-height:35px}
 @media(max-width:560px){#panel-dict .hsk-level-buttons{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#panel-dict .hsk-level-button{min-height:42px;font-size:12px}#panel-dict .hsk-word-card{gap:4px;padding:7px 8px}#panel-dict .hsk-word-main{grid-template-columns:minmax(42px,.7fr) minmax(58px,1fr) minmax(0,2fr);gap:5px}#panel-dict .hsk-word-hanzi{padding:2px 4px;font-size:16px}#panel-dict .hsk-word-pinyin,#panel-dict .hsk-word-meaning{padding:3px 4px;font-size:11.5px}#panel-dict .hsk-word-meta{grid-column:1}#panel-dict .hsk-lookup-button{grid-column:1;grid-row:auto;justify-self:end;min-height:30px;padding:5px 9px;font-size:11px}}
 @media(max-width:360px){#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}}
@@ -2587,8 +2588,8 @@ body .panel .section-title * { color: inherit !important; }
   <input id="dict-search" class="dict-legacy-search" type="search" tabindex="-1" aria-hidden="true" autocomplete="off">
   <div class="row between wrap"><span class="subtle" id="dict-result-count" hidden>Bộ từ cơ bản sẵn sàng</span><button class="btn secondary tiny" id="update-dict">Thông tin dữ liệu</button></div>
   <div id="dict-status" class="source-status" hidden></div>
-  <details id="hsk-vocabulary-browser" class="hsk-browser" open>
-   <summary>Duyệt từ vựng HSK 3.0 · 11.000 mục theo syllabus CTI</summary>
+  <section id="hsk-vocabulary-browser" class="hsk-browser">
+   <h3 class="hsk-browser-title">Duyệt từ vựng HSK 3.0 · 11.000 mục theo syllabus CTI</h3>
    <div class="hsk-browser-content">
     <p class="hsk-status" id="hsk-status">Nhấn nút HSK bên dưới để mở danh sách từ vựng.</p>
     <div class="hsk-controls">
@@ -2601,13 +2602,14 @@ body .panel .section-title * { color: inherit !important; }
       <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
      </div>
-     <label for="hsk-search"><span>Tìm trong cấp HSK đã chọn</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, Pinyin hoặc từ loại" disabled></label>
+     <label for="hsk-search"><span>Tìm trong cấp HSK đã chọn</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt" disabled></label>
     </div>
-    <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span><span class="subtle" id="hsk-page-label">Trang 0/0</span></div>
+    <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span></div>
+    <div class="hsk-pagination hsk-pagination-top"><button type="button" class="btn secondary tiny" id="hsk-prev-page-top" data-hsk-prev disabled>← Trước</button><span class="subtle" id="hsk-page-label">Trang 0/0</span><button type="button" class="btn secondary tiny" id="hsk-next-page-top" data-hsk-next disabled>Tiếp →</button></div>
     <div id="hsk-vocabulary-list" class="hsk-list" aria-live="polite"></div>
-    <div class="hsk-pagination"><button type="button" class="btn secondary tiny" id="hsk-prev-page" disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" disabled>Tiếp →</button></div>
+    <div class="hsk-pagination hsk-pagination-bottom"><button type="button" class="btn secondary tiny" id="hsk-prev-page" data-hsk-prev disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" data-hsk-next disabled>Tiếp →</button></div>
    </div>
-  </details>
+  </section>
  </div>
  <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page-top">← Trước</button><span id="page-info-top">Trang 1</span><button class="btn secondary tiny" id="next-page-top">Sau →</button></div>
  <div id="dict-list" class="list"></div>
@@ -9818,7 +9820,7 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 .topbar .brand-slogan>span{white-space:normal!important}
 </style>
 
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v4-buttons-search-20261205" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v5-pinned-search-20261205" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 </body>
 </html>

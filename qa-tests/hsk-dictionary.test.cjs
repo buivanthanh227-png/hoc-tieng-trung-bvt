@@ -61,7 +61,10 @@ test('HSK filter searches official word, Pinyin and part of speech inside the se
     { word: '爱', pinyin: 'ài', cixing: '动', levelName: '一级' },
     { word: '重慶', pinyin: 'chóngqìng', cixing: '名', levelName: '二级（四级）' }
   ];
+  const glossIndex = hsk.buildDictionaryIndex([['爱', '愛', 'ài', 'Yêu; thích'], ['重慶', '重庆', 'chóngqìng', 'Trùng Khánh']]);
   assert.deepEqual(hsk.filterRecords(rows, '一级', 'ài').map(record => record.word), ['爱']);
+  assert.deepEqual(hsk.filterRecords(rows, '一级', 'yeu', glossIndex).map(record => record.word), ['爱']);
+  assert.deepEqual(hsk.filterRecords(rows, '二级', 'trung khanh', glossIndex).map(record => record.word), ['重慶']);
   assert.deepEqual(hsk.filterRecords(rows, 'all', '名').map(record => record.word), ['重慶']);
   assert.deepEqual(hsk.filterRecords(rows, '四级', '').map(record => record.word), []);
 });
@@ -86,7 +89,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v4-buttons-search-20261205'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v5-pinned-search-20261205'"));
 });
 
 test('HSK browser keeps cards compact with 10 items per page and distinct field colors', () => {
@@ -111,21 +114,32 @@ test('HSK pagination helper never returns more than ten rows', () => {
   assert.equal(hsk.pageRecords(rows, 1).length, 10);
 });
 
-test('HSK browser starts without a selected level, opens from a button, and refreshes its offline shell', () => {
-  assert.ok(html.includes('<details id="hsk-vocabulary-browser" class="hsk-browser" open>'));
+test('HSK browser is permanently visible, starts without a selected level and paginates from both ends', () => {
+  assert.ok(html.includes('<section id="hsk-vocabulary-browser" class="hsk-browser">'));
+  assert.ok(html.includes('<h3 class="hsk-browser-title">Duyệt từ vựng HSK 3.0'));
+  assert.doesNotMatch(html, /<details id="hsk-vocabulary-browser"|<summary>Duyệt từ vựng HSK/);
   assert.doesNotMatch(html, /id="hsk-level-select"/, 'legacy level select should be removed');
   assert.match(html, /id="hsk-search"[^>]*disabled/);
+  assert.match(html, /placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"/);
+  assert.match(html, /id="hsk-prev-page-top" data-hsk-prev/);
+  assert.match(html, /id="hsk-next-page-top" data-hsk-next/);
+  assert.match(html, /id="hsk-prev-page" data-hsk-prev/);
+  assert.match(html, /id="hsk-next-page" data-hsk-next/);
 
   const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
   assert.match(runtime, /querySelectorAll\('\[data-hsk-level\]'\)/);
   assert.match(runtime, /button\.addEventListener\('click', \(\) => activateLevel\(button\.dataset\.hskLevel\)\)/);
   assert.match(runtime, /if \(!selectedLevel\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
+  assert.match(runtime, /data-hsk-prev/);
+  assert.match(runtime, /data-hsk-next/);
+  assert.match(runtime, /findExactGloss\(record, dictionaryIndex\)/);
+  assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v4-buttons-search-20261205"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v4-buttons-search-20261205'/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v4-buttons-search-20261205/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v5-pinned-search-20261205"/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v5-pinned-search-20261205'/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v5-pinned-search-20261205/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
