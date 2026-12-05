@@ -2,13 +2,14 @@
 
 Trang này là chỉ mục kết quả QA và cách chạy regression tests. Các báo cáo trong thư mục có ngày/phạm vi riêng; không tự động suy ra kết quả của một bản ghi lịch sử là trạng thái release hiện tại.
 
-## Tích hợp HSK 3.0 — 05/12/2026
+## HSK 3.0 — tích hợp và giao diện duyệt gọn — 05/12/2026
 
-- Bộ kiểm thử Node.js 22.23.4: `node --test qa-tests/*.test.cjs` — **143 đạt, 0 lỗi**.
-- Tĩnh: cú pháp `hsk-dictionary.js` và test mới, JSON dataset hợp lệ, `python3 -m py_compile tools/*.py`, ba kiểm tra Menu 1/UI trong Pages workflow và `git diff --check` đều đạt.
+- Bộ kiểm thử Node.js 22.23.4: `node --test qa-tests/*.test.cjs` — **144 đạt, 0 lỗi**; có regression cho 10 từ/trang, bố cục Hán tự–Pinyin–nghĩa cùng hàng, nút tra cứu bên dưới và ba màu chữ riêng.
+- Giao diện production: card HSK thu gọn, đáp ứng trên màn hình nhỏ; nghĩa dài giới hạn hai dòng, nhãn nghĩa chưa khớp được rút gọn và vẫn có giải thích trợ năng.
+- Kiểm tra tĩnh tại working copy: `node --check` cho module và test, JSON dataset hợp lệ, `python3 -m py_compile tools/*.py` và `git diff --check` đều đạt.
 - Snapshot CTI có 11.000 mục; các nhóm cấp chính lần lượt là 300, 200, 500, 1.000, 1.600, 1.800 và 5.600. Đối chiếu CVDICT cho 10.727 nghĩa khớp chính xác (97,52%); 273 mục chưa có nghĩa đủ chắc chắn nên không tự gán nghĩa.
-- [Workflow regression](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47529152951) và [workflow Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47529152956) hoàn tất thành công cho commit [`c033bdf`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/c033bdff6119172c50ec3eb934b16a910e7cc0db).
-- Sau deploy, HTTP kiểm tra trang chính, `hsk-dictionary.js` và dataset đều đạt; dữ liệu production trả về đúng 11.000 mục snapshot `2026-12-05`.
+- Commit giao diện [`95b3ada`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/95b3ada24c735fee4ad4ca229fbee4c76a406ec5): [workflow regression](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47530352321) và [workflow GitHub Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47530352363) hoàn tất thành công.
+- Production `https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/`: HTTP 200 cho trang, module HSK và dataset; xác nhận CSS mới, `PAGE_SIZE = 10` và dataset có đúng 11.000 mục.
 
 ## Baseline production trước tích hợp HSK: 05/12/2026
 
