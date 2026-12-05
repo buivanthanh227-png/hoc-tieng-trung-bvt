@@ -1,0 +1,232 @@
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (root && root.document) api.init(root);
+})(typeof window !== 'undefined' ? window : globalThis, function () {
+  'use strict';
+
+  const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json';
+  const PAGE_SIZE = 40;
+  const LEVELS = [
+    { key: '一级', label: 'HSK 1', count: 300 },
+    { key: '二级', label: 'HSK 2', count: 200 },
+    { key: '三级', label: 'HSK 3', count: 500 },
+    { key: '四级', label: 'HSK 4', count: 1000 },
+    { key: '五级', label: 'HSK 5', count: 1600 },
+    { key: '六级', label: 'HSK 6', count: 1800 },
+    { key: '七-九级', label: 'HSK 7–9', count: 5600 }
+  ];
+  const POS_LABELS = {
+    '名': 'danh từ', '动': 'động từ', '形': 'tính từ', '数': 'số từ', '量': 'lượng từ',
+    '数量': 'số lượng', '代': 'đại từ', '副': 'phó từ', '介': 'giới từ', '连': 'liên từ',
+    '助': 'trợ từ', '叹': 'thán từ', '拟声': 'từ tượng thanh', '前缀': 'tiền tố', '后缀': 'hậu tố'
+  };
+
+  function primaryLevel(levelName) {
+    const match = String(levelName || '').match(/^(七-九级|[一二三四五六]级)/);
+    return match ? match[1] : '';
+  }
+
+  function normalizeWord(value) {
+    return String(value || '').normalize('NFKC').toLowerCase().trim().replace(/[0-9]+$/, '');
+  }
+
+  function normalizePinyin(value) {
+    return String(value || '')
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/u:/g, 'v')
+      .replace(/ü/g, 'v')
+      .normalize('NFD')
+      .replace(/u\u0308/g, 'v')
+      .replace(/[\s\-·/’']/g, '')
+      .replace(/[^\p{L}\p{N}\u0300-\u036f]/gu, '');
+  }
+
+  function normalizeSearch(value) {
+    return String(value || '')
+      .normalize('NFKC')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .trim();
+  }
+
+  function formatPartOfSpeech(value) {
+    return String(value || '').split(/[、，,]/).map(part => {
+      const raw = part.trim();
+      const key = raw.replace(/[（）()]/g, '');
+      return raw && POS_LABELS[key] ? POS_LABELS[key] + (/[（）()]/.test(raw) ? ' ' + raw : ' (' + raw + ')') : raw;
+    }).filter(Boolean).join(' · ');
+  }
+
+  function buildDictionaryIndex(rows) {
+    const index = new Map();
+    (Array.isArray(rows) ? rows : []).forEach(row => {
+      if (!Array.isArray(row)) return;
+      const keys = new Set([normalizeWord(row[0]), normalizeWord(row[1])].filter(Boolean));
+      keys.forEach(key => {
+        if (!index.has(key)) index.set(key, []);
+        if (!index.get(key).includes(row)) index.get(key).push(row);
+      });
+    });
+    return index;
+  }
+
+  function findExactGloss(record, index) {
+    const candidates = index && index.get(normalizeWord(record && record.word));
+    if (!candidates || !candidates.length) return null;
+    const pinyin = normalizePinyin(record.pinyin);
+    if (!pinyin) return null;
+    return candidates.find(row => normalizePinyin(row[2]) === pinyin) || null;
+  }
+
+  function filterRecords(records, level, query) {
+    const q = normalizeSearch(query);
+    return (Array.isArray(records) ? records : []).filter(record => {
+      if (level && level !== 'all' && primaryLevel(record.levelName) !== level) return false;
+      if (!q) return true;
+      const fields = [record.word, record.pinyin, record.cixing, record.levelName].map(normalizeSearch);
+      return fields.some(value => value.includes(q));
+    });
+  }
+
+  function getDictionaryRows(win) {
+    if (Array.isArray(win.dictionary)) return win.dictionary;
+    try {
+      if (typeof dictionary !== 'undefined' && Array.isArray(dictionary)) return dictionary;
+    } catch (_) {}
+    return [];
+  }
+
+  function init(win) {
+    const doc = win.document;
+    const details = doc.getElementById('hsk-vocabulary-browser');
+    if (!details || details.dataset.hskBound === 'true') return;
+    details.dataset.hskBound = 'true';
+
+    const levelSelect = doc.getElementById('hsk-level-select');
+    const searchInput = doc.getElementById('hsk-search');
+    const status = doc.getElementById('hsk-status');
+    const count = doc.getElementById('hsk-result-count');
+    const list = doc.getElementById('hsk-vocabulary-list');
+    const prev = doc.getElementById('hsk-prev-page');
+    const next = doc.getElementById('hsk-next-page');
+    const pageLabel = doc.getElementById('hsk-page-label');
+    if (![levelSelect, searchInput, status, count, list, prev, next, pageLabel].every(Boolean)) return;
+
+    let records = null;
+    let loadPromise = null;
+    let page = 1;
+    let dictionaryIndex = null;
+
+    function ensureDictionaryIndex() {
+      const rows = getDictionaryRows(win);
+      if (!dictionaryIndex || (!dictionaryIndex.size && rows.length)) dictionaryIndex = buildDictionaryIndex(rows);
+      return dictionaryIndex;
+    }
+
+    function appendText(parent, tag, className, text) {
+      const node = doc.createElement(tag);
+      if (className) node.className = className;
+      node.textContent = String(text || '');
+      parent.appendChild(node);
+      return node;
+    }
+
+    function render() {
+      if (!records) return;
+      const filtered = filterRecords(records, levelSelect.value, searchInput.value);
+      const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      page = Math.max(1, Math.min(page, pages));
+      const start = (page - 1) * PAGE_SIZE;
+      list.replaceChildren();
+      count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
+      pageLabel.textContent = 'Trang ' + page + '/' + pages;
+      prev.disabled = page <= 1;
+      next.disabled = page >= pages;
+
+      const rows = getDictionaryRows(win);
+      if (rows.length && (!dictionaryIndex || !dictionaryIndex.size)) dictionaryIndex = buildDictionaryIndex(rows);
+      for (const record of filtered.slice(start, start + PAGE_SIZE)) {
+        const card = doc.createElement('article');
+        card.className = 'hsk-word-card';
+        const main = doc.createElement('div');
+        main.className = 'hsk-word-main';
+        appendText(main, 'div', 'hsk-word-hanzi', record.word);
+        appendText(main, 'div', 'hsk-word-pinyin', record.pinyin);
+        appendText(main, 'div', 'hsk-word-meaning', findExactGloss(record, ensureDictionaryIndex())?.[3] || 'Chưa có nghĩa khớp chính xác trong CVDICT.');
+        const meta = doc.createElement('div');
+        meta.className = 'hsk-word-meta';
+        const level = LEVELS.find(item => item.key === primaryLevel(record.levelName));
+        appendText(meta, 'span', 'hsk-level-badge', (level ? level.label : record.levelName) + ' · ' + record.levelName);
+        if (record.cixing) appendText(meta, 'span', 'hsk-pos', 'Từ loại: ' + formatPartOfSpeech(record.cixing));
+        const lookup = doc.createElement('button');
+        lookup.type = 'button';
+        lookup.className = 'hsk-lookup-button';
+        lookup.dataset.hskLookup = String(record.word || '').replace(/[0-9]+$/, '');
+        lookup.textContent = 'Tra trong từ điển';
+        card.append(main, meta, lookup);
+        list.appendChild(card);
+      }
+      if (!filtered.length) {
+        appendText(list, 'p', 'hsk-empty', 'Không tìm thấy từ trong cấp HSK đã chọn.');
+      }
+    }
+
+    async function loadData() {
+      if (records) return records;
+      if (!loadPromise) {
+        status.textContent = 'Đang tải danh sách HSK 3.0…';
+        loadPromise = win.fetch(DATA_URL).then(response => {
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          return response.json();
+        }).then(data => {
+          if (!data || !Array.isArray(data.records) || data.records.length !== 11000) {
+            throw new Error('Dữ liệu HSK không đầy đủ');
+          }
+          records = data.records;
+          status.textContent = 'Nguồn CTI · snapshot ' + data.snapshotDate + ' · ' + records.length.toLocaleString('vi-VN') + ' mục. Nhãn cấp trong ngoặc được giữ nguyên theo nguồn.';
+          render();
+          return records;
+        }).catch(error => {
+          loadPromise = null;
+          status.textContent = 'Không tải được danh sách HSK. Hãy kiểm tra kết nối rồi mở lại mục này.';
+          throw error;
+        });
+      }
+      return loadPromise;
+    }
+
+    details.addEventListener('toggle', () => {
+      if (details.open) loadData().catch(() => {});
+    });
+    levelSelect.addEventListener('change', () => { page = 1; render(); });
+    searchInput.addEventListener('input', () => { page = 1; render(); });
+    prev.addEventListener('click', () => { page = Math.max(1, page - 1); render(); });
+    next.addEventListener('click', () => { page += 1; render(); });
+    list.addEventListener('click', event => {
+      const button = event.target.closest('[data-hsk-lookup]');
+      if (!button) return;
+      const hanzi = doc.getElementById('dict-search-hanzi');
+      const pinyin = doc.getElementById('dict-search-pinyin');
+      const meaning = doc.getElementById('dict-search-meaning');
+      if (!hanzi) return;
+      hanzi.value = button.dataset.hskLookup || '';
+      if (pinyin) pinyin.value = '';
+      if (meaning) meaning.value = '';
+      if (typeof win.applyFilter === 'function') win.applyFilter();
+      const resultList = doc.getElementById('dict-list');
+      if (resultList) resultList.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    win.__hskDictionaryLoaded = () => {
+      dictionaryIndex = null;
+      if (records) render();
+    };
+    win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
+  }
+
+  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, init };
+});

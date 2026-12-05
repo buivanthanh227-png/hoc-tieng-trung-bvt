@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204-a11y1';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v1-20261205';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
@@ -12,7 +12,8 @@ const REQUIRED_APP_FILES = [
   './index.html',
   './luyen-so/index.html',
   './manifest.webmanifest',
-  './menu3-pinyin-fix-v42.10.24.js'
+  './menu3-pinyin-fix-v42.10.24.js',
+  './hsk-dictionary.js'
 ];
 const OPTIONAL_APP_FILES = [
   './icon.svg',
@@ -32,7 +33,8 @@ const OPTIONAL_APP_FILES = [
 ];
 // Large datasets are cached only when the app requests them, never during SW install.
 const RUNTIME_CACHE_FILES = [
-  './data/cvdict-vi-2024-tones-122523.json'
+  './data/cvdict-vi-2024-tones-122523.json',
+  './data/hsk-3.0-cti-2026-12-05.json'
 ];
 const APP_FILES = REQUIRED_APP_FILES.concat(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES);
 const INDEX_URL = new URL('index.html', self.registration.scope).href;

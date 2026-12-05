@@ -2,9 +2,16 @@
 
 Trang này là chỉ mục kết quả QA và cách chạy regression tests. Các báo cáo trong thư mục có ngày/phạm vi riêng; không tự động suy ra kết quả của một bản ghi lịch sử là trạng thái release hiện tại.
 
-## Baseline đã xác minh: 05/12/2026
+## Kiểm thử tích hợp HSK — working copy, 05/12/2026
 
-- Nhãn phiên bản ứng dụng trong manifest: **V42.10.24**. Commit mới nhất trên `main` và được production xác nhận là [`9052ca8`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/9052ca893f1b43b75511256334f76fc6f77579d3); nhãn phiên bản không tự tăng theo từng commit.
+- Bộ kiểm thử Node.js 22.23.4: `node --test qa-tests/*.test.cjs` — **143 đạt, 0 lỗi**.
+- Tĩnh: cú pháp `hsk-dictionary.js` và test mới, JSON dataset hợp lệ, `python3 -m py_compile tools/*.py`, ba kiểm tra Menu 1/UI trong Pages workflow và `git diff --check` đều đạt.
+- Snapshot CTI có 11.000 mục; các nhóm cấp chính lần lượt là 300, 200, 500, 1.000, 1.600, 1.800 và 5.600. Đối chiếu CVDICT cho 10.727 nghĩa khớp chính xác (97,52%); 273 mục chưa có nghĩa đủ chắc chắn nên không tự gán nghĩa.
+- Đây là kết quả working copy. Workflow Pages cho commit tích hợp HSK chưa chạy; chưa kết luận phiên bản HSK đã được xuất bản production.
+
+## Baseline production trước tích hợp HSK: 05/12/2026
+
+- Nhãn phiên bản ứng dụng trong manifest: **V42.10.24**. Commit ứng dụng được production xác nhận tại baseline này là [`9052ca8`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/9052ca893f1b43b75511256334f76fc6f77579d3); commit `747ebb3` sau đó chỉ cập nhật hồ sơ QA, không đổi mã ứng dụng. Nhãn phiên bản không tự tăng theo từng commit.
 - Bộ kiểm thử Node.js 22.23.4 chạy tại working copy: `node --test qa-tests/*.test.cjs` — **134 đạt, 0 lỗi**.
 - [Workflow GitHub Pages](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47521393451) hoàn tất thành công và log xác nhận production đang phục vụ đúng commit `9052ca8`.
 - [Workflow regression](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/47521393441) trên cùng commit hoàn tất thành công.

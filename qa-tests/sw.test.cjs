@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204-a11y1';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v1-20261205';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -18,6 +18,7 @@ function createHarness(options = {}) {
   const failedAssets = new Set(options.failedAssets || []);
   let offline = Boolean(options.offline);
   let dictionaryBody = options.dictionaryBody || '["old-dictionary"]';
+  const hskBody = options.hskBody || '{"records":[{"word":"爱"}]}';
 
   const toUrl = input => typeof input === 'string'
     ? new URL(input, WORKER_URL).href
@@ -28,12 +29,13 @@ function createHarness(options = {}) {
     if (offline) throw new TypeError('Network unavailable');
     if (failedAssets.has(url)) return new Response('Not Found', { status: 404 });
     const isDictionary = url.includes('/data/cvdict-vi-2024-tones-122523.json');
+    const isHsk = url.includes('/data/hsk-3.0-cti-2026-12-05.json');
     const body = isDictionary
       ? dictionaryBody
-      : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT'));
+      : (isHsk ? hskBody : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT')));
     return new Response(body, {
       status: 200,
-      headers: { 'Content-Type': isDictionary ? 'application/json' : 'text/html; charset=utf-8' }
+      headers: { 'Content-Type': (isDictionary || isHsk) ? 'application/json' : 'text/html; charset=utf-8' }
     });
   };
 
@@ -192,6 +194,23 @@ test('large bundled dictionary is lazy-cached, refresh bypasses stale cache, and
   assert.equal(await offlineResponse.text(), '["new-dictionary"]');
 });
 
+test('HSK vocabulary dataset is lazy-cached and remains available offline after first use', async () => {
+  const hskUrl = new URL('data/hsk-3.0-cti-2026-12-05.json', SCOPE).href;
+  const harness = createHarness({ hskBody: '{"records":[{"word":"爱"}]}' });
+
+  await harness.install();
+  assert.equal(harness.entries.has(hskUrl), false, 'large HSK data must not delay app-shell installation');
+  const onlineResponse = await harness.requestAsset(hskUrl);
+  assert.equal(onlineResponse.status, 200);
+  assert.equal(await onlineResponse.text(), '{"records":[{"word":"爱"}]}');
+  assert.equal(harness.entries.has(hskUrl), true, 'requested HSK dataset should be saved to runtime cache');
+
+  harness.setOffline(true);
+  const offlineResponse = await harness.requestAsset(hskUrl);
+  assert.equal(offlineResponse.status, 200);
+  assert.equal(await offlineResponse.text(), '{"records":[{"word":"爱"}]}');
+});
+
 test('Service Worker keeps Menu 3 runtime injection independent and cache-busted', () => {
   assert.match(SOURCE, /const patchUrl = new URL\('menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204'/);
   assert.match(SOURCE, /const scriptTag = '<script id="bvt-v421024-menu3-runtime" src="'/);
@@ -199,9 +218,10 @@ test('Service Worker keeps Menu 3 runtime injection independent and cache-busted
   assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421024-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
 });
 
-test('Service Worker cache namespace is bumped for the isolated AI tutor widget and logo', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-20261204-a11y1/);
-  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json'/);
+test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v1-20261205/);
+  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json'/);
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);

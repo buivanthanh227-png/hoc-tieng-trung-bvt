@@ -82,6 +82,8 @@ GitHub Actions chạy regression tests và các kiểm tra đóng gói/triển k
 |---|---|
 | `index.html` | Entry point ứng dụng chính; phần lớn giao diện và logic trình duyệt. |
 | `data/cvdict-vi-2024-tones-122523.json` | Dataset từ điển CVDICT (122.523 mục), tải riêng thay vì nhúng vào HTML; Service Worker/IndexedDB lưu dữ liệu đã tải trên thiết bị. |
+| `data/hsk-3.0-cti-2026-12-05.json`, `hsk-dictionary.js` | Snapshot syllabus HSK 3.0 của CTI (11.000 mục) và bộ duyệt/lọc theo cấp trong menu từ điển; dữ liệu tải khi mở mục HSK và được Service Worker lưu để dùng offline sau lần tải đầu. |
+| `docs/HSK-3.0-DATA.md` | Nguồn snapshot CTI, cách diễn giải cấp chính/nhãn kết hợp và quy tắc đối chiếu nghĩa với CVDICT. |
 | `menu3-pinyin-fix-v42.10.24.js` | Runtime đang dùng cho Menu 3; phiên bản `42.10.23` ở đây là mã thành phần/URL, không phải phiên bản ứng dụng. Được nạp trực tiếp và qua Service Worker; không đổi tên nếu chưa cập nhật mọi tham chiếu và kiểm thử. |
 | `sw.js`, `manifest.webmanifest` | Service Worker, cài PWA, precache tài nguyên và cache theo từng nhóm dữ liệu. |
 | `icon.svg`, `icon-v41-192.png`, `icon-v41-512.png`, `apple-touch-icon-v41.png` | Biểu tượng được tham chiếu bởi HTML/manifest/workflow; `v41` là định danh tên tệp tài sản, không phải release hiện tại. |

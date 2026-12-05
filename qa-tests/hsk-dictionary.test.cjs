@@ -1,0 +1,98 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+const hsk = require('../hsk-dictionary.js');
+
+const root = path.join(__dirname, '..');
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const data = JSON.parse(fs.readFileSync(path.join(root, 'data/hsk-3.0-cti-2026-12-05.json'), 'utf8'));
+
+test('CTI snapshot has 11,000 official rows and the expected primary-level totals', () => {
+  assert.equal(data.total, 11000);
+  assert.equal(data.records.length, 11000);
+  assert.deepEqual(data.primaryLevelCounts, {
+    '一级': 300,
+    '二级': 200,
+    '三级': 500,
+    '四级': 1000,
+    '五级': 1600,
+    '六级': 1800,
+    '七-九级': 5600
+  });
+  assert.equal(data.source, 'https://www.chinesetest.cn/syllabus');
+  assert.equal(data.snapshotDate, '2026-12-05');
+});
+
+test('official combined level labels are preserved and grouped only by their leading level', () => {
+  const combined = data.records.find(record => record.levelName.includes('（'));
+  assert.ok(combined, 'snapshot should retain CTI combined-level annotations');
+  assert.ok(combined.word && combined.pinyin && combined.cixing);
+  assert.equal(hsk.primaryLevel(combined.levelName), combined.levelName.slice(0, combined.levelName.indexOf('（')));
+  assert.equal(hsk.primaryLevel('七-九级'), '七-九级');
+  const mainLevel = hsk.primaryLevel(combined.levelName);
+  const otherLevel = combined.levelName.match(/（([^）]+)）/)?.[1];
+  assert.notEqual(mainLevel, otherLevel, 'a parenthetical level must not be counted as a second primary level');
+});
+
+test('dictionary matching requires both the normalized Chinese headword and Pinyin', () => {
+  assert.equal(hsk.normalizePinyin('nǚ'), hsk.normalizePinyin('nü\u030c'));
+  assert.notEqual(hsk.normalizePinyin('nǚ'), hsk.normalizePinyin('nü'));
+  const rowWrongPronunciation = ['行', '行', 'háng', 'hàng: row/line'];
+  const rowRightPronunciation = ['行', '行', 'xíng', 'to walk; to go'];
+  const index = hsk.buildDictionaryIndex([rowWrongPronunciation, rowRightPronunciation]);
+  assert.equal(hsk.findExactGloss({ word: '行', pinyin: 'xíng' }, index), rowRightPronunciation);
+  assert.equal(hsk.findExactGloss({ word: '行', pinyin: 'háng' }, index), rowWrongPronunciation);
+  assert.equal(hsk.findExactGloss({ word: '行', pinyin: 'hàng' }, index), null);
+});
+
+test('dictionary matching accepts simplified or traditional headwords and strips CTI homograph suffixes', () => {
+  const row = ['重庆', '重慶', 'chóng qìng', 'Trùng Khánh'];
+  const index = hsk.buildDictionaryIndex([row]);
+  assert.equal(hsk.findExactGloss({ word: '重慶', pinyin: 'chóngqìng' }, index), row);
+  const homograph = ['半', '半', 'bàn', 'một nửa'];
+  assert.equal(hsk.findExactGloss({ word: '半1', pinyin: 'bàn' }, hsk.buildDictionaryIndex([homograph])), homograph);
+});
+
+test('HSK filter searches official word, Pinyin and part of speech inside the selected primary level', () => {
+  const rows = [
+    { word: '爱', pinyin: 'ài', cixing: '动', levelName: '一级' },
+    { word: '重慶', pinyin: 'chóngqìng', cixing: '名', levelName: '二级（四级）' }
+  ];
+  assert.deepEqual(hsk.filterRecords(rows, '一级', 'ài').map(record => record.word), ['爱']);
+  assert.deepEqual(hsk.filterRecords(rows, 'all', '名').map(record => record.word), ['重慶']);
+  assert.deepEqual(hsk.filterRecords(rows, '四级', '').map(record => record.word), []);
+});
+
+test('dictionary page exposes lazy HSK 3.0 browsing and passes assets through Pages and Service Worker', () => {
+  for (const marker of ['hsk-vocabulary-browser', 'hsk-level-select', 'hsk-search', 'hsk-vocabulary-list', 'hsk-dictionary.js']) {
+    assert.ok(html.includes(marker), `missing HSK UI/runtime marker: ${marker}`);
+  }
+  const workflow = fs.readFileSync(path.join(root, '.github/workflows/deploy-pages.yml'), 'utf8');
+  assert.ok(workflow.includes('data/hsk-3.0-cti-2026-12-05.json'));
+  assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
+  const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  assert.ok(serviceWorker.includes("'./data/hsk-3.0-cti-2026-12-05.json'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js'"));
+});
+
+test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
+  const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
+  const index = hsk.buildDictionaryIndex(cvdict);
+  let exact = 0;
+  let noHanzi = 0;
+  let noExactPinyin = 0;
+  for (const record of data.records) {
+    if (hsk.findExactGloss(record, index)) exact += 1;
+    else if (!index.has(hsk.normalizeWord(record.word))) noHanzi += 1;
+    else noExactPinyin += 1;
+  }
+  assert.deepEqual({ exact, noHanzi, noExactPinyin }, { exact: 10727, noHanzi: 12, noExactPinyin: 261 });
+});
+
+test('CTI part-of-speech codes have Vietnamese labels while retaining their official code', () => {
+  assert.equal(hsk.formatPartOfSpeech('名、（动）'), 'danh từ (名) · động từ （动）');
+  assert.equal(hsk.formatPartOfSpeech('拟声、前缀'), 'từ tượng thanh (拟声) · tiền tố (前缀)');
+});
