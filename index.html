@@ -8218,22 +8218,12 @@ async function getCharacterRadicalInfo(ch,loadedMap=null){
  const item=map[ch];if(!item)return null;const info=buildCharacterRadicalAnalysis(ch,item);if(info)characterAnalysisCache.set(ch,info);return info;
 }
 function radicalComponentButtonHtml(component){
- const label=component.isPrimary?'BỘ CHÍNH':(component.roles.includes('phiên âm theo nguồn')?'PHIÊN ÂM':(component.roles.includes('biểu nghĩa theo nguồn')?'BIỂU NGHĨA':'CẤU TẠO'));
- const form=component.rawForms.join(' / ');
- return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}" title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)} <small>${label}</small><em>${escapeHTML(form)}</em></button>`;
+ return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}" title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)}</button>`;
 }
 function radicalAnalysisHtml(info,compact=false){
- if(!info)return '<span>Chưa có bản ghi cho chữ này trong snapshot bộ thủ.</span>';
- const primary=info.primary?`<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> ${radicalComponentButtonHtml(info.primary)}</div>`:(info.rawRadical==='阝'?'<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> chưa phân biệt được 阜 bên trái và 邑 bên phải từ IDS.</div>':'<div class="radical-analysis-primary"><b>Bộ thủ phân loại theo nguồn:</b> chưa quy được về một trong 214 bộ Kangxi.</div>');
- const rest=info.secondaryComponents.length?`<div class="radical-analysis-secondary"><b>Các bộ Kangxi khác có trong dữ liệu:</b><div class="radical-component-chips">${info.secondaryComponents.map(radicalComponentButtonHtml).join('')}</div></div>`:'';
- let leaves='';
- if(info.decompositionStatus==='malformed')leaves=`<div class="ids-structure-warning">IDS không hợp lệ hoặc chưa đọc hết: ${escapeHTML(info.decompositionError||'không xác định cấu trúc')}.</div>`;
- else if(info.decompositionStatus==='missing')leaves='<div class="ids-structure-warning">Nguồn chưa có decomposition IDS cho chữ này.</div>';
- else if(info.idsLeaves.some(x=>x.type==='component'||x.type==='placeholder'))leaves=`<div class="radical-analysis-ids"><b>Các lá trong cấu trúc IDS:</b><div class="ids-component-list">${info.idsLeaves.map(leaf=>leaf.type==='placeholder'?'<span class="ids-component-chip unmapped"><b>？</b><small>cấu phần chưa có dữ liệu</small></span>':`<span class="ids-component-chip${leaf.radical?'':' unmapped'}"><b>${escapeHTML(leaf.form)}</b><small>${escapeHTML(leaf.positionLabel)} · ${leaf.radical?'#'+leaf.radical.no+' '+escapeHTML(leaf.radical.char):'chưa quy về 214 bộ'}</small>${leaf.roles.length?`<em>${escapeHTML(leaf.roles.join(' · '))}</em>`:''}</span>`).join('')}</div></div>`;
- const metadata=(info.semantic||info.phonetic)?`<small class="radical-analysis-source">Vai trò etymology do nguồn gắn — biểu nghĩa: <strong>${escapeHTML(info.semantic||'chưa có')}</strong> · phiên âm: <strong>${escapeHTML(info.phonetic||'chưa có')}</strong>. Đây là metadata, không tự xác nhận một lá IDS.</small>`:'';
- const count=info.decompositionStatus==='valid'||info.decompositionStatus==='incomplete'?`<small class="radical-analysis-count">${info.idsComponents.length} lá IDS; ${info.mappedLeafOccurrences} lá quy được về 214 bộ (${info.components.length} bộ khác nhau, tính cả bộ chính từ nguồn).</small>`:'';
- const extras=info.decomposition?`<small class="radical-analysis-source">IDS: <strong>${escapeHTML(info.decomposition)}</strong>${info.type?' · '+escapeHTML(info.type):''}${info.hint?' · '+escapeHTML(info.hint):''}</small>`:'';
- return `<div class="radical-analysis${compact?' compact':''}">${primary}${rest}${leaves}${metadata}${count}${extras}<small class="radical-analysis-source">Nguồn phân tích: ${escapeHTML(info.source)}. Radical phân loại, lá IDS và vai trò nghĩa/âm được trình bày riêng.</small></div>`;
+ if(!info)return '<span>Chưa có kết quả bộ thủ.</span>';
+ const result=info.primary?radicalComponentButtonHtml(info.primary):'<span>Chưa xác định được bộ thủ.</span>';
+ return `<div class="radical-analysis${compact?' compact':''}"><div class="radical-analysis-primary">${result}</div></div>`;
 }
 async function updateStrokeRadicalInfo(ch,retry=false){
  const el=$('stroke-radical-info');if(!el)return;const token=++strokeRadicalInfoToken;
@@ -8251,7 +8241,7 @@ function radicalWordForms(simplified,traditional=''){
 async function renderWordRadicals(simplified,panel,traditional='',wordIndex='',retry=false){
  const token=String((Number(panel.dataset.radicalRequest)||0)+1);panel.dataset.radicalRequest=token;
  const groups=radicalWordForms(simplified,traditional);
- panel.hidden=false;panel.setAttribute('aria-busy','true');panel.innerHTML='<div class="related-heading">Đang đối chiếu bộ thủ và cấu tạo từng chữ Hán…</div>';
+ panel.hidden=false;panel.setAttribute('aria-busy','true');panel.innerHTML='<div class="related-heading">Đang phân tích bộ thủ từng chữ Hán…</div>';
  const map=await loadCharacterRadicalMap({forceRefresh:retry});
  const rendered=await Promise.all(groups.map(async group=>{
   const chars=[...group.text].filter(isHanComponent),infos=await Promise.all(chars.map(ch=>getCharacterRadicalInfo(ch,map)));
@@ -8261,7 +8251,7 @@ async function renderWordRadicals(simplified,panel,traditional='',wordIndex='',r
  const fallback=characterRadicalSource.startsWith('dữ liệu dự phòng');
  const status=fallback?'<div class="radical-source-warning" role="status">Đang dùng dữ liệu dự phòng chỉ có 3 chữ; các chữ khác chưa có kết quả. Kết nối mạng rồi thử tải lại.</div>':'';
  const retryButton=fallback?`<button type="button" class="btn secondary tiny radical-retry-button" data-radical-retry-word="${escapeHTML(String(wordIndex))}">Thử tải lại dữ liệu phân tích</button>`:'';
- panel.innerHTML=`<div class="related-heading">Phân tích bộ thủ và cấu tạo theo từng dạng chữ</div>${status}${rendered.join('')}${retryButton}<div class="smallprint">Bộ thủ phân loại từ điển, cấu trúc IDS và vai trò biểu nghĩa/phiên âm là các loại thông tin khác nhau; thành phần không thuộc 214 bộ vẫn được giữ trong danh sách lá IDS.</div>`;
+ panel.innerHTML=`<div class="related-heading">Bộ thủ của từng chữ Hán</div>${status}${rendered.join('')}${retryButton}`;
  panel.setAttribute('aria-busy','false');
 }
 window.selectRadical=selectRadical;window.guessRadicalForWord=guessRadicalForWord;window.updateStrokeRadicalInfo=updateStrokeRadicalInfo;window.getCharacterRadicalInfo=getCharacterRadicalInfo;window.renderWordRadicals=renderWordRadicals;renderRadicals();

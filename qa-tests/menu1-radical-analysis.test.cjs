@@ -121,6 +121,29 @@ test('Menu 1 dictionary card renders a reachable analysis action and passes simp
   assert.deepEqual(Array.from(api.radicalWordForms('银行', '银行'), group => group.text), ['银行']);
 });
 
+test('radical analysis UI shows only the classified radical result', () => {
+  const start = html.indexOf('function radicalAnalysisHtml(info,compact=false){');
+  const end = html.indexOf('\nasync function updateStrokeRadicalInfo(', start);
+  assert.ok(start >= 0 && end > start, 'radical analysis renderer must exist');
+  const context = vm.createContext({
+    radicalComponentButtonHtml: component => `<button>#${component.no} · ${component.char}</button>`
+  });
+  vm.runInContext(html.slice(start, end) + '\nglobalThis.renderRadicalAnalysis=radicalAnalysisHtml;', context);
+  const result = context.renderRadicalAnalysis({
+    primary: { no: 164, char: '酉' },
+    secondaryComponents: [{ no: 38, char: '女' }],
+    idsLeaves: [{ form: '酉', roles: ['biểu nghĩa theo nguồn'] }],
+    decomposition: '⿰酉昔', semantic: '酉', phonetic: '昔', source: 'snapshot',
+    decompositionStatus: 'valid', idsComponents: [{}, {}], mappedLeafOccurrences: 2
+  });
+  assert.equal(result, '<div class="radical-analysis"><div class="radical-analysis-primary"><button>#164 · 酉</button></div></div>');
+  assert.equal(context.renderRadicalAnalysis({ primary: null, rawRadical: '阝' }),
+    '<div class="radical-analysis"><div class="radical-analysis-primary"><span>Chưa xác định được bộ thủ.</span></div></div>');
+  assert.equal(context.renderRadicalAnalysis(null), '<span>Chưa có kết quả bộ thủ.</span>');
+  assert.match(html, /related-heading">Bộ thủ của từng chữ Hán<\/div>/);
+  assert.doesNotMatch(html, /Bộ thủ phân loại từ điển, cấu trúc IDS và vai trò biểu nghĩa\/phiên âm/);
+});
+
 test('pinned data cache checks version, schema, record count and record shape', () => {
   const map = validMap();
   const storage = { value: null };
