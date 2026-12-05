@@ -122,39 +122,46 @@ test('Menu 1 dictionary card renders a reachable analysis action and passes simp
 });
 
 test('radical analysis UI shows only the classified radical result', () => {
-  const start = html.indexOf('function radicalAnalysisHtml(info,compact=false){');
+  const start = html.indexOf('function radicalAnalysisHtml(info,compact=false,returnContext=null){');
   const end = html.indexOf('\nasync function updateStrokeRadicalInfo(', start);
   assert.ok(start >= 0 && end > start, 'radical analysis renderer must exist');
   const context = vm.createContext({
-    radicalComponentButtonHtml: component => `<button>#${component.no} · ${component.char}</button>`,
+    radicalComponentButtonHtml: (component, source) => `<button data-open-radical="${component.no}" data-return-word-index="${source?.wordIndex}" data-return-char="${source?.character}">#${component.no} · ${component.char}</button>`,
     radicalMeaningVi: no => Number(no) === 164 ? 'rượu' : '',
     escapeHTML: value => String(value)
   });
   vm.runInContext(html.slice(start, end) + '\nglobalThis.renderRadicalAnalysis=radicalAnalysisHtml;', context);
   const result = context.renderRadicalAnalysis({
-    primary: { no: 164, char: '酉' },
+    primary: { no: 164, char: '酉', pinyin: 'yǒu' },
     secondaryComponents: [{ no: 38, char: '女' }],
     idsLeaves: [{ form: '酉', roles: ['biểu nghĩa theo nguồn'] }],
     decomposition: '⿰酉昔', semantic: '酉', phonetic: '昔', source: 'snapshot',
     decompositionStatus: 'valid', idsComponents: [{}, {}], mappedLeafOccurrences: 2
-  });
-  assert.equal(result, '<div class="radical-analysis"><div class="radical-analysis-primary"><button>#164 · 酉</button><span class="radical-component-meaning">rượu</span></div></div>');
+  }, false, { wordIndex: 12, character: '酉' });
+  assert.equal(result, '<div class="radical-analysis"><div class="radical-analysis-primary"><button data-open-radical="164" data-return-word-index="12" data-return-char="酉">#164 · 酉</button><span class="radical-component-pinyin">yǒu</span><span class="radical-component-meaning">rượu</span></div></div>');
+  assert.ok(result.indexOf('data-open-radical') < result.indexOf('radical-component-pinyin'));
+  assert.ok(result.indexOf('radical-component-pinyin') < result.indexOf('radical-component-meaning'));
   assert.equal(context.renderRadicalAnalysis({ primary: null, rawRadical: '阝' }),
     '<div class="radical-analysis"><div class="radical-analysis-primary"><span>Chưa xác định được bộ thủ.</span></div></div>');
   assert.equal(context.renderRadicalAnalysis(null), '<span>Chưa có kết quả bộ thủ.</span>');
   assert.match(html, /related-heading">Bộ thủ của từng chữ Hán<\/div>/);
   assert.doesNotMatch(html, /Bộ thủ phân loại từ điển, cấu trúc IDS và vai trò biểu nghĩa\/phiên âm/);
+  assert.match(html, /radicalAnalysisHtml\(info,false,\{wordIndex,character:ch\}\)/);
+  assert.match(html, /data-return-word-index="\$\{escapeHTML\(String\(returnContext\.wordIndex\)\)\}"/);
+  assert.match(html, /sourceRow\?\{row:sourceRow,char:ro\.dataset\.returnChar\|\|''\}:null/);
+  assert.match(html, /dictionary\[Number\(ro\.dataset\.returnWordIndex\)\]/);
+  assert.match(html, /\.radical-component-pinyin\{[^}]*\}/);
   assert.match(html, /\.radical-component-meaning\{[^}]*\}/);
 });
 
-test('Vietnamese radical meaning uses the radical table and fills the missing gloss for 酉', () => {
-  const start = html.indexOf('const RADICAL_MEANING_OVERRIDES=');
+test('Vietnamese radical meaning uses the radical table, including 酉’s full gloss', () => {
+  const start = html.indexOf('function radicalMeaningVi(no){');
   const end = html.indexOf('\nfunction radicalComponentButtonHtml(', start);
   assert.ok(start >= 0 && end > start, 'radical meaning lookup must exist');
-  const context = vm.createContext({ RADICALS: [{ no: 38, meaning: 'nữ' }, { no: 164, meaning: '' }] });
+  const context = vm.createContext({ RADICALS: [{ no: 38, meaning: 'nữ' }, { no: 164, meaning: 'vò rượu' }] });
   vm.runInContext(html.slice(start, end) + '\nglobalThis.radicalMeaningVi=radicalMeaningVi;', context);
   assert.equal(context.radicalMeaningVi(38), 'nữ');
-  assert.equal(context.radicalMeaningVi(164), 'rượu');
+  assert.equal(context.radicalMeaningVi(164), 'vò rượu');
   assert.equal(context.radicalMeaningVi(999), '');
 });
 

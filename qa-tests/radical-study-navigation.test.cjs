@@ -72,3 +72,15 @@ test('radical modal binds pronunciation and Vietnamese meaning separately and ex
   assert.ok(Number(meaningStyle[2]) >= 16, 'Vietnamese meaning must be slightly larger than before');
   assert.ok(Number(meaningStyle[3]) >= 600, 'Vietnamese meaning must be emphasized in bold');
 });
+
+test('opening a radical from Menu 1 preserves the source word and character for the return button', () => {
+  assert.match(html, /id="radical-modal-return" class="btn secondary" type="button" hidden>← Quay lại chữ đang tra/);
+  assert.match(html, /radicalAnalysisHtml\(info,false,\{wordIndex,character:ch\}\)/,
+    'each analyzed character must pass its source dictionary index and character to the radical button');
+  assert.match(html, /const sourceRow=ro\.dataset\.returnWordIndex!==undefined\?dictionary\[Number\(ro\.dataset\.returnWordIndex\)\]:null/);
+  assert.match(html, /sourceRow\?\{row:sourceRow,char:ro\.dataset\.returnChar\|\|''\}:null/);
+  assert.match(html, /window\.setRadicalReturnContext\?\.\(returnContext\);window\.selectRadical\?\.\(number\)/);
+  assert.match(html, /window\.setRadicalReturnContext=function\(context\)\{radicalReturnContext=context\|\|null;[\s\S]*b\.hidden=!radicalReturnContext/);
+  assert.match(html, /function returnFromRadicalModal\(\)\{[\s\S]*window\.returnToDictionaryCharacterStroke\?\.\(context\);/);
+  assert.match(html, /window\.returnToDictionaryCharacterStroke=function\(context\)\{if\(!context\?\.row\)return;document\.querySelector\('\.tab\[data-tab="dict"\]'\)\?\.click\(\);setTimeout\(\(\)=>openStrokeModal\(context\.row,context\.char\|\|''\),90\);\};/);
+});

@@ -603,7 +603,8 @@
 :root[data-active-tab="library"]{--red:#7F1053;--red2:#A52D75}
 .radical-analysis{display:grid;gap:5px;min-width:0}
 .radical-analysis-primary{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
-.radical-component-meaning{color:#475467;font-size:11px;font-weight:700;line-height:1.3}
+.radical-component-pinyin{color:#6d28d9;font-size:11px;font-weight:800;line-height:1.3;white-space:nowrap}
+.radical-component-meaning{color:#0f766e;font-size:11px;font-weight:700;line-height:1.3}
 .radical-component-chips{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
 .radical-component-button{display:inline-flex!important;flex-wrap:wrap;align-items:center;gap:4px;white-space:normal!important;min-height:29px!important;padding:4px 7px!important;border-color:#99c5be!important;background:#f1fbf8!important;color:#134e4a!important;font-weight:800!important}
 .radical-component-button small{font-size:8px!important;color:#0f766e!important;font-weight:900!important;margin:0!important}
@@ -614,7 +615,7 @@
 .radical-word-content{min-width:0}
 .radical-analysis.compact{gap:4px}
 .radical-analysis.compact .radical-analysis-primary,.radical-analysis.compact .radical-analysis-secondary{gap:4px}
-@media(max-width:420px){.radical-component-button{font-size:9px!important;padding:4px 6px!important}.radical-component-meaning{font-size:10px}}
+@media(max-width:420px){.radical-component-button{font-size:9px!important;padding:4px 6px!important}.radical-component-pinyin,.radical-component-meaning{font-size:10px}}
 </style>
 
 
@@ -3757,7 +3758,7 @@ document.addEventListener('click',e=>{
  const rw=e.target.closest('[data-radical-word]');
  if(rw){const i=Number(rw.dataset.radicalWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(!row||!panel)return;if(!panel.hidden){panel.hidden=true;panel.dataset.radicalRequest=String((Number(panel.dataset.radicalRequest)||0)+1);rw.setAttribute('aria-expanded','false');return;}rw.setAttribute('aria-expanded','true');renderWordRadicals(row[0],panel,row[1],i);return;}
  const ro=e.target.closest('[data-open-radical]');
- if(ro){const number=Number(ro.dataset.openRadical);const fromStrokeModal=!!ro.closest('#stroke-modal')&&!$('stroke-modal')?.hidden;const returnContext=fromStrokeModal&&activeStrokeRow?{row:activeStrokeRow,char:activeStrokeChar}:null;if(!$('stroke-modal')?.hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';}document.querySelector('.tab[data-tab="radicals"]')?.click();window.setRadicalReturnContext?.(returnContext);window.selectRadical?.(number);return;}
+ if(ro){const number=Number(ro.dataset.openRadical);const fromStrokeModal=!!ro.closest('#stroke-modal')&&!$('stroke-modal')?.hidden;const sourceRow=ro.dataset.returnWordIndex!==undefined?dictionary[Number(ro.dataset.returnWordIndex)]:null;const returnContext=fromStrokeModal&&activeStrokeRow?{row:activeStrokeRow,char:activeStrokeChar}:sourceRow?{row:sourceRow,char:ro.dataset.returnChar||''}:null;if(!$('stroke-modal')?.hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';}document.querySelector('.tab[data-tab="radicals"]')?.click();window.setRadicalReturnContext?.(returnContext);window.selectRadical?.(number);return;}
  const relatedOpen=e.target.closest('[data-related-open]');if(relatedOpen){const row=dictionary[Number(relatedOpen.dataset.relatedOpen)];if(row){$('dict-search').value=row[0];applyFilter();window.scrollTo({top:0,behavior:'smooth'});}return;}
  const relatedBtn=e.target.closest('[data-related]');if(relatedBtn){const i=Number(relatedBtn.dataset.related),panel=document.querySelector(`[data-related-panel="${i}"]`);if(!panel)return;if(!panel.hidden){panel.hidden=true;return;}const matches=relatedWordIndices(i);if(!matches.length){panel.innerHTML='<div class="related-empty">Chưa tìm thấy từ liên quan trong bộ từ điển hiện có.</div>';}else{panel.innerHTML='<div class="related-heading">Các từ vựng liên quan (bấm vào từ để tra cứu):</div><div class="related-list">'+matches.map(j=>{const r=dictionary[j];return `<button type="button" class="related-item" data-related-open="${j}"><strong>${escapeHTML(r[0])}${r[0]!==r[1]?` <span style="font-size:10px;color:#98a2b3">${escapeHTML(r[1])}</span>`:''}</strong><small class="related-pinyin">${escapeHTML(r[2])}</small><small class="related-meaning">${escapeHTML(r[3])}</small></button>`;}).join('')+'</div>';}panel.hidden=false;return;}
  const speakBtn=e.target.closest('[data-speak]');if(speakBtn){speakAuto(speakBtn.dataset.speak,speakBtn);return;}
@@ -8217,15 +8218,16 @@ async function getCharacterRadicalInfo(ch,loadedMap=null){
  const map=loadedMap||await loadCharacterRadicalMap();if(characterAnalysisCache.has(ch))return characterAnalysisCache.get(ch);
  const item=map[ch];if(!item)return null;const info=buildCharacterRadicalAnalysis(ch,item);if(info)characterAnalysisCache.set(ch,info);return info;
 }
-const RADICAL_MEANING_OVERRIDES={164:'rượu'};
-function radicalMeaningVi(no){const record=RADICALS.find(x=>Number(x.no)===Number(no));return String(record?.meaning||RADICAL_MEANING_OVERRIDES[Number(no)]||'').trim();}
-function radicalComponentButtonHtml(component){
- return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}" title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)}</button>`;
+function radicalMeaningVi(no){const record=RADICALS.find(x=>Number(x.no)===Number(no));return String(record?.meaning||'').trim();}
+function radicalComponentButtonHtml(component,returnContext=null){
+ const contextAttrs=returnContext&&Number.isInteger(Number(returnContext.wordIndex))?` data-return-word-index="${escapeHTML(String(returnContext.wordIndex))}" data-return-char="${escapeHTML(returnContext.character||'')}"`:'';
+ return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}"${contextAttrs} title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)}</button>`;
 }
-function radicalAnalysisHtml(info,compact=false){
+function radicalAnalysisHtml(info,compact=false,returnContext=null){
  if(!info)return '<span>Chưa có kết quả bộ thủ.</span>';
+ const pinyin=info.primary?String(info.primary.pinyin||'').trim():'';
  const meaning=info.primary?radicalMeaningVi(info.primary.no):'';
- const result=info.primary?radicalComponentButtonHtml(info.primary)+(meaning?`<span class="radical-component-meaning">${escapeHTML(meaning)}</span>`:''):'<span>Chưa xác định được bộ thủ.</span>';
+ const result=info.primary?radicalComponentButtonHtml(info.primary,returnContext)+(pinyin?`<span class="radical-component-pinyin">${escapeHTML(pinyin)}</span>`:'')+(meaning?`<span class="radical-component-meaning">${escapeHTML(meaning)}</span>`:''):'<span>Chưa xác định được bộ thủ.</span>';
  return `<div class="radical-analysis${compact?' compact':''}"><div class="radical-analysis-primary">${result}</div></div>`;
 }
 async function updateStrokeRadicalInfo(ch,retry=false){
@@ -8248,7 +8250,7 @@ async function renderWordRadicals(simplified,panel,traditional='',wordIndex='',r
  const map=await loadCharacterRadicalMap({forceRefresh:retry});
  const rendered=await Promise.all(groups.map(async group=>{
   const chars=[...group.text].filter(isHanComponent),infos=await Promise.all(chars.map(ch=>getCharacterRadicalInfo(ch,map)));
-  return `<section class="radical-word-group"><h4>${escapeHTML(group.label)}</h4><div class="radical-word-list">${infos.map((info,i)=>{const ch=chars[i];return `<div class="radical-word-row"><b class="radical-word-char">${escapeHTML(ch)}</b><div class="radical-word-content">${radicalAnalysisHtml(info)}</div></div>`;}).join('')||'<div class="related-empty">Không tìm thấy chữ Hán trong mục từ này.</div>'}</div></section>`;
+  return `<section class="radical-word-group"><h4>${escapeHTML(group.label)}</h4><div class="radical-word-list">${infos.map((info,i)=>{const ch=chars[i];return `<div class="radical-word-row"><b class="radical-word-char">${escapeHTML(ch)}</b><div class="radical-word-content">${radicalAnalysisHtml(info,false,{wordIndex,character:ch})}</div></div>`;}).join('')||'<div class="related-empty">Không tìm thấy chữ Hán trong mục từ này.</div>'}</div></section>`;
  }));
  if(!panel.isConnected||panel.hidden||panel.dataset.radicalRequest!==token)return;
  const fallback=characterRadicalSource.startsWith('dữ liệu dự phòng');
