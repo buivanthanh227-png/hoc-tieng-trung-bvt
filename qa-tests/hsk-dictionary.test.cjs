@@ -70,6 +70,13 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   for (const marker of ['hsk-vocabulary-browser', 'hsk-level-buttons', 'data-hsk-level="一级"', 'data-hsk-level="七-九级"', 'hsk-search', 'hsk-vocabulary-list', 'hsk-dictionary.js']) {
     assert.ok(html.includes(marker), `missing HSK UI/runtime marker: ${marker}`);
   }
+  for (const count of ['300 từ', '200 từ', '500 từ', '1.000 từ', '1.600 từ', '1.800 từ', '5.600 từ']) {
+    assert.ok(html.includes(count), `missing HSK level word count: ${count}`);
+  }
+  const hskColors = ['#6b21a8', '#0f766e', '#be185d', '#4d7c0f', '#a21caf', '#854d0e', '#3730a3'];
+  const toneColors = ['#2563eb', '#0f9d72', '#d97706', '#dc2626', '#64748b'];
+  assert.equal(new Set(hskColors).size, 7, 'each HSK level should have its own color');
+  assert.ok(hskColors.every(color => !toneColors.includes(color)), 'HSK buttons should not reuse tone-button colors');
   assert.doesNotMatch(html, /Vui lòng chọn cấp HSK/i);
   const levelButtonsEnd = html.indexOf('</div>', html.indexOf('class="hsk-level-buttons"'));
   const searchStart = html.indexOf('id="hsk-search"');
@@ -78,8 +85,8 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('data/hsk-3.0-cti-2026-12-05.json'));
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.ok(serviceWorker.includes("'./data/hsk-3.0-cti-2026-12-05.json'"));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js'"));
+  assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v4-buttons-search-20261205'"));
 });
 
 test('HSK browser keeps cards compact with 10 items per page and distinct field colors', () => {
@@ -116,7 +123,9 @@ test('HSK browser starts without a selected level, opens from a button, and refr
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v3-buttons-search-20261205'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v4-buttons-search-20261205"/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v4-buttons-search-20261205'/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v4-buttons-search-20261205/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

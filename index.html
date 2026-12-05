@@ -2493,14 +2493,15 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0}
 #panel-dict .hsk-controls label{display:grid;gap:5px;font-size:13px;font-weight:700;color:#344054}
 #panel-dict .hsk-level-buttons{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-#panel-dict .hsk-level-button{min-width:0;min-height:40px;padding:8px 4px;border:1px solid transparent;border-radius:8px;color:#fff;font-size:12px;font-weight:850;line-height:1.2;cursor:pointer;box-shadow:0 2px 5px rgba(16,24,40,.13);transition:filter .15s,transform .15s,outline-color .15s}
-#panel-dict .hsk-level-button[data-hsk-level="一级"]{background:#2563eb}
-#panel-dict .hsk-level-button[data-hsk-level="二级"]{background:#0f9d72}
-#panel-dict .hsk-level-button[data-hsk-level="三级"]{background:#d97706}
-#panel-dict .hsk-level-button[data-hsk-level="四级"]{background:#dc2626}
-#panel-dict .hsk-level-button[data-hsk-level="五级"]{background:#7c3aed}
-#panel-dict .hsk-level-button[data-hsk-level="六级"]{background:#0891b2}
-#panel-dict .hsk-level-button[data-hsk-level="七-九级"]{background:#475569}
+#panel-dict .hsk-level-button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:48px;padding:6px 4px;border:1px solid transparent;border-radius:8px;color:#fff;font-size:12px;font-weight:850;line-height:1.15;cursor:pointer;box-shadow:0 2px 5px rgba(16,24,40,.13);transition:filter .15s,transform .15s,outline-color .15s}
+#panel-dict .hsk-level-button>small{font-size:9px;font-weight:700;line-height:1.1;opacity:.94}
+#panel-dict .hsk-level-button[data-hsk-level="一级"]{background:#6b21a8}
+#panel-dict .hsk-level-button[data-hsk-level="二级"]{background:#0f766e}
+#panel-dict .hsk-level-button[data-hsk-level="三级"]{background:#be185d}
+#panel-dict .hsk-level-button[data-hsk-level="四级"]{background:#4d7c0f}
+#panel-dict .hsk-level-button[data-hsk-level="五级"]{background:#a21caf}
+#panel-dict .hsk-level-button[data-hsk-level="六级"]{background:#854d0e}
+#panel-dict .hsk-level-button[data-hsk-level="七-九级"]{background:#3730a3}
 #panel-dict .hsk-level-button[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.25);outline-offset:1px;filter:brightness(.82);transform:translateY(-1px)}
 #panel-dict .hsk-level-button:focus-visible{outline:3px solid #111827;outline-offset:2px}
 #panel-dict .hsk-controls input{width:100%;min-width:0;min-height:42px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:9px 11px;font:inherit}
@@ -2592,13 +2593,13 @@ body .panel .section-title * { color: inherit !important; }
     <p class="hsk-status" id="hsk-status">Nhấn nút HSK bên dưới để mở danh sách từ vựng.</p>
     <div class="hsk-controls">
      <div class="hsk-level-buttons" role="group" aria-label="Chọn cấp độ HSK">
-      <button class="hsk-level-button" type="button" data-hsk-level="一级" aria-pressed="false">HSK 1</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="二级" aria-pressed="false">HSK 2</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="三级" aria-pressed="false">HSK 3</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="四级" aria-pressed="false">HSK 4</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="五级" aria-pressed="false">HSK 5</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-pressed="false">HSK 6</button>
-      <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-pressed="false">HSK 7–9</button>
+      <button class="hsk-level-button" type="button" data-hsk-level="一级" aria-label="HSK 1 · 300 từ" aria-pressed="false"><span>HSK 1</span><small>300 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="二级" aria-label="HSK 2 · 200 từ" aria-pressed="false"><span>HSK 2</span><small>200 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="三级" aria-label="HSK 3 · 500 từ" aria-pressed="false"><span>HSK 3</span><small>500 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="四级" aria-label="HSK 4 · 1.000 từ" aria-pressed="false"><span>HSK 4</span><small>1.000 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="五级" aria-label="HSK 5 · 1.600 từ" aria-pressed="false"><span>HSK 5</span><small>1.600 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
+      <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
      </div>
      <label for="hsk-search"><span>Tìm trong cấp HSK đã chọn</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, Pinyin hoặc từ loại" disabled></label>
     </div>
@@ -9817,7 +9818,7 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 .topbar .brand-slogan>span{white-space:normal!important}
 </style>
 
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v4-buttons-search-20261205" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 </body>
 </html>
