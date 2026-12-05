@@ -305,7 +305,7 @@
 #panel-dict .radical-word-row{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:start;gap:8px;padding:8px;border:1px solid #e2e8f0;border-radius:9px;background:#fff}
 #panel-dict .radical-word-char{font-size:21px;line-height:1.25;text-align:center}
 #panel-dict .radical-word-content{display:grid;gap:5px;min-width:0;font-size:11px;line-height:1.4}
-#panel-dict .radical-analysis-primary,.radical-analysis-secondary,.radical-analysis-ids{display:grid;gap:4px;min-width:0}
+#panel-dict .radical-analysis-primary{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
 #panel-dict .radical-component-chips,.radical-component-chips,.ids-component-list{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
 #panel-dict .ids-component-chip{display:inline-flex;flex-direction:column;gap:2px;max-width:100%;padding:4px 7px;border:1px solid #d1fae5;border-radius:7px;background:#f0fdf4}
 #panel-dict .ids-component-chip b{font-size:15px;color:#065f46}
@@ -602,8 +602,8 @@
 :root[data-active-tab="radicals"]{--red:#7A107F;--red2:#9B2AA1}
 :root[data-active-tab="library"]{--red:#7F1053;--red2:#A52D75}
 .radical-analysis{display:grid;gap:5px;min-width:0}
-.radical-analysis-primary,.radical-analysis-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
-.radical-analysis-primary>b,.radical-analysis-secondary>b{font-size:10px;color:#334155;flex:0 0 auto}
+.radical-analysis-primary{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
+.radical-component-meaning{color:#475467;font-size:11px;font-weight:700;line-height:1.3}
 .radical-component-chips{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
 .radical-component-button{display:inline-flex!important;flex-wrap:wrap;align-items:center;gap:4px;white-space:normal!important;min-height:29px!important;padding:4px 7px!important;border-color:#99c5be!important;background:#f1fbf8!important;color:#134e4a!important;font-weight:800!important}
 .radical-component-button small{font-size:8px!important;color:#0f766e!important;font-weight:900!important;margin:0!important}
@@ -614,7 +614,7 @@
 .radical-word-content{min-width:0}
 .radical-analysis.compact{gap:4px}
 .radical-analysis.compact .radical-analysis-primary,.radical-analysis.compact .radical-analysis-secondary{gap:4px}
-@media(max-width:420px){.radical-component-button{font-size:9px!important;padding:4px 6px!important}.radical-analysis-primary,.radical-analysis-secondary{align-items:flex-start}.radical-analysis-primary>b,.radical-analysis-secondary>b{width:100%}}
+@media(max-width:420px){.radical-component-button{font-size:9px!important;padding:4px 6px!important}.radical-component-meaning{font-size:10px}}
 </style>
 
 
@@ -8217,12 +8217,15 @@ async function getCharacterRadicalInfo(ch,loadedMap=null){
  const map=loadedMap||await loadCharacterRadicalMap();if(characterAnalysisCache.has(ch))return characterAnalysisCache.get(ch);
  const item=map[ch];if(!item)return null;const info=buildCharacterRadicalAnalysis(ch,item);if(info)characterAnalysisCache.set(ch,info);return info;
 }
+const RADICAL_MEANING_OVERRIDES={164:'rượu'};
+function radicalMeaningVi(no){const record=RADICALS.find(x=>Number(x.no)===Number(no));return String(record?.meaning||RADICAL_MEANING_OVERRIDES[Number(no)]||'').trim();}
 function radicalComponentButtonHtml(component){
  return `<button type="button" class="btn secondary tiny radical-component-button" data-open-radical="${component.no}" title="Xem bộ thủ ${escapeHTML(component.char)}">#${component.no} · ${escapeHTML(component.char)}</button>`;
 }
 function radicalAnalysisHtml(info,compact=false){
  if(!info)return '<span>Chưa có kết quả bộ thủ.</span>';
- const result=info.primary?radicalComponentButtonHtml(info.primary):'<span>Chưa xác định được bộ thủ.</span>';
+ const meaning=info.primary?radicalMeaningVi(info.primary.no):'';
+ const result=info.primary?radicalComponentButtonHtml(info.primary)+(meaning?`<span class="radical-component-meaning">${escapeHTML(meaning)}</span>`:''):'<span>Chưa xác định được bộ thủ.</span>';
  return `<div class="radical-analysis${compact?' compact':''}"><div class="radical-analysis-primary">${result}</div></div>`;
 }
 async function updateStrokeRadicalInfo(ch,retry=false){

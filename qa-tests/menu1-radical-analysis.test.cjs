@@ -126,7 +126,9 @@ test('radical analysis UI shows only the classified radical result', () => {
   const end = html.indexOf('\nasync function updateStrokeRadicalInfo(', start);
   assert.ok(start >= 0 && end > start, 'radical analysis renderer must exist');
   const context = vm.createContext({
-    radicalComponentButtonHtml: component => `<button>#${component.no} · ${component.char}</button>`
+    radicalComponentButtonHtml: component => `<button>#${component.no} · ${component.char}</button>`,
+    radicalMeaningVi: no => Number(no) === 164 ? 'rượu' : '',
+    escapeHTML: value => String(value)
   });
   vm.runInContext(html.slice(start, end) + '\nglobalThis.renderRadicalAnalysis=radicalAnalysisHtml;', context);
   const result = context.renderRadicalAnalysis({
@@ -136,12 +138,24 @@ test('radical analysis UI shows only the classified radical result', () => {
     decomposition: '⿰酉昔', semantic: '酉', phonetic: '昔', source: 'snapshot',
     decompositionStatus: 'valid', idsComponents: [{}, {}], mappedLeafOccurrences: 2
   });
-  assert.equal(result, '<div class="radical-analysis"><div class="radical-analysis-primary"><button>#164 · 酉</button></div></div>');
+  assert.equal(result, '<div class="radical-analysis"><div class="radical-analysis-primary"><button>#164 · 酉</button><span class="radical-component-meaning">rượu</span></div></div>');
   assert.equal(context.renderRadicalAnalysis({ primary: null, rawRadical: '阝' }),
     '<div class="radical-analysis"><div class="radical-analysis-primary"><span>Chưa xác định được bộ thủ.</span></div></div>');
   assert.equal(context.renderRadicalAnalysis(null), '<span>Chưa có kết quả bộ thủ.</span>');
   assert.match(html, /related-heading">Bộ thủ của từng chữ Hán<\/div>/);
   assert.doesNotMatch(html, /Bộ thủ phân loại từ điển, cấu trúc IDS và vai trò biểu nghĩa\/phiên âm/);
+  assert.match(html, /\.radical-component-meaning\{[^}]*\}/);
+});
+
+test('Vietnamese radical meaning uses the radical table and fills the missing gloss for 酉', () => {
+  const start = html.indexOf('const RADICAL_MEANING_OVERRIDES=');
+  const end = html.indexOf('\nfunction radicalComponentButtonHtml(', start);
+  assert.ok(start >= 0 && end > start, 'radical meaning lookup must exist');
+  const context = vm.createContext({ RADICALS: [{ no: 38, meaning: 'nữ' }, { no: 164, meaning: '' }] });
+  vm.runInContext(html.slice(start, end) + '\nglobalThis.radicalMeaningVi=radicalMeaningVi;', context);
+  assert.equal(context.radicalMeaningVi(38), 'nữ');
+  assert.equal(context.radicalMeaningVi(164), 'rượu');
+  assert.equal(context.radicalMeaningVi(999), '');
 });
 
 test('pinned data cache checks version, schema, record count and record shape', () => {
