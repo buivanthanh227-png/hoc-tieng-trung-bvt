@@ -92,6 +92,13 @@
     });
   }
 
+  function pageRecords(records, page) {
+    const currentPage = Number.isInteger(page) && page > 0 ? page : 1;
+    const rows = Array.isArray(records) ? records : [];
+    const start = (currentPage - 1) * PAGE_SIZE;
+    return rows.slice(start, start + PAGE_SIZE);
+  }
+
   function getDictionaryRows(win) {
     if (Array.isArray(win.dictionary)) return win.dictionary;
     try {
@@ -115,6 +122,7 @@
     const next = doc.getElementById('hsk-next-page');
     const pageLabel = doc.getElementById('hsk-page-label');
     if (![levelSelect, searchInput, status, count, list, prev, next, pageLabel].every(Boolean)) return;
+    levelSelect.value = '';
 
     let records = null;
     let loadPromise = null;
@@ -136,12 +144,20 @@
     }
 
     function render() {
+      list.replaceChildren();
+      if (!levelSelect.value) {
+        page = 1;
+        count.textContent = '0 mục';
+        pageLabel.textContent = 'Chọn cấp HSK';
+        prev.disabled = true;
+        next.disabled = true;
+        appendText(list, 'p', 'hsk-empty', 'Chọn cấp HSK để hiển thị 10 từ mỗi trang.');
+        return;
+      }
       if (!records) return;
       const filtered = filterRecords(records, levelSelect.value, searchInput.value);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
       page = Math.max(1, Math.min(page, pages));
-      const start = (page - 1) * PAGE_SIZE;
-      list.replaceChildren();
       count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
       pageLabel.textContent = 'Trang ' + page + '/' + pages;
       prev.disabled = page <= 1;
@@ -149,7 +165,7 @@
 
       const rows = getDictionaryRows(win);
       if (rows.length && (!dictionaryIndex || !dictionaryIndex.size)) dictionaryIndex = buildDictionaryIndex(rows);
-      for (const record of filtered.slice(start, start + PAGE_SIZE)) {
+      for (const record of pageRecords(filtered, page)) {
         const card = doc.createElement('article');
         card.className = 'hsk-word-card';
         const main = doc.createElement('div');
@@ -202,13 +218,16 @@
       return loadPromise;
     }
 
-    details.addEventListener('toggle', () => {
-      if (details.open) loadData().catch(() => {});
+    levelSelect.addEventListener('change', () => {
+      page = 1;
+      if (!levelSelect.value) { render(); return; }
+      if (records) render();
+      else loadData().catch(() => {});
     });
-    levelSelect.addEventListener('change', () => { page = 1; render(); });
     searchInput.addEventListener('input', () => { page = 1; render(); });
     prev.addEventListener('click', () => { page = Math.max(1, page - 1); render(); });
     next.addEventListener('click', () => { page += 1; render(); });
+    render();
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-hsk-lookup]');
       if (!button) return;
@@ -231,5 +250,5 @@
     win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
   }
 
-  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, init };
+  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, pageRecords, init };
 });

@@ -92,6 +92,30 @@ test('HSK browser keeps cards compact with 10 items per page and distinct field 
   assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:1;grid-row:auto/);
 });
 
+test('HSK pagination helper never returns more than ten rows', () => {
+  const rows = Array.from({ length: 11000 }, (_, index) => index);
+  assert.deepEqual(hsk.pageRecords(rows, 1), rows.slice(0, 10));
+  assert.deepEqual(hsk.pageRecords(rows, 2), rows.slice(10, 20));
+  assert.deepEqual(hsk.pageRecords(rows, 1100), rows.slice(10990, 11000));
+  assert.equal(hsk.pageRecords(rows, 1).length, 10);
+});
+
+test('HSK browser is open by default, stays empty until a level is chosen, and refreshes its offline shell', () => {
+  assert.ok(html.includes('<details id="hsk-vocabulary-browser" class="hsk-browser" open>'));
+  const selectStart = html.indexOf('<select id="hsk-level-select">');
+  const selectEnd = html.indexOf('</select>', selectStart);
+  const selectMarkup = html.slice(selectStart, selectEnd);
+  assert.match(selectMarkup, /<option value="" selected disabled>Chọn cấp HSK/);
+  assert.doesNotMatch(selectMarkup, /value="all"/);
+
+  const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
+  assert.match(runtime, /if \(!levelSelect\.value\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
+  assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
+
+  const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v2-10perpage-20261205'/);
+});
+
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
   const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
   const index = hsk.buildDictionaryIndex(cvdict);

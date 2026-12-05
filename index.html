@@ -2574,13 +2574,13 @@ body .panel .section-title * { color: inherit !important; }
   <input id="dict-search" class="dict-legacy-search" type="search" tabindex="-1" aria-hidden="true" autocomplete="off">
   <div class="row between wrap"><span class="subtle" id="dict-result-count" hidden>Bộ từ cơ bản sẵn sàng</span><button class="btn secondary tiny" id="update-dict">Thông tin dữ liệu</button></div>
   <div id="dict-status" class="source-status" hidden></div>
-  <details id="hsk-vocabulary-browser" class="hsk-browser">
+  <details id="hsk-vocabulary-browser" class="hsk-browser" open>
    <summary>Duyệt từ vựng HSK 3.0 · 11.000 mục theo syllabus CTI</summary>
    <div class="hsk-browser-content">
-    <p class="hsk-status" id="hsk-status">Mở mục này để tải danh sách HSK 3.0 chính thức; dữ liệu được tải khi cần.</p>
+    <p class="hsk-status" id="hsk-status">Chọn cấp HSK để tải và xem danh sách từ vựng.</p>
     <div class="hsk-controls">
      <label for="hsk-level-select"><span>Chọn cấp HSK</span><select id="hsk-level-select">
-      <option value="一级">HSK 1 · 300 mục</option><option value="二级">HSK 2 · 200 mục</option><option value="三级">HSK 3 · 500 mục</option><option value="四级">HSK 4 · 1.000 mục</option><option value="五级">HSK 5 · 1.600 mục</option><option value="六级">HSK 6 · 1.800 mục</option><option value="七-九级">HSK 7–9 · 5.600 mục</option><option value="all">Tất cả cấp · 11.000 mục</option>
+      <option value="" selected disabled>Chọn cấp HSK…</option><option value="一级">HSK 1 · 300 mục</option><option value="二级">HSK 2 · 200 mục</option><option value="三级">HSK 3 · 500 mục</option><option value="四级">HSK 4 · 1.000 mục</option><option value="五级">HSK 5 · 1.600 mục</option><option value="六级">HSK 6 · 1.800 mục</option><option value="七-九级">HSK 7–9 · 5.600 mục</option>
      </select></label>
      <label for="hsk-search"><span>Tìm trong danh sách HSK</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, Pinyin hoặc từ loại"></label>
     </div>
