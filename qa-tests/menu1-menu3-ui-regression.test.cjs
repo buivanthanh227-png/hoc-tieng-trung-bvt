@@ -16,10 +16,11 @@ test('Menu 1 field order and tone controls', () => {
  for(let n=1;n<=5;n++)assert.ok(html.includes('data-dict-tone="'+n+'"'));
 });
 
-test('Menu 1 count has green text and a transparent background',()=>{
- const at=html.indexOf('id="bvt-v4222-user-layout-fixes"'),css=html.slice(at,html.indexOf('</style>',at));
- assert.match(css,/#panel-dict \.section-title #count-pill[\s\S]*?background:transparent!important/);
- assert.match(css,/color:#15803d!important/);
+test('Menu 1 removes the duplicate total from the title and keeps the lower loaded-count status',()=>{
+ assert.doesNotMatch(html,/Tổng số từ vựng:/);
+ assert.doesNotMatch(html,/id="count-pill"|bvt-dictionary-count-placement/);
+ assert.match(html,/id="dict-status"/);
+ assert.match(html,/status\.textContent='✅ Đã nạp '\+Number\(count\|\|0\)\.toLocaleString\('vi-VN'\)\+' mục từ từ '/);
 });
 
 test('Banner title is geometrically centered between flags',()=>{
@@ -102,6 +103,6 @@ test('Footer clock is centered, enlarged and red without changing release versio
 
 test('The banner still has two flags and the app version is unchanged',()=>{
  assert.equal((html.match(/class="brand-flag"/g)||[]).length,2);
- assert.equal((html.match(/id="count-pill"/g)||[]).length,1);
+ assert.equal((html.match(/id="count-pill"/g)||[]).length,0);
  assert.ok(html.includes('<title>Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · V42.10.24</title>'));
 });

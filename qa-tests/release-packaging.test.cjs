@@ -65,13 +65,12 @@ test('failed forced dictionary refresh preserves a previously loaded full dictio
   assert.ok(start >= 0 && end > start, 'dictionary loader function must be present');
 
   const status = { hidden: true, className: '', textContent: '' };
-  const countPill = { textContent: '' };
   const badge = { textContent: 'CVDICT bản dữ liệu riêng' };
   const context = {
     dictionary: Array.from({ length: 120_000 }, () => ['漢', '漢', 'hàn', 'chữ Hán']),
     BUNDLED_DICTIONARY_VERSION: 'cedict-vi-2024-tones-122523',
     BUNDLED_DICTIONARY_URL: './data/cvdict-vi-2024-tones-122523.json',
-    $: id => ({ 'dict-status': status, 'count-pill': countPill, 'dict-source-badge': badge })[id],
+    $: id => ({ 'dict-status': status, 'dict-source-badge': badge })[id],
     fetch: async () => { throw new Error('offline'); },
     mergeRows: rows => rows,
     buildSeed: () => [['你', '你', 'nǐ', 'bạn']],
@@ -88,7 +87,6 @@ test('failed forced dictionary refresh preserves a previously loaded full dictio
   assert.equal(loaded, false);
   assert.equal(context.dictionary.length, 120_000);
   assert.match(status.textContent, /Dữ liệu đang dùng vẫn được giữ nguyên/);
-  assert.match(countPill.textContent, /120\.000/);
   assert.equal(badge.textContent, 'CVDICT bản dữ liệu riêng');
   assert.equal(context.topStatus, 'Từ điển đầy đủ vẫn sẵn sàng');
 });

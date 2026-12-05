@@ -2049,7 +2049,6 @@ html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active > .tab-numb
 .topbar .top-meta{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:8px 14px!important;width:100%!important;min-width:0!important;}
 .topbar .count-pill{font-size:10px!important;padding:3px 7px!important;white-space:nowrap!important;flex:0 0 auto!important;margin-left:auto!important;}
 #panel-dict .section-title{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;flex-wrap:wrap!important;width:100%!important;min-width:0!important;}
-#panel-dict .section-title .count-pill{display:inline-flex!important;align-items:center!important;margin-left:auto!important;flex:0 0 auto!important;font-size:10px!important;line-height:1.25!important;padding:4px 8px!important;white-space:nowrap!important;border-radius:999px!important;}
 @media(max-width:600px){
  .topbar .toprow{gap:5px!important;}
  .topbar .brand{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(0,1fr)!important;gap:4px 5px!important;}
@@ -2320,7 +2319,6 @@ html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active > .tab-numb
 }
 #panel-dict .section-title[data-function-number="1"]::before{flex:0 0 auto!important;margin-right:0!important}
 #panel-dict .section-title[data-function-number="1"] .function-title-icon{flex:0 0 auto!important;margin:0!important}
-#panel-dict .section-title[data-function-number="1"] .count-pill{margin-left:10px!important}
 
 /* Menu 3 candidate grid: responsive columns, no result-width cap in CSS. */
 #panel-translate3 .homework3x-candidate-grid,
@@ -2366,9 +2364,6 @@ html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active > .tab-numb
  .topbar .brand-slogan>span{font-size:clamp(9px,2.45vw,11px)!important}
  #panel-dict .section-title[data-function-number="1"]{
   width:100%!important;flex-wrap:wrap!important
- }
- #panel-dict .section-title[data-function-number="1"] .count-pill{
-  margin-left:auto!important;margin-top:4px!important
  }
  #app-footer-meta #bvt-header-clock,.bvt-footer-clock-v2{flex-wrap:wrap!important;gap:4px 8px!important}
 }
@@ -2567,7 +2562,7 @@ body .panel .section-title * { color: inherit !important; }
 <main>
 <section id="panel-dict" class="panel active">
  <div class="card">
-  <div class="row between"><h2 class="section-title" data-function-number="1" style="margin:0">Tra cứu từ vựng<span class="count-pill" id="count-pill">Tổng số từ vựng: đang nạp…</span></h2><span class="pill" id="dict-source-badge">Đang nạp dữ liệu</span></div>
+  <div class="row between"><h2 class="section-title" data-function-number="1" style="margin:0">Tra cứu từ vựng</h2><span class="pill" id="dict-source-badge">Đang nạp dữ liệu</span></div>
   <p class="subtle" style="margin:7px 0 11px">Tìm bằng chữ Hán giản thể/phồn thể, Pinyin hoặc nghĩa tiếng Việt.</p>
   <div class="dict-advanced-search" id="dict-advanced-search">
    <label class="dict-search-field dict-search-field-meaning" id="dict-search-field-meaning"><span>1. Tìm bằng nghĩa tiếng Việt</span><input id="dict-search-meaning" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
@@ -3410,17 +3405,6 @@ function setDictionary(rows,sourceName){
  ocrLexiconMap=null;
  ocrLexiconLengths=[];
  searchIndex=dictionary.map(makeSearchRecord);
- let countPill=$('count-pill');
- if(!countPill){
-  const dictTitle=document.querySelector('#panel-dict .section-title[data-function-number="1"]');
-  if(dictTitle){
-   countPill=document.createElement('span');
-   countPill.id='count-pill';
-   countPill.className='count-pill';
-   dictTitle.appendChild(countPill);
-  }
- }
- if(countPill)countPill.textContent='Tổng số từ vựng: '+dictionary.length.toLocaleString('vi-VN')+' từ';
  const dictResultCount=$('dict-result-count');
  if(dictResultCount)dictResultCount.textContent=dictionary.length.toLocaleString('vi-VN')+' từ vựng';
  const dictSourceBadge=$('dict-source-badge');
@@ -3485,9 +3469,7 @@ async function downloadDictionary(){
 $('update-dict').addEventListener('click',()=>{loadBundledDictionary({forceRefresh:true});});
 async function loadBundledDictionary({forceRefresh=false}={}){
  const status=$('dict-status');
- const countPill=$('count-pill');
  if(status){status.hidden=false;status.className='source-status';status.textContent='⏳ Đang tải từ điển đầy đủ ở chế độ nền… Có thể tra cứu ngay sau khi dữ liệu sẵn sàng.';}
- if(countPill)countPill.textContent='Tổng số từ vựng: đang tải…';
  try{
   const response=await fetch(BUNDLED_DICTIONARY_URL,{cache:forceRefresh?'reload':'default'});
   if(!response.ok)throw Error('HTTP '+response.status);
@@ -3511,7 +3493,6 @@ async function loadBundledDictionary({forceRefresh=false}={}){
    $('dict-source-badge').textContent='Bản cơ bản';
    setTopStatus('Từ điển cơ bản · chưa tải được dữ liệu đầy đủ');
   }else{
-   if(countPill)countPill.textContent='Tổng số từ vựng: '+dictionary.length.toLocaleString('vi-VN')+' từ';
    setTopStatus('Từ điển đầy đủ vẫn sẵn sàng');
   }
   if(status){status.hidden=false;status.className='source-status error';status.textContent='⚠️ Chưa tải được bộ từ điển đầy đủ ('+(error?.message||String(error))+'). '+(retainedFullDictionary?'Dữ liệu đang dùng vẫn được giữ nguyên; hãy kết nối mạng và thử lại.':'Ứng dụng vẫn có bộ từ cơ bản; hãy kết nối mạng và thử tải lại.');}
@@ -9451,7 +9432,6 @@ $('file-translate-3x-speak')?.addEventListener('click',()=>speakTranslationOutpu
 })();
 </script>
 <!-- MENU3_UI_COLOR_AND_LOOKUP_FIX_V1 -->
-<script id="bvt-dictionary-count-placement">(function(){const count=document.getElementById("count-pill");const title=document.querySelector("#panel-dict .section-title[data-function-number=\"1\"]");if(count&&title&&!title.contains(count))title.appendChild(count);})();</script>
 <!-- BVT_FLAGS_AND_SPLIT_SLOGANS_V3 -->
 <script id="menu1-three-field-dictionary-search">
 /* MENU1_THREE_FIELD_DICTIONARY_SEARCH_V1 */
@@ -9668,13 +9648,6 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 })();
 </script>
 <style id="bvt-v4222-user-layout-fixes">
-#panel-dict .section-title #count-pill,
-#panel-dict .section-title .count-pill{
- background:transparent!important;background-color:transparent!important;
- border:0!important;box-shadow:none!important;border-radius:0!important;
- color:#15803d!important;padding:0 4px!important;margin-left:8px!important;
- font-weight:850!important
-}
 #panel-dict #dict-advanced-search{
  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
  align-items:start!important;gap:10px!important
