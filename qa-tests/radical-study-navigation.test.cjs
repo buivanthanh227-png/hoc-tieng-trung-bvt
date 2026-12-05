@@ -77,10 +77,42 @@ test('opening a radical from Menu 1 preserves the source word and character for 
   assert.match(html, /id="radical-modal-return" class="btn secondary" type="button" hidden>← Quay lại chữ đang tra/);
   assert.match(html, /radicalAnalysisHtml\(info,false,\{wordIndex,character:ch\}\)/,
     'each analyzed character must pass its source dictionary index and character to the radical button');
+  assert.match(html, /window\.setRadicalModalOriginTab\?\.\(activeTab,window\.scrollY\)/);
   assert.match(html, /const sourceRow=ro\.dataset\.returnWordIndex!==undefined\?dictionary\[Number\(ro\.dataset\.returnWordIndex\)\]:null/);
   assert.match(html, /sourceRow\?\{row:sourceRow,char:ro\.dataset\.returnChar\|\|''\}:null/);
   assert.match(html, /window\.setRadicalReturnContext\?\.\(returnContext\);window\.selectRadical\?\.\(number\)/);
   assert.match(html, /window\.setRadicalReturnContext=function\(context\)\{radicalReturnContext=context\|\|null;[\s\S]*b\.hidden=!radicalReturnContext/);
   assert.match(html, /function returnFromRadicalModal\(\)\{[\s\S]*window\.returnToDictionaryCharacterStroke\?\.\(context\);/);
   assert.match(html, /window\.returnToDictionaryCharacterStroke=function\(context\)\{if\(!context\?\.row\)return;document\.querySelector\('\.tab\[data-tab="dict"\]'\)\?\.click\(\);setTimeout\(\(\)=>openStrokeModal\(context\.row,context\.char\|\|''\),90\);\};/);
+});
+
+test('closing a radical modal opened from Menu 1 restores its source tab and scroll position', () => {
+  const start = html.indexOf('function closeRadicalStrokeModal(){');
+  const end = html.indexOf('\nfunction loadRadicalStroke(', start);
+  assert.ok(start >= 0 && end > start, 'radical modal close helper must exist');
+  const calls = [];
+  const modal = { hidden: false };
+  const context = vm.createContext({
+    $: id => id === 'radical-stroke-modal' ? modal : null,
+    document: { body: { style: { overflow: 'hidden' } } },
+    radicalWriter: { pauseAnimation() { calls.push('pause'); } },
+    radicalModalOriginTab: 'dict',
+    radicalModalOriginScrollY: 248,
+    activeTab: 'radicals',
+    switchTab(tab) { calls.push(['switch', tab]); context.activeTab = tab; },
+    window: {
+      setRadicalReturnContext(value) { calls.push(['return-context', value]); },
+      scrollTo(x, y) { calls.push(['scroll', x, y]); }
+    }
+  });
+  vm.runInContext(html.slice(start, end) + '\nglobalThis.closeRadicalStrokeModal=closeRadicalStrokeModal;', context);
+  context.closeRadicalStrokeModal();
+  assert.equal(modal.hidden, true);
+  assert.equal(context.activeTab, 'dict');
+  assert.equal(context.document.body.style.overflow, '');
+  assert.deepEqual(calls.find(call => Array.isArray(call) && call[0] === 'switch'), ['switch', 'dict']);
+  assert.deepEqual(calls.find(call => Array.isArray(call) && call[0] === 'scroll'), ['scroll', 0, 248]);
+  assert.ok(calls.some(call => Array.isArray(call) && call[0] === 'return-context' && call[1] === null));
+  assert.equal(context.radicalModalOriginTab, null);
+  assert.equal(context.radicalModalOriginScrollY, null);
 });
