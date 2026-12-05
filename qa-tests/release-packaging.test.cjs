@@ -36,6 +36,7 @@ test('visible app version remains synchronized with the manifest and README', ()
   assert.ok(workflow.includes('twitter_title_pattern.subn'));
   assert.ok(workflow.includes('footer_pattern.subn'));
   assert.ok(!workflow.includes('version_pattern.subn'), 'do not rewrite historical/runtime versions across the whole HTML artifact');
+  assert.ok(!workflow.includes('id="bvt-dictionary-count-placement"'), 'production verification must not require the removed duplicate dictionary count');
   assert.ok(html.includes('menu3-pinyin-fix-v42.10.24.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
 });
 
