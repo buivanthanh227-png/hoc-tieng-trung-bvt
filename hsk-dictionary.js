@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json';
-  const PAGE_SIZE = 40;
+  const PAGE_SIZE = 10;
   const LEVELS = [
     { key: '一级', label: 'HSK 1', count: 300 },
     { key: '二级', label: 'HSK 2', count: 200 },
@@ -156,7 +156,10 @@
         main.className = 'hsk-word-main';
         appendText(main, 'div', 'hsk-word-hanzi', record.word);
         appendText(main, 'div', 'hsk-word-pinyin', record.pinyin);
-        appendText(main, 'div', 'hsk-word-meaning', findExactGloss(record, ensureDictionaryIndex())?.[3] || 'Chưa có nghĩa khớp chính xác trong CVDICT.');
+        const gloss = findExactGloss(record, ensureDictionaryIndex());
+        const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss?.[3] || 'Chưa khớp nghĩa');
+        meaning.title = gloss?.[3] || 'Chưa có nghĩa khớp chính xác trong CVDICT.';
+        if (!gloss) meaning.setAttribute('aria-label', 'Chưa có nghĩa khớp chính xác trong CVDICT');
         const meta = doc.createElement('div');
         meta.className = 'hsk-word-meta';
         const level = LEVELS.find(item => item.key === primaryLevel(record.levelName));

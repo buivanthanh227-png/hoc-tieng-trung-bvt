@@ -78,6 +78,20 @@ test('dictionary page exposes lazy HSK 3.0 browsing and passes assets through Pa
   assert.ok(serviceWorker.includes("'./hsk-dictionary.js'"));
 });
 
+test('HSK browser keeps cards compact with 10 items per page and distinct field colors', () => {
+  assert.equal(hsk.PAGE_SIZE, 10);
+  const styleStart = html.indexOf('<style id="bvt-hsk-dictionary-styles">');
+  const styleEnd = html.indexOf('</style>', styleStart);
+  assert.ok(styleStart >= 0 && styleEnd > styleStart, 'HSK-specific stylesheet should exist');
+  const styles = html.slice(styleStart, styleEnd);
+  assert.match(styles, /\.hsk-word-main\{[^}]*display:grid;grid-template-columns:minmax\(54px/);
+  assert.match(styles, /\.hsk-word-hanzi\{[^}]*color:var\(--hsk-hanzi\)/);
+  assert.match(styles, /\.hsk-word-pinyin\{[^}]*color:var\(--hsk-pinyin\)/);
+  assert.match(styles, /\.hsk-word-meaning\{[^}]*color:var\(--hsk-meaning\)[^}]*-webkit-line-clamp:2/);
+  assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
+  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:1;grid-row:auto/);
+});
+
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
   const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
   const index = hsk.buildDictionaryIndex(cvdict);
