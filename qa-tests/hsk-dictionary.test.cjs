@@ -66,10 +66,14 @@ test('HSK filter searches official word, Pinyin and part of speech inside the se
   assert.deepEqual(hsk.filterRecords(rows, '四级', '').map(record => record.word), []);
 });
 
-test('dictionary page exposes lazy HSK 3.0 browsing and passes assets through Pages and Service Worker', () => {
-  for (const marker of ['hsk-vocabulary-browser', 'hsk-level-select', 'hsk-search', 'hsk-vocabulary-list', 'hsk-dictionary.js']) {
+test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes assets through Pages and Service Worker', () => {
+  for (const marker of ['hsk-vocabulary-browser', 'hsk-level-buttons', 'data-hsk-level="一级"', 'data-hsk-level="七-九级"', 'hsk-search', 'hsk-vocabulary-list', 'hsk-dictionary.js']) {
     assert.ok(html.includes(marker), `missing HSK UI/runtime marker: ${marker}`);
   }
+  assert.doesNotMatch(html, /Vui lòng chọn cấp HSK/i);
+  const levelButtonsEnd = html.indexOf('</div>', html.indexOf('class="hsk-level-buttons"'));
+  const searchStart = html.indexOf('id="hsk-search"');
+  assert.ok(levelButtonsEnd >= 0 && searchStart > levelButtonsEnd, 'HSK search should follow the level buttons');
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/deploy-pages.yml'), 'utf8');
   assert.ok(workflow.includes('data/hsk-3.0-cti-2026-12-05.json'));
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
@@ -100,20 +104,19 @@ test('HSK pagination helper never returns more than ten rows', () => {
   assert.equal(hsk.pageRecords(rows, 1).length, 10);
 });
 
-test('HSK browser is open by default, stays empty until a level is chosen, and refreshes its offline shell', () => {
+test('HSK browser starts without a selected level, opens from a button, and refreshes its offline shell', () => {
   assert.ok(html.includes('<details id="hsk-vocabulary-browser" class="hsk-browser" open>'));
-  const selectStart = html.indexOf('<select id="hsk-level-select">');
-  const selectEnd = html.indexOf('</select>', selectStart);
-  const selectMarkup = html.slice(selectStart, selectEnd);
-  assert.match(selectMarkup, /<option value="" selected disabled>Chọn cấp HSK/);
-  assert.doesNotMatch(selectMarkup, /value="all"/);
+  assert.doesNotMatch(html, /id="hsk-level-select"/, 'legacy level select should be removed');
+  assert.match(html, /id="hsk-search"[^>]*disabled/);
 
   const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
-  assert.match(runtime, /if \(!levelSelect\.value\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
+  assert.match(runtime, /querySelectorAll\('\[data-hsk-level\]'\)/);
+  assert.match(runtime, /button\.addEventListener\('click', \(\) => activateLevel\(button\.dataset\.hskLevel\)\)/);
+  assert.match(runtime, /if \(!selectedLevel\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v2-10perpage-20261205'/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v3-buttons-search-20261205'/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

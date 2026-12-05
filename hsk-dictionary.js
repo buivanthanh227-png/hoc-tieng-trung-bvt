@@ -113,7 +113,7 @@
     if (!details || details.dataset.hskBound === 'true') return;
     details.dataset.hskBound = 'true';
 
-    const levelSelect = doc.getElementById('hsk-level-select');
+    const levelButtons = Array.from(details.querySelectorAll('[data-hsk-level]'));
     const searchInput = doc.getElementById('hsk-search');
     const status = doc.getElementById('hsk-status');
     const count = doc.getElementById('hsk-result-count');
@@ -121,12 +121,12 @@
     const prev = doc.getElementById('hsk-prev-page');
     const next = doc.getElementById('hsk-next-page');
     const pageLabel = doc.getElementById('hsk-page-label');
-    if (![levelSelect, searchInput, status, count, list, prev, next, pageLabel].every(Boolean)) return;
-    levelSelect.value = '';
+    if (![searchInput, status, count, list, prev, next, pageLabel].every(Boolean) || !levelButtons.length) return;
 
     let records = null;
     let loadPromise = null;
     let page = 1;
+    let selectedLevel = '';
     let dictionaryIndex = null;
 
     function ensureDictionaryIndex() {
@@ -145,17 +145,17 @@
 
     function render() {
       list.replaceChildren();
-      if (!levelSelect.value) {
+      if (!selectedLevel) {
         page = 1;
         count.textContent = '0 mục';
-        pageLabel.textContent = 'Chọn cấp HSK';
+        pageLabel.textContent = '—';
         prev.disabled = true;
         next.disabled = true;
-        appendText(list, 'p', 'hsk-empty', 'Chọn cấp HSK để hiển thị 10 từ mỗi trang.');
+        appendText(list, 'p', 'hsk-empty', 'Nhấn một nút HSK phía trên để xem từ vựng.');
         return;
       }
       if (!records) return;
-      const filtered = filterRecords(records, levelSelect.value, searchInput.value);
+      const filtered = filterRecords(records, selectedLevel, searchInput.value);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
       page = Math.max(1, Math.min(page, pages));
       count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
@@ -218,12 +218,18 @@
       return loadPromise;
     }
 
-    levelSelect.addEventListener('change', () => {
+    function activateLevel(level) {
+      selectedLevel = LEVELS.some(item => item.key === level) ? level : '';
+      levelButtons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.hskLevel === selectedLevel));
+      });
+      searchInput.disabled = !selectedLevel;
       page = 1;
-      if (!levelSelect.value) { render(); return; }
+      if (!selectedLevel) { render(); return; }
       if (records) render();
       else loadData().catch(() => {});
-    });
+    }
+    levelButtons.forEach(button => button.addEventListener('click', () => activateLevel(button.dataset.hskLevel)));
     searchInput.addEventListener('input', () => { page = 1; render(); });
     prev.addEventListener('click', () => { page = Math.max(1, page - 1); render(); });
     next.addEventListener('click', () => { page += 1; render(); });
