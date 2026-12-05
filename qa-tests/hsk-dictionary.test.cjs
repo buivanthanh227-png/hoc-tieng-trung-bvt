@@ -89,25 +89,28 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v5-pinned-search-20261205'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205'"));
 });
 
-test('HSK cards keep the lookup button compact beside level metadata', () => {
+test('HSK cards show an ordinal at far left and keep lookup button compact', () => {
   assert.equal(hsk.PAGE_SIZE, 10);
   const styleStart = html.indexOf('<style id="bvt-hsk-dictionary-styles">');
   const styleEnd = html.indexOf('</style>', styleStart);
   assert.ok(styleStart >= 0 && styleEnd > styleStart, 'HSK-specific stylesheet should exist');
   const styles = html.slice(styleStart, styleEnd);
   const mobileStyles = styles.slice(styles.indexOf('@media(max-width:560px)'), styles.indexOf('@media(max-width:360px)'));
-  assert.match(styles, /\.hsk-word-card\{[^}]*grid-template-columns:minmax\(0,1fr\) auto/);
-  assert.match(styles, /\.hsk-word-main\{[^}]*grid-column:1\/-1/);
+  assert.match(styles, /\.hsk-word-card\{[^}]*grid-template-columns:28px minmax\(0,1fr\) auto/);
+  assert.match(styles, /\.hsk-word-number\{[^}]*grid-column:1;grid-row:1\/span 2/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-word-card\{grid-template-columns:26px minmax\(0,1fr\) auto/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-word-number\{min-width:24px;min-height:22px/);
+  assert.match(styles, /\.hsk-word-main\{[^}]*grid-column:2\/-1/);
   assert.match(styles, /\.hsk-word-main\{[^}]*display:grid;grid-template-columns:minmax\(54px/);
   assert.match(styles, /\.hsk-word-hanzi\{[^}]*color:var\(--hsk-hanzi\)/);
   assert.match(styles, /\.hsk-word-pinyin\{[^}]*color:var\(--hsk-pinyin\)/);
   assert.match(styles, /\.hsk-word-meaning\{[^}]*color:var\(--hsk-meaning\)[^}]*-webkit-line-clamp:2/);
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
-  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:2;grid-row:2;[^}]*min-height:24px/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:2;grid-row:2;min-height:24px/);
+  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:3;grid-row:2;[^}]*min-height:24px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:3;grid-row:2;min-height:24px/);
 });
 
 test('HSK pagination helper never returns more than ten rows', () => {
@@ -116,6 +119,20 @@ test('HSK pagination helper never returns more than ten rows', () => {
   assert.deepEqual(hsk.pageRecords(rows, 2), rows.slice(10, 20));
   assert.deepEqual(hsk.pageRecords(rows, 1100), rows.slice(10990, 11000));
   assert.equal(hsk.pageRecords(rows, 1).length, 10);
+});
+
+test('HSK ordinals count within each level and continue across pages', () => {
+  const rows = [
+    ...Array.from({ length: 20 }, (_, index) => ({ word: 'level1-' + index, levelName: '一级' })),
+    ...Array.from({ length: 3 }, (_, index) => ({ word: 'level2-' + index, levelName: '二级' }))
+  ];
+  const ordinals = hsk.buildOrdinalMap(rows);
+  const level1 = rows.filter(record => record.levelName === '一级');
+  const level2 = rows.filter(record => record.levelName === '二级');
+  assert.deepEqual(hsk.pageRecords(level1, 1).map(record => ordinals.get(record)), [1,2,3,4,5,6,7,8,9,10]);
+  assert.deepEqual(hsk.pageRecords(level1, 2).map(record => ordinals.get(record)), [11,12,13,14,15,16,17,18,19,20]);
+  assert.deepEqual(level2.map(record => ordinals.get(record)), [1,2,3]);
+  assert.deepEqual(hsk.filterRecords(rows, '一级', 'level1-1').map(record => ordinals.get(record)), [2,11,12,13,14,15,16,17,18,19,20]);
 });
 
 test('HSK browser is permanently visible, starts without a selected level and paginates from both ends', () => {
@@ -137,13 +154,15 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
   assert.match(runtime, /data-hsk-prev/);
   assert.match(runtime, /data-hsk-next/);
+  assert.match(runtime, /buildOrdinalMap\(records\)/);
+  assert.match(runtime, /hsk-word-number/);
   assert.match(runtime, /findExactGloss\(record, dictionaryIndex\)/);
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v5-pinned-search-20261205"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v5-pinned-search-20261205'/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v5-pinned-search-20261205/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205"/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v6-ordinal-cards-20261205'/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

@@ -99,6 +99,18 @@
     return rows.slice(start, start + PAGE_SIZE);
   }
 
+  function buildOrdinalMap(records) {
+    const counts = new Map();
+    const ordinals = new Map();
+    (Array.isArray(records) ? records : []).forEach(record => {
+      const level = primaryLevel(record && record.levelName);
+      const ordinal = (counts.get(level) || 0) + 1;
+      counts.set(level, ordinal);
+      ordinals.set(record, ordinal);
+    });
+    return ordinals;
+  }
+
   function getDictionaryRows(win) {
     if (Array.isArray(win.dictionary)) return win.dictionary;
     try {
@@ -124,6 +136,7 @@
     if (![searchInput, status, count, list, pageLabel].every(Boolean) || !levelButtons.length || !prevButtons.length || !nextButtons.length) return;
 
     let records = null;
+    let ordinalByRecord = new Map();
     let loadPromise = null;
     let page = 1;
     let selectedLevel = '';
@@ -167,6 +180,9 @@
       for (const record of pageRecords(filtered, page)) {
         const card = doc.createElement('article');
         card.className = 'hsk-word-card';
+        const ordinal = ordinalByRecord.get(record) || 0;
+        const number = appendText(card, 'span', 'hsk-word-number', ordinal);
+        number.setAttribute('aria-label', 'Thứ tự ' + ordinal + ' trong cấp HSK');
         const main = doc.createElement('div');
         main.className = 'hsk-word-main';
         appendText(main, 'div', 'hsk-word-hanzi', record.word);
@@ -206,6 +222,7 @@
             throw new Error('Dữ liệu HSK không đầy đủ');
           }
           records = data.records;
+          ordinalByRecord = buildOrdinalMap(records);
           status.textContent = '';
           status.hidden = true;
           render();
@@ -258,5 +275,5 @@
     win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
   }
 
-  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, pageRecords, init };
+  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, pageRecords, buildOrdinalMap, init };
 });

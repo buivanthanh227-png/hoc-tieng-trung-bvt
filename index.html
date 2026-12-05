@@ -2507,21 +2507,22 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-controls input:disabled{background:#f2f4f7;color:#98a2b3;cursor:not-allowed}
 #panel-dict .hsk-status{margin:8px 0;color:#475467;font-size:12px;line-height:1.5}
 #panel-dict .hsk-list{display:grid;gap:8px}
-#panel-dict .hsk-word-card{--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;padding:8px 10px;border:1px solid #e4e7ec;border-left:3px solid #f59e0b;border-radius:9px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04)}
-#panel-dict .hsk-word-main{grid-column:1/-1;display:grid;grid-template-columns:minmax(54px,.8fr) minmax(74px,1fr) minmax(0,2.4fr);align-items:start;gap:8px;min-width:0}
+#panel-dict .hsk-word-card{--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:5px;padding:8px 10px;border:1px solid #e4e7ec;border-left:3px solid #f59e0b;border-radius:9px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+#panel-dict .hsk-word-number{grid-column:1;grid-row:1/span 2;align-self:center;display:flex;align-items:center;justify-content:center;width:100%;min-width:26px;min-height:24px;padding:0 1px;box-sizing:border-box;border:1px solid #fde68a;border-radius:7px;background:#fffbeb;color:#92400e;font-size:9px;font-weight:850;line-height:1;font-variant-numeric:tabular-nums}
+#panel-dict .hsk-word-main{grid-column:2/-1;display:grid;grid-template-columns:minmax(54px,.8fr) minmax(74px,1fr) minmax(0,2.4fr);align-items:start;gap:8px;min-width:0}
 #panel-dict .hsk-word-hanzi{min-width:0;padding:2px 6px;border-radius:6px;background:#fff1f2;color:var(--hsk-hanzi);font-size:18px;font-weight:850;line-height:1.35;overflow-wrap:anywhere}
 #panel-dict .hsk-word-pinyin{min-width:0;padding:3px 5px;border-radius:6px;background:#eff6ff;color:var(--hsk-pinyin);font-size:12.5px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
 #panel-dict .hsk-word-meaning{display:-webkit-box;min-width:0;margin:0;padding:3px 6px;border-radius:6px;background:#ecfdf3;color:var(--hsk-meaning);font-size:12.5px;font-weight:600;line-height:1.4;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-#panel-dict .hsk-word-meta{grid-column:1;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;color:#667085;font-size:11px}
+#panel-dict .hsk-word-meta{grid-column:2;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;color:#667085;font-size:11px}
 #panel-dict .hsk-level-badge{padding:3px 7px;border-radius:999px;background:#eaf2ff;color:#174ea6;font-weight:750}
-#panel-dict .hsk-lookup-button{grid-column:2;grid-row:2;justify-self:end;align-self:center;min-height:24px;border:0;border-radius:6px;background:#334155;color:#fff;padding:3px 8px;font-size:10px;font-weight:750;line-height:1.2;white-space:nowrap;cursor:pointer}
+#panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;justify-self:end;align-self:center;min-height:24px;border:0;border-radius:6px;background:#334155;color:#fff;padding:3px 8px;font-size:10px;font-weight:750;line-height:1.2;white-space:nowrap;cursor:pointer}
 #panel-dict .hsk-lookup-button:hover{background:#1e293b}
 #panel-dict .hsk-empty{margin:8px 0;color:#667085}
 #panel-dict .hsk-pagination{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
 #panel-dict .hsk-pagination-top{justify-content:space-between;margin:8px 0}
 #panel-dict .hsk-pagination-top #hsk-page-label{min-width:76px;text-align:center}
 #panel-dict .hsk-pagination button{min-height:35px}
-@media(max-width:560px){#panel-dict .hsk-level-buttons{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#panel-dict .hsk-level-button{min-height:42px;font-size:12px}#panel-dict .hsk-word-card{gap:4px;padding:7px 8px}#panel-dict .hsk-word-main{grid-template-columns:minmax(42px,.7fr) minmax(58px,1fr) minmax(0,2fr);gap:5px}#panel-dict .hsk-word-hanzi{padding:2px 4px;font-size:16px}#panel-dict .hsk-word-pinyin,#panel-dict .hsk-word-meaning{padding:3px 4px;font-size:11.5px}#panel-dict .hsk-word-meta{grid-column:1}#panel-dict .hsk-lookup-button{grid-column:2;grid-row:2;min-height:24px;padding:3px 7px;font-size:10px}}
+@media(max-width:560px){#panel-dict .hsk-level-buttons{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#panel-dict .hsk-level-button{min-height:42px;font-size:12px}#panel-dict .hsk-word-card{grid-template-columns:26px minmax(0,1fr) auto;gap:4px;padding:7px 8px}#panel-dict .hsk-word-number{min-width:24px;min-height:22px;font-size:9px}#panel-dict .hsk-word-main{grid-template-columns:minmax(42px,.7fr) minmax(58px,1fr) minmax(0,2fr);gap:5px}#panel-dict .hsk-word-hanzi{padding:2px 4px;font-size:16px}#panel-dict .hsk-word-pinyin,#panel-dict .hsk-word-meaning{padding:3px 4px;font-size:11.5px}#panel-dict .hsk-word-meta{grid-column:2}#panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;min-height:24px;padding:3px 7px;font-size:10px}}
 @media(max-width:360px){#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}}
 </style>
 
@@ -9820,7 +9821,7 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 .topbar .brand-slogan>span{white-space:normal!important}
 </style>
 
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v5-pinned-search-20261205" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 </body>
 </html>
