@@ -92,18 +92,22 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v5-pinned-search-20261205'"));
 });
 
-test('HSK browser keeps cards compact with 10 items per page and distinct field colors', () => {
+test('HSK cards keep the lookup button compact beside level metadata', () => {
   assert.equal(hsk.PAGE_SIZE, 10);
   const styleStart = html.indexOf('<style id="bvt-hsk-dictionary-styles">');
   const styleEnd = html.indexOf('</style>', styleStart);
   assert.ok(styleStart >= 0 && styleEnd > styleStart, 'HSK-specific stylesheet should exist');
   const styles = html.slice(styleStart, styleEnd);
+  const mobileStyles = styles.slice(styles.indexOf('@media(max-width:560px)'), styles.indexOf('@media(max-width:360px)'));
+  assert.match(styles, /\.hsk-word-card\{[^}]*grid-template-columns:minmax\(0,1fr\) auto/);
+  assert.match(styles, /\.hsk-word-main\{[^}]*grid-column:1\/-1/);
   assert.match(styles, /\.hsk-word-main\{[^}]*display:grid;grid-template-columns:minmax\(54px/);
   assert.match(styles, /\.hsk-word-hanzi\{[^}]*color:var\(--hsk-hanzi\)/);
   assert.match(styles, /\.hsk-word-pinyin\{[^}]*color:var\(--hsk-pinyin\)/);
   assert.match(styles, /\.hsk-word-meaning\{[^}]*color:var\(--hsk-meaning\)[^}]*-webkit-line-clamp:2/);
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
-  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:1;grid-row:auto/);
+  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:2;grid-row:2;[^}]*min-height:24px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:2;grid-row:2;min-height:24px/);
 });
 
 test('HSK pagination helper never returns more than ten rows', () => {
