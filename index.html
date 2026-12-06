@@ -977,12 +977,7 @@
  #panel-library .library-saved-heading{display:flex!important;flex-direction:column!important;align-items:stretch!important}
 }
 
-/* V42.6: right-panel headings mirror the exact number, icon and label of the left navigation. */
-.section-title[data-function-number] .function-title-icon{
-  display:inline-flex;align-items:center;justify-content:center;vertical-align:-2px;
-  min-width:26px;height:26px;margin-right:8px;padding:0 2px;border-radius:7px;
-  background:color-mix(in srgb,var(--red,#2563eb) 10%,white);font-size:18px;line-height:1;
-}
+/* Right-panel function headings mirror the number and plain-text label of navigation. */
 @media(min-width:701px){
   .panel .subtle,.panel .smallprint,.panel .empty,.panel .read-search-status,
   .panel .library-field-hint,.panel .footer-note,.panel .stat span{
@@ -1190,8 +1185,6 @@
  border-radius:0!important;background:transparent!important;color:#17212b!important;
  border:0!important;box-shadow:none!important;font-size:inherit!important;font-weight:900!important;
 }
-#panel-multilingual-image .ml-heading .function-title-icon,
-#panel-multilingual-voice .ml-heading .function-title-icon{color:var(--ml-accent)!important}
 /* Speaker, copy and clear controls are solid accent buttons with white symbols. */
 #panel-multilingual-image .ml-icon-btn,#panel-multilingual-voice .ml-icon-btn{
  display:inline-grid!important;place-items:center!important;width:36px!important;min-width:36px!important;max-width:36px!important;
@@ -2318,7 +2311,6 @@ html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active > .tab-numb
  flex-wrap:nowrap!important;gap:6px!important;width:auto!important;min-width:0!important
 }
 #panel-dict .section-title[data-function-number="1"]::before{flex:0 0 auto!important;margin-right:0!important}
-#panel-dict .section-title[data-function-number="1"] .function-title-icon{flex:0 0 auto!important;margin:0!important}
 
 /* Menu 3 candidate grid: responsive columns, no result-width cap in CSS. */
 #panel-translate3 .homework3x-candidate-grid,
@@ -2532,6 +2524,13 @@ body .panel .section-title * { color: inherit !important; }
 @media(max-width:360px){#panel-dict .hsk-word-card{grid-template-columns:32px minmax(0,1fr) auto}#panel-dict .hsk-word-number{width:28px;min-width:28px;min-height:23px;font-size:10.5px}#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}}
 </style>
 
+
+<style id="menu-iconless-and-ordinal-contrast">
+.app-shell #main-tabs .tab[data-tab="multilingual-image"] > .tab-number,
+.app-shell #main-tabs .tab[data-tab="multilingual-image"].active > .tab-number,
+.app-shell #main-tabs .tab[data-tab="multilingual-voice"] > .tab-number,
+.app-shell #main-tabs .tab[data-tab="multilingual-voice"].active > .tab-number{color:#111827!important}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2547,25 +2546,25 @@ body .panel .section-title * { color: inherit !important; }
 <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-tabs">☰ DANH MỤC CHỨC NĂNG</button>
 <nav id="main-tabs" class="tabs" aria-label="Các chức năng chính">
 <div class="menu-col menu-col-left">
-<button class="tab active" data-tab="dict" type="button"><span class="tab-number" aria-hidden="true">1</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">📚</span><span class="tab-label">TỪ ĐIỂN TIẾNG TRUNG</span></span></button>
-<button class="tab" data-tab="ocr" type="button"><span class="tab-number" aria-hidden="true">2</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🖼️</span><span class="tab-label">NHẬN DIỆN CHỮ HÁN BẰNG HÌNH ẢNH</span></span></button>
-<button class="tab" data-tab="translate3" type="button"><span class="tab-number" aria-hidden="true">3</span><span class="tab-main"><span class="tab-icon translate-icon" aria-hidden="true">文 ⇄ A</span> <span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG</span></span></button>
-<button class="tab" data-tab="voice-translate" type="button"><span class="tab-number" aria-hidden="true">4</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🎙️</span><span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG BẰNG GIỌNG NÓI</span></span></button>
-<button class="tab" data-tab="vi-zh" type="button"><span class="tab-number" aria-hidden="true">5</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🇻🇳</span><span class="tab-label">LUYỆN VIẾT VIỆT → TRUNG</span></span></button>
-<button class="tab" data-tab="zh-vi" type="button"><span class="tab-number" aria-hidden="true">6</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🇨🇳</span><span class="tab-label">LUYỆN VIẾT TRUNG → VIỆT</span></span></button>
-<button class="tab" data-tab="write" type="button"><span class="tab-number" aria-hidden="true">7</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">✍️</span><span class="tab-label">LUYỆN VIẾT HÁN TỰ</span></span></button>
-<button class="tab" data-tab="read" type="button"><span class="tab-number" aria-hidden="true">8</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🔊</span><span class="tab-label">LUYỆN ĐỌC CHỮ HÁN</span></span></button>
-<button class="tab" data-tab="combine" type="button"><span class="tab-number" aria-hidden="true">9</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🧩</span><span class="tab-label">GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG</span></span></button>
+<button class="tab active" data-tab="dict" type="button"><span class="tab-number" aria-hidden="true">1</span><span class="tab-main"><span class="tab-label">TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9</span></span></button>
+<button class="tab" data-tab="ocr" type="button"><span class="tab-number" aria-hidden="true">2</span><span class="tab-main"><span class="tab-label">NHẬN DIỆN CHỮ HÁN BẰNG HÌNH ẢNH</span></span></button>
+<button class="tab" data-tab="translate3" type="button"><span class="tab-number" aria-hidden="true">3</span><span class="tab-main"> <span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG</span></span></button>
+<button class="tab" data-tab="voice-translate" type="button"><span class="tab-number" aria-hidden="true">4</span><span class="tab-main"><span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG BẰNG GIỌNG NÓI</span></span></button>
+<button class="tab" data-tab="vi-zh" type="button"><span class="tab-number" aria-hidden="true">5</span><span class="tab-main"><span class="tab-label">LUYỆN VIẾT VIỆT → TRUNG</span></span></button>
+<button class="tab" data-tab="zh-vi" type="button"><span class="tab-number" aria-hidden="true">6</span><span class="tab-main"><span class="tab-label">LUYỆN VIẾT TRUNG → VIỆT</span></span></button>
+<button class="tab" data-tab="write" type="button"><span class="tab-number" aria-hidden="true">7</span><span class="tab-main"><span class="tab-label">LUYỆN VIẾT HÁN TỰ</span></span></button>
+<button class="tab" data-tab="read" type="button"><span class="tab-number" aria-hidden="true">8</span><span class="tab-main"><span class="tab-label">LUYỆN ĐỌC CHỮ HÁN</span></span></button>
+<button class="tab" data-tab="combine" type="button"><span class="tab-number" aria-hidden="true">9</span><span class="tab-main"><span class="tab-label">GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG</span></span></button>
 </div>
 <div class="menu-col menu-col-right">
-<button class="tab" data-tab="vocab-training" type="button"><span class="tab-number" aria-hidden="true">10</span><span class="tab-main"><span class="tab-icon vocab-wordmark" aria-hidden="true">词</span><span class="tab-label">LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG</span></span></button>
-<button class="tab" data-tab="number" type="button"><span class="tab-number" aria-hidden="true">11</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🔢</span><span class="tab-label">LUYỆN SỐ TIẾNG TRUNG</span></span></button>
-<button class="tab" data-tab="radicals" type="button"><span class="tab-number" aria-hidden="true">12</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">部</span><span class="tab-label">DANH SÁCH BỘ THỦ TIẾNG TRUNG</span></span></button>
-<button class="tab" data-tab="library" type="button"><span class="tab-number" aria-hidden="true">13</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🗂️</span><span class="tab-label">TÀI LIỆU LƯU TRỮ CỦA RIÊNG BẠN</span></span></button>
-<button class="tab" data-tab="multilingual-image" type="button"><span class="tab-number" aria-hidden="true">14</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🌐</span><span class="tab-label">DỊCH HÌNH ẢNH ĐA NGÔN NGỮ</span></span></button>
-<button class="tab" data-tab="multilingual-voice" type="button"><span class="tab-number" aria-hidden="true">15</span><span class="tab-main"><span class="tab-icon" aria-hidden="true">🗣️</span><span class="tab-label">DỊCH GIỌNG NÓI ĐA NGÔN NGỮ</span></span></button>
-<button class="tab" data-tab="pinyin-audio" type="button"><span class="tab-number" aria-hidden="true">16</span><span class="tab-main"><span class="tab-icon pinyin-brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 13v-1a8.5 8.5 0 0 1 17 0v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="2.5" y="12" width="4.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="17" y="12" width="4.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 19.5c-.7 1.3-2 2-4 2h-1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Pinyin</b></span><span class="tab-label">LUYỆN NGHE PHIÊN ÂM TIẾNG TRUNG</span></span></button>
-<button class="tab" data-tab="hanzi-memory" type="button"><span class="tab-number" aria-hidden="true">17</span><span class="tab-main"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" focusable="false"><path d="M5 4.5h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 9h3m-3 4h3m4-4h3m-3 4h3M8 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m16.5 2.5 1.2 1.2 2.3-2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="tab-label">THỬ THÁCH NHỚ MẶT CHỮ HÁN</span></span></button>
+<button class="tab" data-tab="vocab-training" type="button"><span class="tab-number" aria-hidden="true">10</span><span class="tab-main"><span class="tab-label">LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG</span></span></button>
+<button class="tab" data-tab="number" type="button"><span class="tab-number" aria-hidden="true">11</span><span class="tab-main"><span class="tab-label">LUYỆN SỐ TIẾNG TRUNG</span></span></button>
+<button class="tab" data-tab="radicals" type="button"><span class="tab-number" aria-hidden="true">12</span><span class="tab-main"><span class="tab-label">DANH SÁCH BỘ THỦ TIẾNG TRUNG</span></span></button>
+<button class="tab" data-tab="library" type="button"><span class="tab-number" aria-hidden="true">13</span><span class="tab-main"><span class="tab-label">TÀI LIỆU LƯU TRỮ CỦA RIÊNG BẠN</span></span></button>
+<button class="tab" data-tab="multilingual-image" type="button"><span class="tab-number" aria-hidden="true">14</span><span class="tab-main"><span class="tab-label">DỊCH HÌNH ẢNH ĐA NGÔN NGỮ</span></span></button>
+<button class="tab" data-tab="multilingual-voice" type="button"><span class="tab-number" aria-hidden="true">15</span><span class="tab-main"><span class="tab-label">DỊCH GIỌNG NÓI ĐA NGÔN NGỮ</span></span></button>
+<button class="tab" data-tab="pinyin-audio" type="button"><span class="tab-number" aria-hidden="true">16</span><span class="tab-main"><span class="tab-label">LUYỆN NGHE PHIÊN ÂM TIẾNG TRUNG</span></span></button>
+<button class="tab" data-tab="hanzi-memory" type="button"><span class="tab-number" aria-hidden="true">17</span><span class="tab-main"><span class="tab-label">THỬ THÁCH NHỚ MẶT CHỮ HÁN</span></span></button>
 
 </div>
 </nav>
@@ -2573,7 +2572,7 @@ body .panel .section-title * { color: inherit !important; }
 <main>
 <section id="panel-dict" class="panel active">
  <div class="card">
-  <div class="row between"><h2 class="section-title" data-function-number="1" style="margin:0">Tra cứu từ vựng</h2><span class="pill" id="dict-source-badge">Đang nạp dữ liệu</span></div>
+  <div class="row between"><h2 class="section-title" data-function-number="1" style="margin:0">TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9</h2><span class="pill" id="dict-source-badge">Đang nạp dữ liệu</span></div>
   <p class="subtle" style="margin:7px 0 11px">Tìm bằng chữ Hán giản thể/phồn thể, Pinyin hoặc nghĩa tiếng Việt.</p>
   <div class="dict-advanced-search" id="dict-advanced-search">
    <label class="dict-search-field dict-search-field-meaning" id="dict-search-field-meaning"><span>1. Tìm bằng nghĩa tiếng Việt</span><input id="dict-search-meaning" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
@@ -2625,7 +2624,7 @@ body .panel .section-title * { color: inherit !important; }
 </section>
 <section id="panel-ocr" class="panel">
  <div class="card ocr-card">
-  <h2 class="section-title" data-function-number="2">📷 NHẬN DIỆN CHỮ HÁN BẰNG HÌNH ẢNH</h2>
+  <h2 class="section-title" data-function-number="2">NHẬN DIỆN CHỮ HÁN BẰNG HÌNH ẢNH</h2>
 
   <div class="ocr-source-actions">
    <label for="combine-image-input" class="btn">📷 Chụp ảnh</label>
@@ -2788,7 +2787,7 @@ body .panel .section-title * { color: inherit !important; }
 </section>
 <section id="panel-voice-translate" class="panel">
  <div class="card voice-translate-card">
-  <h2 class="section-title" data-function-number="4">🎙️ DỊCH NHANH VIỆT ⇄ TRUNG BẰNG GIỌNG NÓI</h2>
+  <h2 class="section-title" data-function-number="4">DỊCH NHANH VIỆT ⇄ TRUNG BẰNG GIỌNG NÓI</h2>
   <p class="subtle">Bấm micro để nhận diện và dịch hai chiều Việt ⇄ Trung.</p>
   <button id="voice-translate-mic" class="voice-translate-mic" type="button" aria-pressed="false"><span id="voice-translate-mic-icon">🎙️</span><span id="voice-translate-mic-label">BẮT ĐẦU NÓI</span></button>
   <p id="voice-translate-status" class="smallprint" role="status" aria-live="polite">Sẵn sàng. Hãy cấp quyền sử dụng micro khi trình duyệt hỏi.</p>
@@ -2884,7 +2883,7 @@ body .panel .section-title * { color: inherit !important; }
  </div>
  <div class="card"><div class="row between wrap"><h3 class="section-title" style="margin:0">Câu gợi ý</h3><span class="subtle" id="sentence-count">0 câu</span></div><div id="sentence-pagination-top" class="sentence-pagination" hidden></div><div id="sentence-results"></div><div id="sentence-pagination-bottom" class="sentence-pagination" hidden></div></div>
  <div class="card reflex-card" id="reflex-card">
-  <div class="row between wrap"><h3 class="section-title" style="margin:0">🗣️ Luyện phản xạ</h3><span class="pill" id="reflex-count-pill">Chưa có bài</span></div>
+  <div class="row between wrap"><h3 class="section-title" style="margin:0">Luyện phản xạ</h3><span class="pill" id="reflex-count-pill">Chưa có bài</span></div>
 
   <div class="mode-row" id="reflex-mode-row" aria-label="Chọn chức năng phản xạ">
    <button type="button" class="mode-btn active" data-reflex-mode="write">✍️ Phản xạ viết</button>
@@ -2942,7 +2941,7 @@ body .panel .section-title * { color: inherit !important; }
 <section id="panel-radicals" class="panel"><div class="card"><div class="row between wrap"><h2 class="section-title" data-function-number="12" style="margin:0">DANH SÁCH BỘ THỦ TIẾNG TRUNG</h2><span class="pill">214 bộ thủ</span></div><input id="radical-search" class="field" type="search" placeholder="Vui lòng nhập nội dung bạn muốn..." autocomplete="off"><div class="row wrap" style="margin-top:9px;gap:7px"><label class="subtle" for="radical-stroke-filter">Lọc số nét</label><select id="radical-stroke-filter" class="field small" style="width:auto;min-width:115px"><option value="all">Tất cả</option><option value="1">1 nét</option><option value="2">2 nét</option><option value="3">3 nét</option><option value="4">4 nét</option><option value="5">5 nét</option><option value="6">6 nét</option><option value="7">7 nét</option><option value="8">8 nét</option><option value="9">9 nét</option><option value="10">10 nét</option><option value="11">11 nét</option><option value="12">12 nét</option><option value="13">13 nét</option><option value="14">14 nét</option><option value="15">15 nét</option><option value="16">16 nét</option><option value="17">17 nét</option></select><span id="radical-result-count" class="subtle">214 bộ thủ</span></div></div><div id="radical-list" class="radical-grid"></div><div id="radical-detail" class="card radical-detail" hidden><div class="row between wrap"><div><h3 id="radical-detail-title" class="section-title" style="margin:0">Bộ thủ</h3><p id="radical-detail-meta" class="subtle" style="margin:4px 0 0"></p></div><div class="row wrap" style="gap:6px"><button id="radical-return-character" class="btn secondary tiny" type="button" hidden>← Quay lại chữ đang tra</button><button id="radical-detail-close" class="btn secondary tiny" type="button">Đóng</button></div></div><div id="radical-illustration-box" class="radical-illustration-box"><span id="radical-illustration-icon" class="radical-illustration-icon">🔎</span><div><b>Hình gợi nhớ</b><p id="radical-illustration-caption">Chọn bộ thủ để xem hình minh họa và cách ghi nhớ.</p></div></div><div id="radical-stroke-stage" class="stroke-stage radical-stroke-stage"><span class="stroke-fallback-char">部</span></div><p id="radical-stroke-status" class="smallprint" role="status" aria-live="polite">Chọn bộ thủ để xem thứ tự nét.</p><div class="row wrap"><button id="radical-stroke-replay" class="btn" type="button" disabled>▶ Chạy lại từ đầu thứ tự nét</button><a id="radical-bishun-link" class="btn secondary" href="https://bishun.net/" target="_blank" rel="noreferrer">Mở Bishun.net</a></div></div><p class="smallprint">Danh sách theo thứ tự chuẩn 214 bộ thủ Kangxi (tham chiếu Unicode Han Database và HSK Guide). Mỗi bộ có minh họa riêng theo nghĩa gợi ý và ví dụ từ vựng. Nghĩa bộ thủ là gợi ý chủ đề, không phải nghĩa chính xác của mọi chữ. Một số dạng có biến thể như 亻, 氵, 扌. Hoạt ảnh dùng dữ liệu Hanzi Writer; một số bộ thủ cổ/hiếm có thể không có dữ liệu hoạt ảnh.</p></section>
 <section id="panel-number" class="panel">
  <div class="card number-practice-host">
-  <h2 class="section-title" data-function-number="11">🔢 LUYỆN SỐ TIẾNG TRUNG</h2>
+  <h2 class="section-title" data-function-number="11">LUYỆN SỐ TIẾNG TRUNG</h2>
   <p class="subtle">Đọc số từ 0 đến 999.999, luyện thứ tự, ngẫu nhiên, kiểm tra, năm sinh và số điện thoại.</p>
   <iframe id="number-practice-frame" class="number-practice-frame" src="about:blank" title="Luyện Số Tiếng Trung" loading="lazy" allow="autoplay" referrerpolicy="same-origin"></iframe>
  </div>
@@ -3630,13 +3629,10 @@ function bvtSyncFunctionHeading(element,tab){
  const navButton=document.querySelector('#main-tabs .tab[data-tab="'+tab+'"]');
  if(!navButton)return;
  const number=navButton.querySelector('.tab-number')?.textContent?.trim()||'';
- const icon=navButton.querySelector('.tab-icon')?.textContent?.trim()||'';
  const label=navButton.querySelector('.tab-label')?.textContent?.trim()||'';
  element.dataset.functionNumber=number;
  element.replaceChildren();
- const iconNode=document.createElement('span');
- iconNode.className='function-title-icon';iconNode.setAttribute('aria-hidden','true');iconNode.textContent=icon;
- element.append(iconNode,document.createTextNode(label));
+ element.append(document.createTextNode(label));
 }
 function bvtSyncActiveFunctionHeading(tab){
  const selector=BVT_FUNCTION_HEADING_SELECTORS[tab];

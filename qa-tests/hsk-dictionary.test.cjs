@@ -206,7 +206,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v8-empty-state-20261206'/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v9-iconless-menus-20261206'/);
   assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206/);
 });
 

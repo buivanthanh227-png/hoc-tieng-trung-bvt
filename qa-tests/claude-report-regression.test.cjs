@@ -94,9 +94,16 @@ test('the browser title and share titles use the same current release title', ()
   assert.ok(html.includes(`<meta name="twitter:title" content="${title}">`));
 });
 
-test('slogan and Menu 3 icon/text have explicit source whitespace', () => {
+test('slogan and all 17 menu labels are plain text without decorative menu icons', () => {
   assert.ok(html.includes('<span>HỌC THÊM MỘT NGÔN NGỮ</span> <span>SỐNG THÊM MỘT CUỘC ĐỜI</span>'));
-  assert.ok(html.includes('<span class="tab-icon translate-icon" aria-hidden="true">文 ⇄ A</span> <span class="tab-label">DỊCH NHANH VIỆT ⇄ TRUNG</span>'));
+  const nav = html.match(/<nav id="main-tabs"[\s\S]*?<\/nav>/)?.[0] || '';
+  assert.equal((nav.match(/class="tab(?: active)?"/g) || []).length, 17);
+  assert.doesNotMatch(nav, /class="tab-icon/);
+  assert.ok(nav.includes('<span class="tab-label">TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9</span>'));
+  assert.doesNotMatch(html, /iconNode\.className='function-title-icon'|querySelector\('\.tab-icon'\)/);
+  assert.match(html, /data-tab="multilingual-image"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
+  assert.match(html, /data-tab="multilingual-voice"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
+  assert.match(html, /<h2 class="section-title" data-function-number="1"[^>]*>TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9<\/h2>/);
 });
 
 test('multilingual voice source and translation target counts are described separately', () => {
