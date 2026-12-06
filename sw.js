@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-20261206';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';

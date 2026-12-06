@@ -2531,6 +2531,79 @@ body .panel .section-title * { color: inherit !important; }
 .app-shell #main-tabs .tab[data-tab="multilingual-voice"] > .tab-number,
 .app-shell #main-tabs .tab[data-tab="multilingual-voice"].active > .tab-number{color:#111827!important}
 </style>
+<style id="bvt-menu-wrap-form-hsk-palette-v1">
+/* Keep all 17 icon-free navigation labels inside their menu buttons, with room for the ordinal badge. */
+html body .app-shell #main-tabs .tab{
+ box-sizing:border-box!important;height:auto!important;min-height:60px!important;max-height:none!important;
+ overflow:hidden!important;white-space:normal!important
+}
+html body .app-shell #main-tabs .tab .tab-main{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-content:center!important;
+ flex:1 1 auto!important;width:100%!important;height:auto!important;min-width:0!important;min-height:0!important;
+ padding:5px 34px 5px 42px!important;box-sizing:border-box!important
+}
+html body .app-shell #main-tabs .tab .tab-label{
+ display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+ margin:0!important;font-size:13px!important;line-height:1.2!important;text-align:center!important;
+ white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere!important;word-break:normal!important;hyphens:none!important
+}
+@media(max-width:1179px){
+ html body .app-shell #main-tabs{align-items:stretch!important;overflow-x:hidden!important;overflow-y:auto!important}
+ html body .app-shell #main-tabs .tab{flex:0 0 auto!important;width:100%!important;min-width:0!important;max-width:none!important;min-height:58px!important}
+ html body .app-shell #main-tabs .tab .tab-main{padding:5px 32px 5px 42px!important}
+ html body .app-shell #main-tabs .tab .tab-label{font-size:12.5px!important;line-height:1.2!important}
+}
+@media(max-width:700px){
+ html body .app-shell #main-tabs .tab{min-height:52px!important;padding:5px!important}
+ html body .app-shell #main-tabs .tab .tab-main{padding:5px 28px 5px 35px!important}
+ html body .app-shell #main-tabs .tab .tab-number{left:6px!important}
+ html body .app-shell #main-tabs .tab .tab-label{font-size:12px!important;line-height:1.2!important}
+}
+@media(min-width:1180px){
+ html body .app-shell #main-tabs .tab{min-height:58px!important;padding:6px!important}
+ html body .app-shell #main-tabs .tab .tab-main{padding:5px 34px 5px 42px!important}
+}
+
+/* Function numbers for Menus 14 and 15 use a tinted panel accent and high-contrast black numerals. */
+html body #panel-multilingual-image .ml-heading[data-function-number]::before,
+html body #panel-multilingual-voice .ml-heading[data-function-number]::before{
+ content:attr(data-function-number)!important;display:inline-grid!important;place-items:center!important;
+ flex:0 0 28px!important;width:28px!important;height:28px!important;margin:0!important;
+ border:1px solid color-mix(in srgb,var(--ml-accent) 42%,white)!important;border-radius:8px!important;
+ background:color-mix(in srgb,var(--ml-accent) 19%,white)!important;color:#000!important;
+ box-shadow:none!important;font-size:14px!important;font-weight:900!important;line-height:1!important
+}
+
+/* Common sizing for editable text, search, numeric and selection fields across all 17 panels. */
+html body .app-shell>main .panel :is(
+ input[type="text"],input[type="search"],input[type="number"],input[type="email"],input[type="password"],
+ input[type="url"],input[type="tel"],input[type="date"],input[type="time"],input[type="datetime-local"],
+ input[type="month"],input[type="week"],select
+){
+ box-sizing:border-box!important;max-width:100%;min-height:42px!important;padding:8px 11px!important;
+ border-radius:8px!important;font-size:14px!important;line-height:1.4!important
+}
+html body .app-shell>main .panel textarea{
+ box-sizing:border-box!important;max-width:100%;min-height:88px!important;padding:9px 11px!important;
+ border-radius:8px!important;font-size:14px!important;line-height:1.45!important
+}
+
+/* Match every practice HSK selector to the corresponding Menu 1 dictionary button color. */
+html body .app-shell>main .panel .study-hsk-level-btn{border-width:1px!important;color:#fff!important}
+html body .app-shell>main .panel .study-hsk-level-btn small{color:rgba(255,255,255,.94)!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="一级"]{background:#6b21a8!important;border-color:#6b21a8!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="二级"]{background:#0f766e!important;border-color:#0f766e!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="三级"]{background:#be185d!important;border-color:#be185d!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="四级"]{background:#4d7c0f!important;border-color:#4d7c0f!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="五级"]{background:#a21caf!important;border-color:#a21caf!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="六级"]{background:#854d0e!important;border-color:#854d0e!important}
+html body .app-shell>main .panel .study-hsk-level-btn[data-study-hsk-level="七-九级"]{background:#3730a3!important;border-color:#3730a3!important}
+html body .app-shell>main .panel .study-hsk-level-btn[aria-pressed="true"]{
+ outline:3px solid rgba(15,23,42,.32)!important;outline-offset:1px!important;filter:brightness(.82)!important;
+ transform:translateY(-1px);box-shadow:0 2px 5px rgba(16,24,40,.16)!important
+}
+html body .app-shell>main .panel .study-hsk-level-btn:focus-visible{outline:3px solid #111827!important;outline-offset:2px!important}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">

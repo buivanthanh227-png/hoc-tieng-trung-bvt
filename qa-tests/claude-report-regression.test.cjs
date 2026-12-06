@@ -123,3 +123,28 @@ test('icon-only speech and close/remove controls have accessible names', () => {
   assert.match(html, /class="homework3x-modal-close" aria-label="Đóng cửa sổ kết quả"/);
   assert.match(menu3Runtime, /data-detail-close aria-label="Đóng cửa sổ kết quả" title="Đóng cửa sổ kết quả"/);
 });
+
+test('all icon-free menu labels wrap within their numbered tabs across screen sizes', () => {
+  const styles = html.match(/<style id="bvt-menu-wrap-form-hsk-palette-v1">([\s\S]*?)<\/style>/)?.[1] || '';
+  assert.ok(styles, 'final navigation and form override stylesheet should exist');
+  assert.match(styles, /\.tab-label\{[\s\S]*?white-space:normal!important;[\s\S]*?overflow-wrap:anywhere!important/);
+  assert.match(styles, /\.tab-main\{[\s\S]*?grid-template-columns:minmax\(0,1fr\)!important/);
+  assert.match(styles, /@media\(max-width:1179px\)[\s\S]*?width:100%!important[\s\S]*?min-height:58px!important/);
+  assert.match(styles, /@media\(max-width:700px\)[\s\S]*?min-height:52px!important/);
+  assert.match(styles, /@media\(min-width:1180px\)[\s\S]*?min-height:58px!important/);
+});
+
+test('multilingual function headings 14 and 15 have black numerals on accent-tinted badges', () => {
+  const styles = html.match(/<style id="bvt-menu-wrap-form-hsk-palette-v1">([\s\S]*?)<\/style>/)?.[1] || '';
+  assert.match(styles, /#panel-multilingual-image \.ml-heading\[data-function-number\]::before,[\s\S]*?#panel-multilingual-voice \.ml-heading\[data-function-number\]::before/);
+  assert.match(styles, /background:color-mix\(in srgb,var\(--ml-accent\) 19%,white\)!important;color:#000!important/);
+  assert.match(styles, /border-radius:8px!important/);
+});
+
+test('editable fields share a common size without targeting checkbox, radio, range, file or hidden controls', () => {
+  const styles = html.match(/<style id="bvt-menu-wrap-form-hsk-palette-v1">([\s\S]*?)<\/style>/)?.[1] || '';
+  assert.match(styles, /input\[type="search"\],input\[type="number"\]/);
+  assert.match(styles, /min-height:42px!important;padding:8px 11px!important/);
+  assert.match(styles, /\.panel textarea\{[\s\S]*?min-height:88px!important/);
+  assert.doesNotMatch(styles, /input\[type="(?:checkbox|radio|range|file|hidden)"\]/);
+});

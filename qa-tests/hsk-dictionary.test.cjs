@@ -92,6 +92,19 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261206'"));
 });
 
+test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
+  const palette = [
+    ['一级', '#6b21a8'], ['二级', '#0f766e'], ['三级', '#be185d'], ['四级', '#4d7c0f'],
+    ['五级', '#a21caf'], ['六级', '#854d0e'], ['七-九级', '#3730a3']
+  ];
+  for (const [level, color] of palette) {
+    assert.ok(html.includes(`#panel-dict .hsk-level-button[data-hsk-level="${level}"]{background:${color}}`), `Menu 1 color missing for ${level}`);
+    assert.ok(html.includes(`.study-hsk-level-btn[data-study-hsk-level="${level}"]{background:${color}!important;border-color:${color}!important}`), `practice button does not reuse Menu 1 color for ${level}`);
+  }
+  assert.match(html, /\.study-hsk-level-btn\[aria-pressed="true"\][\s\S]*?filter:brightness\(\.82\)!important/);
+  assert.match(html, /\.study-hsk-level-btn small\{color:rgba\(255,255,255,\.94\)!important\}/);
+});
+
 test('HSK cards show an enlarged upper-left ordinal with balanced desktop, tablet, and mobile layouts', () => {
   assert.equal(hsk.PAGE_SIZE, 10);
   const styleStart = html.indexOf('<style id="bvt-hsk-dictionary-styles">');
@@ -206,7 +219,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v9-iconless-menus-20261206'/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v9-iconless-menus-layout-v1-20261206'/);
   assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206/);
 });
 
