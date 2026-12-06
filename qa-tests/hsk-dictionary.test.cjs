@@ -92,17 +92,28 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205'"));
 });
 
-test('HSK cards show an ordinal at far left and keep lookup button compact', () => {
+test('HSK cards show an enlarged upper-left ordinal with balanced desktop, tablet, and mobile layouts', () => {
   assert.equal(hsk.PAGE_SIZE, 10);
   const styleStart = html.indexOf('<style id="bvt-hsk-dictionary-styles">');
   const styleEnd = html.indexOf('</style>', styleStart);
   assert.ok(styleStart >= 0 && styleEnd > styleStart, 'HSK-specific stylesheet should exist');
   const styles = html.slice(styleStart, styleEnd);
-  const mobileStyles = styles.slice(styles.indexOf('@media(max-width:560px)'), styles.indexOf('@media(max-width:360px)'));
-  assert.match(styles, /\.hsk-word-card\{[^}]*grid-template-columns:28px minmax\(0,1fr\) auto/);
-  assert.match(styles, /\.hsk-word-number\{[^}]*grid-column:1;grid-row:1\/span 2/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-word-card\{grid-template-columns:26px minmax\(0,1fr\) auto/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-word-number\{min-width:24px;min-height:22px/);
+  const tabletStart = styles.indexOf('@media(min-width:561px) and (max-width:900px)');
+  const mobileStart = styles.indexOf('@media(max-width:560px)');
+  const narrowStart = styles.indexOf('@media(max-width:360px)');
+  const tabletStyles = styles.slice(tabletStart, mobileStart);
+  const mobileStyles = styles.slice(mobileStart, narrowStart);
+  const narrowStyles = styles.slice(narrowStart);
+  assert.match(styles, /\.hsk-word-card\{[^}]*grid-template-columns:38px minmax\(0,1fr\) auto/);
+  assert.match(styles, /\.hsk-word-number\{[^}]*grid-column:1;grid-row:1;align-self:start;[^}]*font-size:11px/);
+  assert.match(styles, /\.hsk-word-number\{[^}]*white-space:nowrap/);
+  assert.match(styles, /\.hsk-word-meta\{[^}]*font-size:11px/);
+  assert.match(tabletStyles, /#panel-dict \.hsk-word-card\{grid-template-columns:36px minmax\(0,1fr\) auto/);
+  assert.match(tabletStyles, /#panel-dict \.hsk-word-number\{width:32px;min-width:32px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-word-card\{grid-template-columns:34px minmax\(0,1fr\) auto/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-word-number\{width:30px;min-width:30px;min-height:24px/);
+  assert.match(narrowStyles, /#panel-dict \.hsk-word-card\{grid-template-columns:32px minmax\(0,1fr\) auto/);
+  assert.match(narrowStyles, /#panel-dict \.hsk-word-number\{width:28px;min-width:28px;min-height:23px;font-size:10\.5px/);
   assert.match(styles, /\.hsk-word-main\{[^}]*grid-column:2\/-1/);
   assert.match(styles, /\.hsk-word-main\{[^}]*display:grid;grid-template-columns:minmax\(54px/);
   assert.match(styles, /\.hsk-word-hanzi\{[^}]*color:var\(--hsk-hanzi\)/);
@@ -161,7 +172,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v6-ordinal-cards-20261205'/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v6-ordinal-badges-20261206'/);
   assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205/);
 });
 
