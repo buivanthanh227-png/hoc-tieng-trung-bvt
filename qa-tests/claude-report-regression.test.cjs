@@ -105,6 +105,8 @@ test('slogan and all 17 menu labels remain readable text without decorative menu
   const menuLabelLineCss = html.match(/html body \.app-shell #main-tabs \.tab \.tab-label-line\s*\{([^}]*)\}/)?.[1] || '';
   assert.match(menuLabelLineCss, /color:#fff!important/);
   assert.match(menuLabelLineCss, /-webkit-text-fill-color:#fff!important/);
+  assert.match(html, /\.tab-label\{[\s\S]*?line-height:1\.35!important/);
+  assert.match(html, /@media\(max-width:700px\)\{\s*html body \.app-shell #main-tabs \.tab \.tab-label\{font-size:13px!important;line-height:1\.35!important\}/);
   assert.doesNotMatch(html, /iconNode\.className='function-title-icon'|querySelector\('\.tab-icon'\)/);
   assert.match(html, /data-tab="multilingual-image"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
   assert.match(html, /data-tab="multilingual-voice"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);

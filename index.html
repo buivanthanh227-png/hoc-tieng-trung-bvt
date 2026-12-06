@@ -10106,6 +10106,7 @@ html body #panel-multilingual-voice .section-title[data-function-number]::before
 html body .app-shell #main-tabs .tab .tab-label{
  display:grid!important;justify-items:center!important;align-content:center!important;gap:0!important;
  width:100%!important;overflow:visible!important;text-overflow:clip!important;
+ line-height:1.35!important;
  -webkit-line-clamp:unset!important;-webkit-box-orient:initial!important
 }
 html body .app-shell #main-tabs .tab .tab-label-line{
@@ -10114,6 +10115,9 @@ html body .app-shell #main-tabs .tab .tab-label-line{
  transform:scaleX(var(--menu-label-x-scale,1));transform-origin:center
 }
 html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scale:.88}
+@media(max-width:700px){
+ html body .app-shell #main-tabs .tab .tab-label{font-size:13px!important;line-height:1.35!important}
+}
 </style>
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261206" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
