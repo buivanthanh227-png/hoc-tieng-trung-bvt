@@ -2603,6 +2603,30 @@ html body .app-shell>main .panel .study-hsk-level-btn[aria-pressed="true"]{
  transform:translateY(-1px);box-shadow:0 2px 5px rgba(16,24,40,.16)!important
 }
 html body .app-shell>main .panel .study-hsk-level-btn:focus-visible{outline:3px solid #111827!important;outline-offset:2px!important}
+
+/* Keep all 17 navigation buttons equal-sized, readable, and safely separated from their number badges. */
+html body .app-shell #main-tabs .tab{
+ box-sizing:border-box!important;height:58px!important;min-height:58px!important;max-height:58px!important;
+ overflow:hidden!important;white-space:normal!important
+}
+html body .app-shell #main-tabs .tab .tab-main{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-content:center!important;
+ min-width:0!important;height:100%!important;min-height:0!important;box-sizing:border-box!important
+}
+html body .app-shell #main-tabs .tab .tab-label{
+ display:-webkit-box!important;width:100%!important;min-width:0!important;max-width:100%!important;
+ margin:0!important;color:#fff!important;font-size:12.5px!important;line-height:1.15!important;text-align:center!important;
+ white-space:normal!important;overflow:hidden!important;overflow-wrap:anywhere!important;word-break:normal!important;
+ -webkit-box-orient:vertical!important;-webkit-line-clamp:2!important
+}
+html body .app-shell #main-tabs .tab[data-tab="multilingual-image"] .tab-number,
+html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
+ color:#111827!important
+}
+@media(max-width:700px){
+ html body .app-shell #main-tabs .tab{height:58px!important;min-height:58px!important;max-height:58px!important}
+ html body .app-shell #main-tabs .tab .tab-label{font-size:12px!important;line-height:1.15!important}
+}
 </style>
 </head>
 <body>
@@ -10058,6 +10082,43 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 @media(max-width:900px){.study-hsk-levels{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:560px){.study-source-picker{padding:10px}.study-source-header{align-items:flex-start}.study-source-toggle{width:100%}.study-source-btn{flex:1}.study-hsk-levels{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.study-hsk-level-btn{min-height:38px}.study-hsk-level-btn span{font-size:11px}}
 @media(max-width:360px){.study-hsk-levels{grid-template-columns:repeat(2,minmax(0,1fr))}.study-source-header b{font-size:12px}.study-source-note{font-size:10.5px}}
+</style>
+<style id="bvt-menu14-17-label-contrast-final">
+/* Final contrast override: later legacy styles had turned these labels and badges dark/light incorrectly. */
+html body .app-shell #main-tabs .tab[data-tab="multilingual-image"] .tab-number,
+html body .app-shell #main-tabs .tab[data-tab="multilingual-image"].active .tab-number,
+html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number,
+html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"].active .tab-number{
+ color:#000!important
+}
+html body .app-shell #main-tabs .tab:is([data-tab="multilingual-image"],[data-tab="multilingual-voice"],[data-tab="pinyin-audio"],[data-tab="hanzi-memory"]) .tab-label,
+html body .app-shell #main-tabs .tab:is([data-tab="multilingual-image"],[data-tab="multilingual-voice"],[data-tab="pinyin-audio"],[data-tab="hanzi-memory"]).active .tab-label{
+ color:#fff!important
+}
+/* The circled 14/15 in the content heading are pseudo-elements, not sidebar badges. */
+html body #panel-multilingual-image .ml-heading[data-function-number]::before,
+html body #panel-multilingual-image .section-title[data-function-number]::before,
+html body #panel-multilingual-voice .ml-heading[data-function-number]::before,
+html body #panel-multilingual-voice .section-title[data-function-number]::before{
+ color:#000!important;-webkit-text-fill-color:#000!important
+}
+/* Never truncate navigation text with an ellipsis; long names use a smaller type size and wrap to two lines. */
+html body .app-shell #main-tabs .tab .tab-label{
+ display:block!important;overflow:hidden!important;text-overflow:clip!important;
+ -webkit-line-clamp:unset!important;-webkit-box-orient:initial!important
+}
+html body .app-shell #main-tabs .tab[data-tab="dict"] .tab-label{font-size:10.5px!important}
+html body .app-shell #main-tabs .tab[data-tab="ocr"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="translate3"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="voice-translate"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="combine"] .tab-label{font-size:9.5px!important}
+html body .app-shell #main-tabs .tab[data-tab="vocab-training"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="radicals"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="library"] .tab-label{font-size:10px!important}
+html body .app-shell #main-tabs .tab[data-tab="multilingual-image"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"] .tab-label,
+html body .app-shell #main-tabs .tab[data-tab="hanzi-memory"] .tab-label{font-size:10px!important}
 </style>
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261206" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
