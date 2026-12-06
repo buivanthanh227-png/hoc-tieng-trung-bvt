@@ -1,7 +1,10 @@
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
-  if (root && root.document) api.init(root);
+  if (root && root.document) {
+    root.BVT_HSK_DICTIONARY = api;
+    api.init(root);
+  }
 })(typeof window !== 'undefined' ? window : globalThis, function () {
   'use strict';
 
@@ -90,6 +93,19 @@
       const fields = [record.word, record.pinyin, record.cixing, record.levelName].map(normalizeSearch);
       return fields.some(value => value.includes(q)) || normalizeSearch(findExactGloss(record, dictionaryIndex)?.[3]).includes(q);
     });
+  }
+
+  function buildPracticeSet(records, level, dictionaryRows) {
+    const source = Array.isArray(records) ? records : [];
+    const rows = Array.isArray(dictionaryRows) ? dictionaryRows : [];
+    const matches = source.filter(record => primaryLevel(record && record.levelName) === level);
+    const index = buildDictionaryIndex(rows);
+    const matchedRows = [];
+    for (const record of matches) {
+      const gloss = findExactGloss(record, index);
+      if (gloss) matchedRows.push(gloss);
+    }
+    return { rows: matchedRows, total: matches.length, matched: matchedRows.length, missing: matches.length - matchedRows.length };
   }
 
   function pageRecords(records, page) {
@@ -239,14 +255,25 @@
 
     function activateLevel(level) {
       selectedLevel = LEVELS.some(item => item.key === level) ? level : '';
+      try {
+        if (selectedLevel) win.localStorage.setItem('bvt-study-hsk-level-v1', selectedLevel);
+      } catch (_) {}
       levelButtons.forEach(button => {
         button.setAttribute('aria-pressed', String(button.dataset.hskLevel === selectedLevel));
       });
+      if (selectedLevel && typeof win.dispatchEvent === 'function' && typeof win.CustomEvent === 'function') {
+        win.dispatchEvent(new win.CustomEvent('bvt:hsk-level-change', { detail: { level: selectedLevel, source: 'menu1' } }));
+      }
       searchInput.disabled = !selectedLevel;
       page = 1;
       if (!selectedLevel) { render(); return; }
       if (records) render();
       else loadData().catch(() => {});
+    }
+    win.__loadHskRecords = loadData;
+    win.__selectHskBrowserLevel = activateLevel;
+    if (typeof win.dispatchEvent === 'function' && typeof win.CustomEvent === 'function') {
+      win.dispatchEvent(new win.CustomEvent('bvt:hsk-api-ready'));
     }
     levelButtons.forEach(button => button.addEventListener('click', () => activateLevel(button.dataset.hskLevel)));
     searchInput.addEventListener('input', () => { page = 1; render(); });
@@ -275,5 +302,5 @@
     win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
   }
 
-  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, pageRecords, buildOrdinalMap, init };
+  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, buildPracticeSet, pageRecords, buildOrdinalMap, init };
 });

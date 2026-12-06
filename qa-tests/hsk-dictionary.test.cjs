@@ -89,7 +89,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261206'"));
 });
 
 test('HSK cards show an enlarged upper-left ordinal with balanced desktop, tablet, and mobile layouts', () => {
@@ -122,6 +122,33 @@ test('HSK cards show an enlarged upper-left ordinal with balanced desktop, table
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
   assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:3;grid-row:2;[^}]*min-height:24px/);
   assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:3;grid-row:2;min-height:24px/);
+});
+
+test('practice set includes only exact Hanzi-plus-Pinyin matches from the selected HSK level', () => {
+  const records = [
+    { word: '爱', pinyin: 'ài', levelName: '一级' },
+    { word: '行', pinyin: 'xíng', levelName: '一级' },
+    { word: '行', pinyin: 'háng', levelName: '一级' },
+    { word: '猫', pinyin: 'māo', levelName: '二级' }
+  ];
+  const dictionary = [
+    ['爱', '愛', 'ài', 'Yêu; thích'],
+    ['行', '行', 'xíng', 'Đi; đi bộ'],
+    ['行', '行', 'háng', 'Hàng; dòng'],
+    ['猫', '貓', 'māo', 'Mèo']
+  ];
+  const set = hsk.buildPracticeSet(records, '一级', dictionary);
+  assert.equal(set.total, 3);
+  assert.equal(set.matched, 3);
+  assert.equal(set.missing, 0);
+  assert.deepEqual(set.rows, dictionary.slice(0, 3));
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const scope of ['practice', 'combine', 'vocab']) {
+    assert.ok(html.includes(`data-study-source-picker=\"${scope}\"`), `missing ${scope} source picker`);
+  }
+  assert.match(html, /PRACTICE_RANDOM_ORDER_KEY\+bag\.scope/);
+  assert.match(html, /PRACTICE_RANDOM_PROGRESS_KEY\+bag\.scope/);
+  assert.match(html, /if\(reloadPractice&&PRACTICE_NAV_MODES\.has\(activeTab\)/);
 });
 
 test('HSK pagination helper never returns more than ten rows', () => {
@@ -171,9 +198,9 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v6-ordinal-badges-20261206'/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v6-ordinal-cards-20261205/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206"/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v7-dual-source-20261206'/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

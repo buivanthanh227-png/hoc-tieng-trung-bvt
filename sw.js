@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v6-ordinal-badges-20261206';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v7-dual-source-20261206';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
@@ -13,7 +13,7 @@ const REQUIRED_APP_FILES = [
   './luyen-so/index.html',
   './manifest.webmanifest',
   './menu3-pinyin-fix-v42.10.24.js',
-  './hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205'
+  './hsk-dictionary.js?v=hsk-v7-dual-source-20261206'
 ];
 const OPTIONAL_APP_FILES = [
   './icon.svg',

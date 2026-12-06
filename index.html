@@ -2728,6 +2728,11 @@ body .panel .section-title * { color: inherit !important; }
  </div>
  <div class="card" id="practice-exercise-card">
   <div class="row between wrap"><h2 class="section-title" id="practice-section-title" data-function-number="5" style="margin:0">Luyện tập và chấm điểm</h2><button class="btn secondary tiny" id="practice-back" type="button" hidden>← Quay lại ghép câu</button></div>
+  <div class="study-source-picker" data-study-source-picker="practice">
+   <div class="study-source-header"><div><b>Nguồn câu hỏi từ vựng</b><small>Chọn lộ trình học phù hợp với trình độ của bạn.</small></div><div class="study-source-toggle" role="group" aria-label="Nguồn từ vựng cho luyện tập"><button type="button" class="study-source-btn" data-study-source="hsk" aria-pressed="true">Theo HSK</button><button type="button" class="study-source-btn" data-study-source="dictionary" aria-pressed="false">Theo từ điển</button></div></div>
+   <div class="study-hsk-levels" data-study-hsk-levels role="group" aria-label="Chọn trình độ HSK"><button type="button" class="study-hsk-level-btn" data-study-hsk-level="一级"><span>HSK 1</span><small>300</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="二级"><span>HSK 2</span><small>200</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="三级"><span>HSK 3</span><small>500</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="四级"><span>HSK 4</span><small>1.000</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="五级"><span>HSK 5</span><small>1.600</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="六级"><span>HSK 6</span><small>1.800</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="七-九级"><span>HSK 7–9</span><small>5.600</small></button></div>
+   <p class="study-source-note" data-study-source-note aria-live="polite">Đang chuẩn bị danh sách HSK…</p>
+  </div>
   <div class="mode-row" id="practice-modes" hidden>
    <button class="mode-btn active" data-mode="vi-zh">🇻🇳 Việt → Trung</button>
    <button class="mode-btn" data-mode="zh-vi">🇨🇳 Trung → Việt</button>
@@ -2800,9 +2805,15 @@ body .panel .section-title * { color: inherit !important; }
 <section id="panel-vocab-training" class="panel">
  <div class="card vocab-training-card">
   <div class="row between wrap"><h2 class="section-title vocab-training-heading" data-function-number="10" style="margin:0">LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG</h2><span class="pill" id="vocab-training-count">0 từ đã nạp</span></div>
+
+  <div class="study-source-picker" data-study-source-picker="vocab">
+   <div class="study-source-header"><div><b>Nguồn cho lượt luyện từ vựng</b><small>Theo HSK sẽ luyện cả cấp đã chọn; theo từ điển sẽ luyện danh sách bạn tự nạp.</small></div><div class="study-source-toggle" role="group" aria-label="Nguồn từ vựng cho Menu 10"><button type="button" class="study-source-btn" data-study-source="hsk" aria-pressed="true">Theo HSK</button><button type="button" class="study-source-btn" data-study-source="dictionary" aria-pressed="false">Theo từ điển</button></div></div>
+   <div class="study-hsk-levels" data-study-hsk-levels role="group" aria-label="Chọn trình độ HSK"><button type="button" class="study-hsk-level-btn" data-study-hsk-level="一级"><span>HSK 1</span><small>300</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="二级"><span>HSK 2</span><small>200</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="三级"><span>HSK 3</span><small>500</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="四级"><span>HSK 4</span><small>1.000</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="五级"><span>HSK 5</span><small>1.600</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="六级"><span>HSK 6</span><small>1.800</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="七-九级"><span>HSK 7–9</span><small>5.600</small></button></div>
+   <p class="study-source-note" data-study-source-note aria-live="polite">Đang chuẩn bị danh sách HSK…</p>
+  </div>
   <div class="vocab-source-grid">
    <div class="vocab-source-box">
-    <b>1. Tự chọn từ trong từ điển</b>
+    <b id="vocab-training-search-heading">1. Tự chọn từ trong nguồn đã chọn</b>
     <input id="vocab-training-search" class="field" type="search" autocomplete="off" placeholder="Nhập nghĩa tiếng Việt, Pinyin hoặc chữ Hán…">
     <div id="vocab-training-search-results" class="vocab-training-search-results" hidden></div>
    </div>
@@ -2856,6 +2867,12 @@ body .panel .section-title * { color: inherit !important; }
 <section id="panel-combine" class="panel">
  <div class="card combine-card">
   <h2 class="section-title" data-function-number="9">GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG</h2>
+
+  <div class="study-source-picker" data-study-source-picker="combine">
+   <div class="study-source-header"><div><b>Nguồn gợi ý từ vựng</b><small>Chỉ lọc từ mới được gợi ý; danh sách đã chọn vẫn được giữ nguyên.</small></div><div class="study-source-toggle" role="group" aria-label="Nguồn từ vựng cho ghép câu"><button type="button" class="study-source-btn" data-study-source="hsk" aria-pressed="true">Theo HSK</button><button type="button" class="study-source-btn" data-study-source="dictionary" aria-pressed="false">Theo từ điển</button></div></div>
+   <div class="study-hsk-levels" data-study-hsk-levels role="group" aria-label="Chọn trình độ HSK"><button type="button" class="study-hsk-level-btn" data-study-hsk-level="一级"><span>HSK 1</span><small>300</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="二级"><span>HSK 2</span><small>200</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="三级"><span>HSK 3</span><small>500</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="四级"><span>HSK 4</span><small>1.000</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="五级"><span>HSK 5</span><small>1.600</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="六级"><span>HSK 6</span><small>1.800</small></button><button type="button" class="study-hsk-level-btn" data-study-hsk-level="七-九级"><span>HSK 7–9</span><small>5.600</small></button></div>
+   <p class="study-source-note" data-study-source-note aria-live="polite">Đang chuẩn bị danh sách HSK…</p>
+  </div>
 
   <label class="sr-only" for="combine-search">Tìm từ để ghép câu</label>
   <input id="combine-search" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập nội dung bạn muốn...">
@@ -3213,6 +3230,21 @@ let practiceMode = 'vi-zh';
 // Do not autoplay a practice prompt at page startup; enable only after the learner opens menu 5 or 6.
 let practicePromptSpeechAllowed = false;
 let practiceWordLength = '1';
+const STUDY_HSK_LEVELS = ['一级','二级','三级','四级','五级','六级','七-九级'];
+const STUDY_HSK_LABELS = {'一级':'HSK 1','二级':'HSK 2','三级':'HSK 3','四级':'HSK 4','五级':'HSK 5','六级':'HSK 6','七-九级':'HSK 7–9'};
+const STUDY_SOURCE_SCOPES = ['practice','combine','vocab'];
+let studyHskLevel = '一级';
+let studySourceModes = {practice:'hsk',combine:'hsk',vocab:'hsk'};
+let hskPracticeCache = new Map();
+let hskPracticeLoadPromises = new Map();
+let hskPracticeGeneration = 0;
+let hskPracticeError = '';
+let studyDictionaryReady = false;
+try {
+ const savedStudyLevel=localStorage.getItem('bvt-study-hsk-level-v1');
+ if(STUDY_HSK_LEVELS.includes(savedStudyLevel))studyHskLevel=savedStudyLevel;
+ for(const scope of STUDY_SOURCE_SCOPES){const saved=localStorage.getItem('bvt-study-source-mode-v1-'+scope);if(saved==='dictionary'||saved==='hsk')studySourceModes[scope]=saved;}
+} catch (_) {}
 try { const savedPracticeLength = localStorage.getItem('bvt-practice-word-length-v1'); if (/^[1-6]$/.test(savedPracticeLength || '') || savedPracticeLength === '7+') practiceWordLength = savedPracticeLength; } catch (_) {}
 let practiceIndex = 0;
 let sessionDone = 0;
@@ -3412,6 +3444,10 @@ function setTopStatus(text){
 function setDictionary(rows,sourceName){
  dictionary=rows;
  window.dictionary=dictionary;
+ studyDictionaryReady=true;
+ hskPracticeGeneration++;
+ hskPracticeCache.clear();
+ hskPracticeLoadPromises.clear();
  practicePoolCache=new Map();
  ocrLexiconMap=null;
  ocrLexiconLengths=[];
@@ -3425,6 +3461,7 @@ function setDictionary(rows,sourceName){
  if(typeof applyFilter==='function')applyFilter();
  if(typeof window.__menu1DictionaryLoaded==='function')window.__menu1DictionaryLoaded(dictionary.length,sourceName);
  if(typeof renderCombineChoices==='function')renderCombineChoices();
+ if(studyDictionaryReady&&studyAnyHskSource()&&typeof window.__loadHskRecords==='function')ensureStudyHskRows(studyHskLevel);
  if(typeof updatePracticeLengthFilter==='function')updatePracticeLengthFilter();
 }
 function idbOpen(){return new Promise((resolve,reject)=>{if(!('indexedDB'in window))return reject(Error('IndexedDB không khả dụng'));const req=indexedDB.open('trung-viet-study',1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains('dictionary'))db.createObjectStore('dictionary');};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||Error('Không mở được IndexedDB'));req.onblocked=()=>reject(Error('IndexedDB đang bị một tab khác giữ mở'));});}
@@ -3843,7 +3880,7 @@ function defaultRole(simp){return roleHints[simp]||'auto';}
 function addToCombine(index){const row=dictionary[index];if(!row)return;addCombineRow(row);}
 function addCombineRow(row){const simp=row[0];if(selectedCombine.has(simp)){toast('Từ này đã được chọn.');return;}selectedCombine.set(simp,{row:row,role:defaultRole(simp)});saveSelectedCombine();invalidateGeneratedSentences();$('combine-search').value='';renderSelected();renderCombineChoices();toast('Đã thêm '+simp+' vào danh sách ghép câu.');}
 $('combine-search').addEventListener('input',()=>renderCombineChoices());
-function renderCombineChoices(){const c=$('combine-choices');if(!c)return;const raw=$('combine-search').value.trim(),q=norm(raw);if(!q){c.hidden=true;c.innerHTML='';return;}const found=[];for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});}found.sort((a,b)=>b.score-a.score||a.i-b.i);const ids=found.slice(0,16).map(x=>x.i);c.hidden=false;if(!ids.length){c.innerHTML='<div class="empty">Không tìm thấy từ phù hợp. Hãy thử cách viết khác, từ đồng nghĩa hoặc chữ Hán.</div>';return;}c.innerHTML='';for(const i of ids){const r=dictionary[i];const btn=document.createElement('button');btn.type='button';btn.className='combine-suggestion';btn.dataset.combineAdd=String(i);btn.innerHTML=`<span class="suggestion-hanzi">${escapeHTML(r[0])}</span><span class="suggestion-meta"><span class="suggestion-pinyin">${escapeHTML(r[2])}</span><span class="suggestion-meaning">${escapeHTML(r[3])}</span></span><span class="suggestion-add">${selectedCombine.has(r[0])?'Đã chọn':'+ Chọn'}</span>`;btn.disabled=selectedCombine.has(r[0]);c.appendChild(btn);}}
+function renderCombineChoices(){const c=$('combine-choices');if(!c)return;const raw=$('combine-search').value.trim(),q=norm(raw);if(!q){c.hidden=true;c.innerHTML='';return;}if(studySourceFor('combine')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){c.hidden=false;c.innerHTML='<div class="empty">Đang tải từ vựng '+escapeHTML(studyLevelName())+'…</div>';return;}const found=[];studyForEachDictionaryIndex('combine',i=>{const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});});found.sort((a,b)=>b.score-a.score||a.i-b.i);const ids=found.slice(0,16).map(x=>x.i);c.hidden=false;if(!ids.length){c.innerHTML='<div class="empty">Không tìm thấy từ phù hợp trong nguồn đã chọn. Hãy thử cách viết khác hoặc chuyển sang từ điển.</div>';return;}c.innerHTML='';for(const i of ids){const r=dictionary[i];const btn=document.createElement('button');btn.type='button';btn.className='combine-suggestion';btn.dataset.combineAdd=String(i);btn.innerHTML=`<span class="suggestion-hanzi">${escapeHTML(r[0])}</span><span class="suggestion-meta"><span class="suggestion-pinyin">${escapeHTML(r[2])}</span><span class="suggestion-meaning">${escapeHTML(r[3])}</span></span><span class="suggestion-add">${selectedCombine.has(r[0])?'Đã chọn':'+ Chọn'}</span>`;btn.disabled=selectedCombine.has(r[0]);c.appendChild(btn);}}
 function renderSelected(){const c=$('selected-words');$('selected-count').textContent=selectedCombine.size;if(!selectedCombine.size){c.innerHTML='<div class="empty">Các từ bạn chọn sẽ hiện ở đây.</div>';return;}c.innerHTML='';for(const [word,item] of selectedCombine){const chip=document.createElement('span');chip.className='selected-chip';chip.innerHTML=`<b>${escapeHTML(word)}</b><small>${escapeHTML(simpleGloss(item.row[3]))}</small><button type="button" data-remove-word="${escapeHTML(word)}" title="Bỏ từ ${escapeHTML(word)}" aria-label="Bỏ ${escapeHTML(word)}">×</button>`;c.appendChild(chip);}c.querySelectorAll('[data-remove-word]').forEach(btn=>btn.addEventListener('click',()=>{selectedCombine.delete(btn.dataset.removeWord);saveSelectedCombine();invalidateGeneratedSentences();renderSelected();renderCombineChoices();}));}
 $('clear-selected').onclick=()=>{selectedCombine.clear();saveSelectedCombine();invalidateGeneratedSentences();renderSelected();renderCombineChoices();};
 function effectiveRole(item){return item.role==='auto'?defaultRole(item.row[0]):item.role;}
@@ -4340,6 +4377,114 @@ function updateModeButtons(){
  $('submit-answer').disabled=practiceMode==='read'&&!hasReadTarget;
  if(practiceMode!=='read'){$('user-answer').disabled=false;$('submit-answer').disabled=false;}
 }
+function studySourceFor(scope){return studySourceModes[scope]==='dictionary'?'dictionary':'hsk';}
+function studyAnyHskSource(){return STUDY_SOURCE_SCOPES.some(scope=>studySourceFor(scope)==='hsk');}
+function studyLevelName(level=studyHskLevel){return STUDY_HSK_LABELS[level]||'HSK';}
+function studyContextChanged({reloadPractice=true}={}){
+ practicePoolCache.clear();
+ if(typeof practiceRandomBagCache!=='undefined')practiceRandomBagCache.clear();
+ renderStudySourcePickers();
+ if(studyAnyHskSource())ensureStudyHskRows(studyHskLevel);
+ if(reloadPractice&&PRACTICE_NAV_MODES.has(activeTab)&&!currentCustomSentence&&!selectedReadTarget){practiceIndex=0;practiceChecked=false;loadPractice();}
+ if(activeTab==='combine')renderCombineChoices();
+ if(activeTab==='vocab-training'&&$('vocab-training-search')?.value.trim())renderVocabularyTrainingSearch();
+ if(practiceMode==='read'&&$('read-vocab-query')?.value.trim())renderReadVocabularyResults();
+ if(practiceMode==='write'&&$('write-vocab-query')?.value.trim())renderWriteVocabularyResults();
+ updatePracticeLengthFilter();
+}
+function selectStudySource(scope,mode){
+ if(!STUDY_SOURCE_SCOPES.includes(scope)||!['hsk','dictionary'].includes(mode))return;
+ if(studySourceFor(scope)===mode){renderStudySourcePickers();if(mode==='hsk')ensureStudyHskRows(studyHskLevel);return;}
+ studySourceModes[scope]=mode;
+ try{localStorage.setItem('bvt-study-source-mode-v1-'+scope,mode);}catch(_){}
+ studyContextChanged({reloadPractice:scope==='practice'});
+}
+function selectStudyHskLevel(level,fromMenu1=false){
+ if(!STUDY_HSK_LEVELS.includes(level))return;
+ const changed=studyHskLevel!==level;
+ studyHskLevel=level;
+ try{localStorage.setItem('bvt-study-hsk-level-v1',level);}catch(_){}
+ if(!fromMenu1&&typeof window.__selectHskBrowserLevel==='function')window.__selectHskBrowserLevel(level);
+ renderStudySourcePickers();
+ if(studyAnyHskSource())ensureStudyHskRows(level);
+ if(changed)studyContextChanged({reloadPractice:studySourceFor('practice')==='hsk'});
+}
+function renderStudySourcePickers(){
+ const cached=hskPracticeCache.get(studyHskLevel);
+ for(const picker of document.querySelectorAll('[data-study-source-picker]')){
+  const scope=picker.dataset.studySourcePicker,mode=studySourceFor(scope);
+  picker.querySelectorAll('[data-study-source]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.studySource===mode)));
+  picker.querySelectorAll('[data-study-hsk-level]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.studyHskLevel===studyHskLevel)));
+  const levels=picker.querySelector('[data-study-hsk-levels]');if(levels)levels.hidden=mode!=='hsk';
+  const note=picker.querySelector('[data-study-source-note]');
+  if(note){
+   if(mode==='dictionary'){
+    if(scope==='vocab')note.textContent=`Theo từ điển: lượt luyện dùng danh sách cá nhân đã nạp (${typeof vocabTrainingBank!=='undefined'?vocabTrainingBank.size:0} từ); các nguồn ảnh và Ghép câu vẫn được giữ.`;
+    else note.textContent='Đang dùng toàn bộ từ điển. Chọn HSK để giới hạn theo trình độ; lựa chọn từ/câu đã thực hiện trước đó vẫn được giữ.';
+   }else if(!studyDictionaryReady)note.textContent=`Đang nạp từ điển để ghép nghĩa cho ${studyLevelName()}…`;
+   else if(cached) {
+    const coverage=`${cached.matched.toLocaleString('vi-VN')}/${cached.total.toLocaleString('vi-VN')} mục HSK khớp nghĩa chính xác`;
+    if(scope==='practice')note.textContent=`${studyLevelName()}: ${coverage}. Mục chưa khớp nghĩa bị bỏ qua; bộ lọc số chữ Hán bên dưới vẫn áp dụng.`;
+    else if(scope==='combine')note.textContent=`${studyLevelName()}: ${coverage}. Chỉ gợi ý từ trong cấp đã chọn; từ bạn đã chọn trước đó không bị xóa.`;
+    else note.textContent=`${studyLevelName()}: ${coverage}. Bắt đầu sẽ luyện trọn bộ này; danh sách cá nhân đã nạp vẫn được giữ riêng.`;
+   }else if(hskPracticeError)note.textContent=`Không tải được dữ liệu ${studyLevelName()}. Hãy kiểm tra kết nối hoặc chuyển sang “Theo từ điển”.`;
+   else note.textContent=`Đang tải danh sách HSK và khớp nghĩa cho ${studyLevelName()}…`;
+  }
+ }
+ const heading=$('vocab-training-search-heading');if(heading)heading.textContent=studySourceFor('vocab')==='hsk'?`1. Tự chọn từ trong ${studyLevelName()}`:'1. Tự chọn từ trong từ điển';
+ const start=$('vocab-training-start');if(start){start.textContent=studySourceFor('vocab')==='hsk'?`🔀 BẮT ĐẦU LUYỆN ${studyLevelName().toUpperCase()}`:`🔀 BẮT ĐẦU LUYỆN DANH SÁCH ĐÃ NẠP (${typeof vocabTrainingBank!=='undefined'?vocabTrainingBank.size:0})`;}
+}
+function studyForEachDictionaryIndex(scope,callback){
+ if(studySourceFor(scope)==='dictionary'){for(let i=0;i<dictionary.length;i++)callback(i);return;}
+ const matched=hskPracticeCache.get(studyHskLevel);if(matched)for(const i of matched.indices)callback(i);
+}
+function ensureStudyHskRows(level=studyHskLevel){
+ if(!STUDY_HSK_LEVELS.includes(level)||!studyDictionaryReady)return Promise.resolve(null);
+ const ready=hskPracticeCache.get(level);if(ready)return Promise.resolve(ready);
+ const pending=hskPracticeLoadPromises.get(level);if(pending)return pending;
+ if(typeof window.__loadHskRecords!=='function'||!window.BVT_HSK_DICTIONARY){return Promise.resolve(null);}
+ const dictionaryAtStart=dictionary;
+ if(level===studyHskLevel)hskPracticeError='';
+ const task=window.__loadHskRecords().then(records=>{
+  if(dictionaryAtStart!==dictionary)return ensureStudyHskRows(level);
+  const result=window.BVT_HSK_DICTIONARY.buildPracticeSet(records,level,dictionaryAtStart);
+  const allowed=new Set(result.rows),indices=[];
+  dictionaryAtStart.forEach((row,index)=>{if(allowed.has(row))indices.push(index);});
+  const levelNumber=String(STUDY_HSK_LEVELS.indexOf(level)+1);
+  const prepared={rows:result.rows.map(row=>[row[0],row[1],row[2],row[3],'HSK'+levelNumber]),indices,total:result.total,matched:result.matched,missing:result.missing};
+  hskPracticeCache.set(level,prepared);
+  if(level===studyHskLevel){
+   hskPracticeError='';practicePoolCache.clear();
+   renderStudySourcePickers();updatePracticeLengthFilter();
+   if(studySourceFor('practice')==='hsk'&&PRACTICE_NAV_MODES.has(activeTab)&&!currentCustomSentence&&!selectedReadTarget){practiceIndex=0;practiceChecked=false;loadPractice();}
+   if(activeTab==='combine')renderCombineChoices();
+   if(activeTab==='vocab-training'&&$('vocab-training-search')?.value.trim())renderVocabularyTrainingSearch();
+   if(practiceMode==='read'&&$('read-vocab-query')?.value.trim())renderReadVocabularyResults();
+   if(practiceMode==='write'&&$('write-vocab-query')?.value.trim())renderWriteVocabularyResults();
+  }
+  return prepared;
+ }).catch(error=>{
+  if(level===studyHskLevel){hskPracticeError=String(error?.message||error||'load failed');renderStudySourcePickers();updatePracticeLengthFilter();}
+  return null;
+ });
+ hskPracticeLoadPromises.set(level,task);
+ task.then(()=>{if(hskPracticeLoadPromises.get(level)===task)hskPracticeLoadPromises.delete(level);},()=>{if(hskPracticeLoadPromises.get(level)===task)hskPracticeLoadPromises.delete(level);});
+ return task;
+}
+document.addEventListener('click',event=>{
+ const sourceButton=event.target.closest('[data-study-source]');
+ if(sourceButton){const picker=sourceButton.closest('[data-study-source-picker]');if(picker)selectStudySource(picker.dataset.studySourcePicker,sourceButton.dataset.studySource);return;}
+ const levelButton=event.target.closest('[data-study-hsk-level]');
+ if(levelButton){selectStudyHskLevel(levelButton.dataset.studyHskLevel);return;}
+});
+window.addEventListener('bvt:hsk-api-ready',()=>{if(studyAnyHskSource())ensureStudyHskRows(studyHskLevel);renderStudySourcePickers();});
+window.addEventListener('bvt:hsk-level-change',event=>{
+ const level=event.detail?.level;if(!STUDY_HSK_LEVELS.includes(level))return;
+ const changed=studyHskLevel!==level;studyHskLevel=level;try{localStorage.setItem('bvt-study-hsk-level-v1',level);}catch(_){}
+ renderStudySourcePickers();if(studyAnyHskSource())ensureStudyHskRows(level);
+ if(changed)studyContextChanged({reloadPractice:studySourceFor('practice')==='hsk'});
+});
+
 document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{const nextMode=b.dataset.mode;if(nextMode==='read'&&practiceMode!=='read'&&!(practiceReturnTab==='combine'&&(currentCustomSentence||currentSentencePracticeDeck.length)))selectedReadTarget=null;practiceMode=nextMode;if(practiceReturnTab!=='combine'||nextMode==='write'){currentCustomSentence=null;currentSentencePracticeDeck=[];}forcedPracticeRow=null;practiceIndex=0;practiceChecked=false;if(typeof clearReadAsrStatus==='function')clearReadAsrStatus();updateModeButtons();loadPractice();}));
 $('practice-back').addEventListener('click',()=>switchTab('combine'));
 $('practice-word-length').addEventListener('change',e=>{
@@ -4353,9 +4498,12 @@ $('practice-word-length').addEventListener('change',e=>{
 });
 function practicePool(){
  const lengthKey=String(practiceWordLength||'1');
- if(practicePoolCache.has(lengthKey))return practicePoolCache.get(lengthKey);
- // Use the complete local dictionary after it has loaded; during startup, use the built-in common seed.
- const sourceRows=dictionary.length>1000?dictionary:buildSeed();
+ const scopeKey=studySourceFor('practice')==='hsk'?'hsk-'+studyHskLevel:'dictionary';
+ const cacheKey=scopeKey+'-'+lengthKey;
+ if(practicePoolCache.has(cacheKey))return practicePoolCache.get(cacheKey);
+ // HSK mode uses only exact glossary matches from the selected level; dictionary mode retains the full-dictionary fallback.
+ const hskSource=studySourceFor('practice')==='hsk'?hskPracticeCache.get(studyHskLevel):null;
+ const sourceRows=studySourceFor('practice')==='hsk'?(hskSource?.rows||[]):(dictionary.length>1000?dictionary:buildSeed());
  const byWord=new Map();
  const pinyinPattern=/^[A-Za-züÜvVêÊāáǎàēéěèīíǐìōóǒòūúǔùḿńňǹ\s'-]+$/;
  const metaMeaning=/^(?:xem\b|biến thể|dùng trong\b|thành phần\b|viết tắt\b|ký hiệu\b|chữ cái\b|tên gọi cũ\b|họ\b|tên riêng\b|một ký tự\b|một bộ thủ\b|nét\b|cách viết khác\b|không chuẩn\b|cổ tự\b|chữ tượng hình\b|dạng (?:phồn thể|giản thể|không chuẩn|cổ)\b)/i;
@@ -4376,17 +4524,17 @@ function practicePool(){
   byWord.set(key,[word,String(raw[1]||word),py,meaning,String(raw[4]||'')]);
  }
  const pool=[...byWord.values()];
- practicePoolCache.set(lengthKey,pool);
+ practicePoolCache.set(cacheKey,pool);
  return pool;
 }
 function updatePracticeLengthFilter(){
  const select=$('practice-word-length');
  if(select&&select.value!==practiceWordLength)select.value=practiceWordLength;
  const count=$('practice-word-length-count');
- if(count){const pool=practicePool();count.textContent=pool.length.toLocaleString('vi-VN')+' từ có thể luyện';}
+ if(count){if(studySourceFor('practice')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){count.textContent=hskPracticeError?'Không tải được HSK':'Đang tải HSK…';}else{const pool=practicePool();count.textContent=pool.length.toLocaleString('vi-VN')+' từ có thể luyện';}}
 }
-const PRACTICE_RANDOM_ORDER_KEY='bvt-practice-random-order-v2-';
-const PRACTICE_RANDOM_PROGRESS_KEY='bvt-practice-random-progress-v2-';
+const PRACTICE_RANDOM_ORDER_KEY='bvt-practice-random-order-v3-';
+const PRACTICE_RANDOM_PROGRESS_KEY='bvt-practice-random-progress-v3-';
 const practiceRandomBagCache=new Map();
 function practiceRandomWordKey(row){return String(row?.[0]||'').normalize('NFKC').replace(/\s+/g,'').trim();}
 function shufflePracticeWordKeys(keys){const copy=keys.slice();for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
@@ -4401,8 +4549,8 @@ function practicePoolSignature(keys){let hash=2166136261;for(const key of keys){
 function practiceStorageGet(key){try{return JSON.parse(localStorage.getItem(key)||'null');}catch(_){return null;}}
 function savePracticeRandomBag(bag,writeOrder=false){
  try{
-  if(writeOrder)localStorage.setItem(PRACTICE_RANDOM_ORDER_KEY+bag.length,JSON.stringify({version:2,signature:bag.signature,order:bag.order,cycle:bag.cycle}));
-  localStorage.setItem(PRACTICE_RANDOM_PROGRESS_KEY+bag.length,JSON.stringify({version:2,signature:bag.signature,index:bag.index,last:bag.last,cycle:bag.cycle}));
+  if(writeOrder)localStorage.setItem(PRACTICE_RANDOM_ORDER_KEY+bag.scope,JSON.stringify({version:2,signature:bag.signature,order:bag.order,cycle:bag.cycle}));
+  localStorage.setItem(PRACTICE_RANDOM_PROGRESS_KEY+bag.scope,JSON.stringify({version:2,signature:bag.signature,index:bag.index,last:bag.last,cycle:bag.cycle}));
  }catch(_){/* Keep the current no-repeat order in memory if browser storage is unavailable. */}
 }
 function avoidPracticeBoundaryRepeat(order,last){
@@ -4411,14 +4559,15 @@ function avoidPracticeBoundaryRepeat(order,last){
 }
 function getPracticeRandomBag(pool){
  const lengthKey=String(practiceWordLength);
- const cached=practiceRandomBagCache.get(lengthKey);
+ const scopeKey=(studySourceFor('practice')==='hsk'?'hsk-'+studyHskLevel:'dictionary')+'-'+lengthKey;
+ const cached=practiceRandomBagCache.get(scopeKey);
  // The pool array is cached until the dictionary or selected length changes. Reuse its bag directly on each question.
  if(cached&&cached.poolRef===pool)return cached;
  const byKey=new Map();for(const row of pool){const key=practiceRandomWordKey(row);if(key&&!byKey.has(key))byKey.set(key,row);}
  const keys=[...byKey.keys()];
  const signature=practicePoolSignature(keys);
- const orderKey=PRACTICE_RANDOM_ORDER_KEY+lengthKey;
- const progressKey=PRACTICE_RANDOM_PROGRESS_KEY+lengthKey;
+ const orderKey=PRACTICE_RANDOM_ORDER_KEY+scopeKey;
+ const progressKey=PRACTICE_RANDOM_PROGRESS_KEY+scopeKey;
  const savedOrder=practiceStorageGet(orderKey);
  const savedProgress=practiceStorageGet(progressKey);
  const valid=new Set(keys);
@@ -4449,8 +4598,8 @@ function getPracticeRandomBag(pool){
   index=0;last=valid.has(cached.last)?cached.last:'';cycle=cached.cycle||1;
  }
  if(!order){order=buildPracticeRandomOrder(pool,keys);index=0;last='';cycle=1;}
- const bag={length:lengthKey,signature,byKey,keys,order,index,last,cycle,poolRef:pool};
- practiceRandomBagCache.set(lengthKey,bag);
+ const bag={length:lengthKey,scope:scopeKey,signature,byKey,keys,order,index,last,cycle,poolRef:pool};
+ practiceRandomBagCache.set(scopeKey,bag);
  savePracticeRandomBag(bag,true);
  return bag;
 }
@@ -4498,7 +4647,7 @@ function loadPractice(){
   if(row){currentPractice={type:'word',row:row,sentence:null};$('practice-level').textContent='';$('practice-progress').textContent=`Câu ${practiceIndex+1}`;
    if(practiceMode==='vi-zh'){$('practice-question').textContent=row[3];$('practice-subtext').textContent='';}
    else{$('practice-question').textContent=row[0];$('practice-subtext').textContent='Pinyin: '+row[2];}
-  }else{currentPractice=null;$('practice-level').textContent='';$('practice-progress').textContent='';$('practice-question').textContent='Đang nạp dữ liệu từ vựng phù hợp…';$('practice-subtext').textContent='Hãy đợi từ điển tích hợp nạp xong rồi đổi câu hỏi.';}
+  }else{currentPractice=null;$('practice-level').textContent='';$('practice-progress').textContent='';$('practice-question').textContent='Đang nạp dữ liệu theo nguồn đã chọn…';$('practice-subtext').textContent=studySourceFor('practice')==='hsk'?`Đang tải ${studyLevelName()} và đối chiếu nghĩa từ điển.`:'Hãy đợi từ điển tích hợp nạp xong rồi đổi câu hỏi.';}
  }
  updateModeButtons();
  updatePracticeLengthFilter();
@@ -5890,11 +6039,11 @@ function renderReadVocabularyResults(){
  const raw=$('read-vocab-query').value.trim(),q=norm(raw),box=$('read-vocab-results');
  if(!q){box.hidden=true;box.innerHTML='';$('read-vocab-status').textContent='';return;}
  const phrases=[];const sentenceSources=[];const seenSentences=new Set();
- for(const row of [...sentenceDeck,...Object.values(OFFLINE_SENTENCE_TRANSLATIONS||{})]){const key=norm(row.zh||'');if(!key||seenSentences.has(key))continue;seenSentences.add(key);sentenceSources.push(row);}
+ if(studySourceFor('practice')==='dictionary')for(const row of [...sentenceDeck,...Object.values(OFFLINE_SENTENCE_TRANSLATIONS||{})]){const key=norm(row.zh||'');if(!key||seenSentences.has(key))continue;seenSentences.add(key);sentenceSources.push(row);}
  readSearchSentenceRows=sentenceSources;
  sentenceSources.forEach((row,i)=>{const score=Math.max(readFieldScore(row.zh,q),readFieldScore(row.py,q),readFieldScore(row.vi,q));if(score>0)phrases.push({i,score,row});});
  phrases.sort((a,b)=>b.score-a.score);
- const words=[];for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)words.push({i,score,row:dictionary[i]});}
+ const words=[];studyForEachDictionaryIndex('practice',i=>{const score=searchScoreForRow(i,q);if(score>0)words.push({i,score,row:dictionary[i]});});
  words.sort((a,b)=>b.score-a.score||a.i-b.i);
  const topPhrases=phrases.slice(0,6),topWords=words.slice(0,6);
  let phraseHTML=topPhrases.length?'<div class="read-result-heading">CÂU MẪU</div>'+topPhrases.map(m=>`<button type="button" class="combine-suggestion" data-read-sentence="${m.i}"><span class="read-result-hanzi">${escapeHTML(m.row.zh)}</span><span class="read-result-meta"><small>${escapeHTML(m.row.py)}</small><small>${escapeHTML(m.row.vi)}</small></span><span class="read-result-cta">Luyện đọc</span></button>`).join(''):'';
@@ -5923,7 +6072,8 @@ function renderWriteVocabularyResults(){
  const raw=$('write-vocab-query').value.trim(),q=norm(raw),box=$('write-vocab-results');
  if(!q){box.hidden=true;box.innerHTML='';return;}
  if(q.length<1){box.hidden=true;return;}
- const candidates=[];for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)candidates.push({i,score});}
+ if(studySourceFor('practice')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){box.hidden=false;box.innerHTML='<div class="write-vocab-results-empty">Đang tải từ vựng '+escapeHTML(studyLevelName())+'…</div>';return;}
+ const candidates=[];studyForEachDictionaryIndex('practice',i=>{const score=searchScoreForRow(i,q);if(score>0)candidates.push({i,score});});
  candidates.sort((a,b)=>b.score-a.score||a.i-b.i);const matches=candidates.slice(0,9);
  if(!matches.length){box.hidden=false;box.innerHTML='<div class="write-vocab-results-empty">Chưa tìm thấy từ. Thử nghĩa tiếng Việt, Pinyin hoặc chữ Hán khác.</div>';return;}
  box.hidden=false;box.innerHTML=matches.map(m=>{const r=dictionary[m.i];return `<button type="button" class="combine-suggestion" data-write-word="${m.i}"><span class="suggestion-hanzi">${escapeHTML(r[0])}</span><span class="suggestion-meta"><span class="suggestion-pinyin">${escapeHTML(r[2])}</span><span class="suggestion-meaning">${escapeHTML(r[3])}</span></span><span class="suggestion-add">Luyện từ</span></button>`;}).join('');
@@ -7249,6 +7399,7 @@ function trainingAddRows(rows,sourceLabel){
   vocabTrainingBank.set(key,item);added++;
  }
  renderVocabularyTrainingBank();
+ renderStudySourcePickers();
  const status=$('vocab-training-source-status');
  if(status)status.textContent=`${sourceLabel}: thêm ${added} từ${duplicates?`, bỏ qua ${duplicates} từ trùng`:''}${invalid?`, bỏ qua ${invalid} mục thiếu nghĩa hoặc không hợp lệ`:''}. Tổng cộng ${vocabTrainingBank.size} từ.`;
  if(added)toast('Đã nạp '+added+' từ vào Luyện tập từ vựng.');
@@ -7260,14 +7411,15 @@ function renderVocabularyTrainingBank(){
  $('vocab-training-count').textContent=vocabTrainingBank.size+' từ đã nạp';
  if(!vocabTrainingBank.size){box.innerHTML=VOCAB_TRAINING_EMPTY_HTML;return;}
  box.innerHTML=[...vocabTrainingBank.entries()].map(([key,item])=>`<span class="vocab-training-chip"><b>${escapeHTML(item.zh)}</b><small>${escapeHTML(item.py)} · ${escapeHTML(simpleGloss(item.vi))}</small><button type="button" data-vocab-remove="${escapeHTML(key)}" aria-label="Bỏ ${escapeHTML(item.zh)}" title="Bỏ từ">×</button></span>`).join('');
- box.querySelectorAll('[data-vocab-remove]').forEach(btn=>btn.addEventListener('click',()=>{vocabTrainingBank.delete(btn.dataset.vocabRemove);renderVocabularyTrainingBank();}));
+ box.querySelectorAll('[data-vocab-remove]').forEach(btn=>btn.addEventListener('click',()=>{vocabTrainingBank.delete(btn.dataset.vocabRemove);renderVocabularyTrainingBank();renderStudySourcePickers();}));
 }
 function renderVocabularyTrainingSearch(){
  const raw=$('vocab-training-search').value.trim(),q=norm(raw),box=$('vocab-training-search-results');
  if(!q){box.hidden=true;box.innerHTML='';return;}
+ if(studySourceFor('vocab')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){box.hidden=false;box.innerHTML='<div class="empty">Đang tải từ vựng '+escapeHTML(studyLevelName())+'…</div>';return;}
  if(!dictionary.length){box.hidden=false;box.innerHTML='<div class="empty">Từ điển đang nạp dữ liệu. Vui lòng thử lại sau khi từ điển sẵn sàng.</div>';return;}
  const matches=[];
- for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)matches.push({i,score});}
+ studyForEachDictionaryIndex('vocab',i=>{const score=searchScoreForRow(i,q);if(score>0)matches.push({i,score});});
  matches.sort((a,b)=>b.score-a.score||a.i-b.i);
  const chosen=matches.slice(0,14);
  box.hidden=false;
@@ -7289,7 +7441,7 @@ $('vocab-training-add-combine').addEventListener('click',()=>{
  $('vocab-training-combine-status').textContent='Đã tìm thấy '+rows.length+' từ trong danh sách ghép câu.';
  trainingAddRows(rows,'Từ đã chọn ở Ghép câu');
 });
-$('vocab-training-clear').addEventListener('click',()=>{vocabTrainingBank.clear();renderVocabularyTrainingBank();$('vocab-training-source-status').textContent='Đã xóa danh sách từ của lượt luyện.';});
+$('vocab-training-clear').addEventListener('click',()=>{vocabTrainingBank.clear();renderVocabularyTrainingBank();renderStudySourcePickers();$('vocab-training-source-status').textContent='Đã xóa danh sách từ của lượt luyện.';});
 // v42.10.22 QA fix (BUG-03): nút trong trạng thái rỗng chuyển sang Menu 1 - Tra cứu từ vựng bằng đúng cơ chế bấm tab sẵn có (tự đóng menu mobile, không đổi kho từ).
 $('vocab-training-bank').addEventListener('click',e=>{const go=e.target.closest('[data-vocab-go-dict]');if(!go)return;e.preventDefault();document.querySelector('#main-tabs .tab[data-tab="dict"]')?.click();});
 function trainingSeconds(id,fallback,min=0,max=120){const n=Number($(id)?.value);return Number.isFinite(n)?Math.max(min,Math.min(max,n)):fallback;}
@@ -7351,15 +7503,24 @@ function shuffleVocabularyTraining(items){
  for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}
  return copy;
 }
-function startVocabularyTraining(){
- if(vocabTrainingBank.size<1){toast('Hãy nạp ít nhất một từ vựng trước khi bắt đầu.');return;}
+async function startVocabularyTraining(){
+ if(vocabTrainingStarting||vocabTrainingRunning)return;
+ vocabTrainingStarting=true;const startButton=$('vocab-training-start');if(startButton)startButton.disabled=true;
+ let sourceItems=[];
+ if(studySourceFor('vocab')==='hsk'){
+  const matched=await ensureStudyHskRows(studyHskLevel);
+  sourceItems=(matched?.rows||[]).map(trainingNormalizeRow).filter(Boolean);
+  if(!sourceItems.length){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast(hskPracticeError?'Không tải được danh sách HSK; thử lại hoặc đổi nguồn luyện.':'Cấp HSK này hiện chưa có mục nào ghép được nghĩa trong từ điển.');return;}
+ }else{
+  sourceItems=[...vocabTrainingBank.values()];
+  if(!sourceItems.length){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast('Hãy nạp ít nhất một từ vào danh sách cá nhân trước khi bắt đầu.');return;}
+ }
  clearVocabularyTrainingTimers();stopVocabularyTrainingRecognition();stopVocabularyTrainingSpeech();
- vocabTrainingDeck=shuffleVocabularyTraining([...vocabTrainingBank.values()]);vocabTrainingIndex=0;vocabTrainingRunning=true;vocabTrainingEnded=false;vocabTrainingRevealed=false;
+ vocabTrainingDeck=shuffleVocabularyTraining(sourceItems);vocabTrainingIndex=0;vocabTrainingRunning=true;vocabTrainingEnded=false;vocabTrainingRevealed=false;vocabTrainingStarting=false;if(startButton)startButton.disabled=false;
  $('vocab-training-session').hidden=false;$('vocab-training-reveal').hidden=true;$('vocab-training-next').hidden=true;
- // Clear any previous stop message so UI is not contradictory
- $('vocab-training-source-status').textContent='Đang luyện tập…';
- $('vocab-training-session-status').textContent='Danh sách đã được xáo trộn. Mỗi từ chỉ xuất hiện đúng một lần trong lượt này.';
- renderVocabularyTrainingModeButtons();renderVocabularyTrainingQuestion();
+ $('vocab-training-source-status').textContent='Đang luyện '+(studySourceFor('vocab')==='hsk'?studyLevelName():'danh sách cá nhân')+'…';
+ $('vocab-training-session-status').textContent='Danh sách đã được xáo trộn. Mỗi từ xuất hiện đúng một lần trong lượt này.';
+ renderStudySourcePickers();renderVocabularyTrainingModeButtons();renderVocabularyTrainingQuestion();
  $('vocab-training-session').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function renderVocabularyTrainingModeButtons(){
@@ -7459,6 +7620,8 @@ function submitVocabularyTrainingAnswer(){
  revealVocabularyTrainingAnswer('manual');
 }
 $('vocab-training-start').addEventListener('click',startVocabularyTraining);
+renderStudySourcePickers();
+if(studyAnyHskSource()&&studyDictionaryReady&&typeof window.__loadHskRecords==='function')ensureStudyHskRows(studyHskLevel);
 $('vocab-training-submit').addEventListener('click',submitVocabularyTrainingAnswer);
 $('vocab-training-answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submitVocabularyTrainingAnswer();}});
 $('vocab-training-next').addEventListener('click',advanceVocabularyTraining);
@@ -9805,7 +9968,16 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 .topbar .brand-slogan>span{white-space:normal!important}
 </style>
 
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v6-ordinal-cards-20261205" defer></script>
+<style id="bvt-hsk-study-source-styles">
+.study-source-picker{margin:12px 0 10px;padding:12px;border:1px solid #d7dbea;border-radius:14px;background:linear-gradient(135deg,#f8faff 0%,#f5f3ff 100%);box-shadow:0 2px 8px rgba(36,48,82,.05)}
+.study-source-header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.study-source-header>div:first-child{display:grid;gap:3px}.study-source-header b{font-size:13px;color:#344054}.study-source-header small{font-size:11px;color:#667085;line-height:1.35}
+.study-source-toggle{display:flex;gap:6px;flex-wrap:wrap}.study-source-btn,.study-hsk-level-btn{font:inherit;cursor:pointer;transition:background .16s,border-color .16s,color .16s,transform .16s}.study-source-btn{min-height:36px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#344054;padding:7px 12px;font-size:12px;font-weight:750}.study-source-btn[aria-pressed="true"]{background:#4f46e5;border-color:#4338ca;color:#fff;box-shadow:0 2px 6px #4f46e533}.study-source-btn[data-study-source="dictionary"][aria-pressed="true"]{background:#0f766e;border-color:#0f766e}
+.study-hsk-levels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}.study-hsk-level-btn{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:35px;border:1px solid #d5d9e8;border-radius:9px;background:#fff;color:#344054;padding:5px 6px}.study-hsk-level-btn span{font-size:11.5px;font-weight:800;white-space:nowrap}.study-hsk-level-btn small{font-size:9px;color:#667085;white-space:nowrap}.study-hsk-level-btn[aria-pressed="true"]{background:#ede9fe;border-color:#7c3aed;color:#5b21b6;box-shadow:inset 0 0 0 1px #7c3aed}.study-hsk-level-btn[aria-pressed="true"] small{color:#6d28d9}.study-source-note{margin:8px 1px 0;color:#475467;font-size:11px;line-height:1.45}.study-source-btn:hover,.study-hsk-level-btn:hover{transform:translateY(-1px)}
+@media(max-width:900px){.study-hsk-levels{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.study-source-picker{padding:10px}.study-source-header{align-items:flex-start}.study-source-toggle{width:100%}.study-source-btn{flex:1}.study-hsk-levels{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.study-hsk-level-btn{min-height:38px}.study-hsk-level-btn span{font-size:11px}}
+@media(max-width:360px){.study-hsk-levels{grid-template-columns:repeat(2,minmax(0,1fr))}.study-source-header b{font-size:12px}.study-source-note{font-size:10.5px}}
+</style>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261206" defer></script>
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 </body>
 </html>
