@@ -3880,7 +3880,7 @@ function defaultRole(simp){return roleHints[simp]||'auto';}
 function addToCombine(index){const row=dictionary[index];if(!row)return;addCombineRow(row);}
 function addCombineRow(row){const simp=row[0];if(selectedCombine.has(simp)){toast('Từ này đã được chọn.');return;}selectedCombine.set(simp,{row:row,role:defaultRole(simp)});saveSelectedCombine();invalidateGeneratedSentences();$('combine-search').value='';renderSelected();renderCombineChoices();toast('Đã thêm '+simp+' vào danh sách ghép câu.');}
 $('combine-search').addEventListener('input',()=>renderCombineChoices());
-function renderCombineChoices(){const c=$('combine-choices');if(!c)return;const raw=$('combine-search').value.trim(),q=norm(raw);if(!q){c.hidden=true;c.innerHTML='';return;}if(studySourceFor('combine')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){c.hidden=false;c.innerHTML='<div class="empty">Đang tải từ vựng '+escapeHTML(studyLevelName())+'…</div>';return;}const found=[];studyForEachDictionaryIndex('combine',i=>{const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});});found.sort((a,b)=>b.score-a.score||a.i-b.i);const ids=found.slice(0,16).map(x=>x.i);c.hidden=false;if(!ids.length){c.innerHTML='<div class="empty">Không tìm thấy từ phù hợp trong nguồn đã chọn. Hãy thử cách viết khác hoặc chuyển sang từ điển.</div>';return;}c.innerHTML='';for(const i of ids){const r=dictionary[i];const btn=document.createElement('button');btn.type='button';btn.className='combine-suggestion';btn.dataset.combineAdd=String(i);btn.innerHTML=`<span class="suggestion-hanzi">${escapeHTML(r[0])}</span><span class="suggestion-meta"><span class="suggestion-pinyin">${escapeHTML(r[2])}</span><span class="suggestion-meaning">${escapeHTML(r[3])}</span></span><span class="suggestion-add">${selectedCombine.has(r[0])?'Đã chọn':'+ Chọn'}</span>`;btn.disabled=selectedCombine.has(r[0]);c.appendChild(btn);}}
+function renderCombineChoices(){const c=$('combine-choices');if(!c)return;const raw=$('combine-search').value.trim(),q=norm(raw);if(!q){c.hidden=true;c.innerHTML='';return;}if(studySourceFor('combine')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){c.hidden=false;c.innerHTML='<div class="empty">'+escapeHTML(hskPracticeError?'Không tải được từ vựng '+studyLevelName()+'. Hãy kiểm tra kết nối hoặc thử lại.':'Đang tải từ vựng '+studyLevelName()+'…')+'</div>';return;}const found=[];studyForEachDictionaryIndex('combine',i=>{const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});});found.sort((a,b)=>b.score-a.score||a.i-b.i);const ids=found.slice(0,16).map(x=>x.i);c.hidden=false;if(!ids.length){const message=studySourceFor('combine')==='hsk'?studyLevelName()+' đã tải xong nhưng không có từ phù hợp với nội dung tìm kiếm. Hãy thử từ khóa khác hoặc chọn cấp HSK khác.':'Không tìm thấy từ phù hợp trong từ điển. Hãy thử cách viết khác.';c.innerHTML='<div class="empty">'+escapeHTML(message)+'</div>';return;}c.innerHTML='';for(const i of ids){const r=dictionary[i];const btn=document.createElement('button');btn.type='button';btn.className='combine-suggestion';btn.dataset.combineAdd=String(i);btn.innerHTML=`<span class="suggestion-hanzi">${escapeHTML(r[0])}</span><span class="suggestion-meta"><span class="suggestion-pinyin">${escapeHTML(r[2])}</span><span class="suggestion-meaning">${escapeHTML(r[3])}</span></span><span class="suggestion-add">${selectedCombine.has(r[0])?'Đã chọn':'+ Chọn'}</span>`;btn.disabled=selectedCombine.has(r[0]);c.appendChild(btn);}}
 function renderSelected(){const c=$('selected-words');$('selected-count').textContent=selectedCombine.size;if(!selectedCombine.size){c.innerHTML='<div class="empty">Các từ bạn chọn sẽ hiện ở đây.</div>';return;}c.innerHTML='';for(const [word,item] of selectedCombine){const chip=document.createElement('span');chip.className='selected-chip';chip.innerHTML=`<b>${escapeHTML(word)}</b><small>${escapeHTML(simpleGloss(item.row[3]))}</small><button type="button" data-remove-word="${escapeHTML(word)}" title="Bỏ từ ${escapeHTML(word)}" aria-label="Bỏ ${escapeHTML(word)}">×</button>`;c.appendChild(chip);}c.querySelectorAll('[data-remove-word]').forEach(btn=>btn.addEventListener('click',()=>{selectedCombine.delete(btn.dataset.removeWord);saveSelectedCombine();invalidateGeneratedSentences();renderSelected();renderCombineChoices();}));}
 $('clear-selected').onclick=()=>{selectedCombine.clear();saveSelectedCombine();invalidateGeneratedSentences();renderSelected();renderCombineChoices();};
 function effectiveRole(item){return item.role==='auto'?defaultRole(item.row[0]):item.role;}
@@ -4531,7 +4531,19 @@ function updatePracticeLengthFilter(){
  const select=$('practice-word-length');
  if(select&&select.value!==practiceWordLength)select.value=practiceWordLength;
  const count=$('practice-word-length-count');
- if(count){if(studySourceFor('practice')==='hsk'&&!hskPracticeCache.has(studyHskLevel)){count.textContent=hskPracticeError?'Không tải được HSK':'Đang tải HSK…';}else{const pool=practicePool();count.textContent=pool.length.toLocaleString('vi-VN')+' từ có thể luyện';}}
+ if(count)count.textContent=practicePoolStatus().message;
+}
+function practiceLengthLabel(){return practiceWordLength==='7+'?'từ 7 chữ Hán trở lên':`từ ${practiceWordLength} chữ Hán`;}
+function practicePoolStatus(){
+ const isHsk=studySourceFor('practice')==='hsk';
+ if(isHsk&&!hskPracticeCache.has(studyHskLevel)){
+  if(hskPracticeError)return {kind:'error',message:`Không tải được dữ liệu ${studyLevelName()}. Hãy kiểm tra kết nối hoặc chuyển sang từ điển.`};
+  return {kind:'loading',message:`Đang tải ${studyLevelName()}…`};
+ }
+ const pool=practicePool();
+ if(!pool.length&&!isHsk&&!studyDictionaryReady)return {kind:'loading',message:'Đang nạp từ điển…'};
+ if(!pool.length)return {kind:'empty',message:`${isHsk?studyLevelName():'Từ điển'} không có ${practiceLengthLabel()} phù hợp để luyện.`};
+ return {kind:'ready',message:pool.length.toLocaleString('vi-VN')+' từ có thể luyện'};
 }
 const PRACTICE_RANDOM_ORDER_KEY='bvt-practice-random-order-v3-';
 const PRACTICE_RANDOM_PROGRESS_KEY='bvt-practice-random-progress-v3-';
@@ -4647,7 +4659,7 @@ function loadPractice(){
   if(row){currentPractice={type:'word',row:row,sentence:null};$('practice-level').textContent='';$('practice-progress').textContent=`Câu ${practiceIndex+1}`;
    if(practiceMode==='vi-zh'){$('practice-question').textContent=row[3];$('practice-subtext').textContent='';}
    else{$('practice-question').textContent=row[0];$('practice-subtext').textContent='Pinyin: '+row[2];}
-  }else{currentPractice=null;$('practice-level').textContent='';$('practice-progress').textContent='';$('practice-question').textContent='Đang nạp dữ liệu theo nguồn đã chọn…';$('practice-subtext').textContent=studySourceFor('practice')==='hsk'?`Đang tải ${studyLevelName()} và đối chiếu nghĩa từ điển.`:'Hãy đợi từ điển tích hợp nạp xong rồi đổi câu hỏi.';}
+  }else{currentPractice=null;$('practice-level').textContent='';$('practice-progress').textContent='';const poolState=practicePoolStatus();$('practice-question').textContent=poolState.message;$('practice-subtext').textContent=poolState.kind==='empty'?(studySourceFor('practice')==='hsk'?'Hãy chọn số chữ Hán khác hoặc chuyển sang “Theo từ điển”.':'Hãy chọn độ dài khác hoặc thử lại sau.'):(poolState.kind==='loading'?'Dữ liệu đang được nạp; câu hỏi sẽ xuất hiện khi sẵn sàng.':'');}
  }
  updateModeButtons();
  updatePracticeLengthFilter();
@@ -7510,7 +7522,8 @@ async function startVocabularyTraining(){
  if(studySourceFor('vocab')==='hsk'){
   const matched=await ensureStudyHskRows(studyHskLevel);
   sourceItems=(matched?.rows||[]).map(trainingNormalizeRow).filter(Boolean);
-  if(!sourceItems.length){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast(hskPracticeError?'Không tải được danh sách HSK; thử lại hoặc đổi nguồn luyện.':'Cấp HSK này hiện chưa có mục nào ghép được nghĩa trong từ điển.');return;}
+  if(!matched){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast(hskPracticeError?'Không tải được danh sách HSK; hãy kiểm tra kết nối hoặc đổi nguồn luyện.':`Dữ liệu ${studyLevelName()} chưa sẵn sàng. Hãy đợi tải xong rồi thử lại.`);return;}
+  if(!sourceItems.length){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast(`${studyLevelName()} hiện chưa có mục nào ghép được nghĩa trong từ điển.`);return;}
  }else{
   sourceItems=[...vocabTrainingBank.values()];
   if(!sourceItems.length){vocabTrainingStarting=false;if(startButton)startButton.disabled=false;toast('Hãy nạp ít nhất một từ vào danh sách cá nhân trước khi bắt đầu.');return;}

@@ -149,6 +149,13 @@ test('practice set includes only exact Hanzi-plus-Pinyin matches from the select
   assert.match(html, /PRACTICE_RANDOM_ORDER_KEY\+bag\.scope/);
   assert.match(html, /PRACTICE_RANDOM_PROGRESS_KEY\+bag\.scope/);
   assert.match(html, /if\(reloadPractice&&PRACTICE_NAV_MODES\.has\(activeTab\)/);
+  assert.match(html, /function practicePoolStatus\(\)/);
+  assert.match(html, /\$\{isHsk\?studyLevelName\(\):'Từ điển'\} không có \$\{practiceLengthLabel\(\)\} phù hợp để luyện/);
+  assert.match(html, /Không tải được dữ liệu \$\{studyLevelName\(\)\}/);
+  assert.match(html, /Đang tải \$\{studyLevelName\(\)\}…/);
+  assert.match(html, /không có từ phù hợp với nội dung tìm kiếm/);
+  assert.match(html, /if\(!matched\)[\s\S]*Dữ liệu \$\{studyLevelName\(\)\} chưa sẵn sàng/);
+  assert.match(html, /\$\{studyLevelName\(\)\} hiện chưa có mục nào ghép được nghĩa trong từ điển/);
 });
 
 test('HSK pagination helper never returns more than ten rows', () => {
@@ -199,7 +206,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v7-dual-source-20261206'/);
+  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v8-empty-state-20261206'/);
   assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206/);
 });
 
