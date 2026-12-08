@@ -8,10 +8,10 @@ path = Path(sys.argv[1] if len(sys.argv) > 1 else "index.html")
 html = path.read_text(encoding="utf-8")
 
 tabs = re.findall(r'<button\b[^>]*class="[^"]*\btab\b[^"]*"[^>]*data-tab="([^"]+)"', html)
-if len(tabs) != 17:
+if len(tabs) not in (17, 18):
     tabs = re.findall(r'<button\b(?=[^>]*class="[^"]*\btab\b)(?=[^>]*data-tab="[^"]+")[^>]*>', html)
-if len(tabs) != 17:
-    raise SystemExit(f"Expected exactly 17 navigation menu buttons; found {len(tabs)}.")
+if len(tabs) not in (17, 18):
+    raise SystemExit(f"Expected 17 legacy menus plus optional integrated Menu 18; found {len(tabs)} navigation buttons.")
 required = ["BVT_FUNCTION_COLORS", "function bvtSyncFunctionHeading", "function switchTab(tab)"]
 missing = [token for token in required if token not in html]
 if missing:
@@ -100,4 +100,4 @@ else:
 if html.count('id="bvt-unified-17-menu-headings-v2"') != 1 or html.count('id="bvt-unified-17-menu-headings-runtime-v2"') != 1:
     raise SystemExit("Heading style/runtime validation failed.")
 path.write_text(html,encoding="utf-8")
-print(f"Unified {len(heading_tags)} headings: 18px desktop, 16px mobile; selected banner accent applied dynamically.")
+print(f"Unified headings for {len(tabs)} navigation menus (17 legacy + integrated Menu 18 when present): 18px desktop, 16px mobile; selected banner accent applied dynamically.")
