@@ -8,10 +8,10 @@ if len(sys.argv) != 2:
     raise SystemExit("Usage: test_unified_17_menu_headings.py <site/index.html>")
 html = Path(sys.argv[1]).read_text(encoding="utf-8")
 tabs = re.findall(r'<button\b[^>]*class="[^"]*\btab\b[^"]*"[^>]*data-tab="([^"]+)"', html)
-if len(tabs) != 17:
+if len(tabs) not in (17, 18):
     tabs = re.findall(r'<button\b(?=[^>]*class="[^"]*\btab\b)(?=[^>]*data-tab="[^"]+")[^>]*>', html)
-if len(tabs) != 17:
-    raise SystemExit(f"Expected 17 menu buttons; found {len(tabs)}.")
+if len(tabs) not in (17, 18):
+    raise SystemExit(f"Expected 17 legacy menus plus optional integrated Menu 18; found {len(tabs)} navigation buttons.")
 headings = re.findall(r'<h[1-6]\b[^>]*class="[^"]*\bsection-title\b[^"]*"[^>]*>', html)
 if len(headings) < 17:
     raise SystemExit(f"Expected at least 17 right-side section headings; found {len(headings)}.")
@@ -30,4 +30,4 @@ for marker in [
         raise SystemExit("Missing unified heading regression marker: " + marker)
 if 'id="bvt-unified-17-menu-headings-v1"' in html:
     raise SystemExit("Old v1 heading override must not remain.")
-print(f"Unified 17-menu heading regression PASS: {len(tabs)} menus, {len(headings)} numbered headings.")
+print(f"Unified heading regression PASS: {len(tabs)} menus (17 legacy + integrated Menu 18), {len(headings)} numbered headings.")
