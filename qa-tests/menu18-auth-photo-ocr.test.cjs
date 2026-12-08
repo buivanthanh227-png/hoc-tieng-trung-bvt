@@ -6,12 +6,12 @@ const path = require('node:path');
 const test = require('node:test');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-const embeddedMatch = html.match(/<script id="companion-embedded" type="text\\/plain">([^<]+)<\\/script>/);
+const embeddedMatch = html.match(/<script id="companion-embedded" type="text\/plain">([^<]+)<\/script>/);
 assert.ok(embeddedMatch, 'Menu 18 embedded app must exist');
 const ui = Buffer.from(embeddedMatch[1].trim(), 'base64').toString('utf8');
-const moduleMatch = ui.match(/<script type="module">([\\s\\S]*?)<\\/script>/);
+const moduleMatch = ui.match(/<script type="module">([\s\S]*?)<\/script>/);
 assert.ok(moduleMatch, 'Menu 18 must load its authenticated client module');
-const moduleCode = moduleMatch[1].replace(/^\\s*import\\s+[\\s\\S]*?;\\s*/, '');
+const moduleCode = moduleMatch[1].replace(/^\s*import\s+[\s\S]*?;\s*/, '');
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 
 test('Menu 18 authentication, private photo workflow and in-place OCR are syntactically valid', () => {
@@ -38,7 +38,7 @@ test('Menu 18 authentication, private photo workflow and in-place OCR are syntac
 
 test('Menu 18 no longer depends on a Menu 2 return bridge', () => {
   assert.ok(!html.includes('id="ocr-send-to-menu18"'), 'Menu 2 return button must be removed');
-  const bridgeMatch = html.match(/<script id="menu18-ocr-bridge">([\\s\\S]*?)<\\/script>/);
+  const bridgeMatch = html.match(/<script id="menu18-ocr-bridge">([\s\S]*?)<\/script>/);
   assert.ok(bridgeMatch, 'Retired bridge marker remains for deployment compatibility');
   assert.doesNotThrow(() => new Function(bridgeMatch[1]), 'Retired bridge marker must remain syntactically valid');
   assert.ok(bridgeMatch[1].includes('no Menu 2 tab switching'), 'The bridge must clearly be inert');
