@@ -225,7 +225,7 @@ jobs:
                   echo "::error::Production vẫn còn Menu 18."
                   exit 1
                 fi
-                for marker in 'BVT_REQUESTED_UI_20261123_V1' 'id="bvt-menu3-modal-equal-font"' '.homework3x-modal-line.is-pinyin .homework3x-modal-value' 'id="bvt-banner-footer-layout-v1"' 'id="bvt-footer-meta-move-v1"' 'id="bvt-menu1-colored-actions-v1' 'if(!hasQuery){filteredIndices=[];}' 'BVT_REQUESTED_UI_20261123_V2' 'id="bvt-banner-footer-layout-v2"' 'id="bvt-footer-meta-move-v2"' "getElementById('bvt-header-clock')" "window.__menu1DictionaryLoaded=function(count,sourceName)" 'BVT_ANDROID_CHROME_SPEECH_FIX_V1' 'id="bvt-unified-17-menu-headings-v2"' 'id="bvt-unified-17-menu-headings-runtime-v2"' 'BUNDLED_DICTIONARY_URL' 'og:title' 'rel="canonical"'; do
+                for marker in 'BVT_REQUESTED_UI_20261123_V1' 'id="bvt-menu3-modal-equal-font"' '.homework3x-modal-line.is-pinyin .homework3x-modal-value' 'id="bvt-banner-footer-layout-v1"' 'id="bvt-footer-meta-move-v1"' 'id="bvt-menu1-colored-actions-v1' 'if(!hasQuery){filteredIndices=[];}' 'BVT_REQUESTED_UI_20261123_V2' 'id="bvt-banner-footer-layout-v2"' 'id="bvt-footer-meta-move-v2"' "getElementById('bvt-header-clock')" "window.__menu1DictionaryLoaded=function(count,sourceName)" 'BVT_ANDROID_CHROME_SPEECH_FIX_V1' 'id="bvt-unified-17-menu-headings-v2"' 'id="bvt-unified-17-menu-headings-runtime-v2"' 'BUNDLED_DICTIONARY_URL' 'og:title' 'rel="canonical"' 'data-tab="companion"' 'id="panel-companion"' 'id="companion-frame"' 'id="companion-embedded"'; do
                   if ! grep -Fq "$marker" <<< "$html"; then
                     echo "::error::Production thiếu cập nhật giao diện: $marker"
                     exit 1
@@ -287,7 +287,7 @@ jobs:
                   exit 1
                 fi
 
-                echo "Production đang phục vụ đúng commit $EXPECTED_SHA; banner căn theo hai lá cờ, đồng hồ và ghi công ở chân trang, từ điển nhúng đã kiểm tra 120.000+ mục, Menu 3/1 và 17 menu đã xác minh."
+                echo "Production đang phục vụ đúng commit $EXPECTED_SHA; banner căn theo hai lá cờ, đồng hồ và ghi công ở chân trang, từ điển nhúng đã kiểm tra 120.000+ mục, Menu 3/1 và 18 menu (gồm Menu 18 AI Bạn Học Đồng Hành) đã xác minh."
                 exit 0
               fi
             fi
