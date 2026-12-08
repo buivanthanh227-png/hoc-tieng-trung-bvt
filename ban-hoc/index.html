@@ -2,44 +2,44 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#dce8f8">
+<meta name="theme-color" content="#c7d9f1">
 <title>AI Bạn Học Đồng Hành — Menu 18</title>
 <style>
-:root{--ink:#203149;--muted:#52657f;--navy:#294565;--blue:#527eaf;--bg:#f2f5fa;--line:#d8e2ef}
+:root{--ink:#1d3049;--muted:#405875;--navy:#203f65;--blue:#386da7;--bg:#edf2f9;--line:#c8d6e8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}
-.top{padding:17px 22px;background:#e2ebf8;color:var(--navy);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;border-bottom:1px solid #d3dfef}
+.top{padding:17px 22px;background:#c9dcf5;color:#1f416b;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;border-bottom:1px solid #d3dfef}
 .brand{font-size:21px;font-weight:850}.menu-no{font-size:15px;font-weight:750;color:#435d7d}
-.notice{text-align:center;padding:9px 12px;background:#fff0d7;color:#76501a;font-size:14px}
+.notice{text-align:center;padding:9px 12px;background:#f9e2b8;color:#69430c;font-size:14px}
 .layout{display:grid;grid-template-columns:245px minmax(0,1fr);max-width:1380px;margin:auto;min-height:calc(100vh - 100px)}
 .side{padding:22px 14px;background:#f9fbff;border-right:1px solid var(--line)}
 .side h3{font-size:15px;color:#526b8c;margin:0 10px 12px}
 .nav{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border-radius:16px;background:transparent;color:#344d6d;text-align:left;font-weight:700;margin:5px 0;transition:transform .16s,background .16s}
-.nav .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:#dce7f6;font-size:24px}
-.nav.active{background:#d9e7fa;box-shadow:0 4px 12px #385d891c}.nav:active,.mobile button:active,.action:active{transform:scale(.96)}
+.nav .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:#c7d9f1;font-size:24px}
+.nav.active{background:#c3d8f5;box-shadow:0 4px 12px #385d891c}.nav:active,.mobile button:active,.action:active{transform:scale(.96)}
 main{width:100%;max-width:1120px;padding:28px;margin:auto}
 .panel{display:none}.panel.active{display:block}
 .heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
 h1{font-size:30px;color:var(--navy);margin:0}.sub{font-size:16px;color:var(--muted);margin-top:5px}
 .pill{background:#dce9fb;color:#315c8a;border-radius:99px;padding:7px 12px;font-size:13px;font-weight:800;white-space:nowrap}
-.banner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px;border-radius:22px;background:#dceaff;margin-bottom:18px}
+.banner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px;border-radius:22px;background:#c6dcfb;margin-bottom:18px}
 .banner b{font-size:21px;color:var(--navy)}.banner p{margin:5px 0 0;color:#435d7d;font-size:16px}
 .action{background:#527eaf;color:#fff;border-radius:14px;padding:12px 18px;font-weight:750;transition:transform .16s}
 .grid{display:grid;gap:14px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
 .card{border-radius:22px;padding:20px;box-shadow:0 5px 18px #29456518}
-.stats .card:nth-child(1){background:#d9e9ff}.stats .card:nth-child(2){background:#d9efdf}.stats .card:nth-child(3){background:#ffe4d2}.stats .card:nth-child(4){background:#e6ddff}
+.stats .card:nth-child(1){background:#c3dcfb}.stats .card:nth-child(2){background:#c6e6d0}.stats .card:nth-child(3){background:#f7d4bd}.stats .card:nth-child(4){background:#d8cdf8}
 .label{font-size:16px;font-weight:700;color:#425873}.number{font-size:32px;font-weight:850;color:#294565;margin-top:5px}
-.cols{grid-template-columns:1.5fr 1fr}.cols .card:first-child{background:#e4efff}.cols .card:last-child{background:#e4f2e7}
+.cols{grid-template-columns:1.5fr 1fr}.cols .card:first-child{background:#cbdffc}.cols .card:last-child{background:#cce8d3}
 h2{font-size:20px;color:#294565;margin:0 0 12px}
-.task{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid #ffffffa8}.task:first-of-type{border-top:0}
-.taskicon{width:48px;height:48px;border-radius:16px;background:#dce8f8;display:grid;place-items:center;font-size:25px}
-.taskinfo{flex:1;font-weight:700}.secondary{background:#dce7f5;color:#294765;border-radius:13px;padding:11px 14px;font-weight:750}
-.chatbox{background:#e8eef8;border-radius:20px;padding:18px;min-height:270px}.msg{padding:14px 16px;border-radius:18px;background:white;margin:10px 0;max-width:85%}.msg.user{background:#d8e8ff;margin-left:auto}
-.tag{display:inline-block;border-radius:9px;padding:5px 9px;font-size:13px;font-weight:850;margin-bottom:6px}.learned{background:#d9efdf;color:#256444}.extend{background:#e6ddff;color:#59439a}.search{background:#ffe9c7;color:#805b12}
+.task{display:flex;align-items:center;gap:12px;padding:13px;margin:10px 0;border-radius:17px;background:#d4e5fa;box-shadow:0 3px 9px #29456512}.task:nth-of-type(2){background:#cce8d3}.task:nth-of-type(3){background:#f7dfbd}.task:nth-of-type(4){background:#ddd4f7}
+.taskicon{width:48px;height:48px;border-radius:16px;background:#b8d0ef;display:grid;place-items:center;font-size:25px}
+.taskinfo{flex:1;font-weight:700}.secondary{background:#b8cee9;color:#1f416b;border-radius:13px;padding:11px 14px;font-weight:750}
+.chatbox{background:#d8e3f2;border-radius:20px;padding:18px;min-height:270px}.msg{padding:14px 16px;border-radius:18px;background:white;margin:10px 0;max-width:85%}.msg.user{background:#bfd8f8;margin-left:auto}
+.tag{display:inline-block;border-radius:9px;padding:5px 9px;font-size:13px;font-weight:850;margin-bottom:6px}.learned{background:#c6e6d0;color:#256444}.extend{background:#d8cdf8;color:#59439a}.search{background:#f7dfbd;color:#805b12}
 .compose{display:flex;gap:9px;margin-top:12px}.compose input{flex:1;min-width:0;padding:13px;border:1px solid #cbd8e8;border-radius:14px;font:inherit}
-.upload{background:#e1edff;border:2px dashed #9fb8d8;border-radius:20px;padding:26px;text-align:center;margin-bottom:15px}.upload strong{display:block;font-size:20px;color:#294565;margin-bottom:8px}
+.upload{background:#cbdffc;border:2px dashed #9fb8d8;border-radius:20px;padding:26px;text-align:center;margin-bottom:15px}.upload strong{display:block;font-size:20px;color:#294565;margin-bottom:8px}
 .row{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid #e6edf6;font-weight:700;gap:12px}
-.status{border-radius:10px;padding:6px 10px;background:#d9efdf;color:#256444;font-size:13px;white-space:nowrap}
+.status{border-radius:10px;padding:6px 10px;background:#c6e6d0;color:#256444;font-size:13px;white-space:nowrap}
 .mobile{display:none}
 @media(max-width:850px){.layout{display:block}.side{display:none}main{padding:20px 14px 95px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cols{grid-template-columns:1fr}.heading h1{font-size:25px}.top{padding:14px 16px}.brand{font-size:18px}.banner{align-items:flex-start;flex-direction:column}.card{padding:17px;border-radius:19px}.number{font-size:29px}.mobile{display:flex;position:fixed;bottom:0;left:0;right:0;background:#f8faff;border-top:1px solid var(--line);justify-content:space-around;padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:8}.mobile button{background:transparent;color:#435873;border-radius:12px;padding:5px 7px;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:2px}.mobile button span{font-size:22px}.mobile button.active{background:#d9e7fa;color:#294565}}
 </style>
@@ -52,7 +52,7 @@ h2{font-size:20px;color:#294565;margin:0 0 12px}
 <button class="nav active" data-page="home"><span class="ico">🏡</span>Tổng quan hôm nay</button>
 <button class="nav" data-page="chat"><span class="ico">💬</span>Trò chuyện AI</button>
 <button class="nav" data-page="knowledge"><span class="ico">📚</span>Kho kiến thức</button>
-<button class="nav" data-page="mistakes"><span class="ico">🧩</span>Hồ sơ lỗi sai</button>
+<button class="nav" data-page="mistakes"><span class="ico">❌</span>Hồ sơ lỗi sai</button>
 <button class="nav" data-page="plan"><span class="ico">🗓️</span>Kế hoạch & ôn tập</button>
 </aside>
 <main>
@@ -68,7 +68,7 @@ h2{font-size:20px;color:#294565;margin:0 0 12px}
 <div class="grid cols">
 <div class="card"><h2>Việc học hôm nay</h2>
 <div class="task"><div class="taskicon">📖</div><div class="taskinfo">Ôn 12 thẻ từ vựng</div><button class="secondary" onclick="go('plan')">Ôn ngay</button></div>
-<div class="task"><div class="taskicon">🧩</div><div class="taskinfo">Luyện lại lỗi trật tự từ</div><button class="secondary" onclick="go('mistakes')">Luyện</button></div>
+<div class="task"><div class="taskicon">❌</div><div class="taskinfo">Luyện lại lỗi trật tự từ</div><button class="secondary" onclick="go('mistakes')">Luyện</button></div>
 <div class="task"><div class="taskicon">📥</div><div class="taskinfo">Thêm bài học mới</div><button class="secondary" onclick="go('knowledge')">Thêm</button></div>
 </div>
 <div class="card"><h2>Tiến độ tuần</h2><div class="number">95 / 150 phút</div><div style="height:10px;background:#cbdccf;border-radius:20px;margin:18px 0;overflow:hidden"><div style="height:100%;width:63%;background:#438c63;border-radius:20px"></div></div><b>Đang tiến gần mục tiêu!</b></div>
@@ -91,12 +91,12 @@ h2{font-size:20px;color:#294565;margin:0 0 12px}
 </section>
 <section id="plan" class="panel">
 <div class="heading"><div><h1>Kế hoạch học & ôn tập</h1><div class="sub">Chủ động sắp xếp nhịp độ học của bạn.</div></div><span class="pill">KẾ HOẠCH</span></div>
-<div class="grid cols"><div class="card"><h2>Việc cần làm hôm nay</h2><div class="task"><div class="taskicon">🔁</div><div class="taskinfo">Ôn từ vựng bài học</div><button class="secondary">Bắt đầu</button></div><div class="task"><div class="taskicon">🧩</div><div class="taskinfo">Luyện lỗi trật tự từ</div><button class="secondary" onclick="go('mistakes')">Luyện</button></div><div class="task"><div class="taskicon">📚</div><div class="taskinfo">Học từ mới</div><button class="secondary" onclick="go('knowledge')">Mở kho</button></div></div><div class="card"><h2>Nguyên tắc ôn tập</h2><p>Ưu tiên nội dung đến hạn và những lỗi bạn thường gặp. Bạn luôn có quyền điều chỉnh kế hoạch.</p></div></div>
+<div class="grid cols"><div class="card"><h2>Việc cần làm hôm nay</h2><div class="task"><div class="taskicon">🔁</div><div class="taskinfo">Ôn từ vựng bài học</div><button class="secondary">Bắt đầu</button></div><div class="task"><div class="taskicon">❌</div><div class="taskinfo">Luyện lỗi trật tự từ</div><button class="secondary" onclick="go('mistakes')">Luyện</button></div><div class="task"><div class="taskicon">📚</div><div class="taskinfo">Học từ mới</div><button class="secondary" onclick="go('knowledge')">Mở kho</button></div></div><div class="card"><h2>Nguyên tắc ôn tập</h2><p>Ưu tiên nội dung đến hạn và những lỗi bạn thường gặp. Bạn luôn có quyền điều chỉnh kế hoạch.</p></div></div>
 </section>
 </main>
 </div>
 <nav class="mobile">
-<button class="active" data-page="home"><span>🏡</span>Hôm nay</button><button data-page="chat"><span>💬</span>AI</button><button data-page="knowledge"><span>📚</span>Kho</button><button data-page="mistakes"><span>🧩</span>Lỗi sai</button><button data-page="plan"><span>🗓️</span>Ôn tập</button>
+<button class="active" data-page="home"><span>🏡</span>Hôm nay</button><button data-page="chat"><span>💬</span>AI</button><button data-page="knowledge"><span>📚</span>Kho</button><button data-page="mistakes"><span>❌</span>Lỗi sai</button><button data-page="plan"><span>🗓️</span>Ôn tập</button>
 </nav>
 <script>
 function go(page){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===page));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'});}
