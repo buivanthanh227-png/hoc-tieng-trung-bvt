@@ -28,6 +28,17 @@ for marker in retired_markers:
     if marker in html:
         raise SystemExit("Retired Menu 18 or experimental label remains: " + marker)
 
+menu18_markers = (
+    'data-tab="companion"',
+    'id="panel-companion"',
+    'id="companion-frame"',
+    'id="companion-embedded"',
+    'AI BẠN HỌC',
+)
+for marker in menu18_markers:
+    if marker not in html:
+        raise SystemExit("Integrated Menu 18 component missing: " + marker)
+
 menu3_markers = (
     '<section id="panel-translate3"',
     'id="homework3x-query"',
@@ -42,4 +53,4 @@ for marker in menu3_markers:
     if marker not in html:
         raise SystemExit("Independent Menu 3 component missing: " + marker)
 
-print("Retired Menu 18 absent; Menu 3 keeps independent CVDICT sentence mapping: PASS")
+print("Integrated Menu 18 present; Menu 3 keeps independent CVDICT sentence mapping: PASS")
