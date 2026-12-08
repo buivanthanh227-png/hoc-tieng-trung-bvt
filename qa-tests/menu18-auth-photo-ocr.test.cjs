@@ -6,15 +6,15 @@ const path = require('node:path');
 const test = require('node:test');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-const embeddedMatch = html.match(/<script id="companion-embedded" type="text\/plain">([^<]+)<\/script>/);
+const embeddedMatch = html.match(/<script id="companion-embedded" type="text\\/plain">([^<]+)<\\/script>/);
 assert.ok(embeddedMatch, 'Menu 18 embedded app must exist');
 const ui = Buffer.from(embeddedMatch[1].trim(), 'base64').toString('utf8');
-const moduleMatch = ui.match(/<script type="module">([\s\S]*?)<\/script>/);
+const moduleMatch = ui.match(/<script type="module">([\\s\\S]*?)<\\/script>/);
 assert.ok(moduleMatch, 'Menu 18 must load its authenticated client module');
-const moduleCode = moduleMatch[1].replace(/^\s*import\s+[\s\S]*?;\s*/, '');
+const moduleCode = moduleMatch[1].replace(/^\\s*import\\s+[\\s\\S]*?;\\s*/, '');
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 
-test('Menu 18 authentication and private photo document workflow are present and syntactically valid', () => {
+test('Menu 18 authentication, private photo workflow and in-place OCR are syntactically valid', () => {
   assert.doesNotThrow(() => new AsyncFunction(moduleCode), 'Menu 18 module JavaScript must parse');
   for (const marker of [
     'signInWithPassword',
@@ -32,13 +32,29 @@ test('Menu 18 authentication and private photo document workflow are present and
   }
   assert.ok(!ui.includes('signUp('), 'Public account registration must remain disabled during the one-user pilot');
   assert.ok(!/service_role|SUPABASE_SECRET_KEYS|SUPABASE_SECRET_KEY/i.test(ui), 'No server secret may be embedded in the public frontend');
+  assert.ok(!ui.includes('sendToMenu2'), 'The old Menu 2 navigation handoff must be removed');
+  assert.ok(!ui.includes('bvt-menu18-open-ocr') && !ui.includes('bvt-menu18-ocr-result'), 'The old cross-menu message bridge must be removed');
 });
 
-test('Menu 2 bridge can hand OCR text back to the authenticated Menu 18 document review', () => {
-  assert.ok(html.includes('id="ocr-send-to-menu18"'), 'Menu 2 must expose the handoff action');
-  const bridgeMatch = html.match(/<script id="menu18-ocr-bridge">([\s\S]*?)<\/script>/);
-  assert.ok(bridgeMatch, 'Main page must include the Menu 18/Menu 2 bridge');
-  assert.doesNotThrow(() => new Function(bridgeMatch[1]), 'Menu 2 bridge JavaScript must parse');
-  assert.ok(bridgeMatch[1].includes('event.source!==frame.contentWindow'), 'Bridge must validate the sending iframe');
-  assert.ok(bridgeMatch[1].includes('bvt-menu18-ocr-result'), 'Bridge must return recognized text to Menu 18');
+test('Menu 18 no longer depends on a Menu 2 return bridge', () => {
+  assert.ok(!html.includes('id="ocr-send-to-menu18"'), 'Menu 2 return button must be removed');
+  const bridgeMatch = html.match(/<script id="menu18-ocr-bridge">([\\s\\S]*?)<\\/script>/);
+  assert.ok(bridgeMatch, 'Retired bridge marker remains for deployment compatibility');
+  assert.doesNotThrow(() => new Function(bridgeMatch[1]), 'Retired bridge marker must remain syntactically valid');
+  assert.ok(bridgeMatch[1].includes('no Menu 2 tab switching'), 'The bridge must clearly be inert');
+});
+
+test('Menu 18 prototype metrics and lists do not contain invented learner data', () => {
+  for (const marker of [
+    'id="stat-documents" class="number">0',
+    'id="stat-confirmed" class="number">0',
+    'Lỗi sai đã ghi nhận</div><div class="number">0',
+    'Chưa có nhiệm vụ học tập nào được tạo từ dữ liệu thật.',
+    'Chưa có lỗi sai nào được ghi nhận.',
+  ]) {
+    assert.ok(ui.includes(marker), 'Expected an empty-state/zero metric: ' + marker);
+  }
+  for (const fake of ['>128</div>', '>12</div>', '>95 phút</div>', 'Phân biệt 你 và 您 giúp tôi.', 'Trật tự từ trong câu hỏi']) {
+    assert.ok(!ui.includes(fake), 'Invented demo data must be absent: ' + fake);
+  }
 });
