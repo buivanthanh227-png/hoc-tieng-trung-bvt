@@ -218,3 +218,20 @@ test('Menu 18 document endpoints expose only the authenticated user records tagg
   assert.ok(listDocuments.includes('.contains("tags", ["menu18"])'), 'document listing must not leak other menu documents into Menu 18');
   assert.ok(saveOcr.includes('.contains("tags", ["menu18"])'), 'OCR text can only be saved to a Menu 18 document');
 });
+
+test('Menu 18 uses consistent SVG icons and responsive touch targets without legacy action glyphs', () => {
+  assert.ok(ui.includes('<svg class="menu18-icon-sprite"'), 'A shared, hidden SVG symbol sprite is embedded in Menu 18');
+  assert.ok(ui.includes('window.menu18Icon=function(name)'), 'Controls use one shared SVG icon renderer');
+  assert.ok(ui.includes('viewBox="0 0 24 24" aria-hidden="true" focusable="false"'), 'Icons are decorative and use a consistent accessible SVG view box');
+  for (const name of ['home', 'chat', 'book', 'alert', 'calendar', 'lock', 'upload', 'copy', 'plus', 'trash', 'refresh', 'search', 'close', 'edit', 'volume', 'write']) {
+    assert.ok(ui.includes(`id="menu18-icon-${name}"`), `The SVG sprite includes ${name}`);
+  }
+  assert.ok(ui.includes('min-height:44px!important'), 'Interactive controls have a minimum touch height');
+  assert.ok(ui.includes('@media(max-width:850px)'), 'Tablet and phone layout rules are present');
+  assert.ok(ui.includes('@media(max-width:560px)'), 'Small phone layout rules are present');
+  assert.ok(ui.includes('#chat .chat-workspace{grid-template-columns:minmax(0,1fr)'), 'Chat collapses to one column at narrow widths');
+  assert.ok(ui.includes('#ocr-vocab-list{grid-template-columns:minmax(0,1fr)!important}'), 'OCR vocabulary cards fit narrow screens');
+  for (const glyph of ['＋', '✦', '☰', '↻', '📷']) {
+    assert.ok(!ui.includes(glyph), `Legacy action glyph ${glyph} must not remain in Menu 18`);
+  }
+});
