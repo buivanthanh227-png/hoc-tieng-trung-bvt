@@ -187,3 +187,18 @@ test('Menu 18 desktop footer follows the iframe without changing the desktop sid
   assert.ok(html.includes('else if(footerMeta.parentElement===companionPanel)appShell.after(footerMeta)'), 'Footer returns to its normal location when another menu is selected');
   assert.ok(!html.includes('html[data-active-tab="companion"] body .app-shell #main-tabs{position:absolute'), 'Shared desktop navigation positioning is not changed');
 });
+
+
+test('Menu 18 signed-in workspace reports its real content height instead of the fixed iframe height', () => {
+  assert.ok(ui.includes('id="menu18-signed-in-content-height-v1"'), 'Signed-in compact-height rules are embedded in Menu 18');
+  assert.ok(ui.includes('body.menu18-session-active .layout{min-height:0!important;height:auto!important}'), 'Signed-in layout no longer inherits viewport-sized minimum height');
+  assert.ok(ui.includes('body.menu18-session-active main{padding-bottom:12px!important}'), 'Desktop workspace removes oversized bottom padding');
+  assert.ok(ui.includes('body.menu18-session-active main{padding-bottom:10px!important}'), 'Mobile workspace keeps only a compact bottom inset');
+  assert.ok(ui.includes('body.menu18-session-active .today-nav-bottom{'), 'Mobile navigation becomes part of document flow so it is measured');
+  assert.ok(ui.includes('layoutBottom=(layout?.getBoundingClientRect().bottom||0)+window.scrollY'), 'Iframe height is measured from the actual signed-in workspace bottom');
+  assert.ok(ui.includes('navBottom=(bottomNav?.getBoundingClientRect().bottom||0)+window.scrollY'), 'Measured height includes the bottom navigation');
+  assert.ok(ui.includes('new ResizeObserver(()=>{\n  if(!$("app-shell").hidden)notifyParentFrameSize(true);'), 'Workspace resizes are reported when its content changes');
+  assert.ok(ui.includes('document.body.classList.toggle("menu18-session-active",loggedIn)'), 'Compact workspace rules apply only after sign-in');
+  assert.ok(html.includes('const maxHeight=data.loggedIn?6000:650'), 'Parent iframe accepts the measured signed-in height rather than restoring 1,100/1,450px defaults');
+  assert.ok(html.includes("frame.style.height=Math.max(300,Math.min(maxHeight,Math.ceil(height)))+'px'"), 'Parent applies the measured height with safe bounds');
+});
