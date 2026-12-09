@@ -82,7 +82,7 @@ test('Menu 18 uses Menu 2 dictionary output and offers copy plus add-to-learning
   assert.ok(ui.includes('ocr-vocab-list'), 'Recognized words must render as vocabulary cards');
 });
 
-test('Menu 18 compact login and dashboard use mirrored synchronized navigation', () => {
+test('Menu 18 compact login and dashboard keep only the upper page navigation', () => {
   for (const removed of [
     'KHU VỰC CÁ NHÂN · ĐĂNG NHẬP VÀ KHO TÀI LIỆU RIÊNG TƯ',
     'Đăng nhập Menu 18',
@@ -98,9 +98,10 @@ test('Menu 18 compact login and dashboard use mirrored synchronized navigation',
     assert.ok(!ui.includes(removed), 'Removed Menu 18 copy must stay absent: ' + removed);
   }
   assert.ok(ui.includes('Đăng nhập để truy cập kho tài liệu và hồ sơ học tập cá nhân'));
-  assert.equal((ui.match(/<button class="(?:nav )?active" data-page="home"/g) || []).length, 3, 'sidebar plus two mirrored bars must be present');
+  assert.equal((ui.match(/<button class="(?:nav )?active" data-page="home"/g) || []).length, 2, 'sidebar plus one upper navigation bar must be present');
+  assert.ok(!ui.includes('class="today-nav-bottom"'), 'The duplicate lower navigation bar must be absent from the embedded app');
   assert.ok(ui.includes('aria-label="Điều hướng Menu 18 phía trên"'));
-  assert.ok(ui.includes('aria-label="Điều hướng Menu 18 phía dưới"'));
+  assert.ok(!ui.includes('aria-label="Điều hướng Menu 18 phía dưới"'), 'The lower navigation must not be rendered');
   assert.ok(ui.includes('.layout[hidden]~.today-nav-bottom{display:none!important}'), 'Navigation stays hidden on the login screen');
   assert.ok(ui.includes("x.setAttribute('aria-pressed',String(selected))"), 'All copies must share active and accessible selection state');
   assert.ok(ui.includes('menu18-compact-dashboard-and-mirrored-navigation'));
