@@ -163,3 +163,19 @@ test('Menu 18 login iframe collapses to the login content and expands after auth
   assert.ok(ui.includes('notifyParentFrameSize(loggedIn)'), 'Every auth-state transition recalculates iframe height');
   assert.ok(html.includes("if(data.loggedIn){frame.style.removeProperty('height');frame.style.removeProperty('min-height');return;}"), 'Parent restores the normal workspace iframe height after login');
 });
+
+
+test('Mobile menu toggle uses the selected function color with white text for all 18 menus', () => {
+  assert.ok(html.includes('id="bvt-mobile-menu-toggle-and-menu18-login-gap-v1"'), 'Shared mobile menu-toggle contrast rules are present');
+  assert.ok(html.includes('background:var(--menu-toggle-color,#b91c1c)!important'), 'Toggle background follows the active function palette');
+  assert.ok(html.includes('color:#fff!important;-webkit-text-fill-color:#fff!important'), 'Both open and close labels remain white');
+  assert.ok(html.includes("document.documentElement.style.setProperty('--menu-toggle-color',accent.main||accent.alt||'#b91c1c')"), 'Every selected menu updates the toggle palette');
+});
+
+test('Menu 18 mobile login footer gap is compact', () => {
+  assert.ok(ui.includes('.auth-screen{padding-bottom:6px!important}'), 'Mobile login screen uses a compact bottom inset');
+  assert.ok(ui.includes('(auth?.getBoundingClientRect().height||0)+4'), 'Iframe height is measured tightly around the login content');
+  assert.ok(html.includes('html[data-active-tab="companion"] body .app-shell>main{padding-bottom:0!important}'), 'Menu 18 removes the outer main bottom padding while signed out');
+  assert.ok(html.includes('html[data-active-tab="companion"] body #app-footer-meta{margin-top:0!important;padding-top:5px!important}'), 'Attribution footer starts close to the Menu 18 frame');
+  assert.ok(html.includes('html[data-active-tab="companion"] body #app-footer-meta .bvt-footer-credit-line-v2{margin:0!important}'), 'Attribution line has no extra top or bottom margin');
+});
