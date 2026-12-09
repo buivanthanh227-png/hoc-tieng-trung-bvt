@@ -65,7 +65,7 @@ async function loadAuthenticatedKnowledge(base,key,token,userId) {
  const requests=[
   ["profile","menu18_profiles?user_id=eq."+owner+"&select=learner_level,learning_goals,weekly_schedule,preferences&limit=1"],
   ["vocabulary","menu18_saved_vocabulary?user_id=eq."+owner+"&select=hanzi,traditional,pinyin,meaning,created_at&order=created_at.desc&limit=300"],
-  ["documents","documents?owner_id=eq."+owner+"&select=original_name,project_name,tags,extracted_text,created_at&order=created_at.desc&limit=12"]
+  ["documents","documents?owner_id=eq."+owner+"&tags=cs.%7Bmenu18%7D&select=original_name,project_name,tags,extracted_text,created_at&order=created_at.desc&limit=12"]
  ];
  const results=await Promise.all(requests.map(async ([kind,path])=>{
   try{return {kind,data:await supabaseRest(base,key,token,path,{method:"GET"}),error:null};}
