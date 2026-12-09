@@ -73,11 +73,13 @@ test('Menu 18 prototype metrics and lists do not contain invented learner data',
   }
 });
 
-test('Menu 18 uses Menu 2 dictionary output and offers copy plus add-to-learning-library actions', () => {
-  assert.ok(html.includes('window.BVTMenu18OCR='), 'Parent page must expose the existing Menu 2 OCR dictionary tokenizer');
-  assert.ok(html.includes('window.BVTSavePersonalStudyText='), 'Personal learning library must expose a save method to the same-origin iframe');
-  assert.ok(ui.includes('window.parent.BVTMenu18OCR'), 'Menu 18 must call the parent Menu 2 dictionary');
-  assert.ok(ui.includes('window.parent.BVTSavePersonalStudyText'), 'Menu 18 add-to-library action must call the personal library');
+test('Menu 18 reads the shared Menu 2 dictionary but saves OCR vocabulary only to its own bank', () => {
+  assert.ok(html.includes('window.BVTMenu18OCR='), 'Parent page must expose the existing Menu 2 OCR dictionary tokenizer as a read-only source');
+  assert.ok(ui.includes('window.parent.BVTMenu18OCR'), 'Menu 18 may read the shared Menu 2 dictionary');
+  assert.ok(ui.includes('await addMenu18Vocabulary(item)'), 'OCR-selected vocabulary must be written to the Menu 18 table');
+  assert.ok(ui.includes('const MENU18_VOCAB_TABLE="menu18_saved_vocabulary"'), 'Menu 18 owns a dedicated vocabulary table');
+  assert.ok(!ui.includes('window.parent.BVTSavePersonalStudyText'), 'Menu 18 must not write to Menu 13 or another menu');
+  assert.ok(ui.includes('form.append("tags","ảnh chụp,menu18,ocr");'), 'Uploaded source documents must be marked as Menu 18 documents');
   assert.ok(ui.includes('max-height:190px'), 'Document list must be bounded on mobile');
   assert.ok(ui.includes('ocr-vocab-list'), 'Recognized words must render as vocabulary cards');
 });
