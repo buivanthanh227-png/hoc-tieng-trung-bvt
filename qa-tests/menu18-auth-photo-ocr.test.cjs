@@ -109,3 +109,23 @@ test('Menu 18 compact login and dashboard use mirrored synchronized navigation',
   assert.ok(ui.includes('signInWithPassword'), 'Supabase authentication must remain in place');
   assert.ok(ui.includes('recognizeDocument(code)'), 'OCR workflow must remain in place');
 });
+
+test('Menu 18 active category drives pastel banner and function colors with compact home navigation', () => {
+  assert.ok(ui.includes('<body data-active-page="home">'), 'Home theme must be initialized before interaction');
+  for (const [page, feature, dark, soft] of [
+    ['home', '#2563eb', '#1d4ed8', '#dbeafe'],
+    ['chat', '#7c3aed', '#5b21b6', '#ede9fe'],
+    ['knowledge', '#0f766e', '#115e59', '#ccfbf1'],
+    ['mistakes', '#c2410c', '#9a3412', '#ffedd5'],
+    ['plan', '#15803d', '#166534', '#dcfce7'],
+  ]) {
+    assert.ok(ui.includes(`body[data-active-page="${page}"]{--active-feature:${feature};--active-dark:${dark};--active-soft:${soft}}`), `Active theme exists for ${page}`);
+    assert.ok(ui.includes(`.today-nav-top button[data-page="${page}"],.today-nav-bottom button[data-page="${page}"]{--feature:${feature};--feature-dark:${dark};--feature-soft:${soft}}`), `Pastel navigation tile exists for ${page}`);
+  }
+  assert.ok(ui.includes('body[data-active-page] .top{background:var(--active-soft);color:var(--active-dark)'), 'Header banner follows the selected category palette');
+  assert.ok(ui.includes('.panel.active .heading h1{color:var(--feature-dark)}'), 'Category title uses its feature color');
+  assert.ok(ui.includes('.panel.active .banner{background:var(--feature-soft)}'), 'Any in-panel banner follows the active pastel theme');
+  assert.ok(ui.includes('.account-email{color:#fff!important;background:#37205d'), 'Account name stays white with readable contrast');
+  assert.ok(ui.includes('body[data-active-page="home"] .today-nav-bottom{position:static'), 'Home navigation follows the dashboard instead of leaving a large gap');
+  assert.ok(ui.includes('@media(min-width:851px){.side .nav{gap:8px;padding:8px 10px;margin:4px 0;line-height:1.3}'), 'Desktop sidebar rows stay compact');
+});
