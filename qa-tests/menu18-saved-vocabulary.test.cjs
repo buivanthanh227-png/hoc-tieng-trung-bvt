@@ -39,10 +39,15 @@ test('Dictionary add and manual add never write to the personal library', () => 
   assert.ok(manualAdd.includes('addMenu18Vocabulary({word,pinyin,meaning})'), 'manual add must use the Menu 18 vocabulary API');
 });
 
-test('OCR save keeps its separate personal-library path', () => {
-  const occurrences = ui.split('window.parent.BVTSavePersonalStudyText').length - 1;
-  assert.equal(occurrences, 1, 'only the OCR add-to-library action may use the personal library');
-  assert.ok(ui.includes('async function saveVocabularyToLibrary('), 'OCR save helper must remain in place');
+test('OCR-selected vocabulary is saved only to the private Menu 18 vocabulary table', () => {
+  const saveHelper = between(ui, 'async function saveVocabularyToLibrary(items,buttons=[]) {', 'function renderOcrVocabulary(words) {');
+  assert.ok(saveHelper.includes('listMenu18Vocabulary()'), 'OCR save must check the existing Menu 18 vocabulary bank');
+  assert.ok(saveHelper.includes('await addMenu18Vocabulary(item)'), 'each selected OCR item must be inserted into Menu 18');
+  assert.ok(saveHelper.includes('loadSavedVocabulary()'), 'the Menu 18 list must refresh after saving');
+  assert.ok(!saveHelper.includes('BVTSavePersonalStudyText'), 'OCR save must never call the Menu 13 personal library');
+  assert.ok(!ui.includes('window.parent.BVTSavePersonalStudyText'), 'the Menu 18 iframe must not send learner data to another menu');
+  assert.ok(ui.includes('kho từ vựng riêng Menu 18'), 'success feedback must name the correct destination');
+  assert.ok(ui.includes('filter(item=>item.checked&&!item.saved)'), 'only selected, not-yet-saved items are submitted');
 });
 
 test('Vocabulary list is reset and reloaded for each account session', () => {

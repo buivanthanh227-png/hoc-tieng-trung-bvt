@@ -283,3 +283,11 @@ When product decisions change:
 - The guest floating chatbot retains its separate localStorage history and unauthenticated Worker mode.
 - Authenticated Menu 18 chat does not automatically fetch RSS/web sources. With no learner-confirmed documents in context, it must not claim content is ĐÃ HỌC; supplementary knowledge is MỞ RỘNG and external lookup requires permission.
 - Deployment and authenticated browser behavior must still be verified. A commit or Pages success does not establish Cloudflare Worker deployment or successful Gemini response.
+
+## 2026-12-09 — Quyết định ranh giới dữ liệu Menu 18
+
+- Menu 18 là không gian dữ liệu riêng theo tài khoản. Có thể đọc từ điển/bộ phân tích dùng chung của Menu 1/2 theo chiều chỉ-đọc; không được ghi dữ liệu cá nhân Menu 18 sang bất kỳ menu nào trong 1–17.
+- Luồng OCR: tải ảnh và lưu ảnh gốc trong kho tài liệu riêng Menu 18; OCR và tra cứu từ điển dùng chung để tạo danh sách Hán tự/Pinyin/nghĩa; người học chọn từng từ hoặc chọn tất cả; khi xác nhận, lưu trực tiếp vào `public.menu18_saved_vocabulary` theo `auth.uid()`; không dùng `window.parent.BVTSavePersonalStudyText` (đích Menu 13).
+- Văn bản OCR đã duyệt được lưu vào bản ghi tài liệu Menu 18 bằng Edge Function `save-ocr`; danh sách từ vựng đã chọn là dữ liệu riêng trong bảng `menu18_saved_vocabulary`.
+- AI Bot chỉ truy xuất hồ sơ, từ vựng và tài liệu có dấu phân loại `menu18` thuộc đúng tài khoản. Không truy xuất tràn sang tài liệu của các menu khác.
+- Thay đổi này sửa lỗi định tuyến dữ liệu, không phải thay đổi chức năng của Menu 1–17.
