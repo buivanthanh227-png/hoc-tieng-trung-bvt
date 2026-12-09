@@ -113,7 +113,7 @@ test('Menu 18 compact login and dashboard use mirrored synchronized navigation',
 test('Menu 18 active category drives pastel banner and function colors with compact home navigation', () => {
   assert.ok(ui.includes('<body data-active-page="home">'), 'Home theme must be initialized before interaction');
   for (const [page, feature, dark, soft] of [
-    ['home', '#2563eb', '#1d4ed8', '#dbeafe'],
+    ['home', '#6d28d9', '#5b21b6', '#ede9fe'],
     ['chat', '#7c3aed', '#5b21b6', '#ede9fe'],
     ['knowledge', '#0f766e', '#115e59', '#ccfbf1'],
     ['mistakes', '#c2410c', '#9a3412', '#ffedd5'],
@@ -125,7 +125,22 @@ test('Menu 18 active category drives pastel banner and function colors with comp
   assert.ok(ui.includes('body[data-active-page] .top{background:var(--active-soft);color:var(--active-dark)'), 'Header banner follows the selected category palette');
   assert.ok(ui.includes('.panel.active .heading h1{color:var(--feature-dark)}'), 'Category title uses its feature color');
   assert.ok(ui.includes('.panel.active .banner{background:var(--feature-soft)}'), 'Any in-panel banner follows the active pastel theme');
+  assert.ok(ui.includes('.panel#home .banner{background:var(--feature-soft)}'), 'The home dashboard banner uses the same violet family as Menu 18');
+  assert.ok(ui.includes('.auth-screen{min-height:0;min-height:initial;padding:12px 14px 18px;align-items:flex-start;background:#f7f4fc}'), 'The login card starts near the top instead of centering inside a tall iframe');
+  assert.ok(ui.includes('<title>AI BOT, BẠN HỌC ĐỒNG HÀNH — MENU 18</title>'), 'The embedded browser title uses the new Menu 18 name');
+  assert.ok(ui.includes('<div class="brand">AI BOT, BẠN HỌC ĐỒNG HÀNH</div>'), 'The embedded header uses the new Menu 18 name');
+  assert.ok(!ui.includes('AI BẠN HỌC ĐỒNG HÀNH'), 'The former Menu 18 brand name is not shown inside the embedded app');
   assert.ok(ui.includes('.account-email{color:#fff!important;background:#37205d'), 'Account name stays white with readable contrast');
   assert.ok(ui.includes('body[data-active-page="home"] .today-nav-bottom{position:static'), 'Home navigation follows the dashboard instead of leaving a large gap');
   assert.ok(ui.includes('@media(min-width:851px){.side .nav{gap:8px;padding:8px 10px;margin:4px 0;line-height:1.3}'), 'Desktop sidebar rows stay compact');
+});
+
+
+test('Menu 18 public name, number badge and outer brand palette are synchronized', () => {
+  assert.ok(html.includes('aria-label="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Outer Menu 18 label uses the exact new uppercase name');
+  assert.ok(html.includes('title="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Outer navigation exposes the new name accessibly');
+  assert.ok(html.includes('title="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Iframe title should identify the renamed Menu 18');
+  assert.ok(html.includes("companion:{main:'#6D28D9',alt:'#5B21B6'}"), 'Outer panel accent uses the Menu 18 violet palette');
+  assert.ok(html.includes('background:#f3f4f6!important;color:#111827!important'), 'Menu 18 number badge uses a light-gray tile and black numeral');
+  assert.ok(!html.includes('AI Bạn Học Đồng Hành'), 'Former title is not left in outer navigation or iframe fallback');
 });
