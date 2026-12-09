@@ -3764,7 +3764,7 @@ window.returnToDictionaryCharacterStroke=function(context){if(!context?.row)retu
 window.BVTMenu18PracticeHanzi=function({action,word,pinyin='',meaning=''}={}){
  const hanzi=String(word||'').trim();if(!hanzi)return false;const row=[hanzi,'',String(pinyin||''),String(meaning||'')];
  if(action==='speak'){speak(hanzi);return true;}
- if(action==='write'){speak(hanzi);setTimeout(()=>openStrokeModal(row,[...hanzi].find(ch=>/[\\u3400-\\u9fff]/.test(ch))||''),120);return true;}
+ if(action==='write'){speak(hanzi);setTimeout(()=>openStrokeModal(row,[...hanzi].find(ch=>/[\u3400-\u9fff]/.test(ch))||''),120);return true;}
  return false;
 };
 BVT_FUNCTION_COLORS.translate3={main:'#0891b2',alt:'#0e7490'};
