@@ -1,0 +1,65 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const ROOT = path.join(__dirname, '..');
+const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const embedOpen = '<script id="companion-embedded" type="text/plain">';
+const embedStart = html.indexOf(embedOpen);
+assert.ok(embedStart >= 0, 'Menu 18 must remain embedded in index.html');
+const embedEnd = html.indexOf('</script>', embedStart);
+assert.ok(embedEnd > embedStart, 'Menu 18 embedded payload must close');
+const ui = Buffer.from(html.slice(embedStart + embedOpen.length, embedEnd).trim(), 'base64').toString('utf8');
+const moduleOpen = '<script type="module">';
+const moduleStart = ui.indexOf(moduleOpen);
+const moduleEnd = ui.indexOf('</script>', moduleStart);
+assert.ok(moduleStart >= 0 && moduleEnd > moduleStart, 'Menu 18 Supabase module must exist');
+const moduleCode = ui.slice(moduleStart + moduleOpen.length, moduleEnd)
+  .replace('import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.116.0/+esm";', '');
+const worker = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-worker.js'), 'utf8');
+const widget = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-widget.js'), 'utf8');
+const wrangler = fs.readFileSync(path.join(ROOT, 'wrangler.toml'), 'utf8');
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+
+test('Menu 18 authenticated chat module parses and exposes persistent conversation controls', () => {
+  assert.doesNotThrow(() => new AsyncFunction(moduleCode));
+  for (const marker of [
+    'id="chat-new-button"', 'id="chat-conversation-list"', 'id="chat-search"',
+    'id="chat-compose-form"', 'id="chat-status"', 'id="question"',
+    'async function loadChatConversations', 'async function createChatConversation',
+    'async function openChatConversation', 'async function renameChatConversation',
+    'async function deleteChatConversation', 'async function sendMenu18ChatMessage',
+    'menu18_conversations', 'menu18_messages', 'CHAT_WORKER_ENDPOINT',
+    'Authorization":"Bearer "+session.access_token'
+  ]) assert.ok(ui.includes(marker), 'Missing Menu 18 chat behavior: ' + marker);
+  assert.ok(!ui.includes('GEMINI_API_KEY') && !ui.includes('service_role'));
+});
+
+test('Menu 18 chat is responsive and preserves the separate guest chatbot', () => {
+  assert.ok(ui.includes('@media(max-width:850px)'));
+  assert.ok(ui.includes('#chat .chat-workspace'));
+  assert.ok(ui.includes('max-height:52vh'));
+  assert.ok(worker.includes('if (accessToken)'));
+  assert.ok(worker.includes('let historyForModel = Array.isArray(body.history)'));
+  assert.ok(worker.includes('const needsNewsFeed = !authenticated'));
+  assert.ok(widget.includes('https://bvt-ai-tutor.buivanthanh227.workers.dev'));
+  assert.ok(widget.includes('bvt-ai-tutor-history-v1'));
+  assert.ok(!widget.includes('Authorization'));
+});
+
+test('Cloudflare Worker verifies Supabase JWT and persists assistant replies under owner RLS', () => {
+  assert.doesNotThrow(() => new Function(worker.replace('export default {', 'const __worker = {')));
+  for (const marker of [
+    '/auth/v1/user', 'Authorization', 'verifySupabaseUser',
+    'loadAuthenticatedHistory', 'menu18_conversations', 'menu18_messages',
+    'persistAssistantMessage', 'status=eq.complete', 'authenticated.user.id',
+    'Access-Control-Allow-Headers"] = "Content-Type, Authorization"'
+  ]) assert.ok(worker.includes(marker), 'Worker must include ' + marker);
+  assert.ok(worker.includes('text: authenticated ? SYSTEM_INSTRUCTION'));
+  assert.ok(worker.includes('!authenticated && shouldUseVietnamNewsFeed'));
+  assert.ok(!/GEMINI_API_KEY\s*[:=]\s*["'][^"']+["']/.test(worker));
+  assert.ok(wrangler.includes('SUPABASE_URL = "https://xijhdqsfgatzbgimxjuo.supabase.co"'));
+  assert.ok(wrangler.includes('SUPABASE_PUBLISHABLE_KEY = "sb_publishable_'));
+  assert.ok(!/service_role|SUPABASE_SECRET_KEY/i.test(wrangler));
+});

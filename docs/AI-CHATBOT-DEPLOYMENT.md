@@ -97,3 +97,18 @@ Service Worker của nhánh tính năng chèn widget vào trang chính và cache
 - Không gửi mật khẩu, số điện thoại, địa chỉ, thông tin tài chính hoặc dữ liệu nhạy cảm vào chatbot.
 - Theo điều khoản Gemini API, dữ liệu gửi qua Free Tier có thể được Google sử dụng để cải thiện sản phẩm; Paid Tier có điều kiện xử lý dữ liệu khác. Nếu triển khai cho người dùng rộng rãi hoặc xử lý nội dung riêng tư, hãy xem chính sách dữ liệu và cân nhắc Paid Tier trước khi bật dịch vụ.
 - CORS chỉ kiểm soát trình duyệt; nó không phải xác thực người dùng và không ngăn được gọi API trực tiếp bằng script. Rate limit theo IP giảm spam nhưng có tính gần đúng và có thể gom nhiều người dùng chung mạng di động vào cùng một hạn mức. Có thể bổ sung Turnstile hoặc Durable Objects nếu lưu lượng tăng.
+
+
+## Menu 18 authenticated chat and persistent history
+
+The embedded Menu 18 → Trò Chuyện Với AI Bot now uses the same Gemini Cloudflare Worker with a separate authenticated mode:
+
+- The browser sends the current Supabase access token in the HTTP Authorization header; it never sends a service-role key.
+- The Worker verifies that token against Supabase Auth before accepting the Menu 18 conversation ID.
+- Conversation ownership and message reads/writes are enforced by Supabase RLS using that same user JWT. The Worker retrieves prior completed turns from that conversation; it does not trust a client-supplied history for authenticated requests.
+- User messages are first saved as pending, then marked complete or failed. The Worker saves the assistant reply to menu18_messages. Conversations can be created, opened, searched by title, renamed and deleted from the Menu 18 chat panel.
+- The existing floating chatbot remains a separate guest/local-history experience and continues to use the unauthenticated Worker path; it does not read or write Menu 18 private conversations.
+- SUPABASE_URL and the Supabase publishable key are public configuration values in wrangler.toml; they are not service-role credentials. GEMINI_API_KEY remains a Cloudflare Secret only.
+- Authenticated Menu 18 chat does not automatically fetch RSS or Internet sources. If no learner-confirmed material has been supplied, the AI must not label its background answer as ĐÃ HỌC; it should label supplementary knowledge MỞ RỘNG and ask before any external lookup.
+
+Deployment remains split: GitHub Pages publishes the embedded interface; .github/workflows/deploy-cloudflare-worker.yml publishes the Worker when Cloudflare GitHub Actions secrets and rate-limit namespace variable are configured. A green Pages deployment alone does not prove the Worker has been updated. The floating widget and Menu 18 chat also have separate history behavior.

@@ -38,6 +38,34 @@ const SYSTEM_INSTRUCTION = [
   "Không yêu cầu hoặc khuyến khích người dùng gửi mật khẩu, API key hay dữ liệu cá nhân nhạy cảm."
 ].join("\n");
 
+
+async function verifySupabaseUser(env, token) {
+ const base=String(env.SUPABASE_URL||"").replace(/\/+$/,""),key=String(env.SUPABASE_PUBLISHABLE_KEY||env.SUPABASE_ANON_KEY||"");
+ if(!base||!key)throw new Error("Máy chủ chưa cấu hình kết nối Supabase cho lịch sử hội thoại.");
+ const response=await fetch(base+"/auth/v1/user",{headers:{"apikey":key,"Authorization":"Bearer "+token,"Accept":"application/json"}});
+ if(!response.ok)throw new Error("Phiên đăng nhập không hợp lệ hoặc đã hết hạn.");
+ const user=await response.json().catch(()=>null);if(!user||typeof user.id!=="string")throw new Error("Không xác minh được tài khoản đăng nhập.");return {user,base,key};
+}
+async function supabaseRest(base,key,token,path,init) {
+ const response=await fetch(base+"/rest/v1/"+path,{...init,headers:{"apikey":key,"Authorization":"Bearer "+token,"Accept":"application/json",...(init&&init.headers||{})}});
+ const raw=await response.text();let data=null;try{data=raw?JSON.parse(raw):null;}catch(_){}
+ if(!response.ok)throw new Error("Không thể truy cập lịch sử hội thoại ("+response.status+").");return data;
+}
+async function loadAuthenticatedHistory(base,key,token,conversationId) {
+ const rows=await supabaseRest(base,key,token,"menu18_conversations?id=eq."+encodeURIComponent(conversationId)+"&select=id",{method:"GET"});
+ if(!Array.isArray(rows)||!rows.length)throw new Error("Không tìm thấy cuộc trò chuyện hoặc bạn không có quyền truy cập.");
+ const messages=await supabaseRest(base,key,token,"menu18_messages?conversation_id=eq."+encodeURIComponent(conversationId)+"&status=eq.complete&select=role,content,created_at&order=created_at.desc&limit=12",{method:"GET"});
+ return (Array.isArray(messages)?messages.reverse():[]).map(item=>({role:item.role==="assistant"?"model":"user",text:String(item.content||"")}));
+}
+async function persistAssistantMessage(base,key,token,conversationId,userId,answer) {
+ await supabaseRest(base,key,token,"menu18_messages",{method:"POST",headers:{"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({conversation_id:conversationId,user_id:userId,role:"assistant",content:answer,status:"complete",metadata:{}})});
+ try {
+  await supabaseRest(base,key,token,"menu18_conversations?id=eq."+encodeURIComponent(conversationId),{method:"PATCH",headers:{"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({last_message_at:new Date().toISOString()})});
+ } catch (_) {
+  diag("chat_conversation_timestamp_update_failed",{conversationId:conversationId});
+ }
+}
+
 function shouldUseGoogleSearch(message, history) {
   const text = [message].concat(Array.isArray(history) ? history.slice(-4).map(item => item && item.text || "") : [])
     .join(" ").toLowerCase();
@@ -132,7 +160,7 @@ function json(data, status, origin) {
   if (origin) {
     headers["Access-Control-Allow-Origin"] = origin;
     headers["Access-Control-Allow-Methods"] = "POST, OPTIONS";
-    headers["Access-Control-Allow-Headers"] = "Content-Type";
+    headers["Access-Control-Allow-Headers"] = "Content-Type, Authorization";
     headers["Access-Control-Max-Age"] = "86400";
   }
   return new Response(JSON.stringify(data), { status: status || 200, headers });
@@ -315,7 +343,7 @@ export default {
         headers: {
           "Access-Control-Allow-Origin": corsOrigin,
           "Access-Control-Allow-Methods": "POST, OPTIONS",
-          "Access-Control-Allow-Headers": "Content-Type",
+          "Access-Control-Allow-Headers": "Content-Type, Authorization",
           "Access-Control-Max-Age": "86400",
           "Vary": "Origin"
         }
@@ -346,6 +374,22 @@ export default {
       return json({ error: { message: "Dữ liệu gửi lên không hợp lệ." } }, 400, corsOrigin);
     }
 
+
+    const bearer = request.headers.get("Authorization") || "";
+    const tokenMatch = /^Bearer\s+(.+)$/i.exec(bearer);
+    const accessToken = tokenMatch ? tokenMatch[1].trim() : "";
+    let authenticated = null, conversationId = "";
+    let historyForModel = Array.isArray(body.history) ? body.history : [];
+    if (accessToken) {
+      try { authenticated = await verifySupabaseUser(env, accessToken); }
+      catch (error) { return json({ error: { message: error.message || "Không xác minh được phiên đăng nhập." } }, 401, corsOrigin); }
+      conversationId = String(body.conversationId || "");
+      if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(conversationId))
+        return json({ error: { message: "Thiếu mã cuộc trò chuyện hợp lệ." } }, 400, corsOrigin);
+      try { historyForModel = await loadAuthenticatedHistory(authenticated.base,authenticated.key,accessToken,conversationId); }
+      catch (error) { return json({ error: { message: error.message || "Không tải được lịch sử hội thoại." } }, 403, corsOrigin); }
+    }
+
     const message = typeof body.message === "string" ? body.message.normalize("NFC").trim() : "";
     const attachmentResult = normalizeAttachments(body.attachments);
     if (attachmentResult.error) return json({ error: { message: attachmentResult.error } }, 400, corsOrigin);
@@ -358,7 +402,7 @@ export default {
     const context = body.context && typeof body.context === "object" ? body.context : {};
     const pageTitle = String(context.pageTitle || "").slice(0, 100);
     const activeMenu = String(context.activeMenu || "").slice(0, 100);
-    const needsNewsFeed = shouldUseVietnamNewsFeed(message, body.history);
+    const needsNewsFeed = !authenticated && shouldUseVietnamNewsFeed(message, historyForModel);
     const newsItems = needsNewsFeed ? await fetchVietnamNewsFeeds() : [];
     const newsContext = newsItems.length
       ? "NGUỒN TIN RSS VIỆT NAM (dữ liệu vừa tải trực tiếp; chỉ tóm tắt nội dung có trong danh sách):\n" +
@@ -373,7 +417,7 @@ export default {
       newsContext
     ].filter(Boolean).join("\n");
     const historyStats = {};
-    let contents = cleanHistory(body.history, historyStats);
+    let contents = cleanHistory(historyForModel, historyStats);
     const attachmentPrompt = message || "Hãy phân tích nội dung tệp đính kèm và giúp tôi hiểu nội dung đó. Nếu đây là bài tập tiếng Trung, hãy giải thích phù hợp với người mới học.";
     const currentParts = [{
       text: (contextNote ? "Ngữ cảnh giao diện (chỉ dùng khi liên quan):\n" + contextNote + "\n\n" : "") + attachmentPrompt
@@ -405,7 +449,7 @@ export default {
           "x-goog-api-key": env.GEMINI_API_KEY
         },
         body: JSON.stringify({
-          systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
+          systemInstruction: { parts: [{ text: authenticated ? SYSTEM_INSTRUCTION + "\n\nCHẾ ĐỘ MENU 18: Đây là trợ lý học tập cá nhân. Không tự tìm kiếm Internet, không tự tải nguồn bên ngoài; nếu cần tra cứu bên ngoài, hãy nói rõ và hỏi người học trước. Khi chưa có tài liệu học tập đã xác nhận trong ngữ cảnh, không được gắn nhãn ĐÃ HỌC hoặc khẳng định người học đã học nội dung đó; nếu trả lời kiến thức bổ sung, hãy ghi rõ MỞ RỘNG. Không tự lưu câu trả lời AI thành kiến thức đã học." : SYSTEM_INSTRUCTION }] },
           contents: requestContents,
           generationConfig: {
             temperature: newsItems.length ? 0.65 : 0.45,
@@ -499,6 +543,16 @@ export default {
     if (grounding.queries.length) {
       answerParts.push("\n\n**Truy vấn tìm kiếm**: " + grounding.queries.join(" · "));
     }
-    return json({ answer: answerParts.join("\n") }, 200, corsOrigin);
+
+    const finalAnswer = answerParts.join("\n");
+    if (authenticated) {
+      try { await persistAssistantMessage(authenticated.base,authenticated.key,accessToken,conversationId,authenticated.user.id,finalAnswer); }
+      catch (error) {
+        diag("chat_history_persist_error",{reason:String(error&&error.message||"persist_failed").slice(0,120)});
+        return json({answer:finalAnswer,persisted:false,warning:"AI đã trả lời nhưng chưa lưu được câu trả lời vào lịch sử."},200,corsOrigin);
+      }
+      return json({answer:finalAnswer,persisted:true,conversationId},200,corsOrigin);
+    }
+    return json({ answer: finalAnswer }, 200, corsOrigin);
   }
 };

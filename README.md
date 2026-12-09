@@ -40,7 +40,7 @@ Menu 3 hỗ trợ tra cứu hai chiều, đối chiếu Pinyin/thanh điệu, xe
 
 ### Trợ lý AI
 
-Khung chat Trợ lý AI là công cụ bổ sung bên cạnh 17 menu. Widget giao diện chạy ở trình duyệt; yêu cầu được gửi tới Cloudflare Worker riêng để kết nối Gemini. Lịch sử hội thoại của widget được lưu trong bộ nhớ trình duyệt hiện tại. Độ chính xác và khả năng sử dụng phụ thuộc dịch vụ bên ngoài; hãy kiểm tra lại nội dung quan trọng và không gửi dữ liệu nhạy cảm. Xem [hướng dẫn triển khai và quyền riêng tư của AI Tutor](docs/AI-CHATBOT-DEPLOYMENT.md).
+Khung chat nổi Trợ lý AI vẫn lưu lịch sử cục bộ trên trình duyệt. Riêng Menu 18 → Trò Chuyện Với AI Bot dùng Supabase Auth để xác minh tài khoản và lưu lịch sử riêng theo người dùng; AI được gọi qua Cloudflare Worker, không đưa Gemini API key xuống trình duyệt. Khi chưa có tài liệu học tập được xác nhận, câu trả lời mở rộng không được gắn nhãn ĐÃ HỌC. Độ chính xác và khả năng sử dụng phụ thuộc dịch vụ bên ngoài; hãy kiểm tra lại nội dung quan trọng và không gửi dữ liệu nhạy cảm. Xem [hướng dẫn triển khai và quyền riêng tư của AI Tutor](docs/AI-CHATBOT-DEPLOYMENT.md).
 
 ## Sử dụng
 
