@@ -142,6 +142,24 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
   assert.ok(html.includes('title="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Outer navigation exposes the new name accessibly');
   assert.ok(html.includes('title="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Iframe title should identify the renamed Menu 18');
   assert.ok(html.includes("companion:{main:'#6D28D9',alt:'#5B21B6'}"), 'Outer panel accent uses the Menu 18 violet palette');
-  assert.ok(html.includes('background:#f3f4f6!important;color:#111827!important'), 'Menu 18 number badge uses a light-gray tile and black numeral');
+  assert.ok(html.includes('background:#ffffffb8!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important;border:1px solid #17212b30!important'), 'Menu 18 number badge uses the same translucent white tile, dark text and border as the other menus');
+  assert.ok(!html.includes('background:#f3f4f6!important;color:#111827!important'), 'Menu 18 number badge must not use a brighter solid-gray tile');
+  assert.ok(html.includes('#panel-companion{padding:0!important;min-height:0}'), 'Menu 18 outer panel must not force a viewport-height blank area');
+  assert.ok(html.includes('#panel-companion #companion-frame{display:block;width:100%;height:1100px;min-height:0;'), 'Desktop iframe must allow compact login sizing');
+  assert.ok(html.includes('#companion-frame{height:1450px;min-height:0;border-radius:10px}'), 'Mobile iframe must not impose a viewport-sized minimum height');
+  assert.ok(html.includes("event.source!==frame.contentWindow||event.origin!==window.location.origin"), 'Parent accepts resize messages only from the Menu 18 iframe on the same origin');
+  assert.ok(html.includes("data.type!=='bvt-menu18-frame-size'"), 'Parent validates the Menu 18 resize message type');
+  assert.ok(html.includes("Math.max(300,Math.min(650,Math.ceil(height)))"), 'Parent clamps the compact login iframe height to a safe range');
+  assert.ok(ui.includes('function notifyParentFrameSize(loggedIn)'), 'Embedded app reports login state and its compact height');
+  assert.ok(ui.includes('top?.getBoundingClientRect().height')&&ui.includes('auth?.getBoundingClientRect().height'), 'Login iframe height is calculated from visible content');
+  assert.ok(ui.includes('new ResizeObserver('), 'Login iframe height updates if its status/card content changes');
   assert.ok(!html.includes('AI Bạn Học Đồng Hành'), 'Former title is not left in outer navigation or iframe fallback');
+});
+
+
+test('Menu 18 login iframe collapses to the login content and expands after authentication', () => {
+  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:false,height},window.location.origin)'), 'Unauthenticated view reports its content height to the parent');
+  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:true},window.location.origin)'), 'Authenticated view asks the parent to restore the full workspace height');
+  assert.ok(ui.includes('notifyParentFrameSize(loggedIn)'), 'Every auth-state transition recalculates iframe height');
+  assert.ok(html.includes("if(data.loggedIn){frame.style.removeProperty('height');frame.style.removeProperty('min-height');return;}"), 'Parent restores the normal workspace iframe height after login');
 });
