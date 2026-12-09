@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify that retired Menu 18 is absent and Menu 3 owns the sentence mapper."""
+"""Verify the renamed integrated Menu 18 and independent Menu 3 sentence mapper."""
 from pathlib import Path
 import json
 import re
@@ -33,7 +33,7 @@ menu18_markers = (
     'id="panel-companion"',
     'id="companion-frame"',
     'id="companion-embedded"',
-    'AI BẠN HỌC',
+    'AI BOT, BẠN HỌC ĐỒNG HÀNH',
 )
 for marker in menu18_markers:
     if marker not in html:
