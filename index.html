@@ -3792,6 +3792,7 @@ function switchTab(tab){if(typeof clearReadAsrStatus==='function'&&arguments[0]!
  const accent=BVT_FUNCTION_COLORS[tab]||BVT_FUNCTION_COLORS.dict;
  document.documentElement.style.setProperty('--red',accent.main);
  document.documentElement.style.setProperty('--red2',accent.alt);
+ document.documentElement.style.setProperty('--menu-toggle-color',accent.main||accent.alt||'#b91c1c');
  const activePanel=$('panel-'+panelTab);
  if(activePanel){activePanel.style.setProperty('--red',accent.main);activePanel.style.setProperty('--red2',accent.alt);}
  if(tab==='number')loadEmbeddedNumberPractice();
@@ -10173,6 +10174,25 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 }
 </style>
 
+<style id="bvt-mobile-menu-toggle-and-menu18-login-gap-v1">
+/* Mobile menu toggle follows the selected function's own palette across all 18 menus. */
+@media(max-width:700px){
+ html body .app-shell .menu-toggle{
+  background:var(--menu-toggle-color,#b91c1c)!important;
+  border-color:color-mix(in srgb,var(--menu-toggle-color,#b91c1c) 82%,#111)!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  text-shadow:0 1px 1px #0003!important
+ }
+ html body .app-shell .menu-toggle:active{
+  background:var(--menu-toggle-color,#b91c1c)!important;
+  filter:brightness(.9)
+ }
+}
+/* The signed-out Menu 18 view should end close to the attribution line. */
+html[data-active-tab="companion"] body .app-shell>main{padding-bottom:0!important}
+html[data-active-tab="companion"] body #app-footer-meta{margin-top:0!important;padding-top:5px!important}
+html[data-active-tab="companion"] body #app-footer-meta .bvt-footer-credit-line-v2{margin:0!important}
+</style>
 <style id="bvt-menu18-distinct-color-and-size">
 /* Menu 18 uses the same deep-violet identity in the outer navigation and its embedded workspace. */
 html body .app-shell #main-tabs .tab[data-tab="companion"]{--menu-color:#6d28d9!important;background:#6d28d9!important;border:1px solid #6d28d9!important;color:#fff!important}
