@@ -134,7 +134,7 @@ test('Menu 18 active category drives pastel banner and function colors with comp
   assert.ok(ui.includes('.today-nav-top button[data-page="home"],.today-nav-bottom button[data-page="home"]{--feature:#6d28d9;--feature-dark:#5b21b6;--feature-soft:#ede9fe}'), 'Both top and bottom Hôm nay navigation strips use the same violet palette');
   assert.ok(ui.includes('.auth-screen{min-height:0;min-height:initial;padding:12px 14px 18px;align-items:flex-start;background:#f7f4fc}'), 'The login card starts near the top instead of centering inside a tall iframe');
   assert.ok(ui.includes('<title>AI BOT, BẠN HỌC ĐỒNG HÀNH — MENU 18</title>'), 'The embedded browser title uses the new Menu 18 name');
-  assert.ok(ui.includes('<div class="brand">AI BOT, BẠN HỌC ĐỒNG HÀNH</div>'), 'The embedded header uses the new Menu 18 name');
+  assert.ok(ui.includes('<div class="brand"><span class="menu18-number" aria-label="Menu 18">18</span><span>AI BOT, BẠN HỌC ĐỒNG HÀNH</span></div>'), 'The embedded header shows the Menu 18 number badge followed by the new name');
   assert.ok(!ui.includes('AI BẠN HỌC ĐỒNG HÀNH'), 'The former Menu 18 brand name is not shown inside the embedded app');
   assert.ok(ui.includes('.account-email{color:#fff!important;background:#37205d'), 'Account name stays white with readable contrast');
   assert.ok(ui.includes('body[data-active-page="home"] .today-nav-bottom{position:static'), 'Home navigation follows the dashboard instead of leaving a large gap');
