@@ -9,6 +9,8 @@ region = "gcp:us-central1"
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 ALLOWED_ORIGIN = "https://buivanthanh227-png.github.io"
+SUPABASE_URL = "https://xijhdqsfgatzbgimxjuo.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_oRKkIFTng56mynqD7PbyCg_E5Yads3s"
 
 [[ratelimits]]
 name = "CHAT_RATE_LIMITER"
