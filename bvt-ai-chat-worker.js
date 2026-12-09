@@ -469,7 +469,7 @@ export default {
       "Thời gian hiện tại tại Việt Nam (Asia/Ho_Chi_Minh): " + vietnamCurrentTime(),
       pageTitle ? "Tiêu đề trang: " + pageTitle : "",
       activeMenu ? "Menu đang mở: " + activeMenu : "",
-      learnerKnowledgeContext ? "KHO KIẾN THỨC CÁ NHÂN ĐƯỢC TẢI TỪ SUPABASE THEO ĐÚNG TÀI KHOẢN ĐANG ĐĂNG NHẬP:\\n" + learnerKnowledgeContext : "",
+      learnerKnowledgeContext ? "KHO KIẾN THỨC CÁ NHÂN ĐƯỢC TẢI TỪ SUPABASE THEO ĐÚNG TÀI KHOẢN ĐANG ĐĂNG NHẬP:\n" + learnerKnowledgeContext : "",
       newsContext
     ].filter(Boolean).join("\n");
     const historyStats = {};
