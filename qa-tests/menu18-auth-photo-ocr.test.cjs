@@ -149,7 +149,7 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
   assert.ok(html.includes('#companion-frame{height:1450px;min-height:0;border-radius:10px}'), 'Mobile iframe must not impose a viewport-sized minimum height');
   assert.ok(html.includes("event.source!==frame.contentWindow||(event.origin!==window.location.origin&&event.origin!=='null')"), 'Parent accepts resize messages only from the Menu 18 iframe and supports opaque srcdoc origins');
   assert.ok(html.includes("data.type!=='bvt-menu18-frame-size'"), 'Parent validates the Menu 18 resize message type');
-  assert.ok(html.includes("Math.max(300,Math.min(650,Math.ceil(height)))"), 'Parent clamps the compact login iframe height to a safe range');
+  assert.ok(html.includes('const maxHeight=data.loggedIn?6000:650'), 'Parent clamps login and signed-in iframe heights to separate safe ranges');
   assert.ok(ui.includes('function notifyParentFrameSize(loggedIn)'), 'Embedded app reports login state and its compact height');
   assert.ok(ui.includes('top?.getBoundingClientRect().height')&&ui.includes('auth?.getBoundingClientRect().height'), 'Login iframe height is calculated from visible content');
   assert.ok(ui.includes('new ResizeObserver('), 'Login iframe height updates if its status/card content changes');
@@ -159,10 +159,10 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
 
 test('Menu 18 login iframe collapses to the login content and expands after authentication', () => {
   assert.ok(ui.includes("const parentTargetOrigin=window.location.origin==='null'?'*':window.location.origin"), 'Opaque srcdoc uses a valid parent message target origin');
-  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:false,height},parentTargetOrigin)'), 'Unauthenticated view reports its content height to the parent');
-  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:true},parentTargetOrigin)'), 'Authenticated view asks the parent to restore the full workspace height');
+  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:!!loggedIn,height},parentTargetOrigin)'), 'Both authenticated and unauthenticated views report measured content height to the parent');
+  assert.ok(ui.includes('layoutBottom=(layout?.getBoundingClientRect().bottom||0)+window.scrollY'), 'Authenticated view reports the actual workspace bottom');
   assert.ok(ui.includes('notifyParentFrameSize(loggedIn)'), 'Every auth-state transition recalculates iframe height');
-  assert.ok(html.includes("if(data.loggedIn){frame.style.removeProperty('height');frame.style.removeProperty('min-height');return;}"), 'Parent restores the normal workspace iframe height after login');
+  assert.ok(html.includes("const maxHeight=data.loggedIn?6000:650"), 'Parent applies a measured height after login instead of restoring the fixed iframe height');
 });
 
 
