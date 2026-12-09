@@ -8745,10 +8745,10 @@ const mo=new MutationObserver(records=>{for(const rec of records)for(const node 
  };
  window.BVTDeleteMenu18Vocabulary=async function({word,all=false}={}){
   const rows=(await allItems()).filter(item=>item&&item.kind==='text'&&/^(?:Từ vựng OCR ·|Danh sách từ vựng OCR ·)/.test(String(item.title||'')));let removed=0;
-  for(const item of rows){const blocks=String(item.text||'').split(/\\n\\s*\\n/).map(part=>part.trim()).filter(Boolean);
+  for(const item of rows){const blocks=String(item.text||'').split(/\n\s*\n/).map(part=>part.trim()).filter(Boolean);
    if(all){removed+=blocks.length;await storeRequest('readwrite','delete',item.id);continue;}
-   const kept=blocks.filter(part=>(part.split(/\\r?\\n/)[0]||'').trim()!==String(word||'').trim());removed+=blocks.length-kept.length;
-   if(kept.length===blocks.length)continue;if(!kept.length)await storeRequest('readwrite','delete',item.id);else{item.text=kept.join('\\n\\n');item.size=new Blob([item.text]).size;await storeRequest('readwrite','put',item);}
+   const kept=blocks.filter(part=>(part.split(/\r?\n/)[0]||'').trim()!==String(word||'').trim());removed+=blocks.length-kept.length;
+   if(kept.length===blocks.length)continue;if(!kept.length)await storeRequest('readwrite','delete',item.id);else{item.text=kept.join('\n\n');item.size=new Blob([item.text]).size;await storeRequest('readwrite','put',item);}
   }await refresh();return {removed};
  };
  window.BVTSavePersonalStudyText=async function({title,text,note}={}){
