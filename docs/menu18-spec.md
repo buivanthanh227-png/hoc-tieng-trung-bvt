@@ -186,3 +186,10 @@ Phải đánh giá giới hạn miễn phí, điều kiện duy trì và hạn m
 Chuyển bước khi người dùng đã rà soát các luồng chính, quy tắc xác nhận kiến thức, chính sách AI/Internet, mô hình dữ liệu nhiều tài khoản, phương án bảo mật, tính khả thi miễn phí và bộ tiêu chí nghiệm thu.
 
 **Nguyên tắc xuyên suốt:** thử nghiệm với một tài khoản trước, nhưng nền tảng phải tách biệt dữ liệu theo từng tài khoản và sẵn sàng mở rộng về sau.
+
+
+## 13. Menu 18 number badge and login iframe spacing correction (2026-12-09)
+- Menu 18 number badge must use the same shared style as other navigation badges: translucent white `#ffffffb8`, dark numeral `#17212b`, border `#17212b30`.
+- When signed out, shrink the iframe to the measured height of the embedded top header and login card. Do not leave a 1450px blank iframe or a viewport-sized min-height between login and the outer app footer/attribution line.
+- On successful login, restore the normal full workspace iframe height; preserve the current authenticated app layout.
+- Resize messages must be accepted only from the exact Menu 18 iframe and same origin, with a bounded login height.
