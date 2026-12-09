@@ -58,7 +58,7 @@ async function loadAuthenticatedHistory(base,key,token,conversationId) {
  return (Array.isArray(messages)?messages.reverse():[]).map(item=>({role:item.role==="assistant"?"model":"user",text:String(item.content||"")}));
 }
 function knowledgeText(value, limit) {
- return String(value == null ? "" : value).replace(/[\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F]/g," ").trim().slice(0,limit);
+ return String(value == null ? "" : value).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g," ").trim().slice(0,limit);
 }
 async function loadAuthenticatedKnowledge(base,key,token,userId) {
  const owner=encodeURIComponent(userId);
@@ -80,15 +80,15 @@ async function loadAuthenticatedKnowledge(base,key,token,userId) {
   if(profile.learning_goals)fields.push("Mục tiêu học: "+knowledgeText(profile.learning_goals,500));
   if(profile.weekly_schedule&&Object.keys(profile.weekly_schedule).length)fields.push("Lịch học: "+knowledgeText(JSON.stringify(profile.weekly_schedule),700));
   if(profile.preferences&&Object.keys(profile.preferences).length)fields.push("Ưu tiên học tập: "+knowledgeText(JSON.stringify(profile.preferences),700));
-  if(fields.length)sections.push("HỒ SƠ NGƯỜI HỌC\\n"+fields.join("\\n"));
+  if(fields.length)sections.push("HỒ SƠ NGƯỜI HỌC\n"+fields.join("\n"));
  }
  const words=byKind.vocabulary&&Array.isArray(byKind.vocabulary.data)?byKind.vocabulary.data:[];
  if(words.length){
-  sections.push("TỪ VỰNG NGƯỜI HỌC ĐÃ LƯU TRONG KHO MENU 18 (dùng làm vốn từ ưu tiên khi hội thoại/luyện tập):\\n"+
+  sections.push("TỪ VỰNG NGƯỜI HỌC ĐÃ LƯU TRONG KHO MENU 18 (dùng làm vốn từ ưu tiên khi hội thoại/luyện tập):\n"+
    words.map((item,index)=>(index+1)+". "+knowledgeText(item.hanzi,60)+
     (item.traditional?" | Phồn thể: "+knowledgeText(item.traditional,60):"")+
     (item.pinyin?" | Pinyin: "+knowledgeText(item.pinyin,100):"")+
-    (item.meaning?" | Nghĩa: "+knowledgeText(item.meaning,400):"")).join("\\n"));
+    (item.meaning?" | Nghĩa: "+knowledgeText(item.meaning,400):"")).join("\n"));
  }
  const documents=byKind.documents&&Array.isArray(byKind.documents.data)?byKind.documents.data:[];
  const usableDocs=documents.filter(item=>typeof item.extracted_text==="string"&&item.extracted_text.trim());
@@ -101,13 +101,13 @@ async function loadAuthenticatedKnowledge(base,key,token,userId) {
    if(!content)return;
    remaining-=content.length;
    docParts.push((index+1)+". "+knowledgeText(item.original_name||"Tài liệu học tập",160)+
-    (item.project_name?" | Chủ đề: "+knowledgeText(item.project_name,120):"")+"\\n"+content);
+    (item.project_name?" | Chủ đề: "+knowledgeText(item.project_name,120):"")+"\n"+content);
   });
-  if(docParts.length)sections.push("TRÍCH XUẤT TỪ TÀI LIỆU CÁ NHÂN ĐÃ LƯU (nguồn tham khảo; chỉ coi là nội dung ĐÃ HỌC nếu tài liệu/mục đã được người học xác nhận):\\n"+docParts.join("\\n\\n"));
+  if(docParts.length)sections.push("TRÍCH XUẤT TỪ TÀI LIỆU CÁ NHÂN ĐÃ LƯU (nguồn tham khảo; chỉ coi là nội dung ĐÃ HỌC nếu tài liệu/mục đã được người học xác nhận):\n"+docParts.join("\n\n"));
  }
  results.filter(item=>item.error).forEach(item=>diag("learner_knowledge_source_unavailable",{source:item.kind}));
  diag("learner_knowledge_loaded",{profile:!!profile,vocabularyCount:words.length,documentCount:usableDocs.length});
- return sections.join("\\n\\n").slice(0,16000);
+ return sections.join("\n\n").slice(0,16000);
 }
 
 async function persistAssistantMessage(base,key,token,conversationId,userId,answer) {
