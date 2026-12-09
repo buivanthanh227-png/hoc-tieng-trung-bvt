@@ -59,7 +59,11 @@ async function loadAuthenticatedHistory(base,key,token,conversationId) {
 }
 async function persistAssistantMessage(base,key,token,conversationId,userId,answer) {
  await supabaseRest(base,key,token,"menu18_messages",{method:"POST",headers:{"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({conversation_id:conversationId,user_id:userId,role:"assistant",content:answer,status:"complete",metadata:{}})});
- await supabaseRest(base,key,token,"menu18_conversations?id=eq."+encodeURIComponent(conversationId),{method:"PATCH",headers:{"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({last_message_at:new Date().toISOString()})});
+ try {
+  await supabaseRest(base,key,token,"menu18_conversations?id=eq."+encodeURIComponent(conversationId),{method:"PATCH",headers:{"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({last_message_at:new Date().toISOString()})});
+ } catch (_) {
+  diag("chat_conversation_timestamp_update_failed",{conversationId:conversationId});
+ }
 }
 
 function shouldUseGoogleSearch(message, history) {
