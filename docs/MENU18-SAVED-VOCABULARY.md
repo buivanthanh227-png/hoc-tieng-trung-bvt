@@ -22,6 +22,8 @@ Bảng `public.menu18_saved_vocabulary` (file `supabase/migrations/2026120912000
 ## Dữ liệu cũ
 Các từ đã lưu bằng cách cũ (trong thư viện cá nhân, tiêu đề bắt đầu bằng “Từ vựng OCR ·” hoặc “Từ điển Menu 1 ·”) **không bị xóa và không bị chuyển**. Chúng không còn hiển thị trong Menu 18. Nếu cần, có thể làm một bước nhập thủ công riêng sau này.
 
+Bốn tài liệu ảnh đã có trong kho Menu 18 (mã 005–008) được sửa nhãn nguồn từ `menu 2` sang `menu18`; ảnh và nội dung OCR không bị thay đổi. AI chỉ lấy tài liệu có nhãn `menu18`.
+
 ## Ranh giới dữ liệu giữa các menu
 - Menu 18 được phép đọc nguồn dùng chung của Menu 1/2 (ví dụ từ điển, bộ phân tích OCR) theo chiều chỉ-đọc khi cần.
 - Không được ghi từ vựng, ảnh, OCR, hội thoại, hồ sơ hoặc dữ liệu học tập riêng của Menu 18 sang Menu 1–17.
