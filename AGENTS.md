@@ -41,3 +41,6 @@ Before inspecting or changing application code, read:
 - Menu 18's shared brand palette is deep violet: primary `#6D28D9`, active/darker `#5B21B6`, and pale surface `#EDE9FE`. Keep the outer menu, selected category/navigation, dashboard banner, and related visual surfaces coherent.
 - The outer Menu 18 number badge must match the other menu badges: light-gray background, black numeral, not white text on a transparent tile.
 - On mobile, the login card must start near the top of the embedded view; do not vertically center it inside a tall iframe or add large blank space above and below it.
+
+- Menu 18 number badge must match the other menu badges exactly: translucent white `#ffffffb8`, dark text `#17212b`, border `#17212b30`. Do not use a solid pale-gray tile.
+- The Menu 18 iframe must collapse to the measured visible login header + login form height while signed out; remove forced viewport min-heights from the outer panel and iframe. After authentication, restore the normal full workspace iframe height. The parent may accept resize messages only from its own Menu 18 iframe and same origin.
