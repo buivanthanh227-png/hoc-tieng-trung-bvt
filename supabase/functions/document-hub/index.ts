@@ -252,7 +252,7 @@ Deno.serve(async (req: Request) => {
       const parsed = parseCode(body.document_code);
       if (!parsed) return json(req, { error: "Mã tài liệu không hợp lệ." }, 400);
       const { data: doc, error: lookupError } = await supabase.from("documents").select("id,document_code,storage_path")
-        .eq("owner_id", user.id).eq("id", parsed.id).maybeSingle();
+        .eq("owner_id", user.id).eq("id", parsed.id).contains("tags", ["menu18"]).maybeSingle();
       if (lookupError) throw lookupError;
       if (!doc || doc.document_code !== parsed.code) return json(req, { error: "Không tìm thấy đúng tài liệu." }, 404);
       const { error: removeError } = await supabase.storage.from("documents").remove([doc.storage_path]);
