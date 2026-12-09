@@ -70,6 +70,8 @@ test('Menu 18 authenticated AI retrieves the signed-in learner profile, saved vo
     'menu18_profiles?user_id=eq.',
     'menu18_saved_vocabulary?user_id=eq.',
     'documents?owner_id=eq.',
+    'documents?owner_id=eq.',
+    'tags=cs.%7Bmenu18%7D',
     'select=hanzi,traditional,pinyin,meaning,created_at',
     'select=original_name,project_name,tags,extracted_text,created_at',
     'learnerKnowledgeContext = await loadAuthenticatedKnowledge',
