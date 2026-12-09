@@ -266,3 +266,10 @@ When product decisions change:
 - The number 18 on the outer navigation must use the same badge treatment as menus 1–17: light-gray tile with black numeral.
 - The login view must not vertically center the login card in a tall embedded iframe. On mobile, place the form near the top with compact padding and no large blank bands above/below; preserve the current email/password login behavior.
 - The 2026-12-09 code change updates the embedded page title/header, outer menu label, iframe title/fallback, brand palette and login spacing. Verify GitHub Actions and Production before treating it as deployed.
+
+
+### Login iframe spacing correction (2026-12-09)
+- The mobile iframe previously used a fixed 1450px height plus viewport-sized minimum height even when signed out, leaving a large blank region between the login form and the app attribution/footer.
+- The outer panel and iframe now have no forced minimum height. The embedded login view reports the measured header + authentication-card height to the parent, which resizes the iframe to that content (bounded to 300–650px). On authentication, it requests restoration of the normal full workspace iframe height. A ResizeObserver keeps the login size correct if the status/card height changes.
+- The parent accepts resize messages only when `event.source` is the exact Menu 18 iframe and `event.origin` matches the current site origin.
+- The Menu 18 number badge now exactly matches the common menu badge surface: `#ffffffb8`, text `#17212b`, border `#17212b30`; it no longer uses solid `#f3f4f6`.
