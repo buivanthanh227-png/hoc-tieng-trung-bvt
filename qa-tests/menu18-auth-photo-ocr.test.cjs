@@ -81,3 +81,31 @@ test('Menu 18 uses Menu 2 dictionary output and offers copy plus add-to-learning
   assert.ok(ui.includes('max-height:190px'), 'Document list must be bounded on mobile');
   assert.ok(ui.includes('ocr-vocab-list'), 'Recognized words must render as vocabulary cards');
 });
+
+test('Menu 18 compact login and dashboard use mirrored synchronized navigation', () => {
+  for (const removed of [
+    'KHU VỰC CÁ NHÂN · ĐĂNG NHẬP VÀ KHO TÀI LIỆU RIÊNG TƯ',
+    'Đăng nhập Menu 18',
+    'Giai đoạn thử nghiệm chỉ tài khoản được cấp mới sử dụng được.',
+    'Tài khoản đã xác minh đang có trong hệ thống:',
+    'Chào bạn, hôm nay học gì?',
+    'Mỗi ngày một chút, tích lũy thành tiến bộ.',
+    'GÓC HỌC TẬP CỦA BẠN',
+    '✦ Bạn Học Đồng Hành AI',
+    'Học cùng kiến thức của bạn, ghi nhớ lỗi sai và nhắc ôn đúng lúc.',
+    'Bắt đầu học',
+  ]) {
+    assert.ok(!ui.includes(removed), 'Removed Menu 18 copy must stay absent: ' + removed);
+  }
+  assert.ok(ui.includes('Đăng nhập để truy cập kho tài liệu và hồ sơ học tập cá nhân'));
+  assert.equal((ui.match(/<button class="(?:nav )?active" data-page="home"/g) || []).length, 3, 'sidebar plus two mirrored bars must be present');
+  assert.ok(ui.includes('aria-label="Điều hướng Menu 18 phía trên"'));
+  assert.ok(ui.includes('aria-label="Điều hướng Menu 18 phía dưới"'));
+  assert.ok(ui.includes('.layout[hidden]~.today-nav-bottom{display:none!important}'), 'Navigation stays hidden on the login screen');
+  assert.ok(ui.includes("x.setAttribute('aria-pressed',String(selected))"), 'All copies must share active and accessible selection state');
+  assert.ok(ui.includes('menu18-compact-dashboard-and-mirrored-navigation'));
+  assert.ok(ui.includes('@media(max-height:650px)'));
+  assert.ok(ui.includes('@media(max-width:370px)'));
+  assert.ok(ui.includes('signInWithPassword'), 'Supabase authentication must remain in place');
+  assert.ok(ui.includes('recognizeDocument(code)'), 'OCR workflow must remain in place');
+});
