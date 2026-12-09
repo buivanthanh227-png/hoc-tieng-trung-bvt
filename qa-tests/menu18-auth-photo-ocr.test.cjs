@@ -126,6 +126,7 @@ test('Menu 18 active category drives pastel banner and function colors with comp
   assert.ok(ui.includes('.panel.active .heading h1{color:var(--feature-dark)}'), 'Category title uses its feature color');
   assert.ok(ui.includes('.panel.active .banner{background:var(--feature-soft)}'), 'Any in-panel banner follows the active pastel theme');
   assert.ok(ui.includes('.panel#home .banner{background:var(--feature-soft)}'), 'The home dashboard banner uses the same violet family as Menu 18');
+  assert.ok(ui.includes('.today-nav-top button[data-page="home"],.today-nav-bottom button[data-page="home"]{--feature:#6d28d9;--feature-dark:#5b21b6;--feature-soft:#ede9fe}'), 'Both top and bottom Hôm nay navigation strips use the same violet palette');
   assert.ok(ui.includes('.auth-screen{min-height:0;min-height:initial;padding:12px 14px 18px;align-items:flex-start;background:#f7f4fc}'), 'The login card starts near the top instead of centering inside a tall iframe');
   assert.ok(ui.includes('<title>AI BOT, BẠN HỌC ĐỒNG HÀNH — MENU 18</title>'), 'The embedded browser title uses the new Menu 18 name');
   assert.ok(ui.includes('<div class="brand">AI BOT, BẠN HỌC ĐỒNG HÀNH</div>'), 'The embedded header uses the new Menu 18 name');
