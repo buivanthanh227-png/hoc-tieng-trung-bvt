@@ -1,10 +1,12 @@
 # Menu 18 – Đặc tả chức năng và định hướng triển khai
 
-> Tài liệu làm việc cho Menu 18 – AI Bạn Học Đồng Hành, tích hợp trong website Học Tiếng Trung BVT.
+> Tài liệu làm việc cho Menu 18 – AI BOT, BẠN HỌC ĐỒNG HÀNH, tích hợp trong website Học Tiếng Trung BVT.
 >
 > **Quy tắc phiên bản:** Menu 18 không có version riêng. Mọi thay đổi sử dụng chung số phiên bản website Học Tiếng Trung BVT.
 
 ## 1. Mục tiêu và phạm vi
+
+**Tên hiển thị chính thức:** AI BOT, BẠN HỌC ĐỒNG HÀNH (viết hoa toàn bộ, giữ dấu phẩy). Bảng màu dùng chung: tím đậm `#6D28D9`, tím trạng thái chọn `#5B21B6`, nền tím nhạt `#EDE9FE`. Số 18 trên thanh menu chính phải là chữ đen trong ô xám nhạt giống các menu 1–17. Trên điện thoại, màn hình đăng nhập đặt gần đầu khung nhúng, không căn giữa theo chiều dọc trong iframe cao.
 
 Menu 18 là trợ lý học tiếng Trung cá nhân có khả năng sử dụng kho kiến thức do người học cung cấp, ghi nhận lỗi sai đã xác nhận, theo dõi tiến độ và đề xuất kế hoạch ôn tập.
 
