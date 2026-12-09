@@ -27,6 +27,15 @@ test('Menu 18 authentication, private photo workflow and in-place OCR are syntac
     'id="auth-screen"',
     'id="document-files"',
     'id="ocr-review-card"',
+    'id="ocr-vocab-list"',
+    'id="ocr-vocab-summary"',
+    'data-copy-vocab',
+    'data-add-vocab',
+    'async function segmentRecognizedText()',
+    'async function waitForMenu2Dictionary()',
+    'id="ocr-copy-all"',
+    'id="ocr-resegment-button"',
+    'id="ocr-source-preview"',
   ]) {
     assert.ok(ui.includes(marker), 'Menu 18 must include ' + marker);
   }
@@ -57,4 +66,13 @@ test('Menu 18 prototype metrics and lists do not contain invented learner data',
   for (const fake of ['>128</div>', '>12</div>', '>95 phút</div>', 'Phân biệt 你 và 您 giúp tôi.', 'Trật tự từ trong câu hỏi']) {
     assert.ok(!ui.includes(fake), 'Invented demo data must be absent: ' + fake);
   }
+});
+
+test('Menu 18 uses Menu 2 dictionary output and offers copy plus add-to-learning-library actions', () => {
+  assert.ok(html.includes('window.BVTMenu18OCR='), 'Parent page must expose the existing Menu 2 OCR dictionary tokenizer');
+  assert.ok(html.includes('window.BVTSavePersonalStudyText='), 'Personal learning library must expose a save method to the same-origin iframe');
+  assert.ok(ui.includes('window.parent.BVTMenu18OCR'), 'Menu 18 must call the parent Menu 2 dictionary');
+  assert.ok(ui.includes('window.parent.BVTSavePersonalStudyText'), 'Menu 18 add-to-library action must call the personal library');
+  assert.ok(ui.includes('max-height:190px'), 'Document list must be bounded on mobile');
+  assert.ok(ui.includes('ocr-vocab-list'), 'Recognized words must render as vocabulary cards');
 });
