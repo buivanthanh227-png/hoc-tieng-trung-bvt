@@ -17,7 +17,7 @@
 
 ## 2. Product vision
 
-Menu 18 — “AI Bạn Học Đồng Hành” should become a private learning workspace built around the learner's own material, not a generic chatbot.
+Menu 18 — **AI BOT, BẠN HỌC ĐỒNG HÀNH** — is a private learning workspace built around the learner's own material, not a generic chatbot.
 
 Intended capabilities:
 - Private learner knowledge base containing photographed notes, printed pages, handwritten Chinese, PDFs, Word documents, vocabulary, grammar, example sentences and teacher notes.
@@ -256,3 +256,13 @@ When product decisions change:
 - Add a dated decision note explaining what changed and why.
 - Keep historical notes clearly marked as historical.
 - Never overwrite uncertainty with an unsupported claim.
+
+
+## 12. Confirmed naming and visual decision (2026-12-09)
+
+- Menu 18's exact public-facing name is **AI BOT, BẠN HỌC ĐỒNG HÀNH**. Use uppercase exactly, including the comma, in the main navigation, embedded page title/header, iframe accessibility title, fallback/error copy, and all related product documentation.
+- Keep technical identifiers such as `companion`, `companion-frame`, and `BVTMenu18` stable; the rename is a user-facing identity change, not a data/schema migration.
+- Unified brand colors: primary violet `#6D28D9`, darker active state `#5B21B6`, pale surface `#EDE9FE`. The Menu 18 selected menu card, embedded dashboard banner, selected “Hôm nay” navigation/category, and related accents must use this shared palette rather than gray/blue mismatches.
+- The number 18 on the outer navigation must use the same badge treatment as menus 1–17: light-gray tile with black numeral.
+- The login view must not vertically center the login card in a tall embedded iframe. On mobile, place the form near the top with compact padding and no large blank bands above/below; preserve the current email/password login behavior.
+- The 2026-12-09 code change updates the embedded page title/header, outer menu label, iframe title/fallback, brand palette and login spacing. Verify GitHub Actions and Production before treating it as deployed.
