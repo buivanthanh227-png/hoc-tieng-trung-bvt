@@ -12,6 +12,9 @@ const ui = Buffer.from(embeddedMatch[1].trim(), 'base64').toString('utf8');
 const moduleMatch = ui.match(/<script type="module">([\s\S]*?)<\/script>/);
 assert.ok(moduleMatch, 'Menu 18 must load its authenticated client module');
 const moduleCode = moduleMatch[1].replace(/^\s*import\s+[\s\S]*?;\s*/, '');
+const documentHub = fs.readFileSync(path.join(__dirname, '..', 'supabase/functions/document-hub/index.ts'), 'utf8');
+const listDocuments = fs.readFileSync(path.join(__dirname, '..', 'supabase/functions/list-documents/index.ts'), 'utf8');
+const saveOcr = fs.readFileSync(path.join(__dirname, '..', 'supabase/functions/save-ocr/index.ts'), 'utf8');
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 
 test('Menu 18 authentication, private photo workflow and in-place OCR are syntactically valid', () => {
@@ -208,4 +211,10 @@ test('Menu 18 signed-in workspace reports its real content height instead of the
   assert.ok(ui.includes('document.body.classList.toggle("menu18-session-active",loggedIn)'), 'Compact workspace rules apply only after sign-in');
   assert.ok(html.includes('const maxHeight=data.loggedIn?6000:650'), 'Parent iframe accepts the measured signed-in height rather than restoring 1,100/1,450px defaults');
   assert.ok(html.includes("frame.style.height=Math.max(300,Math.min(maxHeight,Math.ceil(height)))+'px'"), 'Parent applies the measured height with safe bounds');
+});
+test('Menu 18 document endpoints expose only the authenticated user records tagged menu18', () => {
+  assert.ok(documentHub.includes('concat(["menu18"])'), 'uploads must be force-tagged as Menu 18 documents');
+  assert.equal(documentHub.split('contains("tags", ["menu18"])').length - 1, 5, 'list/read/range/download/delete must all be scoped to Menu 18');
+  assert.ok(listDocuments.includes('.contains("tags", ["menu18"])'), 'document listing must not leak other menu documents into Menu 18');
+  assert.ok(saveOcr.includes('.contains("tags", ["menu18"])'), 'OCR text can only be saved to a Menu 18 document');
 });
