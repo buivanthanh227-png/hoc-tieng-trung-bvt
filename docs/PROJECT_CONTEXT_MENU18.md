@@ -273,3 +273,13 @@ When product decisions change:
 - The outer panel and iframe now have no forced minimum height. The embedded login view reports the measured header + authentication-card height to the parent, which resizes the iframe to that content (bounded to 300–650px). On authentication, it requests restoration of the normal full workspace iframe height. A ResizeObserver keeps the login size correct if the status/card height changes.
 - The parent accepts resize messages only when `event.source` is the exact Menu 18 iframe and `event.origin` matches the current site origin.
 - The Menu 18 number badge now exactly matches the common menu badge surface: `#ffffffb8`, text `#17212b`, border `#17212b30`; it no longer uses solid `#f3f4f6`.
+
+
+## 2026-12-09 — Menu 18 AI chat connection
+
+- Added persistent Menu 18 chat UI in the existing embedded page: create/open/search-by-title/rename/delete conversations, display messages and send questions.
+- Authenticated chat sends the Supabase access token to the existing Cloudflare Worker. The Worker validates the token with Supabase Auth and uses the user's JWT plus publishable key for RLS-scoped conversation/message reads and writes; no service-role key is exposed.
+- Menu 18 user prompts are saved pending, then marked complete/failed. Assistant responses are stored in menu18_messages by the Worker. Prior completed turns are retrieved from the same owner-scoped conversation; client-supplied history is ignored for authenticated calls.
+- The guest floating chatbot retains its separate localStorage history and unauthenticated Worker mode.
+- Authenticated Menu 18 chat does not automatically fetch RSS/web sources. With no learner-confirmed documents in context, it must not claim content is ĐÃ HỌC; supplementary knowledge is MỞ RỘNG and external lookup requires permission.
+- Deployment and authenticated browser behavior must still be verified. A commit or Pages success does not establish Cloudflare Worker deployment or successful Gemini response.
