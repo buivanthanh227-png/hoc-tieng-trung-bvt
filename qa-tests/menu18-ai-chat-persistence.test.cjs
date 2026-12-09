@@ -18,6 +18,7 @@ assert.ok(moduleStart >= 0 && moduleEnd > moduleStart, 'Menu 18 Supabase module 
 const moduleCode = ui.slice(moduleStart + moduleOpen.length, moduleEnd)
   .replace('import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.116.0/+esm";', '');
 const worker = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-worker.js'), 'utf8');
+const widget = fs.readFileSync(path.join(ROOT, 'bvt-ai-chat-widget.js'), 'utf8');
 const wrangler = fs.readFileSync(path.join(ROOT, 'wrangler.toml'), 'utf8');
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 
@@ -42,7 +43,9 @@ test('Menu 18 chat is responsive and preserves the separate guest chatbot', () =
   assert.ok(worker.includes('if (accessToken)'));
   assert.ok(worker.includes('let historyForModel = Array.isArray(body.history)'));
   assert.ok(worker.includes('const needsNewsFeed = !authenticated'));
-  assert.ok(worker.includes('bvt-ai-tutor.buivanthanh227.workers.dev'));
+  assert.ok(widget.includes('https://bvt-ai-tutor.buivanthanh227.workers.dev'));
+  assert.ok(widget.includes('bvt-ai-tutor-history-v1'));
+  assert.ok(!widget.includes('Authorization'));
 });
 
 test('Cloudflare Worker verifies Supabase JWT and persists assistant replies under owner RLS', () => {
