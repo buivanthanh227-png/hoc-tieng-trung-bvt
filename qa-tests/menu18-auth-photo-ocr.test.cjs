@@ -94,6 +94,10 @@ test('Menu 18 compact login and dashboard keep only the upper page navigation', 
     '✦ Bạn Học Đồng Hành AI',
     'Học cùng kiến thức của bạn, ghi nhớ lỗi sai và nhắc ôn đúng lúc.',
     'Bắt đầu học',
+    'Nhận diện điểm cần luyện tập thêm.',
+    'LỖI SAI',
+    'Chủ động sắp xếp nhịp độ học của bạn.',
+    'KẾ HOẠCH',
   ]) {
     assert.ok(!ui.includes(removed), 'Removed Menu 18 copy must stay absent: ' + removed);
   }
