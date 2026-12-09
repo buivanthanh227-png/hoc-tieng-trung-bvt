@@ -5,7 +5,7 @@ const path = require('node:path');
 
 test('Menu 18 has five distinct category palettes with progressively lighter nested surfaces', () => {
   const source = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  const match = source.match(/id="companion-embedded" type="text\\/plain">([\\s\\S]*?)<\\/script>/);
+  const match = source.match(/id="companion-embedded" type="text\/plain">([\s\S]*?)<\/script>/);
   assert.ok(match, 'embedded Menu 18 payload exists');
   const html = Buffer.from(match[1].trim(), 'base64').toString('utf8');
   assert.match(html, /menu18-five-color-hierarchy-v1/);
