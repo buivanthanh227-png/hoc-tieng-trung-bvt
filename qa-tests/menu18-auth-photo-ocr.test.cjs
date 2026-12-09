@@ -102,7 +102,7 @@ test('Menu 18 compact login and dashboard keep only the upper page navigation', 
   assert.ok(!ui.includes('class="today-nav-bottom"'), 'The duplicate lower navigation bar must be absent from the embedded app');
   assert.ok(ui.includes('aria-label="Điều hướng Menu 18 phía trên"'));
   assert.ok(!ui.includes('aria-label="Điều hướng Menu 18 phía dưới"'), 'The lower navigation must not be rendered');
-  assert.ok(ui.includes('.layout[hidden]~.today-nav-bottom{display:none!important}'), 'Navigation stays hidden on the login screen');
+  assert.ok(ui.includes('<div class="layout" id="app-shell" hidden>'), 'The signed-in workspace and its upper navigation stay hidden on the login screen');
   assert.ok(ui.includes("x.setAttribute('aria-pressed',String(selected))"), 'All copies must share active and accessible selection state');
   assert.ok(ui.includes('menu18-compact-dashboard-and-mirrored-navigation'));
   assert.ok(ui.includes('@media(max-height:650px)'));
