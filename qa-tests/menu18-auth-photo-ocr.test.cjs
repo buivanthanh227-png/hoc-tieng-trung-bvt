@@ -147,7 +147,7 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
   assert.ok(html.includes('#panel-companion{padding:0!important;min-height:0}'), 'Menu 18 outer panel must not force a viewport-height blank area');
   assert.ok(html.includes('#panel-companion #companion-frame{display:block;width:100%;height:1100px;min-height:0;'), 'Desktop iframe must allow compact login sizing');
   assert.ok(html.includes('#companion-frame{height:1450px;min-height:0;border-radius:10px}'), 'Mobile iframe must not impose a viewport-sized minimum height');
-  assert.ok(html.includes("event.source!==frame.contentWindow||event.origin!==window.location.origin"), 'Parent accepts resize messages only from the Menu 18 iframe on the same origin');
+  assert.ok(html.includes("event.source!==frame.contentWindow||(event.origin!==window.location.origin&&event.origin!=='null')"), 'Parent accepts resize messages only from the Menu 18 iframe and supports opaque srcdoc origins');
   assert.ok(html.includes("data.type!=='bvt-menu18-frame-size'"), 'Parent validates the Menu 18 resize message type');
   assert.ok(html.includes("Math.max(300,Math.min(650,Math.ceil(height)))"), 'Parent clamps the compact login iframe height to a safe range');
   assert.ok(ui.includes('function notifyParentFrameSize(loggedIn)'), 'Embedded app reports login state and its compact height');
@@ -158,8 +158,9 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
 
 
 test('Menu 18 login iframe collapses to the login content and expands after authentication', () => {
-  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:false,height},window.location.origin)'), 'Unauthenticated view reports its content height to the parent');
-  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:true},window.location.origin)'), 'Authenticated view asks the parent to restore the full workspace height');
+  assert.ok(ui.includes("const parentTargetOrigin=window.location.origin==='null'?'*':window.location.origin"), 'Opaque srcdoc uses a valid parent message target origin');
+  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:false,height},parentTargetOrigin)'), 'Unauthenticated view reports its content height to the parent');
+  assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:true},parentTargetOrigin)'), 'Authenticated view asks the parent to restore the full workspace height');
   assert.ok(ui.includes('notifyParentFrameSize(loggedIn)'), 'Every auth-state transition recalculates iframe height');
   assert.ok(html.includes("if(data.loggedIn){frame.style.removeProperty('height');frame.style.removeProperty('min-height');return;}"), 'Parent restores the normal workspace iframe height after login');
 });
@@ -178,4 +179,11 @@ test('Menu 18 mobile login footer gap is compact', () => {
   assert.ok(html.includes('html[data-active-tab="companion"] body .app-shell>main{padding-bottom:0!important}'), 'Menu 18 removes the outer main bottom padding while signed out');
   assert.ok(html.includes('html[data-active-tab="companion"] body #app-footer-meta{margin-top:0!important;padding-top:5px!important}'), 'Attribution footer starts close to the Menu 18 frame');
   assert.ok(html.includes('html[data-active-tab="companion"] body #app-footer-meta .bvt-footer-credit-line-v2{margin:0!important}'), 'Attribution line has no extra top or bottom margin');
+});
+
+test('Menu 18 desktop footer follows the iframe without changing the desktop sidebar layout', () => {
+  assert.ok(html.includes("const footerMeta=$('app-footer-meta'),appShell=document.querySelector?.('.app-shell'),companionPanel=$('panel-companion')"));
+  assert.ok(html.includes("if(panelTab==='companion')companionPanel.appendChild(footerMeta)"), 'Footer moves directly after the Menu 18 content on desktop and mobile');
+  assert.ok(html.includes('else if(footerMeta.parentElement===companionPanel)appShell.after(footerMeta)'), 'Footer returns to its normal location when another menu is selected');
+  assert.ok(!html.includes('html[data-active-tab="companion"] body .app-shell #main-tabs{position:absolute'), 'Shared desktop navigation positioning is not changed');
 });
