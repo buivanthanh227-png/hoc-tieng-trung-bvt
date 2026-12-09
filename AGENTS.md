@@ -33,3 +33,11 @@ Before inspecting or changing application code, read:
 4. Avoid unrelated cleanup and avoid assumptions about production state.
 5. Implement the smallest safe change, test it, deploy only when authorized, and report evidence.
 
+
+## Current Menu 18 display identity
+
+- The exact public-facing name is **AI BOT, BẠN HỌC ĐỒNG HÀNH** (uppercase, including the comma). Use this consistently in the outer navigation label, iframe title/fallback, embedded page title/header, and related documentation.
+- Do not revert to the former wording “AI Bạn Học Đồng Hành”. Keep internal code identifiers such as `companion`, `companion-frame`, and `BVTMenu18` unchanged unless a technical migration is explicitly needed.
+- Menu 18's shared brand palette is deep violet: primary `#6D28D9`, active/darker `#5B21B6`, and pale surface `#EDE9FE`. Keep the outer menu, selected category/navigation, dashboard banner, and related visual surfaces coherent.
+- The outer Menu 18 number badge must match the other menu badges: light-gray background, black numeral, not white text on a transparent tile.
+- On mobile, the login card must start near the top of the embedded view; do not vertically center it inside a tall iframe or add large blank space above and below it.
