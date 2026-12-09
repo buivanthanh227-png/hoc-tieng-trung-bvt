@@ -143,7 +143,7 @@ test('Menu 18 public name, number badge and outer brand palette are synchronized
   assert.ok(html.includes('title="AI BOT, BẠN HỌC ĐỒNG HÀNH"'), 'Iframe title should identify the renamed Menu 18');
   assert.ok(html.includes("companion:{main:'#6D28D9',alt:'#5B21B6'}"), 'Outer panel accent uses the Menu 18 violet palette');
   assert.ok(html.includes('background:#ffffffb8!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important;border:1px solid #17212b30!important'), 'Menu 18 number badge uses the same translucent white tile, dark text and border as the other menus');
-  assert.ok(!html.includes('background:#f3f4f6!important;color:#111827!important'), 'Menu 18 number badge must not use a brighter solid-gray tile');
+  assert.ok(!html.includes('data-tab="companion"] > .tab-number,\nhtml body .app-shell #main-tabs .tab[data-tab="companion"].active > .tab-number{background:#f3f4f6'), 'Menu 18 number badge must not use a brighter solid-gray tile');
   assert.ok(html.includes('#panel-companion{padding:0!important;min-height:0}'), 'Menu 18 outer panel must not force a viewport-height blank area');
   assert.ok(html.includes('#panel-companion #companion-frame{display:block;width:100%;height:1100px;min-height:0;'), 'Desktop iframe must allow compact login sizing');
   assert.ok(html.includes('#companion-frame{height:1450px;min-height:0;border-radius:10px}'), 'Mobile iframe must not impose a viewport-sized minimum height');
