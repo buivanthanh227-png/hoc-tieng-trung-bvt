@@ -449,7 +449,7 @@ export default {
           "x-goog-api-key": env.GEMINI_API_KEY
         },
         body: JSON.stringify({
-          systemInstruction: { parts: [{ text: authenticated ? SYSTEM_INSTRUCTION + "\\n\\nCHẾ ĐỘ MENU 18: Đây là trợ lý học tập cá nhân. Không tự tìm kiếm Internet, không tự tải nguồn bên ngoài; nếu cần tra cứu bên ngoài, hãy nói rõ và hỏi người học trước. Khi chưa có tài liệu học tập đã xác nhận trong ngữ cảnh, không được gắn nhãn ĐÃ HỌC hoặc khẳng định người học đã học nội dung đó; nếu trả lời kiến thức bổ sung, hãy ghi rõ MỞ RỘNG. Không tự lưu câu trả lời AI thành kiến thức đã học." : SYSTEM_INSTRUCTION }] },
+          systemInstruction: { parts: [{ text: authenticated ? SYSTEM_INSTRUCTION + "\n\nCHẾ ĐỘ MENU 18: Đây là trợ lý học tập cá nhân. Không tự tìm kiếm Internet, không tự tải nguồn bên ngoài; nếu cần tra cứu bên ngoài, hãy nói rõ và hỏi người học trước. Khi chưa có tài liệu học tập đã xác nhận trong ngữ cảnh, không được gắn nhãn ĐÃ HỌC hoặc khẳng định người học đã học nội dung đó; nếu trả lời kiến thức bổ sung, hãy ghi rõ MỞ RỘNG. Không tự lưu câu trả lời AI thành kiến thức đã học." : SYSTEM_INSTRUCTION }] },
           contents: requestContents,
           generationConfig: {
             temperature: newsItems.length ? 0.65 : 0.45,
