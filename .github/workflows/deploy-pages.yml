@@ -1,1 +1,50 @@
-PLACEHOLDER_WILL_REPLACE
+name: Build and deploy Học Tiếng Trung
+# Publish the validated source on main; one-off patch workflows have been retired.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Lấy mã nguồn ứng dụng
+        uses: actions/checkout@v4
+
+      - name: Cài Node.js cho regression tests
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Áp dụng và commit cập nhật V42.10.24 bộ minh họa bộ thủ vào nguồn main
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/patch_v4222_requested_fixes.py index.html
+          python3 tools/patch_android_chrome_speech.py index.html
+          python3 tools/patch_v421024_menu3_runtime.py index.html
+          python3 tools/patch_menu3_tone_selector.py index.html
+          python3 tools/patch_menu3_full_results.py index.html
+          python3 tools/patch_unified_17_menu_headings.py index.html
+          git diff --check
+          if ! git diff --quiet -- index.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html
+            git commit -m "Apply V42.10.24 Kangxi radical illustration redesign"
+            git push origin HEAD:main
+          fi
