@@ -291,3 +291,15 @@ When product decisions change:
 - Văn bản OCR đã duyệt được lưu vào bản ghi tài liệu Menu 18 bằng Edge Function `save-ocr`; danh sách từ vựng đã chọn là dữ liệu riêng trong bảng `menu18_saved_vocabulary`.
 - AI Bot chỉ truy xuất hồ sơ, từ vựng và tài liệu có dấu phân loại `menu18` thuộc đúng tài khoản. Không truy xuất tràn sang tài liệu của các menu khác.
 - Thay đổi này sửa lỗi định tuyến dữ liệu, không phải thay đổi chức năng của Menu 1–17.
+
+
+## 2026-12-10 — Shared HSK 3.0 grammar source and Menu 18 personal scope
+
+- Added `data/hsk-grammar-3.0-cti-2026-12-10.json`, validated at 593 grammar rows: HSK1 70, HSK2 78, HSK3 96, HSK4 95, HSK5 70, HSK6 50, HSK7–9 134.
+- Preserve CTI's combined HSK 7–9 grammar band; do not invent separate HSK 7 / 8 / 9 membership.
+- The dataset contains original Chinese categories, grammar structures and original Chinese examples. It does not contain official Vietnamese translations or AI-written teaching explanations.
+- Menu 1 now includes a public grammar browser backed by the static JSON file; it does not require a Menu 18 account and writes no personal records.
+- Menu 18 adds a private grammar bank selector. The learner can choose only the selected level or a cumulative range including lower levels. Store only the selection in `menu18_profiles.preferences.hskGrammarBank`; the shared grammar records remain static and are not duplicated per account.
+- The Menu 18 bank loads after authentication and its settings are read/written through the existing owner-scoped `menu18_profiles` row. No Supabase schema, RLS policy, authentication setting or paid service is changed.
+- “Hỏi AI về mục này” sends the selected source entry and its examples into the existing chat composer. Treat the AI's Vietnamese explanation as supplementary, not as original CTI text.
+- The data, public browser, personal bank, responsive styles and service-worker runtime cache are covered by `qa-tests/hsk-grammar-browser.test.cjs` and `qa-tests/sw.test.cjs`.
