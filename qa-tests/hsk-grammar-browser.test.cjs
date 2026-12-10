@@ -23,7 +23,8 @@ test('HSK grammar source contains exactly 593 original records with verified lev
     const level = String(record.level);
     actual[level] = (actual[level] || 0) + 1;
     assert.ok(Number.isInteger(Number(record.id)), 'Each grammar entry has a stable source row id');
-    assert.ok(typeof record.grammar === 'string' && record.grammar.trim(), 'Each entry has original Chinese grammar content');
+    assert.ok(typeof record.grammar === 'string', 'The original grammar column is retained even when CTI leaves it blank');
+    assert.ok(record.grammar.trim() || record.category || record.subcategory || record.detail || record.examples.length, 'An empty grammar cell must still have original classification or examples');
     assert.ok(Array.isArray(record.examples), 'Examples are kept as an array');
   });
   assert.deepEqual(actual, expected);
