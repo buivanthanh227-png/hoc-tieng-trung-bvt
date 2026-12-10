@@ -29,7 +29,7 @@
   const $ = (selector) => root.querySelector(selector);
   const escapeHtml = (value) => String(value == null ? '' : value)
     .replace(/&/g, '&'+'amp;').replace(/</g, '&'+'lt;').replace(/>/g, '&'+'gt;')
-    .replace(/"/g, '&'+'quot;').replace(/'/g, '&#39;');
+    .replace(/\"/g, '&'+'quot;').replace(/'/g, '&#39;');
   function normalize(value) {
     return String(value == null ? '' : value).normalize('NFKC').toLocaleLowerCase('vi').normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim();
@@ -91,6 +91,18 @@
   function askAi(record) {
     const prompt = buildAiPrompt(record);
     if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') { win.BVTAiChat.open(prompt); return; }
+    try {
+      if (win.parent && win.parent !== win && win.parent.BVTAiChat && typeof win.parent.BVTAiChat.open === 'function') {
+        win.parent.BVTAiChat.open(prompt);
+        setStatus('Đã gửi câu hỏi cách dùng sang AI chat.', false);
+        return;
+      }
+      if (win.parent && win.parent !== win) {
+        win.parent.postMessage({ type: 'menu18-grammar-ask', prompt: prompt }, '*');
+        setStatus('Đã gửi câu hỏi cách dùng sang Menu 18 bot.', false);
+        return;
+      }
+    } catch (e) {}
     const host = doc.getElementById('bvt-ai-tutor-host');
     const shadow = host && host.shadowRoot;
     if (shadow) {
