@@ -42,14 +42,23 @@
     return [record.category, record.subcategory, record.detail].filter(Boolean)
       .map((part) => CATEGORY_VI[part] || part).join(' · ');
   }
+  function normalizeExamples(record) {
+    const zhs = Array.isArray(record.examples) ? record.examples : [];
+    const pys = Array.isArray(record.examplesPinyin) ? record.examplesPinyin : [];
+    const vis = Array.isArray(record.examplesVi) ? record.examplesVi : [];
+    return zhs.map(function (ex, i) {
+      if (ex && typeof ex === 'object') {
+        return { zh: String(ex.zh || ''), pinyin: String(ex.pinyin || ''), vi: String(ex.vi || '') };
+      }
+      return { zh: String(ex || ''), pinyin: String(pys[i] || ''), vi: String(vis[i] || '') };
+    });
+  }
   function exampleZh(ex) { return typeof ex === 'string' ? ex : String((ex && ex.zh) || ''); }
   function examplePinyin(ex) { return typeof ex === 'string' ? '' : String((ex && ex.pinyin) || ''); }
   function exampleVi(ex) { return typeof ex === 'string' ? '' : String((ex && ex.vi) || ''); }
   function searchText(record) {
     return normalize([record.grammar, record.category, record.subcategory, record.detail, categoryViHint(record),
-      ...(Array.isArray(record.examples) ? record.examples.map(function (ex) {
-        return [exampleZh(ex), examplePinyin(ex), exampleVi(ex)].filter(Boolean).join(' ');
-      }) : [])].join(' '));
+      ...normalizeExamples(record).map(function (ex) { return [ex.zh, ex.pinyin, ex.vi].filter(Boolean).join(' '); })].join(' '));
   }
   function scopeLevels(selected, includeLower) {
     if (selected === 'all') return null;
@@ -64,7 +73,7 @@
     return scopeLevels(selected, includeLower).reduce((sum, level) => sum + (LEVEL_COUNTS[String(level)] || 0), 0);
   }
   function buildAiPrompt(record) {
-    const examples = (record.examples || []).map((example, index) => (index + 1) + '. ' + exampleZh(example) + (examplePinyin(example) ? ' / ' + examplePinyin(example) : '') + (exampleVi(example) ? ' — ' + exampleVi(example) : '')).join('\n');
+    const examples = normalizeExamples(record).map((example, index) => (index + 1) + '. ' + exampleZh(example) + (examplePinyin(example) ? ' / ' + examplePinyin(example) : '') + (exampleVi(example) ? ' — ' + exampleVi(example) : '')).join('\n');
     const category = categoryKey(record);
     const sourceGrammar = String(record.grammar || '').trim() || '(để trống trong nguồn CTI)';
     return [
@@ -133,7 +142,7 @@
   }
   function renderItem(record, ordinal, totalInFilter) {
     const cat = categoryKey(record), catVi = categoryViHint(record);
-    const examples = Array.isArray(record.examples) ? record.examples : [];
+    const examples = normalizeExamples(record);
     const grammarLabel = String(record.grammar || '').trim() || cat || 'Mục phân loại ngữ pháp';
     const examplesHtml = examples.length
       ? '<div class="hsk-grammar-examples"><div class="hsk-grammar-examples-title">Câu ví dụ (' + examples.length + ')</div><ol>' +
