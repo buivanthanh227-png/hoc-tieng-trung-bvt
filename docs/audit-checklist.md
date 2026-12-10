@@ -28,15 +28,15 @@
 | M15 | Menu 15 – Dịch giọng nói đa ngôn ngữ | `index.html`, multilingual voice runtime | Có menu riêng, phạm vi đa ngôn ngữ; khác với dịch giọng nói Việt/Trung ở Menu 4. Chưa test microphone. | P2 | Giữ riêng; test nhận diện nhiều ngôn ngữ, quyền mic và lỗi mạng. | Chỉ đọc code |
 | M16 | Menu 16 – Luyện nghe Pinyin | `index.html`, bảng `CELLS`, `fileName()`, `playSyllable()` | Bảng có 393 âm tiết duy nhất; 1.572 đường dẫn âm tiết × 4 thanh đều có file tương ứng trong repo. Tổng 1.707 MP3 gồm cả tài nguyên bổ sung. Chưa phát/nghe trên thiết bị. | P1 | Test âm thanh thực tế, 16.1–16.3, đáp án quiz, fallback mạng và thiết bị không có audio. | Chỉ đọc code |
 | M17 | Menu 17 – Thử thách nhớ mặt chữ | `index.html`, `hm-*` | Có nguồn từ Menu 2/9/10/từ điển, cài đặt thử thách và bộ từ. Chưa chạy lượt chơi. | P2 | Test nguồn rỗng, số từ/thời gian ngoài giới hạn, chấm điểm và reset. | Chỉ đọc code |
-| M18 | Menu 18 – AI Bot | HTML nhúng Base64 trong `index.html`, `sendMenu18ChatMessage()`, `bvt-ai-chat-worker.js` | Endpoint đúng Worker. Có Supabase history, chống gửi trùng bằng `chatBusy` nhưng cờ chỉ bật sau nhiều `await`, tạo race khi bấm nhanh. Fetch xác thực chưa có timeout/AbortController. | P1 | Đưa khóa busy lên trước await đầu tiên; thêm timeout và thông báo thân thiện; test hồi quy. | Cần sửa |
+| M18 | Menu 18 – AI Bot | HTML nhúng Base64 trong `index.html`, `sendMenu18ChatMessage()`, `bvt-ai-chat-worker.js` | Đã chuyển khóa busy lên trước await đầu tiên, thêm timeout 50 giây và thông báo tiếng Việt. | P1 | Đã có regression tests; còn cần browser test Worker, bàn phím và cuộn trên thiết bị thật. | Đã sửa (CI) |
 
 ## 2. Menu 18 – AI Bot
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|
-| AI01 | Chống gửi trùng | HTML nhúng, `sendMenu18ChatMessage()` | `if(chatBusy)return` có, nhưng `chatSetBusy(true)` đặt sau các thao tác Supabase bất đồng bộ. Hai lần submit nhanh có thể cùng vượt qua khóa. | P1 | Đặt busy đồng bộ ngay sau validate; giữ finally mở khóa. Thêm regression test. | Cần sửa |
-| AI02 | Timeout | HTML nhúng, `fetch(CHAT_WORKER_ENDPOINT)` | Request Menu 18 không có AbortController/timeout; nếu Worker treo, trạng thái gửi có thể kéo dài. | P1 | Timeout 50 giây, abort request và báo lỗi tiếng Việt; finally luôn mở khóa. | Cần sửa |
-| AI03 | Font ô nhập iPhone | CSS Menu 18, `#chat .chat-compose textarea` | Media query nhỏ đặt font-size 14px, có thể làm Safari iOS tự zoom khi focus. | P1 | Đổi lên tối thiểu 16px; kiểm tra bố cục sau thay đổi. | Cần sửa |
+| AI01 | Chống gửi trùng | HTML nhúng, `sendMenu18ChatMessage()` | Khóa `chatBusy` được bật đồng bộ sau validate, trước lần await đầu tiên; finally luôn mở khóa. | P1 | Regression test xác nhận thứ tự khóa; cần test click nhanh trên browser. | Đã sửa (CI) |
+| AI02 | Timeout | HTML nhúng, `fetch(CHAT_WORKER_ENDPOINT)` | Thêm AbortController và timeout 50 giây; AbortError được đổi thành thông báo tiếng Việt, timer được dọn trong finally. | P1 | Regression test xác nhận signal/timeout; chưa thử Worker treo thực tế. | Đã sửa (CI) |
+| AI03 | Font ô nhập iPhone | CSS Menu 18, `#chat .chat-compose textarea` | Đã đổi từ 14px lên 16px ở breakpoint nhỏ. | P1 | Có regression test CSS; cần xác nhận Safari iOS thật. | Đã sửa (CI) |
 | AI04 | Endpoint | `CHAT_WORKER_ENDPOINT`, `bvt-ai-chat-widget.js` | Cùng trỏ `https://bvt-ai-tutor.buivanthanh227.workers.dev`. | P2 | Giữ endpoint; kiểm tra POST thật khi có môi trường browser/Worker. | Chỉ đọc code |
 | AI05 | HTTP errors | Worker `fetch()`, widget `postToWorker()` | Worker chuyển lỗi Gemini thành thông báo tiếng Việt; widget parse JSON và chỉ hiển thị `error.message`, không in nguyên body JSON. Chưa thử 400/429/500 thực tế. | P2 | Kiểm thử mock 400/429/500, CORS, timeout và body không phải JSON. | Chỉ đọc code |
 | AI06 | Lịch sử | Supabase `menu18_conversations`, `menu18_messages` | Menu 18 lưu trên Supabase theo user; widget nổi riêng lưu localStorage. Có tạo/mở/đổi tên/xóa hội thoại. Chưa xác minh bằng tài khoản thật. | P2 | Test reload, đổi thiết bị, RLS, xóa một/toàn bộ và lỗi lưu. | Chỉ đọc code |
@@ -55,7 +55,7 @@
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|
-| LAY01 | Hai khối dịch nhanh | `panel-translate3`, `panel-practice`, `quick-translate-card3` | Có markup lịch sử của thẻ dịch nhanh trong panel luyện tập và bản clone Menu 3. Regression test xác nhận thẻ legacy ở panel không hoạt động khi panel đó không active. Chưa đủ căn cứ xóa. | P2 | Giữ chức năng; đổi nhãn thẻ trong panel luyện tập nếu xác nhận người học thấy như một công cụ hỗ trợ luyện tập riêng. | Chỉ đọc code |
+| LAY01 | Tên Menu 3 trong điều hướng | `#main-tabs`, bản điều hướng desktop/mobile, `#panel-translate3` | Cụm từ xuất hiện trong bản điều hướng desktop và mobile của cùng Menu 3 (hai bản theo breakpoint), tiêu đề panel và tiền tố tên Menu 4. Không có bằng chứng hai panel dịch nhanh cùng hiển thị song song. | P2 | Không gộp/xóa; Menu 4 có hậu tố “BẰNG GIỌNG NÓI” nên vẫn phân biệt được. | Đã rà soát code |
 | LAY02 | Menu 2 và 14 | `panel-ocr`, `panel-multilingual-image` | Một bên nhận diện chữ Hán, bên kia dịch ảnh đa ngôn ngữ; phạm vi khác nhau. | P2 | Giữ riêng, không gộp. | Đã rà soát code |
 | LAY03 | Menu 4 và 15 | `panel-voice-translate`, `panel-multilingual-voice` | Một bên dịch Việt/Trung bằng giọng nói, bên kia đa ngôn ngữ. | P2 | Giữ riêng, không gộp. | Đã rà soát code |
 | LAY04 | Link Menu 11 | `number-practice-frame` | `about:blank` là iframe placeholder, nội dung được lazy-load bằng `srcdoc`; test hồi quy xác nhận. | P2 | Không đổi thành URL giả; kiểm tra nạp nội dung trên browser. | Đã rà soát code |
@@ -97,7 +97,7 @@
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|
-| RSP01 | Ô nhập Menu 18 | CSS `#chat .chat-compose textarea` | 14px ở breakpoint nhỏ; vi phạm mục tiêu 16px cho iOS. | P1 | Tăng lên 16px và kiểm tra layout. | Cần sửa |
+| RSP01 | Ô nhập văn bản trên mobile | `index.html`, style `bvt-mobile-text-input-16px` và CSS Menu 18 | Các input/select/textarea trên màn hình ≤700px được đặt tối thiểu 16px; riêng ô chat Menu 18 cũng đã sửa 14→16px. | P1 | Regression test CSS đã qua; chưa xác nhận bố cục trên iPhone/Android thật. | Đã sửa (CI) |
 | RSP02 | Nút icon | `.iconbtn`, `.write-target-action`, các nút compact | Có một số rule đặt nút 28–38px; dưới mục tiêu chạm 44px. | P1 | Điều chỉnh theo nhóm, tránh gây tràn layout; cần browser test. | Chưa sửa |
 | RSP03 | Các viewport 360×800, 390×844, 412×915 | CSS responsive toàn trang | Chưa chạy browser viewport. | P1 | Test portrait/landscape và cuộn ngang. | Chưa test |
 | RSP04 | Tablet/desktop 768×1024, 1024×1366, 1280×800, 1920×1080 | CSS responsive toàn trang | Chưa chạy browser viewport. | P2 | Test đủ khung và xác nhận không tràn ngang. | Chưa test |
@@ -123,10 +123,12 @@
 ## 10. Bằng chứng và giới hạn
 
 - Commit baseline được xác minh đúng với `main`: `04b7c908e0e5f7aa02e4c6bf5215b21b88f5372b`.
-- GitHub Actions tại commit baseline: workflow **Build and deploy Học Tiếng Trung** và **Menu 3 independent mapping validation** đều hoàn tất thành công.
-- Workflow Pages chạy bộ test Node.js và các kiểm tra Python trong quá trình build; đây là kiểm tra CI, không phải kiểm tra browser thật.
+- GitHub Actions baseline thành công. Sau các sửa đổi, **Repository regression tests** và **Build and deploy Học Tiếng Trung** đều hoàn tất thành công tại commit `f6ec7c360769a2ab8092442e3dd9d9cf2b045b99`; bước xác minh Production của workflow Pages cũng thành công.
+- Workflow Pages chạy bộ test Node.js và các kiểm tra Python trong quá trình build; đây là kiểm tra CI, không phải kiểm tra browser thật. Không có kiểm thử thiết bị/browser thật trong phiên này.
 - Dataset HSK: 11.000 bản ghi, tổng cấp và số lượng từng cấp khớp; đã lấy mẫu 30 mục/cấp HSK 1, 3, 6.
 - Dataset CVDICT: 122.523 hàng; đã lấy 30 mục mẫu.
 - Audio: 1.707 MP3 trong repo; tất cả 393 âm tiết trong bảng có đủ đường dẫn 4 thanh theo quy tắc đặt tên.
 - Không thể xác minh live, console, network 404, âm thanh thực tế hoặc thao tác trên các viewport/thiết bị vì phiên này không có trình duyệt tương tác được cấp quyền. Không đánh dấu những mục đó là đã test.
+- Đã commit code: `f1983607bb0770da8a55658d5c85fcb20b88317f` (Menu 18) và `d4858eb055230d303a89e1192087c24c4112abe5` (font input mobile); commit `f6ec7c360769a2ab8092442e3dd9d9cf2b045b99` sửa matcher regression test để toàn bộ suite xanh.
+- Version vẫn là V42.10.24; chưa tăng version vì audit thiết bị, browser, WCAG, audio và live interaction chưa hoàn tất.
 - Không thay đổi dữ liệu người học, localStorage, IndexedDB, Supabase schema, Worker Secret hoặc ghi công dữ liệu trong audit này.
