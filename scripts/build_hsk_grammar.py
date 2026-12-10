@@ -121,6 +121,8 @@ def main():
             "subcategory": (row.get("类别名称") or "").strip(),
             "detail": (row.get("细目") or "").strip(),
             "grammar": (row.get("语法内容") or "").strip(),
+            "grammarPinyin": to_pinyin((row.get("语法内容") or row.get("类别名称") or row.get("类别") or "").strip()),
+            "grammarVi": gloss((row.get("语法内容") or "").strip(), dictionary),
             "examples": examples,
             "examplesPinyin": [to_pinyin(x) for x in examples],
             "examplesVi": [gloss(x, dictionary) for x in examples],
