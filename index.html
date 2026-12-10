@@ -2791,7 +2791,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
  <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page-top">← Trước</button><span id="page-info-top">Trang 1</span><button class="btn secondary tiny" id="next-page-top">Sau →</button></div>
  <div id="dict-list" class="list"></div>
  <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page">← Trước</button><span id="page-info">Trang 1</span><button class="btn secondary tiny" id="next-page">Sau →</button></div>
- 
+
 </section>
 <section id="panel-ocr" class="panel">
  <div class="card ocr-card">
@@ -2936,7 +2936,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
   <p id="read-asr-status" class="smallprint" hidden aria-live="polite" style="margin:6px 0 0">Micro chưa bật.</p>
   <div class="answer" id="typed-answer-wrap"><label class="subtle" id="answer-label" for="user-answer">Nhập câu trả lời</label><input class="field" id="user-answer" type="text" autocomplete="off" autocapitalize="off" placeholder="Nhập đáp án bằng chữ Hán hoặc tiếng Việt"></div>
   <div class="write-panel" id="write-panel">
-   
+
    <label class="sr-only" for="write-vocab-query">Tìm từ cần luyện viết</label>
    <div class="row"><input id="write-vocab-query" class="field grow" type="search" autocomplete="off" autocapitalize="off" placeholder="Vui lòng nhập nội dung bạn muốn..."><button id="write-vocab-clear" class="btn secondary" type="button">Xóa</button></div>
    <div id="write-vocab-results" class="combine-suggestions" hidden></div>
@@ -3080,7 +3080,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
     </div>
     <p id="reflex-asr-status" role="status" aria-live="polite" hidden></p>
     <div id="reflex-speech-recognized" class="reflex-speech-recognized" hidden aria-live="polite"><b>Chữ Hán nhận diện được</b><div id="reflex-speech-recognized-text" class="recognized-text"></div></div>
-    
+
    </div>
    <div id="reflex-typing-method" class="reflex-answer-method" style="margin-top:12px;padding:13px;border:1px solid var(--line,#ddd);border-radius:14px;background:var(--surface,#fff)">
     <div id="reflex-typing-title" style="font-weight:700;margin-bottom:7px">Nhập câu trả lời bằng chữ Hán</div>
@@ -3920,7 +3920,7 @@ document.querySelector('.tabs').addEventListener('click',e=>{
   updateModeButtons();loadPractice();
  }else if(tab==='translate'){
   // Keep the last practice mode in memory while the translation screen is open.
- } 
+ }
  switchTab(tab);
  if(menuToggle&&window.matchMedia('(max-width: 700px)').matches){$('main-tabs').classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='☰ DANH MỤC CHỨC NĂNG';}
 });
@@ -5172,7 +5172,7 @@ async function startRecognition(){
      worker.postMessage({type:'transcribe',session,audio:samples,language:'chinese'});
      clearTimeout(practiceReadTimeout);practiceReadTimeout=setTimeout(()=>{if(session===practiceReadSession&&session===practiceReadPendingSession)practiceReadDirectFallback(practiceReadPendingSamples,session,'');},150000);
      setReadAsrStatus('Đang nhận diện tiếng Trung…',true);
-    }catch(workerError){practiceReadDirectFallback(samples,session,'');} 
+    }catch(workerError){practiceReadDirectFallback(samples,session,'');}
    }catch(err){practiceReadPendingSession=0;practiceReadPendingSamples=null;clearTimeout(practiceReadTimeout);practiceReadTimeout=null;setReadMicState(false);setReadAsrStatus('Không xử lý được lời nói. Hãy thử ghi âm lại.',true);}
   };
   recorder.start(250);practiceReadStarting=false;setReadMicState(true);setReadAsrStatus('Đang ghi âm… đọc xong câu tiếng Trung rồi chạm Dừng thu âm.');
