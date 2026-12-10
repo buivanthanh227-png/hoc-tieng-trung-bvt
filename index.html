@@ -2668,6 +2668,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
  select,textarea{font-size:16px!important}
 }
 </style>
+<link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210">
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2755,6 +2756,38 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
    </div>
   </section>
  </div>
+
+  <section id="hsk-grammar-browser" aria-labelledby="hsk-grammar-title">
+   <div class="hsk-grammar-heading">
+    <h3 id="hsk-grammar-title">TRA CỨU NGỮ PHÁP HSK 3.0</h3>
+    <span class="hsk-grammar-source-badge" id="hsk-grammar-source-badge">593 mục · HSK 3.0</span>
+   </div>
+   <p class="hsk-grammar-intro">Tra cứu công khai, không cần đăng nhập. Chọn cấp độ, nhóm ngữ pháp hoặc tìm theo cấu trúc/câu ví dụ tiếng Trung. HSK 7–9 là một nhóm chung trong đề cương CTI.</p>
+   <div id="hsk-grammar-levels" class="hsk-grammar-levels" role="group" aria-label="Lọc ngữ pháp theo cấp độ HSK"></div>
+   <div class="hsk-grammar-filters">
+    <label for="hsk-grammar-search">Tìm cấu trúc hoặc câu ví dụ (tiếng Trung)
+     <input id="hsk-grammar-search" type="search" autocomplete="off" placeholder="Ví dụ: 把、了、比较、如果…">
+    </label>
+    <label for="hsk-grammar-category">Nhóm ngữ pháp
+     <select id="hsk-grammar-category"><option value="all">Tất cả nhóm ngữ pháp</option></select>
+    </label>
+    <button type="button" id="hsk-grammar-reset" class="btn secondary tiny">Xóa bộ lọc</button>
+   </div>
+   <div id="hsk-grammar-status" class="hsk-grammar-status" role="status" aria-live="polite">Đang chuẩn bị dữ liệu ngữ pháp…</div>
+   <div id="hsk-grammar-count" class="subtle">0 mục ngữ pháp</div>
+   <div class="hsk-grammar-pagination">
+    <button type="button" data-grammar-prev disabled>← Trước</button>
+    <span id="hsk-grammar-page">Trang 1/1</span>
+    <button type="button" data-grammar-next disabled>Tiếp →</button>
+   </div>
+   <div id="hsk-grammar-results" class="hsk-grammar-results" aria-live="polite"></div>
+   <div class="hsk-grammar-pagination">
+    <button type="button" data-grammar-prev disabled>← Trước</button>
+    <span>593 mục trong dữ liệu gốc</span>
+    <button type="button" data-grammar-next disabled>Tiếp →</button>
+   </div>
+   <p class="hsk-grammar-note">Nguồn: đề cương HSK 3.0 do CTI công bố (phát hành 11/2025, áp dụng 07/2026). Danh mục, cấu trúc và ví dụ được giữ nguyên tiếng Trung từ bảng ngữ pháp; bản dữ liệu hiện chưa có bản dịch/giải thích tiếng Việt được biên soạn. <a href="https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf" target="_blank" rel="noopener noreferrer">Mở đề cương CTI (PDF)</a>.</p>
+  </section>
  <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page-top">← Trước</button><span id="page-info-top">Trang 1</span><button class="btn secondary tiny" id="next-page-top">Sau →</button></div>
  <div id="dict-list" class="list"></div>
  <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page">← Trước</button><span id="page-info">Trang 1</span><button class="btn secondary tiny" id="next-page">Sau →</button></div>
@@ -10280,6 +10313,7 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background
 </style>
 
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261206" defer></script>
+<script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261210" defer></script>
 
 <script id="menu18-ocr-bridge">
 /* Menu 18 now runs OCR in place; no Menu 2 tab switching or postMessage bridge is required. */
