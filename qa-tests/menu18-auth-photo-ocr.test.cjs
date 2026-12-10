@@ -255,3 +255,18 @@ test('Menu 18 CSS patches stay inside the embedded document and escaped newline 
   assert.ok(ui.indexOf('id="menu18-vocabulary-ordinal-left-mobile-fix-v1"') < bodyEnd, 'Mobile vocabulary badge CSS must remain inside the document body');
   assert.equal(ui.split('<style').length - 1, ui.split('</style>').length - 1, 'Embedded document style tags must be balanced');
 });
+
+
+test('Menu 18 chat uses the full available width on desktop, tablet and phone', () => {
+  const patchIndex = ui.lastIndexOf('id="menu18-chat-full-width-responsive-v1"');
+  assert.ok(patchIndex > 0, 'The responsive full-width chat override must exist at the end of the embedded document');
+  const patch = ui.slice(patchIndex, ui.indexOf('</style>', patchIndex));
+  assert.ok(patch.includes('#chat .chat-workspace{'), 'The chat workspace receives a dedicated responsive layout');
+  assert.ok(patch.includes('grid-template-columns:minmax(0,1fr)!important'), 'The chat uses one flexible column so a hidden history sidebar cannot leave an empty fixed-width grid track');
+  assert.ok(patch.includes('#chat .chat-main{') && patch.includes('grid-column:1 / -1!important'), 'The visible conversation card spans the full chat workspace');
+  assert.ok(patch.includes('width:100%!important') && patch.includes('max-width:none!important'), 'The conversation card does not retain a narrow fixed or capped width');
+  assert.ok(patch.includes('#chat .chatbox{') && patch.includes('max-width:100%!important'), 'The message pane fills the conversation card');
+  assert.ok(patch.includes('#chat .chat-compose textarea{flex:1 1 auto!important;width:0!important;min-width:0!important;'), 'The message input can expand without causing horizontal overflow');
+  assert.ok(patch.includes('@media(max-width:850px)') && patch.includes('@media(max-width:560px)'), 'Tablet and phone layouts have explicit responsive handling');
+  assert.ok(ui.lastIndexOf('id="menu18-chat-full-width-responsive-v1"') > ui.lastIndexOf('#chat .chat-workspace{grid-template-columns:minmax(220px,250px)'), 'The full-width override comes after older desktop two-column rules');
+});
