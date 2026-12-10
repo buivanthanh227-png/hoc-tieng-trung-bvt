@@ -13,13 +13,14 @@
     { value: '6', label: 'HSK 6', count: 50 },
     { value: '7-9', label: 'HSK 7–9', count: 134 }
   ];
+  const LEVEL_COUNTS = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50, '7-9': 134 };
 
   const root = doc.getElementById('hsk-grammar-browser');
   if (!root) return;
 
   const $ = (selector) => root.querySelector(selector);
   const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (char) => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    '&': '&', '<': '<', '>': '>', '"': '"', "'": '&#39;'
   })[char]);
 
   function normalize(value) {
@@ -34,7 +35,7 @@
   }
 
   function levelLabel(level) {
-    return level === '7-9' ? 'HSK 7–9' : 'HSK ' + level;
+    return String(level) === '7-9' ? 'HSK 7–9' : 'HSK ' + level;
   }
 
   function categoryKey(record) {
@@ -51,13 +52,30 @@
     ].join(' '));
   }
 
+  function scopeLevels(selected, includeLower) {
+    if (selected === 'all') return null;
+    if (selected === '7-9') return includeLower ? [1, 2, 3, 4, 5, 6, '7-9'] : ['7-9'];
+    const n = Number(selected);
+    if (!Number.isFinite(n) || n < 1) return [1];
+    if (includeLower) return Array.from({ length: n }, (_, i) => i + 1);
+    return [n];
+  }
+
+  function scopeCount(selected, includeLower) {
+    if (selected === 'all') return 593;
+    const levels = scopeLevels(selected, includeLower);
+    return levels.reduce((sum, level) => sum + (LEVEL_COUNTS[String(level)] || 0), 0);
+  }
+
   let records = [];
   let filtered = [];
   let selectedLevel = 'all';
+  let includeLower = false;
   let selectedCategory = 'all';
   let query = '';
   let page = 1;
   let loadPromise = null;
+  let loadFailed = false;
 
   const list = $('#hsk-grammar-results');
   const status = $('#hsk-grammar-status');
@@ -65,14 +83,17 @@
   const pageLabel = $('#hsk-grammar-page');
   const search = $('#hsk-grammar-search');
   const category = $('#hsk-grammar-category');
+  const scopeHost = $('#hsk-grammar-scope');
 
   function setStatus(message, isError) {
+    if (!status) return;
     status.textContent = message || '';
     status.classList.toggle('is-error', !!isError);
   }
 
   function renderLevelButtons() {
     const host = $('#hsk-grammar-levels');
+    if (!host) return;
     host.innerHTML = LEVELS.map((item) =>
       '<button type="button" class="hsk-grammar-level' +
       (item.value === selectedLevel ? ' is-active' : '') +
@@ -82,7 +103,34 @@
     ).join('');
   }
 
+  function renderScopeControls() {
+    if (!scopeHost) return;
+    if (selectedLevel === 'all') {
+      scopeHost.hidden = true;
+      scopeHost.innerHTML = '';
+      return;
+    }
+    const onlyCount = scopeCount(selectedLevel, false);
+    const cumCount = scopeCount(selectedLevel, true);
+    const label = levelLabel(selectedLevel);
+    const cumLabel = selectedLevel === '7-9'
+      ? 'HSK 1–6 + HSK 7–9 · ' + cumCount + ' mục'
+      : 'HSK 1 đến ' + label + ' · ' + cumCount + ' mục';
+    scopeHost.hidden = false;
+    scopeHost.innerHTML =
+      '<span class="hsk-grammar-scope-label">Phạm vi:</span>' +
+      '<label class="hsk-grammar-scope-option' + (!includeLower ? ' is-active' : '') + '">' +
+      '<input type="radio" name="hsk-grammar-scope" value="only"' + (!includeLower ? ' checked' : '') + '>' +
+      '<span>Chỉ ' + escapeHtml(label) + ' · ' + onlyCount + ' mục</span></label>' +
+      (selectedLevel === '1'
+        ? ''
+        : '<label class="hsk-grammar-scope-option' + (includeLower ? ' is-active' : '') + '">' +
+          '<input type="radio" name="hsk-grammar-scope" value="cumulative"' + (includeLower ? ' checked' : '') + '>' +
+          '<span>' + escapeHtml(cumLabel) + '</span></label>');
+  }
+
   function renderCategories() {
+    if (!category) return;
     const values = Array.from(new Set(records.map(categoryKey).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'zh'));
     const previous = selectedCategory;
     category.innerHTML = '<option value="all">Tất cả nhóm ngữ pháp</option>' +
@@ -93,13 +141,13 @@
 
   function renderCard(record) {
     const examples = Array.isArray(record.examples) ? record.examples : [];
-    const category = categoryKey(record);
-    const grammarLabel = String(record.grammar || '').trim() || category || 'Mục phân loại ngữ pháp';
+    const cat = categoryKey(record);
+    const grammarLabel = String(record.grammar || '').trim() || cat || 'Mục phân loại ngữ pháp';
     return '<article class="hsk-grammar-item">' +
       '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-level-tag">' + escapeHtml(levelLabel(record.level)) +
-      '</span><span class="hsk-grammar-category">' + escapeHtml(categoryKey(record) || 'Ngữ pháp') +
+      '</span><span class="hsk-grammar-category">' + escapeHtml(cat || 'Ngữ pháp') +
       '</span><span class="hsk-grammar-id">#' + escapeHtml(record.id) + '</span></div>' +
-      '<h4 class="hsk-grammar-form">' + escapeHtml(grammarLabel) + '</h4>' +
+      '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
       (examples.length
         ? '<details class="hsk-grammar-examples"><summary>Xem ' + examples.length + ' câu ví dụ tiếng Trung</summary><ol>' +
           examples.map((example) => '<li lang="zh">' + escapeHtml(example) + '</li>').join('') +
@@ -110,8 +158,9 @@
 
   function applyFilters() {
     const normalizedQuery = normalize(query);
+    const levels = scopeLevels(selectedLevel, includeLower);
     filtered = records.filter((record) => {
-      const matchesLevel = selectedLevel === 'all' || String(record.level) === selectedLevel;
+      const matchesLevel = !levels || levels.some((l) => String(l) === String(record.level));
       const matchesCategory = selectedCategory === 'all' || categoryKey(record) === selectedCategory;
       const matchesQuery = !normalizedQuery || searchText(record).includes(normalizedQuery);
       return matchesLevel && matchesCategory && matchesQuery;
@@ -121,35 +170,45 @@
   }
 
   function renderResults() {
-    const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-    page = Math.min(Math.max(page, 1), pages);
+    if (!list) return;
+    const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE) || 1);
+    if (page > pages) page = pages;
+    if (page < 1) page = 1;
     const start = (page - 1) * PAGE_SIZE;
-    const visible = filtered.slice(start, start + PAGE_SIZE);
-
-    count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục ngữ pháp';
-    pageLabel.textContent = 'Trang ' + page + '/' + pages;
-    root.querySelectorAll('[data-grammar-prev]').forEach((button) => { button.disabled = page <= 1; });
-    root.querySelectorAll('[data-grammar-next]').forEach((button) => { button.disabled = page >= pages; });
-
-    if (!visible.length) {
-      list.innerHTML = '<div class="hsk-grammar-empty">Không tìm thấy mục phù hợp. Hãy thử từ khóa tiếng Trung khác hoặc bỏ bớt bộ lọc.</div>';
-      return;
+    const slice = filtered.slice(start, start + PAGE_SIZE);
+    if (!records.length && loadFailed) {
+      list.innerHTML = '<div class="hsk-grammar-empty">' +
+        '<p>Không tải được dữ liệu ngữ pháp.</p>' +
+        '<button type="button" class="btn secondary" id="hsk-grammar-retry">Thử tải lại dữ liệu</button></div>';
+    } else if (!slice.length) {
+      list.innerHTML = '<div class="hsk-grammar-empty">Không có mục ngữ pháp khớp bộ lọc hiện tại.</div>';
+    } else {
+      list.innerHTML = slice.map(renderCard).join('');
     }
-    list.innerHTML = visible.map(renderCard).join('');
+    if (count) {
+      const scopeHint = selectedLevel === 'all'
+        ? 'toàn bộ'
+        : (includeLower && selectedLevel !== '1' ? 'tích lũy' : 'riêng') + ' ' + levelLabel(selectedLevel);
+      count.textContent = filtered.length + ' mục ngữ pháp' + (records.length ? ' · ' + scopeHint : '');
+    }
+    if (pageLabel) pageLabel.textContent = 'Trang ' + page + '/' + pages;
+    root.querySelectorAll('[data-grammar-prev]').forEach((btn) => { btn.disabled = page <= 1; });
+    root.querySelectorAll('[data-grammar-next]').forEach((btn) => { btn.disabled = page >= pages; });
   }
 
-  async function loadData() {
-    if (records.length) return records;
+  function loadData() {
     if (loadPromise) return loadPromise;
+    loadFailed = false;
+    setStatus('Đang tải danh sách ngữ pháp HSK 3.0…', false);
     loadPromise = fetch(DATA_URL).then((response) => {
-      if (!response.ok) throw new Error('Không tải được dữ liệu ngữ pháp (' + response.status + ').');
+      if (!response.ok) throw new Error('Không tải được dữ liệu ngữ pháp HSK (' + response.status + ').');
       return response.json();
     }).then((data) => {
       if (!data || !Array.isArray(data.records) || data.records.length !== 593) {
-        throw new Error('Dữ liệu ngữ pháp không đủ 593 mục hoặc sai định dạng.');
+        throw new Error('File ngữ pháp không đủ 593 mục hoặc sai định dạng.');
       }
       records = data.records;
-      const expected = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50, '7-9': 134 };
+      const expected = LEVEL_COUNTS;
       const actual = {};
       records.forEach((record) => { actual[String(record.level)] = (actual[String(record.level)] || 0) + 1; });
       if (Object.keys(expected).some((key) => actual[key] !== expected[key])) {
@@ -157,15 +216,19 @@
       }
       renderCategories();
       renderLevelButtons();
+      renderScopeControls();
       applyFilters();
       const badge = $('#hsk-grammar-source-badge');
       if (badge) badge.textContent = '593 mục · HSK 3.0';
-      setStatus('Đã nạp đủ 593 mục. Nội dung ngữ pháp và ví dụ giữ nguyên tiếng Trung theo đề cương.', false);
+      setStatus('Đã nạp đủ 593 mục. Nội dung ngữ pháp và ví dụ giữ nguyên tiếng Trung theo đề cương CTI.', false);
       return records;
     }).catch((error) => {
       loadPromise = null;
+      loadFailed = true;
+      records = [];
+      filtered = [];
       setStatus((error && error.message) || 'Không tải được dữ liệu ngữ pháp. Hãy thử tải lại.', true);
-      list.innerHTML = '<button type="button" class="btn secondary" id="hsk-grammar-retry">Thử tải lại dữ liệu</button>';
+      renderResults();
       return [];
     });
     return loadPromise;
@@ -175,7 +238,9 @@
     const levelButton = event.target.closest('[data-grammar-level]');
     if (levelButton) {
       selectedLevel = levelButton.dataset.grammarLevel || 'all';
+      if (selectedLevel === 'all' || selectedLevel === '1') includeLower = false;
       renderLevelButtons();
+      renderScopeControls();
       applyFilters();
       return;
     }
@@ -191,31 +256,56 @@
     }
     if (event.target.closest('#hsk-grammar-reset')) {
       selectedLevel = 'all';
+      includeLower = false;
       selectedCategory = 'all';
       query = '';
-      search.value = '';
-      category.value = 'all';
+      if (search) search.value = '';
+      if (category) category.value = 'all';
       renderLevelButtons();
+      renderScopeControls();
       applyFilters();
       return;
     }
-    if (event.target.closest('#hsk-grammar-retry')) loadData();
+    if (event.target.closest('#hsk-grammar-retry')) {
+      loadPromise = null;
+      loadData();
+    }
   });
 
-  search.addEventListener('input', () => {
-    query = search.value;
-    applyFilters();
-  });
-  category.addEventListener('change', () => {
-    selectedCategory = category.value;
-    applyFilters();
+  root.addEventListener('change', (event) => {
+    const scopeInput = event.target.closest('input[name="hsk-grammar-scope"]');
+    if (scopeInput) {
+      includeLower = scopeInput.value === 'cumulative';
+      renderScopeControls();
+      applyFilters();
+    }
   });
 
+  if (search) {
+    search.addEventListener('input', () => {
+      query = search.value;
+      applyFilters();
+    });
+  }
+  if (category) {
+    category.addEventListener('change', () => {
+      selectedCategory = category.value;
+      applyFilters();
+    });
+  }
+
+  renderLevelButtons();
+  renderScopeControls();
   setStatus('Đang tải danh sách ngữ pháp HSK 3.0…', false);
   loadData();
+
   win.BVT_HSK_GRAMMAR = {
     ready: () => records.length === 593,
     getRecords: () => records.slice(),
-    counts: LEVELS.reduce((result, item) => { if (item.value !== 'all') result[item.value] = item.count; return result; }, {})
+    counts: LEVELS.reduce((result, item) => {
+      if (item.value !== 'all') result[item.value] = item.count;
+      return result;
+    }, {}),
+    reload: () => { loadPromise = null; return loadData(); }
   };
 })(window, document);

@@ -36,11 +36,14 @@ test('HSK grammar source contains exactly 593 original records with verified lev
 test('Menu 1 grammar lookup is public and does not depend on Menu 18 authentication', () => {
   assert.ok(indexHtml.includes('id="hsk-grammar-browser"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-levels"'));
+  assert.ok(indexHtml.includes('id="hsk-grammar-scope"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-search"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-category"'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210b'));
   assert.ok(browserJs.includes("const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json'"));
+  assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
+  assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('response.ok'));
   assert.ok(browserJs.includes('data.records.length !== 593'));
   assert.ok(browserJs.includes('function applyFilters()'));
@@ -72,6 +75,8 @@ test('Menu 18 saves HSK grammar scope in the authenticated owner profile only', 
   assert.ok(embedded.includes('async function loadMenu18GrammarData()'));
   assert.ok(embedded.includes('if(loggedIn){chatSessionUserId=session.user.id;'));
   assert.ok(embedded.includes('loadMenu18GrammarBank'));
+  assert.ok(embedded.includes('initMenu18GrammarBank();'));
+  assert.ok(embedded.includes('return [n];'));
   assert.ok(!embedded.includes('service_role'));
   assert.ok(!embedded.includes('SUPABASE_SECRET_KEY'));
 });
@@ -89,4 +94,11 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
   assert.equal(sum(1, 2, 3, 4), 339, 'Cumulative HSK 1–4 contains 339 grammar entries');
   assert.equal(counts['7-9'], 134, 'The official advanced grammar group remains HSK 7–9 as one combined band');
   assert.equal(sum(1, 2, 3, 4, 5, 6, '7-9'), 593);
+});
+
+test('Service worker caches the public grammar assets with the updated revision', () => {
+  const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210b'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
+  assert.ok(sw.includes('hsk-grammar-v1-20261210-fixb'));
 });

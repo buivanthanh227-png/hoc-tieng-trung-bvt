@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206-hsk-grammar-v1-20261210';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206-hsk-grammar-v1-20261210-fixb';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
@@ -30,8 +30,8 @@ const OPTIONAL_APP_FILES = [
   './ocr-worker.js',
   './bvt-ai-chat-widget.js',
   './assets/bvt-ai-chat-widget-logo-transparent.webp',
-  './hsk-grammar-browser.js?v=hsk-grammar-593-20261210',
-  './hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210'
+  './hsk-grammar-browser.js?v=hsk-grammar-593-20261210b',
+  './hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'
 ];
 // Large datasets are cached only when the app requests them, never during SW install.
 const RUNTIME_CACHE_FILES = [

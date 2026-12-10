@@ -41,3 +41,11 @@
  #hsk-grammar-browser .hsk-grammar-filters{grid-template-columns:minmax(0,1fr);gap:7px}
  #hsk-grammar-browser .hsk-grammar-results{grid-template-columns:minmax(0,1fr)}
 }
+
+#hsk-grammar-browser .hsk-grammar-scope{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:10px 12px;border:1px solid #dbe4f0;border-radius:12px;background:#fff}
+#hsk-grammar-browser .hsk-grammar-scope[hidden]{display:none!important}
+#hsk-grammar-browser .hsk-grammar-scope-label{color:#475569;font-size:11px;font-weight:750}
+#hsk-grammar-browser .hsk-grammar-scope-option{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid #d0d9e6;border-radius:999px;background:#f8fafc;color:#334155;font-size:11px;cursor:pointer}
+#hsk-grammar-browser .hsk-grammar-scope-option input{margin:0}
+#hsk-grammar-browser .hsk-grammar-scope-option.is-active{border-color:#2f6fed;background:#eef4ff;color:#174b91;font-weight:750}
+#hsk-grammar-browser .hsk-grammar-status.is-error{color:#b91c1c;font-weight:700}
