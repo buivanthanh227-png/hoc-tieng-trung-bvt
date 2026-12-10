@@ -193,3 +193,14 @@ Chuyển bước khi người dùng đã rà soát các luồng chính, quy tắ
 - When signed out, shrink the iframe to the measured height of the embedded top header and login card. Do not leave a 1450px blank iframe or a viewport-sized min-height between login and the outer app footer/attribution line.
 - On successful login, restore the normal full workspace iframe height; preserve the current authenticated app layout.
 - Resize messages must be accepted only from the exact Menu 18 iframe and same origin, with a bounded login height.
+
+
+## 2026-12-10 — Kho ngữ pháp HSK 3.0
+
+- Tệp nguồn chung: `data/hsk-grammar-3.0-cti-2026-12-10.json` (593 mục, phân nhóm theo CTI).
+- Menu 1 cho phép tra cứu công khai không cần đăng nhập.
+- Menu 18 cho phép tài khoản đã đăng nhập chọn cấp HSK và phạm vi: chỉ cấp đã chọn hoặc cộng dồn cấp thấp hơn.
+- Cấu hình phạm vi được lưu trong `menu18_profiles.preferences.hskGrammarBank`; không sao chép dữ liệu syllabus vào từng người dùng.
+- Chọn “Hỏi AI về mục này” sẽ chuyển cấu trúc và ví dụ gốc của mục đó sang Trò chuyện AI để yêu cầu giải thích.
+- Nội dung tệp giữ nguyên tiếng Trung; bản giải thích tiếng Việt của AI là nội dung bổ sung, không phải bản dịch chính thức của CTI.
+- HSK 7–9 là nhóm chung 134 mục theo bảng nguồn; không tự chia riêng từng cấp.
