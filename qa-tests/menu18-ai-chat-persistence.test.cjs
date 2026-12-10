@@ -84,3 +84,27 @@ test('Menu 18 authenticated AI retrieves the signed-in learner profile, saved vo
   assert.ok(worker.includes('learner_knowledge_loaded'));
   assert.ok(!worker.includes('body.userId'), 'Owner id must come from verified Supabase Auth, not the request body');
 });
+
+test('Menu 18 locks duplicate submissions before the first asynchronous operation', () => {
+  const start = moduleCode.indexOf('async function sendMenu18ChatMessage');
+  const end = moduleCode.indexOf('\n$("chat-new-button")', start);
+  assert.ok(start >= 0 && end > start, 'send function should be present');
+  const sendFunction = moduleCode.slice(start, end);
+  const busyLock = sendFunction.indexOf('chatSetBusy(true)');
+  const firstAwait = sendFunction.indexOf('await supabase.auth.getSession()');
+  assert.ok(busyLock >= 0 && busyLock < firstAwait, 'busy lock must be synchronous before the first await');
+  assert.match(sendFunction, /if\(chatBusy\)return/);
+  assert.match(sendFunction, /finally\{chatSetBusy\(false\);input\?\.focus\(\);\}/);
+});
+
+test('Menu 18 authenticated chat aborts timed-out Worker requests and shows a friendly message', () => {
+  assert.match(moduleCode, /new AbortController\(\)/);
+  assert.match(moduleCode, /setTimeout\(\(\)=>chatController\.abort\(\),50000\)/);
+  assert.match(moduleCode, /signal:chatController\.signal/);
+  assert.match(moduleCode, /clearTimeout\(chatTimeout\)/);
+  assert.match(moduleCode, /Yêu cầu tới máy chủ AI quá thời gian chờ\. Vui lòng thử lại\./);
+});
+
+test('Menu 18 chat textarea uses at least 16px on narrow mobile screens', () => {
+  assert.match(ui, /#chat \.chat-compose textarea\{font-size:16px!important\}/);
+});
