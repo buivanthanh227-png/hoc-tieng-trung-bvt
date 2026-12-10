@@ -58,3 +58,8 @@
 #hsk-grammar-browser .hsk-grammar-item-actions .btn{border:1px solid #2563eb;background:#2563eb;color:#fff}
 #hsk-grammar-browser .hsk-grammar-item-actions .btn.secondary{border-color:#cbd5e1;background:#fff;color:#1e293b}
 #hsk-grammar-browser .hsk-grammar-example-no{color:#64748b;font-weight:700;margin-right:2px}
+#hsk-grammar-browser .hsk-grammar-examples-title{font-weight:750;color:#345b8c;font-size:11px;margin-bottom:6px}
+#hsk-grammar-browser .hsk-grammar-example-item{margin:8px 0;padding:8px 9px;border:1px solid #e8eef6;border-radius:10px;background:#fff}
+#hsk-grammar-browser .hsk-grammar-ex-zh{color:#172b4d;font-size:14px;line-height:1.5}
+#hsk-grammar-browser .hsk-grammar-ex-py{color:#2563eb;font-size:12px;line-height:1.45;margin-top:3px}
+#hsk-grammar-browser .hsk-grammar-ex-vi{color:#0f766e;font-size:12px;line-height:1.45;margin-top:2px}
