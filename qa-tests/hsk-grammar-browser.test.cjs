@@ -54,29 +54,23 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserCss.includes('#hsk-grammar-browser .hsk-grammar-results{grid-template-columns:minmax(0,1fr)}'));
 });
 
-test('Menu 18 saves HSK grammar scope in the authenticated owner profile only', () => {
-  assert.ok(embedded.includes('id="menu18-grammar-bank"'));
-  assert.ok(embedded.includes('id="menu18-grammar-level"'));
-  assert.ok(embedded.includes('id="menu18-grammar-scope-modal"'));
+test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into its authenticated bot', () => {
+  assert.ok(embedded.includes('id="hsk-grammar-browser" data-ai-target="menu18"'));
+  assert.ok(embedded.includes('id="hsk-grammar-levels"'));
+  assert.ok(embedded.includes('id="hsk-grammar-scope"'));
+  assert.ok(embedded.includes('id="hsk-grammar-category"'));
+  assert.ok(embedded.includes('id="hsk-grammar-search"'));
+  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
+  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210c'));
+  assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
+  assert.ok(embedded.includes('form.requestSubmit()'));
+  assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
   assert.ok(embedded.includes('Mục phân loại ngữ pháp'), 'Rows whose source grammar cell is blank must still show their original category/detail rather than an invented structure');
   assert.ok(embedded.includes('để trống trong nguồn CTI'), 'The AI prompt must not silently invent a missing source grammar expression');
   assert.ok(embedded.includes('const sourceGrammar=String(record.grammar||\"\").trim()||\"(để trống trong nguồn CTI)\"'), 'The AI request must carry the explicit source-empty state separately from its explanatory label');
-  assert.ok(embedded.includes('value="only"'));
-  assert.ok(embedded.includes('value="cumulative"'));
-  assert.ok(embedded.includes('async function loadMenu18GrammarBank()'));
-  assert.ok(embedded.includes('const userId=await currentMenu18UserId()'));
-  assert.ok(embedded.includes('preferences.hskGrammarBank'));
-  assert.ok(embedded.includes('const preferences={...previous,hskGrammarBank:settings}'));
-  assert.ok(embedded.includes('supabase.from("menu18_profiles").update({preferences})'));
-  assert.ok(embedded.includes('supabase.from("menu18_profiles").insert({user_id:userId,preferences})'));
-  assert.ok(embedded.includes('function menu18GrammarLevels(selected,includeLower)'));
-  assert.ok(embedded.includes('function menu18GrammarScopeCount(levels)'));
-  assert.ok(embedded.includes('data-menu18-grammar-ask'));
-  assert.ok(embedded.includes('async function loadMenu18GrammarData()'));
-  assert.ok(embedded.includes('if(loggedIn){chatSessionUserId=session.user.id;'));
-  assert.ok(embedded.includes('loadMenu18GrammarBank'));
-  assert.ok(embedded.includes('initMenu18GrammarBank();'));
-  assert.ok(embedded.includes('return [n];'));
+  assert.ok(embedded.includes('id="hsk-grammar-browser" data-ai-target="menu18"'));
+  assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
+  assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(!embedded.includes('service_role'));
   assert.ok(!embedded.includes('SUPABASE_SECRET_KEY'));
 });
