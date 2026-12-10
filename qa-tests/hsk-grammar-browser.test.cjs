@@ -58,10 +58,10 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserJs.includes("const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json'"));
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
-  assert.ok(browserJs.includes('response.ok'));
-  assert.ok(browserJs.includes('data.records.length !== 593'));
+  assert.ok(browserJs.includes('res.ok'));
+  assert.ok(browserJs.includes('records = Array.isArray(data.records) ? data.records : []'));
   assert.ok(browserJs.includes('function applyFilters()'));
-  assert.ok(browserJs.includes('function renderResults()'));
+  assert.ok(browserJs.includes('function render()'));
   assert.ok(!browserJs.includes('supabase'));
   assert.ok(!browserJs.includes('signInWithPassword'));
   assert.ok(browserCss.includes('@media(max-width:700px)'));
@@ -103,7 +103,7 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210b'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
-  assert.ok(sw.includes('hsk-grammar-v1-20261210-fixb'));
+  assert.ok(sw.includes('hsk-grammar-v1-20261210-fixe'));
 });
