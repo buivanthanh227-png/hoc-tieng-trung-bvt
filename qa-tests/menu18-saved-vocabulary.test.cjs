@@ -98,3 +98,27 @@ test('Dictionary search panel hidden state is not overridden by its layout rule'
   assert.ok(!ui.includes('#saved-vocabulary-add-form{display:flex!important;'), 'no ID selector may force the hidden panel to display');
   assert.ok(ui.includes('.saved-vocabulary-add-form[hidden]{display:none}'), 'the hidden form state must remain defined');
 });
+
+
+test('Menu 18 saved vocabulary keeps working audio and handwriting actions through the parent bridge', () => {
+  assert.ok(ui.includes('data-saved-vocab-action="speak"'), 'each saved word must render a pronunciation action');
+  assert.ok(ui.includes('data-saved-vocab-action="write"'), 'each saved word must render a handwriting action');
+  const actionHandler = between(ui, '$("saved-vocabulary-list")?.addEventListener("click",async event=>{', '$("saved-vocabulary-pagination")?.addEventListener("click"');
+  assert.ok(actionHandler.includes('window.parent&&window.parent.BVTMenu18PracticeHanzi'), 'saved vocabulary actions must call the parent practice bridge');
+  assert.ok(actionHandler.includes('bridge({action,word,pinyin:button.dataset.pinyin||"",meaning:button.dataset.meaning||""})'), 'the selected word and its learning details must be passed to the bridge');
+  assert.ok(html.includes('window.BVTMenu18PracticeHanzi=function'), 'the main app must expose the Menu 18 practice bridge');
+  assert.ok(html.includes("if(action==='speak'){speak(hanzi);return true;}"), 'pronunciation must use the main app Chinese speech queue');
+  assert.ok(html.includes("if(action==='write'){setTimeout(()=>openStrokeModal(row,"), 'handwriting must open the existing stroke-practice modal');
+  assert.ok(html.includes('function speak(text,button=null,onFinished=null)'), 'the Chinese pronunciation function must remain available');
+  assert.ok(html.includes('function openStrokeModal(row,preferredChar='), 'the HanziWriter modal must remain available');
+});
+
+test('Menu 18 vocabulary copy buttons are compact and chat uses the unified violet interface', () => {
+  assert.ok(ui.includes('<style id="menu18-vocabulary-chat-ux-v1">'), 'the final targeted UI refinement must be present');
+  assert.ok(ui.includes('#knowledge .saved-vocabulary-copy{flex:0 0 34px!important;width:34px!important;height:34px!important;min-width:34px!important;min-height:34px!important;'), 'copy controls are smaller than the global 44px action controls');
+  assert.ok(ui.includes('#knowledge .saved-vocabulary-copy{flex:0 0 30px!important;width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;'), 'phone copy controls are reduced further');
+  assert.ok(ui.includes('body[data-active-page="chat"]{--active-feature:#6D28D9;--active-dark:#5B21B6;'), 'chat category uses the Menu 18 violet brand palette');
+  assert.ok(ui.includes('#chat .chat-history-panel{background:#F7F5FC!important;'), 'chat history has a neutral violet-tinted surface');
+  assert.ok(ui.includes('#chat .chat-message.user{margin-left:auto!important;background:#EDE9FE!important;'), 'learner messages have a distinct but harmonious violet surface');
+  assert.ok(ui.includes('#chat .chat-workspace{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}'), 'chat layout adapts to phone and tablet widths');
+});
