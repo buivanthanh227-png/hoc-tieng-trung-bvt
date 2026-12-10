@@ -10281,6 +10281,40 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle{background:#6d28d
 html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background:#5b21b6!important}
 </style>
 
+<style id="bvt-hsk-mobile-ordinal-layout-v1">
+/* On phones, place the orange ordinal badge on its own row above the Hanzi.
+   This prevents narrow grid columns from letting the badge collide with Chinese text. */
+@media(max-width:560px){
+ #panel-dict .hsk-word-card{
+  grid-template-columns:minmax(0,1fr)!important;
+  align-items:start!important;
+  row-gap:6px!important;
+ }
+ #panel-dict .hsk-word-number{
+  grid-column:1!important;
+  grid-row:1!important;
+  justify-self:start!important;
+  width:auto!important;
+  min-width:30px!important;
+ }
+ #panel-dict .hsk-word-main{
+  grid-column:1!important;
+  grid-row:2!important;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,2fr)!important;
+  width:100%!important;
+ }
+ #panel-dict .hsk-word-meta{
+  grid-column:1!important;
+  grid-row:3!important;
+ }
+ #panel-dict .hsk-lookup-button{
+  grid-column:1!important;
+  grid-row:4!important;
+  justify-self:start!important;
+ }
+}
+</style>
+
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261206" defer></script>
 
 <script id="menu18-ocr-bridge">
