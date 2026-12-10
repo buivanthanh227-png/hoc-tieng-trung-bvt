@@ -2661,7 +2661,14 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
 .saved-vocabulary-actions button .menu18-icon{width:14px!important;height:14px!important}
 @media(max-width:560px){.saved-vocabulary-actions{gap:5px!important}.saved-vocabulary-actions button,.panel#knowledge .saved-vocabulary-actions button{min-height:30px!important;padding:5px 7px!important;font-size:10.5px!important}.saved-vocabulary-content{min-width:0!important}}
 </style>
-<style id="menu18-persistence-hooks-hidden-v1">#chat #chat-new-button,#chat .chat-history-panel{display:none!important;visibility:hidden!important;pointer-events:none!important}</style></head>
+<style id="menu18-persistence-hooks-hidden-v1">#chat #chat-new-button,#chat .chat-history-panel{display:none!important;visibility:hidden!important;pointer-events:none!important}</style><style id="bvt-mobile-text-input-16px">
+/* Prevent iOS Safari auto-zoom on editable fields; preserve native sizing for non-text controls. */
+@media(max-width:700px){
+ input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="hidden"]),
+ select,textarea{font-size:16px!important}
+}
+</style>
+</head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
  <div class="brand-flag" role="img" aria-label="Quốc kỳ Việt Nam">
