@@ -238,12 +238,14 @@ test('Menu 18 uses consistent SVG icons and responsive touch targets without leg
 
 
 
+
 test('Menu 18 CSS patches stay inside the embedded document and escaped newline markers are not rendered', () => {
   const literalNewlineMarker = String.fromCharCode(92) + 'n';
   const styles = ui.split('<style').slice(1).map((part) => part.split('</style>')[0]);
   assert.ok(styles.length > 0, 'Menu 18 must contain its embedded styles');
   assert.ok(styles.every((css) => !css.includes(literalNewlineMarker)), 'CSS must not contain literal backslash-n markers');
-  assert.ok(!ui.includes('</style>' + literalNewlineMarker + '<style'), 'CSS tags must be separated by real line breaks');
+  const outsideScripts = ui.split('<script').map((part, index) => index === 0 ? part : part.slice(part.indexOf('</script>') + 9)).join('');
+  assert.ok(!outsideScripts.includes(literalNewlineMarker), 'HTML/CSS text must not expose literal backslash-n markers');
   const htmlEnd = ui.lastIndexOf('</html>');
   assert.equal(ui.indexOf('<style', htmlEnd), -1, 'No CSS patch may be appended after the closing html tag');
   const bodyEnd = ui.lastIndexOf('</body>');
