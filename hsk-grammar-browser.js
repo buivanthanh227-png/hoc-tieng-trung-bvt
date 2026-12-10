@@ -90,6 +90,14 @@
   }
   function askAi(record) {
     const prompt = buildAiPrompt(record);
+    if (root.dataset.aiTarget === 'menu18') {
+      if (typeof win.BVTMenu18AskGrammar === 'function' && win.BVTMenu18AskGrammar(prompt)) {
+        setStatus('Đã gửi câu hỏi tới AI Bot Menu 18.', false);
+      } else {
+        setStatus('Không thể kích hoạt AI Bot Menu 18. Hãy kiểm tra trạng thái đăng nhập rồi thử lại.', true);
+      }
+      return;
+    }
     if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') { win.BVTAiChat.open(prompt); return; }
     try {
       if (win.parent && win.parent !== win && win.parent.BVTAiChat && typeof win.parent.BVTAiChat.open === 'function') {
