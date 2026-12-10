@@ -57,7 +57,7 @@
   function examplePinyin(ex) { return typeof ex === 'string' ? '' : String((ex && ex.pinyin) || ''); }
   function exampleVi(ex) { return typeof ex === 'string' ? '' : String((ex && ex.vi) || ''); }
   function searchText(record) {
-    return normalize([record.grammar, record.category, record.subcategory, record.detail, categoryViHint(record),
+    return normalize([record.grammar, record.grammarPinyin, record.grammarVi, record.category, record.subcategory, record.detail, categoryViHint(record),
       ...normalizeExamples(record).map(function (ex) { return [ex.zh, ex.pinyin, ex.vi].filter(Boolean).join(' '); })].join(' '));
   }
   function scopeLevels(selected, includeLower) {
@@ -181,6 +181,8 @@
       '<span class="hsk-grammar-category" lang="zh">' + escapeHtml(cat || 'Ngữ pháp') + '</span>' +
       '<span class="hsk-grammar-id">#' + escapeHtml(record.id) + '</span></div>' +
       '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
+      '<div class="hsk-grammar-lookup-pinyin" lang="zh-Latn">' + escapeHtml(record.grammarPinyin || '') + '</div>' +
+      '<div class="hsk-grammar-lookup-vi">' + escapeHtml(record.grammarVi || catVi || 'Chưa có nghĩa tiếng Việt trong dữ liệu nguồn') + '</div>' +
       '<div class="hsk-grammar-help"><div class="hsk-grammar-help-row"><span class="hsk-grammar-help-label">Gợi ý nhóm (VI)</span>' +
       '<span class="hsk-grammar-help-value">' + escapeHtml(catVi || '—') + '</span></div>' +
       '<p class="hsk-grammar-help-note">Câu ví dụ đã có phiên âm và nghĩa gợi ý. Bấm “Hỏi AI về cách dùng” nếu cần giải thích.</p></div>' +
