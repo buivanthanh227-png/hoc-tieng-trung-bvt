@@ -42,9 +42,14 @@
     return [record.category, record.subcategory, record.detail].filter(Boolean)
       .map((part) => CATEGORY_VI[part] || part).join(' · ');
   }
+  function exampleZh(ex) { return typeof ex === 'string' ? ex : String((ex && ex.zh) || ''); }
+  function examplePinyin(ex) { return typeof ex === 'string' ? '' : String((ex && ex.pinyin) || ''); }
+  function exampleVi(ex) { return typeof ex === 'string' ? '' : String((ex && ex.vi) || ''); }
   function searchText(record) {
     return normalize([record.grammar, record.category, record.subcategory, record.detail, categoryViHint(record),
-      ...(Array.isArray(record.examples) ? record.examples : [])].join(' '));
+      ...(Array.isArray(record.examples) ? record.examples.map(function (ex) {
+        return [exampleZh(ex), examplePinyin(ex), exampleVi(ex)].filter(Boolean).join(' ');
+      }) : [])].join(' '));
   }
   function scopeLevels(selected, includeLower) {
     if (selected === 'all') return null;
@@ -58,25 +63,24 @@
     if (selected === 'all') return 593;
     return scopeLevels(selected, includeLower).reduce((sum, level) => sum + (LEVEL_COUNTS[String(level)] || 0), 0);
   }
-  function buildAiPrompt(record, mode) {
-    const examples = (record.examples || []).map((example, index) => (index + 1) + '. ' + example).join('\n');
+  function buildAiPrompt(record) {
+    const examples = (record.examples || []).map((example, index) => (index + 1) + '. ' + exampleZh(example) + (examplePinyin(example) ? ' / ' + examplePinyin(example) : '') + (exampleVi(example) ? ' — ' + exampleVi(example) : '')).join('\n');
     const category = categoryKey(record);
     const sourceGrammar = String(record.grammar || '').trim() || '(để trống trong nguồn CTI)';
-    if (mode === 'translate') {
-      return ['Bạn là giáo viên tiếng Trung cho người Việt mới học.',
-        'Hãy giải thích mục ngữ pháp HSK sau bằng tiếng Việt dễ hiểu, và phiên âm Pinyin (có dấu) cho cấu trúc + từng câu ví dụ.',
-        'Trình bày rõ 3 phần: (1) Nghĩa / cách dùng tiếng Việt, (2) Phiên âm Pinyin, (3) Dịch nghĩa các câu ví dụ.',
-        'Cấp độ: ' + levelLabel(record.level), 'Nhóm: ' + category, 'Gợi ý nhóm (VI): ' + categoryViHint(record),
-        'Nội dung ngữ pháp gốc: ' + sourceGrammar, 'Câu ví dụ gốc:', examples || '(không có ví dụ)'].join('\n');
-    }
-    return ['Hãy giải thích mục ngữ pháp HSK này bằng tiếng Việt, phù hợp người mới học.',
-      'Cấp độ: ' + levelLabel(record.level), 'Mục: ' + (record.grammar || category),
-      'Nội dung ô ngữ pháp gốc: ' + sourceGrammar, 'Nhóm: ' + category,
-      'Gợi ý nhóm (VI): ' + categoryViHint(record), 'Ví dụ gốc:', examples || '(không có ví dụ)',
-      'Có thể thêm phiên âm Pinyin cho ví dụ.'].join('\n');
+    return [
+      'Hãy giải thích CÁCH DÙNG mục ngữ pháp HSK này bằng tiếng Việt, phù hợp người mới học.',
+      'Không cần dịch lại câu ví dụ nếu đã có phiên âm/nghĩa; tập trung cấu trúc, điều kiện dùng, lưu ý.',
+      'Cấp độ: ' + levelLabel(record.level),
+      'Mục: ' + (record.grammar || category),
+      'Nội dung ô ngữ pháp gốc: ' + sourceGrammar,
+      'Nhóm: ' + category,
+      'Gợi ý nhóm (VI): ' + categoryViHint(record),
+      'Ví dụ (kèm pinyin/nghĩa nếu có):',
+      examples || '(không có ví dụ)'
+    ].join('\n');
   }
-  function askAi(record, mode) {
-    const prompt = buildAiPrompt(record, mode);
+  function askAi(record) {
+    const prompt = buildAiPrompt(record);
     if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') { win.BVTAiChat.open(prompt); return; }
     const host = doc.getElementById('bvt-ai-tutor-host');
     const shadow = host && host.shadowRoot;
@@ -87,10 +91,10 @@
       if (panel) panel.classList.add('open');
       if (launcher) { launcher.style.display = 'none'; launcher.setAttribute('aria-expanded', 'true'); }
       if (input) { input.value = prompt; input.dispatchEvent(new Event('input', { bubbles: true })); setTimeout(function () { input.focus(); }, 60); }
-      setStatus('Đã mở AI chat đa năng với câu hỏi về mục ngữ pháp này.', false);
+      setStatus('Đã mở AI chat đa năng để hỏi cách dùng.', false);
       return;
     }
-    setStatus('Không mở được AI chat. Hãy hard refresh trang để khôi phục widget AI.', true);
+    setStatus('Không mở được AI chat. Hãy hard refresh trang.', true);
   }
   let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', query = '', page = 1, loadPromise = null;
   const list = $('#hsk-grammar-results'), status = $('#hsk-grammar-status'), count = $('#hsk-grammar-count');
@@ -131,6 +135,17 @@
     const cat = categoryKey(record), catVi = categoryViHint(record);
     const examples = Array.isArray(record.examples) ? record.examples : [];
     const grammarLabel = String(record.grammar || '').trim() || cat || 'Mục phân loại ngữ pháp';
+    const examplesHtml = examples.length
+      ? '<div class="hsk-grammar-examples"><div class="hsk-grammar-examples-title">Câu ví dụ (' + examples.length + ')</div><ol>' +
+        examples.map((example, i) => {
+          const zh = exampleZh(example), py = examplePinyin(example), vi = exampleVi(example);
+          return '<li class="hsk-grammar-example-item">' +
+            '<div class="hsk-grammar-ex-zh" lang="zh"><span class="hsk-grammar-example-no">' + (i + 1) + '.</span> ' + escapeHtml(zh) + '</div>' +
+            (py ? '<div class="hsk-grammar-ex-py">' + escapeHtml(py) + '</div>' : '') +
+            (vi ? '<div class="hsk-grammar-ex-vi">' + escapeHtml(vi) + '</div>' : '') +
+            '</li>';
+        }).join('') + '</ol></div>'
+      : '<p class="hsk-grammar-no-example">Nguồn không kèm câu ví dụ cho mục này.</p>';
     return '<article class="hsk-grammar-item" data-grammar-id="' + escapeHtml(record.id) + '">' +
       '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-ordinal">' + ordinal + '/' + totalInFilter + '</span>' +
       '<span class="hsk-grammar-level-tag">' + escapeHtml(levelLabel(record.level)) + '</span>' +
@@ -139,13 +154,9 @@
       '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
       '<div class="hsk-grammar-help"><div class="hsk-grammar-help-row"><span class="hsk-grammar-help-label">Gợi ý nhóm (VI)</span>' +
       '<span class="hsk-grammar-help-value">' + escapeHtml(catVi || '—') + '</span></div>' +
-      '<p class="hsk-grammar-help-note">Nội dung gốc chỉ có tiếng Trung. Bấm “Dịch & phiên âm” hoặc “Hỏi AI” (AI chat đa năng).</p></div>' +
-      (examples.length ? '<details class="hsk-grammar-examples"><summary>Xem ' + examples.length + ' câu ví dụ tiếng Trung</summary><ol>' +
-        examples.map((example, i) => '<li lang="zh"><span class="hsk-grammar-example-no">' + (i + 1) + '.</span> ' + escapeHtml(example) + '</li>').join('') +
-        '</ol></details>' : '<p class="hsk-grammar-no-example">Nguồn không kèm câu ví dụ cho mục này.</p>') +
-      '<div class="hsk-grammar-item-actions">' +
-      '<button type="button" class="btn secondary tiny" data-grammar-translate="' + escapeHtml(record.id) + '">Dịch & phiên âm</button>' +
-      '<button type="button" class="btn tiny" data-grammar-ask="' + escapeHtml(record.id) + '">Hỏi AI</button></div></article>';
+      '<p class="hsk-grammar-help-note">Câu ví dụ đã có phiên âm và nghĩa gợi ý. Bấm “Hỏi AI về cách dùng” nếu cần giải thích.</p></div>' +
+      examplesHtml +
+      '<div class="hsk-grammar-item-actions"><button type="button" class="btn tiny" data-grammar-ask="' + escapeHtml(record.id) + '">Hỏi AI về cách dùng</button></div></article>';
   }
   function applyFilters() {
     const levels = scopeLevels(selectedLevel, includeLower);
@@ -203,9 +214,7 @@
     }
     if (event.target.closest('[data-grammar-retry]')) { loadData(); return; }
     const askBtn = event.target.closest('[data-grammar-ask]');
-    if (askBtn) { const record = findRecord(askBtn.getAttribute('data-grammar-ask')); if (record) askAi(record, 'ask'); return; }
-    const trBtn = event.target.closest('[data-grammar-translate]');
-    if (trBtn) { const record = findRecord(trBtn.getAttribute('data-grammar-translate')); if (record) askAi(record, 'translate'); }
+    if (askBtn) { const record = findRecord(askBtn.getAttribute('data-grammar-ask')); if (record) askAi(record); }
   });
   root.addEventListener('change', (event) => {
     const t = event.target;
