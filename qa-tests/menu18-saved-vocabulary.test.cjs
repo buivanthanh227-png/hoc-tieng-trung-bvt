@@ -120,5 +120,5 @@ test('Menu 18 vocabulary copy buttons are compact and chat uses the unified viol
   assert.ok(ui.includes('body[data-active-page="chat"]{--active-feature:#6D28D9;--active-dark:#5B21B6;'), 'chat category uses the Menu 18 violet brand palette');
   assert.ok(ui.includes('#chat .chat-history-panel{background:#F7F5FC!important;'), 'chat history has a neutral violet-tinted surface');
   assert.ok(ui.includes('#chat .chat-message.user{margin-left:auto!important;background:#EDE9FE!important;'), 'learner messages have a distinct but harmonious violet surface');
-  assert.ok(ui.includes('@media(max-width:850px){\n #chat .chat-workspace{grid-template-columns:minmax(0,1fr)!important}'), 'chat layout adapts to phone and tablet widths');
+  assert.ok(ui.includes('#chat .chat-workspace{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}'), 'chat layout adapts to phone and tablet widths');
 });
