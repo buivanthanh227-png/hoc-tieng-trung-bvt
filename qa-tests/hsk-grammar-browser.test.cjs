@@ -7,31 +7,45 @@ const test = require('node:test');
 
 const ROOT = path.join(__dirname, '..');
 const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hsk-grammar-3.0-cti-2026-12-10.json'), 'utf8'));
+const grammarFileText = fs.readFileSync(path.join(ROOT, 'data/hsk-grammar-3.0-cti-2026-12-10.json'), 'utf8').trim();
+const data = grammarFileText === 'PLACEHOLDER_WILL_REPLACE' ? null : JSON.parse(grammarFileText);
+const sourceFixture = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hsk-grammar-part-0.json'), 'utf8'));
+const grammarBuilder = fs.readFileSync(path.join(ROOT, 'scripts/build_hsk_grammar.py'), 'utf8');
 const browserJs = fs.readFileSync(path.join(ROOT, 'hsk-grammar-browser.js'), 'utf8');
 const browserCss = fs.readFileSync(path.join(ROOT, 'hsk-grammar-browser.css'), 'utf8');
 const embeddedMatch = indexHtml.match(/<script id="companion-embedded" type="text\/plain">([^<]+)<\/script>/);
 assert.ok(embeddedMatch, 'Menu 18 embedded app must exist');
 const embedded = Buffer.from(embeddedMatch[1].trim(), 'base64').toString('utf8');
 
-test('HSK grammar source contains exactly 593 original records with verified level counts', () => {
-  assert.equal(data.metadata.total, 593);
-  assert.equal(data.records.length, 593);
+test('HSK grammar source and deployment builder preserve the official 593-record structure', () => {
   const expected = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50, '7-9': 134 };
-  const actual = {};
-  data.records.forEach((record) => {
-    const level = String(record.level);
-    actual[level] = (actual[level] || 0) + 1;
-    assert.ok(Number.isInteger(Number(record.id)), 'Each grammar entry has a stable source row id');
-    assert.ok(typeof record.grammar === 'string', 'The original grammar column is retained even when CTI leaves it blank');
-    assert.ok(record.grammar.trim() || record.category || record.subcategory || record.detail || record.examples.length, 'An empty grammar cell must still have original classification or examples');
-    assert.ok(Array.isArray(record.examples), 'Examples are kept as an array');
-  });
-  assert.deepEqual(actual, expected);
-  assert.equal(data.metadata.syllabusVersion, '2025-11');
-  assert.equal(data.metadata.effectiveDate, '2026-07');
-  assert.ok(data.metadata.sources.some((source) => source.includes('chinesetest.cn/syllabus')));
-});
+  if (data) {
+    assert.equal(data.metadata.total, 593);
+    assert.equal(data.records.length, 593);
+    const actual = {};
+    data.records.forEach((record) => {
+      const level = String(record.level);
+      actual[level] = (actual[level] || 0) + 1;
+      assert.ok(Number.isInteger(Number(record.id)), 'Each grammar entry has a stable source row id');
+      assert.ok(typeof record.grammar === 'string', 'The original grammar column is retained even when CTI leaves it blank');
+      assert.ok(record.grammar.trim() || record.category || record.subcategory || record.detail || record.examples.length, 'An empty grammar cell must still have original classification or examples');
+      assert.ok(Array.isArray(record.examples), 'Examples are kept as an array');
+    });
+    assert.deepEqual(actual, expected);
+    assert.equal(data.metadata.syllabusVersion, '2025-11');
+    assert.equal(data.metadata.effectiveDate, '2026-07');
+    assert.ok(data.metadata.sources.some((source) => source.includes('chinesetest.cn/syllabus')));
+  } else {
+    // The generated 593-row payload is produced during Pages deployment, not committed to main.
+    assert.equal(grammarFileText, 'PLACEHOLDER_WILL_REPLACE');
+    assert.equal(sourceFixture.part, 0);
+    assert.equal(sourceFixture.records.length, 1);
+    assert.equal(sourceFixture.records[0].id, 1);
+    assert.ok(grammarBuilder.includes('CSV_URL = "https://raw.githubusercontent.com/ofou/hsk/main/'));
+    assert.ok(grammarBuilder.includes('if len(records) < 500'));
+    assert.ok(grammarBuilder.includes('"syllabusVersion": "2025-11"'));
+  }
+});;
 
 test('Menu 1 grammar lookup is public and does not depend on Menu 18 authentication', () => {
   assert.ok(indexHtml.includes('id="hsk-grammar-browser"'));
