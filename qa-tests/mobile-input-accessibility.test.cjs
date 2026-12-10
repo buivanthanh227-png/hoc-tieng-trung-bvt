@@ -12,5 +12,7 @@ test('Mobile editable controls use at least 16px to prevent iOS Safari zoom', ()
   assert.match(match[1], /@media\(max-width:700px\)/);
   assert.match(match[1], /input:not\(\[type="button"\]\)/);
   assert.match(match[1], /select,textarea\{font-size:16px!important\}/);
-  assert.doesNotMatch(match[1], /type="checkbox"|type="radio"|type="range"|type="file"/);
+  for (const type of ['button', 'submit', 'reset', 'checkbox', 'radio', 'range', 'file', 'hidden']) {
+    assert.ok(match[1].includes(':not([type="' + type + '"])'), 'native control ' + type + ' should keep its own sizing');
+  }
 });
