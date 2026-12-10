@@ -65,12 +65,9 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
-  assert.ok(embedded.includes('Mục phân loại ngữ pháp'), 'Rows whose source grammar cell is blank must still show their original category/detail rather than an invented structure');
-  assert.ok(embedded.includes('để trống trong nguồn CTI'), 'The AI prompt must not silently invent a missing source grammar expression');
-  assert.ok(embedded.includes('const sourceGrammar=String(record.grammar||\"\").trim()||\"(để trống trong nguồn CTI)\"'), 'The AI request must carry the explicit source-empty state separately from its explanatory label');
-  assert.ok(embedded.includes('id="hsk-grammar-browser" data-ai-target="menu18"'));
-  assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
-  assert.ok(embedded.includes('form.requestSubmit()'));
+  assert.ok(browserJs.includes('Mục phân loại ngữ pháp'), 'Rows whose source grammar cell is blank must still show their original category/detail rather than an invented structure');
+  assert.ok(browserJs.includes('để trống trong nguồn CTI'), 'The AI prompt must not silently invent a missing source grammar expression');
+  assert.ok(browserJs.includes('const sourceGrammar = String(record.grammar || \'\').trim() || \'(để trống trong nguồn CTI)\''), 'The AI request must carry the explicit source-empty state separately from its explanatory label');
   assert.ok(!embedded.includes('service_role'));
   assert.ok(!embedded.includes('SUPABASE_SECRET_KEY'));
 });
