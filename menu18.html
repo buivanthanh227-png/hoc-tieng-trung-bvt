@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#4c1d95">
 <title>AI BOT, BẠN HỌC ĐỒNG HÀNH — MENU 18</title>
-<link rel="stylesheet" href="./hsk-grammar-browser.css?v=20261210m18">
+<link rel="stylesheet" href="./hsk-grammar-browser.css?v=20261210m18c">
 <style>
 :root{--ink:#1d3049;--muted:#405875;--navy:#203f65;--bg:#f5f0ff;--line:#e0d8ec;--accent:#6d28d9}
 *{box-sizing:border-box}
@@ -14,7 +14,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-app
 .brand{font-size:18px;font-weight:850}
 .menu-no{font-size:13px;font-weight:750;color:#6d28d9}
 main{max-width:1100px;margin:0 auto;padding:16px}
-/* adapt public grammar styles to violet theme a bit */
 #hsk-grammar-browser{border-color:#ddd6fe;box-shadow:0 2px 8px #4c1d9510}
 #hsk-grammar-browser .hsk-grammar-heading h3{color:#4c1d95}
 #hsk-grammar-browser .hsk-grammar-source-badge{background:#ede9fe;color:#5b21b6}
@@ -34,7 +33,7 @@ main{max-width:1100px;margin:0 auto;padding:16px}
     <h3 id="hsk-grammar-title">TRA CỨU NGỮ PHÁP HSK 3.0</h3>
     <span class="hsk-grammar-source-badge" id="hsk-grammar-source-badge">593 mục · HSK 3.0</span>
    </div>
-   <p class="hsk-grammar-intro">Menu 18 (đã đăng nhập). Chọn cấp độ, phạm vi (riêng hoặc tích lũy), nhóm ngữ pháp hoặc tìm theo cấu trúc/câu ví dụ. Câu ví dụ đã có phiên âm + nghĩa gợi ý. Bấm “Hỏi AI về cách dùng” để hỏi bot nội bộ về cách dùng.</p>
+   <p class="hsk-grammar-intro">Giống Menu 1: chọn HSK, phạm vi (chỉ / tích lũy), tìm kiếm, phân trang 10 mục, đánh số thứ tự, ví dụ kèm phiên âm + nghĩa. Khác Menu 1: nút Hỏi AI gửi vào bot nội bộ Menu 18.</p>
    <div id="hsk-grammar-levels" class="hsk-grammar-levels" role="group" aria-label="Lọc ngữ pháp theo cấp độ HSK"></div>
    <div id="hsk-grammar-scope" class="hsk-grammar-scope" hidden aria-label="Phạm vi cấp độ"></div>
    <div class="hsk-grammar-filters">
@@ -58,18 +57,19 @@ main{max-width:1100px;margin:0 auto;padding:16px}
     <button type="button" class="btn secondary tiny" data-grammar-prev disabled>← Trước</button>
     <button type="button" class="btn secondary tiny" data-grammar-next disabled>Tiếp →</button>
    </div>
-   <p class="hsk-grammar-note">Nguồn: đề cương HSK 3.0 CTI. Câu ví dụ kèm phiên âm/nghĩa gợi ý (offline). Hỏi AI chỉ về cách dùng.</p>
+   <p class="hsk-grammar-note">Nguồn: đề cương HSK 3.0 CTI (593 mục). Ví dụ đã có pinyin + nghĩa gợi ý. Hỏi AI chỉ về cách dùng.</p>
   </section>
 </main>
-<script src="./hsk-grammar-browser.js?v=20261210m18" defer></script>
+<script src="./hsk-grammar-browser.js?v=20261210m18c" defer></script>
 <script>
-// notify parent of height for iframe resize
-function notifyHeight(){
-  const h = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight, 800);
-  try { parent.postMessage({type:'menu18-frame-size', height:h, loggedIn:true}, '*'); } catch(e){}
-}
-window.addEventListener('load', () => { setTimeout(notifyHeight, 400); setInterval(notifyHeight, 2000); });
-document.addEventListener('click', () => setTimeout(notifyHeight, 100));
+(function(){
+  function notifyHeight(){
+    var h = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight, 900);
+    try { parent.postMessage({type:'menu18-frame-size', height:h, loggedIn:true}, '*'); } catch(e){}
+  }
+  window.addEventListener('load', function(){ setTimeout(notifyHeight, 400); setInterval(notifyHeight, 2000); });
+  document.addEventListener('click', function(){ setTimeout(notifyHeight, 120); });
+})();
 </script>
 </body>
 </html>

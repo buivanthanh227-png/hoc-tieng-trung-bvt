@@ -9,7 +9,7 @@ permissions:
   id-token: write
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
@@ -53,9 +53,14 @@ jobs:
             python scripts/patch_menu18_loader.py site/index.html || true
           fi
           ls -la site/ site/data/ | head -40
+          test -f site/menu18.html && echo "menu18.html packaged OK" || echo "menu18.html MISSING"
+          test -f site/hsk-grammar-browser.js && echo "grammar js OK"
+          test -f site/data/hsk-grammar-3.0-cti-2026-12-10.json && echo "grammar data OK"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      - name: Wait for artifact settle
+        run: sleep 8
       - id: deployment
         uses: actions/deploy-pages@v4

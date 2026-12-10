@@ -17,7 +17,7 @@ new_fn = (
     " const frame=$('companion-frame');\n"
     " if(!frame||frame.dataset.embeddedLoaded==='true')return;\n"
     " frame.dataset.embeddedLoaded='true';\n"
-    " frame.src='./menu18.html?v=20261210g';\n"
+    " frame.src='./menu18.html?v=20261210m18c';\n"
     "}\n"
 )
 p.write_text(t[:start] + new_fn + t[end:], encoding="utf-8")
