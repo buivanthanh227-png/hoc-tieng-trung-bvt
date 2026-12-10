@@ -236,13 +236,16 @@ test('Menu 18 uses consistent SVG icons and responsive touch targets without leg
   }
 });
 
+
 test('Menu 18 CSS patches stay inside the embedded document and escaped newline markers are not rendered', () => {
-  const withoutScripts = ui.replace(/<script\\b[\\s\\S]*?<\\/script>/gi, '');
-  assert.ok(!/<\\/html>\\s*<style\\b/i.test(withoutScripts), 'No CSS patch may be appended after the closing html tag');
-  assert.ok(!withoutScripts.includes('</style>\\\\n<style'), 'CSS tags must be separated by real line breaks, not visible backslash-n text');
-  assert.ok(!withoutScripts.includes('\\\\n<style') && !withoutScripts.includes('\\\\n</style>'), 'No escaped newline marker may remain outside JavaScript strings');
+  const styles = ui.split('<style').slice(1).map((part) => part.split('</style>')[0]);
+  assert.ok(styles.length > 0, 'Menu 18 must contain its embedded styles');
+  assert.ok(styles.every((css) => !css.includes('\\\\n')), 'CSS must not contain literal backslash-n markers');
+  assert.ok(!ui.includes('</style>\\\\n<style'), 'CSS tags must be separated by real line breaks');
+  const htmlEnd = ui.lastIndexOf('</html>');
+  assert.equal(ui.indexOf('<style', htmlEnd), -1, 'No CSS patch may be appended after the closing html tag');
   const bodyEnd = ui.lastIndexOf('</body>');
   assert.ok(ui.indexOf('id="bvt-menu18-remove-lower-nav-v1"') < bodyEnd, 'Menu 18 layout CSS must remain inside the document body');
   assert.ok(ui.indexOf('id="menu18-vocabulary-ordinal-left-mobile-fix-v1"') < bodyEnd, 'Mobile vocabulary badge CSS must remain inside the document body');
-  assert.equal((ui.match(/<style\\b/g) || []).length, (ui.match(/<\\/style>/g) || []).length, 'Embedded document style tags must be balanced');
+  assert.equal(ui.split('<style').length - 1, ui.split('</style>').length - 1, 'Embedded document style tags must be balanced');
 });
