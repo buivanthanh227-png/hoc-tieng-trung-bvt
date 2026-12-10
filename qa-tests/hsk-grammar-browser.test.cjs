@@ -55,6 +55,8 @@ test('Menu 18 saves HSK grammar scope in the authenticated owner profile only', 
   assert.ok(embedded.includes('id="menu18-grammar-bank"'));
   assert.ok(embedded.includes('id="menu18-grammar-level"'));
   assert.ok(embedded.includes('id="menu18-grammar-scope-modal"'));
+  assert.ok(embedded.includes('Mục phân loại ngữ pháp'), 'Rows whose source grammar cell is blank must still show their original category/detail rather than an invented structure');
+  assert.ok(embedded.includes('để trống trong nguồn CTI'), 'The AI prompt must not silently invent a missing source grammar expression');
   assert.ok(embedded.includes('value="only"'));
   assert.ok(embedded.includes('value="cumulative"'));
   assert.ok(embedded.includes('async function loadMenu18GrammarBank()'));
