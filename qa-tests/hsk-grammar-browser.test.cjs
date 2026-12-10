@@ -39,8 +39,8 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(indexHtml.includes('id="hsk-grammar-scope"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-search"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-category"'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210b'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
   assert.ok(browserJs.includes("const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json'"));
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -60,8 +60,8 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('id="hsk-grammar-scope"'));
   assert.ok(embedded.includes('id="hsk-grammar-category"'));
   assert.ok(embedded.includes('id="hsk-grammar-search"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
-  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210c'));
+  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
+  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
@@ -90,6 +90,6 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210b'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210b'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
   assert.ok(sw.includes('hsk-grammar-v1-20261210-fixb'));
 });
