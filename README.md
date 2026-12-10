@@ -12,6 +12,8 @@
 
 ## Tính năng
 
+- **Tra cứu ngữ pháp HSK 3.0:** 593 mục theo đề cương CTI, tra cứu công khai ngay trong Menu 1; Menu 18 có thể lưu phạm vi ngữ pháp theo cấp HSK cho từng tài khoản. Xem [chi tiết dữ liệu và cách sử dụng](docs/HSK-GRAMMAR-3.0-DATA.md).
+
 Ứng dụng chính có 17 menu; có thể chọn công cụ theo nhu cầu, không bắt buộc học theo một lộ trình tuyến tính.
 
 1. **Từ điển tiếng Trung:** tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt; mở phân tích bộ thủ/thành phần chữ từ kết quả.
