@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206-hsk-grammar-v1-20261210';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -19,6 +19,7 @@ function createHarness(options = {}) {
   let offline = Boolean(options.offline);
   let dictionaryBody = options.dictionaryBody || '["old-dictionary"]';
   const hskBody = options.hskBody || '{"records":[{"word":"爱"}]}';
+  const grammarBody = options.grammarBody || '{"records":[{"id":1,"level":1,"grammar":"小—、第—"}]}';
 
   const toUrl = input => typeof input === 'string'
     ? new URL(input, WORKER_URL).href
@@ -30,12 +31,13 @@ function createHarness(options = {}) {
     if (failedAssets.has(url)) return new Response('Not Found', { status: 404 });
     const isDictionary = url.includes('/data/cvdict-vi-2024-tones-122523.json');
     const isHsk = url.includes('/data/hsk-3.0-cti-2026-12-05.json');
+    const isGrammar = url.includes('/data/hsk-grammar-3.0-cti-2026-12-10.json');
     const body = isDictionary
       ? dictionaryBody
-      : (isHsk ? hskBody : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT')));
+      : (isHsk ? hskBody : (isGrammar ? grammarBody : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT'))));
     return new Response(body, {
       status: 200,
-      headers: { 'Content-Type': (isDictionary || isHsk) ? 'application/json' : 'text/html; charset=utf-8' }
+      headers: { 'Content-Type': (isDictionary || isHsk || isGrammar) ? 'application/json' : 'text/html; charset=utf-8' }
     });
   };
 
@@ -143,6 +145,24 @@ test('required offline documents are precached and optional worker failures are 
   assert.ok(harness.entries.has(new URL('luyen-so/index.html', SCOPE).href));
   assert.ok(harness.entries.has(new URL('manifest.webmanifest', SCOPE).href));
   assert.ok(harness.warnings.some(message => message.includes('asr-worker.js')));
+});
+
+test('HSK grammar JSON is cached lazily after first use and remains available offline', async () => {
+  const grammarUrl = new URL('data/hsk-grammar-3.0-cti-2026-12-10.json', SCOPE).href;
+  const harness = createHarness({ grammarBody: '{"metadata":{"total":593},"records":[{"id":1,"level":1,"grammar":"小—、第—"}]}' });
+  await harness.install();
+
+  assert.equal(harness.entries.has(grammarUrl), false, 'large grammar dataset must not be downloaded during service-worker installation');
+
+  const first = await harness.requestAsset(grammarUrl);
+  assert.equal(first.status, 200);
+  assert.match(await first.text(), /"total":593/);
+  assert.equal(harness.entries.has(grammarUrl), true, 'the first successful request should populate the runtime cache');
+
+  harness.setOffline(true);
+  const offline = await harness.requestAsset(grammarUrl);
+  assert.equal(offline.status, 200);
+  assert.match(await offline.text(), /"小—、第—"/);
 });
 
 test('failure to cache a required document aborts installation and clears its incomplete cache', async () => {
