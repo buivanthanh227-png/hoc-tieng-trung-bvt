@@ -172,6 +172,8 @@ test('Menu 18 login iframe collapses to the login content and expands after auth
   assert.ok(ui.includes('window.parent.postMessage({type:"bvt-menu18-frame-size",loggedIn:!!loggedIn,height},parentTargetOrigin)'), 'Both authenticated and unauthenticated views report measured content height to the parent');
   assert.ok(ui.includes('layoutBottom=(layout?.getBoundingClientRect().bottom||0)+window.scrollY'), 'Authenticated view reports the actual workspace bottom');
   assert.ok(ui.includes('notifyParentFrameSize(loggedIn)'), 'Every auth-state transition recalculates iframe height');
+  assert.ok(ui.includes('#app-shell.layout[hidden],#auth-screen.auth-screen[hidden],#account-bar.account-bar[hidden]{display:none!important}'), 'The hidden login/workspace states explicitly override the later #app-shell.layout display rule');
+  assert.ok(ui.lastIndexOf('#app-shell.layout[hidden]') > ui.indexOf('#app-shell.layout{display:block!important;'), 'The signed-out visibility guard is applied after the layout display override');
   assert.ok(html.includes("const maxHeight=data.loggedIn?6000:650"), 'Parent applies a measured height after login instead of restoring the fixed iframe height');
 });
 
