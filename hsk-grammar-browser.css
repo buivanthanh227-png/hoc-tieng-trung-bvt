@@ -63,3 +63,9 @@
 #hsk-grammar-browser .hsk-grammar-ex-zh{color:#172b4d;font-size:14px;line-height:1.5}
 #hsk-grammar-browser .hsk-grammar-ex-py{color:#2563eb;font-size:12px;line-height:1.45;margin-top:3px}
 #hsk-grammar-browser .hsk-grammar-ex-vi{color:#0f766e;font-size:12px;line-height:1.45;margin-top:2px}
+
+/* Three-line grammar lookup identity: source number, Chinese form, Pinyin, Vietnamese meaning. */
+#hsk-grammar-browser .hsk-grammar-ordinal{min-width:34px;height:24px;border-radius:7px;background:#e2e8f0;color:#172033;font-size:12px}
+#hsk-grammar-browser .hsk-grammar-form{margin:8px 0 2px}
+#hsk-grammar-browser .hsk-grammar-lookup-pinyin{margin-top:3px;color:#2563eb;font-size:13px;font-weight:650;line-height:1.45;overflow-wrap:anywhere}
+#hsk-grammar-browser .hsk-grammar-lookup-vi{margin-top:3px;margin-bottom:8px;color:#0f766e;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
