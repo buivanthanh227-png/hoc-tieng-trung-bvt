@@ -28,6 +28,8 @@ test('HSK grammar source and deployment builder preserve the official 593-record
       actual[level] = (actual[level] || 0) + 1;
       assert.ok(Number.isInteger(Number(record.id)), 'Each grammar entry has a stable source row id');
       assert.ok(typeof record.grammar === 'string', 'The original grammar column is retained even when CTI leaves it blank');
+      assert.ok(typeof record.grammarPinyin === 'string', 'Each grammar item has a Pinyin search/display field');
+      assert.ok(typeof record.grammarVi === 'string', 'Each grammar item has a Vietnamese meaning field');
       assert.ok(record.grammar.trim() || record.category || record.subcategory || record.detail || record.examples.length, 'An empty grammar cell must still have original classification or examples');
       assert.ok(Array.isArray(record.examples), 'Examples are kept as an array');
     });
@@ -43,6 +45,8 @@ test('HSK grammar source and deployment builder preserve the official 593-record
     assert.equal(sourceFixture.records[0].id, 1);
     assert.ok(grammarBuilder.includes('CSV_URL = "https://raw.githubusercontent.com/ofou/hsk/main/'));
     assert.ok(grammarBuilder.includes('if len(records) < 500'));
+    assert.ok(grammarBuilder.includes('"grammarPinyin": to_pinyin('));
+    assert.ok(grammarBuilder.includes('"grammarVi": gloss('));
     assert.ok(grammarBuilder.includes('"syllabusVersion": "2025-11"'));
   }
 });;
@@ -54,13 +58,19 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(indexHtml.includes('id="hsk-grammar-search"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-category"'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211a'));
   assert.ok(browserJs.includes("const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json'"));
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('res.ok'));
   assert.ok(browserJs.includes('records = Array.isArray(data.records) ? data.records : []'));
   assert.ok(browserJs.includes('function applyFilters()'));
+  assert.ok(browserJs.includes('record.grammarPinyin'));
+  assert.ok(browserJs.includes('record.grammarVi'));
+  assert.ok(browserJs.includes('hsk-grammar-lookup-pinyin'));
+  assert.ok(browserJs.includes('hsk-grammar-lookup-vi'));
+  assert.ok(browserCss.includes('.hsk-grammar-lookup-pinyin'));
+  assert.ok(browserCss.includes('.hsk-grammar-lookup-vi'));
   assert.ok(browserJs.includes('function render()'));
   assert.ok(!browserJs.includes('supabase'));
   assert.ok(!browserJs.includes('signInWithPassword'));
@@ -76,7 +86,7 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('id="hsk-grammar-search"'));
   assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
   assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
+  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211a'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
@@ -104,7 +114,7 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211a'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
   assert.ok(sw.includes('hsk-grammar-v1-20261210-fixe'));
 });
