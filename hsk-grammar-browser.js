@@ -102,6 +102,25 @@
       win.BVTAiChat.open(prompt);
       return;
     }
+    const host = doc.getElementById('bvt-ai-tutor-host');
+    const shadow = host && host.shadowRoot;
+    if (shadow) {
+      const input = shadow.querySelector('textarea');
+      const launcher = shadow.querySelector('.launcher');
+      const panel = shadow.querySelector('.panel');
+      if (panel) panel.classList.add('open');
+      if (launcher) {
+        launcher.style.display = 'none';
+        launcher.setAttribute('aria-expanded', 'true');
+      }
+      if (input) {
+        input.value = prompt;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        setTimeout(function () { input.focus(); }, 60);
+      }
+      setStatus('Đã mở AI chat đa năng với câu hỏi về mục ngữ pháp này.', false);
+      return;
+    }
     if (win.navigator && win.navigator.clipboard && win.navigator.clipboard.writeText) {
       win.navigator.clipboard.writeText(prompt).then(function () {
         setStatus('Đã chép câu hỏi vào clipboard. Mở AI chat đa năng và dán vào.', false);
@@ -190,7 +209,7 @@
       '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
       '<div class="hsk-grammar-help">' +
       '<div class="hsk-grammar-help-row"><span class="hsk-grammar-help-label">Gợi ý nhóm (VI)</span><span class="hsk-grammar-help-value">' + escapeHtml(catVi || '—') + '</span></div>' +
-      '<p class="hsk-grammar-help-note">Nội dung gốc chỉ có tiếng Trung. Bấm “Dịch &amp; phiên âm” hoặc “Hỏi AI” để nhận giải thích tiếng Việt và Pinyin (qua AI chat đa năng).</p>' +
+      '<p class="hsk-grammar-help-note">Nội dung gốc chỉ có tiếng Trung. Bấm “Dịch & phiên âm” hoặc “Hỏi AI” để nhận giải thích tiếng Việt và Pinyin (qua AI chat đa năng).</p>' +
       '</div>' +
       (examples.length
         ? '<details class="hsk-grammar-examples"><summary>Xem ' + examples.length + ' câu ví dụ tiếng Trung</summary><ol>' +
@@ -198,7 +217,7 @@
           '</ol></details>'
         : '<p class="hsk-grammar-no-example">Nguồn không kèm câu ví dụ cho mục này.</p>') +
       '<div class="hsk-grammar-item-actions">' +
-      '<button type="button" class="btn secondary tiny" data-grammar-translate="' + escapeHtml(record.id) + '">Dịch &amp; phiên âm</button>' +
+      '<button type="button" class="btn secondary tiny" data-grammar-translate="' + escapeHtml(record.id) + '">Dịch & phiên âm</button>' +
       '<button type="button" class="btn tiny" data-grammar-ask="' + escapeHtml(record.id) + '">Hỏi AI</button>' +
       '</div></article>';
   }
