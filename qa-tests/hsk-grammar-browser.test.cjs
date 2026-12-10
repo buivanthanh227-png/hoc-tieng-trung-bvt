@@ -75,6 +75,7 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('id="hsk-grammar-category"'));
   assert.ok(embedded.includes('id="hsk-grammar-search"'));
   assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261210e'));
+  assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
   assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261210f'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
