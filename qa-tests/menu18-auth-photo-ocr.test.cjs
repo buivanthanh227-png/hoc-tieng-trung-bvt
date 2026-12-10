@@ -235,3 +235,14 @@ test('Menu 18 uses consistent SVG icons and responsive touch targets without leg
     assert.ok(!ui.includes(glyph), `Legacy action glyph ${glyph} must not remain in Menu 18`);
   }
 });
+
+test('Menu 18 CSS patches stay inside the embedded document and escaped newline markers are not rendered', () => {
+  const withoutScripts = ui.replace(/<script\\b[\\s\\S]*?<\\/script>/gi, '');
+  assert.ok(!/<\\/html>\\s*<style\\b/i.test(withoutScripts), 'No CSS patch may be appended after the closing html tag');
+  assert.ok(!withoutScripts.includes('</style>\\\\n<style'), 'CSS tags must be separated by real line breaks, not visible backslash-n text');
+  assert.ok(!withoutScripts.includes('\\\\n<style') && !withoutScripts.includes('\\\\n</style>'), 'No escaped newline marker may remain outside JavaScript strings');
+  const bodyEnd = ui.lastIndexOf('</body>');
+  assert.ok(ui.indexOf('id="bvt-menu18-remove-lower-nav-v1"') < bodyEnd, 'Menu 18 layout CSS must remain inside the document body');
+  assert.ok(ui.indexOf('id="menu18-vocabulary-ordinal-left-mobile-fix-v1"') < bodyEnd, 'Mobile vocabulary badge CSS must remain inside the document body');
+  assert.equal((ui.match(/<style\\b/g) || []).length, (ui.match(/<\\/style>/g) || []).length, 'Embedded document style tags must be balanced');
+});
