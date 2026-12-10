@@ -82,6 +82,9 @@ test('Menu 18 authenticated AI retrieves the signed-in learner profile, saved vo
   assert.ok(worker.includes('TỪ VỰNG NGƯỜI HỌC ĐÃ LƯU TRONG KHO MENU 18'));
   assert.ok(worker.includes('TRÍCH XUẤT TỪ TÀI LIỆU CÁ NHÂN ĐÃ LƯU'));
   assert.ok(worker.includes('learner_knowledge_loaded'));
+  assert.ok(worker.includes('hskGrammarBank'), 'The assistant must read the learner HSK grammar scope stored in profile preferences');
+  assert.ok(worker.includes('selectedLevel') && worker.includes('levels'), 'The assistant must use the selected HSK level and cumulative level range');
+  assert.ok(worker.includes('không phải bằng chứng rằng họ đã nắm vững mọi mục'), 'A selected HSK level must not be misrepresented as mastery');
   assert.ok(!worker.includes('body.userId'), 'Owner id must come from verified Supabase Auth, not the request body');
 });
 
