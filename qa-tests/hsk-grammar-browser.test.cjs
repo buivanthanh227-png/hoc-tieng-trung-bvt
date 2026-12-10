@@ -69,6 +69,8 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserJs.includes('record.grammarVi'));
   assert.ok(browserJs.includes('hsk-grammar-lookup-pinyin'));
   assert.ok(browserJs.includes('hsk-grammar-lookup-vi'));
+  assert.ok(!browserJs.includes('Gợi ý nhóm (VI)'));
+  assert.ok(!browserJs.includes('Câu ví dụ đã có phiên âm và nghĩa gợi ý.'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-pinyin'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-vi'));
   assert.ok(browserJs.includes('function render()'));
