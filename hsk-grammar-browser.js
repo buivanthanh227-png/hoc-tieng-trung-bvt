@@ -93,11 +93,13 @@
 
   function renderCard(record) {
     const examples = Array.isArray(record.examples) ? record.examples : [];
+    const category = categoryKey(record);
+    const grammarLabel = String(record.grammar || '').trim() || category || 'Mục phân loại ngữ pháp';
     return '<article class="hsk-grammar-item">' +
       '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-level-tag">' + escapeHtml(levelLabel(record.level)) +
       '</span><span class="hsk-grammar-category">' + escapeHtml(categoryKey(record) || 'Ngữ pháp') +
       '</span><span class="hsk-grammar-id">#' + escapeHtml(record.id) + '</span></div>' +
-      '<h4 class="hsk-grammar-form">' + escapeHtml(record.grammar) + '</h4>' +
+      '<h4 class="hsk-grammar-form">' + escapeHtml(grammarLabel) + '</h4>' +
       (examples.length
         ? '<details class="hsk-grammar-examples"><summary>Xem ' + examples.length + ' câu ví dụ tiếng Trung</summary><ol>' +
           examples.map((example) => '<li lang="zh">' + escapeHtml(example) + '</li>').join('') +
