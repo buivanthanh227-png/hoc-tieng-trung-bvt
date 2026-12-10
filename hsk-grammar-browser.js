@@ -183,9 +183,6 @@
       '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
       '<div class="hsk-grammar-lookup-pinyin" lang="zh-Latn">' + escapeHtml(record.grammarPinyin || '') + '</div>' +
       '<div class="hsk-grammar-lookup-vi">' + escapeHtml(record.grammarVi || catVi || 'Chưa có nghĩa tiếng Việt trong dữ liệu nguồn') + '</div>' +
-      '<div class="hsk-grammar-help"><div class="hsk-grammar-help-row"><span class="hsk-grammar-help-label">Gợi ý nhóm (VI)</span>' +
-      '<span class="hsk-grammar-help-value">' + escapeHtml(catVi || '—') + '</span></div>' +
-      '<p class="hsk-grammar-help-note">Câu ví dụ đã có phiên âm và nghĩa gợi ý. Bấm “Hỏi AI về cách dùng” nếu cần giải thích.</p></div>' +
       examplesHtml +
       '<div class="hsk-grammar-item-actions"><button type="button" class="btn tiny" data-grammar-ask="' + escapeHtml(record.id) + '">Hỏi AI về cách dùng</button></div></article>';
   }
