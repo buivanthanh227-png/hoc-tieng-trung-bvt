@@ -176,7 +176,7 @@
         }).join('') + '</ol></div>'
       : '<p class="hsk-grammar-no-example">Nguồn không kèm câu ví dụ cho mục này.</p>';
     return '<article class="hsk-grammar-item" data-grammar-id="' + escapeHtml(record.id) + '">' +
-      '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-ordinal">' + ordinal + '/' + totalInFilter + '</span>' +
+      '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-ordinal">' + escapeHtml(record.id) + '</span>' +
       '<span class="hsk-grammar-level-tag">' + escapeHtml(levelLabel(record.level)) + '</span>' +
       '<span class="hsk-grammar-category" lang="zh">' + escapeHtml(cat || 'Ngữ pháp') + '</span>' +
       '<span class="hsk-grammar-id">#' + escapeHtml(record.id) + '</span></div>' +
