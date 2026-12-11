@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 200,
-    "completedExamples": 602,
+    "completedItems": 220,
+    "completedExamples": 652,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -6029,26 +6029,26 @@
       "subcategory": "",
       "detail": "",
       "grammar": "在……上/下/中",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài……shàng/xià/zhōng",
+      "grammarVi": "在……上、在……下、在……中 dùng để xác định phạm vi, lĩnh vực hoặc hoàn cảnh mà sự việc diễn ra: “trong/về mặt…”, “dưới tác động của…”. Nghĩa cụ thể phụ thuộc danh từ đứng giữa 在 và 上/下/中.",
       "examples": [
         {
           "zh": "在学习上，老师和同学给了我许多帮助。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài xuéxí shàng, lǎoshī hé tóngxué gěi le wǒ xǔduō bāngzhù.",
+          "vi": "Về mặt học tập, thầy cô và bạn học đã giúp đỡ tôi rất nhiều."
         },
         {
           "zh": "在父母的影响下，我从小就对中文很感兴趣。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài fùmǔ de yǐngxiǎng xià, wǒ cóng xiǎo jiù duì Zhōngwén hěn gǎn xìngqù.",
+          "vi": "Dưới ảnh hưởng của bố mẹ, từ nhỏ tôi đã rất hứng thú với tiếng Trung."
         },
         {
           "zh": "在这次比赛中，我认识了一些新朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài zhè cì bǐsài zhōng, wǒ rènshi le yìxiē xīn péngyou.",
+          "vi": "Trong cuộc thi lần này, tôi đã làm quen với một vài người bạn mới."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6059,26 +6059,26 @@
       "subcategory": "主语",
       "detail": "",
       "grammar": "动词或动词性短语、形容词或形容词性短语作主语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Dòng động từ/cụm động từ hoặc tính từ/cụm tính từ làm chủ ngữ",
+      "grammarVi": "Động từ, cụm động từ, tính từ hoặc cụm tính từ có thể đứng ở vị trí chủ ngữ để nêu hành động hay trạng thái được nhận xét. Vị ngữ phía sau thường đưa ra đánh giá, kết luận hoặc kết quả về nội dung ấy.",
       "examples": [
         {
           "zh": "哭没有用。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kū méi yòng.",
+          "vi": "Khóc cũng vô ích."
         },
         {
           "zh": "多穿一点儿比较好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duō chuān yìdiǎnr bǐjiào hǎo.",
+          "vi": "Mặc thêm một chút thì tốt hơn."
         },
         {
           "zh": "太胖了不好，太瘦了也不好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tài pàng le bù hǎo, tài shòu le yě bù hǎo.",
+          "vi": "Quá béo thì không tốt, quá gầy cũng không tốt."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6089,21 +6089,21 @@
       "subcategory": "主语",
       "detail": "",
       "grammar": "主谓短语作主语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Cụm chủ-vị làm chủ ngữ (主谓短语作主语)",
+      "grammarVi": "Một cụm chủ-vị có thể đảm nhiệm chức năng chủ ngữ của câu lớn. Cả cụm nêu một sự việc hoặc tình huống, sau đó vị ngữ chính đưa ra nhận xét về toàn bộ sự việc đó.",
       "examples": [
         {
           "zh": "你来也可以。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ lái yě kěyǐ.",
+          "vi": "Bạn đến cũng được."
         },
         {
           "zh": "身体健康最重要。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shēntǐ jiànkāng zuì zhòngyào.",
+          "vi": "Sức khỏe tốt là quan trọng nhất."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6114,21 +6114,21 @@
       "subcategory": "定语",
       "detail": "",
       "grammar": "多项定语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Định ngữ nhiều tầng (多项定语)",
+      "grammarVi": "Trong tiếng Trung, nhiều thành phần định ngữ thường cùng đứng trước danh từ trung tâm. Thứ tự thường đi từ thành phần chỉ định/số lượng, sở hữu hoặc quan hệ, đặc điểm khách quan đến đặc điểm miêu tả; 的 có thể xuất hiện tùy loại định ngữ và độ dài cụm.",
       "examples": [
         {
           "zh": "我昨天新买的那条黑色的裤子你放在哪儿了？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zuótiān xīn mǎi de nà tiáo hēisè de kùzi nǐ fàng zài nǎr le?",
+          "vi": "Chiếc quần màu đen mà hôm qua tôi mới mua ấy, bạn để ở đâu rồi?"
         },
         {
           "zh": "前面那个穿着蓝衬衫的短头发高个子的老人就是我的中文老师。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qiánmiàn nà ge chuānzhe lán chènshān de duǎn tóufa gāo gèzi de lǎorén jiù shì wǒ de Zhōngwén lǎoshī.",
+          "vi": "Người lớn tuổi cao, tóc ngắn, mặc áo sơ mi xanh ở phía trước chính là giáo viên tiếng Trung của tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6139,31 +6139,31 @@
       "subcategory": "补语",
       "detail": "结果补语2",
       "grammar": "动词+到/住/走/上",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 到/住/走/上",
+      "grammarVi": "Các bổ ngữ đứng sau động từ biểu thị kết quả hoặc hướng của hành động: 到 nhấn mạnh đạt được/đến nơi; 住 biểu thị giữ lại hoặc ghi nhớ; 走 biểu thị rời đi/mang đi; 上 có thể biểu thị đóng, gắn hoặc đạt trạng thái tiếp xúc/kết nối.",
       "examples": [
         {
           "zh": "火车票你买到了没有？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Huǒchēpiào nǐ mǎi dào le méiyǒu?",
+          "vi": "Bạn mua được vé tàu chưa?"
         },
         {
           "zh": "老师说的话我都记住了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī shuō de huà wǒ dōu jì zhù le.",
+          "vi": "Những lời thầy/cô nói tôi đều ghi nhớ rồi."
         },
         {
           "zh": "我的自行车让朋友骑走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de zìxíngchē ràng péngyou qí zǒu le.",
+          "vi": "Xe đạp của tôi bị bạn mượn đi mất rồi."
         },
         {
           "zh": "下班的时候，别忘了关上电脑。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàbān de shíhou, bié wàng le guān shàng diànnǎo.",
+          "vi": "Khi tan làm, đừng quên tắt máy tính."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6174,26 +6174,26 @@
       "subcategory": "补语",
       "detail": "趋向补语2",
       "grammar": "趋向补语的引申用法：表示结果意义：动词+出/起/下",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Bổ ngữ xu hướng mở rộng chỉ kết quả: động từ + 出/起/下",
+      "grammarVi": "Ngoài nghĩa phương hướng, 出/起/下 còn có thể làm bổ ngữ xu hướng mở rộng, biểu thị kết quả của hành động: 想出 là nghĩ ra; 想起 là nhớ ra; 写下 là ghi lại/viết xuống.",
       "examples": [
         {
           "zh": "我们终于想出了一个好办法。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen zhōngyú xiǎng chū le yí ge hǎo bànfǎ.",
+          "vi": "Cuối cùng chúng tôi cũng nghĩ ra được một cách hay."
         },
         {
           "zh": "你想起她的名字了没有？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiǎng qǐ tā de míngzi le méiyǒu?",
+          "vi": "Bạn nhớ ra tên cô ấy chưa?"
         },
         {
           "zh": "请在这儿写下您的电话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng zài zhèr xiě xià nín de diànhuà.",
+          "vi": "Xin hãy ghi lại số điện thoại của ông/bà ở đây."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6204,31 +6204,31 @@
       "subcategory": "补语",
       "detail": "趋向补语2",
       "grammar": "趋向补语的引申用法：表示动作行为的开始：动词+上/起来",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Bổ ngữ xu hướng mở rộng chỉ sự bắt đầu: động từ + 上/起来",
+      "grammarVi": "上 và 起来 có thể đứng sau động từ để biểu thị một hành động hoặc trạng thái bắt đầu xuất hiện/được duy trì. 吃上 thường hàm ý cuối cùng đã có được bữa ăn; 玩上 là bắt đầu chơi; 聊起来、哭起来 biểu thị bắt đầu trò chuyện/khóc.",
       "examples": [
         {
           "zh": "饿了一天，我们终于吃上饭了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "È le yì tiān, wǒmen zhōngyú chī shàng fàn le.",
+          "vi": "Đói cả ngày, cuối cùng chúng tôi cũng được ăn cơm."
         },
         {
           "zh": "儿子刚到家就玩上了电脑游戏。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Érzi gāng dào jiā jiù wán shàng le diànnǎo yóuxì.",
+          "vi": "Con trai vừa về đến nhà đã bắt đầu chơi trò chơi trên máy tính."
         },
         {
           "zh": "他们一见面就聊起来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen yí jiànmiàn jiù liáo qǐlái le.",
+          "vi": "Họ vừa gặp nhau đã bắt đầu trò chuyện."
         },
         {
           "zh": "妈妈一出门，孩子就哭起来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma yì chūmén, háizi jiù kū qǐlái le.",
+          "vi": "Mẹ vừa ra khỏi cửa, đứa trẻ liền khóc òa lên."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6239,31 +6239,31 @@
       "subcategory": "补语",
       "detail": "趋向补语2",
       "grammar": "趋向补语的引申用法：表示动作行为的持续：动词+下去/下来",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Bổ ngữ xu hướng mở rộng chỉ sự tiếp diễn: động từ + 下去/下来",
+      "grammarVi": "下去 nhấn mạnh hành động tiếp tục từ hiện tại về sau; 下来 thường nhấn mạnh việc duy trì, tích lũy hoặc hoàn thành và lưu lại đến hiện tại. Cần dịch theo ngữ cảnh, không hiểu máy móc là hướng đi xuống.",
       "examples": [
         {
           "zh": "虽然学习汉语不容易，但是我一定会坚持下去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suīrán xuéxí Hànyǔ bù róngyì, dànshì wǒ yídìng huì jiānchí xiàqù.",
+          "vi": "Tuy học tiếng Trung không dễ, nhưng tôi nhất định sẽ kiên trì tiếp tục."
         },
         {
           "zh": "在老师的帮助下，我一定可以学下去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài lǎoshī de bāngzhù xià, wǒ yídìng kěyǐ xué xiàqù.",
+          "vi": "Dưới sự giúp đỡ của thầy/cô, tôi nhất định có thể tiếp tục học."
         },
         {
           "zh": "在过去的一年里，我把每天练习汉字的习惯坚持下来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài guòqù de yì nián lǐ, wǒ bǎ měitiān liànxí Hànzì de xíguàn jiānchí xiàlái le.",
+          "vi": "Trong năm vừa qua, tôi đã duy trì được thói quen luyện chữ Hán mỗi ngày."
         },
         {
           "zh": "这三天玩下来太累了，我得好好休息休息。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè sān tiān wán xiàlái tài lèi le, wǒ děi hǎohāo xiūxi xiūxi.",
+          "vi": "Chơi suốt ba ngày này mệt quá, tôi phải nghỉ ngơi thật tốt."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6274,21 +6274,21 @@
       "subcategory": "补语",
       "detail": "可能补语1",
       "grammar": "动词+得/不+动词/形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 得/不 + động từ/tính từ",
+      "grammarVi": "得 và 不 đặt giữa động từ chính với bổ ngữ để biểu thị khả năng đạt được kết quả: V得C là làm được/có thể đạt kết quả; V不C là không làm được/không thể đạt kết quả. Phủ định ở đây nói về khả năng, không đơn thuần là phủ định hành động.",
       "examples": [
         {
           "zh": "老师说的话你听得懂吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī shuō de huà nǐ tīng de dǒng ma?",
+          "vi": "Những lời thầy/cô nói bạn nghe có hiểu không?"
         },
         {
           "zh": "黑板上的字太小，我看不清楚。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hēibǎn shàng de zì tài xiǎo, wǒ kàn bu qīngchu.",
+          "vi": "Chữ trên bảng nhỏ quá, tôi nhìn không rõ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6299,21 +6299,21 @@
       "subcategory": "补语",
       "detail": "程度补语1",
       "grammar": "形容词+得很",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Tính từ + 得很",
+      "grammarVi": "得很 đặt sau tính từ để nhấn mạnh mức độ cao, thường dịch là “rất…/… vô cùng”. Cấu trúc thường dùng trong khẩu ngữ và mang sắc thái khẳng định rõ.",
       "examples": [
         {
           "zh": "这里的环境好得很。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèlǐ de huánjìng hǎo de hěn.",
+          "vi": "Môi trường ở đây rất tốt."
         },
         {
           "zh": "这儿从早到晚都有风，凉快得很。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèr cóng zǎo dào wǎn dōu yǒu fēng, liángkuai de hěn.",
+          "vi": "Ở đây từ sáng đến tối đều có gió, mát vô cùng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6324,21 +6324,21 @@
       "subcategory": "补语",
       "detail": "程度补语1",
       "grammar": "形容词/动词+极了/坏了",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Tính từ/động từ + 极了/坏了",
+      "grammarVi": "极了 và 坏了 đặt sau tính từ hoặc một số động từ biểu thị cảm xúc/trạng thái để nhấn mạnh mức độ rất cao. 极了 thường tương đương “vô cùng/rất”; 坏了 trong mẫu này là bổ ngữ mức độ, không mang nghĩa “hỏng”.",
       "examples": [
         {
           "zh": "看见考试成绩的时候，我高兴极了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kànjiàn kǎoshì chéngjì de shíhou, wǒ gāoxìng jí le.",
+          "vi": "Khi nhìn thấy kết quả thi, tôi vui vô cùng."
         },
         {
           "zh": "爬山回来，大家都累坏了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Páshān huílái, dàjiā dōu lèi huài le.",
+          "vi": "Sau khi leo núi trở về, mọi người đều mệt rã rời."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6349,21 +6349,21 @@
       "subcategory": "补语",
       "detail": "数量补语3",
       "grammar": "表示动作结束到某个时间点的间隔时间",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Khoảng thời gian từ khi hành động kết thúc đến một mốc thời gian",
+      "grammarVi": "Mẫu này dùng khoảng thời gian + 了 để nêu thời lượng đã trôi qua kể từ khi một sự việc bắt đầu hoặc hoàn tất, tùy ngữ cảnh. Thường gặp 已经……了 để nhấn mạnh thời gian tính đến hiện tại.",
       "examples": [
         {
           "zh": "开学已经两个星期了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kāixué yǐjīng liǎng ge xīngqī le.",
+          "vi": "Đã khai giảng được hai tuần rồi."
         },
         {
           "zh": "这件事已经过去五年了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn shì yǐjīng guòqu wǔ nián le.",
+          "vi": "Chuyện này đã qua được năm năm rồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6374,21 +6374,21 @@
       "subcategory": "句类",
       "detail": "疑问句",
       "grammar": "“怎样+动词”的特指问句",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Câu hỏi đặc biệt với 怎样 + động từ",
+      "grammarVi": "怎样 đứng trước động từ để hỏi về cách thức hoặc phương pháp thực hiện hành động, nghĩa là “như thế nào/làm thế nào”. Câu thường kết thúc bằng 呢 hoặc 吗 tùy sắc thái.",
       "examples": [
         {
           "zh": "怎样才能学好汉语呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zěnyàng cái néng xué hǎo Hànyǔ ne?",
+          "vi": "Làm thế nào mới có thể học tốt tiếng Trung?"
         },
         {
           "zh": "中国人是怎样过新年的？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōngguórén shì zěnyàng guò Xīnnián de?",
+          "vi": "Người Trung Quốc đón năm mới như thế nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6399,21 +6399,21 @@
       "subcategory": "句类",
       "detail": "反问句1",
       "grammar": "用反问句表示强调：不是……吗？",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Dùng câu hỏi phản vấn để nhấn mạnh: 不是……吗？",
+      "grammarVi": "不是……吗？ là mẫu phản vấn, dùng điều người nói cho là đã rõ hoặc đã xảy ra để nhấn mạnh, xác nhận hay chất vấn. Thường dịch là “chẳng phải… sao?”; không nhất thiết là câu hỏi cần thông tin mới.",
       "examples": [
         {
           "zh": "你不是写完作业了吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bú shì xiě wán zuòyè le ma?",
+          "vi": "Chẳng phải bạn đã làm xong bài tập rồi sao?"
         },
         {
           "zh": "考试不是下个星期一吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kǎoshì bú shì xià ge xīngqīyī ma?",
+          "vi": "Chẳng phải kỳ thi là thứ Hai tuần sau sao?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6424,21 +6424,21 @@
       "subcategory": "特殊句型",
       "detail": "“把”字句1",
       "grammar": "主语+把+宾语+动词+在/到+处所",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 把 + tân ngữ + động từ + 在/到 + địa điểm",
+      "grammarVi": "把 đưa đối tượng chịu tác động lên trước động từ; 在 nêu vị trí đặt/để, còn 到 nhấn mạnh sự di chuyển đến đích. Sau động từ cần có thành phần chỉ kết quả hoặc vị trí phù hợp.",
       "examples": [
         {
           "zh": "你把箱子放在这儿吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bǎ xiāngzi fàng zài zhèr ba.",
+          "vi": "Bạn đặt chiếc vali ở đây nhé."
         },
         {
           "zh": "我们把桌子搬到教室外边了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen bǎ zhuōzi bān dào jiàoshì wàibian le.",
+          "vi": "Chúng tôi đã chuyển chiếc bàn ra bên ngoài lớp học."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6449,21 +6449,21 @@
       "subcategory": "特殊句型",
       "detail": "“把”字句1",
       "grammar": "主语+把+宾语1+动词（+给）+宾语2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 把 + tân ngữ 1 + động từ (+ 给) + tân ngữ 2",
+      "grammarVi": "Mẫu 把 này nhấn mạnh việc xử lý/chuyển giao đối tượng. Tân ngữ 1 là vật được chuyển giao; tân ngữ 2 là người nhận. 给 thường xuất hiện sau động từ để chỉ người nhận.",
       "examples": [
         {
           "zh": "我们把礼物送给老师了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen bǎ lǐwù sòng gěi lǎoshī le.",
+          "vi": "Chúng tôi đã tặng món quà cho thầy/cô."
         },
         {
           "zh": "他把那本书借给我了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bǎ nà běn shū jiè gěi wǒ le.",
+          "vi": "Anh ấy đã cho tôi mượn quyển sách đó."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6474,26 +6474,26 @@
       "subcategory": "特殊句型",
       "detail": "“把”字句1",
       "grammar": "主语+把+宾语+动词+结果补语/趋向补语/状态补语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 把 + tân ngữ + động từ + bổ ngữ kết quả/xu hướng/trạng thái",
+      "grammarVi": "Sau 把, động từ thường đi kèm bổ ngữ để nêu rõ kết quả, hướng di chuyển hoặc trạng thái mà đối tượng đạt được. Cấu trúc nhấn mạnh sự thay đổi/tác động lên tân ngữ.",
       "examples": [
         {
           "zh": "我已经把晚饭准备好了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǐjīng bǎ wǎnfàn zhǔnbèi hǎo le.",
+          "vi": "Tôi đã chuẩn bị xong bữa tối rồi."
         },
         {
           "zh": "咱们把这些桌子搬进去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zánmen bǎ zhèxiē zhuōzi bān jìnqu ba.",
+          "vi": "Chúng ta chuyển những chiếc bàn này vào trong nhé."
         },
         {
           "zh": "妈妈把衣服洗得干干净净。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma bǎ yīfu xǐ de gāngānjìngjìng.",
+          "vi": "Mẹ giặt quần áo sạch bong."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6504,21 +6504,21 @@
       "subcategory": "特殊句型",
       "detail": "被动句1",
       "grammar": "主语+被+宾语+动词+其他成分",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 被 + tác nhân + động từ + thành phần khác",
+      "grammarVi": "被 tạo câu bị động, đưa đối tượng chịu tác động lên làm chủ ngữ. Thành phần sau 被 thường nêu tác nhân; động từ có thể đi kèm bổ ngữ kết quả hoặc 了 để hoàn chỉnh ý.",
       "examples": [
         {
           "zh": "我的词典被朋友借走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de cídiǎn bèi péngyou jiè zǒu le.",
+          "vi": "Từ điển của tôi bị bạn mượn mất rồi."
         },
         {
           "zh": "冰箱里的水果被谁吃了？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bīngxiāng lǐ de shuǐguǒ bèi shéi chī le?",
+          "vi": "Trái cây trong tủ lạnh bị ai ăn mất rồi?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6529,21 +6529,21 @@
       "subcategory": "特殊句型",
       "detail": "被动句1",
       "grammar": "主语+被+动词+其他成分",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 被 + động từ + thành phần khác",
+      "grammarVi": "Đây là câu bị động lược bỏ tác nhân: người nói tập trung vào đối tượng chịu tác động hoặc kết quả, không cần nói rõ ai thực hiện hành động. Động từ thường đi với bổ ngữ hoặc trợ từ để câu đầy đủ.",
       "examples": [
         {
           "zh": "桌子上的作业被拿走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhuōzi shàng de zuòyè bèi ná zǒu le.",
+          "vi": "Bài tập trên bàn đã bị mang đi mất."
         },
         {
           "zh": "病人已经被送到医院了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bìngrén yǐjīng bèi sòng dào yīyuàn le.",
+          "vi": "Bệnh nhân đã được đưa đến bệnh viện rồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6554,21 +6554,21 @@
       "subcategory": "特殊句型",
       "detail": "连动句2",
       "grammar": "“着”表示动作的伴随：动词1+着+动词2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "着 biểu thị hành động đi kèm: động từ 1 + 着 + động từ 2",
+      "grammarVi": "着 đặt sau động từ thứ nhất để biểu thị trạng thái hoặc hành động nền đang diễn ra đồng thời với hành động thứ hai. Động từ thứ hai thường là hành động chính; có thể dịch là “vừa… vừa…”, “… trong khi…”.",
       "examples": [
         {
           "zh": "老师总是笑着回答大家的问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī zǒng shì xiào zhe huídá dàjiā de wèntí.",
+          "vi": "Thầy/cô luôn mỉm cười khi trả lời câu hỏi của mọi người."
         },
         {
           "zh": "我喜欢听着音乐做运动。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xǐhuan tīng zhe yīnyuè zuò yùndòng.",
+          "vi": "Tôi thích vừa nghe nhạc vừa tập thể dục."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
