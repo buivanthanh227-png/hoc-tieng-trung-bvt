@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 20,
-    "completedExamples": 94,
+    "completedItems": 30,
+    "completedExamples": 118,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -789,21 +789,21 @@
       "subcategory": "介词",
       "detail": "引出时间、处所",
       "grammar": "在",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài",
+      "grammarVi": "在 là giới từ đặt trước cụm từ chỉ thời gian hoặc địa điểm để nêu thời điểm/nơi chốn diễn ra hành động. Khi nói nơi thực hiện hành động, thường dùng 在 + địa điểm + động từ.",
       "examples": [
         {
           "zh": "我想在中国工作。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng zài Zhōngguó gōngzuò.",
+          "vi": "Tôi muốn làm việc ở Trung Quốc."
         },
         {
           "zh": "你在哪儿学习中文？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zài nǎr xuéxí Zhōngwén?",
+          "vi": "Bạn học tiếng Trung ở đâu?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -814,21 +814,21 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "和1、对",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "hé, duì",
+      "grammarVi": "和 dùng làm giới từ để chỉ người cùng tham gia hành động, thường mang nghĩa “cùng với”; 对 dẫn ra đối tượng mà hành động hoặc lời nói hướng tới, nghĩa là “đối với/với”.",
       "examples": [
         {
           "zh": "我没和她一起去超市。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ méi hé tā yìqǐ qù chāoshì.",
+          "vi": "Tôi đã không đi siêu thị cùng cô ấy."
         },
         {
           "zh": "我对老师说“谢谢”。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ duì lǎoshī shuō “xièxie”.",
+          "vi": "Tôi nói “cảm ơn” với thầy/cô."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -839,21 +839,21 @@
       "subcategory": "连词",
       "detail": "连接词语或短语",
       "grammar": "和2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "hé",
+      "grammarVi": "和 là liên từ dùng để nối các danh từ, đại từ hoặc cụm từ có quan hệ ngang hàng, tương đương “và”. Trong phạm vi cấu trúc này, 和 nối các thành phần cùng làm một chức năng trong câu.",
       "examples": [
         {
           "zh": "我和姐姐都喜欢唱歌。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hé jiějie dōu xǐhuan chànggē.",
+          "vi": "Tôi và chị gái đều thích hát."
         },
         {
           "zh": "今天和明天都下雨。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān hé míngtiān dōu xiàyǔ.",
+          "vi": "Hôm nay và ngày mai đều mưa."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -864,21 +864,21 @@
       "subcategory": "助词",
       "detail": "结构助词",
       "grammar": "的1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "de",
+      "grammarVi": "的 là trợ từ kết cấu dùng sau thành phần bổ nghĩa để nối với danh từ trung tâm. Trong các ví dụ này, 的 biểu thị quan hệ sở hữu: 我的 (của tôi), 你的 (của bạn).",
       "examples": [
         {
           "zh": "这是你的手机吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè shì nǐ de shǒujī ma?",
+          "vi": "Đây là điện thoại của bạn phải không?"
         },
         {
           "zh": "她是我的好朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì wǒ de hǎo péngyou.",
+          "vi": "Cô ấy là bạn thân của tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -889,21 +889,21 @@
       "subcategory": "助词",
       "detail": "动态助词",
       "grammar": "了1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "le",
+      "grammarVi": "了 là trợ từ động thái đặt sau động từ để biểu thị hành động đã xảy ra hoặc hoàn thành. Không nên hiểu máy móc là thì quá khứ; cách dịch phụ thuộc vào ngữ cảnh.",
       "examples": [
         {
           "zh": "今天我们学了十个汉字。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān wǒmen xué le shí ge Hànzì.",
+          "vi": "Hôm nay chúng tôi đã học mười chữ Hán."
         },
         {
           "zh": "我买了一些苹果。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ mǎi le yìxiē píngguǒ.",
+          "vi": "Tôi đã mua một ít táo."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -914,56 +914,56 @@
       "subcategory": "助词",
       "detail": "语气助词",
       "grammar": "吧1、了2 、吗、呢1、呢2、呢3",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "ba, le, ma, ne",
+      "grammarVi": "吧 thường đặt cuối câu để đề nghị, rủ rê hoặc làm giọng nói nhẹ hơn; 了 có thể báo hiệu tình huống mới hoặc sự thay đổi; 吗 đặt cuối câu để tạo câu hỏi có/không; 呢 dùng để hỏi tiếp về người/vật hoặc nhấn mạnh trạng thái đang diễn ra. Các số 1/2/3 trong nguồn là ký hiệu phân biệt từng cách dùng, không đọc thành số trong câu.",
       "examples": [
         {
           "zh": "我们走吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen zǒu ba.",
+          "vi": "Chúng ta đi thôi."
         },
         {
           "zh": "八点了，起床吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bā diǎn le, qǐchuáng ba.",
+          "vi": "Tám giờ rồi, dậy thôi."
         },
         {
           "zh": "她病了，在家休息呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bìng le, zài jiā xiūxi ne.",
+          "vi": "Cô ấy bị ốm, đang nghỉ ngơi ở nhà."
         },
         {
           "zh": "他是中国人吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì Zhōngguó rén ma?",
+          "vi": "Anh ấy là người Trung Quốc phải không?"
         },
         {
           "zh": "这个电影好看吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège diànyǐng hǎokàn ma?",
+          "vi": "Bộ phim này hay không?"
         },
         {
           "zh": "她正在学习呢1。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zhèngzài xuéxí ne1.",
+          "vi": "Cô ấy đang học."
         },
         {
           "zh": "我是中国人，你呢2？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne2?",
+          "vi": "Tôi là người Trung Quốc, còn bạn thì sao?"
         },
         {
           "zh": "A：你的手机呢3？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "A: Nǐ de shǒujī ne3?",
+          "vi": "A: Điện thoại của bạn đâu?"
         },
         {
           "zh": "B：我的手机在房间里。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "B: Wǒ de shǒujī zài fángjiān lǐ.",
+          "vi": "B: Điện thoại của tôi ở trong phòng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -974,21 +974,21 @@
       "subcategory": "叹词",
       "detail": "",
       "grammar": "喂",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèi",
+      "grammarVi": "喂 là thán từ thường dùng khi bắt đầu cuộc gọi điện thoại để thu hút sự chú ý, tương đương “a-lô”. Trong lời gọi trực tiếp, cũng có thể dùng để gọi người khác; ngữ điệu quyết định sắc thái.",
       "examples": [
         {
           "zh": "喂，请问，李老师在吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèi, qǐngwèn, Lǐ lǎoshī zài ma?",
+          "vi": "A-lô, xin hỏi thầy/cô Lý có ở đó không?"
         },
         {
           "zh": "喂，你去哪儿？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèi, nǐ qù nǎr?",
+          "vi": "Này, bạn đi đâu đấy?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -999,16 +999,16 @@
       "subcategory": "结构类型",
       "detail": "基本结构类型",
       "grammar": "联合短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "liánhé duǎnyǔ",
+      "grammarVi": "联合短语 (cụm từ đẳng lập/liên hợp) gồm từ hai thành phần trở lên có quan hệ ngang hàng, cùng loại hoặc cùng chức năng; các thành phần thường có thể nối bằng 和 hoặc đặt cạnh nhau.",
       "examples": [
         {
           "zh": "哥哥姐姐、今天和明天、有没有",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēge jiějie、jīntiān hé míngtiān、yǒu méiyǒu",
+          "vi": "Anh trai và chị gái; hôm nay và ngày mai; có hay không."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -1019,16 +1019,16 @@
       "subcategory": "结构类型",
       "detail": "基本结构类型",
       "grammar": "偏正短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "piānzhèng duǎnyǔ",
+      "grammarVi": "偏正短语 (cụm chính – phụ) gồm thành phần phụ bổ nghĩa hoặc giới hạn cho thành phần chính. Thành phần phụ có thể mô tả đặc điểm, sở hữu, mức độ hoặc phạm vi của thành phần chính.",
       "examples": [
         {
           "zh": "好朋友、我的书包、很喜欢",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hǎo péngyou、wǒ de shūbāo、hěn xǐhuan",
+          "vi": "Bạn tốt; cặp sách của tôi; rất thích."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -1039,16 +1039,16 @@
       "subcategory": "结构类型",
       "detail": "基本结构类型",
       "grammar": "动宾短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dòngbīn duǎnyǔ",
+      "grammarVi": "动宾短语 (cụm động từ – tân ngữ) gồm động từ đứng trước và thành phần tân ngữ đứng sau, biểu thị hành động tác động đến đối tượng hoặc hướng tới mục tiêu.",
       "examples": [
         {
           "zh": "买东西、回学校、去公司",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Mǎi dōngxi、huí xuéxiào、qù gōngsī",
+          "vi": "Mua đồ; trở về trường; đi công ty."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
