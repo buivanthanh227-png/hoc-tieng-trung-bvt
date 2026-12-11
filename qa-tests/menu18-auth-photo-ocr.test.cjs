@@ -187,6 +187,7 @@ test('Mobile menu toggle uses the selected function color with white text for al
 
 test('Menu 18 mobile login footer gap is compact', () => {
   assert.ok(ui.includes('.auth-screen{padding-bottom:6px!important}'), 'Mobile login screen uses a compact bottom inset');
+  assert.ok(ui.includes('.auth-status:empty{display:none!important;margin:0!important}'), 'Empty login status below the button does not add extra bottom gap');
   assert.ok(ui.includes('(auth?.getBoundingClientRect().height||0)+4'), 'Iframe height is measured tightly around the login content');
   assert.ok(html.includes('html[data-active-tab="companion"] body .app-shell>main{padding-bottom:0!important}'), 'Menu 18 removes the outer main bottom padding while signed out');
   assert.ok(html.includes('html[data-active-tab="companion"] body #app-footer-meta{margin-top:0!important;padding-top:5px!important}'), 'Attribution footer starts close to the Menu 18 frame');
