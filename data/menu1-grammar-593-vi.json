@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 140,
-    "completedExamples": 383,
+    "completedItems": 150,
+    "completedExamples": 403,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -4034,21 +4034,21 @@
       "subcategory": "复句",
       "detail": "紧缩复句",
       "grammar": "一……就……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yī……jiù……",
+      "grammarVi": "Cấu trúc biểu thị hai hành động hoặc sự việc nối tiếp rất nhanh: vừa/khi… thì…; 就 đứng trước hành động xảy ra ngay sau điều kiện hoặc mốc thời gian 一.",
       "examples": [
         {
           "zh": "他一下课就去打篮球了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yí xiàkè jiù qù dǎ lánqiú le.",
+          "vi": "Vừa tan học là anh ấy đi chơi bóng rổ ngay."
         },
         {
           "zh": "我一到商场就想买东西。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yí dào shāngchǎng jiù xiǎng mǎi dōngxi.",
+          "vi": "Tôi vừa đến trung tâm thương mại là đã muốn mua đồ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4059,21 +4059,21 @@
       "subcategory": "",
       "detail": "持续态",
       "grammar": "动词+着：表示状态的持续",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 着: biểu thị trạng thái được duy trì",
+      "grammarVi": "着 đặt sau động từ để diễn tả trạng thái tiếp tục tồn tại sau một hành động hoặc sự thay đổi, chẳng hạn cửa đang ở trạng thái mở. Thường dùng để miêu tả trạng thái nền hoặc đưa ra yêu cầu.",
       "examples": [
         {
           "zh": "门开着，你进去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Mén kāi zhe, nǐ jìnqu ba.",
+          "vi": "Cửa đang mở, bạn vào đi."
         },
         {
           "zh": "别站着，快请坐。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bié zhàn zhe, kuài qǐng zuò.",
+          "vi": "Đừng đứng nữa, mau mời ngồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4084,21 +4084,21 @@
       "subcategory": "",
       "detail": "持续态",
       "grammar": "动词+着：表示动作的持续",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 着: biểu thị hành động đang tiếp diễn",
+      "grammarVi": "着 đứng sau động từ, thường kết hợp với 正/正在 hoặc 呢, nhấn mạnh hành động đang diễn ra tại thời điểm nói. Khác với ID 142, trọng tâm ở đây là tiến trình hành động.",
       "examples": [
         {
           "zh": "他们正吃着饭呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen zhèng chī zhe fàn ne.",
+          "vi": "Họ đang ăn cơm."
         },
         {
           "zh": "教室里正上着课呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiàoshì lǐ zhèng shàng zhe kè ne.",
+          "vi": "Trong lớp học đang có tiết học."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4109,21 +4109,21 @@
       "subcategory": "",
       "detail": "经历态",
       "grammar": "用动态助词“过”表示",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Dùng trợ từ động thái 过 để biểu thị kinh nghiệm",
+      "grammarVi": "过 đặt sau động từ để nói người hoặc vật đã từng trải qua một hành động, có kinh nghiệm về việc đó. Câu phủ định thường dùng 没(有) + động từ + 过; câu hỏi thường dùng ……过吗？",
       "examples": [
         {
           "zh": "你学过中文吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xué guo Zhōngwén ma?",
+          "vi": "Bạn đã từng học tiếng Trung chưa?"
         },
         {
           "zh": "我没去过北京。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ méi qù guo Běijīng.",
+          "vi": "Tôi chưa từng đến Bắc Kinh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4134,21 +4134,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "序数表示法2：数词+量词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số thứ tự 2: số từ + lượng từ",
+      "grammarVi": "Số từ kết hợp với lượng từ có thể chỉ tầng, tuyến, số hiệu hoặc thứ tự được quy ước trong tên gọi. Nghĩa cụ thể phụ thuộc danh từ hoặc ngữ cảnh đi kèm; không phải lúc nào cũng là số thứ tự theo 第.",
       "examples": [
         {
           "zh": "我的房间在三楼。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de fángjiān zài sān lóu.",
+          "vi": "Phòng của tôi ở tầng ba."
         },
         {
           "zh": "你可以坐304路公交车。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ kěyǐ zuò sān líng sì lù gōngjiāochē.",
+          "vi": "Bạn có thể đi xe buýt tuyến 304."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4159,21 +4159,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "概数表达法1：用“几”表示概数",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số lượng ước chừng bằng 几",
+      "grammarVi": "几 đứng trước lượng từ hoặc đơn vị số lượng để biểu thị số lượng không xác định chính xác, thường là một số lượng tương đối nhỏ; trong các từ như 几百, 几千, nó chỉ số trăm/số nghìn ước chừng.",
       "examples": [
         {
           "zh": "这几件衣服你帮我洗一下。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jǐ jiàn yīfu nǐ bāng wǒ xǐ yíxià.",
+          "vi": "Bạn giặt giúp tôi mấy bộ quần áo này nhé."
         },
         {
           "zh": "我们学校有几百名外国学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen xuéxiào yǒu jǐ bǎi míng wàiguó xuésheng.",
+          "vi": "Trường chúng tôi có vài trăm học sinh nước ngoài."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4184,21 +4184,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "概数表达法1：数词+多+量词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số lượng ước chừng: số từ + 多 + lượng từ",
+      "grammarVi": "多 đặt giữa số từ và lượng từ để chỉ số lượng nhỉnh hơn con số được nêu nhưng chưa tới đơn vị tiếp theo; ví dụ 二十多个 là hơn 20 (nhưng dưới 30).",
       "examples": [
         {
           "zh": "教室里有二十多个学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiàoshì lǐ yǒu èrshí duō ge xuésheng.",
+          "vi": "Trong lớp học có hơn 20 học sinh."
         },
         {
           "zh": "那个手机五千多块钱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge shǒujī wǔqiān duō kuài qián.",
+          "vi": "Chiếc điện thoại đó giá hơn 5.000 tệ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4209,21 +4209,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "概数表达法1：数词+量词+多",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số lượng ước chừng: số từ + lượng từ + 多",
+      "grammarVi": "多 đặt sau cụm số từ + lượng từ để biểu thị lượng thời gian hoặc số lượng đã vượt qua mốc được nêu một chút; thường dịch là “hơn…”.",
       "examples": [
         {
           "zh": "我来中国已经三年多了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ lái Zhōngguó yǐjīng sān nián duō le.",
+          "vi": "Tôi đến Trung Quốc đã hơn ba năm rồi."
         },
         {
           "zh": "王老师的儿子今年六岁多了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wáng lǎoshī de érzi jīnnián liù suì duō le.",
+          "vi": "Con trai thầy Vương năm nay hơn sáu tuổi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4234,16 +4234,16 @@
       "subcategory": "前缀",
       "detail": "",
       "grammar": "老—",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "lǎo— (老—)",
+      "grammarVi": "Tiền tố 老 đặt trước họ hoặc tên gọi của người, thường dùng trong khẩu ngữ để gọi thân mật hoặc quen thuộc, nhất là với người trưởng thành/lớn tuổi. Không nhất thiết mang nghĩa người đó già.",
       "examples": [
         {
           "zh": "这家饭店的经理老李是我的朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiā fàndiàn de jīnglǐ Lǎo Lǐ shì wǒ de péngyou.",
+          "vi": "Ông Lý, quản lý nhà hàng này, là bạn của tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4254,26 +4254,26 @@
       "subcategory": "后缀",
       "detail": "",
       "grammar": "—家、—子、—员",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "—jiā, —zi, —yuán (家、子、员)",
+      "grammarVi": "Các hậu tố tạo danh từ: 家 thường chỉ người làm nghề/chuyên môn hoặc chuyên gia (画家: họa sĩ); 子 có thể tạo danh từ chỉ sự vật/nơi chốn (屋子: căn phòng); 员 thường chỉ người thuộc một nghề, tổ chức hoặc nhóm (运动员: vận động viên).",
       "examples": [
         {
           "zh": "你听说过这个画家吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ tīngshuō guo zhège huàjiā ma?",
+          "vi": "Bạn đã nghe nói về họa sĩ này chưa?"
         },
         {
           "zh": "屋子有点儿小，可是很干净。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wūzi yǒudiǎnr xiǎo, kěshì hěn gānjìng.",
+          "vi": "Căn phòng hơi nhỏ nhưng rất sạch sẽ."
         },
         {
           "zh": "她以前是一名羽毛球运动员。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yǐqián shì yì míng yǔmáoqiú yùndòngyuán.",
+          "vi": "Trước đây cô ấy là một vận động viên cầu lông."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
