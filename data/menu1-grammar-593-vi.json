@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 160,
-    "completedExamples": 462,
+    "completedItems": 170,
+    "completedExamples": 530,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -4729,21 +4729,21 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "借用名量词：碗、盘",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bowl / pán (碗、盘)",
+      "grammarVi": "Mượn tên vật chứa làm lượng từ: 碗 dùng để đếm một bát món ăn/đồ uống; 盘 dùng để đếm một đĩa thức ăn. Thường đặt sau số từ 一 và trước danh từ.",
       "examples": [
         {
           "zh": "我要一碗面条和一碗米饭。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yào yì wǎn miàntiáo hé yì wǎn mǐfàn.",
+          "vi": "Tôi muốn một bát mì và một bát cơm."
         },
         {
           "zh": "中午我在食堂吃了一盘饺子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōngwǔ wǒ zài shítáng chī le yì pán jiǎozi.",
+          "vi": "Buổi trưa tôi ăn một đĩa bánh chẻo ở nhà ăn."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4754,31 +4754,31 @@
       "subcategory": "量词",
       "detail": "动量词",
       "grammar": "口、回、遍、声",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lượng từ động tác: kǒu, huí, biàn, shēng (口、回、遍、声)",
+      "grammarVi": "Lượng từ động tác dùng để đếm số lần hoặc cách thức diễn ra hành động: 口 chỉ một ngụm; 回 chỉ một lần; 遍 chỉ một lượt từ đầu đến cuối; 声 chỉ một tiếng/lời gọi ngắn.",
       "examples": [
         {
           "zh": "他喝了一口茶，然后开始工作。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā hē le yì kǒu chá, ránhòu kāishǐ gōngzuò.",
+          "vi": "Anh ấy uống một ngụm trà rồi bắt đầu làm việc."
         },
         {
           "zh": "我已经说过好几回了，但他还是不记得。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǐjīng shuō guo hǎo jǐ huí le, dàn tā háishi bù jìde.",
+          "vi": "Tôi đã nói mấy lần rồi mà anh ấy vẫn không nhớ."
         },
         {
           "zh": "对不起，我没听懂，请再说一遍。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìbuqǐ, wǒ méi tīng dǒng, qǐng zài shuō yí biàn.",
+          "vi": "Xin lỗi, tôi chưa nghe hiểu, vui lòng nói lại một lần nữa."
         },
         {
           "zh": "她跟我说了一声“谢谢”就走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gēn wǒ shuō le yì shēng “xièxie” jiù zǒu le.",
+          "vi": "Cô ấy nói với tôi một tiếng “cảm ơn” rồi đi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4789,21 +4789,21 @@
       "subcategory": "量词",
       "detail": "量词重叠",
       "grammar": "个个、张张",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lặp lại lượng từ: gègè, zhāngzhāng (个个、张张)",
+      "grammarVi": "Lặp lại lượng từ tạo ý nghĩa phân phối, nhấn mạnh từng cá thể đều có đặc điểm hoặc cùng thực hiện hành động. 个个 thường chỉ từng người/vật; 张张 dùng với vật phẳng như tranh, ảnh.",
       "examples": [
         {
           "zh": "这些苹果个个都很大。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē píngguǒ gègè dōu hěn dà.",
+          "vi": "Những quả táo này quả nào cũng rất to."
         },
         {
           "zh": "他画的画，张张都很漂亮。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā huà de huà, zhāngzhāng dōu hěn piàoliang.",
+          "vi": "Tranh anh ấy vẽ, bức nào cũng rất đẹp."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4814,56 +4814,56 @@
       "subcategory": "副词",
       "detail": "程度副词",
       "grammar": "比较、还3、更、特别、挺、有些、越、极",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bǐjiào, hái, gèng, tèbié, tǐng, yǒuxiē, yuè, jí",
+      "grammarVi": "Các phó từ chỉ mức độ với sắc thái khác nhau: 比较 tương đối; 还 (hái) còn/hơn nữa hoặc vẫn; 更 càng/hơn; 特别 đặc biệt/rất; 挺 khá/rất (khẩu ngữ); 有些 hơi/có phần; 越 trong 越来越 biểu thị mức độ tăng dần; 极 cực kỳ, thường dùng trong văn viết hoặc kết cấu 极+形容词.",
       "examples": [
         {
           "zh": "这本书的内容比较简单，我读得很快。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè běn shū de nèiróng bǐjiào jiǎndān, wǒ dú de hěn kuài.",
+          "vi": "Nội dung quyển sách này tương đối đơn giản, tôi đọc rất nhanh."
         },
         {
           "zh": "外面太热了，屋子里还凉快一些。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wàimiàn tài rè le, wūzi lǐ hái liángkuai yìxiē.",
+          "vi": "Bên ngoài nóng quá, trong nhà vẫn mát hơn một chút."
         },
         {
           "zh": "搬家以后，我们的生活更方便了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bānjiā yǐhòu, wǒmen de shēnghuó gèng fāngbiàn le.",
+          "vi": "Sau khi chuyển nhà, cuộc sống của chúng tôi tiện lợi hơn."
         },
         {
           "zh": "我弟弟特别喜欢看足球比赛。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dìdi tèbié xǐhuan kàn zúqiú bǐsài.",
+          "vi": "Em trai tôi đặc biệt thích xem các trận bóng đá."
         },
         {
           "zh": "多穿点儿衣服，外面挺冷的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duō chuān diǎnr yīfu, wàimiàn tǐng lěng de.",
+          "vi": "Mặc thêm một chút quần áo đi, bên ngoài khá lạnh."
         },
         {
           "zh": "孩子这么晚还没回来，妈妈心里有些着急。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Háizi zhème wǎn hái méi huílai, māma xīnli yǒuxiē zháojí.",
+          "vi": "Con muộn thế này vẫn chưa về, mẹ có phần sốt ruột."
         },
         {
           "zh": "冬天快要到了，天气越来越冷了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dōngtiān kuài yào dào le, tiānqì yuèláiyuè lěng le.",
+          "vi": "Mùa đông sắp đến rồi, thời tiết ngày càng lạnh."
         },
         {
           "zh": "我对中国历史极有兴趣。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ duì Zhōngguó lìshǐ jí yǒu xìngqù.",
+          "vi": "Tôi cực kỳ hứng thú với lịch sử Trung Quốc."
         },
         {
           "zh": "他工作特别忙，周末极少休息。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gōngzuò tèbié máng, zhōumò jí shǎo xiūxi.",
+          "vi": "Anh ấy rất bận công việc, cuối tuần cực ít khi nghỉ ngơi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4874,61 +4874,61 @@
       "subcategory": "副词",
       "detail": "范围副词",
       "grammar": "就3、一块儿、一共、只、到处、只是",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "jiù, yíkuàir, yígòng, zhǐ, dàochù, zhǐshì",
+      "grammarVi": "Phó từ chỉ phạm vi hoặc giới hạn: 就 có thể nhấn mạnh phạm vi hẹp/duy nhất; 一块儿 là cùng nhau; 一共 là tổng cộng; 只 là chỉ; 到处 là khắp nơi; 只是 là chỉ là/chẳng qua, có thể giới hạn hoặc bổ sung ý.",
       "examples": [
         {
           "zh": "我就要两斤苹果，不要别的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ jiù yào liǎng jīn píngguǒ, bú yào bié de.",
+          "vi": "Tôi chỉ lấy hai cân táo, không lấy thứ gì khác."
         },
         {
           "zh": "办公室里就张老师一个人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bàngōngshì lǐ jiù Zhāng lǎoshī yí ge rén.",
+          "vi": "Trong văn phòng chỉ có một mình thầy Trương."
         },
         {
           "zh": "你跟我一块儿去图书馆，好吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ gēn wǒ yíkuàir qù túshūguǎn, hǎo ma?",
+          "vi": "Bạn đi thư viện cùng tôi nhé, được không?"
         },
         {
           "zh": "我们经常一块儿踢足球。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen jīngcháng yíkuàir tī zúqiú.",
+          "vi": "Chúng tôi thường cùng nhau đá bóng."
         },
         {
           "zh": "你们班一共有多少留学生？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐmen bān yígòng yǒu duōshao liúxuéshēng?",
+          "vi": "Lớp các bạn tổng cộng có bao nhiêu du học sinh?"
         },
         {
           "zh": "这些水果一共多少钱？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē shuǐguǒ yígòng duōshao qián?",
+          "vi": "Những loại trái cây này tổng cộng bao nhiêu tiền?"
         },
         {
           "zh": "我只有一个哥哥，没有弟弟妹妹。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zhǐyǒu yí ge gēge, méiyǒu dìdi mèimei.",
+          "vi": "Tôi chỉ có một anh trai, không có em trai hay em gái."
         },
         {
           "zh": "她只说了自己的名字，没说别的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zhǐ shuō le zìjǐ de míngzi, méi shuō bié de.",
+          "vi": "Cô ấy chỉ nói tên mình, không nói gì khác."
         },
         {
           "zh": "公园里到处都是锻炼身体的老人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngyuán lǐ dàochù dōu shì duànliàn shēntǐ de lǎorén.",
+          "vi": "Trong công viên đâu đâu cũng là người cao tuổi đang rèn luyện sức khỏe."
         },
         {
           "zh": "她只是笑了笑，一句话也没说。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zhǐshì xiào le xiào, yí jù huà yě méi shuō.",
+          "vi": "Cô ấy chỉ cười một chút, không nói một lời nào."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4939,76 +4939,76 @@
       "subcategory": "副词",
       "detail": "时间副词",
       "grammar": "才1、马上、先、一会儿、刚、刚刚、一直",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cái, mǎshàng, xiān, yíhuìr, gāng, gānggāng, yìzhí",
+      "grammarVi": "Phó từ chỉ thời gian: 才 (cái) nhấn mạnh thời điểm muộn hoặc số lượng ít; 马上 là ngay lập tức; 先 là trước tiên; 一会儿 chỉ một lát hoặc sự thay đổi luân phiên; 刚/刚刚 là vừa mới; 一直 là liên tục/từ trước đến nay. Lưu ý 才 trong ví dụ đầu đọc cái, nghĩa “vừa mới/chỉ mới”.",
       "examples": [
         {
           "zh": "他才到家，还没有吃饭呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā cái dào jiā, hái méiyǒu chīfàn ne.",
+          "vi": "Anh ấy vừa mới về đến nhà, vẫn chưa ăn cơm."
         },
         {
           "zh": "我才搬来北京，还不太习惯这里的生活",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ cái bān lái Běijīng, hái bù tài xíguàn zhèlǐ de shēnghuó.",
+          "vi": "Tôi mới chuyển đến Bắc Kinh nên vẫn chưa quen lắm với cuộc sống ở đây."
         },
         {
           "zh": "请等一下，我马上来。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng děng yíxià, wǒ mǎshàng lái.",
+          "vi": "Vui lòng đợi một chút, tôi đến ngay."
         },
         {
           "zh": "接了电话，她马上就跑出去了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiē le diànhuà, tā mǎshàng jiù pǎo chūqu le.",
+          "vi": "Nghe điện thoại xong, cô ấy lập tức chạy ra ngoài."
         },
         {
           "zh": "你先走吧，我还有工作要做。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiān zǒu ba, wǒ hái yǒu gōngzuò yào zuò.",
+          "vi": "Bạn đi trước đi, tôi còn việc phải làm."
         },
         {
           "zh": "我想先洗个澡，然后再写作业。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng xiān xǐ ge zǎo, ránhòu zài xiě zuòyè.",
+          "vi": "Tôi muốn tắm trước rồi mới làm bài tập."
         },
         {
           "zh": "最近天气变化很快，一会儿阴，一会儿晴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuìjìn tiānqì biànhuà hěn kuài, yíhuìr yīn, yíhuìr qíng.",
+          "vi": "Gần đây thời tiết thay đổi rất nhanh, lúc âm u lúc nắng."
         },
         {
           "zh": "他刚开始学汉语，说得还不太好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gāng kāishǐ xué Hànyǔ, shuō de hái bù tài hǎo.",
+          "vi": "Anh ấy mới bắt đầu học tiếng Trung nên nói vẫn chưa tốt lắm."
         },
         {
           "zh": "报纸是早上刚送来的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bàozhǐ shì zǎoshang gāng sòng lái de.",
+          "vi": "Báo được giao đến vào sáng nay."
         },
         {
           "zh": "刚刚还是晴天，怎么突然下雨了？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gānggāng háishi qíngtiān, zěnme tūrán xiàyǔ le?",
+          "vi": "Vừa nãy trời vẫn nắng, sao đột nhiên lại mưa?"
         },
         {
           "zh": "他不在，刚刚出去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bú zài, gānggāng chūqu.",
+          "vi": "Anh ấy không có ở đây, vừa mới ra ngoài."
         },
         {
           "zh": "我一直都住在北京。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yìzhí dōu zhù zài Běijīng.",
+          "vi": "Anh ấy vẫn luôn sống ở Bắc Kinh."
         },
         {
           "zh": "别出去了，外面一直在下雨。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bié chūqu le, wàimiàn yìzhí zài xiàyǔ.",
+          "vi": "Đừng ra ngoài nữa, bên ngoài vẫn đang mưa."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5019,31 +5019,31 @@
       "subcategory": "副词",
       "detail": "频率副词",
       "grammar": "总、总是、又、常常",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zǒng, zǒngshì, yòu, chángcháng",
+      "grammarVi": "Phó từ chỉ tần suất: 总/总是 biểu thị việc thường xuyên hoặc lặp đi lặp lại; 又 thường chỉ hành động lại xảy ra (thường đã xảy ra hoặc đang xảy ra); 常常 nghĩa là thường thường. Cần dựa vào ngữ cảnh để phân biệt 又 với 再.",
       "examples": [
         {
           "zh": "一到冬天，孩子就总生病。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yí dào dōngtiān, háizi jiù zǒng shēngbìng.",
+          "vi": "Cứ đến mùa đông là bọn trẻ thường xuyên bị ốm."
         },
         {
           "zh": "上学的时候，我总是让爸爸开车送我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shàngxué de shíhou, wǒ zǒngshì ràng bàba kāichē sòng wǒ.",
+          "vi": "Khi còn đi học, tôi luôn bảo bố lái xe đưa tôi đi."
         },
         {
           "zh": "那个电影太有意思了，我昨天又看了一遍。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge diànyǐng tài yǒu yìsi le, wǒ zuótiān yòu kàn le yí biàn.",
+          "vi": "Bộ phim đó thú vị quá, hôm qua tôi lại xem thêm một lần."
         },
         {
           "zh": "下课以后，我常常去体育馆打篮球。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàkè yǐhòu, wǒ chángcháng qù tǐyùguǎn dǎ lánqiú.",
+          "vi": "Sau giờ học, tôi thường đến nhà thi đấu chơi bóng rổ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5054,21 +5054,21 @@
       "subcategory": "副词",
       "detail": "关联副词",
       "grammar": "一边",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yìbiān",
+      "grammarVi": "一边 dùng trong kết cấu 一边……一边…… để biểu thị hai hành động diễn ra đồng thời, nghĩa là “vừa… vừa…”. Có thể lặp 一边 trước mỗi động từ/cụm động từ.",
       "examples": [
         {
           "zh": "孩子们高兴地一边唱歌一边跳舞。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Háizimen gāoxìng de yìbiān chànggē yìbiān tiàowǔ.",
+          "vi": "Bọn trẻ vui vẻ vừa hát vừa nhảy."
         },
         {
           "zh": "我想找一个工作，一边工作一边学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng zhǎo yí ge gōngzuò, yìbiān gōngzuò yìbiān xuéxí.",
+          "vi": "Tôi muốn tìm một công việc, vừa làm vừa học."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5079,71 +5079,71 @@
       "subcategory": "副词",
       "detail": "情态副词",
       "grammar": "大概、必须、差不多、一定、好像、几乎",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dàgài, bìxū, chàbuduō, yídìng, hǎoxiàng, jīhū",
+      "grammarVi": "Phó từ biểu thị phỏng đoán, yêu cầu hoặc mức độ xác tín: 大概 có lẽ/khoảng; 必须 nhất thiết phải; 差不多 gần như/xấp xỉ; 一定 nhất định/chắc chắn; 好像 hình như; 几乎 hầu như/gần như. 一定 trong câu phủ định có thể mang nghĩa “không nhất thiết”.",
       "examples": [
         {
           "zh": "他大概已经回家了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā dàgài yǐjīng huí jiā le.",
+          "vi": "Có lẽ anh ấy đã về nhà rồi."
         },
         {
           "zh": "你们学校大概有多少留学生？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐmen xuéxiào dàgài yǒu duōshao liúxuéshēng?",
+          "vi": "Trường các bạn có khoảng bao nhiêu du học sinh?"
         },
         {
           "zh": "我必须做完才能下班。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bìxū zuò wán cái néng xiàbān.",
+          "vi": "Tôi phải làm xong mới có thể tan làm."
         },
         {
           "zh": "老师要求我们必须每天复习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī yāoqiú wǒmen bìxū měitiān fùxí.",
+          "vi": "Thầy/cô yêu cầu chúng tôi nhất định phải ôn tập mỗi ngày."
         },
         {
           "zh": "我学习中文差不多三年了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xuéxí Zhōngwén chàbuduō sān nián le.",
+          "vi": "Tôi học tiếng Trung gần ba năm rồi."
         },
         {
           "zh": "我跟哥哥差不多高。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēge gēn wǒ chàbuduō gāo.",
+          "vi": "Anh trai tôi cao gần bằng tôi."
         },
         {
           "zh": "放心，我一定不会迟到。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fàngxīn, wǒ yídìng bú huì chídào.",
+          "vi": "Yên tâm, tôi nhất định sẽ không đến muộn."
         },
         {
           "zh": "我明天不一定有时间。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ míngtiān bù yídìng yǒu shíjiān.",
+          "vi": "Ngày mai tôi chưa chắc có thời gian."
         },
         {
           "zh": "她好像没有明白我的意思。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā hǎoxiàng méiyǒu míngbai wǒ de yìsi.",
+          "vi": "Hình như cô ấy chưa hiểu ý tôi."
         },
         {
           "zh": "我好像在哪里见过她。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hǎoxiàng zài nǎli jiàn guo tā.",
+          "vi": "Hình như tôi đã gặp anh ấy ở đâu đó."
         },
         {
           "zh": "他几乎每天都去图书馆学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā jīhū měitiān dōu qù túshūguǎn xuéxí.",
+          "vi": "Anh ấy gần như ngày nào cũng đến thư viện học."
         },
         {
           "zh": "他太忙了，几乎没有时间休息。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā tài máng le, jīhū méiyǒu shíjiān xiūxi.",
+          "vi": "Anh ấy bận quá, hầu như không có thời gian nghỉ ngơi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5154,61 +5154,61 @@
       "subcategory": "副词",
       "detail": "语气副词",
       "grammar": "当然、其实、终于、才2、才3、就4",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dāngrán, qíshí, zhōngyú, cái, cái, jiù",
+      "grammarVi": "Phó từ ngữ khí: 当然 biểu thị điều hiển nhiên/tất nhiên; 其实 đưa ra tình hình thực tế; 终于 nhấn mạnh kết quả đạt được sau chờ đợi hoặc nỗ lực; 才 có các nghĩa riêng theo ngữ cảnh (mốc muộn, ít hơn dự kiến); 就 nhấn mạnh thời điểm sớm hoặc kết quả xảy ra nhanh. Các số 1/2/3/4 trong nguồn chỉ phân biệt mục từ, không đọc thành tiếng.",
       "examples": [
         {
           "zh": "我当然愿意帮助你。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dāngrán yuànyì bāngzhù nǐ.",
+          "vi": "Tất nhiên tôi sẵn lòng giúp bạn."
         },
         {
           "zh": "当然没问题，欢迎你参加。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dāngrán méi wèntí, huānyíng nǐ cānjiā.",
+          "vi": "Đương nhiên không vấn đề gì, hoan nghênh bạn tham gia."
         },
         {
           "zh": "这个问题其实不难。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège wèntí qíshí bù nán.",
+          "vi": "Vấn đề này thực ra không khó."
         },
         {
           "zh": "我以为他回国了，其实他一直在中国。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǐwéi tā huíguó le, qíshí tā yìzhí zài Zhōngguó.",
+          "vi": "Tôi cứ tưởng anh ấy đã về nước, thực ra anh ấy vẫn luôn ở Trung Quốc."
         },
         {
           "zh": "经过一年多的努力，工作终于完成了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīngguò yì nián duō de nǔlì, gōngzuò zhōngyú wánchéng le.",
+          "vi": "Sau hơn một năm nỗ lực, công việc cuối cùng cũng hoàn thành."
         },
         {
           "zh": "考试终于都结束了，我太开心了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kǎoshì zhōngyú dōu jiéshù le, wǒ tài kāixīn le.",
+          "vi": "Cuối cùng các kỳ thi cũng kết thúc hết, tôi vui quá."
         },
         {
           "zh": "课文有点儿难，我读了三遍才2明白。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kèwén yǒudiǎnr nán, wǒ dú le sān biàn cái míngbai.",
+          "vi": "Bài khóa hơi khó, tôi đọc ba lần mới hiểu."
         },
         {
           "zh": "这些旧书才3卖了二十多块钱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē jiù shū cái mài le èrshí duō kuài qián.",
+          "vi": "Những quyển sách cũ này chỉ bán được hơn 20 tệ."
         },
         {
           "zh": "她今天六点半就起床了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā jīntiān liù diǎn bàn jiù qǐchuáng le.",
+          "vi": "Hôm nay cô ấy đã dậy từ 6 giờ rưỡi."
         },
         {
           "zh": "这个句子不难，我听一遍就懂了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège jùzi bù nán, wǒ tīng yí biàn jiù dǒng le.",
+          "vi": "Câu này không khó, tôi nghe một lần là hiểu ngay."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
