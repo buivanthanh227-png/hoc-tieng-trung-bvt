@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 70,
-    "completedExamples": 204,
+    "completedItems": 90,
+    "completedExamples": 256,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -2089,26 +2089,26 @@
       "subcategory": "后缀",
       "detail": "",
       "grammar": "面",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "miàn",
+      "grammarVi": "面 đứng sau danh từ chỉ địa điểm để chỉ mặt/phía của nơi đó, tương đương “phía…/bên…”. Có thể kết hợp với 前、后、里 để nói phía trước, phía sau, bên trong.",
       "examples": [
         {
           "zh": "我想坐在教室前面。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng zuò zài jiàoshì qiánmiàn.",
+          "vi": "Tôi muốn ngồi ở phía trước lớp học."
         },
         {
           "zh": "你的书包里面有什么？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ de shūbāo lǐmiàn yǒu shénme?",
+          "vi": "Trong cặp sách của bạn có gì?"
         },
         {
           "zh": "学校后面有一家超市。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xuéxiào hòumiàn yǒu yì jiā chāoshì.",
+          "vi": "Phía sau trường học có một siêu thị."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2119,21 +2119,21 @@
       "subcategory": "名词",
       "detail": "方位名词",
       "grammar": "左、右",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zuǒ, yòu",
+      "grammarVi": "左 và 右 là danh từ phương vị, chỉ bên trái và bên phải. Thường kết hợp với 边 thành 左边、右边 để xác định vị trí tương đối của người hoặc vật.",
       "examples": [
         {
           "zh": "左边那件多少钱？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuǒbian nà jiàn duōshao qián?",
+          "vi": "Món/chiếc ở bên trái kia giá bao nhiêu?"
         },
         {
           "zh": "你右边那个人是谁？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yòubian nàge rén shì shéi?",
+          "vi": "Người ở bên phải bạn là ai?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2144,31 +2144,31 @@
       "subcategory": "动词",
       "detail": "动词重叠",
       "grammar": "AA、A一A、A了A、ABAB",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "AA, A yí A, A le A, ABAB",
+      "grammarVi": "Động từ có thể lặp lại để biểu thị hành động diễn ra trong thời gian ngắn, thử làm hoặc làm nhẹ nhàng. Các dạng thường gặp gồm AA、A一A、A了A và ABAB; sắc thái cụ thể tùy động từ và ngữ cảnh.",
       "examples": [
         {
           "zh": "那本书能给我看看吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà běn shū néng gěi wǒ kànkan ma?",
+          "vi": "Bạn có thể cho tôi xem thử quyển sách đó không?"
         },
         {
           "zh": "请大家说一说自己的爱好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng dàjiā shuō yi shuō zìjǐ de àihào.",
+          "vi": "Mời mọi người nói đôi chút về sở thích của mình."
         },
         {
           "zh": "我尝了尝，觉得很好吃。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ cháng le chang, juéde hěn hǎochī.",
+          "vi": "Tôi nếm thử, cảm thấy rất ngon."
         },
         {
           "zh": "喝杯茶，休息休息吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hē bēi chá, xiūxi xiūxi ba.",
+          "vi": "Uống một tách trà, nghỉ ngơi một lát nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2179,21 +2179,21 @@
       "subcategory": "动词",
       "detail": "能愿动词",
       "grammar": "可能",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kěnéng",
+      "grammarVi": "可能 có thể làm động từ năng nguyện/phó từ, biểu thị khả năng hoặc phỏng đoán “có lẽ/có thể”. Khi biểu thị phỏng đoán, thường đứng trước cụm động từ hoặc vị ngữ.",
       "examples": [
         {
           "zh": "她可能回家了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā kěnéng huí jiā le.",
+          "vi": "Có lẽ cô ấy đã về nhà rồi."
         },
         {
           "zh": "小猫可能在房间里。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiǎomāo kěnéng zài fángjiān lǐ.",
+          "vi": "Có thể chú mèo con đang ở trong phòng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2204,31 +2204,31 @@
       "subcategory": "动词",
       "detail": "离合词",
       "grammar": "帮忙、游泳、跳舞、跑步",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bāngmáng, yóuyǒng, tiàowǔ, pǎobù",
+      "grammarVi": "Đây là các động từ li hợp: 帮忙 (giúp đỡ), 游泳 (bơi), 跳舞 (nhảy múa), 跑步 (chạy bộ). Khi thêm thành phần như số lượng hoặc bổ ngữ, hai phần của động từ li hợp có thể tách ra, ví dụ 帮我一个忙、游游泳、跳跳舞。",
       "examples": [
         {
           "zh": "你能帮我一个忙吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ néng bāng wǒ yí ge máng ma?",
+          "vi": "Bạn có thể giúp tôi một việc được không?"
         },
         {
           "zh": "晚上一起去游游泳，运动一下吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǎnshang yìqǐ qù yóu you yǒng, yùndòng yíxià ba.",
+          "vi": "Tối nay cùng đi bơi, vận động một chút nhé."
         },
         {
           "zh": "星期六的晚上，我喜欢和朋友们一起唱唱歌，跳跳舞。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xīngqīliù de wǎnshang, wǒ xǐhuan hé péngyoumen yìqǐ chàngchang gē, tiàotiao wǔ.",
+          "vi": "Tối thứ Bảy, tôi thích cùng bạn bè hát hò, nhảy múa."
         },
         {
           "zh": "有时间你可以去外面跑跑步。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yǒu shíjiān nǐ kěyǐ qù wàimian pǎopao bù.",
+          "vi": "Có thời gian bạn có thể ra ngoài chạy bộ một chút."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2239,21 +2239,21 @@
       "subcategory": "代词",
       "detail": "疑问代词",
       "grammar": "为什么",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèishénme",
+      "grammarVi": "为什么 là đại từ nghi vấn dùng để hỏi nguyên nhân, nghĩa là “tại sao/vì sao”. Nó thường đứng trước vị ngữ; câu hỏi thường không cần thêm 吗.",
       "examples": [
         {
           "zh": "他昨天为什么没来上课？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zuótiān wèishénme méi lái shàngkè?",
+          "vi": "Hôm qua tại sao anh ấy không đến lớp?"
         },
         {
           "zh": "你为什么想学中文？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ wèishénme xiǎng xué Zhōngwén?",
+          "vi": "Tại sao bạn muốn học tiếng Trung?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2264,16 +2264,16 @@
       "subcategory": "代词",
       "detail": "人称代词",
       "grammar": "自己",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zìjǐ",
+      "grammarVi": "自己 là đại từ phản thân, chỉ chính người được nói đến, nghĩa là “bản thân/tự mình”. Nó thường dùng để nhấn mạnh người đó tự làm việc gì, không cần người khác làm thay.",
       "examples": [
         {
           "zh": "下午我有事，你自己去，可以吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàwǔ wǒ yǒu shì, nǐ zìjǐ qù, kěyǐ ma?",
+          "vi": "Chiều nay tôi có việc, bạn tự đi nhé, được không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2284,36 +2284,36 @@
       "subcategory": "代词",
       "detail": "指示代词",
       "grammar": "那么、那样、这么、这样、每",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "nàme, nàyàng, zhème, zhèyàng, měi",
+      "grammarVi": "那么/这么 có thể chỉ mức độ hoặc số lượng “như thế/đến vậy”; 那样/这样 chỉ cách thức hoặc trạng thái “như vậy”; 每 đứng trước danh từ hoặc lượng từ để chỉ từng/mỗi.",
       "examples": [
         {
           "zh": "他为什么学得那么好？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā wèishénme xué de nàme hǎo?",
+          "vi": "Tại sao anh ấy học giỏi đến thế?"
         },
         {
           "zh": "那样的事情经常有。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàyàng de shìqing jīngcháng yǒu.",
+          "vi": "Những chuyện như vậy thường xuyên xảy ra."
         },
         {
           "zh": "这么多人，我们明天再来吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhème duō rén, wǒmen míngtiān zài lái ba.",
+          "vi": "Đông người thế này, ngày mai chúng ta lại đến nhé."
         },
         {
           "zh": "这个字这样写，对吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège zì zhèyàng xiě, duì ma?",
+          "vi": "Chữ này viết như thế này, đúng không?"
         },
         {
           "zh": "你每天怎么去学校？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ měitiān zěnme qù xuéxiào?",
+          "vi": "Mỗi ngày bạn đến trường bằng cách nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2324,21 +2324,21 @@
       "subcategory": "形容词",
       "detail": "形容词重叠",
       "grammar": "AA、AABB",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "AA, AABB",
+      "grammarVi": "Tính từ có thể lặp lại để tăng sắc thái miêu tả, làm lời nói sinh động hoặc nhấn mạnh đặc điểm. Dạng AA thường dùng với một số tính từ đơn âm tiết; AABB thường tạo cảm giác miêu tả rõ nét, vui vẻ hoặc thân mật.",
       "examples": [
         {
           "zh": "她高高的个子，大大的眼睛，非常漂亮。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gāogāo de gèzi, dàdà de yǎnjing, fēicháng piàoliang.",
+          "vi": "Cô ấy có dáng người cao, đôi mắt to, rất xinh đẹp."
         },
         {
           "zh": "大家高高兴兴地回家了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā gāogāoxìngxìng de huí jiā le.",
+          "vi": "Mọi người vui vẻ trở về nhà."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2349,16 +2349,16 @@
       "subcategory": "数词",
       "detail": "",
       "grammar": "万、好多、多",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wàn, hǎoduō, duō",
+      "grammarVi": "万 là đơn vị mười nghìn; 好多 nghĩa là rất nhiều; 多 đứng sau số lượng có thể biểu thị số lượng xấp xỉ hoặc hơn mức nêu ra, như 二十多年 (hơn hai mươi năm), 五十多人 (hơn năm mươi người).",
       "examples": [
         {
           "zh": "两万三千、五万零八百、好多东西、好多人、二十多年、五十多人",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Liǎng wàn sān qiān、wǔ wàn líng bā bǎi、hǎoduō dōngxi、hǎo duō rén、èrshí duō nián、wǔshí duō rén.",
+          "vi": "Hai mươi ba nghìn; năm mươi nghìn tám trăm; rất nhiều đồ đạc; rất nhiều người; hơn hai mươi năm; hơn năm mươi người."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2369,16 +2369,16 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "专用名量词：条、位、间、名",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "tiáo, wèi, jiān, míng",
+      "grammarVi": "Các lượng từ chuyên dụng: 条 dùng cho vật dài/mềm như quần, đường, cá; 位 là cách đếm người lịch sự; 间 dùng cho phòng; 名 dùng cho người trong văn cảnh có tính phân loại hoặc trang trọng.",
       "examples": [
         {
           "zh": "一条裤子、一位老师、一间教室、一名学生",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yì tiáo kùzi, yí wèi lǎoshī, yì jiān jiàoshì, yì míng xuésheng.",
+          "vi": "Một chiếc quần, một vị giáo viên, một phòng học, một học sinh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2389,16 +2389,16 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "借用名量词：包",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bāo",
+      "grammarVi": "包 vốn là danh từ “gói/túi”, có thể mượn làm lượng từ để đếm một gói đồ vật được đóng hoặc gom lại.",
       "examples": [
         {
           "zh": "一包衣服、一包书",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yì bāo yīfu, yì bāo shū.",
+          "vi": "Một gói quần áo, một gói sách."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2409,16 +2409,16 @@
       "subcategory": "量词",
       "detail": "动量词",
       "grammar": "次",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cì",
+      "grammarVi": "次 là động lượng từ, đặt sau số từ để đếm số lần một hành động xảy ra. Thường dùng trong cấu trúc động từ + số từ + 次.",
       "examples": [
         {
           "zh": "去一次、看一次",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qù yí cì, kàn yí cì.",
+          "vi": "Đi một lần, xem một lần."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2429,26 +2429,26 @@
       "subcategory": "副词",
       "detail": "程度副词",
       "grammar": "多、好、最",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "duō, hǎo, zuì",
+      "grammarVi": "多、好、最 có thể làm phó từ mức độ trong những mẫu cảm thán hoặc so sánh. 多 đặt trước tính từ trong câu cảm thán; 好 có thể nhấn mạnh mức độ; 最 biểu thị mức cao nhất “nhất”.",
       "examples": [
         {
           "zh": "这只小狗多可爱啊！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè zhī xiǎogǒu duō kě'ài a!",
+          "vi": "Chú chó con này đáng yêu biết bao!"
         },
         {
           "zh": "这个教室好大啊！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège jiàoshì hǎo dà a!",
+          "vi": "Phòng học này rộng quá!"
         },
         {
           "zh": "我最喜欢打篮球。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zuì xǐhuan dǎ lánqiú.",
+          "vi": "Tôi thích chơi bóng rổ nhất."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2459,21 +2459,21 @@
       "subcategory": "副词",
       "detail": "范围副词",
       "grammar": "一起",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yìqǐ",
+      "grammarVi": "一起 là phó từ chỉ hành động được thực hiện cùng nhau, thường đứng trước động từ hoặc cụm động từ.",
       "examples": [
         {
           "zh": "晚上我们一起吃饭吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǎnshang wǒmen yìqǐ chīfàn ba.",
+          "vi": "Tối nay chúng ta cùng ăn cơm nhé."
         },
         {
           "zh": "一起去看电影，怎么样？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yìqǐ qù kàn diànyǐng, zěnmeyàng?",
+          "vi": "Cùng đi xem phim nhé, thế nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2484,41 +2484,41 @@
       "subcategory": "副词",
       "detail": "时间副词",
       "grammar": "还2、已经、有时（候）、快、快要、正",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "hái2, yǐjīng, yǒushí(hou), kuài, kuàiyào, zhèng",
+      "grammarVi": "Các phó từ thời gian: 还 biểu thị trạng thái vẫn còn/chưa thay đổi; 已经 là đã; 有时(候) là đôi khi; 快/快要 biểu thị sắp; 正 nhấn mạnh hành động đang diễn ra tại một thời điểm.",
       "examples": [
         {
           "zh": "他还没有起床呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā hái méiyǒu qǐchuáng ne.",
+          "vi": "Anh ấy vẫn chưa dậy."
         },
         {
           "zh": "张老师已经下班了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhāng lǎoshī yǐjīng xiàbān le.",
+          "vi": "Thầy Trương đã tan làm rồi."
         },
         {
           "zh": "我有时（候）去超市买东西。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǒushí(hou) qù chāoshì mǎi dōngxi.",
+          "vi": "Đôi khi tôi đến siêu thị mua đồ."
         },
         {
           "zh": "下雨了，快回家吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàyǔ le, kuài huí jiā ba.",
+          "vi": "Trời mưa rồi, mau về nhà thôi."
         },
         {
           "zh": "新年快要到了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xīnnián kuàiyào dào le.",
+          "vi": "Năm mới sắp đến rồi."
         },
         {
           "zh": "我出来的时候，他正睡觉呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ chūlái de shíhou, tā zhèng shuìjiào ne.",
+          "vi": "Khi tôi đi ra, anh ấy đang ngủ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2529,21 +2529,21 @@
       "subcategory": "副词",
       "detail": "频率副词",
       "grammar": "常、经常",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cháng, jīngcháng",
+      "grammarVi": "常 và 经常 là phó từ chỉ tần suất, nghĩa là “thường/thường xuyên”. Chúng thường đứng trước động từ để nói một hành động xảy ra lặp lại.",
       "examples": [
         {
           "zh": "我不常坐地铁。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bù cháng zuò dìtiě.",
+          "vi": "Tôi không thường đi tàu điện ngầm."
         },
         {
           "zh": "你经常上网买东西吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ jīngcháng shàngwǎng mǎi dōngxi ma?",
+          "vi": "Bạn có thường lên mạng mua đồ không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2554,21 +2554,21 @@
       "subcategory": "副词",
       "detail": "否定副词",
       "grammar": "别",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bié",
+      "grammarVi": "别 là phó từ phủ định dùng trong câu mệnh lệnh hoặc khuyên ngăn, mang nghĩa “đừng”. Nó đứng trước động từ; thường dùng để nhắc ai đó không làm một việc.",
       "examples": [
         {
           "zh": "下雨了，别出去了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàyǔ le, bié chūqù le.",
+          "vi": "Trời mưa rồi, đừng ra ngoài nữa."
         },
         {
           "zh": "别忘了，明天有考试。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bié wàng le, míngtiān yǒu kǎoshì.",
+          "vi": "Đừng quên, ngày mai có bài kiểm tra."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2579,31 +2579,31 @@
       "subcategory": "副词",
       "detail": "关联副词",
       "grammar": "再2、就1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài2, jiù1",
+      "grammarVi": "再 biểu thị hành động sẽ diễn ra sau một hành động khác, nghĩa là “rồi hãy/lại”; 就 biểu thị kết quả hoặc hành động xảy ra ngay sau điều kiện/thời điểm được nêu, thường mang nghĩa “thì/liền”.",
       "examples": [
         {
           "zh": "我先休息一会儿再工作。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiān xiūxi yíhuìr zài gōngzuò.",
+          "vi": "Tôi nghỉ một lát rồi làm việc tiếp."
         },
         {
           "zh": "你洗完手再吃水果。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xǐ wán shǒu zài chī shuǐguǒ.",
+          "vi": "Bạn rửa tay xong rồi hãy ăn trái cây."
         },
         {
           "zh": "因为身体不舒服，我就没去上课。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīnwèi shēntǐ bú shūfu, wǒ jiù méi qù shàngkè.",
+          "vi": "Vì trong người không khỏe nên tôi đã không đi học."
         },
         {
           "zh": "他一到北京就去了长城。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yí dào Běijīng jiù qù le Chángchéng.",
+          "vi": "Anh ấy vừa đến Bắc Kinh là đi Vạn Lý Trường Thành ngay."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2614,31 +2614,31 @@
       "subcategory": "副词",
       "detail": "语气副词",
       "grammar": "都2、就2、还是1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dōu2, jiù2, háishi1",
+      "grammarVi": "Trong các cách dùng này, 都 có thể nhấn mạnh thời điểm đã muộn/đã đến mức nào; 就 có thể nhấn mạnh vị trí hoặc lựa chọn cụ thể; 还是 dùng trong lời khuyên hoặc đề xuất, nghĩa là “vẫn nên/tốt hơn là”.",
       "examples": [
         {
           "zh": "都十二点了，快睡觉吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dōu shí'èr diǎn le, kuài shuìjiào ba.",
+          "vi": "Đã mười hai giờ rồi, mau đi ngủ thôi."
         },
         {
           "zh": "车站就在那个饭馆旁边。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chēzhàn jiù zài nàge fànguǎn pángbiān.",
+          "vi": "Nhà ga ở ngay bên cạnh nhà hàng đó."
         },
         {
           "zh": "就买这件白色的吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiù mǎi zhè jiàn báisè de ba.",
+          "vi": "Cứ mua chiếc màu trắng này đi."
         },
         {
           "zh": "外边很冷，还是多穿一点儿吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wàibian hěn lěng, háishi duō chuān yìdiǎnr ba.",
+          "vi": "Bên ngoài rất lạnh, tốt hơn bạn nên mặc thêm một chút."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
