@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 180,
-    "completedExamples": 560,
+    "completedItems": 190,
+    "completedExamples": 579,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -5519,16 +5519,16 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "动补短语2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Dòng bổ ngữ động từ 2 (动补短语)",
+      "grammarVi": "Cụm động từ – bổ ngữ: thành phần sau động từ bổ sung kết quả, mức độ hoặc khả năng. 漂亮极了 = đẹp vô cùng; 累坏了 = mệt rã rời; 看不懂 = xem/đọc không hiểu (bổ ngữ khả năng phủ định); 写得完 = viết xong được.",
       "examples": [
         {
           "zh": "漂亮极了、累坏了、看不懂、写得完",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "piàoliang jí le",
+          "vi": "Đẹp vô cùng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5539,21 +5539,21 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "数量重叠：数词+量词+数词+量词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lặp cụm số lượng: số từ + lượng từ + số từ + lượng từ",
+      "grammarVi": "Lặp lại cụm số từ + lượng từ tạo ý nghĩa phân phối hoặc tuần tự, nhấn mạnh hành động diễn ra từng bước, từng đơn vị một. Thường kết hợp với 地 để bổ nghĩa cho động từ.",
       "examples": [
         {
           "zh": "工作要一步一步地做。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngzuò yào yí bù yí bù de zuò.",
+          "vi": "Công việc phải làm từng bước một."
         },
         {
           "zh": "老师一句一句地教我们读课文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī yí jù yí jù de jiāo wǒmen dú kèwén.",
+          "vi": "Thầy/cô dạy chúng tôi đọc bài khóa từng câu một."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5564,21 +5564,21 @@
       "subcategory": "固定短语",
       "detail": "四字格",
       "grammar": "不A 不 B",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Bất A bất B (不A不B)",
+      "grammarVi": "Mẫu bốn chữ lặp phủ định 不A不B thường kết hợp hai tính từ hoặc trạng thái để diễn tả mức độ vừa phải, không nghiêng về phía nào; ví dụ 不大不小 = không to cũng không nhỏ, vừa vặn.",
       "examples": [
         {
           "zh": "这件衣服不大不小，特别合适。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn yīfu bú dà bù xiǎo, tèbié héshì.",
+          "vi": "Bộ quần áo này không to không nhỏ, rất vừa vặn."
         },
         {
           "zh": "最近天气不冷不热，很舒服。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuìjìn tiānqì bù lěng bù rè, hěn shūfu.",
+          "vi": "Gần đây thời tiết không lạnh không nóng, rất dễ chịu."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5589,21 +5589,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "不一会儿",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bù yíhuìr (不一会儿)",
+      "grammarVi": "Cụm thời gian biểu thị khoảng thời gian rất ngắn sau đó, nghĩa là “chẳng bao lâu/một lát sau”. Có thể đặt đầu câu hoặc trước vị ngữ.",
       "examples": [
         {
           "zh": "不一会儿，张校长就来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bù yíhuìr, Zhāng xiàozhǎng jiù lái le.",
+          "vi": "Chẳng bao lâu sau, hiệu trưởng Trương đến."
         },
         {
           "zh": "时间不一会儿就过去了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shíjiān bù yíhuìr jiù guòqu le.",
+          "vi": "Thời gian chẳng mấy chốc đã trôi qua."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5614,21 +5614,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "看来",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kànlái (看来)",
+      "grammarVi": "看来 dùng để đưa ra nhận định hoặc kết luận dựa trên tình hình đang thấy/biết, thường dịch là “xem ra/có vẻ như”. Có thể đứng đầu câu hoặc trước kết luận.",
       "examples": [
         {
           "zh": "电梯坏了，看来咱们只能走楼梯了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Diàntī huài le, kànlái zánmen zhǐ néng zǒu lóutī le.",
+          "vi": "Thang máy hỏng rồi, xem ra chúng ta chỉ còn cách đi cầu thang bộ."
         },
         {
           "zh": "这么晚了，看来他今天不会来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhème wǎn le, kànlái tā jīntiān bú huì lái le.",
+          "vi": "Muộn thế này rồi, xem ra hôm nay anh ấy sẽ không đến."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5639,21 +5639,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "在……看来",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài……kànlái (在……看来)",
+      "grammarVi": "Cấu trúc 在……看来 nêu người có góc nhìn/đánh giá, tương đương “theo quan điểm của…/trong mắt…”. Thành phần chỉ người đứng sau 在, sau 看来 là nhận định.",
       "examples": [
         {
           "zh": "在同事们看来，她对工作非常认真。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài tóngshìmen kànlái, tā duì gōngzuò fēicháng rènzhēn.",
+          "vi": "Theo nhận xét của các đồng nghiệp, cô ấy rất nghiêm túc với công việc."
         },
         {
           "zh": "在我看来，坚持读书是一种很好的习惯。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài wǒ kànlái, jiānchí dúshū shì yì zhǒng hěn hǎo de xíguàn.",
+          "vi": "Theo tôi, kiên trì đọc sách là một thói quen rất tốt."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5664,21 +5664,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "越来越",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yuèláiyuè (越来越)",
+      "grammarVi": "越来越 đặt trước tính từ hoặc cụm vị ngữ để biểu thị mức độ tăng dần theo thời gian, nghĩa là “ngày càng…”. Có thể dùng 越来越 + tính từ hoặc 越来越 + động từ/tình trạng phù hợp.",
       "examples": [
         {
           "zh": "听说学习中文的年轻人越来越多。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tīngshuō xuéxí Zhōngwén de niánqīng rén yuèláiyuè duō.",
+          "vi": "Nghe nói ngày càng có nhiều người trẻ học tiếng Trung."
         },
         {
           "zh": "我越来越习惯这里的生活了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yuèláiyuè xíguàn zhèlǐ de shēnghuó le.",
+          "vi": "Tôi ngày càng quen với cuộc sống ở đây."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5689,21 +5689,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "看起来",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kànqǐlái (看起来)",
+      "grammarVi": "看起来 nghĩa đen là “nhìn có vẻ”, dùng để đưa ra nhận xét hoặc suy đoán dựa trên vẻ ngoài/ấn tượng quan sát được. Thường đứng trước tính từ hoặc mệnh đề nhận xét.",
       "examples": [
         {
           "zh": "这些菜看起来都很好吃。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē cài kànqǐlái dōu hěn hǎochī.",
+          "vi": "Những món ăn này trông đều rất ngon."
         },
         {
           "zh": "那个新来的老师看起来很年轻。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge xīn lái de lǎoshī kànqǐlái hěn niánqīng.",
+          "vi": "Thầy/cô giáo mới đến đó trông rất trẻ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5714,21 +5714,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "看上去",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kànshàngqu (看上去)",
+      "grammarVi": "看上去 gần nghĩa với 看起来, diễn tả vẻ ngoài hoặc ấn tượng mà người nói có được khi quan sát; thường dịch là “trông có vẻ”.",
       "examples": [
         {
           "zh": "这道题看上去很难，其实很简单。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè dào tí kànshàngqu hěn nán, qíshí hěn jiǎndān.",
+          "vi": "Câu hỏi này trông có vẻ rất khó, thực ra lại rất đơn giản."
         },
         {
           "zh": "她看上去不像五十多岁的人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā kànshàngqu bú xiàng wǔshí duō suì de rén.",
+          "vi": "Cô ấy trông không giống người ngoài 50 tuổi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5739,21 +5739,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "一般来说",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yìbān lái shuō (一般来说)",
+      "grammarVi": "一般来说 là cụm mở đầu dùng để nêu nhận xét mang tính khái quát hoặc quy luật chung, tương đương “nói chung/thông thường mà nói”.",
       "examples": [
         {
           "zh": "一般来说，早上锻炼身体比较好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yìbān lái shuō, zǎoshang duànliàn shēntǐ bǐjiào hǎo.",
+          "vi": "Nói chung, tập thể dục vào buổi sáng thì tốt hơn."
         },
         {
           "zh": "一般来说，学习外语需要多练习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yìbān lái shuō, xuéxí wàiyǔ xūyào duō liànxí.",
+          "vi": "Nói chung, học ngoại ngữ cần luyện tập nhiều."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
