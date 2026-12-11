@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 90,
-    "completedExamples": 256,
+    "completedItems": 110,
+    "completedExamples": 299,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -2649,21 +2649,21 @@
       "subcategory": "介词",
       "detail": "引出时间、处所",
       "grammar": "从1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cóng1",
+      "grammarVi": "从 dùng làm giới từ để nêu mốc bắt đầu của thời gian hoặc địa điểm, tương đương “từ”. Có thể kết hợp với 到 để diễn tả khoảng thời gian hoặc phạm vi từ điểm đầu đến điểm cuối.",
       "examples": [
         {
           "zh": "我们从八点到十二点上课。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen cóng bā diǎn dào shí'èr diǎn shàngkè.",
+          "vi": "Chúng tôi học từ tám giờ đến mười hai giờ."
         },
         {
           "zh": "你从哪儿来？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ cóng nǎr lái?",
+          "vi": "Bạn đến từ đâu?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2674,21 +2674,21 @@
       "subcategory": "介词",
       "detail": "引出方向、路径",
       "grammar": "往",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wǎng",
+      "grammarVi": "往 là giới từ chỉ hướng hoặc đường đi, thường đứng trước từ chỉ phương hướng/địa điểm. Cấu trúc 往 + hướng + động từ diễn tả di chuyển theo hướng đó.",
       "examples": [
         {
           "zh": "你从这儿往前走。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ cóng zhèr wǎng qián zǒu.",
+          "vi": "Bạn đi thẳng về phía trước từ đây."
         },
         {
           "zh": "从这儿往下看，真漂亮啊！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng zhèr wǎng xià kàn, zhēn piàoliang a!",
+          "vi": "Nhìn xuống từ đây, đẹp thật đấy!"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2699,21 +2699,21 @@
       "subcategory": "介词",
       "detail": "引出方向、路径",
       "grammar": "从2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cóng2",
+      "grammarVi": "从 dùng để giới thiệu điểm xuất phát hoặc lối đi trong hành trình, nghĩa là “từ/qua”. Có thể kết hợp với 从……进去 để nói đi vào từ một lối cụ thể.",
       "examples": [
         {
           "zh": "这路公交车不从学校门口过。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè lù gōngjiāochē bù cóng xuéxiào ménkǒu guò.",
+          "vi": "Tuyến xe buýt này không đi qua cổng trường."
         },
         {
           "zh": "前门没开，咱们从后门进去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qiánmén méi kāi, zánmen cóng hòumén jìnqu ba.",
+          "vi": "Cửa trước chưa mở, chúng ta vào bằng cửa sau nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2724,21 +2724,21 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "给",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gěi",
+      "grammarVi": "给 làm giới từ dẫn ra người nhận hoặc đối tượng được hướng tới, thường mang nghĩa “cho”. Trong các ví dụ, 给 đứng trước người nhận rồi đến hành động như gọi điện hoặc mua đồ cho ai.",
       "examples": [
         {
           "zh": "我经常给爸爸妈妈打电话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ jīngcháng gěi bàba māma dǎ diànhuà.",
+          "vi": "Tôi thường gọi điện cho bố mẹ."
         },
         {
           "zh": "我给老师买了一杯咖啡。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gěi lǎoshī mǎi le yì bēi kāfēi.",
+          "vi": "Tôi đã mua một cốc cà phê cho thầy/cô."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2749,21 +2749,21 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "比",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bǐ",
+      "grammarVi": "比 là giới từ dùng trong câu so sánh hơn. Mẫu cơ bản là A + 比 + B + tính từ, nghĩa là A … hơn B; không thêm 很 trước tính từ trong cấu trúc so sánh cơ bản.",
       "examples": [
         {
           "zh": "今天比昨天热。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān bǐ zuótiān rè.",
+          "vi": "Hôm nay nóng hơn hôm qua."
         },
         {
           "zh": "我觉得红色的比黑色的好看。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ juéde hóngsè de bǐ hēisè de hǎokàn.",
+          "vi": "Tôi thấy cái màu đỏ đẹp hơn cái màu đen."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2774,21 +2774,21 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "跟1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gēn1",
+      "grammarVi": "跟 làm giới từ có thể nêu người cùng tham gia hoặc đối tượng giao tiếp, tương đương “với/cùng”. Theo ngữ cảnh, 跟 có thể đi với động từ nói chuyện hoặc gặp gỡ.",
       "examples": [
         {
           "zh": "跟我说说你的爱好吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēn wǒ shuōshuo nǐ de àihào ba.",
+          "vi": "Kể cho tôi nghe về sở thích của bạn nhé."
         },
         {
           "zh": "我跟他见过一次。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēn tā jiànguò yí cì.",
+          "vi": "Tôi đã gặp anh ấy một lần."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2799,16 +2799,16 @@
       "subcategory": "介词",
       "detail": "引出原因",
       "grammar": "因为1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yīnwèi1",
+      "grammarVi": "因为 làm giới từ/ từ dẫn nguyên nhân, nêu lý do dẫn đến một hành động hoặc kết quả. Có thể đứng đầu câu hoặc trước cụm nguyên nhân; khi có 所以 ở vế sau sẽ tạo quan hệ nguyên nhân – kết quả.",
       "examples": [
         {
           "zh": "因为中国电影，我开始学习中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīnwèi Zhōngguó diànyǐng, wǒ kāishǐ xuéxí Zhōngwén.",
+          "vi": "Vì phim Trung Quốc mà tôi bắt đầu học tiếng Trung."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2819,21 +2819,21 @@
       "subcategory": "连词",
       "detail": "连接词或短语",
       "grammar": "跟2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gēn2",
+      "grammarVi": "跟 làm liên từ để nối hai danh từ hoặc đại từ có vai trò ngang hàng, mang nghĩa “và”. Khác với cách dùng giới từ, ở đây 跟 nối các thành phần cùng làm chủ ngữ.",
       "examples": [
         {
           "zh": "爸爸跟妈妈都不在家。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bàba gēn māma dōu bú zài jiā.",
+          "vi": "Bố và mẹ đều không có ở nhà."
         },
         {
           "zh": "我跟哥哥都在中国上学。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēn gēge dōu zài Zhōngguó shàngxué.",
+          "vi": "Tôi và anh trai đều đi học ở Trung Quốc."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2844,36 +2844,36 @@
       "subcategory": "连词",
       "detail": "连接分句或者句子",
       "grammar": "但、但是、那、虽然、还是2、因为2、所以",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dàn, dànshì, nà, suīrán, háishi2, yīnwèi2, suǒyǐ",
+      "grammarVi": "但/但是 biểu thị ý trái ngược “nhưng”; 那 có thể dẫn ra kết quả/đề nghị “vậy thì”; 虽然 mở đầu vế nhượng bộ “mặc dù”; 还是 dùng trong câu hỏi lựa chọn “hay là”; 因为 nêu nguyên nhân và 所以 nêu kết quả. Cần chú ý cặp 因为……所以…… và 虽然……但是……",
       "examples": [
         {
           "zh": "这家饭馆的菜很好吃，但/但是有点儿贵。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiā fànguǎn de cài hěn hǎochī, dàn/dànshì yǒudiǎnr guì.",
+          "vi": "Món ăn của nhà hàng này rất ngon, nhưng hơi đắt."
         },
         {
           "zh": "你不舒服，那就别去了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bù shūfu, nà jiù bié qù le.",
+          "vi": "Bạn không khỏe thì vậy đừng đi nữa."
         },
         {
           "zh": "手机虽然不大，但/但是能帮我们做很多事。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shǒujī suīrán bú dà, dàn/dànshì néng bāng wǒmen zuò hěn duō shì.",
+          "vi": "Điện thoại tuy không lớn nhưng có thể giúp chúng ta làm rất nhiều việc."
         },
         {
           "zh": "你想喝茶还是喝咖啡？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiǎng hē chá háishi hē kāfēi?",
+          "vi": "Bạn muốn uống trà hay cà phê?"
         },
         {
           "zh": "因为我最近每天看手机，所以眼睛有点儿不舒服。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīnwèi wǒ zuìjìn měitiān kàn shǒujī, suǒyǐ yǎnjing yǒudiǎnr bú shūfu.",
+          "vi": "Vì gần đây ngày nào tôi cũng nhìn điện thoại nên mắt hơi khó chịu."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2884,21 +2884,21 @@
       "subcategory": "助词",
       "detail": "结构助词",
       "grammar": "得、地",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "de, de",
+      "grammarVi": "得 là trợ từ kết cấu đứng sau động từ/tính từ và trước bổ ngữ, dùng để miêu tả mức độ hoặc kết quả; 地 đứng sau thành phần miêu tả và trước động từ, biến cụm đó thành trạng ngữ chỉ cách thức.",
       "examples": [
         {
           "zh": "他汉语说得很好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā Hànyǔ shuō de hěn hǎo.",
+          "vi": "Anh ấy nói tiếng Trung rất tốt."
         },
         {
           "zh": "大家正在高兴地唱歌。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā zhèngzài gāoxìng de chànggē.",
+          "vi": "Mọi người đang vui vẻ hát."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2909,21 +2909,21 @@
       "subcategory": "助词",
       "detail": "动态助词",
       "grammar": "过",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "guo",
+      "grammarVi": "过 là trợ từ động thái đặt sau động từ, biểu thị đã từng trải nghiệm hoặc từng làm việc gì trong quá khứ. Phủ định thường dùng 没(有) + động từ + 过; câu hỏi có thể dùng 吗.",
       "examples": [
         {
           "zh": "你学过中文吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xué guo Zhōngwén ma?",
+          "vi": "Bạn đã từng học tiếng Trung chưa?"
         },
         {
           "zh": "我没去过北京。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ méi qù guo Běijīng.",
+          "vi": "Tôi chưa từng đến Bắc Kinh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2934,26 +2934,26 @@
       "subcategory": "助词",
       "detail": "动态助词",
       "grammar": "着",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhe",
+      "grammarVi": "着 là trợ từ động thái đặt sau động từ, biểu thị trạng thái đang được duy trì hoặc một tư thế/trạng thái tồn tại. Khi nối hai hành động, 着 có thể mô tả hành động nền đi kèm hành động khác.",
       "examples": [
         {
           "zh": "他穿着一条黑色的裤子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā chuān zhe yì tiáo hēisè de kùzi.",
+          "vi": "Anh ấy đang mặc một chiếc quần màu đen."
         },
         {
           "zh": "教室的门开着。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiàoshì de mén kāi zhe.",
+          "vi": "Cửa lớp học đang mở."
         },
         {
           "zh": "他们唱着歌，跳着舞，非常高兴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen chàng zhe gē, tiào zhe wǔ, fēicháng gāoxìng.",
+          "vi": "Họ vừa hát vừa nhảy, vô cùng vui vẻ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -2964,56 +2964,56 @@
       "subcategory": "助词",
       "detail": "语气助词",
       "grammar": "呢4、吧2、的2、啊1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "ne4, ba2, de2, a1",
+      "grammarVi": "呢 có thể dùng trong câu hỏi để nhấn mạnh điều đang thắc mắc; 吧 dùng để suy đoán hoặc xác nhận nhẹ; 的 có thể nhấn mạnh thông tin đã xác định trong câu 是……的 (nhấn mạnh thời gian, địa điểm, cách thức hoặc người thực hiện); 啊 đặt cuối câu cảm thán để tăng sắc thái.",
       "examples": [
         {
           "zh": "她怎么不在家呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zěnme bú zài jiā ne?",
+          "vi": "Sao cô ấy không ở nhà nhỉ?"
         },
         {
           "zh": "明天你想去哪儿呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Míngtiān nǐ xiǎng qù nǎr ne?",
+          "vi": "Ngày mai bạn muốn đi đâu?"
         },
         {
           "zh": "这是你的手机吧？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè shì nǐ de shǒujī ba?",
+          "vi": "Đây là điện thoại của bạn phải không?"
         },
         {
           "zh": "这么晚了，超市已经关门了吧？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhème wǎn le, chāoshì yǐjīng guānmén le ba?",
+          "vi": "Muộn thế này rồi, siêu thị chắc đã đóng cửa rồi nhỉ?"
         },
         {
           "zh": "我是去年九月来中国的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ shì qùnián jiǔ yuè lái Zhōngguó de.",
+          "vi": "Tôi đến Trung Quốc vào tháng Chín năm ngoái."
         },
         {
           "zh": "我们是在北京认识的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen shì zài Běijīng rènshi de.",
+          "vi": "Chúng tôi quen nhau ở Bắc Kinh."
         },
         {
           "zh": "他们是坐飞机去上海的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen shì zuò fēijī qù Shànghǎi de.",
+          "vi": "Họ đi Thượng Hải bằng máy bay."
         },
         {
           "zh": "今天的晚饭是我做的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān de wǎnfàn shì wǒ zuò de.",
+          "vi": "Bữa tối hôm nay là do tôi nấu."
         },
         {
           "zh": "你汉语说得真好啊！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ Hànyǔ shuō de zhēn hǎo a!",
+          "vi": "Bạn nói tiếng Trung thật giỏi!"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3024,16 +3024,16 @@
       "subcategory": "结构类型",
       "detail": "基本结构类型",
       "grammar": "动补短语1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dòngbǔ duǎnyǔ1",
+      "grammarVi": "动补短语 (cụm động từ – bổ ngữ) gồm động từ và bổ ngữ theo sau để bổ sung kết quả, hướng, mức độ hoặc thời lượng của hành động. 听懂 nêu kết quả hiểu được; 回去 nêu hướng trở về; 跑得很快 nêu mức độ; 等一下 nêu khoảng thời gian.",
       "examples": [
         {
           "zh": "听懂、回去、跑得很快、等一下",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tīngdǒng、huíqù、pǎo de hěn kuài、děng yíxià",
+          "vi": "Nghe hiểu; trở về; chạy rất nhanh; đợi một lát."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3044,16 +3044,16 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "“的”字短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "“de” zì duǎnyǔ",
+      "grammarVi": "“的”字短语 là cụm từ kết thúc bằng 的, trong đó danh từ trung tâm được lược bỏ vì người nghe có thể hiểu từ ngữ cảnh. Cụm này có thể chỉ người sở hữu, màu sắc, đặc điểm hoặc vật do ai làm ra.",
       "examples": [
         {
           "zh": "老师的、白色的、便宜的、妈妈做的",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī de、báisè de、piányi de、māma zuò de",
+          "vi": "Của giáo viên; cái màu trắng; cái rẻ; cái do mẹ làm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3064,16 +3064,16 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "连谓短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "liánwèi duǎnyǔ",
+      "grammarVi": "连谓短语 gồm hai hay nhiều động từ/cụm động từ liên tiếp cùng dùng một chủ thể, diễn tả các hành động có quan hệ mục đích, trình tự hoặc phương thức.",
       "examples": [
         {
           "zh": "来上课、去上海旅游、坐地铁去学校",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lái shàngkè、qù Shànghǎi lǚyóu、zuò dìtiě qù xuéxiào",
+          "vi": "Đến lớp học; đi Thượng Hải du lịch; đi tàu điện ngầm đến trường."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3084,16 +3084,16 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "兼语短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "jiānyǔ duǎnyǔ",
+      "grammarVi": "兼语短语 là kết cấu kiêm ngữ: tân ngữ của động từ thứ nhất đồng thời là chủ thể của động từ thứ hai. Các động từ như 请、叫、让 thường tạo kết cấu này.",
       "examples": [
         {
           "zh": "请他来、叫朋友帮忙、让妈妈洗衣服",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng tā lái、jiào péngyou bāngmáng、ràng māma xǐ yīfu",
+          "vi": "Mời anh ấy đến; nhờ bạn giúp đỡ; bảo mẹ giặt quần áo."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3104,16 +3104,16 @@
       "subcategory": "功能类型",
       "detail": "名词性短语",
       "grammar": "",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "míngcíxìng duǎnyǔ",
+      "grammarVi": "Cụm danh từ là cụm có chức năng như danh từ, có thể làm chủ ngữ, tân ngữ hoặc thành phần định danh. Các ví dụ gồm danh từ có định ngữ, cụm sở hữu, danh từ ghép và cụm số lượng/chỉ định.",
       "examples": [
         {
           "zh": "新电脑、老师的书、火车票、一个男孩、两条、这间",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xīn diànnǎo、lǎoshī de shū、huǒchēpiào、yí ge nánhái、liǎng tiáo、zhè jiān",
+          "vi": "Máy tính mới; sách của giáo viên; vé tàu; một bé trai; hai cái/chiếc; căn/phòng này."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3124,16 +3124,16 @@
       "subcategory": "功能类型",
       "detail": "动词性短语",
       "grammar": "",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dòngcíxìng duǎnyǔ",
+      "grammarVi": "Cụm động từ là cụm có chức năng như động từ, biểu thị hành động, quá trình hoặc khả năng. Có thể gồm động từ với tân ngữ, bổ ngữ hoặc phó từ bổ nghĩa.",
       "examples": [
         {
           "zh": "写汉字、听懂、回去、经常上网、可以进去",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiě Hànzì、tīngdǒng、huíqù、jīngcháng shàngwǎng、kěyǐ jìnqù",
+          "vi": "Viết chữ Hán; nghe hiểu; trở về; thường xuyên lên mạng; có thể đi vào."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3144,16 +3144,16 @@
       "subcategory": "功能类型",
       "detail": "形容词性短语",
       "grammar": "",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "xíngróngcíxìng duǎnyǔ",
+      "grammarVi": "Cụm tính từ là cụm có chức năng như tính từ, dùng để miêu tả đặc điểm hoặc trạng thái. Có thể có phó từ chỉ mức độ đứng trước tính từ hoặc từ chỉ mức độ đứng sau.",
       "examples": [
         {
           "zh": "很累、非常忙、慢一点儿",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hěn lèi、fēicháng máng、màn yìdiǎnr",
+          "vi": "Rất mệt; vô cùng bận; chậm một chút."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
