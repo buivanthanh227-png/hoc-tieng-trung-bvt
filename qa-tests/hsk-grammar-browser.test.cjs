@@ -61,8 +61,8 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211j'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -76,6 +76,12 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!browserJs.includes('Câu ví dụ đã có phiên âm và nghĩa gợi ý.'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-pinyin'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-vi'));
+  assert.ok(browserCss.includes('background:#fffbeb;color:#92400e'), 'Grammar ordinal must reuse Menu 1.2 amber number badge');
+  assert.ok(browserCss.includes('background:#fff1f2;color:#b42318'), 'Grammar Hanzi must use the same rose treatment as Menu 1.2');
+  assert.ok(browserCss.includes('background:#eff6ff;color:#1d4ed8'), 'Grammar Pinyin must use the same blue treatment as Menu 1.2');
+  assert.ok(browserJs.includes('hsk-grammar-structure-hanzi'));
+  assert.ok(browserJs.includes('hsk-grammar-structure-pinyin'));
+  assert.ok(browserJs.includes('hsk-grammar-ordinal'));
   assert.ok(browserJs.includes('function render()'));
   assert.ok(!browserJs.includes('supabase'));
   assert.ok(!browserJs.includes('signInWithPassword'));
@@ -143,8 +149,9 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211j'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'));
 });
 

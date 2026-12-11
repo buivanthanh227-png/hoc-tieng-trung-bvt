@@ -189,8 +189,11 @@
         const cat = categoryKey(record);
         return '<button type="button" class="hsk-grammar-structure-option' + (String(selectedStructure) === String(record.id) ? ' is-active' : '') +
           '" role="option" data-grammar-structure-id="' + escapeHtml(record.id) + '">' +
-          '<strong>' + escapeHtml(record.id) + ' | ' + escapeHtml(levelLabel(record.level)) + ' | ' + escapeHtml(grammar) + '</strong>' +
-          '<small>' + escapeHtml(pinyin) + (cat ? '<br>' + escapeHtml(cat) : '') + '</small></button>';
+          '<strong><span class="hsk-grammar-ordinal">' + escapeHtml(record.id) + '</span>' +
+          '<span class="hsk-grammar-level-tag" data-grammar-level-tag="' + escapeHtml(String(record.level)) + '">' + escapeHtml(levelLabel(record.level)) + '</span>' +
+          '<span class="hsk-grammar-structure-hanzi" lang="zh">' + escapeHtml(grammar) + '</span></strong>' +
+          '<small><span class="hsk-grammar-structure-pinyin" lang="zh-Latn">' + escapeHtml(pinyin) + '</span>' +
+          (cat ? '<span class="hsk-grammar-structure-category">' + escapeHtml(cat) + '</span>' : '') + '</small></button>';
       }).join('') : '<div class="hsk-grammar-empty">Không có cấu trúc khớp lựa chọn.</div>';
       structureList.hidden = document.activeElement !== structureSearch && selectedStructure === 'all';
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
