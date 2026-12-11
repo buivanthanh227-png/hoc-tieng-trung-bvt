@@ -193,7 +193,8 @@
           '<span class="hsk-grammar-structure-hanzi" lang="zh">' + escapeHtml(grammar) + '</span></strong>' +
           '<small><span class="hsk-grammar-structure-pinyin" lang="zh-Latn">' + escapeHtml(pinyin) + '</span></small></button>';
       }).join('') : '<div class="hsk-grammar-empty">Không có cấu trúc khớp lựa chọn.</div>';
-      structureList.hidden = document.activeElement !== structureSearch && selectedStructure === 'all';
+      // Once a suggestion is selected, keep the dropdown closed even if iOS blurs the input.
+      structureList.hidden = selectedStructure !== 'all' || document.activeElement !== structureSearch;
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
       return;
     }
@@ -299,9 +300,14 @@
         structureSearch.value = record.id + ' | ' + levelLabel(record.level) + ' | ' + (record.grammar || '');
         query = '';
       }
-      if (structureList) structureList.hidden = true;
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
       applyFilters();
+      // Show the selected grammar card immediately; this is especially important on narrow mobile screens.
+      if (structureList) structureList.hidden = true;
+      const selectedCard = list && list.querySelector('[data-grammar-id="' + selectedStructure + '"]');
+      if (selectedCard && typeof selectedCard.scrollIntoView === 'function') {
+        selectedCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       return;
     }
     if (event.target.closest('[data-grammar-prev]')) { if (page > 1) { page -= 1; render(); } return; }
