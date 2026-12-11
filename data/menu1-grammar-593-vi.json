@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 130,
-    "completedExamples": 357,
+    "completedItems": 140,
+    "completedExamples": 383,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -3754,21 +3754,21 @@
       "subcategory": "特殊句式",
       "detail": "比较句1",
       "grammar": "A比B+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bǐ B + tính từ",
+      "grammarVi": "Mẫu câu so sánh hơn: đặt 比 giữa hai đối tượng, sau đó là tính từ để nói A có đặc điểm ở mức độ cao hơn B. Không thêm 很 trước tính từ trong cấu trúc so sánh cơ bản.",
       "examples": [
         {
           "zh": "姐姐比我高。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiějie bǐ wǒ gāo.",
+          "vi": "Chị gái cao hơn tôi."
         },
         {
           "zh": "公交车比地铁便宜。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngjiāochē bǐ dìtiě piányi.",
+          "vi": "Xe buýt rẻ hơn tàu điện ngầm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3779,31 +3779,31 @@
       "subcategory": "特殊句式",
       "detail": "比较句1",
       "grammar": "A比B+形容词+数量补语/程度补语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bǐ B + tính từ + bổ ngữ số lượng/mức độ",
+      "grammarVi": "Dùng 比 để so sánh; sau tính từ có thể thêm cụm số lượng để nêu chênh lệch cụ thể, hoặc bổ ngữ mức độ như 一点儿、多了、得多 để nhấn mạnh mức chênh lệch.",
       "examples": [
         {
           "zh": "哥哥比我大两岁。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēge bǐ wǒ dà liǎng suì.",
+          "vi": "Anh trai lớn hơn tôi hai tuổi."
         },
         {
           "zh": "咖啡比奶茶贵一点儿。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kāfēi bǐ nǎichá guì yìdiǎnr.",
+          "vi": "Cà phê đắt hơn trà sữa một chút."
         },
         {
           "zh": "今天比昨天冷多了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān bǐ zuótiān lěng duō le.",
+          "vi": "Hôm nay lạnh hơn hôm qua nhiều."
         },
         {
           "zh": "姐姐的个子比妹妹高得多。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiějie de gèzi bǐ mèimei gāo de duō.",
+          "vi": "Chị gái cao hơn em gái nhiều."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3814,26 +3814,26 @@
       "subcategory": "特殊句式",
       "detail": "比较句1",
       "grammar": "A有/没有B（+这么/那么）+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A yǒu/méiyǒu B (+ zhème/nàme) + tính từ",
+      "grammarVi": "有 trong câu so sánh này biểu thị mức độ ngang bằng (thường dùng trong câu hỏi: có cao bằng… không); 没有 biểu thị không đạt đến mức độ của B. 这么/那么 nhấn mạnh mức độ “như thế này/như thế kia”.",
       "examples": [
         {
           "zh": "你有他高吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yǒu tā gāo ma?",
+          "vi": "Bạn có cao bằng anh ấy không?"
         },
         {
           "zh": "今天没有昨天（那么）冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān méiyǒu zuótiān (nàme) lěng.",
+          "vi": "Hôm nay không lạnh bằng hôm qua."
         },
         {
           "zh": "我的汉语没有你（这么）好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de Hànyǔ méiyǒu nǐ (zhème) hǎo.",
+          "vi": "Tiếng Trung của tôi không giỏi bằng bạn."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3844,21 +3844,21 @@
       "subcategory": "特殊句式",
       "detail": "比较句1",
       "grammar": "A比B+动词+得+形容词/A+动词+得+比+B+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bǐ B + động từ + de + tính từ / A + động từ + de + bǐ + B + tính từ",
+      "grammarVi": "So sánh cách thức hoặc mức độ thực hiện hành động bằng bổ ngữ 得. Có thể đặt 比 trước cụm động từ hoặc sau 得; tính từ đứng cuối nêu mức độ.",
       "examples": [
         {
           "zh": "她比我说得好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bǐ wǒ shuō de hǎo.",
+          "vi": "Cô ấy nói tốt hơn tôi."
         },
         {
           "zh": "我跑得比弟弟快。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ pǎo de bǐ dìdi kuài.",
+          "vi": "Tôi chạy nhanh hơn em trai."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3869,31 +3869,31 @@
       "subcategory": "特殊句式",
       "detail": "“是……的”句1",
       "grammar": "强调时间、地点、方式、动作者",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Nhấn mạnh thời gian, địa điểm, cách thức hoặc người thực hiện bằng 是……的",
+      "grammarVi": "Cấu trúc 是……的 thường dùng để nhấn mạnh thông tin về một sự việc đã xảy ra, như thời gian, địa điểm, phương thức hoặc người thực hiện. Thành phần được nhấn mạnh đặt giữa 是 và 的; 是 đôi khi có thể lược trong khẩu ngữ.",
       "examples": [
         {
           "zh": "我是去年九月来中国的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ shì qùnián jiǔ yuè lái Zhōngguó de.",
+          "vi": "Tôi đến Trung Quốc vào tháng 9 năm ngoái."
         },
         {
           "zh": "我们是在北京认识的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen shì zài Běijīng rènshi de.",
+          "vi": "Chúng tôi quen nhau ở Bắc Kinh."
         },
         {
           "zh": "他们是坐飞机去上海的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen shì zuò fēijī qù Shànghǎi de.",
+          "vi": "Họ đi Thượng Hải bằng máy bay."
         },
         {
           "zh": "今天的晚饭是我做的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān de wǎnfàn shì wǒ zuò de.",
+          "vi": "Bữa tối hôm nay là do tôi nấu."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3904,26 +3904,26 @@
       "subcategory": "特殊句式",
       "detail": "兼语句1",
       "grammar": "表使令：主语+请/叫/让……+宾语1+动词+宾语2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị sai khiến: chủ ngữ + 请/叫/让 + tân ngữ 1 + động từ + tân ngữ 2",
+      "grammarVi": "兼语句 là câu kiêm ngữ: tân ngữ của 请、叫、让 đồng thời là chủ thể thực hiện động từ phía sau. 请 thường mang sắc thái nhờ/vui lòng; 叫 và 让 biểu thị bảo hoặc yêu cầu ai làm việc gì.",
       "examples": [
         {
           "zh": "妈妈叫我去超市买水果。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma jiào wǒ qù chāoshì mǎi shuǐguǒ.",
+          "vi": "Mẹ bảo tôi đi siêu thị mua trái cây."
         },
         {
           "zh": "我想请老师教我中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng qǐng lǎoshī jiāo wǒ Zhōngwén.",
+          "vi": "Tôi muốn mời thầy/cô dạy tôi tiếng Trung."
         },
         {
           "zh": "老师让我们介绍一下自己的爱好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī ràng wǒmen jièshào yíxià zìjǐ de àihào.",
+          "vi": "Thầy/cô bảo chúng tôi giới thiệu một chút về sở thích của mình."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3934,21 +3934,21 @@
       "subcategory": "特殊句式",
       "detail": "双宾语句2",
       "grammar": "主语+动词+给+宾语1+宾语2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + động từ + 给 + tân ngữ 1 + tân ngữ 2",
+      "grammarVi": "Cấu trúc hai tân ngữ với 给: tân ngữ 1 thường là người nhận, tân ngữ 2 là vật được trao, bán hoặc gửi cho người đó. Có thể hiểu là “động từ + cho ai + cái gì”.",
       "examples": [
         {
           "zh": "爸爸送给我一个新手机。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bàba sòng gěi wǒ yí ge xīn shǒujī.",
+          "vi": "Bố tặng tôi một chiếc điện thoại mới."
         },
         {
           "zh": "他卖给我一本中文书。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā mài gěi wǒ yì běn Zhōngwén shū.",
+          "vi": "Anh ấy bán cho tôi một quyển sách tiếng Trung."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3959,21 +3959,21 @@
       "subcategory": "复句",
       "detail": "选择复句",
       "grammar": "（是）……，还是……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "(是)……，还是……",
+      "grammarVi": "Dùng để đưa ra hai hoặc nhiều lựa chọn và hỏi người nghe chọn phương án nào. 是 có thể lược bỏ; 还是 thường nối các lựa chọn trong câu hỏi.",
       "examples": [
         {
           "zh": "你（是）喝茶，还是喝咖啡？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ (shì) hē chá, háishi hē kāfēi?",
+          "vi": "Bạn uống trà hay cà phê?"
         },
         {
           "zh": "你（是）喜欢白色的，还是黑色的？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ (shì) xǐhuan báisè de, háishi hēisè de?",
+          "vi": "Bạn thích màu trắng hay màu đen?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3984,21 +3984,21 @@
       "subcategory": "复句",
       "detail": "转折复句",
       "grammar": "虽然……，但是……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "虽然……，但是……",
+      "grammarVi": "Cặp liên từ biểu thị quan hệ nhượng bộ – chuyển ý: 虽然 nêu tình huống được thừa nhận, 但是 giới thiệu kết quả trái với điều người nghe có thể dự đoán. Trong khẩu ngữ có thể lược một trong hai từ.",
       "examples": [
         {
           "zh": "虽然学习的时间不长，但是他汉语说得很好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suīrán xuéxí de shíjiān bù cháng, dànshì tā Hànyǔ shuō de hěn hǎo.",
+          "vi": "Tuy thời gian học không dài nhưng anh ấy nói tiếng Trung rất tốt."
         },
         {
           "zh": "学汉语虽然难，但是很有意思。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xué Hànyǔ suīrán nán, dànshì hěn yǒu yìsi.",
+          "vi": "Học tiếng Trung tuy khó nhưng rất thú vị."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4009,21 +4009,21 @@
       "subcategory": "复句",
       "detail": "因果复句",
       "grammar": "因为……，所以……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "因为……，所以……",
+      "grammarVi": "Cấu trúc nguyên nhân – kết quả: 因为 giới thiệu nguyên nhân, 所以 nêu kết quả. Có thể lược 所以 khi quan hệ nhân quả đã rõ.",
       "examples": [
         {
           "zh": "因为机票太贵了，所以我准备坐火车去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīnwèi jīpiào tài guì le, suǒyǐ wǒ zhǔnbèi zuò huǒchē qù.",
+          "vi": "Vì vé máy bay đắt quá nên tôi định đi tàu hỏa."
         },
         {
           "zh": "因为我爸爸在中国工作，所以我来这儿学习中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīnwèi wǒ bàba zài Zhōngguó gōngzuò, suǒyǐ wǒ lái zhèr xuéxí Zhōngwén.",
+          "vi": "Vì bố tôi làm việc ở Trung Quốc nên tôi đến đây học tiếng Trung."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
