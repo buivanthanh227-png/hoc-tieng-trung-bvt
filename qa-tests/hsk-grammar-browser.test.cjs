@@ -151,7 +151,6 @@ test('Service worker caches the public grammar assets with the updated revision'
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211j'));
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'));
 });
 
