@@ -2728,6 +2728,8 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
  #panel-dict .menu1-submenu-copy small{font-size:9px}
 }
 </style>
+
+
 <link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211h">
 </head>
 <body>
@@ -8058,14 +8060,6 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    let hadController = !!navigator.serviceWorker.controller;
-    let reloadScheduled = false;
-    navigator.serviceWorker.addEventListener('controllerchange',()=>{
-      if(!hadController || reloadScheduled) return;
-      reloadScheduled=true;
-      sessionStorage.setItem('bvt-sw-controlled-reload','1');
-      window.location.reload();
-    });
     navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261211d').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
