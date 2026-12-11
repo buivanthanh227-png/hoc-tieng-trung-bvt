@@ -46,6 +46,7 @@ jobs:
           cp data/cvdict-vi-2024-tones-122523.json site/data/
           cp data/hsk-3.0-cti-2026-12-05.json site/data/
           cp data/hsk-grammar-3.0-cti-2026-12-10.json site/data/
+          cp data/menu1-grammar-593-vi.json site/data/
           for worker in asr-worker.js asr-voice-worker.js asr-cloudflare-worker.js ocr-worker.js; do
             [ -f "$worker" ] && cp "$worker" site/ || true
           done
@@ -60,6 +61,7 @@ jobs:
           test -f site/menu18.html && echo "menu18.html packaged OK" || echo "menu18.html MISSING"
           test -f site/hsk-grammar-browser.js && echo "grammar js OK"
           test -f site/data/hsk-grammar-3.0-cti-2026-12-10.json && echo "grammar data OK"
+          test -f site/data/menu1-grammar-593-vi.json && echo "Vietnamese grammar data OK"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-cachefix-20261211b';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-grammar-sync-20261211d';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -233,14 +233,14 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-cachefix-20261211b/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-grammar-sync-20261211d/);
   assert.match(SOURCE, /skipWaiting/);
   assert.match(SOURCE, /clients\.claim/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|bvt-ai-chat-widget-runtime/);
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-cachefix-20261211b/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-grammar-sync-20261211d/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);

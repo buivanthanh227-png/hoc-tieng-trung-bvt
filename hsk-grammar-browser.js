@@ -1,6 +1,6 @@
 (function (win, doc) {
   'use strict';
-  const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b';
+  const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d';
   const PAGE_SIZE = 10;
   const LEVELS = [
     { value: 'all', label: 'Tất cả', count: 593 },
@@ -36,7 +36,24 @@
   }
   function levelLabel(level) { return String(level) === '7-9' ? 'HSK 7–9' : 'HSK ' + level; }
   function categoryKey(record) {
-    return [record.category, record.subcategory, record.detail].filter(Boolean).join(' › ');
+    return [record.category, record.subcategory, record.detail]
+      .map((part) => typeof part === 'string' ? part.trim() : '')
+      .filter(Boolean).join(' › ');
+  }
+  function categoryParts(record) {
+    return [record.category, record.subcategory, record.detail]
+      .map((part) => typeof part === 'string' ? part.trim() : '')
+      .filter(Boolean);
+  }
+  function categoryPrefixes(record) {
+    const parts = categoryParts(record), prefixes = [];
+    for (let index = 1; index <= parts.length; index += 1) prefixes.push(parts.slice(0, index).join(' › '));
+    return prefixes;
+  }
+  function categoryMatches(record, selected) {
+    if (!selected || selected === 'all') return true;
+    const key = categoryKey(record);
+    return key === selected || key.startsWith(selected + ' › ');
   }
   function categoryViHint(record) {
     return [record.category, record.subcategory, record.detail].filter(Boolean)
@@ -57,7 +74,7 @@
   function examplePinyin(ex) { return typeof ex === 'string' ? '' : String((ex && ex.pinyin) || ''); }
   function exampleVi(ex) { return typeof ex === 'string' ? '' : String((ex && ex.vi) || ''); }
   function searchText(record) {
-    return normalize([record.grammar, record.grammarPinyin, record.grammarVi, record.category, record.subcategory, record.detail, categoryViHint(record),
+    return normalize([record.id, '#' + record.id, record.grammar, record.grammarPinyin, record.grammarVi, record.category, record.subcategory, record.detail, categoryKey(record), categoryViHint(record),
       ...normalizeExamples(record).map(function (ex) { return [ex.zh, ex.pinyin, ex.vi].filter(Boolean).join(' '); })].join(' '));
   }
   function scopeLevels(selected, includeLower) {
@@ -153,10 +170,14 @@
   }
   function renderCategories() {
     if (!category) return;
-    const values = Array.from(new Set(records.map(categoryKey).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'zh'));
+    const counts = new Map();
+    records.forEach((record) => {
+      categoryPrefixes(record).forEach((value) => counts.set(value, (counts.get(value) || 0) + 1));
+    });
+    const values = Array.from(counts.keys()).sort((a, b) => a.localeCompare(b, 'zh'));
     const previous = selectedCategory;
     category.innerHTML = '<option value="all">Tất cả nhóm ngữ pháp</option>' +
-      values.map((value) => '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + '</option>').join('');
+      values.map((value) => '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + ' (' + counts.get(value) + ' mục)</option>').join('');
     if (previous !== 'all' && values.includes(previous)) { category.value = previous; selectedCategory = previous; }
     else { category.value = 'all'; selectedCategory = 'all'; }
   }
@@ -191,7 +212,7 @@
     const q = normalize(query);
     filtered = records.filter((record) => {
       if (levels && !levels.map(String).includes(String(record.level))) return false;
-      if (selectedCategory !== 'all' && categoryKey(record) !== selectedCategory) return false;
+      if (!categoryMatches(record, selectedCategory)) return false;
       if (q && !searchText(record).includes(q)) return false;
       return true;
     });
@@ -256,5 +277,17 @@
     if (search) search.value = ''; if (category) category.value = 'all'; applyFilters();
   });
   renderLevelButtons(); loadData();
-  win.BVTHskGrammarBrowser = { reload: () => { loadPromise = null; return loadData(); }, getFilteredCount: () => filtered.length };
+  win.BVTHskGrammarBrowser = {
+    reload: () => { loadPromise = null; return loadData(); },
+    getFilteredCount: () => filtered.length,
+    getFilteredIds: () => filtered.map((record) => record.id),
+    getCategoryCount: (value) => records.filter((record) => categoryMatches(record, value)).length,
+    getCategoryPrefixes: () => Array.from(new Set(records.flatMap(categoryPrefixes))).sort((a, b) => a.localeCompare(b, 'zh')),
+    setCategory: (value) => { selectedCategory = value || 'all'; page = 1; applyFilters(); },
+    setQuery: (value) => { query = String(value || ''); if (search) search.value = query; page = 1; applyFilters(); },
+    setLevel: (value) => { selectedLevel = value || 'all'; includeLower = false; page = 1; applyFilters(); renderScopeControls(); },
+    setIncludeLower: (value) => { includeLower = !!value; page = 1; applyFilters(); },
+    reset: () => { selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; query = ''; if (search) search.value = ''; if (category) category.value = 'all'; page = 1; applyFilters(); },
+    getRecordCount: () => records.length
+  };
 })(window, document);

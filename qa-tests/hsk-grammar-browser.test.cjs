@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
+const vm = require('node:vm');
 
 const ROOT = path.join(__dirname, '..');
 const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
@@ -57,9 +58,9 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(indexHtml.includes('id="hsk-grammar-scope"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-search"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-category"'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211c'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211c'));
-  assert.ok(browserJs.includes("const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b'"))
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
+  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('res.ok'));
@@ -85,9 +86,9 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('id="hsk-grammar-scope"'));
   assert.ok(embedded.includes('id="hsk-grammar-category"'));
   assert.ok(embedded.includes('id="hsk-grammar-search"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211c'));
+  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
   assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211c'));
+  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
@@ -115,7 +116,85 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211c'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211c'));
-  assert.ok(sw.includes('hsk-grammar-data-20261211b'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
+  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'));
+});
+
+test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {
+  const viData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-vi.json'), 'utf8'));
+  const viDataText = JSON.stringify(viData);
+  const elements = new Map();
+  const makeElement = (id = '') => ({
+    id,
+    hidden: false,
+    value: '',
+    name: '',
+    innerHTML: '',
+    textContent: '',
+    classList: { toggle() {}, add() {}, remove() {} },
+    addEventListener() {},
+    querySelector() { return null; },
+    querySelectorAll() { return []; },
+    closest() { return null },
+  });
+  for (const id of ['hsk-grammar-results','hsk-grammar-status','hsk-grammar-count','hsk-grammar-page','hsk-grammar-search','hsk-grammar-category','hsk-grammar-scope','hsk-grammar-levels','hsk-grammar-reset']) elements.set(id, makeElement(id));
+  const root = makeElement('hsk-grammar-browser');
+  root.querySelector = (selector) => elements.get(selector.replace(/^#/, '')) || null;
+  root.dataset = { aiTarget: 'menu1' };
+  const documentMock = {
+    getElementById(id) { return id === 'hsk-grammar-browser' ? root : elements.get(id) || null; }
+  };
+  const sandbox = {
+    window: null,
+    document: documentMock,
+    fetch: async (url) => {
+      assert.match(String(url), /menu1-grammar-593-vi\.json/);
+      return { ok: true, status: 200, json: async () => viData };
+    },
+    Response,
+    Request,
+    Headers,
+    URL,
+    console,
+  };
+  sandbox.window = sandbox;
+  vm.runInNewContext(browserJs, sandbox, { filename: 'hsk-grammar-browser.js' });
+  const api = sandbox.BVTHskGrammarBrowser;
+  assert.ok(api);
+  for (let attempt = 0; attempt < 20 && api.getRecordCount() !== 593; attempt += 1) await new Promise(resolve => setTimeout(resolve, 5));
+  assert.equal(api.getRecordCount(), 593);
+  assert.equal(viData.records.reduce((total, record) => total + record.examples.length, 0), 2059);
+
+  const requiredCategories = {
+    '词类 › 代词 › 人称代词': [9,77,158,412,463],
+    '词类 › 代词 › 疑问代词': [8,76,155,156,157,465],
+    '词类 › 动词 › 能愿动词': [4,5,6,74,152,245],
+    '句子成分 › 补语 › 结果补语1': [118],
+  };
+  for (const [value, ids] of Object.entries(requiredCategories)) {
+    api.reset();
+    api.setCategory(value);
+    assert.deepEqual(api.getFilteredIds(), ids);
+  }
+  api.reset();
+  api.setQuery('今天我们学习第一课');
+  assert.ok(api.getFilteredIds().includes(1));
+  api.reset();
+  api.setQuery('Jīntiān wǒmen xuéxí dì yī kè');
+  assert.ok(api.getFilteredIds().includes(1));
+  api.reset();
+  api.setQuery('hôm nay chúng ta học');
+  assert.ok(api.getFilteredIds().includes(1));
+  api.reset();
+  api.setCategory('词类 › 代词');
+  api.setQuery('疑问');
+  assert.ok(api.getFilteredIds().length > 0);
+  api.reset();
+  api.setLevel('5');
+  assert.ok(api.getFilteredIds().every(id => viData.records.find(record => record.id === id).level === 5));
+  api.reset();
+  assert.equal(api.getFilteredCount(), 593);
+  assert.ok(api.getCategoryPrefixes().includes('词类 › 代词 › 人称代词'));
+  assert.ok(viDataText.length > 500000);
 });
