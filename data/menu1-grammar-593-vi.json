@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 240,
-    "completedExamples": 693,
+    "completedItems": 250,
+    "completedExamples": 751,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -7084,21 +7084,21 @@
       "subcategory": "复句",
       "detail": "目的复句",
       "grammar": "为了……，……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèile……,……",
+      "grammarVi": "为了…… nêu mục đích của hành động, nghĩa là “để/nhằm…”. Cụm chỉ mục đích thường đứng đầu câu hoặc trước hành động chính.",
       "examples": [
         {
           "zh": "为了考上大学，她每天努力学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèile kǎoshàng dàxué, tā měitiān nǔlì xuéxí.",
+          "vi": "Để thi đỗ đại học, ngày nào cô ấy cũng chăm chỉ học tập."
         },
         {
           "zh": "为了早点儿到家，我打算坐飞机。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèile zǎodiǎnr dào jiā, wǒ dǎsuàn zuò fēijī.",
+          "vi": "Để về nhà sớm hơn, tôi dự định đi máy bay."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7109,21 +7109,21 @@
       "subcategory": "复句",
       "detail": "紧缩复句",
       "grammar": "……了……（就）……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "……le……(jiù)……",
+      "grammarVi": "了 đặt sau động từ ở vế đầu để đánh dấu hành động hoàn tất; vế sau nêu kết quả hoặc hành động tiếp theo. 就 có thể được thêm vào để nhấn mạnh việc tiếp nối ngay sau khi hành động đầu hoàn thành.",
       "examples": [
         {
           "zh": "他吃了药就好多了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā chī le yào jiù hǎo duō le.",
+          "vi": "Anh ấy uống thuốc xong thì đỡ hơn nhiều."
         },
         {
           "zh": "我打算下了课就去图书馆。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dǎsuàn xià le kè jiù qù túshūguǎn.",
+          "vi": "Tôi dự định tan học xong sẽ đến thư viện ngay."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7134,21 +7134,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "概数表达法2：用“大概”表示概数",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số lượng ước chừng 2: dùng 大概",
+      "grammarVi": "大概 đặt trước con số hoặc cụm thời lượng/giá tiền để biểu thị ước lượng, nghĩa là “khoảng/chừng/có lẽ”. Khi hỏi, 大概 có thể làm câu hỏi về con số dự kiến.",
       "examples": [
         {
           "zh": "你大概多长时间能到？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ dàgài duō cháng shíjiān néng dào?",
+          "vi": "Khoảng bao lâu nữa thì bạn đến nơi?"
         },
         {
           "zh": "这些水果大概五十块钱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē shuǐguǒ dàgài wǔshí kuài qián.",
+          "vi": "Những loại trái cây này giá khoảng 50 tệ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7159,21 +7159,21 @@
       "subcategory": "数的表达法",
       "detail": "",
       "grammar": "概数表达法2：相邻数词连用表示概数",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Biểu thị số lượng ước chừng 2: dùng hai số từ liền nhau",
+      "grammarVi": "Hai số từ gần nhau đặt liền nhau biểu thị số lượng ước chừng, thường dịch là “bảy tám…”, “mười lăm mười sáu…”. Mẫu này thường dùng với số lượng người/vật hoặc khoảng thời gian.",
       "examples": [
         {
           "zh": "教室里来了七八个学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiàoshì lǐ lái le qī bā ge xuésheng.",
+          "vi": "Trong lớp có khoảng bảy, tám học sinh đến."
         },
         {
           "zh": "从我家到学校，走路需要十五六分钟。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng wǒ jiā dào xuéxiào, zǒulù xūyào shíwǔ liù fēnzhōng.",
+          "vi": "Từ nhà tôi đến trường đi bộ mất khoảng mười lăm, mười sáu phút."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7184,21 +7184,21 @@
       "subcategory": "动词",
       "detail": "能愿动词",
       "grammar": "敢",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gǎn (敢)",
+      "grammarVi": "敢 là động từ năng nguyện, biểu thị dám/có can đảm làm việc gì; thường đứng trước động từ. Dạng phủ định 不敢 nghĩa là không dám; câu hỏi có thể dùng 敢不敢 để hỏi có dám hay không.",
       "examples": [
         {
           "zh": "我刚学会开车，不敢开得很快。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gāng xuéhuì kāichē, bù gǎn kāi de hěn kuài.",
+          "vi": "Tôi vừa mới học lái xe nên không dám lái quá nhanh."
         },
         {
           "zh": "你敢不敢跟我比一比，谁的力气大？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ gǎn bu gǎn gēn wǒ bǐ yi bǐ, shéi de lìqi dà?",
+          "vi": "Bạn có dám thi với tôi xem ai khỏe hơn không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7209,61 +7209,61 @@
       "subcategory": "代词",
       "detail": "指示代词",
       "grammar": "各、各位、各种、任何、此",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gè, gèwèi, gèzhǒng, rènhé, cǐ",
+      "grammarVi": "各 chỉ từng/mỗi hoặc mỗi bên; 各位 là cách gọi lịch sự “quý vị/các vị”; 各种 nghĩa là nhiều loại/đủ loại; 任何 nghĩa là bất kỳ; 此 là từ chỉ định mang sắc thái trang trọng, nghĩa là “này/đó”. Cần dịch theo danh từ và ngữ cảnh đi kèm.",
       "examples": [
         {
           "zh": "对于这个问题，同学们各有各的看法。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìyú zhège wèntí, tóngxuémen gè yǒu gè de kànfǎ.",
+          "vi": "Về vấn đề này, mỗi bạn học đều có ý kiến riêng."
         },
         {
           "zh": "节日期间，各地举行了丰富的庆祝活动。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiérì qījiān, gèdì jǔxíng le fēngfù de qìngzhù huódòng.",
+          "vi": "Trong dịp lễ, các địa phương đã tổ chức nhiều hoạt động chào mừng phong phú."
         },
         {
           "zh": "各位同学，请大家安静一下。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gèwèi tóngxué, qǐng dàjiā ānjìng yíxià.",
+          "vi": "Các bạn học sinh, xin mọi người trật tự một chút."
         },
         {
           "zh": "欢迎各位报名参加这次运动会。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Huānyíng gèwèi bàomíng cānjiā zhè cì yùndònghuì.",
+          "vi": "Hoan nghênh quý vị đăng ký tham gia đại hội thể thao lần này."
         },
         {
           "zh": "南方各种花都开了，可是北方还比较冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nánfāng gèzhǒng huā dōu kāi le, kěshì běifāng hái bǐjiào lěng.",
+          "vi": "Ở miền Nam, đủ loại hoa đều đã nở, nhưng miền Bắc vẫn khá lạnh."
         },
         {
           "zh": "商场、超市总是通过各种方式吸引顾客。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shāngchǎng, chāoshì zǒng shì tōngguò gèzhǒng fāngshì xīyǐn gùkè.",
+          "vi": "Các trung tâm thương mại và siêu thị luôn thu hút khách hàng bằng nhiều cách khác nhau."
         },
         {
           "zh": "你遇到任何困难都可以联系我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yùdào rènhé kùnnan dōu kěyǐ liánxì wǒ.",
+          "vi": "Bạn gặp bất kỳ khó khăn nào cũng có thể liên hệ với tôi."
         },
         {
           "zh": "在中国，几乎任何一家商店都可以使用手机支付。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài Zhōngguó, jīhū rènhé yì jiā shāngdiàn dōu kěyǐ shǐyòng shǒujī zhīfù.",
+          "vi": "Ở Trung Quốc, hầu như cửa hàng nào cũng có thể thanh toán bằng điện thoại."
         },
         {
           "zh": "此处不能扔垃圾，请扔到垃圾桶里。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cǐ chù bù néng rēng lājī, qǐng rēng dào lājītǒng lǐ.",
+          "vi": "Không được xả rác tại đây, xin hãy bỏ rác vào thùng."
         },
         {
           "zh": "对于此事，你的父母有什么意见？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìyú cǐ shì, nǐ de fùmǔ yǒu shénme yìjiàn?",
+          "vi": "Về việc này, bố mẹ bạn có ý kiến gì?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7274,61 +7274,61 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "专用名量词：打、袋、棵、台、幅",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lượng từ chuyên dụng: 打、袋、棵、台、幅",
+      "grammarVi": "Đây là các lượng từ thường kết hợp với nhóm danh từ nhất định: 打 dùng cho một tá; 袋 cho túi; 棵 cho cây; 台 cho máy móc/thiết bị; 幅 cho tranh, bức họa hoặc tác phẩm dạng mặt phẳng. Chọn lượng từ phù hợp với danh từ đi sau.",
       "examples": [
         {
           "zh": "昨晚老张买了一打啤酒。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuówǎn Lǎo Zhāng mǎi le yì dá píjiǔ.",
+          "vi": "Tối qua ông Trương mua một tá bia."
         },
         {
           "zh": "我买了一打鸡蛋，准备做蛋糕。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ mǎi le yì dá jīdàn, zhǔnbèi zuò dàngāo.",
+          "vi": "Tôi mua một tá trứng, chuẩn bị làm bánh."
         },
         {
           "zh": "我这儿有一袋方便面，你要不要吃？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zhèr yǒu yí dài fāngbiànmiàn, nǐ yào bu yào chī?",
+          "vi": "Tôi có một túi mì ăn liền ở đây, bạn có muốn ăn không?"
         },
         {
           "zh": "妈妈从市场买回来好几袋水果。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma cóng shìchǎng mǎi huílái hǎo jǐ dài shuǐguǒ.",
+          "vi": "Mẹ mua từ chợ về mấy túi trái cây."
         },
         {
           "zh": "我家院子里种着两棵苹果树。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ jiā yuànzi lǐ zhòngzhe liǎng kē píngguǒshù.",
+          "vi": "Trong sân nhà tôi trồng hai cây táo."
         },
         {
           "zh": "小猫爬上了路边的一棵大树。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiǎomāo pá shàng le lùbiān de yì kē dà shù.",
+          "vi": "Chú mèo trèo lên một cây lớn bên đường."
         },
         {
           "zh": "这台空调太旧了，没办法修。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè tái kōngtiáo tài jiù le, méi bànfǎ xiū.",
+          "vi": "Chiếc máy điều hòa này cũ quá, không sửa được."
         },
         {
           "zh": "搬家时，我把家里那台冰箱卖了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bānjiā shí, wǒ bǎ jiālǐ nà tái bīngxiāng mài le.",
+          "vi": "Khi chuyển nhà, tôi đã bán chiếc tủ lạnh đó ở nhà."
         },
         {
           "zh": "您能介绍一下这幅画吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nín néng jièshào yíxià zhè fú huà ma?",
+          "vi": "Ông/bà có thể giới thiệu một chút về bức tranh này không?"
         },
         {
           "zh": "张老师，我想请您给我写一幅字。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhāng lǎoshī, wǒ xiǎng qǐng nín gěi wǒ xiě yì fú zì.",
+          "vi": "Thầy Trương, em muốn nhờ thầy viết tặng em một bức thư pháp."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7339,61 +7339,61 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "借用名量词：脸、手、盒、屋子、桌子",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lượng từ mượn dùng: 脸、手、盒、屋子、桌子",
+      "grammarVi": "Một số danh từ chỉ bộ phận cơ thể hoặc đồ vật được dùng theo nghĩa lượng từ để miêu tả trạng thái hay số lượng đầy ắp: 一脸 biểu thị vẻ mặt; 一手 có thể chỉ đôi tay hoặc kỹ năng; 一盒 là một hộp; 一屋子 là đầy một phòng; 一桌子 là đầy một bàn.",
       "examples": [
         {
           "zh": "她拿着礼物，一脸兴奋地跑了进来。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā názhe lǐwù, yì liǎn xīngfèn de pǎo le jìnlái.",
+          "vi": "Cô ấy cầm quà, vẻ mặt đầy phấn khởi chạy vào."
         },
         {
           "zh": "小明见到了自己喜欢的作家，满脸高兴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiǎomíng jiàn dào le zìjǐ xǐhuan de zuòjiā, mǎn liǎn gāoxìng.",
+          "vi": "Tiểu Minh gặp được nhà văn mình yêu thích, mặt mày rạng rỡ."
         },
         {
           "zh": "我不知道从哪儿弄了一手油。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bù zhīdào cóng nǎr nòng le yì shǒu yóu.",
+          "vi": "Tôi chẳng biết làm cách nào mà tay dính đầy dầu."
         },
         {
           "zh": "他从小练习书法，写得一手好字。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā cóng xiǎo liànxí shūfǎ, xiě de yì shǒu hǎo zì.",
+          "vi": "Anh ấy luyện thư pháp từ nhỏ, viết chữ rất đẹp."
         },
         {
           "zh": "我从国外买回来一盒巧克力。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ cóng guówài mǎi huílái yì hé qiǎokèlì.",
+          "vi": "Tôi mua từ nước ngoài về một hộp sô-cô-la."
         },
         {
           "zh": "老师让我们准备一盒画笔。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī ràng wǒmen zhǔnbèi yì hé huàbǐ.",
+          "vi": "Thầy/cô bảo chúng tôi chuẩn bị một hộp bút vẽ."
         },
         {
           "zh": "我非常喜欢读书，家里有一屋子的书。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ fēicháng xǐhuan dúshū, jiālǐ yǒu yì wūzi de shū.",
+          "vi": "Tôi rất thích đọc sách, trong nhà có cả một phòng đầy sách."
         },
         {
           "zh": "我有一屋子的衣服，你随便选。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǒu yì wūzi de yīfu, nǐ suíbiàn xuǎn.",
+          "vi": "Tôi có cả một phòng đầy quần áo, bạn cứ thoải mái chọn."
         },
         {
           "zh": "听到这个消息，一桌子的人都很开心。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tīngdào zhège xiāoxi, yì zhuōzi de rén dōu hěn kāixīn.",
+          "vi": "Nghe tin này, mọi người ngồi quanh bàn đều rất vui."
         },
         {
           "zh": "我每次回家，父母都会准备一桌子饭菜。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ měi cì huí jiā, fùmǔ dōu huì zhǔnbèi yì zhuōzi fàncài.",
+          "vi": "Mỗi lần tôi về nhà, bố mẹ đều chuẩn bị cả bàn đầy thức ăn."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7404,41 +7404,41 @@
       "subcategory": "量词",
       "detail": "动量词",
       "grammar": "场、顿、趟",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "chǎng, dùn, tàng",
+      "grammarVi": "场 là lượng từ cho sự kiện/hoạt động, như một buổi biểu diễn hoặc hoạt động; 顿 thường dùng cho bữa ăn hoặc một lần hành động; 趟 dùng cho một chuyến đi/đi lại. Cần chọn theo loại sự việc được đếm.",
       "examples": [
         {
           "zh": "大卫参加了一场文化活动，体验了美食和音乐。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàwèi cānjiā le yì chǎng wénhuà huódòng, tǐyàn le měishí hé yīnyuè.",
+          "vi": "David tham gia một hoạt động văn hóa, trải nghiệm ẩm thực và âm nhạc."
         },
         {
           "zh": "同学们都想在中国观看一场京剧演出。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tóngxuémen dōu xiǎng zài Zhōngguó guānkàn yì chǎng Jīngjù yǎnchū.",
+          "vi": "Các bạn học đều muốn xem một buổi biểu diễn kinh kịch ở Trung Quốc."
         },
         {
           "zh": "周末咱们去饭馆好好吃一顿，怎么样？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōumò zánmen qù fànguǎn hǎohāo chī yí dùn, zěnmeyàng?",
+          "vi": "Cuối tuần chúng ta đến nhà hàng ăn một bữa thật ngon nhé, được không?"
         },
         {
           "zh": "中秋节我们一起吃了一顿饭。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōngqiūjié wǒmen yìqǐ chī le yí dùn fàn.",
+          "vi": "Tết Trung thu chúng tôi đã cùng ăn một bữa cơm."
         },
         {
           "zh": "我假期打算回一趟家，看看父母。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ jiàqī dǎsuàn huí yí tàng jiā, kànkan fùmǔ.",
+          "vi": "Kỳ nghỉ này tôi định về nhà một chuyến để thăm bố mẹ."
         },
         {
           "zh": "我刚才去了一趟办公室，没看见王老师。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gāngcái qù le yí tàng bàngōngshì, méi kànjiàn Wáng lǎoshī.",
+          "vi": "Vừa nãy tôi đã đến văn phòng một chuyến nhưng không gặp thầy/cô Vương."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7449,71 +7449,71 @@
       "subcategory": "副词",
       "detail": "程度副词",
       "grammar": "十分、更加、稍、稍微、尤其、多么",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "shífēn, gèngjiā, shāo, shāowēi, yóuqí, duōme",
+      "grammarVi": "Các phó từ này bổ sung sắc thái mức độ: 十分 = vô cùng/rất; 更加 = càng hơn; 稍、稍微 = hơi/một chút; 尤其 = đặc biệt là; 多么 dùng trong câu cảm thán hoặc nhấn mạnh mức độ, thường dịch “biết bao/… làm sao”.",
       "examples": [
         {
           "zh": "她十分激动地对我们表示感谢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shífēn jīdòng de duì wǒmen biǎoshì gǎnxiè.",
+          "vi": "Cô ấy vô cùng xúc động khi bày tỏ lời cảm ơn với chúng tôi."
         },
         {
           "zh": "那位导游对游客十分热情。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà wèi dǎoyóu duì yóukè shífēn rèqíng.",
+          "vi": "Vị hướng dẫn viên đó rất nhiệt tình với du khách."
         },
         {
           "zh": "随着互联网的发展，网上购物变得更加方便了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suízhe hùliánwǎng de fāzhǎn, wǎngshàng gòuwù biàn de gèngjiā fāngbiàn le.",
+          "vi": "Cùng với sự phát triển của Internet, mua sắm trực tuyến ngày càng tiện lợi hơn."
         },
         {
           "zh": "读完这本书，他对中国历史更加感兴趣了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dú wán zhè běn shū, tā duì Zhōngguó lìshǐ gèngjiā gǎn xìngqù le.",
+          "vi": "Đọc xong cuốn sách này, anh ấy càng hứng thú hơn với lịch sử Trung Quốc."
         },
         {
           "zh": "请您在这儿稍等一下，王经理马上就到。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng nín zài zhèr shāo děng yíxià, Wáng jīnglǐ mǎshàng jiù dào.",
+          "vi": "Xin ông/bà đợi một chút ở đây, giám đốc Vương sẽ đến ngay."
         },
         {
           "zh": "对于这个词，两本词典的解释稍有不同。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìyú zhège cí, liǎng běn cídiǎn de jiěshì shāo yǒu bùtóng.",
+          "vi": "Cách giải thích từ này trong hai cuốn từ điển hơi khác nhau."
         },
         {
           "zh": "如果裙子的颜色稍微浅一点儿，那就更好了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ qúnzi de yánsè shāowēi qiǎn yìdiǎnr, nà jiù gèng hǎo le.",
+          "vi": "Nếu màu váy nhạt hơn một chút thì sẽ tốt hơn."
         },
         {
           "zh": "你能不能把字写得稍微大一些？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ néng bu néng bǎ zì xiě de shāowēi dà yìxiē?",
+          "vi": "Bạn có thể viết chữ to hơn một chút được không?"
         },
         {
           "zh": "人与人之间，尤其是父母和孩子之间，相互理解是很重要的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rén yǔ rén zhījiān, yóuqí shì fùmǔ hé háizi zhījiān, xiānghù lǐjiě shì hěn zhòngyào de.",
+          "vi": "Giữa người với người, đặc biệt là giữa cha mẹ và con cái, sự thấu hiểu lẫn nhau rất quan trọng."
         },
         {
           "zh": "刚开始，我对这里的生活很不适应，尤其不习惯吃中国菜。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gāng kāishǐ, wǒ duì zhèlǐ de shēnghuó hěn bù shìyìng, yóuqí bù xíguàn chī Zhōngguó cài.",
+          "vi": "Lúc mới đầu, tôi rất khó thích nghi với cuộc sống ở đây, đặc biệt là chưa quen ăn món Trung Quốc."
         },
         {
           "zh": "你听，她唱得多么好听啊！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ tīng, tā chàng de duōme hǎotīng a!",
+          "vi": "Nghe kìa, cô ấy hát hay biết bao!"
         },
         {
           "zh": "成为母亲以后，我才明白教育孩子有多么不容易。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chéngwéi mǔqīn yǐhòu, wǒ cái míngbai jiàoyù háizi yǒu duōme bù róngyì.",
+          "vi": "Sau khi trở thành mẹ, tôi mới hiểu việc dạy dỗ con cái khó khăn biết bao."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
