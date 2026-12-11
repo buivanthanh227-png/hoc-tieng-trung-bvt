@@ -89,3 +89,9 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 - Hoàn thành thêm 10 cấu trúc; tổng 270/593.
 - Ví dụ đã chú giải: 909/2.059.
 - Tiếp tục từ ID 271. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
+
+
+## Cập nhật 2026-12-11 — IDs 271–280
+- Hoàn thành thêm 10 cấu trúc; tổng 280/593.
+- Ví dụ đã chú giải: 931/2.059.
+- Tiếp tục từ ID 281. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
