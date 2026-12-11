@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 190,
-    "completedExamples": 579,
+    "completedItems": 200,
+    "completedExamples": 602,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -5764,21 +5764,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "不怎么样",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bù zěnmeyàng (不怎么样)",
+      "grammarVi": "不怎么样 dùng để đánh giá tiêu cực hoặc khiêm tốn, nghĩa là “không tốt lắm/không ra sao”. Thường đứng sau động từ cảm nhận như 觉得 hoặc làm vị ngữ đánh giá.",
       "examples": [
         {
           "zh": "我觉得这些照片照得不怎么样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ juéde zhèxiē zhàopiàn zhào de bù zěnmeyàng.",
+          "vi": "Tôi thấy những bức ảnh này chụp không đẹp lắm."
         },
         {
           "zh": "虽然考试前我复习了很长时间，但是成绩不怎么样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suīrán kǎoshì qián wǒ fùxí le hěn cháng shíjiān, dànshì chéngjì bù zěnmeyàng.",
+          "vi": "Tuy trước kỳ thi tôi đã ôn tập rất lâu nhưng kết quả không được tốt lắm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5789,21 +5789,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "除了 ……（以外），……还/也/都……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "chúle……(yǐwài)，……hái/yě/dōu……",
+      "grammarVi": "除了……以外 có nghĩa là “ngoài/trừ… ra”. Khi kết hợp 还/也 biểu thị bổ sung thêm một đối tượng hoặc hành động; khi kết hợp 都 có thể nhấn mạnh phạm vi còn lại hoặc toàn bộ phần ngoài đối tượng được nêu. Nghĩa cụ thể tùy ngữ cảnh.",
       "examples": [
         {
           "zh": "除了看新闻（以外），人们还/也可以在网上看电影、买东西。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chúle kàn xīnwén (yǐwài), rénmen hái/yě kěyǐ zài wǎngshàng kàn diànyǐng, mǎi dōngxi.",
+          "vi": "Ngoài xem tin tức, mọi người còn có thể xem phim và mua sắm trên mạng."
         },
         {
           "zh": "除了北京（以外），别的城市我都没去过。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chúle Běijīng (yǐwài), bié de chéngshì wǒ dōu méi qù guo.",
+          "vi": "Ngoài Bắc Kinh ra, những thành phố khác tôi đều chưa từng đến."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5814,21 +5814,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "从……起",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cóng……qǐ (从……起)",
+      "grammarVi": "从……起 nêu mốc bắt đầu về thời gian hoặc địa điểm, nghĩa là “kể từ/từ… trở đi”. Danh từ chỉ mốc đứng giữa 从 và 起.",
       "examples": [
         {
           "zh": "从那天起，我们就变成了好朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng nà tiān qǐ, wǒmen jiù biànchéng le hǎo péngyou.",
+          "vi": "Kể từ ngày hôm đó, chúng tôi đã trở thành bạn tốt."
         },
         {
           "zh": "从现在起，我一定要努力学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng xiànzài qǐ, wǒ yídìng yào nǔlì xuéxí.",
+          "vi": "Kể từ bây giờ, tôi nhất định phải cố gắng học tập."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5839,21 +5839,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "对……来说",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "duì……lái shuō (对……来说)",
+      "grammarVi": "对……来说 dùng để giới hạn góc nhìn hoặc đối tượng được đánh giá, nghĩa là “đối với… mà nói”. Danh từ/đại từ chỉ người hoặc nhóm đối tượng đứng sau 对, trước 来说.",
       "examples": [
         {
           "zh": "对他来说，这个机会非常重要。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duì tā lái shuō, zhège jīhuì fēicháng zhòngyào.",
+          "vi": "Đối với anh ấy mà nói, cơ hội này vô cùng quan trọng."
         },
         {
           "zh": "对我来说，学习汉语很有意思。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duì wǒ lái shuō, xuéxí Hànyǔ hěn yǒu yìsi.",
+          "vi": "Đối với tôi, học tiếng Trung rất thú vị."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5864,21 +5864,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "一……也/都+不/没……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yī……yě/dōu + bù/méi……",
+      "grammarVi": "Cấu trúc phủ định toàn diện: 一 + lượng từ/danh từ + 也/都 + 不/没 + động từ, nhấn mạnh không có dù chỉ một đối tượng hoặc không thực hiện dù chỉ một lần. 也 và 都 đều có thể dùng để nhấn mạnh phạm vi phủ định.",
       "examples": [
         {
           "zh": "来中国以前，我一句汉语也不会说。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lái Zhōngguó yǐqián, wǒ yí jù Hànyǔ yě bú huì shuō.",
+          "vi": "Trước khi đến Trung Quốc, tôi không biết nói dù chỉ một câu tiếng Trung."
         },
         {
           "zh": "你说的这些地方我一个都没去过。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ shuō de zhèxiē dìfang wǒ yí ge dōu méi qù guo.",
+          "vi": "Những nơi bạn nói đến, tôi chưa từng đến một nơi nào cả."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5889,21 +5889,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "一点儿也不",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yìdiǎnr yě bù (一点儿也不)",
+      "grammarVi": "一点儿也不 đặt trước tính từ hoặc động từ tâm lý để nhấn mạnh mức độ phủ định hoàn toàn, nghĩa là “hoàn toàn không/không… chút nào”.",
       "examples": [
         {
           "zh": "快要考试了，你怎么一点儿也不着急？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kuài yào kǎoshì le, nǐ zěnme yìdiǎnr yě bù zhāojí?",
+          "vi": "Sắp thi rồi, sao bạn chẳng lo lắng chút nào vậy?"
         },
         {
           "zh": "今天天气很好，一点儿也不冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān tiānqì hěn hǎo, yìdiǎnr yě bù lěng.",
+          "vi": "Hôm nay thời tiết rất đẹp, hoàn toàn không lạnh chút nào."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5914,21 +5914,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "越……越……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yuè……yuè…… (越……越……)",
+      "grammarVi": "越……越…… biểu thị hai mức độ hoặc sự việc biến đổi tương ứng: mức độ của vế trước càng tăng thì vế sau càng thay đổi theo. Có thể dùng 越多越好 (càng nhiều càng tốt) hoặc 越 + tính từ/động từ + 越 + tính từ/động từ.",
       "examples": [
         {
           "zh": "我想认识中国朋友，越多越好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng rènshi Zhōngguó péngyou, yuè duō yuè hǎo.",
+          "vi": "Tôi muốn làm quen với bạn Trung Quốc, càng nhiều càng tốt."
         },
         {
           "zh": "医生让我多休息，休息得越多，好得越快。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīshēng ràng wǒ duō xiūxi, xiūxi de yuè duō, hǎo de yuè kuài.",
+          "vi": "Bác sĩ bảo tôi nghỉ ngơi nhiều hơn; nghỉ càng nhiều thì hồi phục càng nhanh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5939,36 +5939,36 @@
       "subcategory": "",
       "detail": "",
       "grammar": "（在）……以前/以后/前/后",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "(zài)……yǐqián/yǐhòu/qián/hòu",
+      "grammarVi": "Các cụm chỉ thời gian: ……以前 là trước khi/mốc nào đó; ……以后 là sau khi; ……前 và ……后 cũng chỉ trước/sau, thường gắn trực tiếp với danh từ hoặc cụm động từ. 在 có thể đặt trước cụm thời gian để nhấn mạnh mốc.",
       "examples": [
         {
           "zh": "考试以前，你一定要认真复习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kǎoshì yǐqián, nǐ yídìng yào rènzhēn fùxí.",
+          "vi": "Trước kỳ thi, bạn nhất định phải ôn tập nghiêm túc."
         },
         {
           "zh": "来到中国以后，我慢慢习惯了这里的生活。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Láidào Zhōngguó yǐhòu, wǒ mànmàn xíguàn le zhèlǐ de shēnghuó.",
+          "vi": "Sau khi đến Trung Quốc, tôi dần dần quen với cuộc sống ở đây."
         },
         {
           "zh": "睡觉前别忘记吃药。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shuìjiào qián bié wàngjì chī yào.",
+          "vi": "Trước khi đi ngủ đừng quên uống thuốc."
         },
         {
           "zh": "放学后，我要参加留学生篮球比赛。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fàngxué hòu, wǒ yào cānjiā liúxuéshēng lánqiú bǐsài.",
+          "vi": "Sau giờ tan học, tôi sẽ tham gia cuộc thi bóng rổ dành cho du học sinh."
         },
         {
           "zh": "在离开中国以前，我一定要去长城看看。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài líkāi Zhōngguó yǐqián, wǒ yídìng yào qù Chángchéng kànkan.",
+          "vi": "Trước khi rời Trung Quốc, tôi nhất định phải đến Vạn Lý Trường Thành tham quan."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5979,21 +5979,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X什么(啊)",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X shénme (a) (X什么(啊))",
+      "grammarVi": "Mẫu khẩu ngữ X什么(啊) dùng để phản bác, chất vấn hoặc thể hiện thái độ không đồng tình với điều vừa được nói; thường mang sắc thái cảm xúc, không phải câu hỏi thực sự về “cái gì”. Tùy ngữ cảnh có thể dịch là “có gì mà…/… cái gì chứ”.",
       "examples": [
         {
           "zh": "难过什么啊，你的成绩不是挺好的吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nánguò shénme a, nǐ de chéngjì bú shì tǐng hǎo de ma?",
+          "vi": "Buồn gì chứ, thành tích của bạn chẳng phải khá tốt sao?"
         },
         {
           "zh": "方便什么啊，附近一个超市都没有。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fāngbiàn shénme a, fùjìn yí ge chāoshì dōu méiyǒu.",
+          "vi": "Tiện lợi gì chứ, gần đây đến một siêu thị cũng không có."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6004,21 +6004,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "该……了",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gāi……le (该……了)",
+      "grammarVi": "该……了 biểu thị đã đến lúc cần hoặc nên thực hiện một hành động; thường dùng để nhắc nhở, thúc giục hoặc tự nhận thấy thời điểm thích hợp. 该 đứng trước động từ, 了 đặt cuối câu để nhấn mạnh sự thay đổi/thời điểm đã đến.",
       "examples": [
         {
           "zh": "八点了，该上课了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bā diǎn le, gāi shàngkè le.",
+          "vi": "Tám giờ rồi, đến giờ vào học rồi."
         },
         {
           "zh": "下周要考试，我该复习了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xià zhōu yào kǎoshì, wǒ gāi fùxí le.",
+          "vi": "Tuần sau phải thi rồi, tôi nên ôn tập thôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
