@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 270,
-    "completedExamples": 909,
+    "completedItems": 280,
+    "completedExamples": 931,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -8614,21 +8614,21 @@
       "subcategory": "固定短语",
       "detail": "四字格",
       "grammar": "有A有B",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yǒu A yǒu B",
+      "grammarVi": "Mẫu 有A有B lặp hai thành tố để diễn tả một người/vật có đồng thời hai đặc điểm hoặc hành động; thường tạo sắc thái sinh động, nhấn mạnh sự phong phú hoặc đầy đủ.",
       "examples": [
         {
           "zh": "下课了，同学们有说有笑地走出了教室。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàkè le, tóngxuémen yǒu shuō yǒu xiào de zǒu chū le jiàoshì.",
+          "vi": "Tan học, các bạn học vừa nói vừa cười đi ra khỏi lớp."
         },
         {
           "zh": "这部作品的每个人物都写得有血有肉。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè bù zuòpǐn de měi ge rénwù dōu xiě de yǒu xuè yǒu ròu.",
+          "vi": "Mỗi nhân vật trong tác phẩm này đều được khắc họa rất sống động, có cá tính và chiều sâu."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8639,31 +8639,31 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "来得及/来不及",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "láidejí / láibují",
+      "grammarVi": "来得及 nghĩa là còn kịp thời gian để làm việc gì; 来不及 nghĩa là không còn đủ thời gian, không kịp làm. Thường đứng sau chủ ngữ hoặc động từ năng nguyện, có thể dùng trong câu hỏi.",
       "examples": [
         {
           "zh": "我这两天很忙，没来得及考虑这个问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zhè liǎng tiān hěn máng, méi láidejí kǎolǜ zhège wèntí.",
+          "vi": "Hai ngày nay tôi rất bận, chưa kịp suy nghĩ về vấn đề này."
         },
         {
           "zh": "我想参加明天的比赛，现在报名来得及吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng cānjiā míngtiān de bǐsài, xiànzài bàomíng láidejí ma?",
+          "vi": "Tôi muốn tham gia cuộc thi ngày mai, bây giờ đăng ký còn kịp không?"
         },
         {
           "zh": "我发现这个问题时已经太晚了，来不及做出任何改变。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ fāxiàn zhège wèntí shí yǐjīng tài wǎn le, láibují zuò chū rènhé gǎibiàn.",
+          "vi": "Khi tôi phát hiện ra vấn đề này thì đã quá muộn, không kịp thực hiện bất kỳ thay đổi nào."
         },
         {
           "zh": "飞机就要起飞了，你得快一点儿，否则就来不及了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fēijī jiù yào qǐfēi le, nǐ děi kuài yìdiǎnr, fǒuzé jiù láibují le.",
+          "vi": "Máy bay sắp cất cánh rồi, bạn phải nhanh lên, nếu không sẽ không kịp mất."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8674,21 +8674,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "有的是",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yǒu de shì",
+      "grammarVi": "有的是 là cách nói nhấn mạnh số lượng rất nhiều hoặc nguồn cung dồi dào, nghĩa là “có rất nhiều/không thiếu”. Thường đứng sau chủ đề được nêu.",
       "examples": [
         {
           "zh": "一次失败并不可怕，以后有的是机会。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yí cì shībài bìng bù kěpà, yǐhòu yǒu de shì jīhuì.",
+          "vi": "Thất bại một lần không có gì đáng sợ, sau này còn rất nhiều cơ hội."
         },
         {
           "zh": "这种水果我的家乡有的是。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè zhǒng shuǐguǒ wǒ de jiāxiāng yǒu de shì.",
+          "vi": "Loại trái cây này ở quê tôi có rất nhiều."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8699,21 +8699,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "说不定",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "shuōbudìng",
+      "grammarVi": "说不定 biểu thị khả năng chưa chắc chắn, phỏng đoán “biết đâu/có khi/có thể”. Thường đứng đầu câu hoặc trước nội dung phỏng đoán.",
       "examples": [
         {
           "zh": "客人来不来还说不定。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kèrén lái bu lái hái shuōbudìng.",
+          "vi": "Khách có đến hay không vẫn chưa chắc."
         },
         {
           "zh": "说不定路上堵车，再等一会儿吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shuōbudìng lùshang dǔchē, zài děng yíhuìr ba.",
+          "vi": "Biết đâu trên đường bị tắc, chúng ta đợi thêm một lát nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8724,21 +8724,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "不怎么",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bù zěnme",
+      "grammarVi": "不怎么 đặt trước động từ hoặc tính từ để biểu thị mức độ không cao, thường dịch là “không… lắm/không mấy”. So với 完全不, sắc thái nhẹ hơn và thường dùng trong khẩu ngữ.",
       "examples": [
         {
           "zh": "她从来都不怎么关心别人的看法。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā cónglái dōu bù zěnme guānxīn biérén de kànfǎ.",
+          "vi": "Cô ấy trước nay không mấy quan tâm đến suy nghĩ của người khác."
         },
         {
           "zh": "从检查结果来看，他受的伤不怎么严重。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng jiǎnchá jiéguǒ lái kàn, tā shòu de shāng bù zěnme yánzhòng.",
+          "vi": "Xét theo kết quả kiểm tra, vết thương của anh ấy không nghiêm trọng lắm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8749,21 +8749,21 @@
       "subcategory": "固定短语",
       "detail": "其他",
       "grammar": "就是说/这就是说",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "jiùshì shuō / zhè jiùshì shuō",
+      "grammarVi": "就是说 dùng để diễn giải hoặc rút ra kết luận từ thông tin trước đó, nghĩa là “nói cách khác/tức là”. 这就是说 nhấn mạnh phần kết luận, tương đương “điều đó có nghĩa là”.",
       "examples": [
         {
           "zh": "他们没有直接拒绝你，而是让你回来等消息，就是说，你还有机会，千万不要放弃。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen méiyǒu zhíjiē jùjué nǐ, ér shì ràng nǐ huílái děng xiāoxi, jiùshì shuō, nǐ hái yǒu jīhuì, qiānwàn bú yào fàngqì.",
+          "vi": "Họ không trực tiếp từ chối bạn mà bảo bạn về chờ tin, tức là bạn vẫn còn cơ hội, nhất định đừng bỏ cuộc."
         },
         {
           "zh": "他总是为自己的错误找各种原因，这就是说，他是一个不愿意负责任的人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zǒng shì wèi zìjǐ de cuòwù zhǎo gè zhǒng yuányīn, zhè jiùshì shuō, tā shì yí ge bù yuànyì fù zérèn de rén.",
+          "vi": "Anh ấy luôn tìm đủ loại lý do cho sai lầm của mình; điều đó có nghĩa là anh ấy là người không muốn chịu trách nhiệm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8774,21 +8774,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "一+量词+比+一+量词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yí + lượng từ + bǐ + yí + lượng từ",
+      "grammarVi": "Mẫu 一量词比一量词 diễn tả mức độ hoặc tình hình thay đổi liên tục theo cùng một chiều hướng, nghĩa là “càng ngày càng…”. Hai cụm lượng từ thường chỉ thời gian hoặc số lần.",
       "examples": [
         {
           "zh": "他的表演一次比一次精彩。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā de biǎoyǎn yí cì bǐ yí cì jīngcǎi.",
+          "vi": "Màn trình diễn của anh ấy lần sau càng đặc sắc hơn lần trước."
         },
         {
           "zh": "最近天气一天比一天暖和。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuìjìn tiānqì yì tiān bǐ yì tiān nuǎnhuo.",
+          "vi": "Gần đây thời tiết mỗi ngày một ấm hơn."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8799,21 +8799,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "在……方面",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài……fāngmiàn",
+      "grammarVi": "在……方面 giới hạn phương diện hoặc lĩnh vực đang được nói đến, nghĩa là “về mặt/về phương diện…”. Danh từ chỉ lĩnh vực đứng giữa 在 và 方面.",
       "examples": [
         {
           "zh": "在教育孩子方面，张老师有丰富的经验。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài jiàoyù háizi fāngmiàn, Zhāng lǎoshī yǒu fēngfù de jīngyàn.",
+          "vi": "Về phương diện giáo dục trẻ em, thầy Trương có nhiều kinh nghiệm."
         },
         {
           "zh": "在生活方面，他还不太习惯。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zài shēnghuó fāngmiàn, tā hái bú tài xíguàn.",
+          "vi": "Về mặt sinh hoạt, anh ấy vẫn chưa quen lắm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8824,21 +8824,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "够……的",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gòu……de",
+      "grammarVi": "够……的 dùng 够 trước tính từ để nhấn mạnh mức độ đạt đến mức đáng kể, thường mang sắc thái cảm thán; có thể dịch “thật là…/… quá”. 的 ở cuối tạo sắc thái khẩu ngữ.",
       "examples": [
         {
           "zh": "这个房间真够大的，估计能住七八个人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège fángjiān zhēn gòu dà de, gūjì néng zhù qī bā ge rén.",
+          "vi": "Căn phòng này thật sự rộng đấy, ước chừng có thể ở được bảy, tám người."
         },
         {
           "zh": "你男朋友真够浪漫的，每天都给你送一枝花。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ nánpéngyou zhēn gòu làngmàn de, měitiān dōu gěi nǐ sòng yì zhī huā.",
+          "vi": "Bạn trai bạn thật lãng mạn, ngày nào cũng tặng bạn một bông hoa."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8849,21 +8849,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "拿……来说",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "ná……lái shuō",
+      "grammarVi": "拿……来说 dùng một đối tượng hoặc ví dụ cụ thể để minh họa cho nhận xét chung, nghĩa là “lấy… làm ví dụ/nói riêng về…”. Cụm được nêu sau 拿 là chủ đề được đem ra phân tích.",
       "examples": [
         {
           "zh": "中国各地的生活习惯各不相同，拿吃饭来说，南方人一般喜欢吃米饭，而北方人爱吃面条、馒头等面食。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōngguó gèdì de shēnghuó xíguàn gè bù xiāngtóng, ná chīfàn lái shuō, nánfāng rén yìbān xǐhuan chī mǐfàn, ér běifāng rén ài chī miàntiáo, mántou děng miànshí.",
+          "vi": "Thói quen sinh hoạt ở các vùng Trung Quốc khác nhau. Lấy chuyện ăn uống làm ví dụ, người miền Nam thường thích ăn cơm, còn người miền Bắc thích mì sợi, màn thầu và các món làm từ bột mì."
         },
         {
           "zh": "科技改变了人类的生活，拿交通来说，高铁的出现使人们的日常出行更快、更方便了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kējì gǎibiàn le rénlèi de shēnghuó, ná jiāotōng lái shuō, gāotiě de chūxiàn shǐ rénmen de rìcháng chūxíng gèng kuài, gèng fāngbiàn le.",
+          "vi": "Công nghệ đã thay đổi cuộc sống con người. Lấy giao thông làm ví dụ, sự xuất hiện của tàu cao tốc giúp việc đi lại hằng ngày nhanh chóng và thuận tiện hơn."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
