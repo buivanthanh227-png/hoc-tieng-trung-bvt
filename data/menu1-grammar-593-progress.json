@@ -1,10 +1,10 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 20,
+  "completedItems": 30,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 573,
+  "pendingItems": 563,
   "completedIds": [
     1,
     2,
@@ -25,11 +25,7 @@
     17,
     18,
     19,
-    20
-  ],
-  "needsReviewIds": [],
-  "inProgressIds": [],
-  "pendingIds": [
+    20,
     21,
     22,
     23,
@@ -39,7 +35,11 @@
     27,
     28,
     29,
-    30,
+    30
+  ],
+  "needsReviewIds": [],
+  "inProgressIds": [],
+  "pendingIds": [
     31,
     32,
     33,
@@ -604,30 +604,30 @@
     592,
     593
   ],
-  "completedExamples": 94,
-  "pendingExamples": 1965,
+  "completedExamples": 118,
+  "pendingExamples": 1941,
   "lastBatch": {
-    "batchNumber": 4,
+    "batchNumber": 5,
     "ids": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
     ],
     "items": 10,
-    "examples": 33,
+    "examples": 24,
     "status": "completed"
   },
-  "nextBatchStartId": 21,
+  "nextBatchStartId": 31,
   "lastUpdated": "2026-12-11",
   "issues": [
-    "Các mục từ ID 21 trở đi chưa hoàn thành."
+    "ID 26 giữ nguyên ký hiệu phân biệt呢1/呢2/呢3 trong chữ Hán nguồn; ký hiệu không được đọc như số trong Pinyin."
   ],
-  "notes": "Đã hoàn thiện thủ công IDs 11–20, đối chiếu chữ Hán và số lượng ví dụ theo nguồn."
+  "notes": "Đã hoàn thiện thủ công IDs 21–30, đối chiếu nguyên văn chữ Hán và số lượng ví dụ theo nguồn."
 }
