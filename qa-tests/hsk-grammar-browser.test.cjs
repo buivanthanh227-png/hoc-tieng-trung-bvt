@@ -58,8 +58,9 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(indexHtml.includes('id="hsk-grammar-scope"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-search"'));
   assert.ok(indexHtml.includes('id="hsk-grammar-category"'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
+  assert.ok(indexHtml.includes('id="hsk-grammar-structure"'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211e'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211e'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -86,9 +87,9 @@ test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into it
   assert.ok(embedded.includes('id="hsk-grammar-scope"'));
   assert.ok(embedded.includes('id="hsk-grammar-category"'));
   assert.ok(embedded.includes('id="hsk-grammar-search"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
+  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211e'));
   assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
+  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211e'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
   assert.ok(embedded.includes('form.requestSubmit()'));
   assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
@@ -116,8 +117,8 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211d'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211d'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211e'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211e'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'));
 });
 
@@ -138,7 +139,7 @@ test('Menu 1 uses the Vietnamese 593-record data for category and search combina
     querySelectorAll() { return []; },
     closest() { return null },
   });
-  for (const id of ['hsk-grammar-results','hsk-grammar-status','hsk-grammar-count','hsk-grammar-page','hsk-grammar-search','hsk-grammar-category','hsk-grammar-scope','hsk-grammar-levels','hsk-grammar-reset']) elements.set(id, makeElement(id));
+  for (const id of ['hsk-grammar-results','hsk-grammar-status','hsk-grammar-count','hsk-grammar-page','hsk-grammar-search','hsk-grammar-category','hsk-grammar-structure','hsk-grammar-scope','hsk-grammar-levels','hsk-grammar-reset']) elements.set(id, makeElement(id));
   const root = makeElement('hsk-grammar-browser');
   root.querySelector = (selector) => elements.get(selector.replace(/^#/, '')) || null;
   root.dataset = { aiTarget: 'menu1' };
@@ -194,6 +195,40 @@ test('Menu 1 uses the Vietnamese 593-record data for category and search combina
   api.setLevel('5');
   assert.ok(api.getFilteredIds().every(id => viData.records.find(record => record.id === id).level === 5));
   api.reset();
+  api.setLevel('1');
+  assert.deepEqual(api.getStructureIds(), viData.records.filter(record => record.level === 1).map(record => record.id).sort((a,b)=>a-b));
+  api.setQuery('15');
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  api.setLevel('1');
+  api.setQuery('非常');
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  api.setLevel('1');
+  api.setQuery('fēicháng');
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  api.setLevel('1');
+  api.setQuery('feichang');
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  api.setLevel('1');
+  api.setStructure(15);
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  api.setStructure(15);
+  api.setLevel('2');
+  assert.ok(api.getFilteredIds().length === 78);
+  assert.ok(api.getFilteredIds().every(id => viData.records.find(record => record.id === id).level === 2));
+  api.reset();
+  api.setLevel('2');
+  assert.ok(api.getFilteredIds().length === 78);
+  assert.ok(api.getFilteredIds().every(id => viData.records.find(record => record.id === id).level === 2));
+  api.reset();
+  api.setQuery('15');
+  assert.deepEqual(api.getFilteredIds(), [15]);
+  api.reset();
+  assert.deepEqual(api.getStructureIds(), Array.from({ length: 593 }, (_, index) => index + 1));
   assert.equal(api.getFilteredCount(), 593);
   assert.ok(api.getCategoryPrefixes().includes('词类 › 代词 › 人称代词'));
   assert.ok(viDataText.length > 500000);

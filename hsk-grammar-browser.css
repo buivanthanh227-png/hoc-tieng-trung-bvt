@@ -9,7 +9,7 @@
 #hsk-grammar-browser .hsk-grammar-level span{font-size:12px;font-weight:850}
 #hsk-grammar-browser .hsk-grammar-level small{font-size:10px;color:#64748b}
 #hsk-grammar-browser .hsk-grammar-level.is-active{background:#e6efff;border-color:#3975c6;color:#174b91;box-shadow:inset 0 0 0 1px #3975c6}
-#hsk-grammar-browser .hsk-grammar-filters{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(180px,1fr) auto;align-items:end;gap:8px;margin:10px 0}
+#hsk-grammar-browser .hsk-grammar-filters{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(180px,1fr) minmax(220px,1.35fr) auto;align-items:end;gap:8px;margin:10px 0}
 #hsk-grammar-browser .hsk-grammar-filters label{display:grid;gap:5px;min-width:0;color:#475569;font-size:11px;font-weight:750}
 #hsk-grammar-browser .hsk-grammar-filters input,#hsk-grammar-browser .hsk-grammar-filters select{width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1f2937;font:13px system-ui}
 #hsk-grammar-browser .hsk-grammar-status{margin:8px 0;color:#52657e;font-size:12px;line-height:1.45}

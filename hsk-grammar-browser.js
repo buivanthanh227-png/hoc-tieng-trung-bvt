@@ -142,9 +142,9 @@
     }
     setStatus('Không mở được AI chat. Hãy hard refresh trang.', true);
   }
-  let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', query = '', page = 1, loadPromise = null;
+  let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', selectedStructure = 'all', query = '', page = 1, loadPromise = null;
   const list = $('#hsk-grammar-results'), status = $('#hsk-grammar-status'), count = $('#hsk-grammar-count');
-  const pageLabel = $('#hsk-grammar-page'), search = $('#hsk-grammar-search'), category = $('#hsk-grammar-category'), scopeHost = $('#hsk-grammar-scope');
+  const pageLabel = $('#hsk-grammar-page'), search = $('#hsk-grammar-search'), category = $('#hsk-grammar-category'), structure = $('#hsk-grammar-structure'), scopeHost = $('#hsk-grammar-scope');
   function setStatus(message, isError) {
     if (!status) return; status.textContent = message || ''; status.classList.toggle('is-error', !!isError);
   }
@@ -181,6 +181,27 @@
     if (previous !== 'all' && values.includes(previous)) { category.value = previous; selectedCategory = previous; }
     else { category.value = 'all'; selectedCategory = 'all'; }
   }
+  function renderStructures() {
+    if (!structure) return;
+    const levels = scopeLevels(selectedLevel, includeLower);
+    const previous = selectedStructure;
+    const values = records.filter((record) => !levels || levels.map(String).includes(String(record.level)))
+      .slice()
+      .sort((a, b) => Number(a.id) - Number(b.id));
+    structure.innerHTML = '<option value="all">Tất cả cấu trúc</option>' +
+      values.map((record) => {
+        const grammar = String(record.grammar || '').trim() || categoryKey(record) || 'Mục phân loại ngữ pháp';
+        const pinyin = String(record.grammarPinyin || '').trim();
+        const label = record.id + ' | ' + levelLabel(record.level) + ' | ' + grammar + (pinyin ? ' | ' + pinyin : '');
+        return '<option value="' + escapeHtml(record.id) + '">' + escapeHtml(label) + '</option>';
+      }).join('');
+    if (previous !== 'all' && values.some((record) => String(record.id) === String(previous))) {
+      structure.value = previous;
+    } else {
+      structure.value = 'all';
+      selectedStructure = 'all';
+    }
+  }
   function renderItem(record, ordinal, totalInFilter) {
     const cat = categoryKey(record), catVi = categoryViHint(record);
     const examples = normalizeExamples(record);
@@ -213,14 +234,18 @@
     filtered = records.filter((record) => {
       if (levels && !levels.map(String).includes(String(record.level))) return false;
       if (!categoryMatches(record, selectedCategory)) return false;
-      if (q && !searchText(record).includes(q)) return false;
+      if (selectedStructure !== 'all' && String(record.id) !== String(selectedStructure)) return false;
+      if (q) {
+        if (/^\d+$/.test(q) && String(record.id) !== String(Number(q))) return false;
+        if (!/^\d+$/.test(q) && !searchText(record).includes(q)) return false;
+      }
       return true;
     });
     filtered.sort((a, b) => Number(a.id) - Number(b.id));
     page = 1; render();
   }
   function render() {
-    renderLevelButtons(); renderScopeControls();
+    renderLevelButtons(); renderScopeControls(); renderStructures();
     const total = filtered.length;
     const pages = Math.max(1, Math.ceil(total / PAGE_SIZE) || 1);
     if (page > pages) page = pages; if (page < 1) page = 1;
@@ -269,25 +294,32 @@
     const t = event.target;
     if (t && t.name === 'hsk-grammar-scope') { includeLower = t.value === 'cumulative'; applyFilters(); }
     if (t && t.id === 'hsk-grammar-category') { selectedCategory = t.value || 'all'; applyFilters(); }
+    if (t && t.id === 'hsk-grammar-structure') { selectedStructure = t.value || 'all'; applyFilters(); }
   });
   if (search) search.addEventListener('input', () => { query = search.value || ''; applyFilters(); });
   const reset = $('#hsk-grammar-reset');
   if (reset) reset.addEventListener('click', () => {
-    selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; query = '';
-    if (search) search.value = ''; if (category) category.value = 'all'; applyFilters();
+    selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; selectedStructure = 'all'; query = '';
+    if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all'; applyFilters();
   });
   renderLevelButtons(); loadData();
   win.BVTHskGrammarBrowser = {
     reload: () => { loadPromise = null; return loadData(); },
     getFilteredCount: () => filtered.length,
     getFilteredIds: () => filtered.map((record) => record.id),
+    getStructureIds: () => {
+      const levels = scopeLevels(selectedLevel, includeLower);
+      return records.filter((record) => !levels || levels.map(String).includes(String(record.level)))
+        .map((record) => record.id).sort((a, b) => Number(a) - Number(b));
+    },
     getCategoryCount: (value) => records.filter((record) => categoryMatches(record, value)).length,
     getCategoryPrefixes: () => Array.from(new Set(records.flatMap(categoryPrefixes))).sort((a, b) => a.localeCompare(b, 'zh')),
     setCategory: (value) => { selectedCategory = value || 'all'; page = 1; applyFilters(); },
+    setStructure: (value) => { selectedStructure = value || 'all'; page = 1; applyFilters(); },
     setQuery: (value) => { query = String(value || ''); if (search) search.value = query; page = 1; applyFilters(); },
-    setLevel: (value) => { selectedLevel = value || 'all'; includeLower = false; page = 1; applyFilters(); renderScopeControls(); },
+    setLevel: (value) => { selectedLevel = value || 'all'; includeLower = false; selectedStructure = 'all'; page = 1; applyFilters(); renderScopeControls(); },
     setIncludeLower: (value) => { includeLower = !!value; page = 1; applyFilters(); },
-    reset: () => { selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; query = ''; if (search) search.value = ''; if (category) category.value = 'all'; page = 1; applyFilters(); },
+    reset: () => { selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; selectedStructure = 'all'; query = ''; if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all'; page = 1; applyFilters(); },
     getRecordCount: () => records.length
   };
 })(window, document);
