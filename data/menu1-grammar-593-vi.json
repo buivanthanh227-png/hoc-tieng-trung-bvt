@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 150,
-    "completedExamples": 403,
+    "completedItems": 160,
+    "completedExamples": 462,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -4284,31 +4284,31 @@
       "subcategory": "名词",
       "detail": "方位名词",
       "grammar": "东、南、西、北、北方、东方、南方、西方、中间",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dōng, nán, xī, běi, běifāng, dōngfāng, nánfāng, xīfāng, zhōngjiān",
+      "grammarVi": "Danh từ phương hướng chỉ các hướng đông, nam, tây, bắc và vị trí trung tâm. 北方/南方 chỉ miền Bắc/miền Nam; 东方/西方 có thể chỉ phương Đông/phương Tây hoặc các khu vực văn hóa tương ứng.",
       "examples": [
         {
           "zh": "我听说北方的冬天很冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ tīngshuō běifāng de dōngtiān hěn lěng.",
+          "vi": "Tôi nghe nói mùa đông ở miền Bắc rất lạnh."
         },
         {
           "zh": "中国的北方和南方我都去过。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhōngguó de běifāng hé nánfāng wǒ dōu qù guo.",
+          "vi": "Tôi đã từng đến cả miền Bắc và miền Nam Trung Quốc."
         },
         {
           "zh": "你们两个人中间的那个人是谁？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐmen liǎng ge rén zhōngjiān de nàge rén shì shéi?",
+          "vi": "Người đứng giữa hai bạn là ai?"
         },
         {
           "zh": "东方人和西方人的生活习惯不太一样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dōngfāng rén hé xīfāng rén de shēnghuó xíguàn bù tài yíyàng.",
+          "vi": "Thói quen sinh hoạt của người phương Đông và phương Tây không giống nhau lắm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4319,61 +4319,61 @@
       "subcategory": "动词",
       "detail": "能愿动词",
       "grammar": "需要、该、应该、愿意、得",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "xūyào, gāi, yīnggāi, yuànyì, děi",
+      "grammarVi": "Động từ năng nguyện biểu thị nhu cầu, sự cần thiết, nghĩa vụ, lời khuyên hoặc sự sẵn lòng. 需要 = cần; 该 = đến lúc/nên; 应该 = nên; 愿意 = sẵn lòng; 得 (děi) = phải/bắt buộc. Chú ý 得 trong mục này đọc děi, khác trợ từ 得 trong bổ ngữ.",
       "examples": [
         {
           "zh": "从这儿过去，大概需要多长时间？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng zhèr guòqu, dàgài xūyào duō cháng shíjiān?",
+          "vi": "Đi từ đây qua đó đại khái cần bao lâu?"
         },
         {
           "zh": "医生说我感冒了，需要吃药。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yīshēng shuō wǒ gǎnmào le, xūyào chī yào.",
+          "vi": "Bác sĩ nói tôi bị cảm, cần uống thuốc."
         },
         {
           "zh": "已经十一点了，你该睡觉了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yǐjīng shíyī diǎn le, nǐ gāi shuìjiào le.",
+          "vi": "Đã 11 giờ rồi, bạn nên đi ngủ thôi."
         },
         {
           "zh": "你学了一天了，该休息休息了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xué le yì tiān le, gāi xiūxi xiūxi le.",
+          "vi": "Bạn học cả ngày rồi, nên nghỉ ngơi một chút."
         },
         {
           "zh": "我们应该多练习说中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen yīnggāi duō liànxí shuō Zhōngwén.",
+          "vi": "Chúng ta nên luyện nói tiếng Trung nhiều hơn."
         },
         {
           "zh": "我要去动物园，应该怎么坐车呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yào qù dòngwùyuán, yīnggāi zěnme zuò chē ne?",
+          "vi": "Tôi muốn đi sở thú, nên đi xe thế nào?"
         },
         {
           "zh": "你愿意帮我学习汉语吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yuànyì bāng wǒ xuéxí Hànyǔ ma?",
+          "vi": "Bạn có sẵn lòng giúp tôi học tiếng Trung không?"
         },
         {
           "zh": "我很愿意参加这次汉语比赛。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hěn yuànyì cānjiā zhè cì Hànyǔ bǐsài.",
+          "vi": "Tôi rất sẵn lòng tham gia cuộc thi tiếng Trung lần này."
         },
         {
           "zh": "要上课了，咱们得快点儿走。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yào shàngkè le, zánmen děi kuài diǎnr zǒu.",
+          "vi": "Sắp vào học rồi, chúng ta phải đi nhanh lên."
         },
         {
           "zh": "我明天有考试，今天得认真复习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ míngtiān yǒu kǎoshì, jīntiān děi rènzhēn fùxí.",
+          "vi": "Ngày mai tôi có bài kiểm tra, hôm nay phải ôn tập nghiêm túc."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4384,31 +4384,31 @@
       "subcategory": "动词",
       "detail": "离合词",
       "grammar": "动宾式离合词：放假、见面、结婚、洗澡",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ li hợp kiểu động-tân: fàngjià, jiànmiàn, jiéhūn, xǐzǎo",
+      "grammarVi": "Các động từ li hợp này có cấu tạo động từ + tân ngữ và có thể tách ra để chèn thành phần như 了、过、数量词. Ví dụ 洗澡 có thể nói 洗个澡; 见面 có thể nói 见过面. Khi dùng bổ ngữ hoặc trợ từ, cần đặt đúng vào giữa hai thành tố.",
       "examples": [
         {
           "zh": "我放了假就准备去旅游。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ fàng le jià jiù zhǔnbèi qù lǚyóu.",
+          "vi": "Tôi nghỉ lễ xong là định đi du lịch."
         },
         {
           "zh": "我们已经很长时间没见过面了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen yǐjīng hěn cháng shíjiān méi jiàn guo miàn le.",
+          "vi": "Chúng tôi đã lâu lắm rồi không gặp nhau."
         },
         {
           "zh": "结了婚以后，你还打算工作吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jié le hūn yǐhòu, nǐ hái dǎsuàn gōngzuò ma?",
+          "vi": "Sau khi kết hôn, bạn vẫn định đi làm chứ?"
         },
         {
           "zh": "你先去洗个澡，休息一会儿。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiān qù xǐ ge zǎo, xiūxi yíhuìr.",
+          "vi": "Bạn đi tắm trước đi, nghỉ một lát nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4419,36 +4419,36 @@
       "subcategory": "动词",
       "detail": "离合词",
       "grammar": "动补式离合词：打开、看见、离开、完成、分开",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ li hợp kiểu động-bổ: dǎkāi, kànjiàn, líkāi, wánchéng, fēnkāi",
+      "grammarVi": "Các tổ hợp động-bổ biểu thị kết quả hoặc hướng của hành động. Một số tổ hợp có thể tách khi thêm thành phần: 打不开 (không mở được), 看得见 (nhìn thấy được), 离不开 (không thể rời xa), 完不成 (không hoàn thành được), 分不开 (không thể tách rời).",
       "examples": [
         {
           "zh": "我打不开这瓶水，你能帮帮我吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dǎ bu kāi zhè píng shuǐ, nǐ néng bāngbang wǒ ma?",
+          "vi": "Tôi không mở được chai nước này, bạn giúp tôi được không?"
         },
         {
           "zh": "黑板上的字你看得见吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hēibǎn shàng de zì nǐ kàn de jiàn ma?",
+          "vi": "Bạn có nhìn thấy chữ trên bảng đen không?"
         },
         {
           "zh": "他已经离不开这个地方了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yǐjīng lí bu kāi zhège dìfang le.",
+          "vi": "Anh ấy đã không thể rời xa nơi này nữa."
         },
         {
           "zh": "今天的作业我可能完不成了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān de zuòyè wǒ kěnéng wán bu chéng le.",
+          "vi": "Bài tập hôm nay có lẽ tôi không làm xong được."
         },
         {
           "zh": "我的中文越来越好，跟老师的帮助是分不开的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de Zhōngwén yuèláiyuè hǎo, gēn lǎoshī de bāngzhù shì fēn bu kāi de.",
+          "vi": "Tiếng Trung của tôi ngày càng tốt, điều đó không thể tách rời sự giúp đỡ của thầy/cô."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4459,21 +4459,21 @@
       "subcategory": "代词",
       "detail": "疑问代词",
       "grammar": "怎样",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zěnyàng",
+      "grammarVi": "怎样 là đại từ nghi vấn dùng để hỏi cách thức, tình trạng hoặc đặc điểm; có thể hỏi “như thế nào/làm thế nào”. Tùy cấu trúc, 怎样 có thể đứng trước động từ hoặc làm vị ngữ miêu tả.",
       "examples": [
         {
           "zh": "怎样才能学好中文呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zěnyàng cái néng xué hǎo Zhōngwén ne?",
+          "vi": "Làm thế nào mới có thể học tốt tiếng Trung?"
         },
         {
           "zh": "他是怎样一个人？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì zěnyàng yí ge rén?",
+          "vi": "Anh ấy là người như thế nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4484,31 +4484,31 @@
       "subcategory": "代词",
       "detail": "疑问代词",
       "grammar": "疑问代词的非疑问用法：任指用法：①疑问代词+都……    ②疑问代词+疑问代词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Cách dùng phi nghi vấn của đại từ nghi vấn – chỉ định bất kỳ: ① đại từ nghi vấn + 都…… ② đại từ nghi vấn + đại từ nghi vấn",
+      "grammarVi": "Đại từ nghi vấn không nhất thiết dùng để hỏi. Trong cách dùng chỉ định bất kỳ, kết cấu 疑问代词 + 都 biểu thị “bất cứ ai/cái gì/ở đâu cũng…”; dạng lặp 疑问代词 + 疑问代词 biểu thị quan hệ lựa chọn tự do: ai… thì người đó…, muốn gì thì…",
       "examples": [
         {
           "zh": "这次旅行谁都可以参加。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè cì lǚxíng shéi dōu kěyǐ cānjiā.",
+          "vi": "Chuyến du lịch lần này bất cứ ai cũng có thể tham gia."
         },
         {
           "zh": "我最近感冒了，哪儿都没去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zuìjìn gǎnmào le, nǎr dōu méi qù.",
+          "vi": "Gần đây tôi bị cảm, chẳng đi đâu cả."
         },
         {
           "zh": "谁感兴趣谁就去参加。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shéi gǎn xìngqù shéi jiù qù cānjiā.",
+          "vi": "Ai có hứng thú thì người đó tham gia."
         },
         {
           "zh": "你想吃什么就点什么吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiǎng chī shénme jiù diǎn shénme ba.",
+          "vi": "Bạn muốn ăn gì thì cứ gọi món đó."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4519,31 +4519,31 @@
       "subcategory": "代词",
       "detail": "疑问代词",
       "grammar": "疑问代词的非疑问用法：不定指用法",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Cách dùng phi nghi vấn của đại từ nghi vấn – chỉ định không xác định",
+      "grammarVi": "Đại từ nghi vấn dùng theo nghĩa không xác định, không nhằm hỏi một thông tin cụ thể. Thường biểu thị một người, nơi chốn, thời điểm hoặc sự vật chưa xác định; có thể dịch là “đâu đó”, “ai đó”, “thứ gì đó”, “ngày nào đó”.",
       "examples": [
         {
           "zh": "我好像在哪儿见过她。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hǎoxiàng zài nǎr jiàn guo tā.",
+          "vi": "Hình như tôi đã gặp cô ấy ở đâu đó."
         },
         {
           "zh": "你先吃点儿什么再走吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiān chī diǎnr shénme zài zǒu ba.",
+          "vi": "Bạn ăn chút gì đó rồi hãy đi."
         },
         {
           "zh": "我下周搬家，想请谁来帮帮忙。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xià zhōu bānjiā, xiǎng qǐng shéi lái bāngbang máng.",
+          "vi": "Tuần sau tôi chuyển nhà, muốn mời ai đó đến giúp một tay."
         },
         {
           "zh": "咱们哪天一起去踢足球吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zánmen nǎ tiān yìqǐ qù tī zúqiú ba.",
+          "vi": "Hôm nào đó chúng ta cùng đi đá bóng nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4554,31 +4554,31 @@
       "subcategory": "代词",
       "detail": "人称代词",
       "grammar": "别人、咱们",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "biérén, zánmen",
+      "grammarVi": "别人 chỉ người khác/người khác ngoài mình; 咱们 là đại từ ngôi thứ nhất số nhiều bao gồm cả người nói và người nghe, thường dịch là “chúng ta”. Khác với 我们, 咱们 nhấn mạnh người nghe cũng nằm trong nhóm.",
       "examples": [
         {
           "zh": "我不太清楚，你问问别人吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bù tài qīngchu, nǐ wènwen biérén ba.",
+          "vi": "Tôi không rõ lắm, bạn hỏi người khác thử nhé."
         },
         {
           "zh": "别人能学好，我也一定能学好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Biérén néng xué hǎo, wǒ yě yídìng néng xué hǎo.",
+          "vi": "Người khác có thể học tốt thì tôi nhất định cũng có thể học tốt."
         },
         {
           "zh": "咱们明天一起去动物园，怎么样？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zánmen míngtiān yìqǐ qù dòngwùyuán, zěnmeyàng?",
+          "vi": "Ngày mai chúng ta cùng đi sở thú nhé, được không?"
         },
         {
           "zh": "要迟到了，咱们快走吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yào chídào le, zánmen kuài zǒu ba.",
+          "vi": "Sắp muộn rồi, chúng ta đi nhanh thôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4589,31 +4589,31 @@
       "subcategory": "代词",
       "detail": "指示代词",
       "grammar": "别的、其他",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bié de, qítā",
+      "grammarVi": "别的 và 其他 đều có nghĩa là “khác/những… khác”, thường đứng trước danh từ. 别的 phổ biến trong khẩu ngữ; 其他 có sắc thái trung tính hoặc trang trọng hơn và có thể đứng độc lập khi danh từ được lược bỏ.",
       "examples": [
         {
           "zh": "除了北京，你还去过别的城市吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chúle Běijīng, nǐ hái qù guo bié de chéngshì ma?",
+          "vi": "Ngoài Bắc Kinh, bạn còn từng đến thành phố nào khác chưa?"
         },
         {
           "zh": "我喜欢学习别的国家的语言和文化。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xǐhuan xuéxí bié de guójiā de yǔyán hé wénhuà.",
+          "vi": "Tôi thích học ngôn ngữ và văn hóa của những quốc gia khác."
         },
         {
           "zh": "其他同学都回国了，只有我还在中国。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qítā tóngxué dōu huíguó le, zhǐyǒu wǒ hái zài Zhōngguó.",
+          "vi": "Các bạn học khác đều về nước rồi, chỉ còn tôi vẫn ở Trung Quốc."
         },
         {
           "zh": "除了看足球比赛，你还有其他爱好吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chúle kàn zúqiú bǐsài, nǐ hái yǒu qítā àihào ma?",
+          "vi": "Ngoài xem các trận bóng đá, bạn còn sở thích nào khác không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -4624,101 +4624,101 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Lượng từ danh từ chuyên dùng: bǎ, shuāng, zhāng, zhǒng, céng, fēng, yè, liàng, jié, suǒ, bān, duàn, tóu, jù; gōngjīn, jīn, jiǎo, máo, kè, mǐ",
+      "grammarVi": "Các lượng từ/đơn vị chuyên dùng kết hợp với danh từ tương ứng: 把 (vật có tay cầm như ô), 双 (đôi), 张 (vật phẳng), 种 (loại), 层 (tầng), 封 (lá thư), 页 (trang), 辆 (xe), 节 (tiết học), 所 (trường/cơ sở), 班 (chuyến/tuyến), 段 (đoạn), 头 (gia súc lớn), 句 (câu). 公斤/斤 là kilogram/cân Trung Quốc; 角/毛 là hào; 刻 là 15 phút; 米 là mét.",
       "examples": [
         {
           "zh": "下雨了，记得带一把伞。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàyǔ le, jìde dài yì bǎ sǎn.",
+          "vi": "Trời mưa rồi, nhớ mang theo một chiếc ô."
         },
         {
           "zh": "我在网上买了两双鞋。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zài wǎngshàng mǎi le liǎng shuāng xié.",
+          "vi": "Tôi mua hai đôi giày trên mạng."
         },
         {
           "zh": "桌子上放着几张照片。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhuōzi shàng fàng zhe jǐ zhāng zhàopiàn.",
+          "vi": "Trên bàn đặt mấy tấm ảnh."
         },
         {
           "zh": "这里有多少种水果？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèlǐ yǒu duōshao zhǒng shuǐguǒ?",
+          "vi": "Ở đây có bao nhiêu loại trái cây?"
         },
         {
           "zh": "我们的教室在四层。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen de jiàoshì zài sì céng.",
+          "vi": "Phòng học của chúng tôi ở tầng bốn."
         },
         {
           "zh": "我想给我的爸爸妈妈写一封信。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng gěi wǒ de bàba māma xiě yì fēng xìn.",
+          "vi": "Tôi muốn viết một lá thư cho bố mẹ."
         },
         {
           "zh": "请大家打开书，第五页。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng dàjiā dǎkāi shū, dì wǔ yè.",
+          "vi": "Mời mọi người mở sách, trang thứ năm."
         },
         {
           "zh": "那辆黑色的自行车是我的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà liàng hēisè de zìxíngchē shì wǒ de.",
+          "vi": "Chiếc xe đạp màu đen kia là của tôi."
         },
         {
           "zh": "我每周都有一节中文课。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ měi zhōu dōu yǒu yì jié Zhōngwén kè.",
+          "vi": "Mỗi tuần tôi đều có một tiết tiếng Trung."
         },
         {
           "zh": "这个城市一共有三所大学。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège chéngshì yígòng yǒu sān suǒ dàxué.",
+          "vi": "Thành phố này có tổng cộng ba trường đại học."
         },
         {
           "zh": "咱们坐下一班地铁走吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zánmen zuò xià yì bān dìtiě zǒu ba.",
+          "vi": "Chúng ta đi chuyến tàu điện ngầm tiếp theo nhé."
         },
         {
           "zh": "请大家用这些词写一段话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng dàjiā yòng zhèxiē cí xiě yí duàn huà.",
+          "vi": "Mời mọi người dùng những từ này viết một đoạn văn."
         },
         {
           "zh": "爷爷家里养了十几头牛。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yéye jiālǐ yǎng le shí jǐ tóu niú.",
+          "vi": "Nhà ông nuôi hơn mười con bò."
         },
         {
           "zh": "这句话是什么意思？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jù huà shì shénme yìsi?",
+          "vi": "Câu này có nghĩa là gì?"
         },
         {
           "zh": "苹果多少钱一斤/公斤？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Píngguǒ duōshao qián yì jīn/gōngjīn?",
+          "vi": "Táo bao nhiêu tiền một cân/một ki-lô-gam?"
         },
         {
           "zh": "这些一共八块五角（毛）钱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē yígòng bā kuài wǔ jiǎo (máo) qián.",
+          "vi": "Những thứ này tổng cộng 8 đồng 5 hào."
         },
         {
           "zh": "现在八点一刻。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiànzài bā diǎn yí kè.",
+          "vi": "Bây giờ là 8 giờ 15 phút."
         },
         {
           "zh": "我哥哥身高一米八五。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēge shēngāo yì mǐ bā wǔ.",
+          "vi": "Anh trai tôi cao 1 mét 85."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
