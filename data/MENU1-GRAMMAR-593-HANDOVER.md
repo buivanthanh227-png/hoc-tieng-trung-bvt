@@ -17,3 +17,9 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 - Batch gần nhất: IDs 121–130.
 - Pending: 463 cấu trúc / 1702 ví dụ.
 - ID tiếp theo: 131.
+
+
+## Cập nhật 2026-12-11 — Batch IDs 131–140
+- Hoàn thành thêm 10 cấu trúc; tổng 140/593.
+- Ví dụ đã chú giải: 383/2.059.
+- Tiếp theo: ID 141. Chỉ tiếp tục biên soạn dữ liệu; không sửa UI, không sửa Menu 18, không deploy.
