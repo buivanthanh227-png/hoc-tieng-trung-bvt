@@ -29,3 +29,9 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 - Hoàn thành thêm 10 cấu trúc; tổng 150/593.
 - Ví dụ đã chú giải: 403/2.059.
 - Tiếp theo: ID 151. Chỉ tiếp tục dữ liệu; không sửa UI, Menu 18 hoặc deploy.
+
+
+## Cập nhật 2026-12-11 — Batch IDs 151–160
+- Hoàn thành thêm 10 cấu trúc; tổng 160/593.
+- Ví dụ đã chú giải: 462/2.059.
+- Tiếp theo: ID 161. Không sửa UI/Menu 18/deploy.
