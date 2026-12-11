@@ -1,74 +1,31 @@
-# MENU 1 – 593 CẤU TRÚC NGỮ PHÁP HSK 3.0 (VIỆT HÓA) – HANDOVER
+# MENU 1 – VIỆT HÓA 593 CẤU TRÚC NGỮ PHÁP HSK 3.0
 
-## 1. Mục tiêu
-Hoàn thiện 593 cấu trúc ngữ pháp HSK 3.0 với Pinyin + giải thích tiếng Việt + dịch câu ví dụ. Tổng 2.059 câu ví dụ. Giữ nguyên ID gốc 1–593.
+## Mục tiêu
+Hoàn thiện 593 cấu trúc và toàn bộ 2,059 câu ví dụ; giữ nguyên ID 1–593 và từng câu tiếng Trung gốc.
 
-## 2. Nguồn dữ liệu
+## Nguồn chuẩn
 - Nhánh: `data/hsk-grammar-3.0-593`
-- File: `data/hsk-grammar-3.0-cti-2026-12-10.json` (593 records, 2059 examples)
-- Trên main file này là PLACEHOLDER.
+- File: `data/hsk-grammar-3.0-cti-2026-12-10.json`
 
-## 3. File đang biên soạn
-- `data/menu1-grammar-593-vi.json` (chính)
-- `data/menu1-grammar-593-progress.json`
-- `data/MENU1-GRAMMAR-593-HANDOVER.md`
-- `tools/validate_menu1_grammar_593.py`
+## File làm việc
+- `data/menu1-grammar-593-vi.json`: dữ liệu đầy đủ 593 mục; các mục chưa xử lý có trạng thái pending và trường dịch/Pinyin để trống.
+- `data/menu1-grammar-593-progress.json`: tiến độ chính xác.
+- `data/MENU1-GRAMMAR-593-HANDOVER.md`: hướng dẫn bàn giao.
+- `tools/validate_menu1_grammar_593.py`: validator hiện có.
 
-## 4. Cấu trúc record
-```json
-{
-  "id": 1,
-  "level": 1,
-  "levelLabel": "一级",
-  "category": "...",
-  "subcategory": "...",
-  "detail": "...",
-  "grammar": "...",
-  "grammarPinyin": "...",
-  "grammarVi": "...",
-  "examples": [{"zh": "...", "pinyin": "...", "vi": "..."}],
-  "reviewStatus": "completed|needs_review|in_progress|pending",
-  "reviewNotes": []
-}
-```
+## Quy tắc
+1. Không thay đổi ID, chữ Hán, cấu trúc hay thứ tự câu ví dụ nguồn.
+2. Mỗi mục chỉ được completed khi có Pinyin và giải thích tiếng Việt cho cấu trúc, đồng thời mọi câu ví dụ đều có Pinyin và bản dịch tự nhiên.
+3. Không bịa câu ví dụ; không dịch máy móc; dùng needs_review khi chưa chắc.
+4. Làm batch nhỏ, cập nhật JSON + progress + handover trong cùng đợt commit.
+5. Không sửa giao diện, Menu 18, các menu khác hoặc deploy trong công việc dữ liệu này.
 
-## 5. Quy tắc
-- Pinyin có dấu, xử lý erhua, biến điệu, đa âm theo ngữ cảnh.
-- grammarVi: giải thích chức năng + vị trí + sắc thái bằng tiếng Việt tự nhiên.
-- Dịch ví dụ tự nhiên, sát nghĩa, không thêm bớt.
+## Trạng thái đã xác minh
+- Tổng cấu trúc: 593.
+- Tổng ví dụ gốc: 2059.
+- Đã biên soạn: IDs 1–5 (5 cấu trúc, 17 ví dụ).
+- Còn pending: IDs 6–593 (588 cấu trúc, 2042 ví dụ).
+- ID tiếp theo: 6.
 
-## 6. Batch đã hoàn thành
-- Batch 1: IDs 1–15 (80 examples)
-- Batch 2: IDs 16–30 (38 examples)
-- **Tổng: 30 / 593 cấu trúc, 118 / 2059 câu ví dụ**
-
-## 7. Batch tiếp theo
-- Bắt đầu từ **ID 31**
-- Batch size: 15
-- Ưu tiên hoàn thành hết level 1 (còn đến ID 70).
-
-## 8. ID còn thiếu
-- 31–593 (563 mục)
-
-## 9. Lỗi đã biết
-- Source trên main là PLACEHOLDER.
-- Workspace từng bị reset; dữ liệu 1–30 đã được restore từ bản curated.
-
-## 10. Cách chạy validator
-```bash
-python3 tools/validate_menu1_grammar_593.py
-```
-
-## 11. Cách tiếp tục
-1. Load source từ nhánh data.
-2. Biên soạn batch 15 mục từ nextBatchStartId.
-3. Cập nhật vi.json + progress + handover.
-4. Chạy validator.
-5. Commit local hoặc dùng github___push_files.
-6. Cập nhật latestCommitSha.
-
-## Trạng thái hiện tại (2026-12-11)
-- Completed: 30
-- Examples done: 118
-- Next ID: 31
-- GitHub connector đã kết nối (owner: buivanthanh227-png)
+## Cấu trúc mỗi record
+`id, level, levelLabel, category, subcategory, detail, grammar, grammarPinyin, grammarVi, examples[{zh,pinyin,vi}], reviewStatus, reviewNotes`.
