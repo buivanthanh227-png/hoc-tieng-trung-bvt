@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 120,
-    "completedExamples": 327,
+    "completedItems": 130,
+    "completedExamples": 357,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -3454,66 +3454,66 @@
       "subcategory": "补语",
       "detail": "趋向补语1",
       "grammar": "复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dòngcí + chūlái/chūqù/guòlái/guòqù/huílái/huíqù/jìnlái/jìnqù/qǐlái/shànglái/shàngqù/xiàlái/xiàqù",
+      "grammarVi": "Bổ ngữ xu hướng kép đặt sau động từ để diễn tả hướng di chuyển kết hợp với 来 (về phía người nói) hoặc 去 (ra xa người nói). Ví dụ: 拿出来 (lấy ra đây), 走过去 (đi qua đó), 送上去 (mang lên đó), 走下来 (đi xuống đây). Cần xác định điểm nhìn để chọn 来 hay 去.",
       "examples": [
         {
           "zh": "车开过来了，大家快上车。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chē kāi guòlái le, dàjiā kuài shàng chē.",
+          "vi": "Xe chạy tới đây rồi, mọi người mau lên xe."
         },
         {
           "zh": "她在那边等着呢，咱们走过去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zài nàbian děngzhe ne, zánmen zǒu guòqu ba.",
+          "vi": "Cô ấy đang đợi ở bên kia, chúng ta đi qua đó nhé."
         },
         {
           "zh": "他从书包里拿出来一本中文书。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā cóng shūbāo lǐ ná chūlái yì běn Zhōngwén shū.",
+          "vi": "Anh ấy lấy từ trong cặp ra một quyển sách tiếng Trung."
         },
         {
           "zh": "妈妈从超市买回来一些水果。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma cóng chāoshì mǎi huílái yìxiē shuǐguǒ.",
+          "vi": "Mẹ mua một ít trái cây từ siêu thị mang về."
         },
         {
           "zh": "王老师我走进教室来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wáng lǎoshī, wǒ zǒu jìn jiàoshì lái le.",
+          "vi": "Thầy Vương, em đã đi vào lớp đây ạ."
         },
         {
           "zh": "咱们的车能开进学校去吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zánmen de chē néng kāi jìn xuéxiào qù ma?",
+          "vi": "Xe của chúng ta có thể lái vào trong trường không?"
         },
         {
           "zh": "你可以站起来吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ kěyǐ zhàn qǐlái ma?",
+          "vi": "Bạn có thể đứng dậy không?"
         },
         {
           "zh": "他们怎么还没有走上来？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen zěnme hái méiyǒu zǒu shànglái?",
+          "vi": "Sao họ vẫn chưa đi lên đây?"
         },
         {
           "zh": "你在楼上等我，我给你送上去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zài lóushàng děng wǒ, wǒ gěi nǐ sòng shàngqù.",
+          "vi": "Bạn đợi tôi ở trên lầu, tôi mang lên cho bạn."
         },
         {
           "zh": "他们从山上走下来了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen cóng shān shàng zǒu xiàlái le.",
+          "vi": "Họ đã đi từ trên núi xuống."
         },
         {
           "zh": "这些东西你帮我拿下去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē dōngxi nǐ bāng wǒ ná xiàqù ba.",
+          "vi": "Bạn giúp tôi mang những thứ này xuống dưới nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3524,21 +3524,21 @@
       "subcategory": "补语",
       "detail": "状态补语1",
       "grammar": "动词+得+形容词性短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dòngcí + de + xíngróngcíxìng duǎnyǔ",
+      "grammarVi": "Bổ ngữ trạng thái dùng 得 đặt sau động từ, trước cụm từ miêu tả để nêu hành động được thực hiện như thế nào hoặc đạt mức độ ra sao. Mẫu: Động từ + 得 + tính từ/cụm tính từ. Phủ định thường đặt 不 trước phần bổ ngữ.",
       "examples": [
         {
           "zh": "大家玩儿得很高兴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā wánr de hěn gāoxìng.",
+          "vi": "Mọi người chơi rất vui."
         },
         {
           "zh": "他篮球打得很好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā lánqiú dǎ de hěn hǎo.",
+          "vi": "Anh ấy chơi bóng rổ rất giỏi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3549,26 +3549,26 @@
       "subcategory": "补语",
       "detail": "数量补语2",
       "grammar": "表示动作持续的时间",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "biǎoshì dòngzuò chíxù de shíjiān",
+      "grammarVi": "Bổ ngữ thời lượng đặt sau động từ để cho biết hành động kéo dài bao lâu. Khi động từ có tân ngữ, có thể lặp lại động từ hoặc đưa tân ngữ lên trước rồi nêu thời lượng; trong các ví dụ, 了 biểu thị khoảng thời gian đã diễn ra và trạng thái liên quan đến hiện tại.",
       "examples": [
         {
           "zh": "我学了两年中文了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xué le liǎng nián Zhōngwén le.",
+          "vi": "Tôi học tiếng Trung được hai năm rồi."
         },
         {
           "zh": "我等了她一个多小时。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ děng le tā yí ge duō xiǎoshí.",
+          "vi": "Tôi đã đợi cô ấy hơn một tiếng đồng hồ."
         },
         {
           "zh": "他们昨天看了一晚上的电视。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen zuótiān kàn le yì wǎnshang de diànshì.",
+          "vi": "Hôm qua họ đã xem tivi suốt cả buổi tối."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3579,21 +3579,21 @@
       "subcategory": "补语",
       "detail": "数量补语2",
       "grammar": "形容词+数量补语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "xíngróngcí + shùliàng bǔyǔ",
+      "grammarVi": "Bổ ngữ số lượng đứng sau tính từ để biểu thị mức độ chênh lệch hoặc mức tăng/giảm, thường gặp trong câu so sánh. Ví dụ 快一些 là nhanh hơn một chút; 大两岁 là lớn hơn hai tuổi.",
       "examples": [
         {
           "zh": "坐地铁比坐公交车快一些。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuò dìtiě bǐ zuò gōngjiāochē kuài yìxiē.",
+          "vi": "Đi tàu điện ngầm nhanh hơn đi xe buýt một chút."
         },
         {
           "zh": "我哥哥比我大两岁。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēge bǐ wǒ dà liǎng suì.",
+          "vi": "Anh trai tôi lớn hơn tôi hai tuổi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3604,21 +3604,21 @@
       "subcategory": "句型",
       "detail": "单句",
       "grammar": "主谓句4：主谓谓语句",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhǔwèi jù: zhǔwèi wèiyǔ jù",
+      "grammarVi": "Câu chủ – vị là câu có chủ ngữ và vị ngữ; trong kiểu chủ – vị làm vị ngữ (主谓谓语句), vị ngữ là một cụm chủ – vị nhỏ, thường nêu đặc điểm hoặc thông tin về chủ ngữ lớn. Ví dụ 个子很高 và 这件事我知道.",
       "examples": [
         {
           "zh": "她个子很高。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gèzi hěn gāo.",
+          "vi": "Cô ấy rất cao."
         },
         {
           "zh": "这件事我知道。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn shì wǒ zhīdào.",
+          "vi": "Việc này tôi biết."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3629,21 +3629,21 @@
       "subcategory": "句类",
       "detail": "疑问句",
       "grammar": "用“还是”连接的选择问句",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yòng háishi liánjiē de xuǎnzé wèijù",
+      "grammarVi": "Câu hỏi lựa chọn dùng 还是 nối hai hoặc nhiều phương án để người nghe chọn. Mẫu thường gặp: A 还是 B？; không dùng 吗 ở cuối câu hỏi lựa chọn cơ bản.",
       "examples": [
         {
           "zh": "是我自己去，还是你跟我一起去？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shì wǒ zìjǐ qù, háishi nǐ gēn wǒ yìqǐ qù?",
+          "vi": "Là tôi tự đi, hay bạn đi cùng tôi?"
         },
         {
           "zh": "你喜欢打篮球，还是喜欢踢足球？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xǐhuan dǎ lánqiú, háishi xǐhuan tī zúqiú?",
+          "vi": "Bạn thích chơi bóng rổ hay thích đá bóng?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3654,21 +3654,21 @@
       "subcategory": "句类",
       "detail": "祈使句",
       "grammar": "用“别”的祈使句",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yòng bié de qǐshǐ jù",
+      "grammarVi": "别 dùng trong câu cầu khiến/phủ định mệnh lệnh để khuyên hoặc yêu cầu ai đừng làm việc gì. Mẫu: 别 + động từ/cụm động từ; 了 có thể nhấn mạnh việc ngăn hành động tiếp diễn hoặc sắp xảy ra.",
       "examples": [
         {
           "zh": "下雨了，别出去了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàyǔ le, bié chūqù le.",
+          "vi": "Trời mưa rồi, đừng ra ngoài nữa."
         },
         {
           "zh": "别忘了，明天有考试。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bié wàng le, míngtiān yǒu kǎoshì.",
+          "vi": "Đừng quên, ngày mai có bài kiểm tra."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3679,21 +3679,21 @@
       "subcategory": "特殊句式",
       "detail": "“是”字句2",
       "grammar": "表示说明或特征",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "biǎoshì shuōmíng huò tèzhēng",
+      "grammarVi": "Câu 是字句 dùng 是 để xác nhận hoặc giải thích đặc điểm, tính chất, thân phận của sự vật. Trong mẫu này, 是……的 nhấn mạnh thuộc tính đã xác định, chẳng hạn 那件衣服是新的 (bộ quần áo đó là đồ mới).",
       "examples": [
         {
           "zh": "那件衣服是新的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà jiàn yīfu shì xīn de.",
+          "vi": "Bộ quần áo đó là đồ mới."
         },
         {
           "zh": "这个手机是坏的，不能用。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège shǒujī shì huài de, bù néng yòng.",
+          "vi": "Chiếc điện thoại này bị hỏng, không dùng được."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3704,21 +3704,21 @@
       "subcategory": "特殊句式",
       "detail": "“有”字句2",
       "grammar": "表示达到",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "biǎoshì dádào",
+      "grammarVi": "有字句 có thể dùng 有 trước số lượng/mức đo để hỏi hoặc xác nhận một đối tượng có đạt đến mức nào đó hay không. Tuy nhiên, ví dụ 王老师有三十岁吗？ và 这些水果有一百块钱吗？ là cách hỏi khẩu ngữ về tuổi/giá trị; cách diễn đạt tự nhiên hơn thường là 王老师三十岁吗？、这些水果一百块钱吗？ nên cần lưu ý khi học.",
       "examples": [
         {
           "zh": "王老师有三十岁吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wáng lǎoshī yǒu sānshí suì ma?",
+          "vi": "Thầy Vương đã ba mươi tuổi chưa?"
         },
         {
           "zh": "这些水果有一百块钱吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē shuǐguǒ yǒu yìbǎi kuài qián ma?",
+          "vi": "Số trái cây này có giá đến một trăm tệ không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -3729,21 +3729,21 @@
       "subcategory": "特殊句式",
       "detail": "存现句2",
       "grammar": "处所+动词+着(+数量短语)+名词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "chùsuǒ + dòngcí + zhe (+ shùliàng duǎnyǔ) + míngcí",
+      "grammarVi": "存现句 diễn tả sự tồn tại/xuất hiện của người hoặc vật tại một địa điểm. Địa điểm đứng đầu câu, tiếp theo là động từ thường mang 着, rồi đến danh từ chỉ người/vật tồn tại ở đó. Mẫu: Địa điểm + động từ + 着 + (cụm số lượng) + danh từ.",
       "examples": [
         {
           "zh": "门口站着一个人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Ménkǒu zhànzhe yí ge rén.",
+          "vi": "Ở cửa có một người đang đứng."
         },
         {
           "zh": "教室里坐着十几个学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiàoshì lǐ zuòzhe shí jǐ ge xuésheng.",
+          "vi": "Trong lớp học có hơn mười học sinh đang ngồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
