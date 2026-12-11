@@ -1,10 +1,10 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 270,
+  "completedItems": 280,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 323,
+  "pendingItems": 313,
   "completedIds": [
     1,
     2,
@@ -275,11 +275,7 @@
     267,
     268,
     269,
-    270
-  ],
-  "needsReviewIds": [],
-  "inProgressIds": [],
-  "pendingIds": [
+    270,
     271,
     272,
     273,
@@ -289,7 +285,11 @@
     277,
     278,
     279,
-    280,
+    280
+  ],
+  "needsReviewIds": [],
+  "inProgressIds": [],
+  "pendingIds": [
     281,
     282,
     283,
@@ -604,19 +604,19 @@
     592,
     593
   ],
-  "completedExamples": 909,
-  "pendingExamples": 1150,
+  "completedExamples": 931,
+  "pendingExamples": 1128,
   "lastBatch": {
-    "batchNumber": 24,
+    "batchNumber": 25,
     "ids": [
-      261,
-      270
+      271,
+      280
     ],
     "items": 10,
-    "examples": 60,
+    "examples": 22,
     "status": "completed"
   },
-  "nextBatchStartId": 271,
+  "nextBatchStartId": 281,
   "lastUpdated": "2026-12-11",
   "issues": [
     "ID 26 giữ nguyên ký hiệu phân biệt呢1/呢2/呢3 trong chữ Hán nguồn; ký hiệu không được đọc như số trong Pinyin.",
