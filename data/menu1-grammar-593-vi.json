@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 5,
-    "completedExamples": 17,
+    "completedItems": 8,
+    "completedExamples": 37,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -179,21 +179,21 @@
       "subcategory": "动词",
       "detail": "能愿动词",
       "grammar": "可以",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kěyǐ",
+      "grammarVi": "可以 đứng trước động từ để biểu thị sự cho phép hoặc khả năng có thể thực hiện một việc. Dạng phủ định 不可以 thường mang nghĩa “không được phép/không thể”; trong câu hỏi, 可以…吗 dùng để xin phép hoặc hỏi khả năng.",
       "examples": [
         {
           "zh": "这儿不可以吃东西。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèr bù kěyǐ chī dōngxi.",
+          "vi": "Ở đây không được ăn uống."
         },
         {
           "zh": "我可以问一个问题吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ kěyǐ wèn yí ge wèntí ma?",
+          "vi": "Tôi có thể hỏi một câu được không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -204,46 +204,46 @@
       "subcategory": "动词",
       "detail": "离合词",
       "grammar": "看病、睡觉、说话、上课、下课、上班、下班、生病",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "kànbìng, shuìjiào, shuōhuà, shàngkè, xiàkè, shàngbān, xiàbān, shēngbìng",
+      "grammarVi": "Động từ li hợp là những tổ hợp có cấu tạo gần như động từ + tân ngữ nhưng khi dùng có thể tách hai phần để chèn thành phần khác, chẳng hạn số lượng, bổ ngữ hoặc trợ từ động thái. Không phải lúc nào cũng đặt tân ngữ trực tiếp sau cả cụm; cần chú ý cách kết hợp theo từng ngữ cảnh.",
       "examples": [
         {
           "zh": "他去医院看病了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā qù yīyuàn kànbìng le.",
+          "vi": "Anh ấy đến bệnh viện khám bệnh rồi."
         },
         {
           "zh": "我想睡一觉，休息一下（儿）。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng shuì yí jiào, xiūxi yíxià(r).",
+          "vi": "Tôi muốn ngủ một giấc, nghỉ ngơi một lát."
         },
         {
           "zh": "上课不要说话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shàngkè bú yào shuōhuà.",
+          "vi": "Trong giờ học không được nói chuyện."
         },
         {
           "zh": "今天我上中文课。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān wǒ shàng Zhōngwén kè.",
+          "vi": "Hôm nay tôi học tiết tiếng Trung."
         },
         {
           "zh": "我下了课要去食堂。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xià le kè yào qù shítáng.",
+          "vi": "Tan học tôi sẽ đến nhà ăn."
         },
         {
           "zh": "下了班你做什么？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xià le bān nǐ zuò shénme?",
+          "vi": "Tan làm rồi bạn làm gì?"
         },
         {
           "zh": "她昨天生病了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zuótiān shēngbìng le.",
+          "vi": "Hôm qua cô ấy bị ốm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -254,66 +254,66 @@
       "subcategory": "代词",
       "detail": "疑问代词",
       "grammar": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "duō, duōshao, jǐ, nǎ, nǎr, nǎli, nǎxiē, shénme, shéi, zěnme, zěnmeyàng",
+      "grammarVi": "Đại từ nghi vấn dùng để hỏi về mức độ/kích thước (多), số lượng hoặc giá tiền (多少、几), lựa chọn hoặc địa điểm (哪、哪儿、哪里、哪些), sự vật (什么), người (谁), cách thức (怎么) và tình trạng/đặc điểm (怎么样). Từ nghi vấn thường đứng đúng vị trí của thành phần được hỏi; câu hỏi không cần thêm 吗.",
       "examples": [
         {
           "zh": "你弟弟多大？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ dìdi duō dà?",
+          "vi": "Em trai bạn bao nhiêu tuổi?"
         },
         {
           "zh": "这件衣服多少钱？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn yīfu duōshao qián?",
+          "vi": "Bộ quần áo này giá bao nhiêu tiền?"
         },
         {
           "zh": "现在几点？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vi": "Bây giờ là mấy giờ?"
         },
         {
           "zh": "她是哪国人？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì nǎ guó rén?",
+          "vi": "Cô ấy là người nước nào?"
         },
         {
           "zh": "你去哪儿？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ qù nǎr?",
+          "vi": "Bạn đi đâu?"
         },
         {
           "zh": "你住在哪里？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zhù zài nǎli?",
+          "vi": "Bạn sống ở đâu?"
         },
         {
           "zh": "哪些是汉语书？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǎxiē shì Hànyǔ shū?",
+          "vi": "Những quyển nào là sách tiếng Trung?"
         },
         {
           "zh": "那是什么？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà shì shénme?",
+          "vi": "Đó là cái gì?"
         },
         {
           "zh": "那个人是谁？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge rén shì shéi?",
+          "vi": "Người đó là ai?"
         },
         {
           "zh": "你怎么去学校？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zěnme qù xuéxiào?",
+          "vi": "Bạn đến trường bằng cách nào?"
         },
         {
           "zh": "明天天气怎么样？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+          "vi": "Thời tiết ngày mai thế nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
