@@ -22,21 +22,19 @@ function metaValue(name, attribute = 'name') {
 }
 
 test('visible app version remains synchronized with the manifest and README', () => {
-  const expected = 'V42.10.24';
-  assert.equal(manifest.name.split('· ').at(-1), expected);
-  const expectedTitle = `Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · ${expected}`;
+  const expected = 'V43.0';
+  const expectedTitle = `HỌC TIẾNG TRUNG BVT-${expected}`;
+  assert.equal(manifest.name, expectedTitle);
   assert.equal(html.match(/<title>([^<]+)<\/title>/)?.[1], expectedTitle);
   assert.equal(metaValue('og:title', 'property'), expectedTitle);
   assert.equal(metaValue('twitter:title'), expectedTitle);
-  assert.ok(html.includes('<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản V42.10.24</strong></div>'));
-  assert.ok(read('README.md').includes(`Phiên bản phát hành hiện tại: **${expected}**.`));
-  assert.ok(workflow.includes(`if target != "${expected}"`));
-  assert.ok(workflow.includes('title_pattern.subn'));
-  assert.ok(workflow.includes('og_title_pattern.subn'));
-  assert.ok(workflow.includes('twitter_title_pattern.subn'));
-  assert.ok(workflow.includes('footer_pattern.subn'));
+  assert.ok(html.includes(`<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản ${expected}</strong></div>`));
+  const readme = read('README.md');
+  assert.ok(readme.includes(`# ${expectedTitle}`));
+  assert.ok(readme.includes(`Phiên bản phát hành hiện tại:** **${expected}`));
+  assert.ok(workflow.includes(`"version":"${expected}"`), 'the packaged build-info must report the current release version');
   assert.ok(!workflow.includes('version_pattern.subn'), 'do not rewrite historical/runtime versions across the whole HTML artifact');
-  assert.ok(!workflow.includes('id="bvt-dictionary-count-placement"'), 'production verification must not require the removed duplicate dictionary count');
+  assert.ok(!workflow.includes('id="bvt-dictionary-count-placement"'), 'production packaging must not require the removed duplicate dictionary count');
   assert.ok(html.includes('menu3-pinyin-fix-v42.10.24.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
 });
 
@@ -105,7 +103,7 @@ test('share and search metadata have canonical URL, descriptions, image assets a
   assert.ok(fs.existsSync(path.join(ROOT, 'icon-v41-512.png')));
   assert.ok(read('sitemap.xml').includes(`<loc>${canonical}</loc>`));
   assert.match(read('robots.txt'), /Sitemap: https:\/\/buivanthanh227-png\.github\.io\/hoc-tieng-trung-bvt\/sitemap\.xml/);
-  assert.ok(workflow.includes('cp robots.txt sitemap.xml site/'));
-  assert.ok(workflow.includes('"$BASE_URL/sitemap.xml"'));
-  assert.ok(workflow.includes('"$BASE_URL/robots.txt"'));
+  assert.ok(workflow.includes('cp robots.txt sitemap.xml site/'), 'the packaged site must include the crawler files');
+  assert.ok(fs.existsSync(path.join(ROOT, 'robots.txt')));
+  assert.ok(fs.existsSync(path.join(ROOT, 'sitemap.xml')));
 });

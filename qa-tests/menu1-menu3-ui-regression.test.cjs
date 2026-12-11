@@ -98,12 +98,12 @@ test('Footer clock is centered, enlarged and red without changing release versio
  assert.ok(html.includes('bvt-footer-clock-main'));
  assert.match(html,/#app-footer-meta #bvt-clock-time[\s\S]*?font-size:clamp\(27px/);
  assert.match(html,/#app-footer-meta #bvt-clock-date[\s\S]*?font-size:clamp\(20px/);
- assert.ok(html.includes('HỌC TIẾNG TRUNG · Phiên bản V42.10.24'));
+ assert.ok(html.includes('HỌC TIẾNG TRUNG · Phiên bản V43.0'));
  assert.ok(html.includes('color:#dc2626!important'));
 });
 
 test('The banner still has two flags and the app version is unchanged',()=>{
  assert.equal((html.match(/class="brand-flag"/g)||[]).length,2);
  assert.equal((html.match(/id="count-pill"/g)||[]).length,0);
- assert.ok(html.includes('<title>Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · V42.10.24</title>'));
+ assert.ok(html.includes('<title>HỌC TIẾNG TRUNG BVT-V43.0</title>'));
 });

@@ -256,13 +256,64 @@
         const level = LEVELS.find(item => item.key === primaryLevel(record.levelName));
         appendText(meta, 'span', 'hsk-level-badge', (level ? level.label : record.levelName) + ' · ' + record.levelName);
         if (record.cixing) appendText(meta, 'span', 'hsk-pos', 'Từ loại: ' + formatPartOfSpeech(record.cixing));
+        const actions = doc.createElement('div');
+        actions.className = 'hsk-word-actions';
         const lookup = doc.createElement('button');
         lookup.type = 'button';
         lookup.className = 'hsk-lookup-button';
         lookup.dataset.hskLookup = String(record.word || '').replace(/[0-9]+$/, '');
         lookup.dataset.hskLookupPinyin = String(record.pinyin || '');
         lookup.textContent = 'TRA TRONG TỪ ĐIỂN';
-        card.append(main, meta, lookup);
+        const askAiBtn = doc.createElement('button');
+        askAiBtn.type = 'button';
+        askAiBtn.className = 'hsk-ask-ai-button';
+        askAiBtn.dataset.hskAskAi = String(record.word || '').replace(/[0-9]+$/, '');
+        askAiBtn.textContent = 'Hỏi AI về cách dùng';
+        askAiBtn.addEventListener('click', () => {
+          const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
+          const pinyin = String(record.pinyin || '');
+          const meaningVi = String(gloss?.[3] || 'Chưa có nghĩa tiếng Việt trong dữ liệu');
+          const hskLevel = String(record.levelName || '');
+          const prompt = [
+            'Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:',
+            '',
+            '- Chữ Hán: ' + hanzi,
+            '- Pinyin: ' + pinyin,
+            '- Nghĩa tiếng Việt: ' + meaningVi,
+            '- Cấp độ HSK: ' + hskLevel,
+            '',
+            'Hãy giải thích cách dùng từ trong thực tế, các ngữ cảnh thường gặp, vị trí và chức năng của từ trong câu, những lỗi người học sơ cấp dễ mắc phải.',
+            '',
+            'Đưa ra một số câu ví dụ tiếng Trung kèm Pinyin và bản dịch tiếng Việt. Nếu từ này có từ gần nghĩa hoặc dễ nhầm lẫn, hãy phân biệt rõ cách sử dụng.',
+            '',
+            'Giải thích bằng tiếng Việt dễ hiểu, ưu tiên ví dụ phù hợp với cấp độ HSK của người học.'
+          ].join('\n');
+          if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') {
+            win.BVTAiChat.open(prompt);
+            return;
+          }
+          const host = doc.getElementById('bvt-ai-tutor-host');
+          const shadow = host && host.shadowRoot;
+          if (shadow) {
+            const input = shadow.querySelector('textarea');
+            const launcher = shadow.querySelector('.launcher');
+            const panel = shadow.querySelector('.panel');
+            if (panel) panel.classList.add('open');
+            if (launcher) { launcher.style.display = 'none'; launcher.setAttribute('aria-expanded', 'true'); }
+            if (input) {
+              input.value = prompt;
+              input.dispatchEvent(new Event('input', { bubbles: true }));
+              setTimeout(() => { input.focus(); }, 60);
+            }
+            return;
+          }
+          if (status) {
+            status.hidden = false;
+            status.textContent = 'Không mở được AI chat. Hãy tải lại trang rồi thử lại.';
+          }
+        });
+        actions.append(lookup, askAiBtn);
+        card.append(main, meta, actions);
         list.appendChild(card);
       }
       if (!filtered.length) {

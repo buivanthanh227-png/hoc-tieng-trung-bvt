@@ -16,15 +16,15 @@ function sourceFunction(signature, endMarker) {
   return html.slice(start, end + 2);
 }
 
-test('primary navigation preserves the 17 legacy menus and adds integrated Menu 18', () => {
+test('primary navigation preserves the 17 learning menus and removes Menu 18', () => {
   const nav = html.match(/<nav id="main-tabs"[\s\S]*?<\/nav>/)?.[0];
   assert.ok(nav, 'primary navigation must exist');
   const buttons = [...nav.matchAll(/<button\b[^>]*class="[^"]*\btab\b[^"]*"[^>]*data-tab="([^"]+)"/g)];
-  assert.equal(buttons.length, 18);
-  assert.deepEqual(buttons.map((match) => Number(nav.slice(match.index).match(/<span class="tab-number"[^>]*>(\d+)<\/span>/)?.[1])), Array.from({ length: 18 }, (_, index) => index + 1));
-  assert.match(nav, /data-tab="companion"/);
-  assert.match(html, /<section id="panel-companion"/);
-  assert.match(html, /id="companion-frame"/);
+  assert.equal(buttons.length, 17);
+  assert.deepEqual(buttons.map((match) => Number(nav.slice(match.index).match(/<span class="tab-number"[^>]*>(\d+)<\/span>/)?.[1])), Array.from({ length: 17 }, (_, index) => index + 1));
+  assert.doesNotMatch(nav, /data-tab="companion"/);
+  assert.doesNotMatch(html, /<section id="panel-companion"/);
+  assert.doesNotMatch(html, /id="companion-frame"/);
 });
 
 test('the page loads exactly one current Menu 3 runtime and no retired runtime URL', () => {
@@ -90,16 +90,16 @@ test('Menu 3 and the legacy practice translation are never shown as two active p
 });
 
 test('the browser title and share titles use the same current release title', () => {
-  const title = 'Học Tiếng Trung BVT — Từ điển và công cụ luyện tập · V42.10.24';
+  const title = 'HỌC TIẾNG TRUNG BVT-V43.0';
   assert.ok(html.includes(`<title>${title}</title>`));
   assert.ok(html.includes(`<meta property="og:title" content="${title}">`));
   assert.ok(html.includes(`<meta name="twitter:title" content="${title}">`));
 });
 
-test('slogan and all 18 menu labels remain readable text without decorative menu icons', () => {
+test('slogan and all 17 menu labels remain readable text without decorative menu icons', () => {
   assert.ok(html.includes('<span>HỌC THÊM MỘT NGÔN NGỮ</span> <span>SỐNG THÊM MỘT CUỘC ĐỜI</span>'));
   const nav = html.match(/<nav id="main-tabs"[\s\S]*?<\/nav>/)?.[0] || '';
-  assert.equal((nav.match(/class="tab(?: active)?"/g) || []).length, 18);
+  assert.equal((nav.match(/class="tab(?: active)?"/g) || []).length, 17);
   assert.doesNotMatch(nav, /class="tab-icon/);
   const dictionaryButton = nav.match(/<button class="tab active" data-tab="dict"[\s\S]*?<\/button>/)?.[0] || '';
   const dictionaryLabel = [...dictionaryButton.matchAll(/<span class="tab-label-line[^\"]*"[^>]*>([\s\S]*?)<\/span>/g)].map(match => match[1]).join(' ');

@@ -72,9 +72,13 @@ test('modal speech controls use a private data attribute, isolated from the page
   assert.doesNotMatch(modal, /querySelectorAll\('\[data-speak\]'\)/);
 });
 
-test('deployment production verification checks the isolated Menu 3 speech attributes', () => {
+test('packaged Menu 3 runtime keeps the isolated speech attributes', () => {
   const workflow = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'deploy-pages.yml'), 'utf8');
-  assert.match(workflow, /'data-menu3-speak="zh"'/);
-  assert.match(workflow, /'data-menu3-speak="vi"'/);
-  assert.doesNotMatch(workflow, /'data-speak="(?:zh|vi)"'/);
+  // The deploy workflow packages the pinned Menu 3 runtime; the isolation
+  // attributes themselves must ship in that runtime (the pre-696c47d
+  // post-deploy curl verification was removed from the workflow).
+  assert.ok(workflow.includes('cp menu3-pinyin-fix-v42.10.24.js'), 'Menu 3 runtime must be packaged');
+  assert.match(runtime, /data-menu3-speak="zh"/);
+  assert.match(runtime, /data-menu3-speak="vi"/);
+  assert.doesNotMatch(runtime, /data-speak="(?:zh|vi)"/);
 });

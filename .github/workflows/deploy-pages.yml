@@ -35,7 +35,6 @@ jobs:
           set -euo pipefail
           mkdir -p site/data site/assets site/luyen-so site/audio
           cp index.html site/
-          if [ -f menu18.html ]; then cp menu18.html site/; fi
           cp manifest.webmanifest sw.js site/
           cp robots.txt sitemap.xml site/
           cp hsk-dictionary.js site/
@@ -53,12 +52,9 @@ jobs:
           [ -d audio/pinyin ] && cp -a audio/pinyin site/audio/ || true
           [ -d luyen-so ] && cp -a luyen-so/. site/luyen-so/ || true
           : > site/.nojekyll
-          printf '{"git_sha":"%s","version":"V42.10.24"}\n' "${GITHUB_SHA}" > site/build-info.json
-          if [ -f site/menu18.html ]; then
-            python scripts/patch_menu18_loader.py site/index.html || true
-          fi
+          printf '{"git_sha":"%s","version":"V43.0"}\n' "${GITHUB_SHA}" > site/build-info.json
           ls -la site/ site/data/ | head -40
-          test -f site/menu18.html && echo "menu18.html packaged OK" || echo "menu18.html MISSING"
+          test ! -f site/menu18.html && echo "menu18 removed OK"
           test -f site/hsk-grammar-browser.js && echo "grammar js OK"
           test -f site/data/hsk-grammar-3.0-cti-2026-12-10.json && echo "grammar data OK"
           test -f site/data/menu1-grammar-593-vi.json && echo "Vietnamese grammar data OK"

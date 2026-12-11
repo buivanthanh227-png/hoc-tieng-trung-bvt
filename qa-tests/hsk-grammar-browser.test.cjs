@@ -14,9 +14,7 @@ const sourceFixture = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hsk-gramm
 const grammarBuilder = fs.readFileSync(path.join(ROOT, 'scripts/build_hsk_grammar.py'), 'utf8');
 const browserJs = fs.readFileSync(path.join(ROOT, 'hsk-grammar-browser.js'), 'utf8');
 const browserCss = fs.readFileSync(path.join(ROOT, 'hsk-grammar-browser.css'), 'utf8');
-const embeddedMatch = indexHtml.match(/<script id="companion-embedded" type="text\/plain">([^<]+)<\/script>/);
-assert.ok(embeddedMatch, 'Menu 18 embedded app must exist');
-const embedded = Buffer.from(embeddedMatch[1].trim(), 'base64').toString('utf8');
+assert.doesNotMatch(indexHtml, /<script id="companion-embedded" type="text\/plain">/);
 
 test('HSK grammar source and deployment builder preserve the official 593-record structure', () => {
   const expected = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50, '7-9': 134 };
@@ -110,29 +108,12 @@ test('Menu 1 has three tab cards and mutually exclusive tabpanels', () => {
   assert.ok(!indexHtml.includes("const targets={dict:'dict-advanced-search'"));
 });
 
-test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into its authenticated bot', () => {
-  assert.ok(embedded.includes('id="hsk-grammar-browser" data-ai-target="menu18"'));
-  assert.ok(embedded.includes('id="hsk-grammar-levels"'));
-  assert.ok(embedded.includes('id="hsk-grammar-scope"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211g'));
-  assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
-  assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
-  assert.ok(embedded.includes('form.requestSubmit()'));
-  assert.ok(browserJs.includes("root.dataset.aiTarget === 'menu18'"));
+test('HSK grammar prompt preserves blank source labels and 593 scope totals remain intact', () => {
+  assert.ok(!browserJs.includes("root.dataset.aiTarget === 'menu18'"));
+  assert.ok(!browserJs.includes('BVTMenu18AskGrammar'));
   assert.ok(browserJs.includes('Mục phân loại ngữ pháp'), 'Rows whose source grammar cell is blank must still show their original category/detail rather than an invented structure');
   assert.ok(browserJs.includes('để trống trong nguồn CTI'), 'The AI prompt must not silently invent a missing source grammar expression');
   assert.ok(browserJs.includes('const sourceGrammar = String(record.grammar || \'\').trim() || \'(để trống trong nguồn CTI)\''), 'The AI request must carry the explicit source-empty state separately from its explanatory label');
-  assert.ok(!embedded.includes('service_role'));
-  assert.ok(!embedded.includes('SUPABASE_SECRET_KEY'));
-});
-
-test('Menu 18 embedded module parses and HSK scope totals are calculated from the same grammar data', () => {
-  const moduleMatch = embedded.match(/<script type="module">([\s\S]*?)<\/script>/);
-  assert.ok(moduleMatch, 'Menu 18 authenticated module exists');
-  const moduleCode = moduleMatch[1].replace(/^\s*import\s+[\s\S]*?;\s*/, '');
-  const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
-  assert.doesNotThrow(() => new AsyncFunction(moduleCode));
 
   const counts = { 1: 70, 2: 78, 3: 96, 4: 95, 5: 70, 6: 50, '7-9': 134 };
   const sum = (...levels) => levels.reduce((total, level) => total + counts[level], 0);

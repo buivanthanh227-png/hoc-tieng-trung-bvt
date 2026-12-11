@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
+const vm = require('node:vm');
 const hsk = require('../hsk-dictionary.js');
 
 const root = path.join(__dirname, '..');
@@ -220,7 +221,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211d"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-menu1-tablookup-20261212l'/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu1-ai-vocab-20261212'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261211f/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3\.0-20261211h/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
@@ -230,6 +231,137 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
   assert.match(runtime, /lookupInTab11/);
   assert.match(runtime, /TRA TRONG TỪ ĐIỂN/);
+  assert.match(runtime, /Hỏi AI về cách dùng/);
+  assert.match(html, /\.hsk-word-actions\{[^}]*display:flex/);
+  assert.match(html, /\.hsk-ask-ai-button\{/);
+});
+
+test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pass exact word context', async () => {
+  const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
+  function createEl(tag) {
+    const el = {
+      tagName: tag.toUpperCase(),
+      className: '',
+      textContent: '',
+      title: '',
+      type: '',
+      value: '',
+      disabled: false,
+      hidden: false,
+      dataset: {},
+      style: {},
+      attributes: {},
+      children: [],
+      listeners: {},
+      classList: {
+        _set: new Set(),
+        add(c) { this._set.add(c); },
+        contains(c) { return this._set.has(c); }
+      },
+      setAttribute(k, v) { this.attributes[k] = String(v); },
+      append(...nodes) { this.children.push(...nodes); },
+      appendChild(node) { this.children.push(node); return node; },
+      replaceChildren() { this.children = []; },
+      addEventListener(type, fn) { (this.listeners[type] = this.listeners[type] || []).push(fn); },
+      focus() { this.focused = true; },
+      dispatchEvent() { return true; }
+    };
+    return el;
+  }
+  const elements = {
+    'hsk-vocabulary-browser': createEl('details'),
+    'hsk-search': createEl('input'),
+    'hsk-status': createEl('div'),
+    'hsk-result-count': createEl('span'),
+    'hsk-vocabulary-list': createEl('div'),
+    'hsk-page-label': createEl('span'),
+    'hsk-prev-page-top': createEl('button'),
+    'hsk-next-page-top': createEl('button'),
+    'hsk-prev-page': createEl('button'),
+    'hsk-next-page': createEl('button')
+  };
+  const levelBtn = createEl('button');
+  levelBtn.dataset.hskLevel = '一级';
+  elements['hsk-vocabulary-browser'].querySelectorAll = (sel) => {
+    if (sel === '[data-hsk-level]') return [levelBtn];
+    if (sel === '[data-hsk-prev]') return [elements['hsk-prev-page-top'], elements['hsk-prev-page']];
+    if (sel === '[data-hsk-next]') return [elements['hsk-next-page-top'], elements['hsk-next-page']];
+    return [];
+  };
+  const openedPrompts = [];
+  const shadowInput = createEl('textarea');
+  const shadowLauncher = createEl('button');
+  const shadowPanel = createEl('section');
+  const tutorHost = {
+    shadowRoot: {
+      querySelector(sel) {
+        if (sel === 'textarea') return shadowInput;
+        if (sel === '.launcher') return shadowLauncher;
+        if (sel === '.panel') return shadowPanel;
+        return null;
+      }
+    }
+  };
+  const sampleRecords = Array.from({ length: 11000 }, (_, i) => ({
+    id: String(i + 1),
+    word: i === 0 ? '爱' : (i === 1 ? '本1' : '词' + i),
+    pinyin: i === 0 ? 'ài' : (i === 1 ? 'běn' : 'cí'),
+    cixing: '动',
+    levelName: '一级'
+  }));
+  const docMock = {
+    getElementById(id) {
+      if (id === 'bvt-ai-tutor-host') return tutorHost;
+      return elements[id] || null;
+    },
+    querySelectorAll() { return []; },
+    createElement: createEl
+  };
+  const sandbox = {
+    window: null,
+    document: docMock,
+    dictionary: [
+      ['爱', '愛', 'ài', 'yêu; thích'],
+      ['本', '本', 'běn', 'quyển; gốc']
+    ],
+    localStorage: { setItem() {}, getItem() { return null; } },
+    fetch: async () => ({ ok: true, status: 200, json: async () => ({ records: sampleRecords }) }),
+    Event: function (name) { this.type = name; },
+    CustomEvent: function (name, opts) { this.type = name; this.detail = opts && opts.detail; },
+    dispatchEvent() {},
+    setTimeout(fn) { fn(); },
+    console
+  };
+  sandbox.window = sandbox;
+  sandbox.BVTAiChat = { open(prompt) { openedPrompts.push(prompt); } };
+  vm.runInNewContext(runtime, sandbox, { filename: 'hsk-dictionary.js' });
+
+  levelBtn.listeners.click[0]();
+  await new Promise(r => setTimeout(r, 20));
+
+  const cards = elements['hsk-vocabulary-list'].children;
+  assert.equal(cards.length, 10);
+  const secondCardActions = cards[1].children[3];
+  assert.equal(secondCardActions.className, 'hsk-word-actions');
+  assert.equal(secondCardActions.children[0].textContent, 'TRA TRONG TỪ ĐIỂN');
+  assert.equal(secondCardActions.children[1].textContent, 'Hỏi AI về cách dùng');
+
+  secondCardActions.children[1].listeners.click[0]();
+  assert.equal(openedPrompts.length, 1);
+  assert.match(openedPrompts[0], /- Chữ Hán: 本/);
+  assert.match(openedPrompts[0], /- Pinyin: běn/);
+  assert.match(openedPrompts[0], /- Nghĩa tiếng Việt: quyển; gốc/);
+  assert.match(openedPrompts[0], /- Cấp độ HSK: 一级/);
+  assert.doesNotMatch(openedPrompts[0], /爱/);
+
+  delete sandbox.BVTAiChat;
+  const firstCardActions = cards[0].children[3];
+  firstCardActions.children[1].listeners.click[0]();
+  assert.equal(shadowPanel.classList.contains('open'), true);
+  assert.equal(shadowLauncher.style.display, 'none');
+  assert.match(shadowInput.value, /- Chữ Hán: 爱/);
+  assert.match(shadowInput.value, /- Pinyin: ài/);
+  assert.match(shadowInput.value, /- Nghĩa tiếng Việt: yêu; thích/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
