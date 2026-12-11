@@ -191,8 +191,17 @@ test('Gui lien tiep qua ask(): hang doi tuan tu, khong mat tin (widget that)', a
   assert.equal(calls[1].body.message, 'Cau 2');
   assert.ok(Array.isArray(calls[1].body.history) && calls[1].body.history.length >= 2);
 });
-test('Dong va mo lai widget qua API van gui duoc (widget that)', async () => {
-test('Menu 1.2 prompt dung tu/Pinyin/nghia sau Dot 1-2', async () => {
+test('Dong va mo lai widget qua API van gui duoc (widget that)', { timeout: 30000 }, async () => {
+  const { fetchImpl, calls } = makeFetchOk('OK2');
+  const { sandbox, shadowRoot } = loadWidget(fetchImpl);
+  const panel = shadowRoot.querySelector('.panel');
+  sandbox.BVTAiChat.open();
+  assert.equal(panel.classList.contains('open'), true);
+  await sandbox.BVTAiChat.ask('Hoi sau khi mo lai');
+  assert.equal(calls.length, 1);
+  assert.equal(panel.classList.contains('open'), true);
+});
+test('Menu 1.2 prompt dung tu/Pinyin/nghia sau Dot 1-2', { timeout: 30000 }, async () => {
   const hsk = require('../hsk-dictionary.js');
   const cvdict = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
   const vocab = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hsk-3.0-cti-2026-12-05.json'), 'utf8'));
@@ -218,7 +227,7 @@ test('Menu 1.2 prompt dung tu/Pinyin/nghia sau Dot 1-2', async () => {
   const browserJs = fs.readFileSync(path.join(ROOT, 'hsk-dictionary.js'), 'utf8');
   assert.ok(browserJs.includes('BVTAiChat.ask') || browserJs.includes('.ask(prompt)'));
 });
-test('Menu 1.3 prompt dung cau truc/Pinyin/nghia VI, toi da 5 vi du', async () => {
+test('Menu 1.3 prompt dung cau truc/Pinyin/nghia VI, toi da 5 vi du', { timeout: 30000 }, async () => {
   const viData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-vi.json'), 'utf8'));
   const rec = viData.records.find(r => Array.isArray(r.examples) && r.examples.length >= 5) || viData.records[0];
   assert.ok(rec);
@@ -235,7 +244,7 @@ test('Menu 1.3 prompt dung cau truc/Pinyin/nghia VI, toi da 5 vi du', async () =
   assert.equal(calls.length, 1);
   assert.ok(calls[0].body.message.includes('Pinyin:'));
 });
-test('Widget chua khoi tao: chua co BVTAiChat truoc khi nap widget', async () => {
+test('Widget chua khoi tao: chua co BVTAiChat truoc khi nap widget', { timeout: 30000 }, async () => {
   const sandbox = { window: null };
   sandbox.window = sandbox;
   assert.equal(sandbox.BVTAiChat, undefined);
@@ -244,14 +253,4 @@ test('Widget chua khoi tao: chua co BVTAiChat truoc khi nap widget', async () =>
   assert.equal(typeof loaded.sandbox.BVTAiChat.ask, 'function');
   await loaded.sandbox.BVTAiChat.ask('Sau khi khoi tao');
   assert.equal(calls.length, 1);
-});
-
-  const { fetchImpl, calls } = makeFetchOk('OK2');
-  const { sandbox, shadowRoot } = loadWidget(fetchImpl);
-  const panel = shadowRoot.querySelector('.panel');
-  sandbox.BVTAiChat.open();
-  assert.equal(panel.classList.contains('open'), true);
-  await sandbox.BVTAiChat.ask('Hoi sau khi mo lai');
-  assert.equal(calls.length, 1);
-  assert.equal(panel.classList.contains('open'), true);
 });
