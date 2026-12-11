@@ -77,12 +77,136 @@
     return index;
   }
 
+  function glossScore(row, recordWord) {
+    const gloss = String(row[3] || '').trim();
+    const lower = gloss.toLowerCase();
+    let score = 0;
+    if (/^·?\s*họ\s*\[/.test(lower)) score -= 100;
+    if (/^·?\s*biến thể/.test(lower)) score -= 70;
+    if (/^viết tắt của/.test(lower)) score -= 60;
+    if (/^xem\s/.test(lower)) score -= 80;
+    if (/^dùng trong\s/.test(lower)) score -= 60;
+    if (gloss.startsWith('·')) score += 20;
+    if (/^[A-ZÀ-ỸĀ-ſ]/.test(String(row[2] || '').trim())) score -= 5;
+    if (normalizeWord(row[0]) === recordWord) score += 5;
+    else if (normalizeWord(row[1]) === recordWord) score += 2;
+    return score;
+  }
+
+  function primarySense(gloss) {
+    return normalizeSearch(gloss).split(/[;·]/)[0].replace(/\(.*$/, '').trim();
+  }
+
+  function stripToneMarks(value) {
+    return normalizePinyin(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function pinyinSyllables(value) {
+    return String(value || '').toLowerCase()
+      .replace(/u:/g, 'v').replace(/ü/g, 'v')
+      .normalize('NFD').replace(/u\u0308/g, 'v')
+      .split(/[\s\-·/’']+/).filter(Boolean)
+      .map(syl => syl.replace(/[^\p{L}\p{N}\u0300-\u036f]/gu, ''));
+  }
+
+  function toneMarkValue(mark) {
+    return { '\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4 }[mark] || 5;
+  }
+
+  function syllableTone(syl) {
+    const m = String(syl || '').normalize('NFD').match(/[\u0300-\u036f]/);
+    return m ? toneMarkValue(m[0]) : 5;
+  }
+
+  function pinyinLetterTokens(value) {
+    const s = String(value || '').toLowerCase()
+      .replace(/u:/g, 'v').replace(/ü/g, 'v')
+      .normalize('NFD').replace(/u\u0308/g, 'v')
+      .replace(/[\s\-·/’']/g, '')
+      .replace(/[^\p{L}\p{N}\u0300-\u036f]/gu, '');
+    const tokens = [];
+    for (const ch of s) {
+      if (/[\u0300-\u036f]/.test(ch)) {
+        if (tokens.length && !tokens[tokens.length - 1].toneMark) tokens[tokens.length - 1].toneMark = ch;
+      } else {
+        tokens.push({ base: ch.normalize('NFD').replace(/[\u0300-\u036f]/g, ''), toneMark: '' });
+      }
+    }
+    return tokens;
+  }
+
+  function alignPinyin(hskValue, cvValue) {
+    const tokens = pinyinLetterTokens(hskValue);
+    const cvSyllables = pinyinSyllables(cvValue);
+    if (!tokens.length || !cvSyllables.length) return null;
+    const bases = cvSyllables.map(stripToneMarks);
+    if (bases.reduce((sum, b) => sum + b.length, 0) !== tokens.length) return null;
+    const diffs = [];
+    let pos = 0;
+    for (let i = 0; i < bases.length; i++) {
+      const slice = tokens.slice(pos, pos + bases[i].length);
+      if (slice.map(t => t.base).join('') !== bases[i]) return null;
+      pos += bases[i].length;
+      const hskToneToken = slice.find(t => t.toneMark);
+      const hskTone = hskToneToken ? toneMarkValue(hskToneToken.toneMark) : 5;
+      const cvTone = syllableTone(cvSyllables[i]);
+      if (hskTone === cvTone) continue;
+      let kind = 'other';
+      if (bases[i] === 'r' && i === bases.length - 1) kind = 'erhua';
+      else if (bases[i] === 'bu' && ((hskTone === 2 && cvTone === 4) || (hskTone === 4 && cvTone === 2))) kind = 'bu';
+      else if (bases[i] === 'yi' && cvTone === 1 && hskTone !== 1) kind = 'yi';
+      else if (hskTone === 5 || cvTone === 5) kind = 'neutral';
+      diffs.push({ index: i, base: bases[i], hskTone, cvTone, kind });
+    }
+    return { diffs, kinds: [...new Set(diffs.map(d => d.kind))] };
+  }
+
   function findExactGloss(record, index) {
     const candidates = index && index.get(normalizeWord(record && record.word));
     if (!candidates || !candidates.length) return null;
     const pinyin = normalizePinyin(record.pinyin);
     if (!pinyin) return null;
-    return candidates.find(row => normalizePinyin(row[2]) === pinyin) || null;
+    const recordWord = normalizeWord(record.word);
+    const exact = candidates.filter(row => normalizePinyin(row[2]) === pinyin);
+    if (exact.length) {
+      if (exact.length === 1) return exact[0];
+      const scoredExact = exact.map((row, order) => ({ row, order, score: glossScore(row, recordWord) }));
+      scoredExact.sort((a, b) => b.score - a.score || a.order - b.order);
+      const bestExactScore = scoredExact[0].score;
+      const tiedExact = scoredExact.filter(item => item.score === bestExactScore).map(item => item.row);
+      if (tiedExact.length > 1 && new Set(tiedExact.map(row => primarySense(row[3]))).size > 1) {
+        if (record && typeof record === 'object') record.glossStatus = 'needs_review';
+        return null;
+      }
+      return tiedExact[0];
+    }
+    const alternatives = String(record.pinyin || '').split('/').map(x => x.trim()).filter(Boolean);
+    const acceptable = [];
+    let hasAlignment = false;
+    candidates.forEach((row, order) => {
+      let best = null;
+      for (const alt of (alternatives.length ? alternatives : [record.pinyin])) {
+        const aligned = alignPinyin(alt, row[2]);
+        if (!aligned) continue;
+        hasAlignment = true;
+        if (aligned.kinds.includes('other')) continue;
+        if (!best || aligned.diffs.length < best.diffs.length) best = { row, order, diffs: aligned.diffs, kinds: aligned.kinds };
+      }
+      if (best) acceptable.push(best);
+    });
+    if (!acceptable.length) {
+      if (hasAlignment && record && typeof record === 'object') record.glossStatus = 'needs_review';
+      return null;
+    }
+    const scored = acceptable.map(item => ({ ...item, score: glossScore(item.row, recordWord) - item.diffs.length * 10 }));
+    scored.sort((a, b) => b.score - a.score || a.order - b.order);
+    const bestScore = scored[0].score;
+    const tied = scored.filter(item => item.score === bestScore).map(item => item.row);
+    if (tied.length > 1 && new Set(tied.map(row => primarySense(row[3]))).size > 1) {
+      if (record && typeof record === 'object') record.glossStatus = 'needs_review';
+      return null;
+    }
+    return tied[0];
   }
 
   function filterRecords(records, level, query, dictionaryIndex) {
@@ -139,7 +263,6 @@
     const doc = win.document;
     const details = doc.getElementById('hsk-vocabulary-browser');
     if (!details || details.dataset.hskBound === 'true') return;
-    details.dataset.hskBound = 'true';
 
     const levelButtons = Array.from(details.querySelectorAll('[data-hsk-level]'));
     const searchInput = doc.getElementById('hsk-search');
@@ -149,7 +272,9 @@
     const prevButtons = Array.from(details.querySelectorAll('[data-hsk-prev]'));
     const nextButtons = Array.from(details.querySelectorAll('[data-hsk-next]'));
     const pageLabel = doc.getElementById('hsk-page-label');
+    // Không đánh dấu đã bound khi DOM chưa đủ: lần gọi init() sau phải có cơ hội gắn lại.
     if (![searchInput, status, count, list, pageLabel].every(Boolean) || !levelButtons.length || !prevButtons.length || !nextButtons.length) return;
+    details.dataset.hskBound = 'true';
 
     let records = null;
     let ordinalByRecord = new Map();
@@ -227,7 +352,22 @@
         appendText(list, 'p', 'hsk-empty', 'Nhấn một nút HSK phía trên để xem từ vựng.');
         return;
       }
-      if (!records) return;
+      if (!records) {
+        if (status && !status.hidden && /Không tải được danh sách HSK/.test(status.textContent || '')) {
+          list.replaceChildren();
+          const retry = doc.createElement('button');
+          retry.type = 'button';
+          retry.className = 'btn secondary tiny hsk-retry-button';
+          retry.dataset.hskRetry = 'true';
+          retry.textContent = 'Thử tải lại';
+          retry.addEventListener('click', () => { loadData().catch(() => {}); });
+          const holder = doc.createElement('p');
+          holder.className = 'hsk-empty';
+          holder.appendChild(retry);
+          list.appendChild(holder);
+        }
+        return;
+      }
       const index = ensureDictionaryIndex();
       const filtered = filterRecords(records, selectedLevel, searchInput.value, index);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
@@ -248,9 +388,10 @@
         appendText(main, 'div', 'hsk-word-hanzi', record.word);
         appendText(main, 'div', 'hsk-word-pinyin', record.pinyin);
         const gloss = findExactGloss(record, index);
-        const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss?.[3] || 'Chưa khớp nghĩa');
-        meaning.title = gloss?.[3] || 'Chưa có nghĩa khớp chính xác trong CVDICT.';
-        if (!gloss) meaning.setAttribute('aria-label', 'Chưa có nghĩa khớp chính xác trong CVDICT');
+        const needsReview = !gloss && record.glossStatus === 'needs_review';
+        const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss?.[3] || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa khớp nghĩa'));
+        meaning.title = gloss?.[3] || (needsReview ? 'Có nhiều nghĩa khớp chính xác, cần rà soát trước khi chọn nghĩa chính.' : 'Chưa có nghĩa khớp chính xác trong CVDICT.');
+        if (!gloss) meaning.setAttribute('aria-label', needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa khớp chính xác trong CVDICT');
         const meta = doc.createElement('div');
         meta.className = 'hsk-word-meta';
         const level = LEVELS.find(item => item.key === primaryLevel(record.levelName));
@@ -272,7 +413,7 @@
         askAiBtn.addEventListener('click', () => {
           const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
           const pinyin = String(record.pinyin || '');
-          const meaningVi = String(gloss?.[3] || 'Chưa có nghĩa tiếng Việt trong dữ liệu');
+          const meaningVi = String(gloss?.[3] || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa tiếng Việt trong dữ liệu'));
           const hskLevel = String(record.levelName || '');
           const prompt = [
             'Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:',
@@ -288,29 +429,33 @@
             '',
             'Giải thích bằng tiếng Việt dễ hiểu, ưu tiên ví dụ phù hợp với cấp độ HSK của người học.'
           ].join('\n');
-          if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') {
-            win.BVTAiChat.open(prompt);
-            return;
-          }
-          const host = doc.getElementById('bvt-ai-tutor-host');
-          const shadow = host && host.shadowRoot;
-          if (shadow) {
-            const input = shadow.querySelector('textarea');
-            const launcher = shadow.querySelector('.launcher');
-            const panel = shadow.querySelector('.panel');
-            if (panel) panel.classList.add('open');
-            if (launcher) { launcher.style.display = 'none'; launcher.setAttribute('aria-expanded', 'true'); }
-            if (input) {
-              input.value = prompt;
-              input.dispatchEvent(new Event('input', { bubbles: true }));
-              setTimeout(() => { input.focus(); }, 60);
+          const findAsk = () => {
+            const from = (target) => target && target.BVTAiChat && typeof target.BVTAiChat.ask === 'function'
+              ? () => target.BVTAiChat.ask(prompt)
+              : (target && target.BVTAiChat && typeof target.BVTAiChat.open === 'function'
+                ? () => target.BVTAiChat.open(prompt) : null);
+            let found = from(win);
+            if (!found) { try { found = from(win.parent); } catch (_) {} }
+            return found;
+          };
+          const immediate = findAsk();
+          if (immediate) { immediate(); return; }
+          // Widget có thể chưa nạp xong (script defer): chờ tối đa ~3 giây rồi mới báo lỗi.
+          let waited = 0;
+          const poll = () => {
+            const ask = findAsk();
+            if (ask) { ask(); return; }
+            waited += 100;
+            if (waited >= 3000) {
+              if (status) {
+                status.hidden = false;
+                status.textContent = 'Không mở được AI chat. Hãy tải lại trang rồi thử lại.';
+              }
+              return;
             }
-            return;
-          }
-          if (status) {
-            status.hidden = false;
-            status.textContent = 'Không mở được AI chat. Hãy tải lại trang rồi thử lại.';
-          }
+            setTimeout(poll, 100);
+          };
+          setTimeout(poll, 100);
         });
         actions.append(lookup, askAiBtn);
         card.append(main, meta, actions);
@@ -342,7 +487,8 @@
         }).catch(error => {
           loadPromise = null;
           status.hidden = false;
-          status.textContent = 'Không tải được danh sách HSK. Hãy kiểm tra kết nối rồi mở lại mục này.';
+          status.textContent = 'Không tải được danh sách HSK. Hãy kiểm tra kết nối rồi thử lại.';
+          Promise.resolve().then(() => render());
           throw error;
         });
       }

@@ -63,7 +63,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
-  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'"))
+  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('res.ok'));
@@ -145,7 +145,7 @@ test('Service worker caches the public grammar assets with the updated revision'
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
-  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'));
+  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'));
 });
 
 test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {
@@ -191,7 +191,7 @@ test('Menu 1 uses the Vietnamese 593-record data for category and search combina
   assert.ok(api);
   for (let attempt = 0; attempt < 20 && api.getRecordCount() !== 593; attempt += 1) await new Promise(resolve => setTimeout(resolve, 5));
   assert.equal(api.getRecordCount(), 593);
-  assert.equal(viData.records.reduce((total, record) => total + record.examples.length, 0), 2059);
+  assert.equal(viData.records.reduce((total, record) => total + record.examples.length, 0), 2057);
 
   const requiredCategories = {
     '词类 › 代词 › 人称代词': [9,77,158,412,463],
@@ -262,4 +262,48 @@ test('Menu 1 uses the Vietnamese 593-record data for category and search combina
   assert.equal(api.getFilteredCount(), 593);
   assert.ok(api.getCategoryPrefixes().includes('词类 › 代词 › 人称代词'));
   assert.ok(viDataText.length > 500000);
+});
+
+test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note nguon dung thuc te', () => {
+  const viData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-vi.json'), 'utf8'));
+  const progress = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-progress.json'), 'utf8'));
+  const ids = viData.records.map(r => r.id);
+  assert.equal(viData.records.length, 593);
+  assert.equal(new Set(ids).size, 593, 'ID khong trung');
+  assert.deepEqual([...ids].sort((a, b) => a - b), Array.from({ length: 593 }, (_, i) => i + 1), 'ID 1..593 khong mat');
+  assert.equal(viData.records.reduce((n, r) => n + r.examples.length, 0), 2057);
+  const byId = (id) => viData.records.find(r => r.id === id);
+  assert.equal(byId(475).reviewStatus, 'completed');
+  assert.equal(byId(476).reviewStatus, 'completed');
+  assert.equal(byId(475).examples.length, 12, '475 ghep vi du 1+2 thanh mot cau');
+  assert.equal(byId(476).examples.length, 68, '476 ghep vi du 14+15 thanh mot cau');
+  assert.match(byId(475).examples[0].zh, /不见得不高雅，不见得不严肃，而那些所谓的非通俗小说，也并非都是精品。$/);
+  assert.match(byId(475).examples[0].pinyin, /bú jiàn dé bù gāoyǎ, bú jiàn dé bù yánsù, ér nàxiē/);
+  assert.match(byId(475).examples[0].vi, /tiểu thuyết bình dân cũng không nhất thiết thiếu thanh nhã hay nghiêm túc/);
+  assert.match(byId(476).examples[13].zh, /这哪里还是一个贫穷落后的小村庄，分明是一个世外桃源！$/);
+  assert.match(byId(476).examples[13].pinyin, /Zhè nǎlǐ háishi yí gè pínqióng luòhòu de xiǎo cūnzhuāng, fēnmíng shì/);
+  assert.match(byId(476).examples[13].vi, /Đây còn đâu là một ngôi làng nghèo lạc hậu\? Rõ ràng là một chốn riêng thoát tục!$/);
+  assert.ok(byId(475).examples.every(e => /[。！？“”]$/.test(e.zh.trim())), '475 khong con vi du ket thuc bang dau phay');
+  assert.ok(byId(476).examples.every(e => /[。！？“”]$/.test(e.zh.trim())), '476 khong con vi du bi cat giua cau');
+  const completed = viData.records.filter(r => r.reviewStatus === 'completed');
+  const needsReview = viData.records.filter(r => r.reviewStatus === 'needs_review');
+  assert.equal(progress.totalItems, 593);
+  assert.equal(progress.completedItems, completed.length);
+  assert.equal(progress.needsReviewItems, needsReview.length);
+  assert.equal(progress.completedItems + progress.needsReviewItems + progress.pendingItems + progress.inProgressItems, 593);
+  assert.deepEqual([...progress.completedIds].sort((a, b) => a - b), completed.map(r => r.id).sort((a, b) => a - b));
+  assert.deepEqual([...progress.needsReviewIds].sort((a, b) => a - b), needsReview.map(r => r.id).sort((a, b) => a - b));
+  assert.equal(progress.totalExamples, 2057);
+  assert.equal(progress.completedExamples, completed.reduce((n, r) => n + r.examples.length, 0));
+  assert.equal(viData.metadata.totalItems, 593);
+  assert.equal(viData.metadata.completedItems, completed.length);
+  assert.ok(indexHtml.includes('bản dữ liệu hiện có giải thích tiếng Việt cho từng cấu trúc'));
+  assert.ok(indexHtml.includes('bản dịch tiếng Việt cho từng câu ví dụ'));
+  assert.ok(!indexHtml.includes('chưa có bản dịch/giải thích tiếng Việt được biên soạn'));
+  // Placeholder chi o file sinh luc deploy; nguon duoc xac minh qua builder + workflow, khong tu tao nguon.
+  assert.equal(grammarFileText, 'PLACEHOLDER_WILL_REPLACE');
+  assert.ok(grammarBuilder.includes('https://raw.githubusercontent.com/ofou/hsk/main/'));
+  const workflow = fs.readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8');
+  assert.ok(workflow.includes('python scripts/build_hsk_grammar.py data/hsk-grammar-3.0-cti-2026-12-10.json'));
+  assert.ok(workflow.includes('assert len(d["records"])==593'));
 });

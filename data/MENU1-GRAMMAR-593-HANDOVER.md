@@ -6,12 +6,12 @@ Nguồn chuẩn: nhánh `data/hsk-grammar-3.0-593`, file `data/hsk-grammar-3.0-c
 
 - Ngày cập nhật: 2026-12-12.
 - Tổng cấu trúc: 593.
-- Tổng câu ví dụ: 2059.
+- Tổng câu ví dụ: 2057.
 - Cấu trúc completed: 589.
 - Cấu trúc needs_review: 4.
 - Cấu trúc pending: 0.
 - Cấu trúc in_progress: 0.
-- Câu ví dụ completed: 1927.
+- Câu ví dụ completed: 1925.
 - Câu ví dụ chưa completed (thuộc 4 ID needs_review): 132.
 - Nguồn số liệu: `tools/validate_menu1_grammar_593.py` đếm trực tiếp trường `reviewStatus` trong `menu1-grammar-593-vi.json`; khớp với metadata của file dữ liệu và `menu1-grammar-593-progress.json` (`completedIds`/`needsReviewIds`).
 

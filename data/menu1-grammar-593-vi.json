@@ -4,9 +4,9 @@
     "sourceBranch": "data/hsk-grammar-3.0-593",
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
-    "totalExamples": 2059,
+    "totalExamples": 2057,
     "completedItems": 589,
-    "completedExamples": 1927,
+    "completedExamples": 1925,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -15666,14 +15666,9 @@
       "grammarVi": "Nhóm phó từ phủ định diễn tả không nhất định, tuyệt đối không, không có cách nào, không cần, không còn điều gì để bàn hay lời ngăn cấm mang tính văn viết.",
       "examples": [
         {
-          "zh": "文学上的分类只反映文学作品的特点而非价值的高低，通俗小说不见得不高雅，",
-          "pinyin": "Wénxué shàng de fēnlèi zhǐ fǎnyìng wénxué zuòpǐn de tèdiǎn ér fēi jiàzhí de gāo dī, tōngsú xiǎoshuō bú jiàn dé bù gāoyǎ,",
-          "vi": "Phân loại trong văn học chỉ phản ánh đặc điểm của tác phẩm, chứ không phải phản ánh giá trị cao thấp; tiểu thuyết bình dân"
-        },
-        {
-          "zh": "不见得不严肃，而那些所谓的非通俗小说，也并非都是精品。",
-          "pinyin": "Bú jiàn dé bù yánsù, ér nàxiē suǒwèi de fēi tōngsú xiǎoshuō, yě bìng fēi dōu shì jīngpǐn.",
-          "vi": "cũng không nhất thiết thiếu thanh nhã hay nghiêm túc, còn những tác phẩm mà người ta gọi là phi đại chúng cũng không nhất thiết đều là tác phẩm tinh tuyển."
+          "zh": "文学上的分类只反映文学作品的特点而非价值的高低，通俗小说不见得不高雅，不见得不严肃，而那些所谓的非通俗小说，也并非都是精品。",
+          "pinyin": "Wénxué shàng de fēnlèi zhǐ fǎnyìng wénxué zuòpǐn de tèdiǎn ér fēi jiàzhí de gāo dī, tōngsú xiǎoshuō bú jiàn dé bù gāoyǎ, bú jiàn dé bù yánsù, ér nàxiē suǒwèi de fēi tōngsú xiǎoshuō, yě bìng fēi dōu shì jīngpǐn.",
+          "vi": "Phân loại trong văn học chỉ phản ánh đặc điểm của tác phẩm, chứ không phải phản ánh giá trị cao thấp; tiểu thuyết bình dân cũng không nhất thiết thiếu thanh nhã hay nghiêm túc, còn những tác phẩm mà người ta gọi là phi đại chúng cũng không nhất thiết đều là tác phẩm tinh tuyển."
         },
         {
           "zh": "这件事非常麻烦，你就是让比我厉害十倍的人去办，也不见得能办成。",
@@ -15811,14 +15806,9 @@
           "vi": "Tôi rõ ràng nhìn thấy anh ta lấy một tờ giấy từ văn phòng, nhưng anh ta cứ không chịu thừa nhận."
         },
         {
-          "zh": "平坦宽阔的水泥路，稳重气派的小洋房，四周群山环绕，溪水潺潺。这哪里还是",
-          "pinyin": "Píngtǎn kuānhkuò de shuǐní lù, wěnzhòng qìpài de xiǎo yángfáng, sìzhōu qúnshān huánrào, xīshuǐ chánchán. Zhè nǎlǐ háishi",
-          "vi": "Con đường xi măng phẳng, rộng rãi, ngôi nhà nhỏ kiên cố, đàng hoàng, quanh xa núi rừng bao bọc, dòng suối róc rách. Đây còn đâu là"
-        },
-        {
-          "zh": "一个贫穷落后的小村庄，分明是一个世外桃源！",
-          "pinyin": "Yí gè pínqióng luòhòu de xiǎo cūnzhuāng, fēnmíng shì yí gè shìwài táoyuán!",
-          "vi": "một ngôi làng nghèo lạc hậu? Rõ ràng là một chốn riêng thoát tục!"
+          "zh": "平坦宽阔的水泥路，稳重气派的小洋房，四周群山环绕，溪水潺潺。这哪里还是一个贫穷落后的小村庄，分明是一个世外桃源！",
+          "pinyin": "Píngtǎn kuānhkuò de shuǐní lù, wěnzhòng qìpài de xiǎo yángfáng, sìzhōu qúnshān huánrào, xīshuǐ chánchán. Zhè nǎlǐ háishi yí gè pínqióng luòhòu de xiǎo cūnzhuāng, fēnmíng shì yí gè shìwài táoyuán!",
+          "vi": "Con đường xi măng phẳng, rộng rãi, ngôi nhà nhỏ kiên cố, đàng hoàng, quanh xa núi rừng bao bọc, dòng suối róc rách. Đây còn đâu là một ngôi làng nghèo lạc hậu? Rõ ràng là một chốn riêng thoát tục!"
         },
         {
           "zh": "他真是个精明能干的小伙子，怪不得厂长这么器重他。",

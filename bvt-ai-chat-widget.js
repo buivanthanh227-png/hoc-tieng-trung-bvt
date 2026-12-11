@@ -603,6 +603,28 @@
     return prepared;
   }
 
+  let askQueue = Promise.resolve();
+  function enqueueAsk(text) {
+    const run = askQueue.then(async () => {
+      for (let attempt = 0; attempt < 1000 && conversation.isBusy(); attempt++) {
+        await new Promise(resolve => setTimeout(resolve, 50));
+      }
+      return conversation.send(text, []);
+    });
+    askQueue = run.then(() => undefined, () => undefined);
+    return run;
+  }
+  window.BVTAiChat = {
+    open: function () { setOpen(true); },
+    isOpen: function () { return panel.classList.contains('open'); },
+    ask: function (prompt) {
+      const text = String(prompt == null ? '' : prompt).trim();
+      if (!text) return Promise.resolve(false);
+      setOpen(true);
+      return enqueueAsk(text);
+    }
+  };
+
   async function sendMessage() {
     const text = input.value.trim();
     if ((!text && !pendingFiles.length) || conversation.isBusy() || preparingFiles) return;

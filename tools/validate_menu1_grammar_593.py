@@ -25,8 +25,8 @@ def main():
         if missing: errors.append(f"Missing IDs: {sorted(missing)[:20]}...")
         if dupes: errors.append(f"Duplicate IDs: {dupes}")
     total_ex = sum(len(r.get("examples", [])) for r in records)
-    if total_ex != 2059:
-        errors.append(f"Expected 2059 examples, got {total_ex}")
+    if total_ex != 2057:
+        errors.append(f"Expected 2057 examples, got {total_ex}")
     status_counts = Counter(r.get("reviewStatus", "unknown") for r in records)
     print("Status counts:", dict(status_counts))
     completed = [r for r in records if r.get("reviewStatus") == "completed"]

@@ -1,6 +1,6 @@
 (function (win, doc) {
   'use strict';
-  const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d';
+  const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e';
   const PAGE_SIZE = 10;
   const LEVELS = [
     { value: 'all', label: 'Tất cả', count: 593 },
@@ -90,7 +90,7 @@
     return scopeLevels(selected, includeLower).reduce((sum, level) => sum + (LEVEL_COUNTS[String(level)] || 0), 0);
   }
   function buildAiPrompt(record) {
-    const examples = normalizeExamples(record).map((example, index) => (index + 1) + '. ' + exampleZh(example) + (examplePinyin(example) ? ' / ' + examplePinyin(example) : '') + (exampleVi(example) ? ' — ' + exampleVi(example) : '')).join('\n');
+    const examples = normalizeExamples(record).slice(0, 5).map((example, index) => (index + 1) + '. ' + exampleZh(example) + (examplePinyin(example) ? ' / ' + examplePinyin(example) : '') + (exampleVi(example) ? ' — ' + exampleVi(example) : '')).join('\n');
     const category = categoryKey(record);
     const sourceGrammar = String(record.grammar || '').trim() || '(để trống trong nguồn CTI)';
     return [
@@ -98,6 +98,8 @@
       'Không cần dịch lại câu ví dụ nếu đã có phiên âm/nghĩa; tập trung cấu trúc, điều kiện dùng, lưu ý.',
       'Cấp độ: ' + levelLabel(record.level),
       'Mục: ' + (record.grammar || category),
+      'Pinyin: ' + (String(record.grammarPinyin || '').trim() || '(không có)'),
+      'Nghĩa tiếng Việt: ' + (String(record.grammarVi || '').trim() || '(không có)'),
       'Nội dung ô ngữ pháp gốc: ' + sourceGrammar,
       'Nhóm: ' + category,
       'Gợi ý nhóm (VI): ' + categoryViHint(record),
@@ -107,27 +109,27 @@
   }
   function askAi(record) {
     const prompt = buildAiPrompt(record);
-    if (win.BVTAiChat && typeof win.BVTAiChat.open === 'function') { win.BVTAiChat.open(prompt); return; }
-    try {
-      if (win.parent && win.parent !== win && win.parent.BVTAiChat && typeof win.parent.BVTAiChat.open === 'function') {
-        win.parent.BVTAiChat.open(prompt);
-        setStatus('Đã gửi câu hỏi cách dùng sang AI chat.', false);
-        return;
-      }
-    } catch (e) {}
-    const host = doc.getElementById('bvt-ai-tutor-host');
-    const shadow = host && host.shadowRoot;
-    if (shadow) {
-      const input = shadow.querySelector('textarea');
-      const launcher = shadow.querySelector('.launcher');
-      const panel = shadow.querySelector('.panel');
-      if (panel) panel.classList.add('open');
-      if (launcher) { launcher.style.display = 'none'; launcher.setAttribute('aria-expanded', 'true'); }
-      if (input) { input.value = prompt; input.dispatchEvent(new Event('input', { bubbles: true })); setTimeout(function () { input.focus(); }, 60); }
-      setStatus('Đã mở AI chat đa năng để hỏi cách dùng.', false);
-      return;
-    }
-    setStatus('Không mở được AI chat. Hãy hard refresh trang.', true);
+    const findAsk = () => {
+      const from = (target) => target && target.BVTAiChat && typeof target.BVTAiChat.ask === 'function'
+        ? () => target.BVTAiChat.ask(prompt)
+        : (target && target.BVTAiChat && typeof target.BVTAiChat.open === 'function'
+          ? () => target.BVTAiChat.open(prompt) : null);
+      let found = from(win);
+      if (!found) { try { found = from(win.parent); } catch (_) {} }
+      return found;
+    };
+    const immediate = findAsk();
+    if (immediate) { immediate(); return; }
+    // Widget có thể chưa nạp xong (script defer): chờ tối đa ~3 giây rồi mới báo lỗi.
+    let waited = 0;
+    const poll = () => {
+      const ask = findAsk();
+      if (ask) { ask(); setStatus('Đã gửi câu hỏi cách dùng sang AI chat.', false); return; }
+      waited += 100;
+      if (waited >= 3000) { setStatus('Không mở được AI chat. Hãy hard refresh trang.', true); return; }
+      setTimeout(poll, 100);
+    };
+    setTimeout(poll, 100);
   }
   let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', selectedStructure = 'all', query = '', page = 1, loadPromise = null;
   const list = $('#hsk-grammar-results'), status = $('#hsk-grammar-status'), count = $('#hsk-grammar-count');

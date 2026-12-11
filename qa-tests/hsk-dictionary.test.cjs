@@ -333,7 +333,7 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
     console
   };
   sandbox.window = sandbox;
-  sandbox.BVTAiChat = { open(prompt) { openedPrompts.push(prompt); } };
+  sandbox.BVTAiChat = { ask(prompt) { openedPrompts.push(prompt); return Promise.resolve(true); } };
   vm.runInNewContext(runtime, sandbox, { filename: 'hsk-dictionary.js' });
 
   levelBtn.listeners.click[0]();
@@ -355,13 +355,13 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   assert.doesNotMatch(openedPrompts[0], /爱/);
 
   delete sandbox.BVTAiChat;
+  sandbox.parent = sandbox;
   const firstCardActions = cards[0].children[3];
   firstCardActions.children[1].listeners.click[0]();
-  assert.equal(shadowPanel.classList.contains('open'), true);
-  assert.equal(shadowLauncher.style.display, 'none');
-  assert.match(shadowInput.value, /- Chữ Hán: 爱/);
-  assert.match(shadowInput.value, /- Pinyin: ài/);
-  assert.match(shadowInput.value, /- Nghĩa tiếng Việt: yêu; thích/);
+  // Không còn fallback ghi đè textarea: khi chưa có BVTAiChat.ask thì chỉ báo trạng thái.
+  assert.equal(shadowPanel.classList.contains('open'), false);
+  assert.equal(shadowInput.value, '');
+  assert.match(elements['hsk-status'].textContent || '', /Không mở được AI chat|tải lại trang/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {
@@ -370,15 +370,157 @@ test('CVDICT gloss coverage is exact and does not infer meanings for mismatched 
   let exact = 0;
   let noHanzi = 0;
   let noExactPinyin = 0;
+  let needsReview = 0;
   for (const record of data.records) {
     if (hsk.findExactGloss(record, index)) exact += 1;
+    else if (record.glossStatus === 'needs_review') needsReview += 1;
     else if (!index.has(hsk.normalizeWord(record.word))) noHanzi += 1;
     else noExactPinyin += 1;
   }
-  assert.deepEqual({ exact, noHanzi, noExactPinyin }, { exact: 10727, noHanzi: 12, noExactPinyin: 261 });
+  assert.deepEqual({ exact, noHanzi, noExactPinyin, needsReview }, { exact: 10974, noHanzi: 12, noExactPinyin: 5, needsReview: 9 });
+});
+
+test('primary gloss picks the common HSK sense over surname/variant first rows (real CVDICT data)', () => {
+  const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
+  const index = hsk.buildDictionaryIndex(cvdict);
+  const byWord = (word, pinyin) => data.records.find(record => record.word === word && record.pinyin === pinyin);
+  const cases = [
+    { record: byWord('车', 'chē'), forbidden: 'họ [Che1]', expect: 'xe' },
+    { record: byWord('国', 'guó'), forbidden: 'họ [Guo2]', expect: 'quốc gia' },
+    { record: byWord('百', 'bǎi'), forbidden: 'họ [Bai3]', expect: 'một trăm' },
+    { record: byWord('大学', 'dàxué'), forbidden: 'Tứ thư', expect: 'trường đại học' },
+    { record: byWord('和1', 'hé'), forbidden: 'biến thể cũ', expect: 'cùng với' }
+  ];
+  for (const { record, forbidden, expect } of cases) {
+    assert.ok(record, 'HSK record should exist for ' + forbidden);
+    const gloss = hsk.findExactGloss(record, index);
+    assert.ok(gloss, 'a primary gloss should be selected for ' + record.word);
+    assert.doesNotMatch(String(gloss[3] || ''), new RegExp(forbidden.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+    assert.ok(String(gloss[3]).includes(expect), record.word + ' should prefer "' + expect + '", got: ' + gloss[3]);
+  }
+  const andRecord = byWord('和2', 'hé');
+  const andGloss = hsk.findExactGloss(andRecord, index);
+  assert.ok(andGloss && String(andGloss[3]).includes('hài hoà'), '和2 (adjective) should keep the common combined gloss');
+});
+
+test('tier-2 matching covers tone sandhi, neutral tone, erhua and slash readings without guessing polyphones', () => {
+  const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
+  const index = hsk.buildDictionaryIndex(cvdict);
+  const glossOf = (word, pinyin) => {
+    const record = data.records.find(r => r.word === word && r.pinyin === pinyin);
+    assert.ok(record, 'HSK record should exist for ' + word + ' ' + pinyin);
+    return hsk.findExactGloss(record, index);
+  };
+  // Bu sandhi: HSK bú -> CVDICT bù.
+  assert.equal(glossOf('不要', 'búyào')[2], 'bù yào');
+  assert.ok(String(glossOf('不要', 'búyào')[3]).includes('đừng'));
+  // Yi sandhi: HSK yí/yì -> CVDICT yī.
+  assert.equal(glossOf('一半', 'yíbàn')[2], 'yī bàn');
+  assert.equal(glossOf('一样', 'yíyàng')[2], 'yī yàng');
+  // Neutral tone: HSK full tone -> CVDICT neutral final syllable.
+  assert.equal(glossOf('学生', 'xuéshēng')[2], 'xué sheng');
+  assert.ok(String(glossOf('学生', 'xuéshēng')[3]).includes('học sinh'));
+  assert.equal(glossOf('回来', 'huílái')[2], 'huí lai');
+  // Erhua split as a separate CVDICT syllable.
+  assert.equal(glossOf('一点儿', 'yìdiǎnr')[2], 'yī diǎn r');
+  assert.equal(glossOf('一会儿', 'yíhuìr')[2], 'yī huì r');
+  // Slash alternative readings: only try the listed readings, never strip tones globally.
+  assert.equal(glossOf('谁', 'shéi/shuí')[2], 'shéi');
+  assert.ok(String(glossOf('谁', 'shéi/shuí')[3]).includes('ai'));
+  assert.equal(glossOf('熟', 'shú/shóu')[2], 'shú');
+  // Ordinary tone difference remains unmatched rather than guessed.
+  const download = data.records.find(r => r.word === '下载');
+  assert.equal(hsk.findExactGloss(download, index), null);
+  assert.equal(download.glossStatus, 'needs_review');
+  // Polyphone ambiguity is never resolved by stripping tones and taking the first row.
+  const zhi = data.records.find(r => r.word === '只' && r.pinyin === 'zhī');
+  assert.equal(hsk.findExactGloss(zhi, index), null);
+  assert.equal(zhi.glossStatus, 'needs_review');
+  // Segmentally different readings stay unmatched.
+  assert.equal(hsk.findExactGloss(data.records.find(r => r.word === '血'), index), null);
+  assert.equal(hsk.findExactGloss(data.records.find(r => r.word === '标识'), index), null);
 });
 
 test('CTI part-of-speech codes have Vietnamese labels while retaining their official code', () => {
   assert.equal(hsk.formatPartOfSpeech('名、（动）'), 'danh từ (名) · động từ （动）');
   assert.equal(hsk.formatPartOfSpeech('拟声、前缀'), 'từ tượng thanh (拟声) · tiền tố (前缀)');
+});
+
+function menu12Sandbox(fetchImpl, omitList) {
+  const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
+  const createEl = (tag) => ({
+    tagName: (tag || 'div').toUpperCase(), className: '', textContent: '', title: '', value: '', disabled: false,
+    hidden: false, dataset: {}, style: {}, attributes: {}, children: [], listeners: {},
+    classList: { _set: new Set(), add(c) { this._set.add(c); }, contains(c) { return this._set.has(c); } },
+    setAttribute(k, v) { this.attributes[k] = String(v); },
+    append(...n) { this.children.push(...n); }, appendChild(n) { this.children.push(n); return n; },
+    replaceChildren() { this.children = []; },
+    addEventListener(t, fn) { (this.listeners[t] = this.listeners[t] || []).push(fn); },
+    focus() {}, dispatchEvent() { return true; }, click() {}
+  });
+  const elements = {
+    'hsk-vocabulary-browser': createEl('section'), 'hsk-search': createEl('input'), 'hsk-status': createEl('div'),
+    'hsk-result-count': createEl('span'), 'hsk-page-label': createEl('span'),
+    'hsk-prev-page-top': createEl('button'), 'hsk-next-page-top': createEl('button'),
+    'hsk-prev-page': createEl('button'), 'hsk-next-page': createEl('button')
+  };
+  if (!omitList) elements['hsk-vocabulary-list'] = createEl('div');
+  const levelBtn = createEl('button'); levelBtn.dataset.hskLevel = '一级';
+  elements['hsk-vocabulary-browser'].querySelectorAll = (sel) => {
+    if (sel === '[data-hsk-level]') return [levelBtn];
+    if (sel === '[data-hsk-prev]') return [elements['hsk-prev-page-top'], elements['hsk-prev-page']];
+    if (sel === '[data-hsk-next]') return [elements['hsk-next-page-top'], elements['hsk-next-page']];
+    return [];
+  };
+  const docMock = { getElementById(id) { return elements[id] || null; }, querySelectorAll() { return []; }, createElement: (t) => createEl(t) };
+  const sandbox = {
+    window: null, document: docMock, dictionary: [['爱', '愛', 'ài', 'yêu; thích']],
+    localStorage: { setItem() {}, getItem() { return null; } }, fetch: fetchImpl,
+    Event: function (n) { this.type = n; }, CustomEvent: function (n, o) { this.type = n; this.detail = o && o.detail; },
+    dispatchEvent() {}, setTimeout, console
+  };
+  sandbox.window = sandbox;
+  return { runtime, createEl, elements, levelBtn, sandbox };
+}
+const menu12Records = () => Array.from({ length: 11000 }, (_, i) => ({
+  id: String(i + 1), word: i === 0 ? '爱' : '词' + i, pinyin: i === 0 ? 'ài' : 'cí', cixing: '动', levelName: '一级'
+}));
+
+test('Menu 1.2 init chua du DOM khong danh dau bound va gan lai duoc', async () => {
+  const h = menu12Sandbox(async () => ({ ok: true, status: 200, json: async () => ({ records: menu12Records() }) }), true);
+  assert.doesNotThrow(() => vm.runInNewContext(h.runtime, h.sandbox, { filename: 'hsk-dictionary.js' }));
+  assert.equal(h.elements['hsk-vocabulary-browser'].dataset.hskBound, undefined);
+  assert.equal(h.sandbox.__selectHskBrowserLevel, undefined);
+  h.elements['hsk-vocabulary-list'] = h.createEl('div');
+  assert.doesNotThrow(() => h.sandbox.BVT_HSK_DICTIONARY.init(h.sandbox));
+  assert.equal((h.levelBtn.listeners.click || []).length, 1);
+  h.levelBtn.listeners.click[0]();
+  await new Promise(r => setTimeout(r, 30));
+  assert.equal(h.elements['hsk-vocabulary-list'].children.length, 10);
+  assert.equal(h.elements['hsk-status'].hidden, true);
+  assert.equal(h.elements['hsk-status'].textContent, '');
+});
+
+test('Menu 1.2 tai that bai co nut Thu tai lai hoat dong', async () => {
+  let calls = 0;
+  const h = menu12Sandbox(async () => {
+    calls++;
+    if (calls === 1) return { ok: false, status: 500, json: async () => ({}) };
+    return { ok: true, status: 200, json: async () => ({ records: menu12Records() }) };
+  }, false);
+  assert.doesNotThrow(() => vm.runInNewContext(h.runtime, h.sandbox, { filename: 'hsk-dictionary.js' }));
+  h.levelBtn.listeners.click[0]();
+  await new Promise(r => setTimeout(r, 30));
+  assert.equal(calls, 1);
+  assert.match(h.elements['hsk-status'].textContent, /Không tải được danh sách HSK/);
+  const holder = h.elements['hsk-vocabulary-list'].children[0];
+  assert.ok(holder && holder.children[0]);
+  assert.equal(holder.children[0].textContent, 'Thử tải lại');
+  assert.equal(holder.children[0].dataset.hskRetry, 'true');
+  holder.children[0].listeners.click[0]();
+  await new Promise(r => setTimeout(r, 40));
+  assert.equal(calls, 2);
+  assert.equal(h.elements['hsk-vocabulary-list'].children.length, 10);
+  assert.equal(h.elements['hsk-status'].hidden, true);
+  assert.equal(h.elements['hsk-status'].textContent, '');
 });
