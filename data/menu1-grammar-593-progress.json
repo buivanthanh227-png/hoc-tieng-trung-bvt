@@ -1,10 +1,10 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 130,
+  "completedItems": 140,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 463,
+  "pendingItems": 453,
   "completedIds": [
     1,
     2,
@@ -135,11 +135,7 @@
     127,
     128,
     129,
-    130
-  ],
-  "needsReviewIds": [],
-  "inProgressIds": [],
-  "pendingIds": [
+    130,
     131,
     132,
     133,
@@ -149,7 +145,11 @@
     137,
     138,
     139,
-    140,
+    140
+  ],
+  "needsReviewIds": [],
+  "inProgressIds": [],
+  "pendingIds": [
     141,
     142,
     143,
@@ -604,31 +604,23 @@
     592,
     593
   ],
-  "completedExamples": 357,
-  "pendingExamples": 1702,
+  "completedExamples": 383,
+  "pendingExamples": 1676,
   "lastBatch": {
-    "batchNumber": 11,
+    "batchNumber": 12,
     "ids": [
-      121,
-      122,
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      129,
-      130
+      131,
+      140
     ],
     "items": 10,
-    "examples": 30,
+    "examples": 26,
     "status": "completed"
   },
-  "nextBatchStartId": 131,
+  "nextBatchStartId": 141,
   "lastUpdated": "2026-12-11",
   "issues": [
     "ID 26 giữ nguyên ký hiệu phân biệt呢1/呢2/呢3 trong chữ Hán nguồn; ký hiệu không được đọc như số trong Pinyin.",
     "ID 129: câu ví dụ dùng 有 trước tuổi/giá có tính khẩu ngữ; đã dịch sát nghĩa và ghi chú cách diễn đạt phổ biến hơn trong phần giải thích."
   ],
-  "notes": "Đã hoàn thiện thủ công IDs 1–130; đối chiếu chữ Hán, ID, thứ tự và số lượng ví dụ theo nguồn."
+  "notes": "Đã biên soạn thủ công IDs 1–140; đối chiếu ID, cấu trúc chữ Hán, câu ví dụ và thứ tự theo nguồn."
 }
