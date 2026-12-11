@@ -1,10 +1,10 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 120,
+  "completedItems": 130,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 473,
+  "pendingItems": 463,
   "completedIds": [
     1,
     2,
@@ -125,11 +125,7 @@
     117,
     118,
     119,
-    120
-  ],
-  "needsReviewIds": [],
-  "inProgressIds": [],
-  "pendingIds": [
+    120,
     121,
     122,
     123,
@@ -139,7 +135,11 @@
     127,
     128,
     129,
-    130,
+    130
+  ],
+  "needsReviewIds": [],
+  "inProgressIds": [],
+  "pendingIds": [
     131,
     132,
     133,
@@ -604,30 +604,31 @@
     592,
     593
   ],
-  "completedExamples": 327,
-  "pendingExamples": 1732,
+  "completedExamples": 357,
+  "pendingExamples": 1702,
   "lastBatch": {
-    "batchNumber": 10,
+    "batchNumber": 11,
     "ids": [
-      111,
-      112,
-      113,
-      114,
-      115,
-      116,
-      117,
-      118,
-      119,
-      120
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
     ],
     "items": 10,
-    "examples": 28,
+    "examples": 30,
     "status": "completed"
   },
-  "nextBatchStartId": 121,
+  "nextBatchStartId": 131,
   "lastUpdated": "2026-12-11",
   "issues": [
-    "ID 26 giữ nguyên ký hiệu phân biệt呢1/呢2/呢3 trong chữ Hán nguồn; ký hiệu không được đọc như số trong Pinyin."
+    "ID 26 giữ nguyên ký hiệu phân biệt呢1/呢2/呢3 trong chữ Hán nguồn; ký hiệu không được đọc như số trong Pinyin.",
+    "ID 129: câu ví dụ dùng 有 trước tuổi/giá có tính khẩu ngữ; đã dịch sát nghĩa và ghi chú cách diễn đạt phổ biến hơn trong phần giải thích."
   ],
-  "notes": "Đã hoàn thiện thủ công IDs 1–120; đối chiếu chữ Hán, ID, thứ tự và số lượng ví dụ theo nguồn."
+  "notes": "Đã hoàn thiện thủ công IDs 1–130; đối chiếu chữ Hán, ID, thứ tự và số lượng ví dụ theo nguồn."
 }
