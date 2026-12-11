@@ -101,3 +101,9 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 - Hoàn thành thêm 10 cấu trúc; tổng 290/593.
 - Ví dụ đã chú giải: 951/2.059.
 - Tiếp tục từ ID 291. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
+
+
+## Cập nhật 2026-12-11 — IDs 291–300
+- Hoàn thành thêm 10 cấu trúc; tổng 300/593.
+- Ví dụ đã chú giải: 978/2.059.
+- Tiếp tục từ ID 301. Giữ nguyên nút Hỏi AI Chat đa năng ở Menu 1 và AI Chatbot ở Menu 18; không thay đổi giao diện/runtime.
