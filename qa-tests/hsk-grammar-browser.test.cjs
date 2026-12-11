@@ -62,7 +62,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211j'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211h'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -73,6 +73,11 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserJs.includes('record.grammarVi'));
   assert.ok(browserJs.includes('hsk-grammar-lookup-pinyin'));
   assert.ok(browserJs.includes('hsk-grammar-lookup-vi'));
+  const grammarCardTemplate = browserJs.slice(browserJs.indexOf('function renderItem('), browserJs.indexOf('function applyFilters()'));
+  assert.ok(!grammarCardTemplate.includes('hsk-grammar-category'), 'Grammar card should not repeat the category breadcrumb');
+  assert.ok(!grammarCardTemplate.includes('hsk-grammar-id'), 'Grammar card should not repeat the ID as #number');
+  assert.ok(grammarCardTemplate.includes('hsk-grammar-ordinal'), 'Grammar card must retain the colored ordinal badge');
+  assert.ok(grammarCardTemplate.includes('hsk-grammar-level-tag'), 'Grammar card must retain the HSK level tag');
   assert.ok(!browserJs.includes('Câu ví dụ đã có phiên âm và nghĩa gợi ý.'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-pinyin'));
   assert.ok(browserCss.includes('.hsk-grammar-lookup-vi'));
@@ -149,7 +154,7 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211g'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211h'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211j'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'));
 });

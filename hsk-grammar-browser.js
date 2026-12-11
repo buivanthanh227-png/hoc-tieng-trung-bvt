@@ -237,8 +237,7 @@
     return '<article class="hsk-grammar-item" data-grammar-id="' + escapeHtml(record.id) + '">' +
       '<div class="hsk-grammar-item-meta"><span class="hsk-grammar-ordinal">' + escapeHtml(record.id) + '</span>' +
       '<span class="hsk-grammar-level-tag" data-grammar-level-tag="' + escapeHtml(String(record.level)) + '">' + escapeHtml(levelLabel(record.level)) + '</span>' +
-      '<span class="hsk-grammar-category" lang="zh">' + escapeHtml(cat || 'Ngữ pháp') + '</span>' +
-      '<span class="hsk-grammar-id">#' + escapeHtml(record.id) + '</span></div>' +
+      '</div>' +
       '<h4 class="hsk-grammar-form" lang="zh">' + escapeHtml(grammarLabel) + '</h4>' +
       '<div class="hsk-grammar-lookup-pinyin" lang="zh-Latn">' + escapeHtml(record.grammarPinyin || '') + '</div>' +
       '<div class="hsk-grammar-lookup-vi">' + escapeHtml(record.grammarVi || catVi || 'Chưa có nghĩa tiếng Việt trong dữ liệu nguồn') + '</div>' +
