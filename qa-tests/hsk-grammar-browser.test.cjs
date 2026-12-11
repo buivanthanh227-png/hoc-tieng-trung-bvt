@@ -61,8 +61,8 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211k'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211j'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211k'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -94,6 +94,9 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserJs.includes('function render()'));
   assert.ok(browserJs.includes("structureList.hidden = selectedStructure !== 'all' || document.activeElement !== structureSearch"), 'Selecting a grammar must close the suggestion list even after mobile input blur');
   assert.ok(browserJs.includes("selectedCard.scrollIntoView({ behavior: 'smooth', block: 'start' })"), 'Selecting a grammar must scroll its card into view');
+  assert.ok(browserJs.includes("root.classList.toggle('has-selected-grammar', selectedStructure !== 'all')"), 'Selected grammar must collapse the search field');
+  assert.ok(browserJs.includes("changeSearch.addEventListener('click'"), 'User must be able to reopen search without clearing the current card unexpectedly');
+  assert.ok(browserCss.includes('.has-selected-grammar .hsk-grammar-filters > label[for="hsk-grammar-structure-search"]{display:none}'), 'Mobile search field must be hidden while a grammar is selected');
   assert.ok(browserCss.includes('scroll-margin-top:110px'), 'Selected grammar card must clear the sticky mobile header when scrolled into view');
   assert.ok(!browserJs.includes('supabase'));
   assert.ok(!browserJs.includes('signInWithPassword'));
@@ -161,8 +164,8 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211j'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211k'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211k'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211e'));
 });
 

@@ -98,3 +98,9 @@
 #hsk-grammar-browser .hsk-grammar-structure-option .hsk-grammar-structure-hanzi{padding:2px 6px;border-radius:6px;background:#fff1f2;color:#b42318;font-size:14px;font-weight:850;overflow-wrap:anywhere}
 #hsk-grammar-browser .hsk-grammar-structure-option .hsk-grammar-structure-pinyin{padding:2px 5px;border-radius:6px;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:700;overflow-wrap:anywhere}
 #hsk-grammar-browser .hsk-grammar-structure-option .hsk-grammar-structure-category{color:#64748b;font-size:10px;}
+
+
+/* On selection, collapse the search field so it cannot occupy the mobile viewport above the chosen grammar. */
+#hsk-grammar-browser.has-selected-grammar .hsk-grammar-filters > label[for="hsk-grammar-structure-search"]{display:none}
+#hsk-grammar-browser #hsk-grammar-change-search{display:inline-flex;align-items:center;justify-content:center;min-height:36px;margin:0 0 10px}
+#hsk-grammar-browser #hsk-grammar-change-search[hidden]{display:none}

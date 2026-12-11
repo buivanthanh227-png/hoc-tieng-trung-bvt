@@ -134,7 +134,7 @@
   let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', selectedStructure = 'all', query = '', page = 1, loadPromise = null;
   const list = $('#hsk-grammar-results'), status = $('#hsk-grammar-status'), count = $('#hsk-grammar-count');
   const pageLabel = $('#hsk-grammar-page'), search = $('#hsk-grammar-search'), category = $('#hsk-grammar-category'), structure = $('#hsk-grammar-structure'), scopeHost = $('#hsk-grammar-scope');
-  const structureSearch = $('#hsk-grammar-structure-search'), structureList = $('#hsk-grammar-structure-list'), structureClear = $('#hsk-grammar-structure-clear');
+  const structureSearch = $('#hsk-grammar-structure-search'), structureList = $('#hsk-grammar-structure-list'), structureClear = $('#hsk-grammar-structure-clear'), changeSearch = $('#hsk-grammar-change-search');
   function setStatus(message, isError) {
     if (!status) return; status.textContent = message || ''; status.classList.toggle('is-error', !!isError);
   }
@@ -301,6 +301,8 @@
         query = '';
       }
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
+      root.classList.toggle('has-selected-grammar', selectedStructure !== 'all');
+      if (changeSearch) changeSearch.hidden = selectedStructure === 'all';
       applyFilters();
       // Show the selected grammar card immediately; this is especially important on narrow mobile screens.
       if (structureList) structureList.hidden = true;
@@ -337,18 +339,31 @@
     });
   }
   if (structureClear) structureClear.addEventListener('click', () => {
-    selectedStructure = 'all';
+    // Clear the typed query without unexpectedly clearing a selected grammar card.
+    if (selectedStructure !== 'all') return;
     query = '';
     if (structureSearch) structureSearch.value = '';
     structureClear.hidden = true;
     if (structureList) structureList.hidden = true;
     applyFilters();
   });
+  if (changeSearch) changeSearch.addEventListener('click', () => {
+    selectedStructure = 'all';
+    query = '';
+    if (structureSearch) structureSearch.value = '';
+    if (structureClear) structureClear.hidden = true;
+    if (structureList) structureList.hidden = true;
+    root.classList.remove('has-selected-grammar');
+    changeSearch.hidden = true;
+    applyFilters();
+    if (structureSearch) structureSearch.focus();
+  });
   const reset = $('#hsk-grammar-reset');
   if (reset) reset.addEventListener('click', () => {
     selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; selectedStructure = 'all'; query = '';
     if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all';
     if (structureSearch) structureSearch.value = ''; if (structureList) structureList.hidden = true; if (structureClear) structureClear.hidden = true;
+    root.classList.remove('has-selected-grammar'); if (changeSearch) changeSearch.hidden = true;
     applyFilters();
   });
   renderLevelButtons(); loadData();
