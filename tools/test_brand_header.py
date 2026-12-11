@@ -22,7 +22,7 @@ if h.count('class="brand-flag"')!=2: raise SystemExit('Expected exactly two orig
 if h.count('class="brand-slogan"')!=1: raise SystemExit('Expected one original slogan container.')
 if 'id="count-pill"' in h or 'Tổng số từ vựng:' in h:
  raise SystemExit('Duplicate dictionary total remains in the Menu 1 heading.')
-if 'id="dict-status"' not in h or 'mục từ từ ' not in h:
+if 'id="dict-status"' not in h or 'window.__menu1DictionaryLoaded=function(count,sourceName)' not in h or 'window.__menu1DictionaryLoadedCount' not in h:
  raise SystemExit('The lower dictionary status no longer reports the loaded vocabulary count.')
 if '\\\\n@media' in h or '\\\\n</head>' in h: raise SystemExit('Literal escaped newline corrupted the responsive CSS.')
 if 'bvt-brand-banner' in h or 'bvt-brand-flag' in h: raise SystemExit('Duplicate/legacy banner overlay remains.')
