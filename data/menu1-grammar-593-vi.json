@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 280,
-    "completedExamples": 931,
+    "completedItems": 290,
+    "completedExamples": 951,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -8874,21 +8874,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "再也不/没……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zàiyě bù/méi……",
+      "grammarVi": "再也不…… biểu thị từ nay về sau sẽ không còn thực hiện hành động hoặc có trạng thái đó nữa; 再也没…… thường nói về việc từ một mốc trong quá khứ đến nay chưa từng xảy ra. 再也 nhấn mạnh sự chấm dứt hoàn toàn.",
       "examples": [
         {
           "zh": "我保证今后再也不迟到了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bǎozhèng jīnhòu zàiyě bù chídào le.",
+          "vi": "Tôi đảm bảo từ nay về sau sẽ không đi muộn nữa."
         },
         {
           "zh": "大学毕业以后，我再也没见过他。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàxué bìyè yǐhòu, wǒ zàiyě méi jiànguo tā.",
+          "vi": "Sau khi tốt nghiệp đại học, tôi không gặp lại anh ấy lần nào nữa."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8899,21 +8899,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "怎么都/也+不/没……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zěnme dōu/yě + bù/méi……",
+      "grammarVi": "怎么都/也不…… hoặc 怎么都/也没…… nhấn mạnh dù thử bằng cách nào hay trong hoàn cảnh nào thì kết quả phủ định vẫn không thay đổi, nghĩa là “thế nào cũng không/không tài nào”.",
       "examples": [
         {
           "zh": "他们跑了好几家医院，怎么也没查出孩子生病的原因。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen pǎo le hǎo jǐ jiā yīyuàn, zěnme yě méi chá chū háizi shēngbìng de yuányīn.",
+          "vi": "Họ đã chạy đến mấy bệnh viện mà vẫn không thể tìm ra nguyên nhân đứa trẻ bị bệnh."
         },
         {
           "zh": "尽管每天细心照顾，可阳台上的花怎么都不开。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jǐnguǎn měitiān xìxīn zhàogù, kě yángtái shàng de huā zěnme dōu bù kāi.",
+          "vi": "Dù ngày nào cũng chăm sóc cẩn thận, những bông hoa ngoài ban công vẫn không chịu nở."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8924,21 +8924,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "为了……而……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèile……ér……",
+      "grammarVi": "为了……而…… nêu mục đích hoặc lý tưởng mà chủ thể hướng tới; 而 nối mục đích với hành động thực hiện để đạt mục đích đó. Thường dịch “vì/để… mà…”.",
       "examples": [
         {
           "zh": "为了梦想而努力的人值得我们学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèile mèngxiǎng ér nǔlì de rén zhídé wǒmen xuéxí.",
+          "vi": "Những người nỗ lực vì ước mơ là những người đáng để chúng ta học tập."
         },
         {
           "zh": "我们减少使用塑料袋，是为了保护环境而改变习惯。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen jiǎnshǎo shǐyòng sùliàodài, shì wèile bǎohù huánjìng ér gǎibiàn xíguàn.",
+          "vi": "Chúng ta giảm sử dụng túi nhựa, tức là thay đổi thói quen vì mục tiêu bảo vệ môi trường."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8949,21 +8949,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "动词+一X是一X",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 一X是一X",
+      "grammarVi": "Mẫu khẩu ngữ này lặp động từ với 一……是…… để diễn tả thái độ chấp nhận làm được đến đâu hay đến đó, hoặc không thể đòi hỏi nhiều hơn trong hoàn cảnh hiện tại. Ví dụ 过一天是一天 là sống được ngày nào hay ngày ấy; 学一点儿是一点儿 là học được chút nào hay chút ấy.",
       "examples": [
         {
           "zh": "虽然日子过得很难，但也不能过一天是一天。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suīrán rìzi guò de hěn nán, dàn yě bù néng guò yì tiān shì yì tiān.",
+          "vi": "Dù cuộc sống rất khó khăn, cũng không thể sống ngày nào hay ngày ấy."
         },
         {
           "zh": "要学的内容实在太多了，学一点儿是一点儿吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yào xué de nèiróng shízài tài duō le, xué yìdiǎnr shì yìdiǎnr ba.",
+          "vi": "Nội dung cần học thực sự quá nhiều, học được chút nào hay chút ấy vậy."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8974,21 +8974,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "（没）有什么（好）X的",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "(méi) yǒu shénme (hǎo) X de",
+      "grammarVi": "有什么（好）X的 dùng trong câu hỏi tu từ hoặc lời trấn an để nói rằng không có lý do gì phải X, hoặc không có gì đáng để X; thường dịch “có gì mà phải…/chẳng có gì đáng…”. Thêm 没有 tạo nghĩa phủ định rõ hơn.",
       "examples": [
         {
           "zh": "想好了就直接做，有什么好害怕的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiǎng hǎo le jiù zhíjiē zuò, yǒu shénme hǎo hàipà de?",
+          "vi": "Đã suy nghĩ kỹ rồi thì cứ làm đi, có gì mà phải sợ chứ?"
         },
         {
           "zh": "只是一次考试没考好，没有什么好难过的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐ shì yí cì kǎoshì méi kǎo hǎo, méi yǒu shénme hǎo nánguò de.",
+          "vi": "Chỉ là một lần thi không tốt thôi, chẳng có gì đáng buồn cả."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8999,21 +8999,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X是X，Y是Y",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X shì X, Y shì Y",
+      "grammarVi": "Mẫu X是X，Y是Y nhấn mạnh hai đối tượng hoặc hai phạm trù cần được phân biệt rõ, không nên đánh đồng. Có thể dùng để khẳng định mỗi bên có vị trí, trách nhiệm hoặc đặc điểm riêng.",
       "examples": [
         {
           "zh": "他是他，我是我，我们的意见不一样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì tā, wǒ shì wǒ, wǒmen de yìjiàn bù yíyàng.",
+          "vi": "Anh ấy là anh ấy, tôi là tôi, ý kiến của chúng tôi không giống nhau."
         },
         {
           "zh": "工作是工作，家庭是家庭，不要用工作的方式解决家里的问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngzuò shì gōngzuò, jiātíng shì jiātíng, bú yào yòng gōngzuò de fāngshì jiějué jiālǐ de wèntí.",
+          "vi": "Công việc là công việc, gia đình là gia đình, đừng dùng cách giải quyết trong công việc để xử lý vấn đề ở nhà."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9024,21 +9024,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X也得X，不X也得X",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X yě děi X, bù X yě děi X",
+      "grammarVi": "Mẫu này diễn tả sự bắt buộc, không có lựa chọn thay thế: dù làm X hay không làm X thì cuối cùng vẫn phải làm X. Thường mang sắc thái nhấn mạnh hoặc thúc ép.",
       "examples": [
         {
           "zh": "这场会议很重要，你去也得去，不去也得去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè chǎng huìyì hěn zhòngyào, nǐ qù yě děi qù, bú qù yě děi qù.",
+          "vi": "Cuộc họp này rất quan trọng, bạn đi cũng phải đi, không đi cũng phải đi."
         },
         {
           "zh": "结果改变不了了，你接受也得接受，不接受也得接受。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiéguǒ gǎibiàn bù liǎo le, nǐ jiēshòu yě děi jiēshòu, bù jiēshòu yě děi jiēshòu.",
+          "vi": "Kết quả không thể thay đổi được nữa, bạn chấp nhận cũng phải chấp nhận, không chấp nhận cũng phải chấp nhận."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9049,21 +9049,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X就是了",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X jiùshì le",
+      "grammarVi": "就是了 đặt ở cuối câu để đưa ra lời khuyên hoặc cách giải quyết đơn giản, mang nghĩa “cứ… là được/thế là xong”. Thường dùng trong khẩu ngữ để giảm nhẹ hoặc kết thúc đề nghị.",
       "examples": [
         {
           "zh": "别浪费时间了，有什么想法说就是了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bié làngfèi shíjiān le, yǒu shénme xiǎngfa shuō jiù shì le.",
+          "vi": "Đừng lãng phí thời gian nữa, có ý kiến gì thì cứ nói ra là được."
         },
         {
           "zh": "你不要生气，下次別答应他就是了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bú yào shēngqì, xià cì bié dāying tā jiù shì le.",
+          "vi": "Bạn đừng giận, lần sau đừng đồng ý với anh ấy là được."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9074,21 +9074,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "还X呢",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "hái X ne",
+      "grammarVi": "还X呢 là mẫu khẩu ngữ dùng để phản bác, châm biếm hoặc bày tỏ sự không hài lòng; thường hàm ý “mà còn tự nhận là X à/đã X mà…”. Phần X thường là danh từ hoặc cụm từ thể hiện kỳ vọng cao nhưng thực tế không tương xứng.",
       "examples": [
         {
           "zh": "还国际公司呢，服务质量这么差。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hái guójì gōngsī ne, fúwù zhìliàng zhème chà.",
+          "vi": "Công ty quốc tế gì chứ, chất lượng phục vụ tệ đến thế."
         },
         {
           "zh": "还中文专业的呢，中文说得还不如我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hái Zhōngwén zhuānyè de ne, Zhōngwén shuō de hái bùrú wǒ.",
+          "vi": "Còn tự nhận là chuyên ngành tiếng Trung à, nói tiếng Trung còn không bằng tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9099,21 +9099,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "你X你的吧",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "nǐ X nǐ de ba",
+      "grammarVi": "你X你的吧 là mẫu khẩu ngữ dùng để bảo người khác cứ tiếp tục việc họ đang làm, người nói không cần can thiệp hoặc không muốn làm phiền; thường dịch “bạn cứ… của bạn đi”.",
       "examples": [
         {
           "zh": "我不饿，你吃你的吧，不用等我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bù è, nǐ chī nǐ de ba, bú yòng děng wǒ.",
+          "vi": "Tôi không đói, bạn cứ ăn phần của bạn đi, không cần đợi tôi."
         },
         {
           "zh": "没有什么重要的事，你忙你的吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Méi yǒu shénme zhòngyào de shì, nǐ máng nǐ de ba.",
+          "vi": "Không có việc gì quan trọng đâu, bạn cứ làm việc của bạn đi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
