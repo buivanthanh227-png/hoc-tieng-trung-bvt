@@ -1,11 +1,11 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-grammar-choice-20261211e';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-grammar-simple-20261211f';
 const PINYIN_AUDIO_CACHE = 'bvt-pinyin-audio-assets-v42-10';
 const PINYIN_AUDIO_ORIGIN = 'https://cdn.jsdelivr.net';
 const PINYIN_AUDIO_PATH = '/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/';
 const LOCAL_PINYIN_AUDIO_ENABLED = true;
 const REQUIRED_APP_FILES = ['./index.html','./luyen-so/index.html','./manifest.webmanifest','./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204','./hsk-dictionary.js?v=hsk-v7-dual-source-20261211b'];
-const OPTIONAL_APP_FILES = ['./icon.svg','./icon-v41-192.png','./icon-v41-512.png','./apple-touch-icon-v41.png','./asr-worker.js','./asr-voice-worker.js','./asr-cloudflare-worker.js','./ocr-worker.js','./bvt-ai-chat-widget.js?v=ai-chat-v17-20261211b','./assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211b','./hsk-grammar-browser.js?v=hsk-grammar-593-20261211e','./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211e'];
+const OPTIONAL_APP_FILES = ['./icon.svg','./icon-v41-192.png','./icon-v41-512.png','./apple-touch-icon-v41.png','./asr-worker.js','./asr-voice-worker.js','./asr-cloudflare-worker.js','./ocr-worker.js','./bvt-ai-chat-widget.js?v=ai-chat-v17-20261211b','./assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211b','./hsk-grammar-browser.js?v=hsk-grammar-593-20261211f','./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211f'];
 const RUNTIME_CACHE_FILES = ['./data/cvdict-vi-2024-tones-122523.json','./data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b','./data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b','./data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'];
 const APP_FILES = REQUIRED_APP_FILES.concat(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES);
 const INDEX_URL = new URL('index.html', self.registration.scope).href;

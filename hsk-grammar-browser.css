@@ -1,19 +1,24 @@
 /* Public HSK 3.0 grammar lookup inside Menu 1. */
 #hsk-grammar-browser{margin:16px 0 14px;padding:16px;border:1px solid #cfd9e8;border-radius:16px;background:#fff;box-shadow:0 2px 8px #233b5b0a}
-#hsk-grammar-browser .hsk-grammar-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
-#hsk-grammar-browser .hsk-grammar-heading h3{margin:0;color:#263d5d;font-size:18px;line-height:1.3}
-#hsk-grammar-browser .hsk-grammar-intro{margin:6px 0 12px;color:#66758a;font-size:12px;line-height:1.5}
-#hsk-grammar-browser .hsk-grammar-source-badge{flex:none;padding:5px 9px;border-radius:999px;background:#e9f2ff;color:#1d4e89;font-size:11px;font-weight:800}
+#hsk-grammar-browser>h3{margin:0 0 10px;color:#263d5d;font-size:18px;line-height:1.3}
 #hsk-grammar-browser .hsk-grammar-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
 #hsk-grammar-browser .hsk-grammar-level{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:48px;padding:6px;border:1px solid #d5dfeb;border-radius:10px;background:#f8fafc;color:#334155;font:inherit;cursor:pointer}
 #hsk-grammar-browser .hsk-grammar-level span{font-size:12px;font-weight:850}
 #hsk-grammar-browser .hsk-grammar-level small{font-size:10px;color:#64748b}
 #hsk-grammar-browser .hsk-grammar-level.is-active{background:#e6efff;border-color:#3975c6;color:#174b91;box-shadow:inset 0 0 0 1px #3975c6}
-#hsk-grammar-browser .hsk-grammar-filters{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(180px,1fr) minmax(220px,1.35fr) auto;align-items:end;gap:8px;margin:10px 0}
+#hsk-grammar-browser .hsk-grammar-filters{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px;margin:10px 0}
 #hsk-grammar-browser .hsk-grammar-filters label{display:grid;gap:5px;min-width:0;color:#475569;font-size:11px;font-weight:750}
 #hsk-grammar-browser .hsk-grammar-filters input,#hsk-grammar-browser .hsk-grammar-filters select{width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1f2937;font:13px system-ui}
-#hsk-grammar-browser .hsk-grammar-status{margin:8px 0;color:#52657e;font-size:12px;line-height:1.45}
-#hsk-grammar-browser .hsk-grammar-status.is-error{color:#b42318}
+#hsk-grammar-browser .hsk-grammar-structure-picker{position:relative}
+#hsk-grammar-browser .hsk-grammar-structure-control{display:flex;align-items:center;gap:6px}
+#hsk-grammar-browser .hsk-grammar-structure-control input{flex:1}
+#hsk-grammar-browser .hsk-grammar-structure-control button{width:38px;min-width:38px;height:40px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#64748b;font-size:18px}
+#hsk-grammar-browser .hsk-grammar-structure-list{position:absolute;z-index:12;left:0;right:0;top:calc(100% + 4px);max-height:280px;overflow:auto;border:1px solid #cbd5e1;border-radius:10px;background:#fff;box-shadow:0 10px 24px #233b5b1f}
+#hsk-grammar-browser .hsk-grammar-structure-option{display:grid;gap:2px;width:100%;padding:9px 10px;border:0;border-bottom:1px solid #edf1f5;background:#fff;text-align:left;color:#263d5d;cursor:pointer}
+#hsk-grammar-browser .hsk-grammar-structure-option:last-child{border-bottom:0}
+#hsk-grammar-browser .hsk-grammar-structure-option:hover,#hsk-grammar-browser .hsk-grammar-structure-option.is-active{background:#eef5ff}
+#hsk-grammar-browser .hsk-grammar-structure-option strong{font-size:12px;line-height:1.35}
+#hsk-grammar-browser .hsk-grammar-structure-option small{color:#64748b;font-size:11px;line-height:1.35}
 #hsk-grammar-browser .hsk-grammar-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 #hsk-grammar-browser .hsk-grammar-item{min-width:0;padding:11px;border:1px solid #e1e7ef;border-radius:12px;background:#fbfcfe}
 #hsk-grammar-browser .hsk-grammar-item-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
