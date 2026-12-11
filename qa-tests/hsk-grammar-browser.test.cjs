@@ -63,7 +63,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211f'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211g'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
@@ -85,11 +85,29 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserCss.includes('#hsk-grammar-browser .hsk-grammar-results{grid-template-columns:minmax(0,1fr)}'));
 });
 
+test('Menu 1 has three distinct submenu cards for dictionary, HSK vocabulary and grammar', () => {
+  assert.ok(indexHtml.includes('1.1'));
+  assert.ok(indexHtml.includes('TỪ ĐIỂN TIẾNG TRUNG'));
+  assert.ok(indexHtml.includes('120.827 TỪ'));
+  assert.ok(indexHtml.includes('1.2'));
+  assert.ok(indexHtml.includes('TỪ ĐIỂN HSK 1 ĐẾN 9'));
+  assert.ok(indexHtml.includes('11.000 TỪ HSK 3.0'));
+  assert.ok(indexHtml.includes('1.3'));
+  assert.ok(indexHtml.includes('NGỮ PHÁP HSK 3.0'));
+  assert.ok(indexHtml.includes('593 LOẠI NGỮ PHÁP'));
+  assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-dict{background:#dbeafe'));
+  assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-hsk{background:#d1fae5'));
+  assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-grammar{background:#ede9fe'));
+  assert.ok(indexHtml.includes('@media(max-width:700px){'));
+  assert.ok(indexHtml.includes('grid-template-columns:1fr;gap:7px'));
+  assert.ok(indexHtml.includes("targets={dict:'dict-advanced-search',hsk:'hsk-vocabulary-browser',grammar:'hsk-grammar-browser'}"));
+});
+
 test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into its authenticated bot', () => {
   assert.ok(embedded.includes('id="hsk-grammar-browser" data-ai-target="menu18"'));
   assert.ok(embedded.includes('id="hsk-grammar-levels"'));
   assert.ok(embedded.includes('id="hsk-grammar-scope"'));
-  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211f'));
+  assert.ok(embedded.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211g'));
   assert.ok(embedded.includes('id="bvt-menu18-hsk-grammar-runtime"'));
   assert.ok(embedded.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
   assert.ok(embedded.includes('window.BVTMenu18AskGrammar=function(prompt)'));
@@ -120,7 +138,7 @@ test('Menu 18 embedded module parses and HSK scope totals are calculated from th
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211f'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211g'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'));
 });
 
