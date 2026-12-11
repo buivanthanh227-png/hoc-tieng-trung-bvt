@@ -1,23 +1,23 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 5,
+  "completedItems": 8,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 588,
+  "pendingItems": 585,
   "completedIds": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8
   ],
   "needsReviewIds": [],
   "inProgressIds": [],
   "pendingIds": [
-    6,
-    7,
-    8,
     9,
     10,
     11,
@@ -604,25 +604,23 @@
     592,
     593
   ],
-  "completedExamples": 17,
-  "pendingExamples": 2042,
+  "completedExamples": 37,
+  "pendingExamples": 2022,
   "lastBatch": {
-    "batchNumber": 1,
+    "batchNumber": 2,
     "ids": [
-      1,
-      2,
-      3,
-      4,
-      5
+      6,
+      7,
+      8
     ],
-    "items": 5,
-    "examples": 17,
+    "items": 3,
+    "examples": 20,
     "status": "completed"
   },
-  "nextBatchStartId": 6,
+  "nextBatchStartId": 9,
   "lastUpdated": "2026-12-11",
   "issues": [
-    "Các mục 6–593 đã có dữ liệu nguồn nhưng chưa được Việt hóa; không được coi là hoàn thành."
+    "Các mục còn lại đang pending; chưa được xem là hoàn thành."
   ],
-  "notes": "Đã tái tạo dữ liệu từ snapshot nguồn chính thức trên nhánh data; 5 mục đầu được biên soạn và kiểm tra thủ công."
+  "notes": "Batch 1: IDs 1–5 (17 ví dụ). Batch 2: IDs 6–8 (20 ví dụ). Dữ liệu được ghi trực tiếp lên main."
 }
