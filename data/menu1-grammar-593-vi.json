@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 220,
-    "completedExamples": 652,
+    "completedItems": 240,
+    "completedExamples": 693,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -6579,21 +6579,21 @@
       "subcategory": "特殊句型",
       "detail": "比较句2",
       "grammar": "A比B+更/还+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bǐ B + gèng/hái + tính từ",
+      "grammarVi": "比 tạo cấu trúc so sánh hơn. 更 và 还 đặt trước tính từ để nhấn mạnh mức độ vượt trội so với đối tượng được so sánh; 还 thường mang sắc thái “còn… hơn”.",
       "examples": [
         {
           "zh": "她的汉语比我更好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā de Hànyǔ bǐ wǒ gèng hǎo.",
+          "vi": "Tiếng Trung của cô ấy tốt hơn tôi."
         },
         {
           "zh": "今天比昨天还冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān bǐ zuótiān hái lěng.",
+          "vi": "Hôm nay còn lạnh hơn hôm qua."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6604,21 +6604,21 @@
       "subcategory": "特殊句型",
       "detail": "比较句2",
       "grammar": "A跟B一样",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A gēn B yíyàng",
+      "grammarVi": "一样 đặt sau A 跟 B để biểu thị hai đối tượng giống nhau về đặc điểm hoặc phương diện đang nói đến. Nếu không nêu tính từ phía sau, 一样 có thể thay thế cho nội dung đã biết trong ngữ cảnh.",
       "examples": [
         {
           "zh": "我的爱好跟他一样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de àihào gēn tā yíyàng.",
+          "vi": "Sở thích của tôi giống anh ấy."
         },
         {
           "zh": "他买的新手机跟我的一样。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā mǎi de xīn shǒujī gēn wǒ de yíyàng.",
+          "vi": "Chiếc điện thoại mới anh ấy mua giống chiếc của tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6629,21 +6629,21 @@
       "subcategory": "特殊句型",
       "detail": "比较句2",
       "grammar": "A跟B一样+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A gēn B yíyàng + tính từ",
+      "grammarVi": "Mẫu này dùng để so sánh hai đối tượng ngang bằng nhau về một đặc điểm; tính từ đứng sau 一样 và nêu rõ phương diện giống nhau.",
       "examples": [
         {
           "zh": "坐地铁跟坐公交车一样方便。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuò dìtiě gēn zuò gōngjiāochē yíyàng fāngbiàn.",
+          "vi": "Đi tàu điện ngầm tiện lợi như đi xe buýt."
         },
         {
           "zh": "这个房间跟那个房间一样大。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège fángjiān gēn nàge fángjiān yíyàng dà.",
+          "vi": "Căn phòng này rộng bằng căn phòng kia."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6654,21 +6654,21 @@
       "subcategory": "特殊句型",
       "detail": "比较句2",
       "grammar": "A不比B+形容词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bù bǐ B + tính từ",
+      "grammarVi": "不比 phủ định quan hệ “hơn” trong cấu trúc 比, nghĩa là A không hơn B về đặc điểm được nêu. Không nên tự động hiểu là A kém B; trong nhiều ngữ cảnh, hai bên có thể ngang nhau hoặc mức độ chưa xác định.",
       "examples": [
         {
           "zh": "这张画不比那张好看。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè zhāng huà bù bǐ nà zhāng hǎokàn.",
+          "vi": "Bức tranh này không đẹp hơn bức kia."
         },
         {
           "zh": "我的汉语水平不比他高。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de Hànyǔ shuǐpíng bù bǐ tā gāo.",
+          "vi": "Trình độ tiếng Trung của tôi không cao hơn anh ấy."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6679,21 +6679,21 @@
       "subcategory": "特殊句型",
       "detail": "比较句2",
       "grammar": "A比B+多/少/早/晚+动词+数量短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "A bǐ B + nhiều/ít/sớm/muộn + động từ + cụm số lượng",
+      "grammarVi": "Mẫu so sánh này nêu sự chênh lệch về số lượng hoặc thời gian của hành động giữa hai đối tượng. 多/少 chỉ chênh lệch số lượng; 早/晚 chỉ chênh lệch thời điểm, sau đó thường có cụm số lượng biểu thị mức chênh.",
       "examples": [
         {
           "zh": "我比他早到十分钟。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bǐ tā zǎo dào shí fēnzhōng.",
+          "vi": "Tôi đến sớm hơn anh ấy mười phút."
         },
         {
           "zh": "哥哥比弟弟多吃了三个饺子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēge bǐ dìdi duō chī le sān ge jiǎozi.",
+          "vi": "Anh trai ăn nhiều hơn em trai ba chiếc bánh chẻo."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6704,26 +6704,26 @@
       "subcategory": "特殊句型",
       "detail": "存现句3",
       "grammar": "表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Câu tồn hiện chỉ sự xuất hiện: từ chỉ nơi chốn + động từ + bổ ngữ xu hướng/kết quả + 了 + số lượng + người/vật",
+      "grammarVi": "Mẫu câu này đưa nơi chốn lên đầu để giới thiệu người/vật mới xuất hiện tại đó. Động từ thường đi với bổ ngữ xu hướng hoặc kết quả; 了 đánh dấu sự xuất hiện đã xảy ra, sau đó là số lượng và danh từ chỉ người/vật.",
       "examples": [
         {
           "zh": "前边开过来一辆出租车。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qiánbian kāi guòlái yí liàng chūzūchē.",
+          "vi": "Phía trước có một chiếc taxi chạy tới."
         },
         {
           "zh": "楼上搬来了一家人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lóushàng bān lái le yì jiā rén.",
+          "vi": "Trên tầng có một gia đình chuyển đến."
         },
         {
           "zh": "校门外走进来几个学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiàomén wài zǒu jìn lái jǐ ge xuésheng.",
+          "vi": "Có vài học sinh đi từ ngoài cổng trường vào."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6734,21 +6734,21 @@
       "subcategory": "特殊句型",
       "detail": "存现句3",
       "grammar": "表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Câu tồn hiện chỉ sự biến mất: từ chỉ nơi chốn + động từ + bổ ngữ kết quả + 了 + số lượng + người/vật",
+      "grammarVi": "Mẫu câu này nêu nơi chốn trước, sau đó là hành động dẫn đến việc người/vật biến mất hoặc rời khỏi vị trí. Bổ ngữ kết quả thường gặp như 走、丢; 了 đánh dấu sự việc đã xảy ra.",
       "examples": [
         {
           "zh": "树上飞走了三只小鸟。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shù shàng fēi zǒu le sān zhī xiǎoniǎo.",
+          "vi": "Ba chú chim nhỏ đã bay khỏi cây."
         },
         {
           "zh": "他家里跑丢了一只羊。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā jiālǐ pǎo diū le yì zhī yáng.",
+          "vi": "Nhà anh ấy bị lạc mất một con dê."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6759,21 +6759,21 @@
       "subcategory": "特殊句型",
       "detail": "“是……的”句2",
       "grammar": "强调说话人的看法或态度",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Nhấn mạnh quan điểm hoặc thái độ của người nói",
+      "grammarVi": "Mẫu 是……的 có thể dùng để nhấn mạnh nhận định, đánh giá hoặc thái độ của người nói về một sự việc. 是 đặt trước phần được nhấn mạnh, 的 thường ở cuối cụm/câu; trong ví dụ, 是很……的 làm nhận xét thêm chắc chắn.",
       "examples": [
         {
           "zh": "这个问题其实是很简单的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège wèntí qíshí shì hěn jiǎndān de.",
+          "vi": "Thực ra vấn đề này rất đơn giản."
         },
         {
           "zh": "多写多练对学习汉字是很有帮助的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duō xiě duō liàn duì xuéxí Hànzì shì hěn yǒu bāngzhù de.",
+          "vi": "Viết nhiều, luyện nhiều rất có ích cho việc học chữ Hán."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6784,21 +6784,21 @@
       "subcategory": "特殊句型",
       "detail": "重动句",
       "grammar": "主语+动词+宾语+动词+补语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + động từ + tân ngữ + lặp lại động từ + bổ ngữ",
+      "grammarVi": "Khi động từ mang tân ngữ, tiếng Trung có thể lặp lại động từ sau tân ngữ để bổ sung thời lượng, mức độ hoặc kết quả của hành động. Thành phần bổ ngữ theo sau lần lặp thứ hai.",
       "examples": [
         {
           "zh": "我们昨天打篮球打了一个下午。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen zuótiān dǎ lánqiú dǎ le yí ge xiàwǔ.",
+          "vi": "Hôm qua chúng tôi chơi bóng rổ suốt cả buổi chiều."
         },
         {
           "zh": "你今天上课上得怎么样？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ jīntiān shàngkè shàng de zěnmeyàng?",
+          "vi": "Hôm nay bạn học thế nào?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6809,21 +6809,21 @@
       "subcategory": "复句",
       "detail": "承接复句",
       "grammar": "先……，再/然后……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "xiān……, zài/ránhòu……",
+      "grammarVi": "先……再/然后…… diễn tả trình tự: thực hiện việc thứ nhất trước, rồi mới đến việc thứ hai. 再 thường nhấn mạnh bước tiếp theo; 然后 có nghĩa “sau đó”, dùng để nối các hành động theo thứ tự.",
       "examples": [
         {
           "zh": "你先去买门票，再来这里找我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiān qù mǎi ménpiào, zài lái zhèr zhǎo wǒ.",
+          "vi": "Bạn đi mua vé vào cửa trước, rồi đến đây tìm tôi."
         },
         {
           "zh": "我想先吃饭，然后回房间休息。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng xiān chīfàn, ránhòu huí fángjiān xiūxi.",
+          "vi": "Tôi muốn ăn cơm trước, sau đó về phòng nghỉ ngơi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6834,21 +6834,21 @@
       "subcategory": "复句",
       "detail": "选择复句",
       "grammar": "或者……，或者……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "huòzhě……, huòzhě……",
+      "grammarVi": "或者……或者…… nêu hai hay nhiều khả năng lựa chọn, nghĩa là “hoặc… hoặc…”. Thường dùng để trình bày những phương án có thể thay thế nhau; khác với 还是 thường dùng trong câu hỏi lựa chọn trực tiếp.",
       "examples": [
         {
           "zh": "每周末，我们或者踢足球，或者打篮球。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Měi zhōumò, wǒmen huòzhě tī zúqiú, huòzhě dǎ lánqiú.",
+          "vi": "Mỗi cuối tuần, chúng tôi hoặc đá bóng, hoặc chơi bóng rổ."
         },
         {
           "zh": "春节的时候，人们或者回家过节，或者出门旅游。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chūnjié de shíhou, rénmen huòzhě huí jiā guòjié, huòzhě chūmén lǚyóu.",
+          "vi": "Dịp Tết Nguyên đán, mọi người hoặc về nhà ăn Tết, hoặc ra ngoài du lịch."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6859,21 +6859,21 @@
       "subcategory": "复句",
       "detail": "并列复句",
       "grammar": "一会儿……，一会儿……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yíhuìr……, yíhuìr……",
+      "grammarVi": "一会儿……一会儿…… diễn tả hai hành động hoặc trạng thái luân phiên, thay đổi liên tục; dịch là “lúc thì… lúc thì…”.",
       "examples": [
         {
           "zh": "他一会儿进来，一会儿出去，忙得很。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yíhuìr jìnlái, yíhuìr chūqù, máng de hěn.",
+          "vi": "Anh ấy lúc thì đi vào, lúc lại đi ra, vô cùng bận rộn."
         },
         {
           "zh": "最近的天气一会儿冷，一会儿热。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuìjìn de tiānqì yíhuìr lěng, yíhuìr rè.",
+          "vi": "Thời tiết gần đây lúc lạnh lúc nóng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6884,21 +6884,21 @@
       "subcategory": "复句",
       "detail": "并列复句",
       "grammar": "又……，又……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yòu……, yòu……",
+      "grammarVi": "又……又…… nối hai đặc điểm hoặc trạng thái cùng tồn tại ở một người/vật, nghĩa là “vừa… vừa…/lại… lại…”. Thường dùng trước tính từ hoặc cụm tính từ.",
       "examples": [
         {
           "zh": "这件衣服又便宜又好看。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn yīfu yòu piányi yòu hǎokàn.",
+          "vi": "Bộ quần áo này vừa rẻ vừa đẹp."
         },
         {
           "zh": "那个又高又漂亮的女孩儿是谁？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge yòu gāo yòu piàoliang de nǚháir shì shéi?",
+          "vi": "Cô gái vừa cao vừa xinh đẹp kia là ai?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6909,21 +6909,21 @@
       "subcategory": "复句",
       "detail": "并列复句",
       "grammar": "一边……，一边……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yìbiān……, yìbiān……",
+      "grammarVi": "一边……一边…… diễn tả hai hành động diễn ra đồng thời, thường do cùng một chủ thể thực hiện; dịch là “vừa… vừa…”.",
       "examples": [
         {
           "zh": "他一边工作，一边学习中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā yìbiān gōngzuò, yìbiān xuéxí Zhōngwén.",
+          "vi": "Anh ấy vừa làm việc vừa học tiếng Trung."
         },
         {
           "zh": "我喜欢一边跑步，一边听音乐。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xǐhuan yìbiān pǎobù, yìbiān tīng yīnyuè.",
+          "vi": "Tôi thích vừa chạy bộ vừa nghe nhạc."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6934,21 +6934,21 @@
       "subcategory": "复句",
       "detail": "递进复句",
       "grammar": "不但……，而且……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bùdàn……, érqiě……",
+      "grammarVi": "不但……而且…… biểu thị quan hệ tăng tiến: không những có đặc điểm/sự việc thứ nhất mà còn có thêm đặc điểm/sự việc thứ hai ở mức độ bổ sung hoặc mạnh hơn. Hai vế thường có chủ ngữ tương ứng.",
       "examples": [
         {
           "zh": "不但我学习中文，而且我的弟弟也学习中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bùdàn wǒ xuéxí Zhōngwén, érqiě wǒ de dìdi yě xuéxí Zhōngwén.",
+          "vi": "Không những tôi học tiếng Trung mà em trai tôi cũng học tiếng Trung."
         },
         {
           "zh": "我哥哥不但会打篮球，而且打得很好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ gēge bùdàn huì dǎ lánqiú, érqiě dǎ de hěn hǎo.",
+          "vi": "Anh trai tôi không những biết chơi bóng rổ mà còn chơi rất giỏi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6959,21 +6959,21 @@
       "subcategory": "复句",
       "detail": "转折复句",
       "grammar": "虽然……，可是……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "suīrán……, kěshì……",
+      "grammarVi": "虽然……可是…… biểu thị quan hệ nhượng bộ/tương phản: vế đầu nêu tình huống có thể dẫn đến một kết quả, nhưng vế sau đưa ra kết quả trái với dự đoán. Có thể dịch “tuy… nhưng…”.",
       "examples": [
         {
           "zh": "房间虽然不大，可是很干净。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fángjiān suīrán bú dà, kěshì hěn gānjìng.",
+          "vi": "Căn phòng tuy không lớn nhưng rất sạch sẽ."
         },
         {
           "zh": "虽然天气很冷，可是他还是坚持每天锻炼。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Suīrán tiānqì hěn lěng, kěshì tā háishi jiānchí měitiān duànliàn.",
+          "vi": "Tuy thời tiết rất lạnh nhưng anh ấy vẫn kiên trì tập thể dục mỗi ngày."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -6984,21 +6984,21 @@
       "subcategory": "复句",
       "detail": "假设复句",
       "grammar": "如果……，就……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "rúguǒ……, jiù……",
+      "grammarVi": "如果……就…… diễn tả điều kiện giả định và kết quả tương ứng: nếu vế trước xảy ra thì vế sau sẽ xảy ra. 就 thường đứng trước kết quả để nhấn mạnh quan hệ điều kiện – kết quả.",
       "examples": [
         {
           "zh": "如果明天不下雨，我们就去爬山。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ míngtiān bú xiàyǔ, wǒmen jiù qù páshān.",
+          "vi": "Nếu ngày mai trời không mưa, chúng ta sẽ đi leo núi."
         },
         {
           "zh": "如果你需要帮忙，就给我打电话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ nǐ xūyào bāngmáng, jiù gěi wǒ dǎ diànhuà.",
+          "vi": "Nếu bạn cần giúp đỡ thì hãy gọi điện cho tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7009,21 +7009,21 @@
       "subcategory": "复句",
       "detail": "假设复句",
       "grammar": "……的话，就……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "……de huà, jiù……",
+      "grammarVi": "的话 đặt sau cụm nêu điều kiện/giả thiết, tương đương “nếu… thì…”. 就 thường đứng ở vế kết quả. Chủ ngữ có thể xuất hiện trước hoặc sau cụm điều kiện tùy cấu trúc câu.",
       "examples": [
         {
           "zh": "你有时间的话，就一起去吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yǒu shíjiān de huà, jiù yìqǐ qù ba.",
+          "vi": "Nếu bạn có thời gian thì chúng ta cùng đi nhé."
         },
         {
           "zh": "你觉得满意的话，咱们就买。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ juéde mǎnyì de huà, zánmen jiù mǎi.",
+          "vi": "Nếu bạn thấy hài lòng thì chúng ta mua."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7034,21 +7034,21 @@
       "subcategory": "复句",
       "detail": "条件复句",
       "grammar": "只有……，才……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhǐyǒu……, cái……",
+      "grammarVi": "只有……才…… nêu điều kiện cần: chỉ khi điều kiện ở vế trước được đáp ứng thì kết quả ở vế sau mới có thể xảy ra. 才 đứng ở vế kết quả, nhấn mạnh tính cần thiết của điều kiện.",
       "examples": [
         {
           "zh": "只有努力学习，才能得到好成绩。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyǒu nǔlì xuéxí, cái néng dédào hǎo chéngjì.",
+          "vi": "Chỉ có học tập chăm chỉ thì mới đạt được kết quả tốt."
         },
         {
           "zh": "只有多听、多说、多看，你的中文水平才能提高。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyǒu duō tīng, duō shuō, duō kàn, nǐ de Zhōngwén shuǐpíng cái néng tígāo.",
+          "vi": "Chỉ khi nghe nhiều, nói nhiều và xem nhiều thì trình độ tiếng Trung của bạn mới có thể nâng cao."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -7059,21 +7059,21 @@
       "subcategory": "复句",
       "detail": "条件复句",
       "grammar": "只要……，就……",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhǐyào……, jiù……",
+      "grammarVi": "只要……就…… nêu điều kiện đủ: chỉ cần điều kiện ở vế trước được đáp ứng thì kết quả ở vế sau sẽ xảy ra. Khác với 只有……才……, mẫu này nhấn mạnh điều kiện không quá khắt khe.",
       "examples": [
         {
           "zh": "只要你坚持学习，就一定能学好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyào nǐ jiānchí xuéxí, jiù yídìng néng xué hǎo.",
+          "vi": "Chỉ cần bạn kiên trì học tập thì nhất định có thể học tốt."
         },
         {
           "zh": "只要你同意，我们就这么决定了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyào nǐ tóngyì, wǒmen jiù zhème juédìng le.",
+          "vi": "Chỉ cần bạn đồng ý thì chúng ta quyết định như vậy nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
