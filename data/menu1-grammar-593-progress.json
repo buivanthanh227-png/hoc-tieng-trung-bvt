@@ -1,10 +1,10 @@
 {
   "totalItems": 593,
   "totalExamples": 2059,
-  "completedItems": 8,
+  "completedItems": 10,
   "inProgressItems": 0,
   "needsReviewItems": 0,
-  "pendingItems": 585,
+  "pendingItems": 583,
   "completedIds": [
     1,
     2,
@@ -13,13 +13,13 @@
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10
   ],
   "needsReviewIds": [],
   "inProgressIds": [],
   "pendingIds": [
-    9,
-    10,
     11,
     12,
     13,
@@ -604,23 +604,22 @@
     592,
     593
   ],
-  "completedExamples": 37,
-  "pendingExamples": 2022,
+  "completedExamples": 61,
+  "pendingExamples": 1998,
   "lastBatch": {
-    "batchNumber": 2,
+    "batchNumber": 3,
     "ids": [
-      6,
-      7,
-      8
+      9,
+      10
     ],
-    "items": 3,
-    "examples": 20,
+    "items": 2,
+    "examples": 24,
     "status": "completed"
   },
-  "nextBatchStartId": 9,
+  "nextBatchStartId": 11,
   "lastUpdated": "2026-12-11",
   "issues": [
-    "Các mục còn lại đang pending; chưa được xem là hoàn thành."
+    "Các mục chưa biên soạn vẫn ở trạng thái pending."
   ],
-  "notes": "Batch 1: IDs 1–5 (17 ví dụ). Batch 2: IDs 6–8 (20 ví dụ). Dữ liệu được ghi trực tiếp lên main."
+  "notes": "Batch 1 IDs 1–5; Batch 2 IDs 6–8; Batch 3 IDs 9–10. Giữ nguyên chữ Hán và thứ tự ví dụ nguồn."
 }
