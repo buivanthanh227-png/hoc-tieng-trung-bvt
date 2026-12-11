@@ -85,7 +85,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(browserCss.includes('#hsk-grammar-browser .hsk-grammar-results{grid-template-columns:minmax(0,1fr)}'));
 });
 
-test('Menu 1 has three distinct submenu cards for dictionary, HSK vocabulary and grammar', () => {
+test('Menu 1 has three tab cards and mutually exclusive tabpanels', () => {
   assert.ok(indexHtml.includes('1.1'));
   assert.ok(indexHtml.includes('TỪ ĐIỂN TIẾNG TRUNG'));
   assert.ok(indexHtml.includes('120.827 TỪ'));
@@ -98,9 +98,16 @@ test('Menu 1 has three distinct submenu cards for dictionary, HSK vocabulary and
   assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-dict{background:#dbeafe'));
   assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-hsk{background:#d1fae5'));
   assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-grammar{background:#ede9fe'));
-  assert.ok(indexHtml.includes('@media(max-width:700px){'));
-  assert.ok(indexHtml.includes('grid-template-columns:1fr;gap:7px'));
-  assert.ok(indexHtml.includes("targets={dict:'dict-advanced-search',hsk:'hsk-vocabulary-browser',grammar:'hsk-grammar-browser'}"));
+  assert.ok(indexHtml.includes('role="tablist"'));
+  assert.ok(indexHtml.includes('role="tab"'));
+  assert.ok(indexHtml.includes('role="tabpanel"'));
+  assert.ok(indexHtml.includes('id="menu1-panel-dict"'));
+  assert.ok(indexHtml.includes('id="menu1-panel-hsk"'));
+  assert.ok(indexHtml.includes('id="menu1-panel-grammar"'));
+  assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-grid{overflow-x:auto'));
+  assert.ok(indexHtml.includes('grid-template-columns:repeat(3,minmax(180px,1fr));'));
+  assert.ok(!indexHtml.includes('grid-template-columns:1fr;gap:7px'));
+  assert.ok(!indexHtml.includes("const targets={dict:'dict-advanced-search'"));
 });
 
 test('Menu 18 embeds the same full HSK grammar browser and routes Ask AI into its authenticated bot', () => {
