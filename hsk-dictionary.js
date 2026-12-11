@@ -157,10 +157,6 @@
     let page = 1;
     let selectedLevel = '';
     let dictionaryIndex = null;
-    let modalTrigger = null;
-    let modalBodyOverflow = '';
-    let modalPoll = null;
-    let modalToken = 0;
 
     function ensureDictionaryIndex() {
       const rows = getDictionaryRows(win);
@@ -193,75 +189,31 @@
       });
     }
 
-    function closeHskDictionaryModal() {
-      const modal = doc.getElementById('hsk-dictionary-modal');
-      if (modal) modal.hidden = true;
-      modalToken++;
-      if (modalPoll) { clearInterval(modalPoll); modalPoll = null; }
-      if (doc.body) doc.body.style.overflow = modalBodyOverflow;
-      if (modalTrigger && typeof modalTrigger.focus === 'function') modalTrigger.focus();
-      modalTrigger = null;
-    }
-
-    function renderHskDictionaryModal(hanzi, pinyin, token, settled) {
-      if (token !== modalToken) return;
-      const status = doc.getElementById('hsk-dictionary-modal-status');
-      const results = doc.getElementById('hsk-dictionary-modal-results');
-      if (!status || !results) return;
-      const matches = findDictionaryMatches(hanzi, pinyin);
-      const rowCount = getDictionaryRows(win).length;
-      const isFullDictionary = rowCount >= 120000;
-      results.replaceChildren();
-      if (matches.length) {
-        const sourceNote = isFullDictionary ? '' : ' (đang dùng bộ từ cơ bản, từ điển đầy đủ chưa tải xong)';
-        status.textContent = (matches.length === 1 ? 'Tìm thấy 1 mục phù hợp.' : 'Tìm thấy ' + matches.length + ' mục phù hợp.') + sourceNote;
-        matches.slice(0, 20).forEach(row => {
-          const card = doc.createElement('article');
-          card.className = 'hsk-dictionary-modal-result';
-          appendText(card, 'strong', '', String(row[0] || row[1] || hanzi));
-          if (row[1] && String(row[1]) !== String(row[0] || '')) {
-            appendText(card, 'small', 'hsk-dictionary-modal-traditional', 'Phồn thể: ' + String(row[1]));
-          }
-          appendText(card, 'small', '', String(row[2] || ''));
-          appendText(card, 'p', '', String(row[3] || 'Chưa có nghĩa trong dữ liệu từ điển.'));
-          results.appendChild(card);
-        });
-      } else if (!isFullDictionary && !settled) {
-        status.textContent = 'Đang tra từ điển cho ' + hanzi + '… Từ điển đầy đủ chưa tải xong, kết quả có thể chưa đầy đủ.';
-      } else if (!isFullDictionary) {
-        status.textContent = 'Không tìm thấy mục từ phù hợp trong từ điển (đang dùng bộ từ cơ bản, từ điển đầy đủ chưa tải xong)';
-      } else {
-        status.textContent = 'Không tìm thấy mục từ phù hợp trong từ điển';
+    function lookupInTab11(hanzi, trigger) {
+      const word = String(hanzi || '').trim();
+      if (!word) return;
+      if (trigger) {
+        trigger.dataset.hskFocusKey = word + '|' + String(trigger.dataset.hskLookupPinyin || '');
+        if (typeof win.__menu1SetHskReturnFocus === 'function') win.__menu1SetHskReturnFocus(trigger.dataset.hskFocusKey);
       }
-    }
-
-    function openHskDictionaryModal(hanzi, pinyin, trigger) {
-      const modal = doc.getElementById('hsk-dictionary-modal');
-      const status = doc.getElementById('hsk-dictionary-modal-status');
-      const results = doc.getElementById('hsk-dictionary-modal-results');
-      if (!modal || !status || !results) return;
-      modalTrigger = trigger || null;
-      modalBodyOverflow = doc.body ? doc.body.style.overflow : '';
-      if (doc.body) doc.body.style.overflow = 'hidden';
-      modal.hidden = false;
-      status.textContent = 'Đang tra từ điển cho ' + hanzi + '…';
-      results.replaceChildren();
-      modalToken++;
-      const token = modalToken;
-      let attempts = 0;
-      if (modalPoll) clearInterval(modalPoll);
-      renderHskDictionaryModal(hanzi, pinyin, token);
-      modalPoll = setInterval(() => {
-        attempts++;
-        const done = Boolean(findDictionaryMatches(hanzi, pinyin).length) || getDictionaryRows(win).length >= 120000 || attempts >= 15;
-        renderHskDictionaryModal(hanzi, pinyin, token, done);
-        if (done) {
-          clearInterval(modalPoll);
-          modalPoll = null;
-        }
-      }, 200);
-      const closeButton = modal.querySelector('.hsk-dictionary-modal-x');
-      if (closeButton) closeButton.focus();
+      if (typeof win.__menu1PrepareHskLookup === 'function') win.__menu1PrepareHskLookup();
+      const dictTab = doc.getElementById('menu1-tab-dict');
+      if (dictTab) dictTab.click();
+      const hanziInput = doc.getElementById('dict-search-hanzi');
+      const pinyinInput = doc.getElementById('dict-search-pinyin');
+      const meaningInput = doc.getElementById('dict-search-meaning');
+      if (hanziInput) hanziInput.value = word;
+      if (pinyinInput) pinyinInput.value = '';
+      if (meaningInput) meaningInput.value = '';
+      doc.querySelectorAll('[data-dict-tone]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      if (typeof win.__menu1RestoreDictState === 'function') {
+        try { win.__menu1RestoreDictState({ hanzi: word, pinyin: '', meaning: '', tone: null, page: 1 }); } catch (_) {}
+      } else if (typeof win.applyFilter === 'function') {
+        win.applyFilter();
+      }
+      const backRow = doc.getElementById('hsk-lookup-back-row');
+      if (backRow) backRow.hidden = false;
+      if (typeof win.scrollTo === 'function') win.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function render() {
@@ -309,7 +261,7 @@
         lookup.className = 'hsk-lookup-button';
         lookup.dataset.hskLookup = String(record.word || '').replace(/[0-9]+$/, '');
         lookup.dataset.hskLookupPinyin = String(record.pinyin || '');
-        lookup.textContent = 'Tra trong từ điển';
+        lookup.textContent = 'TRA TRONG TỪ ĐIỂN';
         card.append(main, meta, lookup);
         list.appendChild(card);
       }
@@ -376,25 +328,8 @@
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-hsk-lookup]');
       if (!button) return;
-      openHskDictionaryModal(
-        button.dataset.hskLookup || '',
-        button.dataset.hskLookupPinyin || '',
-        button
-      );
+      lookupInTab11(button.dataset.hskLookup || '', button);
     });
-    const modal = doc.getElementById('hsk-dictionary-modal');
-    if (modal) {
-      modal.querySelectorAll('[data-hsk-modal-close]').forEach(button =>
-        button.addEventListener('click', closeHskDictionaryModal)
-      );
-    }
-    win.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        const modal = doc.getElementById('hsk-dictionary-modal');
-        if (modal && !modal.hidden) closeHskDictionaryModal();
-      }
-    });
-
     win.__hskDictionaryLoaded = () => {
       dictionaryIndex = null;
       if (records) render();

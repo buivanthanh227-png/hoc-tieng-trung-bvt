@@ -104,8 +104,8 @@ test('Menu 1 has three tab cards and mutually exclusive tabpanels', () => {
   assert.ok(indexHtml.includes('id="menu1-panel-dict"'));
   assert.ok(indexHtml.includes('id="menu1-panel-hsk"'));
   assert.ok(indexHtml.includes('id="menu1-panel-grammar"'));
-  assert.ok(indexHtml.includes('#panel-dict .menu1-submenu-grid{overflow-x:auto'));
-  assert.ok(indexHtml.includes('grid-template-columns:repeat(3,minmax(180px,1fr));'));
+  assert.ok(!indexHtml.includes('#panel-dict .menu1-submenu-grid{overflow-x:auto'));
+  assert.ok(indexHtml.includes('grid-template-columns:repeat(3,minmax(0,1fr));'));
   assert.ok(!indexHtml.includes('grid-template-columns:1fr;gap:7px'));
   assert.ok(!indexHtml.includes("const targets={dict:'dict-advanced-search'"));
 });

@@ -2710,33 +2710,22 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
 #panel-dict .menu1-submenu-copy strong{font-size:12px;line-height:1.35;overflow-wrap:anywhere}
 #panel-dict .menu1-submenu-copy small{font-size:10.5px;line-height:1.35;font-weight:800;opacity:.78}
 #panel-dict .menu1-submenu-panel[hidden]{display:none!important}
-#panel-dict .menu1-submenu-grid{overflow-x:auto;scrollbar-width:thin}
-#panel-dict .hsk-dictionary-modal[hidden]{display:none!important}
-#panel-dict .hsk-dictionary-modal{position:fixed;z-index:1000;inset:0;display:flex;align-items:center;justify-content:center;padding:18px}
-#panel-dict .hsk-dictionary-modal-backdrop{position:absolute;inset:0;background:#17212b66}
-#panel-dict .hsk-dictionary-modal-dialog{position:relative;width:min(620px,calc(100vw - 36px));max-height:min(720px,calc(100dvh - 36px));overflow:hidden;display:flex;flex-direction:column;border:1px solid #d7e0ea;border-radius:16px;background:#fff;box-shadow:0 18px 50px #17212b38}
-#panel-dict .hsk-dictionary-modal-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #e5eaf1}
-#panel-dict .hsk-dictionary-modal-header h3{margin:0;color:#263d5d;font-size:16px}
-#panel-dict .hsk-dictionary-modal-x{width:38px;height:38px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#334155;font-size:22px;line-height:1}
-#panel-dict .hsk-dictionary-modal-status{padding:10px 14px 0;color:#64748b;font-size:12px}
-#panel-dict .hsk-dictionary-modal-results{min-height:80px;overflow:auto;padding:10px 14px 12px}
-#panel-dict .hsk-dictionary-modal-result{border:1px solid #dfe7f0;border-radius:12px;padding:10px 12px;margin:0 0 8px;background:#f8fafc}
-#panel-dict .hsk-dictionary-modal-result:last-child{margin-bottom:0}
-#panel-dict .hsk-dictionary-modal-result strong{display:block;font-size:21px;color:#17212b}
-#panel-dict .hsk-dictionary-modal-result small{display:block;margin-top:3px;color:#2563eb;font-size:12px;font-weight:750}
-#panel-dict .hsk-dictionary-modal-result p{margin:6px 0 0;color:#475569;font-size:13px;line-height:1.5}
-#panel-dict .hsk-dictionary-modal-footer{display:flex;justify-content:flex-end;padding:10px 14px;border-top:1px solid #e5eaf1}
-#panel-dict .hsk-dictionary-modal-footer .btn{min-width:96px}
+#panel-dict .hsk-lookup-back-row{display:flex;margin:0 0 10px}
+#panel-dict .hsk-lookup-back-row[hidden]{display:none!important}
+#panel-dict .hsk-lookup-back{min-height:40px;border:1px solid #047857;border-radius:10px;background:#047857;color:#fff;padding:8px 14px;font-size:12.5px;font-weight:850;cursor:pointer}
+#panel-dict .hsk-lookup-back:hover{background:#065f46}
 @media(max-width:700px){
- #panel-dict .menu1-submenu-grid{grid-template-columns:repeat(3,minmax(180px,1fr));gap:7px;margin-bottom:10px}
- #panel-dict .menu1-submenu-card{min-height:68px;padding:9px 10px;gap:8px}
- #panel-dict .menu1-submenu-number{flex-basis:44px;min-height:44px;font-size:14px}
- #panel-dict .menu1-submenu-copy strong{font-size:11.5px}
- #panel-dict .menu1-submenu-copy small{font-size:10px}
- #panel-dict .hsk-dictionary-modal{align-items:flex-end;padding:8px}
- #panel-dict .hsk-dictionary-modal-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}
- #panel-dict .hsk-dictionary-modal-header{padding:10px 12px}
- #panel-dict .hsk-dictionary-modal-results{padding:8px 12px 10px}
+ #panel-dict .menu1-submenu-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+ #panel-dict .menu1-submenu-card{flex-direction:column;align-items:center;justify-content:center;min-height:92px;padding:8px 6px;gap:6px;text-align:center}
+ #panel-dict .menu1-submenu-number{flex:0 0 auto;min-width:38px;min-height:28px;padding:2px 8px;border-radius:9px;font-size:13px}
+ #panel-dict .menu1-submenu-copy{align-items:center;text-align:center;gap:2px}
+ #panel-dict .menu1-submenu-copy strong{font-size:11px;line-height:1.3}
+ #panel-dict .menu1-submenu-copy small{font-size:9.5px;white-space:nowrap}
+}
+@media(max-width:360px){
+ #panel-dict .menu1-submenu-card{min-height:96px;padding:8px 4px}
+ #panel-dict .menu1-submenu-copy strong{font-size:10.5px}
+ #panel-dict .menu1-submenu-copy small{font-size:9px}
 }
 </style>
 <link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211h">
@@ -2797,6 +2786,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
    </button>
   </nav>
   <div id="menu1-panel-dict" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-dict">
+   <div class="hsk-lookup-back-row" id="hsk-lookup-back-row" hidden><button type="button" class="hsk-lookup-back" id="hsk-lookup-back">← QUAY LẠI TỪ ĐIỂN HSK 1.2</button></div>
   <div class="dict-advanced-search" id="dict-advanced-search">
    <label class="dict-search-field dict-search-field-meaning" id="dict-search-field-meaning"><span>1. Tìm bằng nghĩa tiếng Việt</span><input id="dict-search-meaning" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
    <label class="dict-search-field dict-search-field-hanzi" id="dict-search-field-hanzi"><span>2. Tìm bằng chữ Hán</span><input id="dict-search-hanzi" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
@@ -2841,20 +2831,6 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
     <div class="hsk-pagination hsk-pagination-bottom"><button type="button" class="btn secondary tiny" id="hsk-prev-page" data-hsk-prev disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" data-hsk-next disabled>Tiếp →</button></div>
    </div>
   </section>
-  <div id="hsk-dictionary-modal" class="hsk-dictionary-modal" role="dialog" aria-modal="true" aria-labelledby="hsk-dictionary-modal-title" hidden>
-   <div class="hsk-dictionary-modal-backdrop" data-hsk-modal-close></div>
-   <section class="hsk-dictionary-modal-dialog">
-    <header class="hsk-dictionary-modal-header">
-     <h3 id="hsk-dictionary-modal-title">TRA TỪ ĐIỂN</h3>
-     <button type="button" class="hsk-dictionary-modal-x" data-hsk-modal-close aria-label="Đóng cửa sổ tra từ điển">×</button>
-    </header>
-    <div id="hsk-dictionary-modal-status" class="hsk-dictionary-modal-status" role="status" aria-live="polite">Đang tra từ điển…</div>
-    <div id="hsk-dictionary-modal-results" class="hsk-dictionary-modal-results"></div>
-    <footer class="hsk-dictionary-modal-footer">
-     <button type="button" class="btn secondary" data-hsk-modal-close>ĐÓNG</button>
-    </footer>
-   </section>
-  </div>
   </div>
   <div id="menu1-panel-grammar" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-grammar" hidden>
   <section id="hsk-grammar-browser" aria-label="Tra cứu ngữ pháp HSK 3.0">
@@ -10084,6 +10060,8 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
  window.__menu1DictionaryLoadedCount=Number(count||0);
  if(typeof window.__hskDictionaryLoaded==='function')window.__hskDictionaryLoaded();
 };
+window.__menu1CaptureDictState=function(){try{return {hanzi:$id('dict-search-hanzi')?.value||'',pinyin:$id('dict-search-pinyin')?.value||'',meaning:$id('dict-search-meaning')?.value||'',tone:state.tone,page:currentPage};}catch(_){return null;}};
+window.__menu1RestoreDictState=function(saved){if(!saved)return false;const hz=$id('dict-search-hanzi'),pn=$id('dict-search-pinyin'),mn=$id('dict-search-meaning');if(hz)hz.value=String(saved.hanzi||'');if(pn)pn.value=String(saved.pinyin||'');if(mn)mn.value=String(saved.meaning||'');state.tone=(saved.tone===null||saved.tone===undefined)?null:Number(saved.tone);document.querySelectorAll('[data-dict-tone]').forEach(function(b){b.setAttribute('aria-pressed',Number(b.dataset.dictTone)===state.tone?'true':'false');});window.applyFilter();const pg=Number(saved.page||1);if(Number.isFinite(pg)&&pg>1){currentPage=Math.min(pg,Math.max(1,Math.ceil(filteredIndices.length/pageSize)));renderDictionary();}return true;};
 
  function bind(){
   const fields=['dict-search-hanzi','dict-search-pinyin','dict-search-meaning'].map($id).filter(Boolean);
@@ -10418,6 +10396,36 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background
 (function(){
  const cards=Array.from(document.querySelectorAll('#panel-dict [data-menu1-submenu]'));
  const panels={dict:'menu1-panel-dict',hsk:'menu1-panel-hsk',grammar:'menu1-panel-grammar'};
+ const backRow=document.getElementById('hsk-lookup-back-row');
+ let capturedDictState=null;
+ let returnFocusKey=null;
+ function syncBackRow(){
+  if(!backRow)return;
+  const dictCard=cards.find(function(c){return c.dataset.menu1Submenu==='dict';});
+  backRow.hidden=!(dictCard&&dictCard.classList.contains('is-active')&&capturedDictState!==null);
+ }
+ window.__menu1PrepareHskLookup=function(){
+  try{capturedDictState=(typeof window.__menu1CaptureDictState==='function')?window.__menu1CaptureDictState():null;}catch(_){capturedDictState=null;}
+  return capturedDictState;
+ };
+ window.__menu1SetHskReturnFocus=function(key){returnFocusKey=key||null;};
+ const backBtn=document.getElementById('hsk-lookup-back');
+ if(backBtn)backBtn.addEventListener('click',()=>{
+  if(capturedDictState!==null&&typeof window.__menu1RestoreDictState==='function'){try{window.__menu1RestoreDictState(capturedDictState);}catch(_){}}
+  capturedDictState=null;
+  const hskCard=cards.find(function(c){return c.dataset.menu1Submenu==='hsk';});
+  if(hskCard)hskCard.click();
+  if(backRow)backRow.hidden=true;
+  const key=returnFocusKey;returnFocusKey=null;
+  if(key){
+   let target=null;
+   try{target=document.querySelector('[data-hsk-focus-key="'+key+'"]');}catch(_){}
+   if(target){
+    if(typeof target.focus==='function')target.focus({preventScroll:true});
+    window.scrollTo(0,Math.max(0,target.getBoundingClientRect().top+window.scrollY-120));
+   }
+  }
+ });
  cards.forEach(card=>{
   card.addEventListener('click',()=>{
    cards.forEach(item=>{
@@ -10429,6 +10437,7 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background
     const panel=document.getElementById(id);
     if(panel) panel.hidden=key!==card.dataset.menu1Submenu;
    });
+   syncBackRow();
   });
   card.addEventListener('keydown',(event)=>{
    if(event.key!=='ArrowLeft'&&event.key!=='ArrowRight')return;
@@ -10439,9 +10448,10 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background
    cards[next].click();
   });
  });
+ syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211c" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211d" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261211f" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261211b" defer></script>
 
