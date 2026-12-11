@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 260,
-    "completedExamples": 849,
+    "completedItems": 270,
+    "completedExamples": 909,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -8164,31 +8164,31 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "对于、与1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "duìyú, yǔ (与) 1",
+      "grammarVi": "对于 nêu đối tượng/phạm vi được bàn luận hoặc đánh giá, nghĩa là “đối với/về”; 与 là giới từ hoặc liên từ mang nghĩa “với/cùng với”, thường gặp trong văn viết. Cần phân biệt 与 nối các thành phần với 与 mang nghĩa cùng thực hiện hành động.",
       "examples": [
         {
           "zh": "对于任何一种语言，文字的出现都是十分重要的。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìyú rènhé yì zhǒng yǔyán, wénzì de chūxiàn dōu shì shífēn zhòngyào de.",
+          "vi": "Đối với bất kỳ ngôn ngữ nào, sự xuất hiện của chữ viết đều vô cùng quan trọng."
         },
         {
           "zh": "对于学习成绩优秀的同学，学校每年都会提供奖学金。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Duìyú xuéxí chéngjì yōuxiù de tóngxué, xuéxiào měi nián dōu huì tígōng jiǎngxuéjīn.",
+          "vi": "Đối với những học sinh có thành tích học tập xuất sắc, nhà trường hằng năm đều cấp học bổng."
         },
         {
           "zh": "你放心，我们会与你共同解决这个问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ fàngxīn, wǒmen huì yǔ nǐ gòngtóng jiějué zhège wèntí.",
+          "vi": "Bạn cứ yên tâm, chúng tôi sẽ cùng bạn giải quyết vấn đề này."
         },
         {
           "zh": "这件事我没与任何人交流过。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn shì wǒ méi yǔ rènhé rén jiāoliú guo.",
+          "vi": "Tôi chưa từng trao đổi chuyện này với bất kỳ ai."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8199,41 +8199,41 @@
       "subcategory": "介词",
       "detail": "引出凭借、依据",
       "grammar": "作为、按、按照",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zuòwéi, àn, ànzhào",
+      "grammarVi": "作为 giới thiệu vai trò/tư cách “với tư cách là”; 按 và 按照 nêu căn cứ, tiêu chuẩn hoặc phương thức “theo/dựa theo”. 按 thường ngắn gọn, 按照 thường dùng trước quy định, kế hoạch hoặc cách thức cụ thể.",
       "examples": [
         {
           "zh": "作为生活在中国的外国人，我很想了解中国人的生活习惯。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuòwéi shēnghuó zài Zhōngguó de wàiguórén, wǒ hěn xiǎng liǎojiě Zhōngguórén de shēnghuó xíguàn.",
+          "vi": "Với tư cách là người nước ngoài sống ở Trung Quốc, tôi rất muốn tìm hiểu thói quen sinh hoạt của người Trung Quốc."
         },
         {
           "zh": "作为首都，北京的发展比一般的城市更快，工作机会更多。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuòwéi shǒudū, Běijīng de fāzhǎn bǐ yìbān de chéngshì gèng kuài, gōngzuò jīhuì gèng duō.",
+          "vi": "Với tư cách là thủ đô, Bắc Kinh phát triển nhanh hơn và có nhiều cơ hội việc làm hơn các thành phố thông thường."
         },
         {
           "zh": "你应该按医生说的方法坚持锻炼。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yīnggāi àn yīshēng shuō de fāngfǎ jiānchí duànliàn.",
+          "vi": "Bạn nên kiên trì tập luyện theo phương pháp bác sĩ đã chỉ."
         },
         {
           "zh": "这里租房子比较方便，房租可以按月付，也可以按天付。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèlǐ zū fángzi bǐjiào fāngbiàn, fángzū kěyǐ àn yuè fù, yě kěyǐ àn tiān fù.",
+          "vi": "Thuê nhà ở đây khá thuận tiện, tiền thuê có thể trả theo tháng hoặc theo ngày."
         },
         {
           "zh": "按照北方人的习惯，过年一般要吃饺子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Ànzhào běifāng rén de xíguàn, guònián yìbān yào chī jiǎozi.",
+          "vi": "Theo phong tục của người miền Bắc, dịp Tết thường phải ăn bánh chẻo."
         },
         {
           "zh": "我们已经按照计划完成了全部工作。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen yǐjīng ànzhào jìhuà wánchéng le quánbù gōngzuò.",
+          "vi": "Chúng tôi đã hoàn thành toàn bộ công việc theo kế hoạch."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8244,41 +8244,41 @@
       "subcategory": "连词",
       "detail": "连接词或词组",
       "grammar": "并2、而1、与2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bìng (并) 2, ér (而) 1, yǔ (与) 2",
+      "grammarVi": "并 có thể nối hai hành động liên tiếp hoặc đồng thời, thường dịch “và/đồng thời”; 而 nối các thành phần có quan hệ tương phản, bổ sung hoặc miêu tả, thường dịch “mà/trong khi”; 与 là liên từ trang trọng tương đương “và/với”.",
       "examples": [
         {
           "zh": "学校同意并支持学生们的想法。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xuéxiào tóngyì bìng zhīchí xuéshengmen de xiǎngfa.",
+          "vi": "Nhà trường đồng ý và ủng hộ ý kiến của học sinh."
         },
         {
           "zh": "公司讨论并通过了这项计划。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngsī tǎolùn bìng tōngguò le zhè xiàng jìhuà.",
+          "vi": "Công ty đã thảo luận và thông qua kế hoạch này."
         },
         {
           "zh": "这里的人民热情而友好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèlǐ de rénmín rèqíng ér yǒuhǎo.",
+          "vi": "Người dân nơi đây nhiệt tình và thân thiện."
         },
         {
           "zh": "她工作起来积极而努力。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā gōngzuò qǐlái jījí ér nǔlì.",
+          "vi": "Cô ấy làm việc rất tích cực và chăm chỉ."
         },
         {
           "zh": "学校与家庭对孩子的影响同样重要。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xuéxiào yǔ jiātíng duì háizi de yǐngxiǎng tóngyàng zhòngyào.",
+          "vi": "Ảnh hưởng của nhà trường và gia đình đối với trẻ đều quan trọng như nhau."
         },
         {
           "zh": "课程目标是帮助学生提高阅读能力与听说能力。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kèchéng mùbiāo shì bāngzhù xuésheng tígāo yuèdú nénglì yǔ tīngshuō nénglì.",
+          "vi": "Mục tiêu khóa học là giúp học sinh nâng cao năng lực đọc hiểu và nghe nói."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8289,71 +8289,71 @@
       "subcategory": "连词",
       "detail": "连接分句或句子",
       "grammar": "此外、而2、既然、甚至、不过、并且",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "cǐwài, ér (而) 2, jìrán, shènzhì, búguò, bìngqiě",
+      "grammarVi": "此外 bổ sung thông tin “ngoài ra”; 而 có thể nối hai vế tương phản; 既然 nêu điều đã được xác nhận làm tiền đề “đã… thì…”; 甚至 nhấn mạnh mức độ cao “thậm chí”; 不过 biểu thị chuyển ý nhẹ “tuy nhiên”; 并且 bổ sung thêm hành động/đặc điểm “hơn nữa/đồng thời”.",
       "examples": [
         {
           "zh": "我每天要上两节中文课，此外一周还要参加一次文化活动。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ měitiān yào shàng liǎng jié Zhōngwén kè, cǐwài yì zhōu hái yào cānjiā yí cì wénhuà huódòng.",
+          "vi": "Mỗi ngày tôi phải học hai tiết tiếng Trung, ngoài ra mỗi tuần còn tham gia một hoạt động văn hóa."
         },
         {
           "zh": "我来中国是想提高自己的汉语水平，此外还想学习中国文化。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ lái Zhōngguó shì xiǎng tígāo zìjǐ de Hànyǔ shuǐpíng, cǐwài hái xiǎng xuéxí Zhōngguó wénhuà.",
+          "vi": "Tôi đến Trung Quốc muốn nâng cao trình độ tiếng Trung của mình, ngoài ra còn muốn tìm hiểu văn hóa Trung Quốc."
         },
         {
           "zh": "冬天的时候，北方下雪比较多，而南方下雪比较少。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dōngtiān de shíhou, běifāng xiàxuě bǐjiào duō, ér nánfāng xiàxuě bǐjiào shǎo.",
+          "vi": "Vào mùa đông, miền Bắc tuyết rơi khá nhiều, còn miền Nam tuyết rơi ít hơn."
         },
         {
           "zh": "他们兄弟的性格完全不同，哥哥喜欢热闹，而弟弟喜欢安静。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen xiōngdì de xìnggé wánquán bùtóng, gēge xǐhuan rènào, ér dìdi xǐhuan ānjìng.",
+          "vi": "Tính cách hai anh em họ hoàn toàn khác nhau: anh thích náo nhiệt, còn em thích yên tĩnh."
         },
         {
           "zh": "你说得对，既然来了中国，就要学习一些中国的文化。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ shuō de duì, jìrán lái le Zhōngguó, jiù yào xuéxí yìxiē Zhōngguó de wénhuà.",
+          "vi": "Bạn nói đúng, đã đến Trung Quốc thì nên tìm hiểu một chút văn hóa Trung Quốc."
         },
         {
           "zh": "既然你决定应聘那份工作，就应该认真准备面试。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jìrán nǐ juédìng yìngpìn nà fèn gōngzuò, jiù yīnggāi rènzhēn zhǔnbèi miànshì.",
+          "vi": "Đã quyết định ứng tuyển công việc đó thì bạn nên chuẩn bị phỏng vấn thật nghiêm túc."
         },
         {
           "zh": "活动还没开始，教室里就坐满了人，甚至还有人站在后面。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Huódòng hái méi kāishǐ, jiàoshì lǐ jiù zuòmǎn le rén, shènzhì hái yǒu rén zhàn zài hòumiàn.",
+          "vi": "Hoạt động còn chưa bắt đầu mà trong lớp đã kín chỗ, thậm chí còn có người phải đứng phía sau."
         },
         {
           "zh": "他最近工作很忙，有时候甚至连吃饭的时间都没有。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zuìjìn gōngzuò hěn máng, yǒushíhou shènzhì lián chīfàn de shíjiān dōu méiyǒu.",
+          "vi": "Gần đây anh ấy rất bận, đôi khi thậm chí không có cả thời gian ăn cơm."
         },
         {
           "zh": "我姐姐还没有结婚，不过已经有男朋友了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ jiějie hái méiyǒu jiéhūn, búguò yǐjīng yǒu nánpéngyou le.",
+          "vi": "Chị gái tôi vẫn chưa kết hôn, nhưng đã có bạn trai rồi."
         },
         {
           "zh": "那家公司的地址我也不知道，不过我可以上网帮你查查。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nà jiā gōngsī de dìzhǐ wǒ yě bù zhīdào, búguò wǒ kěyǐ shàngwǎng bāng nǐ chácha.",
+          "vi": "Tôi cũng không biết địa chỉ công ty đó, nhưng có thể lên mạng tìm giúp bạn."
         },
         {
           "zh": "从那天开始，我就跟着老师学习中国功夫，并且一直坚持到现在。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Cóng nà tiān kāishǐ, wǒ jiù gēnzhe lǎoshī xuéxí Zhōngguó gōngfu, bìngqiě yìzhí jiānchí dào xiànzài.",
+          "vi": "Từ ngày đó, tôi bắt đầu học võ thuật Trung Quốc theo thầy và kiên trì cho đến tận bây giờ."
         },
         {
           "zh": "她打算在中国学习中文，并且还想申请读研究生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā dǎsuàn zài Zhōngguó xuéxí Zhōngwén, bìngqiě hái xiǎng shēnqǐng dú yánjiūshēng.",
+          "vi": "Cô ấy dự định học tiếng Trung ở Trung Quốc, đồng thời còn muốn đăng ký học cao học."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8364,81 +8364,81 @@
       "subcategory": "连词",
       "detail": "连接分句或句子",
       "grammar": "不光、不仅、另外、要是、因此、由于2、加上",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bùguāng, bùjǐn, lìngwài, yàoshi, yīncǐ, yóuyú 2, jiāshàng",
+      "grammarVi": "不光、不仅 biểu thị bổ sung tăng tiến “không chỉ… mà còn”; 另外 nêu thông tin thêm “ngoài ra”; 要是 là cách nói khẩu ngữ của 如果 “nếu”; 因此 nêu kết quả “do đó”; 由于 nêu nguyên nhân “do”; 加上 bổ sung thêm một nguyên nhân/yếu tố “cộng thêm”.",
       "examples": [
         {
           "zh": "我不光要学习中文，还要学习中国的历史和文化。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bùguāng yào xuéxí Zhōngwén, hái yào xuéxí Zhōngguó de lìshǐ hé wénhuà.",
+          "vi": "Tôi không chỉ muốn học tiếng Trung mà còn muốn học lịch sử và văn hóa Trung Quốc."
         },
         {
           "zh": "学校周围不光环境好，交通也很方便。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xuéxiào zhōuwéi bùguāng huánjìng hǎo, jiāotōng yě hěn fāngbiàn.",
+          "vi": "Khu vực quanh trường không chỉ có môi trường tốt mà giao thông cũng rất thuận tiện."
         },
         {
           "zh": "我弟弟不仅学习成绩好，而且性格也很好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dìdi bùjǐn xuéxí chéngjì hǎo, érqiě xìnggé yě hěn hǎo.",
+          "vi": "Em trai tôi không những có thành tích học tập tốt mà tính cách cũng rất tốt."
         },
         {
           "zh": "骑自行车旅行不仅便宜，还能锻炼身体。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qí zìxíngchē lǚxíng bùjǐn piányi, hái néng duànliàn shēntǐ.",
+          "vi": "Du lịch bằng xe đạp không những tiết kiệm mà còn có thể rèn luyện sức khỏe."
         },
         {
           "zh": "我大学学的是广告专业，另外还有三年工作经验。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ dàxué xué de shì guǎnggào zhuānyè, lìngwài hái yǒu sān nián gōngzuò jīngyàn.",
+          "vi": "Ở đại học tôi học chuyên ngành quảng cáo, ngoài ra còn có ba năm kinh nghiệm làm việc."
         },
         {
           "zh": "这些商品质量不错，另外价格也比较便宜。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē shāngpǐn zhìliàng búcuò, lìngwài jiàgé yě bǐjiào piányi.",
+          "vi": "Những mặt hàng này có chất lượng khá tốt, ngoài ra giá cả cũng tương đối rẻ."
         },
         {
           "zh": "要是你也觉得满意，咱们就买吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yàoshi nǐ yě juéde mǎnyì, zánmen jiù mǎi ba.",
+          "vi": "Nếu bạn cũng thấy hài lòng thì chúng ta mua nhé."
         },
         {
           "zh": "要是天气不好，明天的活动就取消。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yàoshi tiānqì bù hǎo, míngtiān de huódòng jiù qǔxiāo.",
+          "vi": "Nếu thời tiết không tốt thì hoạt động ngày mai sẽ bị hủy."
         },
         {
           "zh": "买汽车的人越来越多，因此堵车成为了城市交通的大问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Mǎi qìchē de rén yuèláiyuè duō, yīncǐ dǔchē chéngwéi le chéngshì jiāotōng de dà wèntí.",
+          "vi": "Ngày càng có nhiều người mua ô tô, vì vậy ùn tắc giao thông trở thành vấn đề lớn của giao thông đô thị."
         },
         {
           "zh": "她在中国生活过，因此对中国文化有一些了解。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zài Zhōngguó shēnghuó guo, yīncǐ duì Zhōngguó wénhuà yǒu yìxiē liǎojiě.",
+          "vi": "Cô ấy từng sống ở Trung Quốc, vì vậy có hiểu biết nhất định về văn hóa Trung Quốc."
         },
         {
           "zh": "由于去晚了，前面没有座位了，我只好坐在最后一排。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yóuyú qù wǎn le, qiánmiàn méiyǒu zuòwèi le, wǒ zhǐhǎo zuò zài zuìhòu yì pái.",
+          "vi": "Vì đến muộn nên phía trước không còn chỗ ngồi, tôi đành ngồi ở hàng cuối."
         },
         {
           "zh": "由于天气原因，我们的航班被取消了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yóuyú tiānqì yuányīn, wǒmen de hángbān bèi qǔxiāo le.",
+          "vi": "Do nguyên nhân thời tiết, chuyến bay của chúng tôi đã bị hủy."
         },
         {
           "zh": "我爸爸平时工作很忙，加上经常出差，有时候一周也见不到他。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bàba píngshí gōngzuò hěn máng, jiāshàng jīngcháng chūchāi, yǒushíhou yì zhōu yě jiàn bu dào tā.",
+          "vi": "Bố tôi ngày thường rất bận, cộng thêm thường xuyên đi công tác nên có khi cả tuần cũng không gặp được."
         },
         {
           "zh": "景区实在太大了，加上天气这么热，走了半天，我们又累又渴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jǐngqū shízài tài dà le, jiāshàng tiānqì zhème rè, zǒu le bàntiān, wǒmen yòu lèi yòu kě.",
+          "vi": "Khu du lịch thật sự quá rộng, cộng thêm thời tiết nóng thế này, đi bộ nửa ngày khiến chúng tôi vừa mệt vừa khát."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8449,51 +8449,51 @@
       "subcategory": "助词",
       "detail": "其他助词",
       "grammar": "等2、者、之、就是",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "děng (等) 2, zhě, zhī, jiùshì",
+      "grammarVi": "等 đặt sau danh từ để liệt kê “vân vân”; 者 chỉ người thực hiện hành động/thuộc nhóm nào đó, thường dùng trong văn viết; 之 là trợ từ mang sắc thái văn viết, có thể biểu thị quan hệ sở hữu/liên kết; 就是了 dùng để kết thúc lời khuyên hoặc khẳng định “là được/thế là xong”.",
       "examples": [
         {
           "zh": "我会说英语、汉语、法语等很多种语言。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ huì shuō Yīngyǔ, Hànyǔ, Fǎyǔ děng hěn duō zhǒng yǔyán.",
+          "vi": "Tôi biết nói nhiều ngôn ngữ như tiếng Anh, tiếng Trung, tiếng Pháp, vân vân."
         },
         {
           "zh": "你最好提前上网了解一下那里的天气、交通、景点等方面的信息。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zuì hǎo tíqián shàngwǎng liǎojiě yíxià nàli de tiānqì, jiāotōng, jǐngdiǎn děng fāngmiàn de xìnxī.",
+          "vi": "Tốt nhất bạn nên lên mạng tìm hiểu trước thông tin về thời tiết, giao thông, điểm tham quan và những mặt khác ở đó."
         },
         {
           "zh": "根据学校的规定，迟到十分钟以上者不允许参加考试。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēnjù xuéxiào de guīdìng, chídào shí fēnzhōng yǐshàng zhě bù yǔnxǔ cānjiā kǎoshì.",
+          "vi": "Theo quy định của nhà trường, người đến muộn từ mười phút trở lên không được phép tham gia kỳ thi."
         },
         {
           "zh": "申请参加会议者，请将您的个人信息发送到此邮箱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shēnqǐng cānjiā huìyì zhě, qǐng jiāng nín de gèrén xìnxī fāsòng dào cǐ yóuxiāng.",
+          "vi": "Những người đăng ký tham dự hội nghị vui lòng gửi thông tin cá nhân đến địa chỉ email này."
         },
         {
           "zh": "其实，来中国留学一开始并不在我的计划之内。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qíshí, lái Zhōngguó liúxué yì kāishǐ bìng bù zài wǒ de jìhuà zhī nèi.",
+          "vi": "Thực ra, ngay từ đầu việc sang Trung Quốc du học không nằm trong kế hoạch của tôi."
         },
         {
           "zh": "我希望在提高中文水平的基础之上，能够学习一些专业知识。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xīwàng zài tígāo Zhōngwén shuǐpíng de jīchǔ zhī shàng, nénggòu xuéxí yìxiē zhuānyè zhīshi.",
+          "vi": "Tôi hy vọng trên cơ sở nâng cao trình độ tiếng Trung, mình có thể học thêm một số kiến thức chuyên môn."
         },
         {
           "zh": "我们明天一定完成任务，您放心就是了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen míngtiān yídìng wánchéng rènwu, nín fàngxīn jiù shì le.",
+          "vi": "Ngày mai chúng tôi nhất định sẽ hoàn thành nhiệm vụ, ông/bà cứ yên tâm là được."
         },
         {
           "zh": "我开车去学校接你，你在门口等我就是了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ kāichē qù xuéxiào jiē nǐ, nǐ zài ménkǒu děng wǒ jiù shì le.",
+          "vi": "Tôi lái xe đến trường đón bạn, bạn cứ đợi tôi ở cổng là được."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8504,31 +8504,31 @@
       "subcategory": "叹词",
       "detail": "",
       "grammar": "啊、嗯",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "a, èn",
+      "grammarVi": "啊 là thán từ biểu thị cảm xúc như ngạc nhiên, nhận ra, cảm thán hoặc phản ứng; 嗯 là thán từ đáp lời, thể hiện đồng ý, xác nhận hoặc đang lắng nghe. Ý nghĩa cụ thể phụ thuộc ngữ điệu và ngữ cảnh.",
       "examples": [
         {
           "zh": "啊，原来是这么一回事！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "A, yuánlái shì zhème yí huí shì!",
+          "vi": "À, hóa ra là chuyện như vậy!"
         },
         {
           "zh": "啊，这么多人排队！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "A, zhème duō rén páiduì!",
+          "vi": "Ồ, nhiều người xếp hàng quá!"
         },
         {
           "zh": "A：八点出发来得及吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "A: Bā diǎn chūfā láidejí ma?",
+          "vi": "A: Tám giờ xuất phát có kịp không?"
         },
         {
           "zh": "B：嗯，应该来得及。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "B: Èn, yīnggāi láidejí.",
+          "vi": "B: Ừ, chắc là kịp."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8539,21 +8539,21 @@
       "subcategory": "结构类型",
       "detail": "",
       "grammar": "数词+形容词+量词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Số từ + tính từ + lượng từ",
+      "grammarVi": "Tính từ có thể chen giữa số từ và lượng từ để mô tả kích thước, đặc điểm hoặc mức độ của đơn vị được đếm. Cấu trúc này thường dùng trong cụm danh từ như 一小盒、一大包.",
       "examples": [
         {
           "zh": "奶奶把一小盒巧克力装进了孙子的书包里。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǎinai bǎ yì xiǎo hé qiǎokèlì zhuāng jìn le sūnzi de shūbāo lǐ.",
+          "vi": "Bà cho một hộp sô-cô-la nhỏ vào cặp của cháu trai."
         },
         {
           "zh": "回国前，我给父母买了两大包中国茶作为礼物。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Huíguó qián, wǒ gěi fùmǔ mǎi le liǎng dà bāo Zhōngguó chá zuòwéi lǐwù.",
+          "vi": "Trước khi về nước, tôi mua hai gói trà Trung Quốc lớn làm quà cho bố mẹ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8564,21 +8564,21 @@
       "subcategory": "固定短语",
       "detail": "四字格",
       "grammar": "一A一B",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yì A yì B",
+      "grammarVi": "Mẫu 一A一B thường lặp hai thành tố để diễn tả hành động hoặc sự việc diễn ra lần lượt, từng phần một; sắc thái cụ thể phụ thuộc A và B. Ví dụ 一字一句 là từng chữ từng câu; 一来一回 là một lượt đi và về.",
       "examples": [
         {
           "zh": "她说话的声音不大，但是一字一句说得很清楚。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shuōhuà de shēngyīn bú dà, dànshì yí zì yí jù shuō de hěn qīngchu.",
+          "vi": "Cô ấy nói không lớn tiếng, nhưng từng chữ từng câu đều rất rõ ràng."
         },
         {
           "zh": "这会儿路上堵车，一来一回至少需要两个小时。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè huìr lùshang dǔchē, yì lái yì huí zhìshǎo xūyào liǎng ge xiǎoshí.",
+          "vi": "Lúc này đường đang tắc, cả đi lẫn về ít nhất cũng mất hai tiếng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -8589,21 +8589,21 @@
       "subcategory": "固定短语",
       "detail": "四字格",
       "grammar": "无A无B",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wú A wú B",
+      "grammarVi": "Mẫu thành ngữ 无A无B kết hợp hai thành tố phủ định để nhấn mạnh không có cả hai điều được nêu hoặc tình trạng thiếu vắng hoàn toàn. Đây thường là cách diễn đạt cố định, cần hiểu theo nghĩa toàn cụm.",
       "examples": [
         {
           "zh": "我无儿无女，一人吃饱全家不饿。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ wú ér wú nǚ, yí rén chībǎo quán jiā bù è.",
+          "vi": "Tôi không con trai cũng chẳng con gái, một người ăn no thì cả nhà không đói."
         },
         {
           "zh": "母亲无日无夜地照顾着生病的孩子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Mǔqīn wú rì wú yè de zhàogùzhe shēngbìng de háizi.",
+          "vi": "Người mẹ ngày đêm không nghỉ chăm sóc đứa con bị bệnh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
