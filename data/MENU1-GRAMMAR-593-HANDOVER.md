@@ -12,8 +12,11 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 
 ## Tiến độ
 - Tổng: 593 cấu trúc / 2059 ví dụ.
-- Completed: 20 cấu trúc / 94 ví dụ.
-- IDs hoàn thành: 1–20.
-- Batch gần nhất: IDs 11–20.
-- Pending: 573 cấu trúc / 1965 ví dụ.
-- ID tiếp theo: 21.
+- Completed: 30 cấu trúc / 118 ví dụ.
+- IDs hoàn thành: 1–30.
+- Batch gần nhất: IDs 21–30.
+- Pending: 563 cấu trúc / 1941 ví dụ.
+- ID tiếp theo: 31.
+
+## Ghi chú
+ID 26 có các hậu tố số 1/2/3 gắn sau 呢 trong dữ liệu nguồn để phân biệt cách dùng; giữ nguyên nguyên văn và không đọc số đó trong Pinyin. IDs 28–30 là chuỗi ví dụ gồm nhiều cụm từ trong cùng một trường, giữ nguyên định dạng nguồn.
