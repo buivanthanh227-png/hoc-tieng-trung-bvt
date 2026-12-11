@@ -2,21 +2,18 @@
 
 Nguồn chuẩn: nhánh `data/hsk-grammar-3.0-593`, file `data/hsk-grammar-3.0-cti-2026-12-10.json`.
 
-## File
-- `data/menu1-grammar-593-vi.json`: dữ liệu 593 mục, giữ nguyên câu Trung gốc.
-- `data/menu1-grammar-593-progress.json`: trạng thái theo ID và số ví dụ.
-- `tools/validate_menu1_grammar_593.py`: validator cấu trúc.
+## File làm việc
+- `data/menu1-grammar-593-vi.json`: 593 mục, giữ nguyên cấu trúc và ví dụ tiếng Trung nguồn.
+- `data/menu1-grammar-593-progress.json`: tiến độ theo ID và số ví dụ.
+- `tools/validate_menu1_grammar_593.py`: validator.
 
 ## Quy tắc
-- Không thay ID, nội dung Hán văn nguồn hoặc thứ tự ví dụ.
-- Chỉ completed khi grammarPinyin, grammarVi và toàn bộ pinyin/vi của examples đã đủ.
-- Dịch tiếng Việt tự nhiên, đúng ngữ cảnh; không suy đoán. Mục chưa chắc đánh needs_review.
-- Không sửa UI, Menu 18, runtime hay deploy.
+Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin và nghĩa cấu trúc cùng Pinyin/nghĩa của mọi ví dụ. Không bịa; mục không chắc chuyển needs_review. Không sửa giao diện, Menu 18, runtime hoặc deploy.
 
-## Trạng thái
-- Tổng: 593 cấu trúc / 2059 câu ví dụ.
-- Hoàn thành: 10 cấu trúc / 61 câu ví dụ.
-- IDs hoàn thành: 1–10.
-- Batch mới nhất: IDs 9–10 (24 ví dụ).
-- Còn pending: 583 cấu trúc / 1998 ví dụ.
-- ID tiếp theo: 11.
+## Tiến độ
+- Tổng: 593 cấu trúc / 2059 ví dụ.
+- Completed: 20 cấu trúc / 94 ví dụ.
+- IDs hoàn thành: 1–20.
+- Batch gần nhất: IDs 11–20.
+- Pending: 573 cấu trúc / 1965 ví dụ.
+- ID tiếp theo: 21.
