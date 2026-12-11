@@ -65,3 +65,9 @@ Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin 
 - Hoàn thành 20 cấu trúc mới; tổng 220/593.
 - Câu ví dụ đã chú giải: 652/2.059.
 - Tiếp tục từ ID 221. Chỉ cập nhật dữ liệu Menu 1; giữ nguyên các nút Hỏi AI Chat đa năng ở Menu 1 và AI Chatbot ở Menu 18; không sửa giao diện/runtime.
+
+
+## Cập nhật 2026-12-11 — IDs 221–240
+- Hoàn thành thêm 20 cấu trúc; tổng 240/593.
+- Ví dụ đã chú giải: 693/2.059.
+- Tiếp tục từ ID 241. Giữ nguyên nút Hỏi AI Chat đa năng Menu 1 và AI Chatbot Menu 18; không thay đổi giao diện.
