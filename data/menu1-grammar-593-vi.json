@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 170,
-    "completedExamples": 530,
+    "completedItems": 180,
+    "completedExamples": 560,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -5219,21 +5219,21 @@
       "subcategory": "副词",
       "detail": "否定副词",
       "grammar": "不必、不用",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bùbì, búyòng",
+      "grammarVi": "不必 và 不用 đều biểu thị không cần thiết phải làm việc gì. 不必 thiên về “không cần/không nhất thiết”; 不用 thường dùng trong khẩu ngữ với nghĩa “không cần”, cũng có thể dùng để đáp lời cảm ơn/xin lỗi.",
       "examples": [
         {
           "zh": "你可以用手机买票，不必去车站，非常方便。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ kěyǐ yòng shǒujī mǎi piào, bùbì qù chēzhàn, fēicháng fāngbiàn.",
+          "vi": "Bạn có thể dùng điện thoại mua vé, không cần đến nhà ga, rất tiện lợi."
         },
         {
           "zh": "不用担心，我们帮你一起准备。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Búyòng dānxīn, wǒmen bāng nǐ yìqǐ zhǔnbèi.",
+          "vi": "Đừng lo, chúng tôi sẽ cùng bạn chuẩn bị."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5244,41 +5244,41 @@
       "subcategory": "介词",
       "detail": "引出对象",
       "grammar": "为1、向1、关于",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèi, xiàng, guānyú",
+      "grammarVi": "Giới từ dẫn ra đối tượng liên quan: 为 thường chỉ người/vật được hưởng lợi hoặc đối tượng mà hành động hướng tới; 向 chỉ đối tượng được hướng đến/tiếp nhận hành động; 关于 giới thiệu chủ đề “về/liên quan đến”.",
       "examples": [
         {
           "zh": "生日快乐，这是我为你做的蛋糕。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shēngrì kuàilè, zhè shì wǒ wèi nǐ zuò de dàngāo.",
+          "vi": "Chúc mừng sinh nhật, đây là chiếc bánh tôi làm cho bạn."
         },
         {
           "zh": "大家为这次比赛做了很多准备。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā wèi zhè cì bǐsài zuò le hěn duō zhǔnbèi.",
+          "vi": "Mọi người đã chuẩn bị rất nhiều cho cuộc thi lần này."
         },
         {
           "zh": "如果你不能去上课，应该向老师请假。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ nǐ bù néng qù shàngkè, yīnggāi xiàng lǎoshī qǐngjià.",
+          "vi": "Nếu bạn không thể đến lớp, nên xin phép thầy/cô nghỉ."
         },
         {
           "zh": "老师让我们向她学习。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī ràng wǒmen xiàng tā xuéxí.",
+          "vi": "Thầy/cô bảo chúng tôi học tập theo cô ấy."
         },
         {
           "zh": "关于这个问题，我们还需要认真讨论。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Guānyú zhège wèntí, wǒmen hái xūyào rènzhēn tǎolùn.",
+          "vi": "Về vấn đề này, chúng ta vẫn cần thảo luận nghiêm túc."
         },
         {
           "zh": "关于比赛的时间，我明天一定告诉大家。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Guānyú bǐsài de shíjiān, wǒ míngtiān yídìng gàosu dàjiā.",
+          "vi": "Về thời gian thi đấu, ngày mai tôi nhất định sẽ thông báo cho mọi người."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5289,21 +5289,21 @@
       "subcategory": "介词",
       "detail": "引出方向、路径",
       "grammar": "向2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "xiàng (chỉ hướng/đường đi)",
+      "grammarVi": "向 làm giới từ chỉ hướng hoặc phương hướng mà người/vật di chuyển hay hành động nhắm tới. Thường đứng trước động từ chỉ di chuyển hoặc hướng nhìn.",
       "examples": [
         {
           "zh": "他向门口走去，好像准备离开。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā xiàng ménkǒu zǒu qù, hǎoxiàng zhǔnbèi líkāi.",
+          "vi": "Anh ấy đi về phía cửa, hình như chuẩn bị rời đi."
         },
         {
           "zh": "老师让大家看向前边。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī ràng dàjiā kàn xiàng qiánbian.",
+          "vi": "Thầy/cô bảo mọi người nhìn về phía trước."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5314,31 +5314,31 @@
       "subcategory": "介词",
       "detail": "引出目的、原因",
       "grammar": "为了、为2",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wèile, wèi",
+      "grammarVi": "为了 dẫn ra mục đích, thường dịch là “để/nhằm”; 为 có thể dẫn ra nguyên nhân, đối tượng hoặc lợi ích mà hành động hướng tới, dịch linh hoạt là “vì/cho”. Cần phân biệt các cách dùng của 为 theo ngữ cảnh.",
       "examples": [
         {
           "zh": "为了身体健康，我们应该坚持锻炼。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wèile shēntǐ jiànkāng, wǒmen yīnggāi jiānchí duànliàn.",
+          "vi": "Để có sức khỏe tốt, chúng ta nên kiên trì rèn luyện."
         },
         {
           "zh": "妈妈经常为了工作睡得很晚。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Māma jīngcháng wèile gōngzuò shuì de hěn wǎn.",
+          "vi": "Mẹ thường vì công việc mà ngủ rất muộn."
         },
         {
           "zh": "大家都为我的好成绩感到高兴。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā dōu wèi wǒ de hǎo chéngjì gǎndào gāoxìng.",
+          "vi": "Mọi người đều vui mừng vì thành tích tốt của tôi."
         },
         {
           "zh": "同学们都在为下个星期的考试做准备。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tóngxuémen dōu zài wèi xià ge xīngqī de kǎoshì zuò zhǔnbèi.",
+          "vi": "Các bạn học đều đang chuẩn bị cho kỳ thi tuần tới."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5349,21 +5349,21 @@
       "subcategory": "介词",
       "detail": "引出施事、受事",
       "grammar": "把、被",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bǎ, bèi",
+      "grammarVi": "把 đưa tân ngữ xác định lên trước động từ, nhấn mạnh cách xử lý hoặc kết quả tác động lên đối tượng; vị ngữ thường cần có thành phần bổ sung như kết quả, vị trí, hướng hoặc 了. 被 tạo câu bị động, đưa đối tượng chịu tác động lên làm chủ ngữ; tác nhân có thể nêu sau 被 hoặc lược bỏ.",
       "examples": [
         {
           "zh": "你把箱子放在这儿吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bǎ xiāngzi fàng zài zhèr ba.",
+          "vi": "Bạn đặt chiếc vali ở đây nhé."
         },
         {
           "zh": "我的自行车被朋友借走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ de zìxíngchē bèi péngyou jiè zǒu le.",
+          "vi": "Xe đạp của tôi bị bạn mượn đi rồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5374,21 +5374,21 @@
       "subcategory": "介词",
       "detail": "引出凭借、依据",
       "grammar": "根据",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "gēnjù",
+      "grammarVi": "根据 là giới từ dẫn ra căn cứ, tiêu chuẩn hoặc cơ sở để thực hiện/đưa ra nhận định; thường dịch là “dựa theo/căn cứ vào”. Có thể đứng đầu câu hoặc trước cụm danh từ làm căn cứ.",
       "examples": [
         {
           "zh": "大家可以根据兴趣选择自己喜欢的运动。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā kěyǐ gēnjù xìngqù xuǎnzé zìjǐ xǐhuan de yùndòng.",
+          "vi": "Mọi người có thể căn cứ vào sở thích để chọn môn thể thao mình yêu thích."
         },
         {
           "zh": "根据要求，我们必须参加明天的会议。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gēnjù yāoqiú, wǒmen bìxū cānjiā míngtiān de huìyì.",
+          "vi": "Theo yêu cầu, chúng tôi phải tham gia cuộc họp ngày mai."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5399,21 +5399,21 @@
       "subcategory": "连词",
       "detail": "连接词或者短语",
       "grammar": "或、或者",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "huò, huòzhě",
+      "grammarVi": "或 và 或者 là liên từ dùng để nối các từ/cụm từ, biểu thị lựa chọn “hoặc”. 或 thường gọn và hay gặp trong văn viết; 或者 phổ biến hơn trong khẩu ngữ. Trong câu hỏi lựa chọn trực tiếp, thường dùng 还是 thay vì 或者.",
       "examples": [
         {
           "zh": "我喝茶或/或者咖啡都可以。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hē chá huò/huòzhě kāfēi dōu kěyǐ.",
+          "vi": "Tôi uống trà hoặc cà phê đều được."
         },
         {
           "zh": "我们可以打车或/或者坐地铁去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen kěyǐ dǎ chē huò/huòzhě zuò dìtiě qù.",
+          "vi": "Chúng ta có thể đi taxi hoặc đi tàu điện ngầm."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5424,46 +5424,46 @@
       "subcategory": "连词",
       "detail": "连接分句或句子",
       "grammar": "只有、只要、不但、而且、如果、可1、可是、然后",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhǐyǒu, zhǐyào, bùdàn, érqiě, rúguǒ, kě, kěshì, ránhòu",
+      "grammarVi": "Các liên từ nối phân câu: 只有…才… nêu điều kiện cần; 只要…就… nêu điều kiện đủ; 不但…而且… biểu thị tăng tiến; 如果… nêu giả thiết; 可/可是 biểu thị chuyển ý hoặc tương phản; 然后 biểu thị trình tự “sau đó”.",
       "examples": [
         {
           "zh": "只有大家一起想办法，才能解决这个问题。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyǒu dàjiā yìqǐ xiǎng bànfǎ, cái néng jiějué zhège wèntí.",
+          "vi": "Chỉ khi mọi người cùng nghĩ cách thì mới có thể giải quyết vấn đề này."
         },
         {
           "zh": "只要你想学，就一定能学好。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhǐyào nǐ xiǎng xué, jiù yídìng néng xué hǎo.",
+          "vi": "Chỉ cần bạn muốn học thì nhất định có thể học tốt."
         },
         {
           "zh": "我不但学习了中文，而且认识了很多新朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bùdàn xuéxí le Zhōngwén, érqiě rènshi le hěn duō xīn péngyou.",
+          "vi": "Tôi không những học tiếng Trung mà còn quen được rất nhiều bạn mới."
         },
         {
           "zh": "如果你有时间，我想请你参加我的生日晚会。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ nǐ yǒu shíjiān, wǒ xiǎng qǐng nǐ cānjiā wǒ de shēngrì wǎnhuì.",
+          "vi": "Nếu bạn có thời gian, tôi muốn mời bạn tham dự tiệc sinh nhật của tôi."
         },
         {
           "zh": "她特别想来中国看看，可一直没有合适的机会。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā tèbié xiǎng lái Zhōngguó kànkan, kě yìzhí méiyǒu héshì de jīhuì.",
+          "vi": "Cô ấy rất muốn đến Trung Quốc tham quan, nhưng mãi vẫn chưa có cơ hội thích hợp."
         },
         {
           "zh": "我很早就到了机场，可是没想到飞机晚点了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ hěn zǎo jiù dào le jīchǎng, kěshì méi xiǎngdào fēijī wǎndiǎn le.",
+          "vi": "Tôi đã đến sân bay rất sớm, nhưng không ngờ máy bay lại bị trễ."
         },
         {
           "zh": "你先去那边买票，然后过来找我。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xiān qù nàbian mǎi piào, ránhòu guòlái zhǎo wǒ.",
+          "vi": "Bạn đến bên kia mua vé trước, sau đó qua tìm tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5474,21 +5474,21 @@
       "subcategory": "助词",
       "detail": "其他助词",
       "grammar": "的话",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "de huà (的话)",
+      "grammarVi": "的话 thường đặt sau một cụm điều kiện hoặc giả thiết, tương đương “nếu… thì…”. Có thể đứng sau chủ ngữ hoặc cụm động từ/tính từ; vế kết quả thường có 就、那等 từ nối nhưng không bắt buộc.",
       "examples": [
         {
           "zh": "你喜欢的话，就送给你吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ xǐhuan de huà, jiù sòng gěi nǐ ba.",
+          "vi": "Nếu bạn thích thì tặng cho bạn nhé."
         },
         {
           "zh": "如果明天下雨的话，我们就不去爬山了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Rúguǒ míngtiān xiàyǔ de huà, wǒmen jiù bú qù páshān le.",
+          "vi": "Nếu ngày mai trời mưa thì chúng ta sẽ không đi leo núi nữa."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -5499,16 +5499,16 @@
       "subcategory": "结构类型",
       "detail": "其他结构类型",
       "grammar": "同位短语",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Đồng vị ngữ (同位短语)",
+      "grammarVi": "Cụm đồng vị gồm hai thành phần cùng chỉ một người, vật hoặc đối tượng; thành phần sau giải thích, xác định hoặc gọi tên rõ hơn thành phần trước. Ví dụ 首都北京 (thủ đô Bắc Kinh), 她一个人 (một mình cô ấy), 我们学生 (chúng tôi, những học sinh).",
       "examples": [
         {
           "zh": "首都北京、她一个人、我们学生",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shǒudū Běijīng.",
+          "vi": "Thủ đô Bắc Kinh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
