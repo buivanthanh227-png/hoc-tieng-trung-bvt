@@ -112,7 +112,7 @@ test('slogan and all 18 menu labels remain readable text without decorative menu
   assert.doesNotMatch(html, /iconNode\.className='function-title-icon'|querySelector\('\.tab-icon'\)/);
   assert.match(html, /data-tab="multilingual-image"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
   assert.match(html, /data-tab="multilingual-voice"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
-  assert.match(html, /<h2 class="section-title" data-function-number="1"[^>]*>TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9<\/h2>/);
+  assert.doesNotMatch(html, /<h2 class="section-title" data-function-number="1"[^>]*>TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9<\/h2>/);
 });
 
 test('multilingual voice source and translation target counts are described separately', () => {

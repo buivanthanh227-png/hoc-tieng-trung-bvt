@@ -2,108 +2,59 @@
 
 Nguồn chuẩn: nhánh `data/hsk-grammar-3.0-593`, file `data/hsk-grammar-3.0-cti-2026-12-10.json`.
 
-## File làm việc
-- `data/menu1-grammar-593-vi.json`: dữ liệu 593 mục, giữ nguyên cấu trúc và ví dụ tiếng Trung nguồn.
-- `data/menu1-grammar-593-progress.json`: tiến độ theo ID và số ví dụ.
-- `tools/validate_menu1_grammar_593.py`: validator.
+## Trạng thái sau QA lần 2
 
-## Quy tắc
-Không đổi ID/chữ Hán/thứ tự ví dụ. Chỉ completed khi có Pinyin và nghĩa cấu trúc cùng Pinyin/nghĩa của mọi ví dụ. Không bịa; mục không chắc chuyển needs_review. Không sửa giao diện, Menu 18, runtime hoặc deploy.
+- Ngày cập nhật: 2026-12-11.
+- Tổng cấu trúc: 593.
+- Tổng câu ví dụ: 2059.
+- Cấu trúc completed: 576.
+- Cấu trúc needs_review: 17.
+- Cấu trúc pending: 0.
+- Cấu trúc in_progress: 0.
+- Câu ví dụ completed: 1723.
 
-## Tiến độ
-- Tổng: 593 cấu trúc / 2059 ví dụ.
-- Completed: 130 cấu trúc / 357 ví dụ.
-- IDs hoàn thành: 1–130.
-- Batch gần nhất: IDs 121–130.
-- Pending: 463 cấu trúc / 1702 ví dụ.
-- ID tiếp theo: 131.
+## File chính thức
 
+- [Dữ liệu 593 cấu trúc](./menu1-grammar-593-vi.json)
+- [Tiến độ](./menu1-grammar-593-progress.json)
+- [Validator](../tools/validate_menu1_grammar_593.py)
+- [Báo cáo audit grammarPinyin](../../Downloads/HSK-593-BATCHES/audit-grammarPinyin-1-300.md)
+- [Báo cáo QA cuối](../../Downloads/HSK-593-BATCHES/FINAL-QA-REPORT.md)
 
-## Cập nhật 2026-12-11 — Batch IDs 131–140
-- Hoàn thành thêm 10 cấu trúc; tổng 140/593.
-- Ví dụ đã chú giải: 383/2.059.
-- Tiếp theo: ID 141. Chỉ tiếp tục biên soạn dữ liệu; không sửa UI, không sửa Menu 18, không deploy.
+## QA lần 2
 
+- Đã kiểm tra 18 ID cần rà soát; chuyển ID 380 sang completed vì ví dụ đầu đã có thể hiểu hợp lý trong ngữ cảnh: con lớn thì bố mẹ không còn là quyết định tuyệt đối như trước.
+- 17 ID còn lại giữ needs_review do vẫn có vấn đề nguyên văn, ký hiệu phân tích hoặc bản dịch/lẫn chữ Hán.
+- Đã kiểm tra 300 trường grammarPinyin; 96 trường trước đó đã được sửa và không còn chứa chữ Hán giải thích hoặc văn tiếng Việt trong trường Pinyin.
+- Giữ nguyên chữ Hán nguồn của các ID cần quyết định.
 
-## Cập nhật 2026-12-11 — Batch IDs 141–150
-- Hoàn thành thêm 10 cấu trúc; tổng 150/593.
-- Ví dụ đã chú giải: 403/2.059.
-- Tiếp theo: ID 151. Chỉ tiếp tục dữ liệu; không sửa UI, Menu 18 hoặc deploy.
+## ID cần rà soát
 
+- ID 382: Ví dụ 2 có chữ “这院” và cụm “出得/出不得” chưa rõ nghĩa. Bản dịch và Pinyin đang hiểu theo nghĩa “xuất viện được hay không”, nhưng có thể đây là lỗi nhập liệu trong nguồn (ví dụ “院” viết thay cho một danh từ khác, như “药”). Chữ Hán nguồn được giữ nguyên, không tự sửa; cần đối chiếu lại với bản gốc trước khi chốt.
+- ID 462: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 464: Vietnamese câu đầu còn “đợi” không — cần đối chiếu lại (tiếng Việt lẫn “四大名著”)? Ghi chú vì câu có tên riêng và sắc thái văn viết.
+- ID 465: Vietnamese câu cuối còn chữ Hán 吭 cần thay; câu 2 có thành ngữ văn nhân骚客 cần kiểm chứng cách dịch.
+- ID 467: Example vi of ID467 contains several non-Vietnamese tokens / hanzi remnants — cần rà soát và dịch lại các câu này trước khi bàn giao.
+- ID 470: Source example is split into two entries in upstream file; kept verbatim as separate zh entries, needs editorial merge check.
+- ID 471: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 472: Source example is split into two entries in upstream file; kept verbatim as separate zh entries, needs editorial merge check.
+- ID 473: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 474: Pinyin/vi of fragmented source examples (splits inherited from source) need review before final
+- ID 475: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 476: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 479: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 480: Vietnamese examples contain residual source-script characters in some sentences; requires proofreading/cleanup before merge.
+- ID 590: Trong câu ví dụ chứa ký hiệu phân tích i/Øi (甘草i, Øi). Giữ nguyên chữ Hán nguồn; trong Pinyin không đọc ký hiệu này. Nghĩa dịch hiểu Øi là chủ thể đã nêu trước đó, cần người kiểm tra cuối xác nhận cách trình bày.
+- ID 592: Ví dụ chứa ký hiệu 【】 chỉ vị trí 省略 (承前省略) trong nguồn. Đã giữ nguyên chữ Hán; trong Pinyin không đọc 【】. Cần kiểm tra cuối xác nhận cách trình bày khi không có âm tương ứng.
+- ID 593: Ví dụ chứa ký hiệu 【】 chỉ vị trí 省略 (蒙后省略) trong nguồn. Đã giữ nguyên chữ Hán; trong Pinyin không đọc 【】. Cần kiểm tra cuối xác nhận chủ ngữ bổ sung trong bản dịch.
 
-## Cập nhật 2026-12-11 — Batch IDs 151–160
-- Hoàn thành thêm 10 cấu trúc; tổng 160/593.
-- Ví dụ đã chú giải: 462/2.059.
-- Tiếp theo: ID 161. Không sửa UI/Menu 18/deploy.
+## Rà soát grammarPinyin
 
+- Số trường grammarPinyin đã sửa trong lần tổng hợp: 96.
+- Số trường sửa thêm sau QA lần 2: 0.
+- Chi tiết cũ/mới có trong báo cáo audit.
+- ID 26 và ID 129 được giữ nguyên lưu ý đặc biệt.
 
-## Cập nhật 2026-12-11 — Batch IDs 161–170
-- Hoàn thành thêm 10 cấu trúc; tổng 170/593.
-- Ví dụ đã chú giải: 530/2.059.
-- Tiếp theo: ID 171. Không sửa UI/Menu 18/deploy.
+## Tiếp tục
 
-
-## Cập nhật 2026-12-11 — Batch IDs 171–180
-- Hoàn thành thêm 10 cấu trúc; tổng 180/593.
-- Ví dụ đã chú giải: 560/2.059.
-- Tiếp theo: ID 181. Không sửa UI/Menu 18/deploy.
-
-
-## Cập nhật 2026-12-11 — Batch IDs 181–190
-- Hoàn thành thêm 10 cấu trúc; tổng 190/593.
-- Ví dụ đã chú giải: 579/2.059.
-- Tiếp theo: ID 191. Không sửa UI/Menu 18/deploy.
-
-
-## Cập nhật 2026-12-11 — Batch IDs 191–200
-- Hoàn thành thêm 10 cấu trúc; tổng 200/593.
-- Ví dụ đã chú giải: 602/2.059.
-- Tiếp theo: ID 201. Không sửa UI/Menu 18/deploy.
-
-
-## Cập nhật 2026-12-11 — IDs 201–220
-- Hoàn thành 20 cấu trúc mới; tổng 220/593.
-- Câu ví dụ đã chú giải: 652/2.059.
-- Tiếp tục từ ID 221. Chỉ cập nhật dữ liệu Menu 1; giữ nguyên các nút Hỏi AI Chat đa năng ở Menu 1 và AI Chatbot ở Menu 18; không sửa giao diện/runtime.
-
-
-## Cập nhật 2026-12-11 — IDs 221–240
-- Hoàn thành thêm 20 cấu trúc; tổng 240/593.
-- Ví dụ đã chú giải: 693/2.059.
-- Tiếp tục từ ID 241. Giữ nguyên nút Hỏi AI Chat đa năng Menu 1 và AI Chatbot Menu 18; không thay đổi giao diện.
-
-
-## Cập nhật 2026-12-11 — IDs 241–250
-- Hoàn thành thêm 10 cấu trúc; tổng 250/593.
-- Ví dụ đã chú giải: 751/2.059.
-- Tiếp tục từ ID 251. Không sửa giao diện hoặc các nút AI Chat đã có.
-
-
-## Cập nhật 2026-12-11 — IDs 251–260
-- Hoàn thành thêm 10 cấu trúc; tổng 260/593.
-- Ví dụ đã chú giải: 849/2.059.
-- Tiếp tục từ ID 261. Không sửa giao diện, giữ nguyên các nút AI Chat của Menu 1 và Menu 18.
-
-
-## Cập nhật 2026-12-11 — IDs 261–270
-- Hoàn thành thêm 10 cấu trúc; tổng 270/593.
-- Ví dụ đã chú giải: 909/2.059.
-- Tiếp tục từ ID 271. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
-
-
-## Cập nhật 2026-12-11 — IDs 271–280
-- Hoàn thành thêm 10 cấu trúc; tổng 280/593.
-- Ví dụ đã chú giải: 931/2.059.
-- Tiếp tục từ ID 281. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
-
-
-## Cập nhật 2026-12-11 — IDs 281–290
-- Hoàn thành thêm 10 cấu trúc; tổng 290/593.
-- Ví dụ đã chú giải: 951/2.059.
-- Tiếp tục từ ID 291. Không sửa giao diện và giữ nguyên các nút AI Chat hiện có.
-
-
-## Cập nhật 2026-12-11 — IDs 291–300
-- Hoàn thành thêm 10 cấu trúc; tổng 300/593.
-- Ví dụ đã chú giải: 978/2.059.
-- Tiếp tục từ ID 301. Giữ nguyên nút Hỏi AI Chat đa năng ở Menu 1 và AI Chatbot ở Menu 18; không thay đổi giao diện/runtime.
+Chỉ xử lý các ID needs_review sau khi có căn cứ chắc chắn. Không tự sửa chữ Hán nguồn và không chuyển trạng thái chỉ để đạt số lượng.

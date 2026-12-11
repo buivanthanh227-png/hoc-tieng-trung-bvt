@@ -38,7 +38,7 @@ required=[
  "window.__menu1DictionaryLoaded(dictionary.length,'bộ từ cơ bản dự phòng')",
  "window.__menu1DictionaryLoaded=function(count,sourceName)",
  "window.__menu1DictionaryLoadedCount",
- "status.hidden=false;status.className='source-status ok'",
+ "status.hidden=true;status.textContent=''",
 ]
 for marker in required:
  if marker not in h: raise SystemExit("Missing V2 regression marker: "+marker)

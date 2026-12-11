@@ -89,7 +89,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261211b'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261211c'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -195,7 +195,8 @@ test('HSK ordinals count within each level and continue across pages', () => {
 
 test('HSK browser is permanently visible, starts without a selected level and paginates from both ends', () => {
   assert.ok(html.includes('<section id="hsk-vocabulary-browser" class="hsk-browser">'));
-  assert.ok(html.includes('<h3 class="hsk-browser-title">Duyệt từ vựng HSK 3.0'));
+  assert.ok(!html.includes('<h3 class="hsk-browser-title">'));
+  assert.ok(!html.includes('Duyệt từ vựng HSK 3.0'));
   assert.doesNotMatch(html, /<details id="hsk-vocabulary-browser"|<summary>Duyệt từ vựng HSK/);
   assert.doesNotMatch(html, /id="hsk-level-select"/, 'legacy level select should be removed');
   assert.match(html, /id="hsk-search"[^>]*disabled/);
@@ -218,12 +219,17 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-menu1-tabs-20261211h'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211c"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-menu1-modal-20261211i'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261211f/);
-  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3\.0-20261211g/);
+  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3\.0-20261211h/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211c/);
+  assert.ok(html.includes('id="hsk-dictionary-modal"'));
+  assert.ok(html.includes('data-hsk-modal-close'));
+  assert.doesNotMatch(runtime, /applyFilter\(\)/);
+  assert.match(runtime, /Không tìm thấy mục từ phù hợp trong từ điển/);
+  assert.match(runtime, /Phồn thể: /);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

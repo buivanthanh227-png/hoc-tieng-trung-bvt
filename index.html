@@ -2070,8 +2070,6 @@ html body .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active > .tab-numb
 .dict-tone-buttons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .dict-tone-buttons button{min-width:0;padding:9px 4px;border:1px solid var(--line,#d0d5dd);border-radius:8px;background:#fff;color:var(--ink,#344054);font-size:11px;font-weight:800;cursor:pointer}
 .dict-tone-buttons button[aria-pressed="true"]{background:#e8f0ff;border-color:#3975c6;color:#174b91;box-shadow:0 0 0 1px #3975c6}
-.dict-tone-hint,.dict-search-hint{font-size:11px;line-height:1.5;color:var(--muted,#667085);margin:0}
-.dict-search-hint{grid-column:1/-1}
 .dict-legacy-search{display:none!important}
 @media(max-width:520px){.dict-advanced-search{grid-template-columns:1fr;gap:9px}.dict-tone-picker{grid-column:1}.dict-tone-buttons{gap:4px}.dict-tone-buttons button{font-size:10px;padding:9px 2px}}
 </style>
@@ -2713,15 +2711,35 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
 #panel-dict .menu1-submenu-copy small{font-size:10.5px;line-height:1.35;font-weight:800;opacity:.78}
 #panel-dict .menu1-submenu-panel[hidden]{display:none!important}
 #panel-dict .menu1-submenu-grid{overflow-x:auto;scrollbar-width:thin}
+#panel-dict .hsk-dictionary-modal[hidden]{display:none!important}
+#panel-dict .hsk-dictionary-modal{position:fixed;z-index:1000;inset:0;display:flex;align-items:center;justify-content:center;padding:18px}
+#panel-dict .hsk-dictionary-modal-backdrop{position:absolute;inset:0;background:#17212b66}
+#panel-dict .hsk-dictionary-modal-dialog{position:relative;width:min(620px,calc(100vw - 36px));max-height:min(720px,calc(100dvh - 36px));overflow:hidden;display:flex;flex-direction:column;border:1px solid #d7e0ea;border-radius:16px;background:#fff;box-shadow:0 18px 50px #17212b38}
+#panel-dict .hsk-dictionary-modal-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #e5eaf1}
+#panel-dict .hsk-dictionary-modal-header h3{margin:0;color:#263d5d;font-size:16px}
+#panel-dict .hsk-dictionary-modal-x{width:38px;height:38px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#334155;font-size:22px;line-height:1}
+#panel-dict .hsk-dictionary-modal-status{padding:10px 14px 0;color:#64748b;font-size:12px}
+#panel-dict .hsk-dictionary-modal-results{min-height:80px;overflow:auto;padding:10px 14px 12px}
+#panel-dict .hsk-dictionary-modal-result{border:1px solid #dfe7f0;border-radius:12px;padding:10px 12px;margin:0 0 8px;background:#f8fafc}
+#panel-dict .hsk-dictionary-modal-result:last-child{margin-bottom:0}
+#panel-dict .hsk-dictionary-modal-result strong{display:block;font-size:21px;color:#17212b}
+#panel-dict .hsk-dictionary-modal-result small{display:block;margin-top:3px;color:#2563eb;font-size:12px;font-weight:750}
+#panel-dict .hsk-dictionary-modal-result p{margin:6px 0 0;color:#475569;font-size:13px;line-height:1.5}
+#panel-dict .hsk-dictionary-modal-footer{display:flex;justify-content:flex-end;padding:10px 14px;border-top:1px solid #e5eaf1}
+#panel-dict .hsk-dictionary-modal-footer .btn{min-width:96px}
 @media(max-width:700px){
  #panel-dict .menu1-submenu-grid{grid-template-columns:repeat(3,minmax(180px,1fr));gap:7px;margin-bottom:10px}
  #panel-dict .menu1-submenu-card{min-height:68px;padding:9px 10px;gap:8px}
  #panel-dict .menu1-submenu-number{flex-basis:44px;min-height:44px;font-size:14px}
  #panel-dict .menu1-submenu-copy strong{font-size:11.5px}
  #panel-dict .menu1-submenu-copy small{font-size:10px}
+ #panel-dict .hsk-dictionary-modal{align-items:flex-end;padding:8px}
+ #panel-dict .hsk-dictionary-modal-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}
+ #panel-dict .hsk-dictionary-modal-header{padding:10px 12px}
+ #panel-dict .hsk-dictionary-modal-results{padding:8px 12px 10px}
 }
 </style>
-<link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211g">
+<link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211h">
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2779,8 +2797,6 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
    </button>
   </nav>
   <div id="menu1-panel-dict" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-dict">
-  <div class="row between"><h2 class="section-title" data-function-number="1" style="margin:0">TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9</h2><span class="pill" id="dict-source-badge">Đang nạp dữ liệu</span></div>
-  <p class="subtle" style="margin:7px 0 11px">Tìm bằng chữ Hán giản thể/phồn thể, Pinyin hoặc nghĩa tiếng Việt.</p>
   <div class="dict-advanced-search" id="dict-advanced-search">
    <label class="dict-search-field dict-search-field-meaning" id="dict-search-field-meaning"><span>1. Tìm bằng nghĩa tiếng Việt</span><input id="dict-search-meaning" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
    <label class="dict-search-field dict-search-field-hanzi" id="dict-search-field-hanzi"><span>2. Tìm bằng chữ Hán</span><input id="dict-search-hanzi" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
@@ -2794,9 +2810,7 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
      <button type="button" data-dict-tone="4" aria-pressed="false">Thanh 4</button>
      <button type="button" data-dict-tone="5" aria-pressed="false">Khinh thanh</button>
     </div>
-    <span class="dict-tone-hint">Chạm lại thanh đang chọn để bỏ lọc. Nếu nhập Pinyin nhiều âm tiết, tất cả âm tiết khớp phải mang thanh đã chọn.</span>
    </div>
-   <p class="dict-search-hint">Có thể dùng từng ô riêng hoặc kết hợp nhiều ô để thu hẹp kết quả.</p>
   </div>
   <input id="dict-search" class="dict-legacy-search" type="search" tabindex="-1" aria-hidden="true" autocomplete="off">
   <div class="row between wrap"><span class="subtle" id="dict-result-count" hidden>Bộ từ cơ bản sẵn sàng</span><button class="btn secondary tiny" id="update-dict">Thông tin dữ liệu</button></div>
@@ -2807,7 +2821,6 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
   </div>
   <div id="menu1-panel-hsk" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-hsk" hidden>
   <section id="hsk-vocabulary-browser" class="hsk-browser">
-   <h3 class="hsk-browser-title">Duyệt từ vựng HSK 3.0 · 11.000 mục theo syllabus CTI</h3>
    <div class="hsk-browser-content">
     <p class="hsk-status" id="hsk-status">Nhấn nút HSK bên dưới để mở danh sách từ vựng.</p>
     <div class="hsk-controls">
@@ -2828,10 +2841,23 @@ html body .app-shell #main-tabs .tab[data-tab="companion"]:hover{background:#ddd
     <div class="hsk-pagination hsk-pagination-bottom"><button type="button" class="btn secondary tiny" id="hsk-prev-page" data-hsk-prev disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" data-hsk-next disabled>Tiếp →</button></div>
    </div>
   </section>
+  <div id="hsk-dictionary-modal" class="hsk-dictionary-modal" role="dialog" aria-modal="true" aria-labelledby="hsk-dictionary-modal-title" hidden>
+   <div class="hsk-dictionary-modal-backdrop" data-hsk-modal-close></div>
+   <section class="hsk-dictionary-modal-dialog">
+    <header class="hsk-dictionary-modal-header">
+     <h3 id="hsk-dictionary-modal-title">TRA TỪ ĐIỂN</h3>
+     <button type="button" class="hsk-dictionary-modal-x" data-hsk-modal-close aria-label="Đóng cửa sổ tra từ điển">×</button>
+    </header>
+    <div id="hsk-dictionary-modal-status" class="hsk-dictionary-modal-status" role="status" aria-live="polite">Đang tra từ điển…</div>
+    <div id="hsk-dictionary-modal-results" class="hsk-dictionary-modal-results"></div>
+    <footer class="hsk-dictionary-modal-footer">
+     <button type="button" class="btn secondary" data-hsk-modal-close>ĐÓNG</button>
+    </footer>
+   </section>
+  </div>
   </div>
   <div id="menu1-panel-grammar" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-grammar" hidden>
-  <section id="hsk-grammar-browser" aria-labelledby="hsk-grammar-title">
-   <h3 id="hsk-grammar-title">TRA CỨU NGỮ PHÁP HSK 3.0</h3>
+  <section id="hsk-grammar-browser" aria-label="Tra cứu ngữ pháp HSK 3.0">
    <div id="hsk-grammar-levels" class="hsk-grammar-levels" role="group" aria-label="Lọc ngữ pháp theo cấp độ HSK"></div>
    <div id="hsk-grammar-scope" class="hsk-grammar-scope" hidden aria-label="Phạm vi cấp độ"></div>
    <div class="hsk-grammar-filters">
@@ -3746,10 +3772,9 @@ async function downloadDictionary(){
    status.textContent='⏳ Đang thử '+label+'…';
    const txt=await fetchDictionaryText(url,10000);const parsed=parseCVDICT(txt);
    if(parsed.length<50000)throw Error('Không đọc đủ từ vựng ('+parsed.length+')');
-   const rows=mergeRows(parsed);setDictionary(rows,'CVDICT mới tải');status.className='source-status ok';
-   status.textContent='✅ Đã nạp '+rows.length.toLocaleString('vi-VN')+' từ vựng CVDICT; đang lưu trên thiết bị…';
-   try{await idbPut(rows);status.textContent='✅ Đã nạp và lưu '+rows.length.toLocaleString('vi-VN')+' từ vựng. Lần sau sẽ mở từ dữ liệu đã lưu, không cần tải lại.';}
-   catch(e){status.textContent='✅ Đã nạp '+rows.length.toLocaleString('vi-VN')+' từ vựng trong phiên này; trình duyệt chưa cho lưu offline. Hãy triển khai trên HTTPS để tăng khả năng lưu ổn định.';}
+   const rows=mergeRows(parsed);setDictionary(rows,'CVDICT mới tải');status.hidden=true;
+   try{await idbPut(rows);}
+   catch(e){}
    $('dict-source-badge').textContent='CVDICT thật';setTopStatus('Đã nạp từ điển CVDICT');$('update-dict').disabled=false;return;
   }catch(e){failures.push(label+': '+(e?.message||String(e)));}
  }
@@ -3768,12 +3793,11 @@ async function loadBundledDictionary({forceRefresh=false}={}){
   if(!Array.isArray(parsed)||parsed.length<120000)throw Error('Tệp từ điển không hợp lệ hoặc thiếu mục từ.');
   const rows=mergeRows(parsed);
   setDictionary(rows,'CVDICT bản dữ liệu riêng');
-  if(status){status.className='source-status ok';status.textContent='✅ Đã tải '+rows.length.toLocaleString('vi-VN')+' từ vựng. Tệp dữ liệu được cache để lần sau có thể dùng offline.';}
+  if(status)status.hidden=true;
   try{
    await idbPut(rows);
    try{localStorage.setItem('cn-dictionary-version',BUNDLED_DICTIONARY_VERSION);}catch(_){ }
-   if(status)status.textContent+=' Đã lưu bộ từ điển trên thiết bị.';
-  }catch(error){if(status)status.textContent+=' Dữ liệu vẫn dùng được trong phiên này; trình duyệt chưa cho lưu IndexedDB.';}
+  }catch(error){}
   $('dict-source-badge').textContent='CVDICT bản dữ liệu riêng';
   setTopStatus('Từ điển đầy đủ đã sẵn sàng');
   return true;
@@ -3802,7 +3826,7 @@ async function init(){
    if(Array.isArray(cached)&&cached.length>=120000){
     const rows=mergeRows(cached);
     setDictionary(rows,'CVDICT đã lưu');
-    if(status){status.className='source-status ok';status.textContent='✅ Đã mở từ điển đã lưu ('+rows.length.toLocaleString('vi-VN')+' từ vựng). Có thể tra cứu offline trên thiết bị/trình duyệt này.';}
+    if(status)status.hidden=true;
     return;
    }
   }catch(_){ }
@@ -10054,9 +10078,8 @@ $('file-translate-3x-speak')?.addEventListener('click',()=>speakTranslationOutpu
 window.__menu1DictionaryLoaded=function(count,sourceName){
  if(typeof window.applyFilter==='function')window.applyFilter();
  const status=$id('dict-status');
- if(status){
-  status.hidden=false;status.className='source-status ok';
-  status.textContent='✅ Đã nạp '+Number(count||0).toLocaleString('vi-VN')+' mục từ từ '+String(sourceName||'từ điển tiếng Trung')+'. Bạn có thể tra cứu bằng chữ Hán, Pinyin hoặc nghĩa tiếng Việt.';
+ if(status&&!status.classList.contains('error')){
+  status.hidden=true;status.textContent='';
  }
  window.__menu1DictionaryLoadedCount=Number(count||0);
  if(typeof window.__hskDictionaryLoaded==='function')window.__hskDictionaryLoaded();
@@ -10176,7 +10199,6 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
 #panel-dict #dict-search-field-hanzi{grid-column:2!important;grid-row:1!important}
 #panel-dict #dict-search-field-pinyin{grid-column:1/-1!important;grid-row:2!important}
 #panel-dict #dict-tone-picker{grid-column:1/-1!important;grid-row:3!important;min-width:0!important}
-#panel-dict #dict-advanced-search .dict-search-hint{grid-column:1/-1!important;grid-row:4!important}
 #panel-dict #dict-advanced-search .dict-search-field{min-width:0!important}
 #panel-dict #dict-advanced-search .field{width:100%!important;min-width:0!important}
 @media(min-width:521px) and (max-width:900px){
@@ -10185,15 +10207,13 @@ window.__menu1DictionaryLoaded=function(count,sourceName){
  #panel-dict #dict-search-field-hanzi{grid-column:2!important;grid-row:1!important}
  #panel-dict #dict-search-field-pinyin{grid-column:1/-1!important;grid-row:2!important}
  #panel-dict #dict-tone-picker{grid-column:1/-1!important;grid-row:3!important}
- #panel-dict #dict-advanced-search .dict-search-hint{grid-column:1/-1!important;grid-row:4!important}
 }
 @media(max-width:520px){
  #panel-dict #dict-advanced-search{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}
  #panel-dict #dict-search-field-meaning,
  #panel-dict #dict-search-field-hanzi,
  #panel-dict #dict-search-field-pinyin,
- #panel-dict #dict-tone-picker,
- #panel-dict #dict-advanced-search .dict-search-hint{grid-column:1!important;grid-row:auto!important}
+ #panel-dict #dict-tone-picker{grid-column:1!important;grid-row:auto!important}
  #panel-dict #dict-tone-picker{margin-top:-2px!important}
 }
 #app-footer-meta #bvt-header-clock,
@@ -10421,7 +10441,7 @@ html[data-active-tab="companion"] body .app-shell .menu-toggle:active{background
  });
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211b" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211c" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261211f" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261211b" defer></script>
 

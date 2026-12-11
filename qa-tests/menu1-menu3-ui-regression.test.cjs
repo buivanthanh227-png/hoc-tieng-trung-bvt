@@ -20,7 +20,8 @@ test('Menu 1 removes the duplicate total from the title and keeps the lower load
  assert.doesNotMatch(html,/Tổng số từ vựng:/);
  assert.doesNotMatch(html,/id="count-pill"|bvt-dictionary-count-placement/);
  assert.match(html,/id="dict-status"/);
- assert.match(html,/status\.textContent='✅ Đã nạp '\+Number\(count\|\|0\)\.toLocaleString\('vi-VN'\)\+' mục từ từ '/);
+ assert.match(html,/if\(status&&!status\.classList\.contains\('error'\)\)\{\s*status\.hidden=true;status\.textContent='';/);
+ assert.doesNotMatch(html,/✅ Đã nạp .*mục từ từ/);
 });
 
 test('Banner title is geometrically centered between flags',()=>{
