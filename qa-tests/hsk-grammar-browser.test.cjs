@@ -61,7 +61,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211h'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
@@ -123,10 +123,28 @@ test('HSK grammar prompt preserves blank source labels and 593 scope totals rema
   assert.equal(sum(1, 2, 3, 4, 5, 6, '7-9'), 593);
 });
 
+test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets its own distinct color, and the search label is renamed', () => {
+  const palette = [
+    ['一级', '1', '#6b21a8'], ['二级', '2', '#0f766e'], ['三级', '3', '#be185d'],
+    ['四级', '4', '#4d7c0f'], ['五级', '5', '#a21caf'], ['六级', '6', '#854d0e'],
+    ['七-九级', '7-9', '#3730a3'],
+  ];
+  for (const [vocabLevel, grammarLevel, color] of palette) {
+    assert.ok(indexHtml.includes('#panel-dict .hsk-level-button[data-hsk-level="' + vocabLevel + '"]{background:' + color + '}'), 'Menu 1.2 palette source missing for ' + vocabLevel);
+    assert.ok(browserCss.includes('.hsk-grammar-level[data-grammar-level="' + grammarLevel + '"]{background:' + color + '}'), 'Menu 1.3 button does not reuse Menu 1.2 color for HSK ' + grammarLevel);
+    assert.ok(browserCss.includes('.hsk-grammar-level-tag[data-grammar-level-tag="' + grammarLevel + '"]{background:' + color + ';color:#fff}'), 'Menu 1.3 card tag does not reuse Menu 1.2 color for HSK ' + grammarLevel);
+  }
+  assert.ok(browserCss.includes('.hsk-grammar-level[data-grammar-level="all"]{background:#c2410c}'), 'All button must use its own distinct color');
+  assert.ok(!palette.some(([, , color]) => color === '#c2410c'), 'All color must differ from every HSK level color');
+  assert.ok(browserJs.includes('data-grammar-level-tag="'), 'Each grammar card tag must carry its HSK level for coloring');
+  assert.ok(indexHtml.includes('TÌM NGỮ PHÁP HSK 3.0'), 'Menu 1.3 search label must be renamed');
+  assert.ok(!indexHtml.includes('<label for="hsk-grammar-structure-search">CẤU TRÚC NGỮ PHÁP'), 'Old Menu 1.3 search label must be gone');
+});
+
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211f'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211h'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211i'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211d'));
 });
 
