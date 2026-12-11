@@ -1,6 +1,6 @@
 (function (win, doc) {
   'use strict';
-  const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json';
+  const DATA_URL = './data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b';
   const PAGE_SIZE = 10;
   const LEVELS = [
     { value: 'all', label: 'Tất cả', count: 593 },

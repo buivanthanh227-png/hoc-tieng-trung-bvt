@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206-hsk-grammar-v1-20261210';
+const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-cachefix-20261211b';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -231,21 +231,22 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
   assert.equal(await offlineResponse.text(), '{"records":[{"word":"爱"}]}');
 });
 
-test('Service Worker keeps Menu 3 runtime injection independent and cache-busted', () => {
-  assert.match(SOURCE, /const patchUrl = new URL\('menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204'/);
-  assert.match(SOURCE, /const scriptTag = '<script id="bvt-v421024-menu3-runtime" src="'/);
-  assert.match(SOURCE, /if \(!updated\.includes\('bvt-fix-right-menu-heading-typography-colors-v2'\)\)/);
-  assert.match(SOURCE, /if \(!updated\.includes\('bvt-v421024-menu3-runtime'\) && !updated\.includes\(patchUrl\)\)/);
+test('Application assets are versioned and cache update is controlled', () => {
+  assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-cachefix-20261211b/);
+  assert.match(SOURCE, /skipWaiting/);
+  assert.match(SOURCE, /clients\.claim/);
+  assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|bvt-ai-chat-widget-runtime/);
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-radical-art-v1-dict-lazy-ai-chat-v16-hsk-v9-iconless-menus-layout-v1-20261206/);
-  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json'/);
-  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206'/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v42-10-24-cachefix-20261211b/);
+  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
-  assert.match(SOURCE, /bvt-ai-chat-widget-runtime/);
-  assert.match(SOURCE, /ai-chat-v16-20261201/);
+  assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211b/);
+  assert.match(SOURCE, /ai-chat-v17-20261211b/);
   assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo-transparent\.webp/);
   assert.doesNotMatch(SOURCE, /assets\/ai-assistant-logo\.jpg/, 'do not precache the retired asset omitted from the Pages package');
 });
@@ -255,7 +256,7 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
   const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo-transparent.webp');
   assert.match(widget, /class="launcher-logo" src="/);
   assert.match(widget, /alt="Trợ lý AI đa năng"/);
-  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v16-20261201'/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261211b'/);
   assert.ok(widget.includes('.head-title{font-size:25px!important'));
   assert.ok(widget.includes('.avatar{width:54px!important;height:54px!important'));
   assert.ok(widget.includes('.avatar svg{width:48px!important;height:48px!important'));
@@ -271,7 +272,8 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
   assert.doesNotMatch(widget, /class="launcher-logo" viewBox=/);
 });
 
-test('AI tutor injection remains independent from the Menu 3 runtime injection', () => {
-  assert.match(SOURCE, /const aiWidgetUrl = new URL\('bvt-ai-chat-widget\.js/);
-  assert.match(SOURCE, /if \(!updated\.includes\('bvt-ai-chat-widget-runtime'\)/);
+test('AI tutor is declared directly by HTML and no longer injected by the Service Worker', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211b" defer><\/script>/);
+  assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|aiWidgetTag|bvt-ai-chat-widget-runtime/);
 });

@@ -89,7 +89,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261206'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261211b'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -218,12 +218,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206"/);
-  assert.match(serviceWorker, /const CACHE_NAME = '[^']*hsk-v9-iconless-menus-layout-v1-20261206(?:-hsk-grammar-v1-20261210(?:-fixb)?)?'/);
-  assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261210/);
-  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3\.0-20261210/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v42-10-24-cachefix-20261211b'/);
+  assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261211c/);
+  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3\.0-20261211c/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261206/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211b/);
 });
 
 test('CVDICT gloss coverage is exact and does not infer meanings for mismatched readings', () => {

@@ -304,7 +304,7 @@
   const widgetScriptUrl = document.currentScript && document.currentScript.src
     ? document.currentScript.src
     : new URL('bvt-ai-chat-widget.js', window.location.href).href;
-  const launcherLogoUrl = new URL('assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v16-20261201', widgetScriptUrl).href;
+  const launcherLogoUrl = new URL('assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211b', widgetScriptUrl).href;
   launcher.innerHTML = '<img class="launcher-logo" src="' + launcherLogoUrl + '" alt="Trợ lý AI đa năng" decoding="async" fetchpriority="high">';
   launcher.setAttribute('aria-label', 'Mở Trợ Lý AI Đa Năng');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');

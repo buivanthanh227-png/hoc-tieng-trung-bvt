@@ -8,7 +8,7 @@
 })(typeof window !== 'undefined' ? window : globalThis, function () {
   'use strict';
 
-  const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json';
+  const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b';
   const PAGE_SIZE = 10;
   const LEVELS = [
     { key: '一级', label: 'HSK 1', count: 300 },
