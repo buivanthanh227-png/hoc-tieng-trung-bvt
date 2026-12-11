@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 290,
-    "completedExamples": 951,
+    "completedItems": 300,
+    "completedExamples": 978,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -9124,21 +9124,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "让/叫你X你就X",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "ràng/jiào nǐ X, nǐ jiù X",
+      "grammarVi": "让/叫你X你就X là mẫu sai khiến kết hợp lời nhắc hoặc thúc giục: người nói yêu cầu người nghe thực hiện X thì nên/cứ thực hiện X. 就 nhấn mạnh phản ứng hoặc kết quả tương ứng.",
       "examples": [
         {
           "zh": "老师让你多练你就多练，肯定没坏处。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī ràng nǐ duō liàn nǐ jiù duō liàn, kěndìng méi huài chù.",
+          "vi": "Thầy/cô bảo bạn luyện tập nhiều thì cứ luyện tập nhiều, chắc chắn không có hại đâu."
         },
         {
           "zh": "叫你拿着你就拿着，不用跟我客气。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jiào nǐ názhe nǐ jiù názhe, bú yòng gēn wǒ kèqi.",
+          "vi": "Bảo bạn cầm thì cứ cầm đi, không cần khách sáo với tôi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9149,26 +9149,26 @@
       "subcategory": "",
       "detail": "",
       "grammar": "说什么/怎么（着）也得X",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "shuō shénme / zěnme(zhe) yě děi X",
+      "grammarVi": "说什么也得…… và 怎么（着）也得…… nhấn mạnh quyết tâm hoặc sự bắt buộc: dù thế nào đi nữa cũng phải làm X. Thường dùng trong khẩu ngữ, thể hiện thái độ kiên quyết.",
       "examples": [
         {
           "zh": "他受伤了，我说什么也得去看看他。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shòushāng le, wǒ shuō shénme yě děi qù kànkan tā.",
+          "vi": "Anh ấy bị thương rồi, dù thế nào tôi cũng phải đến thăm anh ấy."
         },
         {
           "zh": "快要迟到了，说什么也得走了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Kuài yào chídào le, shuō shénme yě děi zǒu le.",
+          "vi": "Sắp muộn rồi, dù thế nào cũng phải đi thôi."
         },
         {
           "zh": "这么有用的技术，我怎么（着）也得学。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhème yǒuyòng de jìshù, wǒ zěnme(zhe) yě děi xué.",
+          "vi": "Kỹ thuật hữu ích như vậy, thế nào tôi cũng phải học."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9179,21 +9179,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X就X（点儿）吧",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X jiù X (diǎnr) ba",
+      "grammarVi": "Mẫu lặp X就X吧 biểu thị chấp nhận hoặc nhượng bộ trước một lựa chọn/điều kiện, thường mang nghĩa “... thì ... vậy/cứ ... đi”. 点儿 có thể thêm sau tính từ để làm nhẹ mức độ.",
       "examples": [
         {
           "zh": "买就买（点儿）吧，也不太贵。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Mǎi jiù mǎi(diǎnr) ba, yě bú tài guì.",
+          "vi": "Mua thì mua một chút vậy, cũng không đắt lắm."
         },
         {
           "zh": "慢就慢（点儿）吧，能做完就行。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Màn jiù màn(diǎnr) ba, néng zuò wán jiù xíng.",
+          "vi": "Chậm thì chậm một chút vậy, miễn là làm xong là được."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9204,21 +9204,21 @@
       "subcategory": "",
       "detail": "",
       "grammar": "X是X",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "X shì X",
+      "grammarVi": "X是X là mẫu lặp từ để thừa nhận một sự thật hoặc hành động, nhưng thường theo sau bằng ý chuyển hướng, hạn chế hoặc tương phản. Có thể dịch “thì đúng là… nhưng…”.",
       "examples": [
         {
           "zh": "我们讨论是讨论了，可是大家各有各的想法。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen tǎolùn shì tǎolùn le, kěshì dàjiā gè yǒu gè de xiǎngfa.",
+          "vi": "Chúng tôi đúng là đã thảo luận, nhưng mỗi người đều có ý kiến riêng."
         },
         {
           "zh": "留学生活累是累，不过我们学到了很多知识。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Liúxué shēnghuó lèi shì lèi, búguò wǒmen xué dào le hěn duō zhīshi.",
+          "vi": "Cuộc sống du học đúng là vất vả, nhưng chúng tôi đã học được rất nhiều kiến thức."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9229,31 +9229,31 @@
       "subcategory": "",
       "detail": "程度补语2",
       "grammar": "形容词/心理动词+死了/厉害",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Tính từ/động từ tâm lý + 死了/厉害",
+      "grammarVi": "死了 đặt sau tính từ hoặc động từ biểu thị cảm xúc để nhấn mạnh mức độ cực cao, thường dịch “... chết đi được/quá sức”; 厉害 đặt sau cụm động từ/tính từ để nhấn mạnh mức độ nghiêm trọng hoặc mạnh. Đây là cách nói khẩu ngữ, cần tránh dịch sát nghĩa đen.",
       "examples": [
         {
           "zh": "面试的时候，我心里紧张死了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Miànshì de shíhou, wǒ xīnli jǐnzhāng sǐ le.",
+          "vi": "Lúc phỏng vấn, tôi hồi hộp chết đi được."
         },
         {
           "zh": "不知道从哪儿来的声音，吵死了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Bù zhīdào cóng nǎr lái de shēngyīn, chǎo sǐ le.",
+          "vi": "Không biết âm thanh từ đâu vọng đến, ồn chết đi được."
         },
         {
           "zh": "吃完冰激凌，我突然牙疼得厉害。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Chī wán bīngqílín, wǒ tūrán yáténg de lìhai.",
+          "vi": "Ăn kem xong, tôi đột nhiên đau răng dữ dội."
         },
         {
           "zh": "我们这儿有个同学病得很厉害，请你们赶快来看看。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen zhèr yǒu ge tóngxué bìng de hěn lìhai, qǐng nǐmen gǎnkuài lái kànkan.",
+          "vi": "Ở chỗ chúng tôi có một bạn học bị bệnh rất nặng, xin mọi người mau đến xem."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9264,31 +9264,31 @@
       "subcategory": "",
       "detail": "可能补语2",
       "grammar": "动词+得/不+了",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Động từ + 得/不 + 了",
+      "grammarVi": "得了/不了 đặt sau động từ để biểu thị khả năng hoàn thành hoặc thực hiện hành động trong điều kiện nhất định. V得了 là làm được/đủ sức; V不了 là không làm nổi/không thể. Cần phân biệt với 了 biểu thị hoàn thành.",
       "examples": [
         {
           "zh": "你点了这么多菜，咱们两个人吃得了吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ diǎn le zhème duō cài, zánmen liǎng ge rén chī de liǎo ma?",
+          "vi": "Bạn gọi nhiều món như vậy, hai chúng ta ăn hết nổi không?"
         },
         {
           "zh": "我帮你一起做，下班之前肯定完成得了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bāng nǐ yìqǐ zuò, xiàbān zhīqián kěndìng wánchéng de liǎo.",
+          "vi": "Tôi giúp bạn cùng làm, chắc chắn có thể hoàn thành trước giờ tan làm."
         },
         {
           "zh": "行李太重了，我一个人拿不了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xíngli tài zhòng le, wǒ yí ge rén ná bu liǎo.",
+          "vi": "Hành lý nặng quá, một mình tôi không xách nổi."
         },
         {
           "zh": "明天的比赛他参加不了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Míngtiān de bǐsài tā cānjiā bu liǎo.",
+          "vi": "Cuộc thi ngày mai anh ấy không thể tham gia được."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9299,21 +9299,21 @@
       "subcategory": "句类",
       "detail": "反问句2",
       "grammar": "难道……吗？",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "nándào……ma?",
+      "grammarVi": "难道……吗？ là mẫu câu hỏi tu từ, dùng để biểu thị sự ngạc nhiên, nghi vấn hoặc phản bác mạnh. Người nói thường đã có câu trả lời trong suy nghĩ và dùng câu hỏi để nhấn mạnh quan điểm.",
       "examples": [
         {
           "zh": "作为学生，难道学习不是最重要的事情吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zuòwéi xuésheng, nándào xuéxí bú shì zuì zhòngyào de shìqing ma?",
+          "vi": "Là học sinh, chẳng lẽ học tập không phải là việc quan trọng nhất sao?"
         },
         {
           "zh": "工作出了问题，你难道不应该负责吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Gōngzuò chū le wèntí, nǐ nándào bù yīnggāi fù zérèn ma?",
+          "vi": "Công việc xảy ra vấn đề, chẳng lẽ bạn không nên chịu trách nhiệm sao?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9324,26 +9324,26 @@
       "subcategory": "句类",
       "detail": "反问句2",
       "grammar": "由疑问代词构成的反问句",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Câu phản vấn tạo bởi đại từ nghi vấn",
+      "grammarVi": "Đại từ nghi vấn như 谁、怎么、哪儿 có thể xuất hiện trong câu hỏi tu từ để biểu thị ý phủ định hoặc khẳng định mạnh, chứ không phải hỏi thông tin thực sự. Dịch dựa vào hàm ý và ngữ cảnh, thường dùng “ai mà chẳng…”, “làm sao có thể…”, “lấy đâu ra…”.",
       "examples": [
         {
           "zh": "这么有名的作家，谁不认识他？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhème yǒumíng de zuòjiā, shéi bù rènshi tā?",
+          "vi": "Nhà văn nổi tiếng như vậy, ai mà chẳng biết ông ấy?"
         },
         {
           "zh": "他去哪儿从来不说，我怎么会知道呢？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā qù nǎr cónglái bù shuō, wǒ zěnme huì zhīdào ne?",
+          "vi": "Anh ấy đi đâu cũng chẳng bao giờ nói, làm sao tôi biết được chứ?"
         },
         {
           "zh": "事情这么多，我哪儿有时间出去旅游啊？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Shìqing zhème duō, wǒ nǎr yǒu shíjiān chūqù lǚyóu a?",
+          "vi": "Nhiều việc như vậy, tôi lấy đâu ra thời gian đi du lịch chứ?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9354,26 +9354,26 @@
       "subcategory": "特殊句型",
       "detail": "“把”字句2",
       "grammar": "主语+把+宾语+动词（+一/了）+动词",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 把 + tân ngữ + động từ (+ 一/了) + động từ",
+      "grammarVi": "Động từ sau 把 có thể được lặp lại hoặc kết hợp với 一 để diễn tả hành động thử, làm nhanh hoặc làm sơ qua; 了 có thể đánh dấu hành động đã thực hiện. Mẫu này nhấn mạnh việc xử lý đối tượng cụ thể.",
       "examples": [
         {
           "zh": "你再把那件衣服洗一洗。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ zài bǎ nà jiàn yīfu xǐ yi xǐ.",
+          "vi": "Bạn giặt lại bộ quần áo đó một chút nhé."
         },
         {
           "zh": "你把窗户擦一擦，我把地板扫一扫",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ bǎ chuānghu cā yi cā, wǒ bǎ dìbǎn sǎo yi sǎo.",
+          "vi": "Bạn lau cửa sổ một chút, tôi quét sàn một chút."
         },
         {
           "zh": "他把钱算了算，又取了一点儿出来。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bǎ qián suàn le suàn, yòu qǔ le yìdiǎnr chūlái.",
+          "vi": "Anh ấy tính lại số tiền, rồi rút thêm một ít ra."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -9384,21 +9384,21 @@
       "subcategory": "特殊句型",
       "detail": "“把”字句2",
       "grammar": "主语+把+宾语+动词+了",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "Chủ ngữ + 把 + tân ngữ + động từ + 了",
+      "grammarVi": "Mẫu 把 này nhấn mạnh việc đối tượng bị tác động dẫn đến một kết quả hoặc thay đổi trạng thái đã xảy ra. Động từ có thể kết hợp với 了 và trong nhiều trường hợp bản thân động từ đã hàm ý kết quả như 忘、丢.",
       "examples": [
         {
           "zh": "我把银行卡密码忘了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bǎ yínhángkǎ mìmǎ wàng le.",
+          "vi": "Tôi quên mất mật khẩu thẻ ngân hàng rồi."
         },
         {
           "zh": "他把新买的手机丢了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bǎ xīn mǎi de shǒujī diū le.",
+          "vi": "Anh ấy làm mất chiếc điện thoại mới mua rồi."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
