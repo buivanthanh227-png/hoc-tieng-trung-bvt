@@ -103,7 +103,7 @@ test('slogan and all 18 menu labels remain readable text without decorative menu
   assert.doesNotMatch(nav, /class="tab-icon/);
   const dictionaryButton = nav.match(/<button class="tab active" data-tab="dict"[\s\S]*?<\/button>/)?.[0] || '';
   const dictionaryLabel = [...dictionaryButton.matchAll(/<span class="tab-label-line[^\"]*"[^>]*>([\s\S]*?)<\/span>/g)].map(match => match[1]).join(' ');
-  assert.equal(dictionaryLabel, 'TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9');
+  assert.equal(dictionaryLabel, 'TỪ ĐIỂN VÀ NGỮ PHÁP HSK 3.0 1&gt;9');
   const menuLabelLineCss = html.match(/html body \.app-shell #main-tabs \.tab \.tab-label-line\s*\{([^}]*)\}/)?.[1] || '';
   assert.match(menuLabelLineCss, /color:#fff!important/);
   assert.match(menuLabelLineCss, /-webkit-text-fill-color:#fff!important/);
@@ -112,7 +112,7 @@ test('slogan and all 18 menu labels remain readable text without decorative menu
   assert.doesNotMatch(html, /iconNode\.className='function-title-icon'|querySelector\('\.tab-icon'\)/);
   assert.match(html, /data-tab="multilingual-image"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
   assert.match(html, /data-tab="multilingual-voice"[^>]*>[\s\S]*?\.tab-number,?[\s\S]*?color:#111827!important/);
-  assert.doesNotMatch(html, /<h2 class="section-title" data-function-number="1"[^>]*>TỪ ĐIỂN TIẾNG TRUNG-HSK 1&gt;9<\/h2>/);
+  assert.doesNotMatch(html, /<h2 class="section-title" data-function-number="1"[^>]*>TỪ ĐIỂN VÀ NGỮ PHÁP HSK 3.0 1&gt;9<\/h2>/);
 });
 
 test('multilingual voice source and translation target counts are described separately', () => {
