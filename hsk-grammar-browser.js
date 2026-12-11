@@ -186,14 +186,12 @@
       structureList.innerHTML = values.length ? values.slice(0, 80).map((record) => {
         const grammar = String(record.grammar || '').trim() || categoryKey(record) || 'Mục phân loại ngữ pháp';
         const pinyin = String(record.grammarPinyin || '').trim();
-        const cat = categoryKey(record);
         return '<button type="button" class="hsk-grammar-structure-option' + (String(selectedStructure) === String(record.id) ? ' is-active' : '') +
           '" role="option" data-grammar-structure-id="' + escapeHtml(record.id) + '">' +
           '<strong><span class="hsk-grammar-ordinal">' + escapeHtml(record.id) + '</span>' +
           '<span class="hsk-grammar-level-tag" data-grammar-level-tag="' + escapeHtml(String(record.level)) + '">' + escapeHtml(levelLabel(record.level)) + '</span>' +
           '<span class="hsk-grammar-structure-hanzi" lang="zh">' + escapeHtml(grammar) + '</span></strong>' +
-          '<small><span class="hsk-grammar-structure-pinyin" lang="zh-Latn">' + escapeHtml(pinyin) + '</span>' +
-          (cat ? '<span class="hsk-grammar-structure-category">' + escapeHtml(cat) + '</span>' : '') + '</small></button>';
+          '<small><span class="hsk-grammar-structure-pinyin" lang="zh-Latn">' + escapeHtml(pinyin) + '</span></small></button>';
       }).join('') : '<div class="hsk-grammar-empty">Không có cấu trúc khớp lựa chọn.</div>';
       structureList.hidden = document.activeElement !== structureSearch && selectedStructure === 'all';
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
