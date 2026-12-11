@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 8,
-    "completedExamples": 37,
+    "completedItems": 10,
+    "completedExamples": 61,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -324,71 +324,71 @@
       "subcategory": "代词",
       "detail": "人称代词",
       "grammar": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "wǒ, nǐ, nín, tā (nam), tā (nữ), wǒmen, nǐmen, tāmen, tāmen (nữ), tā (vật), tāmen (vật), dàjiā",
+      "grammarVi": "Đại từ nhân xưng dùng để chỉ người hoặc sự vật tham gia giao tiếp. 我 (tôi), 你 (bạn), 您 (ngài/ông/bà – cách xưng hô lịch sự), 他 (anh ấy/ông ấy), 她 (cô ấy/bà ấy), 它 (nó – chỉ vật hoặc động vật). Thêm 们 để tạo số nhiều: 我们 (chúng tôi/chúng ta), 你们 (các bạn), 他们/她们/它们 (họ/chúng). 大家 chỉ mọi người/tất cả mọi người. Trong khẩu ngữ, 们 thường dùng với đại từ và danh từ chỉ người, không kết hợp tùy tiện với số từ hoặc lượng từ.",
       "examples": [
         {
           "zh": "我是学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ shì xuésheng.",
+          "vi": "Tôi là học sinh."
         },
         {
           "zh": "你是哪国人？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "vi": "Bạn là người nước nào?"
         },
         {
           "zh": "老师，您好！",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "vi": "Thưa thầy/cô, em chào thầy/cô ạ!"
         },
         {
           "zh": "他会开车吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā huì kāichē ma?",
+          "vi": "Anh ấy biết lái xe không?"
         },
         {
           "zh": "她是不是老师？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì bu shì lǎoshī?",
+          "vi": "Cô ấy có phải là giáo viên không?"
         },
         {
           "zh": "我们都是大学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen dōu shì dàxuéshēng.",
+          "vi": "Chúng tôi đều là sinh viên đại học."
         },
         {
           "zh": "你们是学生吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐmen shì xuésheng ma?",
+          "vi": "Các bạn là học sinh phải không?"
         },
         {
           "zh": "他们去哪儿了？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen qù nǎr le?",
+          "vi": "Họ đi đâu rồi?"
         },
         {
           "zh": "她们都是我的朋友。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen dōu shì wǒ de péngyou.",
+          "vi": "Họ (đều là nữ) đều là bạn của tôi."
         },
         {
           "zh": "你看，它正在吃饭呢。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ kàn, tā zhèngzài chīfàn ne.",
+          "vi": "Bạn xem, nó đang ăn đấy."
         },
         {
           "zh": "这些小狗真漂亮，它们叫什么名字？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē xiǎogǒu zhēn piàoliang, tāmen jiào shénme míngzi?",
+          "vi": "Những chú chó con này đẹp quá, chúng tên là gì?"
         },
         {
           "zh": "大家都喜欢学习汉语。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dàjiā dōu xǐhuan xuéxí Hànyǔ.",
+          "vi": "Mọi người đều thích học tiếng Trung."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -399,71 +399,71 @@
       "subcategory": "代词",
       "detail": "指示代词",
       "grammar": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zhè, nà, zhèr, nàr, zhèli, nàli, zhèxiē, nàxiē, yǒude, zhège, nàge, yǒuxiē",
+      "grammarVi": "Đại từ chỉ thị dùng để xác định người, vật hoặc nơi chốn. 这/这个 chỉ đối tượng gần người nói (này/đây), 那/那个 chỉ đối tượng xa hơn (kia/đó); 这儿、这里 là chỗ này/ở đây, 那儿、那里 là chỗ kia/ở đó. 这些、那些 lần lượt chỉ nhiều đối tượng gần và xa. 有的 có nghĩa “có người/có cái…”, thường dùng trong kết cấu phân chia các nhóm; 有些 nghĩa là “một số/một vài”. Khi 这、那 đứng trước danh từ đếm được, thường dùng dạng 这个、那个 hoặc kết hợp với lượng từ thích hợp.",
       "examples": [
         {
           "zh": "这是谁的书？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè shì shéi de shū?",
+          "vi": "Đây là sách của ai?"
         },
         {
           "zh": "那个手机多少钱？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàge shǒujī duōshao qián?",
+          "vi": "Chiếc điện thoại kia giá bao nhiêu?"
         },
         {
           "zh": "我在这儿学习中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zài zhèr xuéxí Zhōngwén.",
+          "vi": "Tôi học tiếng Trung ở đây."
         },
         {
           "zh": "那儿有一家书店。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàr yǒu yì jiā shūdiàn.",
+          "vi": "Ở kia có một hiệu sách."
         },
         {
           "zh": "这里是我的家。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèli shì wǒ de jiā.",
+          "vi": "Đây là nhà của tôi."
         },
         {
           "zh": "那里有一家饭店。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nàli yǒu yì jiā fàndiàn.",
+          "vi": "Ở đó có một nhà hàng."
         },
         {
           "zh": "这些是老师的书。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèxiē shì lǎoshī de shū.",
+          "vi": "Đây là những quyển sách của giáo viên."
         },
         {
           "zh": "我不认识那些人。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ bú rènshi nàxiē rén.",
+          "vi": "Tôi không quen những người kia."
         },
         {
           "zh": "到了饭店，大家有的想吃米饭，有的想吃面条。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Dào le fàndiàn, dàjiā yǒude xiǎng chī mǐfàn, yǒude xiǎng chī miàntiáo.",
+          "vi": "Đến nhà hàng, có người muốn ăn cơm, có người muốn ăn mì."
         },
         {
           "zh": "这个杯子多少钱？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhège bēizi duōshao qián?",
+          "vi": "Cái cốc này giá bao nhiêu?"
         },
         {
           "zh": "她在那个房间。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā zài nàge fángjiān.",
+          "vi": "Cô ấy ở trong căn phòng kia."
         },
         {
           "zh": "有些学生不在学校住。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yǒuxiē xuésheng bú zài xuéxiào zhù.",
+          "vi": "Một số học sinh không ở nội trú tại trường."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
