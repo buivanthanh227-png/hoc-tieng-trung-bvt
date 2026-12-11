@@ -5,8 +5,8 @@
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
     "totalExamples": 2059,
-    "completedItems": 10,
-    "completedExamples": 61,
+    "completedItems": 20,
+    "completedExamples": 94,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
     "lastUpdated": "2026-12-11"
   },
@@ -474,16 +474,16 @@
       "subcategory": "数词",
       "detail": "",
       "grammar": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "yī, èr/liǎng, sān, sì, wǔ, liù, qī, bā, jiǔ, líng, shí, bǎi, bàn, qiān",
+      "grammarVi": "Số từ dùng để biểu thị số lượng, thứ tự hoặc con số trong thời gian và giá cả. 二 thường đọc èr khi đếm, đọc số và số thứ tự; 两 thường dùng trước lượng từ hoặc đơn vị hàng trăm, hàng nghìn (两百、两千). 半 là một nửa; 点半 biểu thị giờ rưỡi, còn 半个小时 là nửa tiếng.",
       "examples": [
         {
           "zh": "一个、两百、五十八、一百零六、两千三百五十、九点半、半个小时",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yí ge, liǎng bǎi, wǔshíbā, yì bǎi líng liù, liǎng qiān sān bǎi wǔshí, jiǔ diǎn bàn, bàn ge xiǎoshí.",
+          "vi": "Một cái, hai trăm, năm mươi tám, một trăm linh sáu, hai nghìn ba trăm năm mươi, chín giờ rưỡi, nửa tiếng."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -494,46 +494,46 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "专用名量词：本、个、家、口、块、件、只、元",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "běn, ge, jiā, kǒu, kuài, jiàn, zhī, yuán",
+      "grammarVi": "Lượng từ chuyên dụng kết hợp với danh từ hoặc số từ để đếm người, vật và đơn vị: 本 dùng cho sách/vở; 个 là lượng từ phổ biến; 家 dùng cho cơ sở kinh doanh hoặc hộ gia đình; 口 dùng đếm người trong gia đình; 块 là đơn vị tiền khẩu ngữ hoặc miếng; 件 dùng cho quần áo/sự việc; 只 dùng cho một số động vật và vật có đôi; 元 là đơn vị tiền tệ.",
       "examples": [
         {
           "zh": "这本书是中文书。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè běn shū shì Zhōngwén shū.",
+          "vi": "Quyển sách này là sách tiếng Trung."
         },
         {
           "zh": "我吃了两个包子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ chī le liǎng ge bāozi.",
+          "vi": "Tôi đã ăn hai cái bánh bao."
         },
         {
           "zh": "前边有一家书店。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qiánbian yǒu yì jiā shūdiàn.",
+          "vi": "Phía trước có một hiệu sách."
         },
         {
           "zh": "你家有几口人？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vi": "Gia đình bạn có mấy người?"
         },
         {
           "zh": "我有十块钱。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǒu shí kuài qián.",
+          "vi": "Tôi có mười đồng."
         },
         {
           "zh": "这只小猫真漂亮。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè zhī xiǎomāo zhēn piàoliang.",
+          "vi": "Chú mèo con này thật đẹp."
         },
         {
           "zh": "这件衣服三百元。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhè jiàn yīfu sān bǎi yuán.",
+          "vi": "Bộ quần áo này giá 300 nhân dân tệ."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -544,16 +544,16 @@
       "subcategory": "量词",
       "detail": "名量词",
       "grammar": "借用名量词：杯",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bēi",
+      "grammarVi": "杯 là lượng từ mượn từ danh từ chỉ đồ đựng, dùng để đếm đồ uống theo cốc/ly. Có thể nói 一杯茶 (một cốc trà); trong khẩu ngữ, 喝杯茶 là cách nói lược bỏ 一.",
       "examples": [
         {
           "zh": "喝杯茶吧。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Hē bēi chá ba.",
+          "vi": "Uống một cốc trà nhé."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -564,36 +564,36 @@
       "subcategory": "量词",
       "detail": "时量词",
       "grammar": "日、号、岁、点、分、年、天",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "rì, hào, suì, diǎn, fēn, nián, tiān",
+      "grammarVi": "Các danh từ/đơn vị thời gian dùng để nói ngày tháng, tuổi, giờ, phút, năm và ngày. 日 là cách nói ngày trong văn viết hoặc ngày tháng; 号 thường dùng trong khẩu ngữ. 岁 biểu thị tuổi; 点 và 分 biểu thị giờ và phút; 年 và 天 lần lượt là năm và ngày.",
       "examples": [
         {
           "zh": "今天几月几日（号）？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān jǐ yuè jǐ rì (hào)?",
+          "vi": "Hôm nay là ngày mấy tháng mấy?"
         },
         {
           "zh": "她今年几岁？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā jīnnián jǐ suì?",
+          "vi": "Năm nay cô ấy bao nhiêu tuổi?"
         },
         {
           "zh": "现在八点二十分。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xiànzài bā diǎn èrshí fēn.",
+          "vi": "Bây giờ là tám giờ hai mươi phút."
         },
         {
           "zh": "一年有十二个月。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Yì nián yǒu shí'èr ge yuè.",
+          "vi": "Một năm có mười hai tháng."
         },
         {
           "zh": "你一天学习几个汉字？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Nǐ yì tiān xuéxí jǐ ge Hànzì?",
+          "vi": "Mỗi ngày bạn học bao nhiêu chữ Hán?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -604,36 +604,36 @@
       "subcategory": "副词",
       "detail": "程度副词",
       "grammar": "非常、很、太、真、有（一）点儿",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "fēicháng, hěn, tài, zhēn, yǒu(yì)diǎnr",
+      "grammarVi": "Phó từ chỉ mức độ đứng trước tính từ hoặc động từ tâm lý để bổ nghĩa. 非常 biểu thị mức độ rất cao; 很 thường dùng để nối chủ ngữ với tính từ và không phải lúc nào cũng nhấn mạnh “rất”; 太 thường đi với 了 để diễn tả mức độ vượt ngưỡng; 真 thể hiện cảm nhận/đánh giá; 有（一）点儿 thường nói mức độ hơi… và hay đi với sắc thái không mong muốn.",
       "examples": [
         {
           "zh": "我非常喜欢学中文。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ fēicháng xǐhuan xué Zhōngwén.",
+          "vi": "Tôi rất thích học tiếng Trung."
         },
         {
           "zh": "这里的水果很便宜。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèlǐ de shuǐguǒ hěn piányi.",
+          "vi": "Trái cây ở đây khá rẻ."
         },
         {
           "zh": "房间里太热了。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Fángjiān lǐ tài rè le.",
+          "vi": "Trong phòng nóng quá."
         },
         {
           "zh": "这儿的菜真好吃。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Zhèr de cài zhēn hǎochī.",
+          "vi": "Món ăn ở đây ngon thật."
         },
         {
           "zh": "今天天气有点儿冷。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Jīntiān tiānqì yǒudiǎnr lěng.",
+          "vi": "Hôm nay thời tiết hơi lạnh."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -644,21 +644,21 @@
       "subcategory": "副词",
       "detail": "范围副词",
       "grammar": "都1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "dōu",
+      "grammarVi": "都 là phó từ chỉ phạm vi, thường đứng trước động từ hoặc tính từ để nói toàn bộ các đối tượng được nêu đều có chung đặc điểm/hành động. Phạm vi của 都 thường được xác định bởi cụm chủ ngữ đứng trước nó; không dịch máy móc là “đều” trong mọi ngữ cảnh.",
       "examples": [
         {
           "zh": "我们都学习汉语。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒmen dōu xuéxí Hànyǔ.",
+          "vi": "Chúng tôi đều học tiếng Trung."
         },
         {
           "zh": "他们都是中国学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen dōu shì Zhōngguó xuésheng.",
+          "vi": "Họ đều là học sinh Trung Quốc."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -669,21 +669,21 @@
       "subcategory": "副词",
       "detail": "时间副词",
       "grammar": "在、正在",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài, zhèngzài",
+      "grammarVi": "在 và 正在 đứng trước động từ để biểu thị hành động đang diễn ra tại thời điểm nói hoặc một thời điểm được nhắc đến. 正在 nhấn mạnh tiến trình đang tiếp diễn hơn; 在 thường trung tính hơn. Có thể dùng 呢 ở cuối câu để tăng sắc thái đang diễn ra.",
       "examples": [
         {
           "zh": "他们在做什么？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tāmen zài zuò shénme?",
+          "vi": "Họ đang làm gì?"
         },
         {
           "zh": "学生们正在上课。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Xuéshengmen zhèngzài shàngkè.",
+          "vi": "Các học sinh đang học bài."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -694,21 +694,21 @@
       "subcategory": "副词",
       "detail": "频率副词",
       "grammar": "再1",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "zài",
+      "grammarVi": "再 là phó từ chỉ hành động lặp lại hoặc xảy ra thêm trong tương lai; thường đứng trước động từ. Khác với 又, 再 thường hướng tới việc chưa xảy ra hoặc được đề nghị thực hiện thêm lần nữa. Trong ngữ cảnh mua thêm, 再 có nghĩa là “thêm/mua thêm”.",
       "examples": [
         {
           "zh": "我想再买一本。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng zài mǎi yì běn.",
+          "vi": "Tôi muốn mua thêm một quyển nữa."
         },
         {
           "zh": "我再问一个问题，可以吗？",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ zài wèn yí ge wèntí, kěyǐ ma?",
+          "vi": "Tôi hỏi thêm một câu nữa, được không?"
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -719,31 +719,31 @@
       "subcategory": "副词",
       "detail": "关联副词",
       "grammar": "还1、也",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "hái, yě",
+      "grammarVi": "还 có thể biểu thị sự bổ sung (“còn/thêm”) hoặc trạng thái tiếp diễn (“vẫn/còn”), tùy ngữ cảnh; 也 biểu thị sự tương đồng hoặc bổ sung, thường mang nghĩa “cũng”. Cả hai thường đứng trước động từ hoặc tính từ; cần dựa vào ngữ cảnh để phân biệt nghĩa của 还.",
       "examples": [
         {
           "zh": "我想吃面条儿，还想吃包子。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xiǎng chī miàntiáor, hái xiǎng chī bāozi.",
+          "vi": "Tôi muốn ăn mì, còn muốn ăn bánh bao nữa."
         },
         {
           "zh": "我有两个姐姐，还有一个哥哥。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ yǒu liǎng ge jiějie, hái yǒu yí ge gēge.",
+          "vi": "Tôi có hai chị gái và còn có một anh trai nữa."
         },
         {
           "zh": "他是学生，我也是学生。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā shì xuésheng, wǒ yě shì xuésheng.",
+          "vi": "Anh ấy là học sinh, tôi cũng là học sinh."
         },
         {
           "zh": "我学习汉语，我弟弟也学习汉语。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ xuéxí Hànyǔ, wǒ dìdi yě xuéxí Hànyǔ.",
+          "vi": "Tôi học tiếng Trung, em trai tôi cũng học tiếng Trung."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
@@ -754,31 +754,31 @@
       "subcategory": "副词",
       "detail": "否定副词",
       "grammar": "不、没（有）、不要",
-      "grammarPinyin": "",
-      "grammarVi": "",
+      "grammarPinyin": "bù, méi(yǒu), bú yào",
+      "grammarVi": "不 thường phủ định thói quen, hiện tại/tương lai hoặc tính chất; 没（有）phủ định sự việc đã xảy ra hoặc sự tồn tại/sở hữu; 不要 dùng để khuyên ngăn hoặc yêu cầu ai đừng làm việc gì. Không dùng 不 và 没 thay thế tùy tiện cho nhau.",
       "examples": [
         {
           "zh": "她不是老师。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā bú shì lǎoshī.",
+          "vi": "Cô ấy không phải là giáo viên."
         },
         {
           "zh": "我没看电视。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Wǒ méi kàn diànshì.",
+          "vi": "Tôi đã không xem ti vi."
         },
         {
           "zh": "她去超市了，我没有去。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Tā qù chāoshì le, wǒ méiyǒu qù.",
+          "vi": "Cô ấy đi siêu thị rồi, còn tôi thì không đi."
         },
         {
           "zh": "请大家不要说话。",
-          "pinyin": "",
-          "vi": ""
+          "pinyin": "Qǐng dàjiā bú yào shuōhuà.",
+          "vi": "Xin mọi người đừng nói chuyện."
         }
       ],
-      "reviewStatus": "pending",
+      "reviewStatus": "completed",
       "reviewNotes": []
     },
     {
