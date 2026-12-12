@@ -77,7 +77,7 @@
     return index;
   }
 
-  function glossScore(row, recordWord) {
+  function glossScore(row, recordWord, record) {
     const gloss = String(row[3] || '').trim();
     const lower = gloss.toLowerCase();
     let score = 0;
@@ -90,6 +90,15 @@
     if (/^[A-ZÀ-ỸĀ-ſ]/.test(String(row[2] || '').trim())) score -= 5;
     if (normalizeWord(row[0]) === recordWord) score += 5;
     else if (normalizeWord(row[1]) === recordWord) score += 2;
+    // When CVDICT has several rows with the same Hanzi and reading, prefer a
+    // gloss whose Vietnamese part-of-speech label agrees with the official HSK
+    // record. This resolves cases such as 只 zhī (量) without borrowing the
+    // unrelated 只 zhǐ (副) meaning.
+    const cixing = String(record && record.cixing || '').split(/[、，,]/).map(part => part.trim());
+    for (const code of cixing) {
+      const label = POS_LABELS[code];
+      if (label && lower.includes(label)) score += 25;
+    }
     return score;
   }
 
@@ -194,7 +203,7 @@
     const exact = candidates.filter(row => normalizePinyin(row[2]) === pinyin);
     if (exact.length) {
       if (exact.length === 1) return exact[0];
-      const scoredExact = exact.map((row, order) => ({ row, order, score: glossScore(row, recordWord) }));
+      const scoredExact = exact.map((row, order) => ({ row, order, score: glossScore(row, recordWord, record) }));
       scoredExact.sort((a, b) => b.score - a.score || a.order - b.order);
       const bestExactScore = scoredExact[0].score;
       const tiedExact = scoredExact.filter(item => item.score === bestExactScore).map(item => item.row);
@@ -227,7 +236,7 @@
       if (hasAlignment && record && typeof record === 'object') record.glossStatus = 'needs_review';
       return null;
     }
-    const scored = acceptable.map(item => ({ ...item, score: glossScore(item.row, recordWord) - item.diffs.length * 10 }));
+    const scored = acceptable.map(item => ({ ...item, score: glossScore(item.row, recordWord, record) - item.diffs.length * 10 }));
     scored.sort((a, b) => b.score - a.score || a.order - b.order);
     const bestScore = scored[0].score;
     const tied = scored.filter(item => item.score === bestScore).map(item => item.row);
