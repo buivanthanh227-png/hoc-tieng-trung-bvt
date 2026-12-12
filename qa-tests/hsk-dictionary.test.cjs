@@ -378,7 +378,7 @@ test('CVDICT gloss coverage is exact and does not infer meanings for mismatched 
     else if (!index.has(hsk.normalizeWord(record.word))) noHanzi += 1;
     else noExactPinyin += 1;
   }
-  assert.deepEqual({ exact, noHanzi, noExactPinyin, needsReview }, { exact: 10976, noHanzi: 12, noExactPinyin: 4, needsReview: 8 });
+  assert.deepEqual({ exact, noHanzi, noExactPinyin, needsReview }, { exact: 10980, noHanzi: 12, noExactPinyin: 2, needsReview: 6 });
 });
 
 test('primary gloss picks the common HSK sense over surname/variant first rows (real CVDICT data)', () => {
@@ -429,10 +429,29 @@ test('tier-2 matching covers tone sandhi, neutral tone, erhua and slash readings
   assert.equal(glossOf('谁', 'shéi/shuí')[2], 'shéi');
   assert.ok(String(glossOf('谁', 'shéi/shuí')[3]).includes('ai'));
   assert.equal(glossOf('熟', 'shú/shóu')[2], 'shú');
-  // Ordinary tone difference remains unmatched rather than guessed.
-  const download = data.records.find(r => r.word === '下载');
-  assert.equal(hsk.findExactGloss(download, index), null);
-  assert.equal(download.glossStatus, 'needs_review');
+  // Explicit CVDICT alternate-reading notes may match a compact HSK Pinyin
+  // spelling only when every syllable and tone matches the note exactly.
+  for (const [word, pinyin, cvPinyin] of [
+    ['下载', 'xiàzài', 'xià zǎi'],
+    ['吐槽', 'tǔcáo', 'tù cáo'],
+    ['藤蔓', 'téngwàn', 'téng màn'],
+    ['泄露', 'xièlòu', 'xiè lù']
+  ]) {
+    const record = data.records.find(r => r.word === word && r.pinyin === pinyin);
+    const gloss = hsk.findExactGloss(record, index);
+    assert.ok(gloss, word + ' should match its explicit alternate-reading note');
+    assert.equal(gloss[2], cvPinyin);
+  }
+  // Similar-looking readings without an explicit matching note remain unmatched.
+  for (const word of ['标识', '嗯', '温差', '一晃', '一目了然']) {
+    const record = data.records.find(r => r.word === word);
+    assert.equal(hsk.findExactGloss(record, index), null, word + ' must remain unresolved');
+  }
+  for (const word of ['机制', '台风', '凄凉']) {
+    const record = data.records.find(r => r.word === word);
+    assert.equal(hsk.findExactGloss(record, index), null, word + ' must not guess between meanings');
+    assert.equal(record.glossStatus, 'needs_review');
+  }
   // Polyphone ambiguity is not resolved by stripping tones; the HSK part of
   // speech may disambiguate a verified CVDICT row.
   const zhi = data.records.find(r => r.word === '只' && r.pinyin === 'zhī');

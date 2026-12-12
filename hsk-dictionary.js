@@ -144,6 +144,35 @@
     return tokens;
   }
 
+  function numericPinyinParts(value) {
+    return String(value || '').toLowerCase()
+      .replace(/u:/g, 'v').replace(/ü/g, 'v')
+      .normalize('NFD').replace(/u\u0308/g, 'v')
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .trim().split(/\s+/).filter(Boolean)
+      .map(function (part) {
+        const match = part.match(/^([a-zv]+)([1-5])$/);
+        return match ? { base: match[1], tone: Number(match[2]) } : null;
+      });
+  }
+
+  function numericPinyinForBases(value, bases) {
+    const tokens = pinyinLetterTokens(value);
+    const syllables = Array.isArray(bases) ? bases : [];
+    if (!tokens.length || !syllables.length || syllables.reduce((sum, base) => sum + base.length, 0) !== tokens.length) return '';
+    const numeric = [];
+    let position = 0;
+    for (const base of syllables) {
+      const slice = tokens.slice(position, position + base.length);
+      if (slice.map(token => token.base).join('') !== base) return '';
+      const toneToken = slice.find(token => token.toneMark);
+      const tone = toneToken ? toneMarkValue(toneToken.toneMark) : 5;
+      numeric.push(tone === 5 ? base : base + tone);
+      position += base.length;
+    }
+    return numeric.join('');
+  }
+
   function alignPinyin(hskValue, cvValue) {
     const tokens = pinyinLetterTokens(hskValue);
     const cvSyllables = pinyinSyllables(cvValue);
@@ -174,21 +203,15 @@
     // CVDICT can file a word under one reading while its own gloss notes another
     // reading explicitly ("cũng đọc là [xie3]"). Only treat such a row as a match
     // when the noted reading equals the HSK reading letter-for-letter and tone-for-tone.
-    const hskNumeric = pinyinSyllables(record.pinyin).map(function (syl) {
-      const tone = syllableTone(syl);
-      const base = stripToneMarks(syl);
-      return tone === 5 ? base : base + tone;
-    }).join('');
-    if (!hskNumeric) return [];
     const rows = [];
     (candidates || []).forEach(function (row) {
       const match = String((row && row[3]) || '').match(/cũng đọc là \[([^\]]+)\]|cũng đọc \[([^\]]+)\]|đọc là \[([^\]]+)\]/i);
       if (!match) return;
       const noted = String(match[1] || match[2] || match[3] || '');
-      const notedNumeric = noted.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim().split(/\s+/).filter(Boolean).map(function (part) {
-        const m = part.match(/^([a-züv]+)([1-5])$/);
-        return m ? m[1] + m[2] : part;
-      }).join('');
+      const notedParts = numericPinyinParts(noted);
+      if (!notedParts.length || notedParts.some(part => !part)) return;
+      const notedNumeric = notedParts.map(part => part.base + part.tone).join('');
+      const hskNumeric = numericPinyinForBases(record.pinyin, notedParts.map(part => part.base));
       if (notedNumeric && notedNumeric === hskNumeric) rows.push(row);
     });
     return rows;
