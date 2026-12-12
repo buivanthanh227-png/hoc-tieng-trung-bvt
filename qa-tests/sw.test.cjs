@@ -233,7 +233,7 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu1-ai-level-colors-20261212/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu1-ai-level-colors-20261212c/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211d'/);
   assert.match(SOURCE, /skipWaiting/);
   assert.match(SOURCE, /clients\.claim/);
@@ -241,13 +241,13 @@ test('Application assets are versioned and cache update is controlled', () => {
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu1-ai-level-colors-20261212/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu1-ai-level-colors-20261212c/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211d'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
-  assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211b/);
-  assert.match(SOURCE, /ai-chat-v17-20261211b/);
+  assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211c/);
+  assert.match(SOURCE, /ai-chat-v17-20261211c/);
   assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo-transparent\.webp/);
   assert.doesNotMatch(SOURCE, /assets\/ai-assistant-logo\.jpg/, 'do not precache the retired asset omitted from the Pages package');
 });
@@ -257,7 +257,7 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
   const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo-transparent.webp');
   assert.match(widget, /class="launcher-logo" src="/);
   assert.match(widget, /alt="Trợ lý AI đa năng"/);
-  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261211b'/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261211c'/);
   assert.ok(widget.includes('.head-title{font-size:25px!important'));
   assert.ok(widget.includes('.avatar{width:54px!important;height:54px!important'));
   assert.ok(widget.includes('.avatar svg{width:48px!important;height:48px!important'));
@@ -275,6 +275,6 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
 
 test('AI tutor is declared directly by HTML and no longer injected by the Service Worker', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211b" defer><\/script>/);
+  assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261211c" defer><\/script>/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|aiWidgetTag|bvt-ai-chat-widget-runtime/);
 });

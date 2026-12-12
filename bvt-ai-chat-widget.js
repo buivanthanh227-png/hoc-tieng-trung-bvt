@@ -6,7 +6,7 @@
     title: 'Trợ Lý AI Đa Năng',
     storageKey: 'bvt-ai-tutor-history-v1',
     maxStoredMessages: 30,
-    timeoutMs: 50000
+    timeoutMs: 90000
   };
   const API_MAX_ITEMS = 6;
   const API_CLIP_CHARS = 900;
@@ -304,7 +304,7 @@
   const widgetScriptUrl = document.currentScript && document.currentScript.src
     ? document.currentScript.src
     : new URL('bvt-ai-chat-widget.js', window.location.href).href;
-  const launcherLogoUrl = new URL('assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211b', widgetScriptUrl).href;
+  const launcherLogoUrl = new URL('assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211c', widgetScriptUrl).href;
   launcher.innerHTML = '<img class="launcher-logo" src="' + launcherLogoUrl + '" alt="Trợ lý AI đa năng" decoding="async" fetchpriority="high">';
   launcher.setAttribute('aria-label', 'Mở Trợ Lý AI Đa Năng');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');

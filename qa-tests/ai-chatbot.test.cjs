@@ -42,9 +42,10 @@ test('Gemini Worker uses the verified model as its safe default and remains conf
   assert.match(worker, /env\.GEMINI_MODEL \|\| DEFAULT_MODEL/);
 });
 test('Gemini Worker bounds user input, conversation history and output tokens', () => {
-  assert.match(worker, /MAX_MESSAGE_CHARS = 1600/);
+  assert.match(worker, /MAX_MESSAGE_CHARS = 4000/);
   assert.match(worker, /MAX_HISTORY_ITEMS = 6/);
-  assert.match(worker, /MAX_OUTPUT_TOKENS = 900/);
+  assert.match(worker, /MAX_OUTPUT_TOKENS = 2048/);
+  assert.match(worker, /MAX_CONTINUATION_ATTEMPTS = 1/);
   assert.match(worker, /:generateContent/);
 });
 
