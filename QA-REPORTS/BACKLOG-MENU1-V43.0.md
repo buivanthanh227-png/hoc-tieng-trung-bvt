@@ -1,7 +1,7 @@
 # BACKLOG – CÁC VIỆC CÒN LẠI CỦA HỌC TIẾNG TRUNG BVT V43.0
 
 - Cập nhật: 2026-12-12
-- Main hiện tại: `59239d44070b49ac2fb1e70a2e998df072e39746`
+- Mốc code sau khi merge PR #81: `59239d44070b49ac2fb1e70a2e998df072e39746` (file backlog được cập nhật bằng commit riêng sau đó).
 - PR #80 và PR #81 đã merge; GitHub Pages deploy và regression workflow sau PR #81 đều PASS.
 - Quy tắc: backlog chỉ ghi việc còn cần làm. Không triển khai đồng loạt; mỗi mục phải xác minh lại trên main mới nhất trước khi sửa.
 
