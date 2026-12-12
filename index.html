@@ -2706,14 +2706,15 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 
 <link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l">
 
-<style id="menu12-mobile-actions-inline-v1">
-/* Menu 1.2: keep vocabulary actions side by side on mobile. */
+<style id="menu12-mobile-actions-inline-v2">
+/* Menu 1.2 mobile: place both action buttons in the same two-column row.
+   Reset the lookup button's legacy grid coordinates (column 3 / row 2). */
 @media (max-width:560px){
   #panel-dict .hsk-word-actions{
     grid-column:2/-1;
     grid-row:3;
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
+    display:flex;
+    flex-flow:row nowrap;
     align-items:stretch;
     justify-content:stretch;
     justify-self:stretch;
@@ -2725,11 +2726,15 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
   #panel-dict .hsk-word-actions .hsk-ask-ai-button{
     box-sizing:border-box;
     display:flex;
+    flex:1 1 0;
+    grid-column:auto !important;
+    grid-row:auto !important;
     align-items:center;
     justify-content:center;
-    width:100%;
+    width:0;
     min-width:0;
     min-height:44px;
+    margin:0;
     padding:7px 5px;
     font-size:11px;
     line-height:1.25;
