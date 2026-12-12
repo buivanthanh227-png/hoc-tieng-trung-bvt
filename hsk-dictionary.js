@@ -161,6 +161,30 @@
     return { diffs, kinds: [...new Set(diffs.map(d => d.kind))] };
   }
 
+  function alternateReadingGlossRows(record, candidates) {
+    // CVDICT can file a word under one reading while its own gloss notes another
+    // reading explicitly ("cũng đọc là [xie3]"). Only treat such a row as a match
+    // when the noted reading equals the HSK reading letter-for-letter and tone-for-tone.
+    const hskNumeric = pinyinSyllables(record.pinyin).map(function (syl) {
+      const tone = syllableTone(syl);
+      const base = stripToneMarks(syl);
+      return tone === 5 ? base : base + tone;
+    }).join('');
+    if (!hskNumeric) return [];
+    const rows = [];
+    (candidates || []).forEach(function (row) {
+      const match = String((row && row[3]) || '').match(/cũng đọc là \[([^\]]+)\]|cũng đọc \[([^\]]+)\]|đọc là \[([^\]]+)\]/i);
+      if (!match) return;
+      const noted = String(match[1] || match[2] || match[3] || '');
+      const notedNumeric = noted.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim().split(/\s+/).filter(Boolean).map(function (part) {
+        const m = part.match(/^([a-züv]+)([1-5])$/);
+        return m ? m[1] + m[2] : part;
+      }).join('');
+      if (notedNumeric && notedNumeric === hskNumeric) rows.push(row);
+    });
+    return rows;
+  }
+
   function findExactGloss(record, index) {
     const candidates = index && index.get(normalizeWord(record && record.word));
     if (!candidates || !candidates.length) return null;
@@ -195,6 +219,11 @@
       if (best) acceptable.push(best);
     });
     if (!acceptable.length) {
+      // Last resort, only when no exact/tier-2 match exists: CVDICT rows whose own
+      // gloss explicitly notes the HSK reading as an alternate ("cũng đọc là […]").
+      const alternateRows = alternateReadingGlossRows(record, candidates);
+      if (alternateRows.length === 1) return alternateRows[0];
+      if (alternateRows.length > 1 && new Set(alternateRows.map(row => primarySense(row[3]))).size === 1) return alternateRows[0];
       if (hasAlignment && record && typeof record === 'object') record.glossStatus = 'needs_review';
       return null;
     }
