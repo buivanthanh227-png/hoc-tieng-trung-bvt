@@ -378,7 +378,7 @@ test('CVDICT gloss coverage is exact and does not infer meanings for mismatched 
     else if (!index.has(hsk.normalizeWord(record.word))) noHanzi += 1;
     else noExactPinyin += 1;
   }
-  assert.deepEqual({ exact, noHanzi, noExactPinyin, needsReview }, { exact: 10974, noHanzi: 12, noExactPinyin: 5, needsReview: 9 });
+  assert.deepEqual({ exact, noHanzi, noExactPinyin, needsReview }, { exact: 10975, noHanzi: 12, noExactPinyin: 4, needsReview: 9 });
 });
 
 test('primary gloss picks the common HSK sense over surname/variant first rows (real CVDICT data)', () => {
@@ -437,8 +437,10 @@ test('tier-2 matching covers tone sandhi, neutral tone, erhua and slash readings
   const zhi = data.records.find(r => r.word === '只' && r.pinyin === 'zhī');
   assert.equal(hsk.findExactGloss(zhi, index), null);
   assert.equal(zhi.glossStatus, 'needs_review');
-  // Segmentally different readings stay unmatched.
-  assert.equal(hsk.findExactGloss(data.records.find(r => r.word === '血'), index), null);
+  // Segmentally different readings stay unmatched, except when CVDICT's own gloss
+  // explicitly notes the HSK reading as an alternate ("khẩu ngữ đọc là [xie3]" for 血).
+  const blood = hsk.findExactGloss(data.records.find(r => r.word === '血'), index);
+  assert.ok(blood && String(blood[3]).includes('máu'), '血 xiě should match via CVDICT alternate-reading note');
   assert.equal(hsk.findExactGloss(data.records.find(r => r.word === '标识'), index), null);
 });
 

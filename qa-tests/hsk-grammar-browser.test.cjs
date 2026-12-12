@@ -212,7 +212,7 @@ test('Menu 1 uses the Vietnamese 593-record data for category and search combina
   assert.ok(api);
   for (let attempt = 0; attempt < 20 && api.getRecordCount() !== 593; attempt += 1) await new Promise(resolve => setTimeout(resolve, 5));
   assert.equal(api.getRecordCount(), 593);
-  assert.equal(viData.records.reduce((total, record) => total + record.examples.length, 0), 2057);
+  assert.equal(viData.records.reduce((total, record) => total + record.examples.length, 0), 2054);
 
   const requiredCategories = {
     '词类 › 代词 › 人称代词': [9,77,158,412,463],
@@ -292,7 +292,7 @@ test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note ng
   assert.equal(viData.records.length, 593);
   assert.equal(new Set(ids).size, 593, 'ID khong trung');
   assert.deepEqual([...ids].sort((a, b) => a - b), Array.from({ length: 593 }, (_, i) => i + 1), 'ID 1..593 khong mat');
-  assert.equal(viData.records.reduce((n, r) => n + r.examples.length, 0), 2057);
+  assert.equal(viData.records.reduce((n, r) => n + r.examples.length, 0), 2054);
   const byId = (id) => viData.records.find(r => r.id === id);
   assert.equal(byId(475).reviewStatus, 'completed');
   assert.equal(byId(476).reviewStatus, 'completed');
@@ -314,7 +314,7 @@ test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note ng
   assert.equal(progress.completedItems + progress.needsReviewItems + progress.pendingItems + progress.inProgressItems, 593);
   assert.deepEqual([...progress.completedIds].sort((a, b) => a - b), completed.map(r => r.id).sort((a, b) => a - b));
   assert.deepEqual([...progress.needsReviewIds].sort((a, b) => a - b), needsReview.map(r => r.id).sort((a, b) => a - b));
-  assert.equal(progress.totalExamples, 2057);
+  assert.equal(progress.totalExamples, 2054);
   assert.equal(progress.completedExamples, completed.reduce((n, r) => n + r.examples.length, 0));
   assert.equal(viData.metadata.totalItems, 593);
   assert.equal(viData.metadata.completedItems, completed.length);

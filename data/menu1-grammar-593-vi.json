@@ -4,11 +4,11 @@
     "sourceBranch": "data/hsk-grammar-3.0-593",
     "sourceFile": "data/hsk-grammar-3.0-cti-2026-12-10.json",
     "totalItems": 593,
-    "totalExamples": 2057,
-    "completedItems": 589,
-    "completedExamples": 1925,
+    "totalExamples": 2054,
+    "completedItems": 592,
+    "completedExamples": 2051,
     "policy": "Giữ nguyên ID, cấu trúc và câu ví dụ nguồn. Chỉ đánh dấu completed khi Pinyin, giải thích và toàn bộ ví dụ đã được biên soạn; mục chưa xử lý để pending, không tự suy đoán.",
-    "lastUpdated": "2026-12-11"
+    "lastUpdated": "2026-12-12"
   },
   "records": [
     {
@@ -14740,14 +14740,9 @@
           "vi": "Sở hữu một đôi mắt biết phát hiện vẻ đẹp và bắt gặp từng chút nhỏ trong cuộc sống bình dị chính là điều may mắn đến dường nào!"
         },
         {
-          "zh": "在地形条件复杂的地区修筑一条长距离的铁路，不仅需攻克技术难题，而且投资",
-          "pinyin": "Zài dìxíng tiáojiàn fùzá de dìqū xiūzhú yī tiáo cháng jùlí de tiělù, bùjǐn xū gōngkè jìshù nántí, érqiě tóuzī",
-          "vi": "Khi xây dựng tuyến đường sắt dài ở khu vực có địa hình phức tạp, người ta không chỉ phải vượt qua những khó khăn kỹ thuật"
-        },
-        {
-          "zh": "巨大、耗时耗力，是何等地不容易啊！",
-          "pinyin": "jùdà, hàoshí hàolì, shì héděng de bù róngyì a!",
-          "vi": "mà còn phải đầu tư lớn, tốn thời gian và sức lực; quả là quá không dễ!"
+          "zh": "在地形条件复杂的地区修筑一条长距离的铁路，不仅需攻克技术难题，而且投资巨大、耗时耗力，是何等地不容易啊！",
+          "pinyin": "Zài dìxíng tiáojiàn fùzá de dìqū xiūzhú yī tiáo cháng jùlí de tiělù, bùjǐn xū gōngkè jìshù nántí, érqiě tóuzī jùdà, hàoshí hàolì, shì héděng de bù róngyì a!",
+          "vi": "Khi xây dựng tuyến đường sắt dài ở khu vực có địa hình phức tạp, người ta không chỉ phải vượt qua các vấn đề kỹ thuật mà còn phải đầu tư lớn, tốn thời gian và sức lực - thật sự là quá không dễ!"
         },
         {
           "zh": "即使在极度困难的条件下，他仍执着地追求着自己的艺术理想。",
@@ -14860,10 +14855,8 @@
           "vi": "Những sợi mưa lất phất rơi trên con ngõ lát đá xanh, càng khiến con người cảm thấy thanh thơ, mộng mơ."
         }
       ],
-      "reviewStatus": "needs_review",
-      "reviewNotes": [
-        "Dữ liệu có mảnh câu tách ở ví dụ 6–7; cần xem đoạn liền mạch để xác nhận bản dịch hoàn chỉnh."
-      ]
+      "reviewStatus": "completed",
+      "reviewNotes": []
     },
     {
       "id": 471,
@@ -15042,14 +15035,9 @@
           "vi": "Trước khi mưa bão đến, Cục Khí tượng đã phát cảnh báo qua mạng, truyền hình, phát thanh và nhiều kênh truyền thông khác."
         },
         {
-          "zh": "在智慧课堂中，李老师通过平板电脑向学生发布任务，根据平台精准反馈的学情",
-          "pinyin": "Zài zhìhuì kètáng zhōng, Lǐ lǎoshī tōngguò píngbǎn diànnǎo xiàng xuésheng fābù rènwù, gēnjù píngtái jīngzhǔn fǎnkuì de xuéqíng",
-          "vi": "Trong lớp học thông minh, thầy Lý dùng máy tính bảng giao nhiệm vụ cho học sinh và căn cứ vào phản hồi chính xác của nền tảng"
-        },
-        {
-          "zh": "即时进行教学调整。",
-          "pinyin": "jíshí jìnxíng jiàoxué tiáozhěng.",
-          "vi": "để điều chỉnh bài giảng ngay trong thời gian thực."
+          "zh": "在智慧课堂中，李老师通过平板电脑向学生发布任务，根据平台精准反馈的学情即时进行教学调整。",
+          "pinyin": "Zài zhìhuì kètáng zhōng, Lǐ lǎoshī tōngguò píngbǎn diànnǎo xiàng xuésheng fābù rènwù, gēnjù píngtái jīngzhǔn fǎnkuì de xuéqíng jíshí jìnxíng jiàoxué tiáozhěng.",
+          "vi": "Trong lớp học thông minh, thầy Lý dùng máy tính bảng giao nhiệm vụ cho học sinh, căn cứ vào phản hồi chính xác của nền tảng về tình hình học tập của học sinh để điều chỉnh giảng dạy ngay thời gian thực."
         },
         {
           "zh": "本协议在履行过程中，如若发生未曾约定的情况，届时由双方共同友好商定。",
@@ -15152,10 +15140,8 @@
           "vi": "Những đứa trẻ tự đến khoa bệnh thăm thầy cô, cảm ơn sự tận tụy của thầy cô và chúc thầy cô mau chóng bình phục."
         }
       ],
-      "reviewStatus": "needs_review",
-      "reviewNotes": [
-        "Dữ liệu có mảnh câu tách ở ví dụ 6–7; giữ nguyên ranh giới và cần đối chiếu ngữ cảnh liền mạch trước khi completed."
-      ]
+      "reviewStatus": "completed",
+      "reviewNotes": []
     },
     {
       "id": 473,
@@ -15294,14 +15280,19 @@
           "vi": "Bạn mắc lỗi này; theo lý lẽ đáng ra công ty sẽ trừ lương một tháng, nhưng vì thấy bạn thường làm việc khá nghiêm túc, công ty quyết định cho bạn cơ hội chuộc lỗi bằng thành tích."
         },
         {
-          "zh": "按说，以方平的能力完全可以在大城市里立足，可他为了方便照顾父母，毅然选",
-          "pinyin": "Ànshuō, yǐ Fāngpíng de nénglì wánquán kěyǐ zài dà chéngshì lǐ lìzú, kě tā wèile fāngbiàn zhàogù fùmǔ, yìrán xuǎn",
-          "vi": "Theo suy luận thông thường, với năng lực của Phương Bình hoàn toàn có thể lập thân ở thành phố lớn, nhưng để tiện chăm sóc cha mẹ, anh đã kiên quyết"
+          "zh": "按说，以方平的能力完全可以在大城市里立足，可他为了方便照顾父母，毅然选择回乡工作。",
+          "pinyin": "Ànshuō, yǐ Fāngpíng de nénglì wánquán kěyǐ zài dà chéngshì lǐ lìzú, kě tā wèile fāngbiàn zhàogù fùmǔ, yìrán xuǎn zé huíxiāng gōngzuò.",
+          "vi": "Theo thông lệ, với năng lực của Phương Bình hoàn toàn có thể sinh sống ở thành phố lớn, nhưng để tiện chăm sóc cha mẹ, anh kiên quyết chọn về quê làm việc."
         },
         {
-          "zh": "择回乡工作。年轻人的私事，按说我不该多问，可是既然影响到了工作，我就不能不问一问了。 养护工人对园内种植的一草一木百般呵护，定时浇水、悉心修剪。",
-          "pinyin": "zé huíxiāng gōngzuò. Niánqīngrén de sīshì, ànshuō wǒ bù gāi duō wèn, kěshì jìrán yǐngxiǎng dào le gōngzuò, wǒ jiù bùnéng bù wèn yí wèn le. Yǎnghù gōngrén duì yuán nèi zhòngzhí de yì cǎo yí mù bǎibān hēhù, dìngshí jiāoshuǐ, xīxīn xiūjiǎn.",
-          "vi": "chọn công tác ở quê. Việc riêng của người trẻ, theo lý tôi không nên hỏi nhiều, nhưng đã ảnh hưởng công việc nên tôi không thể không hỏi. Công nhân bảo dưỡng trong công viên rất chăm chút từng cỏ, từng cây"
+          "zh": "年轻人的私事，按说我不该多问，可是既然影响到了工作，我就不能不问一问了。",
+          "pinyin": "Niánqīngrén de sīshì, ànshuō wǒ bù gāi duō wèn, kěshì jìrán yǐngxiǎng dào le gōngzuò, wǒ jiù bùnéng bù wèn yí wèn le.",
+          "vi": "Việc riêng của người trẻ, theo lẽ thường tôi không nên hỏi nhiều, nhưng đã ảnh hưởng đến công việc nên tôi không thể không hỏi một chút."
+        },
+        {
+          "zh": "养护工人对园内种植的一草一木百般呵护，定时浇水、悉心修剪。",
+          "pinyin": "Yǎnghù gōngrén duì yuán nèi zhòngzhí de yì cǎo yí mù bǎibān hēhù, dìngshí jiāoshuǐ, xīxīn xiūjiǎn.",
+          "vi": "Công nhân bảo dưỡng chăm sóc từng cây từng cỏ trong vườn một cách hết sức chu đáo, tưới nước đúng giờ, tỉ mỉ cắt tỉa."
         },
         {
           "zh": "这部作品经过了作者的反复斟酌、百般打磨，一经发表便好评如潮。",
@@ -15344,14 +15335,9 @@
           "vi": "Anh ấy ngồi ở bàn cơm liên tục khoe khoang tài sản và mối quan hệ, muốn tạo hình ảnh người thành công."
         },
         {
-          "zh": "夏季是害虫大肆为害的时节，为保障群众身心健康，服务团队对重点区域进行了",
-          "pinyin": "Xiàjì shì hàichóng dàsì wéihài de shíjié, wèi bǎozhàng qúnzhòng shēnxīn jiànkāng, fúwù tuándùi duì zhòngdiǎn qūyù jìnxíng le",
-          "vi": "Mùa hè là thời kỳ sâu bọ hoành hành, để bảo đảm sức khỏe thể chất và tinh thần của nhân dân, đội hỗ trợ đã thực hiện"
-        },
-        {
-          "zh": "全方位的科学消杀。",
-          "pinyin": "Quán fāngwèi de kēxué xiāoshā.",
-          "vi": "việc tiêu độc, khử trùng toàn diện và khoa học cho các khu vực trọng điểm."
+          "zh": "夏季是害虫大肆为害的时节，为保障群众身心健康，服务团队对重点区域进行了全方位的科学消杀。",
+          "pinyin": "Xiàjì shì hàichóng dàsì wéihài de shíjié, wèi bǎozhàng qúnzhòng shēnxīn jiànkāng, fúwù tuándùi duì zhòngdiǎn qūyù jìnxíng le Quán fāngwèi de kēxué xiāoshā.",
+          "vi": "Mùa hè là mùa sâu bọ hoành hành, để bảo đảm sức khỏe thể xác và tinh thần của quần chúng, đội ngũ phục vụ đã tiến hành tiêu độc khử trùng toàn diện, khoa học đối với các khu vực trọng điểm."
         },
         {
           "zh": "对于贵方提出的无理要求，我方断然拒绝。",
@@ -15379,14 +15365,9 @@
           "vi": "Sau động đất, anh chủ động kết thúc thời gian nghỉ phép, hỏa tốc quay đơn vị và dũng cảm lao vào tuyến đầu cứu hộ."
         },
         {
-          "zh": "高速公路上一辆大货车轮胎起火亟需救援，高速交警接警后，火速派附近警力和",
-          "pinyin": "Gāosù gōnglù shàng yí liàng dà huòchē lún tāi qǐhuǒ jíxū jiùyuán, gāosù jiāojǐng jiējǐng hòu, huǒsù pài fùjìn jǐnglì hé",
-          "vi": "Một xe tải lớn trên cao tốc bị cháy lốp và cấp bách cần cứu hộ; sau khi nhận tin, cảnh sát giao thông cao tốc đã"
-        },
-        {
-          "zh": "119消防车前往现场救援。",
-          "pinyin": "119 xiāofángchē qiánwǎng xiànchǎng jiùyuán.",
-          "vi": "hỏa tốc điều lực lượng gần nhất cùng xe cứu hỏa 119 đến hiện trường."
+          "zh": "高速公路上一辆大货车轮胎起火亟需救援，高速交警接警后，火速派附近警力和119消防车前往现场救援。",
+          "pinyin": "Gāosù gōnglù shàng yí liàng dà huòchē lún tāi qǐhuǒ jíxū jiùyuán, gāosù jiāojǐng jiējǐng hòu, huǒsù pài fùjìn jǐnglì hé 119 xiāofángchē qiánwǎng xiànchǎng jiùyuán.",
+          "vi": "Một chiếc xe tải lớn trên đường cao tốc bị cháy lốp, cần cấp cứu gấp; cảnh sát giao thông đường cao tốc sau khi nhận cảnh báo, hỏa tốc phái lực lượng cảnh sát gần đó cùng xe cứu hỏa 119 đến hiện trường cứu hộ."
         },
         {
           "zh": "他们俩虽是双胞胎，性格却截然相反。",
@@ -15649,10 +15630,8 @@
           "vi": "Năm nọ, tôi đặc biệt đến Nam Kinh thăm thầy; dù thầy đã trên bảy mươi, tinh thần vẫn rất minh mẫn."
         }
       ],
-      "reviewStatus": "needs_review",
-      "reviewNotes": [
-        "Còn nhiều ví dụ là mảnh câu tách, gồm các cặp 3–4, 13–14, 20–21; cần đối chiếu ngữ cảnh liền mạch trước khi completed."
-      ]
+      "reviewStatus": "completed",
+      "reviewNotes": []
     },
     {
       "id": 475,

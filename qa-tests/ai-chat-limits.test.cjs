@@ -303,7 +303,7 @@ test('HSK thực tế: ngữ pháp ngắn, ID 521 dài nhất và ID 474 nhiều
   const cases = [
     { label: 'ngữ pháp ngắn nhất ID ' + shortest.record.id, prompt: buildGrammarAiPrompt(shortest.record), expectedLen: shortest.len },
     { label: 'ngữ pháp ID 521', prompt: buildGrammarAiPrompt(byId(521)), expectedLen: 2964 },
-    { label: 'ngữ pháp ID 474', prompt: buildGrammarAiPrompt(byId(474)), expectedLen: 2831 }
+    { label: 'ngữ pháp ID 474', prompt: buildGrammarAiPrompt(byId(474)), expectedLen: 2644 }
   ];
   for (const c of cases) {
     assert.equal(c.prompt.length, c.expectedLen, c.label + ' độ dài prompt thay đổi');

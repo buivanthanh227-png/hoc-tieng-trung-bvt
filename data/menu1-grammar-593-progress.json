@@ -1,9 +1,9 @@
 {
   "totalItems": 593,
-  "totalExamples": 2057,
-  "completedItems": 589,
+  "totalExamples": 2054,
+  "completedItems": 592,
   "inProgressItems": 0,
-  "needsReviewItems": 4,
+  "needsReviewItems": 1,
   "pendingItems": 0,
   "completedIds": [
     1,
@@ -474,8 +474,11 @@
     467,
     468,
     469,
+    470,
     471,
+    472,
     473,
+    474,
     475,
     476,
     477,
@@ -597,15 +600,12 @@
     593
   ],
   "needsReviewIds": [
-    382,
-    470,
-    472,
-    474
+    382
   ],
   "inProgressIds": [],
   "pendingIds": [],
-  "completedExamples": 1925,
-  "pendingExamples": 132,
+  "completedExamples": 2051,
+  "pendingExamples": 3,
   "lastBatch": {
     "batchNumber": 33,
     "ids": [
@@ -617,11 +617,9 @@
     "status": "mixed"
   },
   "nextBatchStartId": null,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "issues": [
-    "ID 382: cụm 这院/出得/出不得 vẫn chưa có ngữ cảnh xác nhận chắc nghĩa; giữ needs_review.",
-    "ID 470 và 472 có mảnh câu tách cần đối chiếu ngữ cảnh liền mạch trước khi completed.",
-    "ID 474 còn nhiều ví dụ là mảnh câu tách, gồm các cặp 3–4, 13–14, 20–21; giữ needs_review cho đến khi ngữ cảnh liền mạch được xác nhận."
+    "ID 382: Cụm 这院/出得/出不得 trong câu nguồn vốn đã mờ hồ ngay trong CSV nguồn ofou/hsk (câu nguyên văn: 这院是出得还是出不得，得先问问医生的建议。); thiếu ngữ cảnh để xác nhận 这院 có phải lỗi nhập liệu hay không. Giữ nguyên zh, giữ needs_review."
   ],
-  "notes": "Tiến độ được tính lại từ trạng thái thực tế của dữ liệu sau khi rà ngữ nghĩa, Pinyin và ranh giới câu cho batch 470–475."
+  "notes": "Tiến độ tính lại từ dữ liệu thật sau khi đối chiếu CSV nguồn upstream: ID 470 (cặp 6-7), ID 472 (cặp 6-7), ID 474 (cặp 3-4 tách thành 2 câu hoàn chỉnh độc lập + cặp 13-14, 20-21) là câu hoàn chỉnh bị ngắt dòng trong cùng một ô 例句; đã ghép đúng ranh giới, dịch lại bản đầy đủ và chuyển completed. ID 382 giữ needs_review vì nguồn upstream chứa sẵn cụm mờ hồ, không có căn cứ sửa."
 }
