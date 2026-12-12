@@ -40,7 +40,7 @@ test('visible app version remains synchronized with the manifest and README', ()
 
 test('dictionary is an external versioned asset and not embedded in the HTML', () => {
   const url = './data/cvdict-vi-2024-tones-122523.json';
-  assert.ok(html.includes("const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523'"));
+  assert.ok(html.includes("const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523-mergerfix1'"));
   assert.ok(html.includes(`const BUNDLED_DICTIONARY_URL='${url}'`));
   assert.ok(html.includes('await new Promise(resolve=>'));
   assert.ok(html.includes('requestIdleCallback(()=>resolve(),{timeout:1200})'));

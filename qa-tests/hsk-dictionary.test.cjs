@@ -135,7 +135,8 @@ test('HSK cards show an enlarged upper-left ordinal with balanced desktop, table
   assert.match(styles, /\.hsk-word-meaning\{[^}]*color:var\(--hsk-meaning\)[^}]*-webkit-line-clamp:2/);
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
   assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:3;grid-row:2;[^}]*min-height:24px/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:3;grid-row:2;min-height:24px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:3;grid-row:2;min-height:44px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-ask-ai-button\{min-height:44px/);
 });
 
 test('practice set includes only exact Hanzi-plus-Pinyin matches from the selected HSK level', () => {

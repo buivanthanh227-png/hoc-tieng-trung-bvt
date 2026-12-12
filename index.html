@@ -2521,9 +2521,9 @@ body .panel .section-title * { color: inherit !important; }
  #panel-dict .hsk-word-hanzi{padding:2px 4px;font-size:16px}
  #panel-dict .hsk-word-pinyin,#panel-dict .hsk-word-meaning{padding:3px 4px;font-size:11.5px}
  #panel-dict .hsk-word-meta{grid-column:2}
- #panel-dict .hsk-word-actions{grid-column:2/-1;grid-row:3;justify-self:start;justify-content:flex-start;width:100%;gap:5px}
- #panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;min-height:24px;padding:3px 7px;font-size:10px}
- #panel-dict .hsk-ask-ai-button{min-height:24px;padding:3px 7px;font-size:10px}
+ #panel-dict .hsk-word-actions{grid-column:2/-1;grid-row:3;justify-self:start;justify-content:flex-start;width:100%;gap:8px}
+ #panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;min-height:44px;padding:10px 14px;font-size:12px}
+ #panel-dict .hsk-ask-ai-button{min-height:44px;padding:10px 14px;font-size:12px}
 }
 @media(max-width:360px){#panel-dict .hsk-word-card{grid-template-columns:32px minmax(0,1fr) auto}#panel-dict .hsk-word-number{width:28px;min-width:28px;min-height:23px;font-size:10.5px}#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}#panel-dict .hsk-word-actions{gap:4px}}
 </style>
@@ -3627,7 +3627,7 @@ const extraSeed = [
  ['怕','怕','pà','Sợ; e ngại','HSK2'],['害怕','害怕','hàipà','Sợ hãi; sợ','HSK3'],['担心','擔心','dānxīn','Lo lắng; lo','HSK2'],['寒冷','寒冷','hánlěng','Lạnh; giá rét','HSK3'],['疲劳','疲勞','píláo','Mệt mỏi; mệt nhọc','HSK3'],['疲倦','疲倦','píjuàn','Mệt mỏi; mệt','HSK3'],['困','困','kùn','Buồn ngủ; mệt ngủ','HSK2'],
  ['饿','餓','è','Đói','HSK1'],['渴','渴','kě','Khát','HSK1'],['疼','疼','téng','Đau; đau nhức','HSK2'],['痛','痛','tòng','Đau; đau đớn','HSK2'],['生病','生病','shēngbìng','Bị bệnh; ốm','HSK2'],['生气','生氣','shēngqì','Tức giận; giận','HSK2'],['开心','開心','kāixīn','Vui; vui vẻ','HSK2'],['难过','難過','nánguò','Buồn; khó chịu','HSK2'],['想念','想念','xiǎngniàn','Nhớ (ai đó); nhớ nhung','HSK3']
 ];
-function buildSeed(){const seen=new Set();const out=[];for(const r of [...seed,...extraSeed]){const row=[r[0],r[1],r[2],r[3],r[4]||''];const k=row[0]+'|'+row[1]+'|'+keyPinyin(row[2]);if(!seen.has(k)){seen.add(k);out.push(row);}}return out;}
+function buildSeed(){const seen=new Set();const out=[];for(const r of [...seed,...extraSeed]){const row=[r[0],r[1],r[2],r[3],r[4]||''];const k=row[0]+'|'+row[1]+'|'+row[2]+'|'+row[3];if(!seen.has(k)){seen.add(k);out.push(row);}}return out;}
 function pinyinTone(raw){return String(raw||'').replace(/u:/gi,'ü').split(/\s+/).map(token=>{const m=token.match(/^([a-züvê]+)([0-5])$/i);if(!m)return token.replace(/v/g,'ü');let s=m[1].toLowerCase().replace(/v/g,'ü'),tone=Number(m[2]);if(tone===5||tone===0)return s;const marks={a:['ā','á','ǎ','à'],e:['ē','é','ě','è'],i:['ī','í','ǐ','ì'],o:['ō','ó','ǒ','ò'],u:['ū','ú','ǔ','ù'],'ü':['ǖ','ǘ','ǚ','ǜ']};let idx=s.indexOf('a');if(idx<0)idx=s.indexOf('e');if(idx<0&&s.includes('ou'))idx=s.indexOf('o');if(idx<0){for(let i=s.length-1;i>=0;i--){if('aeiouü'.includes(s[i])){idx=i;break;}}}if(idx<0)return s;const ch=s[idx];return s.slice(0,idx)+(marks[ch]?.[tone-1]||ch)+s.slice(idx+1);}).join(' ');}
 function parseCVDICT(text){
  const result=[];const lines=String(text||'').replace(/^\uFEFF/,'').split(/\r?\n/);
@@ -3641,7 +3641,7 @@ function parseCVDICT(text){
  }
  return result;
 }
-function mergeRows(rows){const out=Array.isArray(rows)?rows:[];const seen=new Set();let write=0;for(let read=0;read<out.length;read++){const raw=out[read];if(!Array.isArray(raw)||raw.length<4||!raw[0]||!raw[3])continue;raw[0]=String(raw[0]);raw[1]=String(raw[1]||raw[0]);raw[2]=String(raw[2]||'');raw[3]=String(raw[3]);raw[4]=String(raw[4]||hskFromSeed(raw[0])||'');const key=raw[0]+'|'+raw[1]+'|'+keyPinyin(raw[2]);if(seen.has(key))continue;seen.add(key);out[write++]=raw;}out.length=write;for(const raw of buildSeed()){const key=raw[0]+'|'+raw[1]+'|'+keyPinyin(raw[2]);if(!seen.has(key)){seen.add(key);out.push(raw);}}return out;}
+function mergeRows(rows){const out=Array.isArray(rows)?rows:[];const seen=new Set();let write=0;for(let read=0;read<out.length;read++){const raw=out[read];if(!Array.isArray(raw)||raw.length<4||!raw[0]||!raw[3])continue;raw[0]=String(raw[0]);raw[1]=String(raw[1]||raw[0]);raw[2]=String(raw[2]||'');raw[3]=String(raw[3]);raw[4]=String(raw[4]||hskFromSeed(raw[0])||'');const key=raw[0]+'|'+raw[1]+'|'+raw[2]+'|'+raw[3];if(seen.has(key))continue;seen.add(key);out[write++]=raw;}out.length=write;const headKeys=new Set(out.slice(0,write).map(r=>r[0]+'|'+r[1]+'|'+r[2]));for(const raw of buildSeed()){const headKey=raw[0]+'|'+raw[1]+'|'+raw[2];const key=headKey+'|'+raw[3];if(!headKeys.has(headKey)&&!seen.has(key)){headKeys.add(headKey);seen.add(key);out.push(raw);}}return out;}
 function makeSearchRecord(r){const simp=norm(r[0]);return {simp,trad:r[0]===r[1]?simp:norm(r[1]),py:norm(r[2]),meaning:norm(r[3])};}
 function searchScoreForRow(i,q){
  if(!q)return 1;const f=searchIndex[i];if(!f)return 0;let best=0;
@@ -3685,7 +3685,7 @@ function setDictionary(rows,sourceName){
 function idbOpen(){return new Promise((resolve,reject)=>{if(!('indexedDB'in window))return reject(Error('IndexedDB không khả dụng'));const req=indexedDB.open('trung-viet-study',1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains('dictionary'))db.createObjectStore('dictionary');};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||Error('Không mở được IndexedDB'));req.onblocked=()=>reject(Error('IndexedDB đang bị một tab khác giữ mở'));});}
 async function idbGet(){const db=await idbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction('dictionary','readonly'),req=tx.objectStore('dictionary').get('rows');req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error);tx.oncomplete=()=>db.close();});}
 async function idbPut(rows){const db=await idbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction('dictionary','readwrite');tx.objectStore('dictionary').put(rows,'rows');tx.oncomplete=()=>{db.close();resolve(true);};tx.onerror=()=>{const e=tx.error;db.close();reject(e||Error('Không lưu được dữ liệu'));};});}
-const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523';
+const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523-mergerfix1';
 const BUNDLED_DICTIONARY_URL='./data/cvdict-vi-2024-tones-122523.json';
 const DATA_URLS=[
  './CVDICT.u8',
@@ -3706,12 +3706,14 @@ async function fetchDictionaryText(url,timeoutMs=10000){
  try{return await Promise.race([request,timeout]);}
  finally{if(timer)clearTimeout(timer);}
 }
+function setDictSourceBadge(text){const badge=$('dict-source-badge');if(badge)badge.textContent=text;}
 async function downloadDictionary(){
- const status=$('dict-status');$('update-dict').disabled=true;status.className='source-status';
+ const status=$('dict-status');const updateDictBtn=$('update-dict');if(updateDictBtn)updateDictBtn.disabled=true;status.className='source-status';
+ try{
  if(location.protocol==='file:'){
   status.className='source-status error';
   status.textContent='📱 Bạn đang mở index.html như tệp cục bộ. Safari trên iPhone có thể chặn tải từ điển khác nguồn trong chế độ này, nên ứng dụng đang dùng bộ từ tích hợp sẵn ('+dictionary.length.toLocaleString('vi-VN')+' từ vựng). Để nạp đủ 120.000+ từ vựng: mở ứng dụng qua HTTPS hoặc chọn file CVDICT.u8 bằng nút “Nạp file CVDICT.u8 từ máy”.';
-  $('dict-source-badge').textContent='Bản cơ bản';setTopStatus('Đang dùng từ điển có sẵn');$('update-dict').disabled=false;return;
+  setDictSourceBadge('Bản cơ bản');setTopStatus('Đang dùng từ điển có sẵn');if(updateDictBtn)updateDictBtn.disabled=false;return;
  }
  status.textContent='⏳ Đang tìm dữ liệu từ điển. Ứng dụng vẫn dùng được trong lúc chờ; mỗi nguồn chỉ được thử tối đa 10 giây…';
  const failures=[];
@@ -3724,12 +3726,13 @@ async function downloadDictionary(){
    const rows=mergeRows(parsed);setDictionary(rows,'CVDICT mới tải');status.hidden=true;
    try{await idbPut(rows);}
    catch(e){}
-   $('dict-source-badge').textContent='CVDICT thật';setTopStatus('Đã nạp từ điển CVDICT');$('update-dict').disabled=false;return;
+   setDictSourceBadge('CVDICT thật');setTopStatus('Đã nạp từ điển CVDICT');if(updateDictBtn)updateDictBtn.disabled=false;return;
   }catch(e){failures.push(label+': '+(e?.message||String(e)));}
  }
  status.className='source-status error';
  status.textContent='⚠️ Chưa tải được bộ từ điển lớn. Ứng dụng vẫn hoạt động với '+dictionary.length.toLocaleString('vi-VN')+' từ vựng tích hợp sẵn. '+failures.join(' · ')+'. Bạn có thể nạp CVDICT.u8 từ máy hoặc đặt file đó cùng thư mục với index.html trên máy chủ để không phụ thuộc đường dẫn CDN.';
- $('dict-source-badge').textContent=dictionary.length>1000?'Từ điển đã lưu':'Bản cơ bản';setTopStatus('Từ điển sẵn sàng · nguồn lớn chưa khả dụng');$('update-dict').disabled=false;
+ setDictSourceBadge(dictionary.length>1000?'Từ điển đã lưu':'Bản cơ bản');setTopStatus('Từ điển sẵn sàng · nguồn lớn chưa khả dụng');if(updateDictBtn)updateDictBtn.disabled=false;
+ }finally{if(updateDictBtn)updateDictBtn.disabled=false;}
 }
 $('update-dict').addEventListener('click',()=>{loadBundledDictionary({forceRefresh:true});});
 async function loadBundledDictionary({forceRefresh=false}={}){
@@ -3747,14 +3750,14 @@ async function loadBundledDictionary({forceRefresh=false}={}){
    await idbPut(rows);
    try{localStorage.setItem('cn-dictionary-version',BUNDLED_DICTIONARY_VERSION);}catch(_){ }
   }catch(error){}
-  $('dict-source-badge').textContent='CVDICT bản dữ liệu riêng';
+  setDictSourceBadge('CVDICT bản dữ liệu riêng');
   setTopStatus('Từ điển đầy đủ đã sẵn sàng');
   return true;
  }catch(error){
   const retainedFullDictionary=Array.isArray(dictionary)&&dictionary.length>=120000;
   if(!retainedFullDictionary){
    setDictionary(buildSeed(),'Bộ từ cơ bản dự phòng');
-   $('dict-source-badge').textContent='Bản cơ bản';
+   setDictSourceBadge('Bản cơ bản');
    setTopStatus('Từ điển cơ bản · chưa tải được dữ liệu đầy đủ');
   }else{
    setTopStatus('Từ điển đầy đủ vẫn sẵn sàng');
@@ -4719,8 +4722,8 @@ function practicePool(){
  const hskSource=studySourceFor('practice')==='hsk'?hskPracticeCache.get(studyHskLevel):null;
  const sourceRows=studySourceFor('practice')==='hsk'?(hskSource?.rows||[]):(dictionary.length>1000?dictionary:buildSeed());
  const byWord=new Map();
- const pinyinPattern=/^[A-Za-züÜvVêÊāáǎàēéěèīíǐìōóǒòūúǔùḿńňǹ\s'-]+$/;
- const metaMeaning=/^(?:xem\b|biến thể|dùng trong\b|thành phần\b|viết tắt\b|ký hiệu\b|chữ cái\b|tên gọi cũ\b|họ\b|tên riêng\b|một ký tự\b|một bộ thủ\b|nét\b|cách viết khác\b|không chuẩn\b|cổ tự\b|chữ tượng hình\b|dạng (?:phồn thể|giản thể|không chuẩn|cổ)\b)/i;
+ const pinyinPattern=/^[A-Za-züÜvVêÊāáǎàēéěèīíǐìōóǒòūúǔùḿńňǹǚ\s'-]+$/;
+ const metaMeaning=/^(?:xem\b|biến thể|dùng trong\b|thành phần\b|viết tắt\b|ký hiệu\b|chữ cái\b|tên gọi cũ\b|họ(?![\p{L}\p{M}])|tên riêng\b|một ký tự\b|một bộ thủ\b|nét\b|cách viết khác\b|không chuẩn\b|cổ tự\b|chữ tượng hình\b|dạng (?:phồn thể|giản thể|không chuẩn|cổ)\b)/iu;
  const unsuitableMeaning=/khiêu dâm|dương vật|tinh dịch|tinh hoàn|âm đạo|tục tĩu|chửi thề|\b(?:fuck|shit|porn|genital|penis|vagina|vulgar|obscene|profanity)\b/i;
  for(const raw of sourceRows){
   if(!Array.isArray(raw)||raw.length<4)continue;

@@ -6,7 +6,7 @@ const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
 
-const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8').replace(/\r\n/g, '\n');
 const menu3Runtime = fs.readFileSync(path.join(__dirname, '..', 'menu3-pinyin-fix-v42.10.24.js'), 'utf8');
 
 function sourceFunction(signature, endMarker) {

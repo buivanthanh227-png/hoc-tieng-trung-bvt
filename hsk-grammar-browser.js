@@ -183,16 +183,20 @@
         })
         .slice()
         .sort((a, b) => Number(a.id) - Number(b.id));
-      structureList.innerHTML = values.length ? values.slice(0, 80).map((record) => {
-        const grammar = String(record.grammar || '').trim() || categoryKey(record) || 'Mục phân loại ngữ pháp';
-        const pinyin = String(record.grammarPinyin || '').trim();
-        return '<button type="button" class="hsk-grammar-structure-option' + (String(selectedStructure) === String(record.id) ? ' is-active' : '') +
-          '" role="option" data-grammar-structure-id="' + escapeHtml(record.id) + '">' +
-          '<strong><span class="hsk-grammar-ordinal">' + escapeHtml(record.id) + '</span>' +
-          '<span class="hsk-grammar-level-tag" data-grammar-level-tag="' + escapeHtml(String(record.level)) + '">' + escapeHtml(levelLabel(record.level)) + '</span>' +
-          '<span class="hsk-grammar-structure-hanzi" lang="zh">' + escapeHtml(grammar) + '</span></strong>' +
-          '<small><span class="hsk-grammar-structure-pinyin" lang="zh-Latn">' + escapeHtml(pinyin) + '</span></small></button>';
-      }).join('') : '<div class="hsk-grammar-empty">Không có cấu trúc khớp lựa chọn.</div>';
+      structureList.innerHTML = values.length
+        ? values.slice(0, 80).map((record) => {
+          const grammar = String(record.grammar || '').trim() || categoryKey(record) || 'Mục phân loại ngữ pháp';
+          const pinyin = String(record.grammarPinyin || '').trim();
+          return '<button type=\"button\" class=\"hsk-grammar-structure-option' + (String(selectedStructure) === String(record.id) ? ' is-active' : '') +
+            '\" role=\"option\" data-grammar-structure-id=\"' + escapeHtml(record.id) + '\">' +
+            '<strong><span class=\"hsk-grammar-ordinal\">' + escapeHtml(record.id) + '</span>' +
+            '<span class=\"hsk-grammar-level-tag\" data-grammar-level-tag=\"' + escapeHtml(String(record.level)) + '\">' + escapeHtml(levelLabel(record.level)) + '</span>' +
+            '<span class=\"hsk-grammar-structure-hanzi\" lang=\"zh\">' + escapeHtml(grammar) + '</span></strong>' +
+            '<small><span class=\"hsk-grammar-structure-pinyin\" lang=\"zh-Latn\">' + escapeHtml(pinyin) + '</span></small></button>';
+        }).join('') + (values.length > 80
+          ? '<div class="hsk-grammar-footer">Hiển thị 80/' + values.length + ' – nhập từ khóa để tìm trong toàn bộ danh sách</div>'
+          : '')
+        : '<div class="hsk-grammar-empty">Không có cấu trúc khớp lựa chọn.</div>';
       // Once a suggestion is selected, keep the dropdown closed even if iOS blurs the input.
       structureList.hidden = selectedStructure !== 'all' || document.activeElement !== structureSearch;
       if (structureClear) structureClear.hidden = selectedStructure === 'all';
