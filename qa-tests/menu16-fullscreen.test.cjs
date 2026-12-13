@@ -22,8 +22,9 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
   assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
   assert.match(source, /const appliedScale=Math\.min\(1,availableWidth\/Math\.max\(1,width\),availableHeight\/Math\.max\(1,height\)\)/);
   assert.match(source, /table\.style\.transform=`scale\(\$\{appliedScale\}\)`/);
-  assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
-  assert.match(source, /--p16-toolbar-width/);
+  assert.match(source, /p16-fullscreen-chart\{display:grid!important;grid-template-columns:minmax\(0,1fr\) minmax\(86px,120px\)!important;grid-template-rows:1fr!important/);
+  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;grid-column:2!important;grid-row:1!important;grid-template-columns:1fr!important;grid-template-rows:repeat\(6,minmax\(0,1fr\)\)!important/);
+  assert.match(source, /p16-fullscreen \.p16-table-scroll-wrap\{position:relative;display:block!important;grid-column:1!important;grid-row:1!important/);
   assert.match(source, /p16-fullscreen \.p16-chart-table\{width:max-content!important;min-width:100%!important;table-layout:auto!important\}/);
   assert.match(source, /p16-fullscreen \.p16-table-viewport\{width:100%!important;height:100%!important;max-width:none!important;overflow:hidden!important/);
   assert.match(source, /p16-fullscreen \.p16-chart-table th\.p16-final-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table th\.p16-row-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table td\.p16-group-cell\{width:auto!important;min-width:48px!important;max-width:none!important;white-space:nowrap!important/);
@@ -38,8 +39,7 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
 test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen-chart \.p16-section-head\{display:none!important\}/);
   assert.doesNotMatch(source, /p16-audio-hint-row|Nhấn vào từng ô phiên âm trong bảng để phát âm tương ứng/);
-  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;width:var\(--p16-toolbar-width,100%\)!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important\}/);
-  assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important/);
+  assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:0!important;height:100%!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
 });
 
