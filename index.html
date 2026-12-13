@@ -3284,7 +3284,7 @@ body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!
 #panel-pinyin-audio.p16-fullscreen .p16-scrollbar-row{display:block!important;width:100%!important;height:100%!important}
 #panel-pinyin-audio.p16-fullscreen .p16-table-viewport{width:100%!important;height:100%!important;max-width:none!important;overflow:hidden!important;border:1px solid #cbd5e1!important;border-radius:8px!important}
 #panel-pinyin-audio.p16-fullscreen .p16-chart-table{width:100%!important;min-width:100%!important}
-#panel-pinyin-audio.p16-fullscreen .p16-chart-table{transform:scale(var(--p16-chart-scale,1));transform-origin:top left;will-change:transform}
+#panel-pinyin-audio.p16-fullscreen .p16-chart-table{transform:scaleX(var(--p16-chart-scale-x,1)) scaleY(var(--p16-chart-scale,1));transform-origin:top left;will-change:transform}
 #panel-pinyin-audio.p16-fullscreen .p16-rotate-notice{position:absolute;inset:10px;z-index:3;display:flex;align-items:center;justify-content:center;pointer-events:none}
 #panel-pinyin-audio.p16-fullscreen .p16-rotate-notice[hidden]{display:none!important}
 #panel-pinyin-audio.p16-fullscreen .p16-rotate-notice-card{display:flex;align-items:center;gap:11px;max-width:520px;padding:12px 15px;border:2px solid #2563eb;border-radius:14px;background:#eff6ff;color:#1e3a8a;box-shadow:0 8px 24px #1e3a8a33;text-align:center;font-size:clamp(12px,2.5vw,16px);font-weight:900;line-height:1.35}
@@ -3294,6 +3294,13 @@ body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!
 </style>
 
 <style id="bvt-menu16-mobile-compact-controls">
+/* Menu 16.1 controls reuse Menu 1.1 tone colors; initials/finals get distinct companion colors. */
+#panel-pinyin-audio .p16-tone-tab[data-chart-tone="1"]{background:#2563eb!important;border-color:#1d4ed8!important;color:#fff!important}
+#panel-pinyin-audio .p16-tone-tab[data-chart-tone="2"]{background:#0f9d72!important;border-color:#087f5b!important;color:#fff!important}
+#panel-pinyin-audio .p16-tone-tab[data-chart-tone="3"]{background:#d97706!important;border-color:#b45309!important;color:#fff!important}
+#panel-pinyin-audio .p16-tone-tab[data-chart-tone="4"]{background:#dc2626!important;border-color:#b91c1c!important;color:#fff!important}
+#panel-pinyin-audio #p16-read-initials{background:#7c3aed!important;border-color:#6d28d9!important;color:#fff!important}
+#panel-pinyin-audio #p16-read-finals{background:#0891b2!important;border-color:#0e7490!important;color:#fff!important}
 /* Menu 16.1 normal mobile view: keep the six chart controls compact like Menu 1.1. */
 @media(max-width:760px){
  #panel-pinyin-audio:not(.p16-fullscreen) .p16-tone-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important;margin-bottom:8px!important}
@@ -9349,9 +9356,12 @@ renderChart();bindChartScrollbars();renderChoices();
    const availableHeight=Math.max(1,viewport.clientHeight-2);
    const scale=Math.min(1,availableWidth/Math.max(1,width),availableHeight/Math.max(1,height));
    const appliedScale=Math.max(.1,scale);
+   const scaledWidth=Math.ceil(width*appliedScale);
+   const horizontalScale=scaledWidth<availableWidth?availableWidth/Math.max(1,scaledWidth):1;
    panel.style.setProperty('--p16-chart-scale',String(appliedScale));
-   if(toolbar)panel.style.setProperty('--p16-toolbar-width',`${Math.min(availableWidth,Math.ceil(width*appliedScale))}px`);
-   table.style.transform=`scale(${appliedScale})`;
+   panel.style.setProperty('--p16-chart-scale-x',String(horizontalScale));
+   if(toolbar)panel.style.setProperty('--p16-toolbar-width',`${availableWidth}px`);
+   table.style.transform=`scaleX(${horizontalScale}) scaleY(${appliedScale})`;
    updateOrientationNotice();
   });
  }
@@ -9372,6 +9382,7 @@ renderChart();bindChartScrollbars();renderChoices();
   notice.hidden=true;
   table.style.transform='';
   panel.style.removeProperty('--p16-chart-scale');
+  panel.style.removeProperty('--p16-chart-scale-x');
   panel.style.removeProperty('--p16-toolbar-width');
  }
  openButton.addEventListener('click',enter);

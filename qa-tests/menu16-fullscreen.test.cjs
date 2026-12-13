@@ -19,10 +19,12 @@ test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', 
 });
 
 test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
-  assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
-  assert.match(source, /table\.style\.transform=`scale\(/);
+  assert.match(source, /\.p16-chart-table\{transform:scaleX\(var\(--p16-chart-scale-x,1\)\) scaleY\(var\(--p16-chart-scale,1\)\)/);
+  assert.match(source, /table\.style\.transform=`scaleX\(\$\{horizontalScale\}\) scaleY\(\$\{appliedScale\}\)`/);
   assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
   assert.match(source, /--p16-toolbar-width/);
+  assert.match(source, /const horizontalScale=scaledWidth<availableWidth\?availableWidth\/Math\.max\(1,scaledWidth\):1/);
+  assert.match(source, /if\(toolbar\)panel\.style\.setProperty\('--p16-toolbar-width',`\$\{availableWidth\}px`\)/);
   assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
   assert.match(source, /p16-fullscreen \.p16-chart-table\{width:100%!important;min-width:100%!important\}/);
   assert.match(source, /data-chart-play/);
@@ -36,6 +38,15 @@ test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;width:var\(--p16-toolbar-width,100%\)!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important\}/);
   assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
+});
+
+test('Menu 16.1 controls use Menu 1.1 tone colors plus distinct initials and finals colors', () => {
+  assert.match(source, /p16-tone-tab\[data-chart-tone="1"\].*background:#2563eb/);
+  assert.match(source, /p16-tone-tab\[data-chart-tone="2"\].*background:#0f9d72/);
+  assert.match(source, /p16-tone-tab\[data-chart-tone="3"\].*background:#d97706/);
+  assert.match(source, /p16-tone-tab\[data-chart-tone="4"\].*background:#dc2626/);
+  assert.match(source, /#p16-read-initials\{background:#7c3aed/);
+  assert.match(source, /#p16-read-finals\{background:#0891b2/);
 });
 
 test('Menu 16.1 normal mobile controls are compact and use three columns without changing fullscreen', () => {
