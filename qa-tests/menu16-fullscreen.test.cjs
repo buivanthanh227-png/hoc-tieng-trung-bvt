@@ -20,14 +20,16 @@ test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', 
 
 test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
   assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
-  assert.match(source, /table\.style\.transform=`scale\(\$\{appliedScale\}\)`/);
+  assert.match(source, /const appliedScale=1/);
+  assert.match(source, /table\.style\.transform='none'/);
   assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
   assert.match(source, /--p16-toolbar-width/);
-  assert.match(source, /const scale=Math\.min\(1,availableWidth\/Math\.max\(1,width\)\)/);
+  assert.match(source, /p16-fullscreen \.p16-chart-table\{width:max-content!important;min-width:100%!important;table-layout:auto!important\}/);
   assert.match(source, /p16-fullscreen \.p16-table-viewport\{width:100%!important;height:100%!important;max-width:none!important;overflow:auto!important/);
+  assert.match(source, /p16-fullscreen \.p16-chart-table th\.p16-final-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table th\.p16-row-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table td\.p16-group-cell\{width:auto!important;min-width:48px!important;max-width:none!important;white-space:nowrap!important/);
+  assert.doesNotMatch(source, /white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important/);
   assert.doesNotMatch(source, /scaleX\(var\(--p16-chart-scale-x/);
-  assert.match(source, /p16-fullscreen \.p16-chart-table th\.p16-final-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table th\.p16-row-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table \.p16-cell-play,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table \.p16-sequence-btn\{min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important/);
-  assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
+  assert.match(source, /p16-fullscreen \.p16-chart-table \.p16-cell-play,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table \.p16-sequence-btn\{min-width:0!important;white-space:nowrap!important;overflow:visible!important/);
   assert.match(source, /p16-fullscreen \.p16-chart-table\{width:100%!important;min-width:100%!important\}/);
   assert.match(source, /data-chart-play/);
   assert.match(source, /function playSyllable\(/);
