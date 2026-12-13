@@ -292,7 +292,7 @@
   shadow.appendChild(fontLink);
 
   style.textContent += "\n.launcher{width:min(300px,72vw)!important;height:auto!important;min-width:0!important;max-width:calc(100vw - 24px)!important;padding:0!important;border:0!important;border-radius:18px!important;background:transparent!important;box-shadow:0 7px 24px #7c4a1830!important;gap:0!important;overflow:visible!important}\n.launcher-banner{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;border-radius:18px;filter:drop-shadow(0 3px 5px #7c4a1820)}\n.launcher:hover{transform:translateY(-2px) scale(1.015)}\n.avatar{overflow:hidden;background:#ff9a12!important}\n.avatar img{width:38px;height:38px;object-fit:cover;object-position:left center}\n@media(max-width:520px){.launcher{width:min(270px,70vw)!important;right:max(12px,env(safe-area-inset-right))!important;bottom:max(12px,env(safe-area-inset-bottom))!important}.launcher-banner{border-radius:15px}}\n";
-  style.textContent += "\n.launcher{position:fixed!important;right:max(16px,env(safe-area-inset-right))!important;bottom:max(18px,env(safe-area-inset-bottom))!important;left:auto!important;top:auto!important;z-index:2147483000!important;display:block!important;visibility:visible!important;opacity:1!important;width:min(230px,calc(100vw - 28px))!important;min-width:0!important;max-width:calc(100vw - 28px)!important;height:auto!important;min-height:0!important;aspect-ratio:3472/1296!important;padding:0!important;margin:0!important;border:0!important;border-radius:22px!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;transform:none}\n.launcher-logo{display:block!important;width:100%!important;height:auto!important;max-width:none!important;min-width:0!important;aspect-ratio:3472/1296!important;object-fit:contain;filter:drop-shadow(0 5px 9px #8b5a2526)}\n.launcher:hover{transform:translateY(-2px) scale(1.012)}\n@media(max-width:520px){.launcher{right:max(14px,env(safe-area-inset-right))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;width:min(200px,calc(100vw - 24px))!important;max-width:calc(100vw - 24px)!important}}\n";
+  style.textContent += "\n.launcher{position:fixed!important;right:max(16px,env(safe-area-inset-right))!important;bottom:max(18px,env(safe-area-inset-bottom))!important;left:auto!important;top:auto!important;z-index:2147483000!important;display:block!important;visibility:visible!important;opacity:1!important;width:min(230px,calc(100vw - 28px))!important;min-width:0!important;max-width:calc(100vw - 28px)!important;height:auto!important;min-height:0!important;aspect-ratio:3472/1296!important;padding:0!important;margin:0!important;border:0!important;border-radius:22px!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;transform:none}\n.launcher-logo{display:block!important;width:100%!important;height:auto!important;max-width:none!important;min-width:0!important;aspect-ratio:3472/1296!important;object-fit:contain;filter:drop-shadow(0 5px 9px #8b5a2526)}\n.launcher:hover{transform:translateY(-2px) scale(1.012)}\n.launcher.is-minimized{display:grid!important;place-items:center!important;width:43px!important;height:43px!important;aspect-ratio:1!important;border-radius:50%!important;background:linear-gradient(145deg,#ffbd35,#ff8a00 55%,#ed4b12)!important;box-shadow:0 4px 14px #7c4a1840!important;overflow:hidden!important}\n.launcher.is-minimized .launcher-logo{display:none!important}\n.launcher-robot{display:none!important;width:31px;height:31px;place-items:center}\n.launcher-robot svg{width:31px;height:31px}\n.launcher.is-minimized .launcher-robot{display:grid!important}\n:host(.p16-fullscreen-hidden){display:none!important}\n@media(max-width:520px){.launcher{right:max(14px,env(safe-area-inset-right))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;width:min(200px,calc(100vw - 24px))!important;max-width:calc(100vw - 24px)!important}.launcher.is-minimized{width:43px!important;height:43px!important}}\n";
   shadow.appendChild(style);
 
   const markup = document.createElement('div');
@@ -305,7 +305,7 @@
     ? document.currentScript.src
     : new URL('bvt-ai-chat-widget.js', window.location.href).href;
   const launcherLogoUrl = new URL('assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261211c', widgetScriptUrl).href;
-  launcher.innerHTML = '<img class="launcher-logo" src="' + launcherLogoUrl + '" alt="Trợ lý AI đa năng" decoding="async" fetchpriority="high">';
+  launcher.innerHTML = '<img class="launcher-logo" src="' + launcherLogoUrl + '" alt="Trợ lý AI đa năng" decoding="async" fetchpriority="high"><span class="launcher-robot" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#ff9a12"/><path d="M32 7v7" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="6" r="4" fill="#fff"/><rect x="12" y="15" width="40" height="35" rx="14" fill="#fff"/><rect x="17" y="21" width="30" height="21" rx="8" fill="#142b58"/><path d="M24 30q3-5 6 0m5 0q3-5 6 0" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><path d="M27 36q5 4 10 0" fill="none" stroke="#ff9a9a" stroke-width="2.5" stroke-linecap="round"/><path d="M8 25h5m38 0h5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M23 48h18l5 8H18z" fill="#fff"/></svg></span>';
   launcher.setAttribute('aria-label', 'Mở Trợ Lý AI Đa Năng');
   const form = $('.composer'), input = $('textarea'), sendButton = $('.send');
   const replyContext = $('.reply-context'), replyLabel = $('.reply-label');
@@ -490,16 +490,34 @@
       activeMenu: ((tab && (tab.innerText || tab.textContent)) || (active && (active.getAttribute('aria-label') || active.id)) || '').trim().slice(0, 100)
     };
   }
+  const uiStorageKey = CONFIG.storageKey + '-ui-v1';
+  let minimized = false;
+  try { minimized = window.localStorage?.getItem(uiStorageKey) === 'minimized'; } catch (_) {}
+  function setMinimized(value) {
+    minimized = !!value;
+    launcher.classList.toggle('is-minimized', minimized);
+    launcher.setAttribute('aria-label', minimized ? 'Mở lại Trợ Lý AI Đa Năng' : 'Mở Trợ Lý AI Đa Năng');
+    try { window.localStorage?.setItem(uiStorageKey, minimized ? 'minimized' : 'expanded'); } catch (_) {}
+  }
+  function syncFullscreenVisibility() {
+    host.classList.toggle('p16-fullscreen-hidden', document.body.classList.contains('p16-fullscreen-lock'));
+  }
   function setOpen(open) {
     panel.classList.toggle('open', open);
     launcher.setAttribute('aria-expanded', String(open));
-    launcher.style.display = open ? 'none' : 'flex';
+    launcher.style.display = open ? 'none' : '';
     if (open) { paintHistory(); setTimeout(() => input.focus(), 50); }
+  }
+  setMinimized(minimized);
+  syncFullscreenVisibility();
+  const FullscreenObserver = window.MutationObserver;
+  if (typeof FullscreenObserver === 'function') {
+    new FullscreenObserver(syncFullscreenVisibility).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   }
   messagesEl.addEventListener('click', event => { if (!event.target.closest('.msg-actions')) shadow.querySelectorAll('.msg-menu.open').forEach(menu => menu.classList.remove('open')); });
   launcher.addEventListener('click', () => setOpen(true));
   $('.close').addEventListener('click', () => setOpen(false));
-  $('.minimize').addEventListener('click', () => setOpen(false));
+  $('.minimize').addEventListener('click', () => { setMinimized(true); setOpen(false); });
   $('.clear').addEventListener('click', () => conversation.clear());
   cameraButton.addEventListener('click', () => cameraInput.click());
   filesButton.addEventListener('click', () => fileInput.click());

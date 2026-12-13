@@ -28,7 +28,7 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
 
 test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen-chart \.p16-section-head,#panel-pinyin-audio\.p16-fullscreen \.p16-audio-hint-row\{display:none!important\}/);
-  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;gap:3px!important;margin:0 0 4px!important\}/);
-  assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{min-height:28px!important/);
+  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;width:100%!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important\}/);
+  assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
 });

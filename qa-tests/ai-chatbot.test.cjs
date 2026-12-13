@@ -67,3 +67,15 @@ test('AI chat widget exposes orange branding and per-answer copy/reply actions',
   assert.match(widget, /Trả lời tin nhắn/);
   assert.match(widget, /replyTarget/);
 });
+
+test('AI widget supports a persistent compact robot launcher and hides in Menu 16.1 fullscreen', () => {
+  assert.match(widget, /class="launcher-robot"/);
+  assert.match(widget, /\.launcher\.is-minimized\{display:grid!important/);
+  assert.match(widget, /width:43px!important;height:43px!important/);
+  assert.match(widget, /const uiStorageKey = CONFIG\.storageKey \+ '-ui-v1'/);
+  assert.match(widget, /localStorage\?\.setItem\(uiStorageKey, minimized \? 'minimized' : 'expanded'\)/);
+  assert.match(widget, /classList\.toggle\('p16-fullscreen-hidden'/);
+  assert.match(widget, /const FullscreenObserver = window\.MutationObserver/);
+  assert.match(widget, /new FullscreenObserver\(syncFullscreenVisibility\)/);
+  assert.match(widget, /setMinimized\(true\); setOpen\(false\)/);
+});
