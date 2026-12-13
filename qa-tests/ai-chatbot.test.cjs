@@ -68,14 +68,20 @@ test('AI chat widget exposes orange branding and per-answer copy/reply actions',
   assert.match(widget, /replyTarget/);
 });
 
-test('AI widget supports a persistent compact robot launcher and hides in Menu 16.1 fullscreen', () => {
+test('AI widget has an external minus button, restores the original banner, and hides in Menu 16.1 fullscreen', () => {
+  assert.match(widget, /class="launcher-wrap"/);
+  assert.match(widget, /class="launcher-minimize"/);
+  assert.match(widget, /aria-label="Thu nhỏ Trợ Lý AI Đa Năng"/);
   assert.match(widget, /class="launcher-robot"/);
   assert.match(widget, /\.launcher\.is-minimized\{display:grid!important/);
   assert.match(widget, /width:43px!important;height:43px!important/);
-  assert.match(widget, /const uiStorageKey = CONFIG\.storageKey \+ '-ui-v1'/);
-  assert.match(widget, /localStorage\?\.setItem\(uiStorageKey, minimized \? 'minimized' : 'expanded'\)/);
+  assert.doesNotMatch(widget, /const uiStorageKey = CONFIG\.storageKey \+ '-ui-v1'/);
+  assert.doesNotMatch(widget, /localStorage\?\.setItem\(uiStorageKey/);
+  assert.match(widget, /let minimized = false/);
+  assert.match(widget, /if \(minimized\) \{ setMinimized\(false\); return; \}/);
   assert.match(widget, /classList\.toggle\('p16-fullscreen-hidden'/);
   assert.match(widget, /const FullscreenObserver = window\.MutationObserver/);
   assert.match(widget, /new FullscreenObserver\(syncFullscreenVisibility\)/);
+  assert.match(widget, /launcherMinimize.addEventListener\('click'/);
   assert.match(widget, /setMinimized\(true\); setOpen\(false\)/);
 });
