@@ -1700,7 +1700,6 @@
 <style id="bvt-v4285-pinyin-polish-style">
 .app-shell #main-tabs .tab[data-tab="pinyin-audio"] .tab-number,
 .app-shell #main-tabs .tab[data-tab="pinyin-audio"].active .tab-number{background:#f3f4f6!important;color:#111827!important;border:1px solid #e5e7eb!important;box-shadow:none!important}
-#panel-pinyin-audio .p16-audio-hint-row{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:9px 11px;border:1px solid #bfdbfe;border-radius:11px;background:#eff6ff;color:#1e3a8a;font-size:13px;font-weight:700;line-height:1.4}
 #panel-pinyin-audio .p16-audio-hint-speaker{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border:1px solid #93c5fd;border-radius:11px;background:#fff;color:#1d4ed8;font-size:23px;line-height:1;box-shadow:0 1px 3px #1d4ed822}
 #panel-pinyin-audio .p16-session-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 #panel-pinyin-audio .p16-pause-btn,#panel-pinyin-audio .p16-cancel-btn{min-height:40px;padding:9px 13px;border-radius:9px;font-size:12px;font-weight:850;cursor:pointer}
@@ -3276,7 +3275,7 @@ body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!
 #panel-pinyin-audio.p16-fullscreen .p16-wrap{display:block!important;width:100%!important;height:100%!important;max-width:none!important}
 #panel-pinyin-audio.p16-fullscreen .p16-hero,#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart~*{display:none!important}
 #panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart{display:flex!important;flex-direction:column!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;padding:clamp(8px,1.5vw,18px)!important;border:0!important;border-radius:0!important;overflow:hidden!important;background:#fff!important;box-shadow:none!important}
-#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart .p16-section-head,#panel-pinyin-audio.p16-fullscreen .p16-audio-hint-row{display:none!important}
+#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart .p16-section-head{display:none!important}
 #panel-pinyin-audio.p16-fullscreen .p16-fullscreen-close{position:absolute;top:clamp(8px,1.5vw,18px);right:clamp(8px,1.5vw,18px);z-index:4;display:grid;place-items:center;width:42px;height:42px;border:1px solid #fecaca;border-radius:11px;background:#fff;color:#991b1b;font-size:25px;font-weight:900;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0002}
 #panel-pinyin-audio.p16-fullscreen .p16-tone-toolbar{display:grid!important;flex:0 0 auto;grid-template-columns:repeat(6,minmax(0,1fr))!important;width:var(--p16-toolbar-width,100%)!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important}
 #panel-pinyin-audio.p16-fullscreen .p16-tone-tab,#panel-pinyin-audio.p16-fullscreen .p16-read-btn{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important;padding:3px 2px!important;border-radius:6px!important;font-size:clamp(7px,.8vw,10px)!important;line-height:1.1!important}
@@ -3312,7 +3311,6 @@ body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!
   <section class="p16-card p16-fullscreen-chart" aria-labelledby="p16-chart-title">
    <div class="p16-section-head"><h3 id="p16-chart-title">16.1 BẢNG CÁC PHIÊN ÂM TRONG TIẾNG TRUNG</h3><button id="p16-fullscreen-open" class="p16-fullscreen-open" type="button" title="Toàn màn hình" aria-label="Mở bảng phát âm toàn màn hình" aria-expanded="false">⛶</button></div>
    <button id="p16-fullscreen-close" class="p16-fullscreen-close" type="button" title="Thoát toàn màn hình" aria-label="Thoát chế độ toàn màn hình" hidden>×</button>
-   <div class="p16-audio-hint-row"><span class="p16-audio-hint-speaker" aria-hidden="true">🔊</span><span>Nhấn vào từng ô phiên âm trong bảng để phát âm tương ứng.</span></div>
    <div class="p16-tone-toolbar" role="group" aria-label="Chọn thanh điệu và đọc thanh mẫu, vận mẫu">
     <button class="p16-tone-tab active" type="button" data-chart-tone="1" aria-pressed="true">THANH ĐIỆU SỐ 1</button>
     <button class="p16-tone-tab" type="button" data-chart-tone="2" aria-pressed="false">THANH ĐIỆU SỐ 2</button>
