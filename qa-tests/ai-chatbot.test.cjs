@@ -82,6 +82,9 @@ test('AI widget has an external minus button, restores the original banner, and 
   assert.match(widget, /classList\.toggle\('p16-fullscreen-hidden'/);
   assert.match(widget, /const FullscreenObserver = window\.MutationObserver/);
   assert.match(widget, /new FullscreenObserver\(syncFullscreenVisibility\)/);
+  assert.match(widget, /launcherMinimize.addEventListener\('pointerdown'/);
   assert.match(widget, /launcherMinimize.addEventListener\('click'/);
+  assert.match(widget, /right:-16px!important;top:-16px!important/);
+  assert.match(widget, /event.stopImmediatePropagation/);
   assert.match(widget, /setMinimized\(true\); setOpen\(false\)/);
 });
