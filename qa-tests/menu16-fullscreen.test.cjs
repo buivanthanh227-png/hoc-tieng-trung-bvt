@@ -38,6 +38,8 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
 
 test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen-chart \.p16-section-head\{display:none!important\}/);
+  assert.match(source, /class="p16-fullscreen-hint">Nhấn vào đây để xem bảng phiên âm toàn màn hình<\/span>/);
+  assert.match(source, /p16-fullscreen-hint\{flex:1 1 auto;min-width:0/);
   assert.doesNotMatch(source, /p16-audio-hint-row|Nhấn vào từng ô phiên âm trong bảng để phát âm tương ứng/);
   assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:0!important;height:100%!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
