@@ -24,6 +24,7 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
   assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
   assert.match(source, /--p16-toolbar-width/);
   assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
+  assert.match(source, /p16-fullscreen \.p16-chart-table\{width:100%!important;min-width:100%!important\}/);
   assert.match(source, /data-chart-play/);
   assert.match(source, /function playSyllable\(/);
   assert.match(source, /p16-fullscreen-chart~\*/);
