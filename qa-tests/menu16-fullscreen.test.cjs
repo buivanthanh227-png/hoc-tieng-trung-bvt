@@ -26,6 +26,7 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
   assert.match(source, /const scale=Math\.min\(1,availableWidth\/Math\.max\(1,width\)\)/);
   assert.match(source, /p16-fullscreen \.p16-table-viewport\{width:100%!important;height:100%!important;max-width:none!important;overflow:auto!important/);
   assert.doesNotMatch(source, /scaleX\(var\(--p16-chart-scale-x/);
+  assert.match(source, /p16-fullscreen \.p16-chart-table th\.p16-final-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table th\.p16-row-head,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table \.p16-cell-play,#panel-pinyin-audio\.p16-fullscreen \.p16-chart-table \.p16-sequence-btn\{min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important/);
   assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
   assert.match(source, /p16-fullscreen \.p16-chart-table\{width:100%!important;min-width:100%!important\}/);
   assert.match(source, /data-chart-play/);
