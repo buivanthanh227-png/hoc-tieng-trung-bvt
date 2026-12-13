@@ -1,0 +1,27 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+
+const source = fs.readFileSync('index.html', 'utf8');
+
+test('Menu 16.1 exposes a scoped fullscreen control and exit path', () => {
+  assert.match(source, /id="p16-fullscreen-open"[^>]*title="Toàn màn hình"/);
+  assert.match(source, /id="p16-fullscreen-close"[^>]*title="Thoát toàn màn hình"/);
+  assert.match(source, /id="bvt-menu16-fullscreen-runtime"/);
+  assert.match(source, /event\.key==='Escape'/);
+});
+
+test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', () => {
+  assert.match(source, /id="p16-rotate-notice"/);
+  assert.match(source, /VUI LÒNG XOAY NGANG ĐIỆN THOẠI ĐỂ XEM TOÀN BỘ BẢNG PHÁT ÂM/);
+  assert.match(source, /matchMedia\?\.\('\(orientation: portrait\)'\)/);
+  assert.doesNotMatch(source, /screen\.orientation\.lock|lockOrientation|mozRequestFullScreen|webkitRequestFullscreen/);
+});
+
+test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
+  assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
+  assert.match(source, /table\.style\.transform=`scale\(/);
+  assert.match(source, /data-chart-play/);
+  assert.match(source, /function playSyllable\(/);
+  assert.match(source, /p16-fullscreen-chart~\*/);
+});
