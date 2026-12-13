@@ -21,6 +21,9 @@ test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', 
 test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
   assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
   assert.match(source, /table\.style\.transform=`scale\(/);
+  assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
+  assert.match(source, /--p16-toolbar-width/);
+  assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
   assert.match(source, /data-chart-play/);
   assert.match(source, /function playSyllable\(/);
   assert.match(source, /p16-fullscreen-chart~\*/);
@@ -28,7 +31,7 @@ test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback 
 
 test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen-chart \.p16-section-head,#panel-pinyin-audio\.p16-fullscreen \.p16-audio-hint-row\{display:none!important\}/);
-  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;width:100%!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important\}/);
+  assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;flex:0 0 auto;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)!important;width:var\(--p16-toolbar-width,100%\)!important;box-sizing:border-box!important;gap:3px!important;margin:0 0 4px!important\}/);
   assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
 });
