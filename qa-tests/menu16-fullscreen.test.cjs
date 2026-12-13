@@ -19,12 +19,13 @@ test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', 
 });
 
 test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
-  assert.match(source, /\.p16-chart-table\{transform:scaleX\(var\(--p16-chart-scale-x,1\)\) scaleY\(var\(--p16-chart-scale,1\)\)/);
-  assert.match(source, /table\.style\.transform=`scaleX\(\$\{horizontalScale\}\) scaleY\(\$\{appliedScale\}\)`/);
+  assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
+  assert.match(source, /table\.style\.transform=`scale\(\$\{appliedScale\}\)`/);
   assert.match(source, /const toolbar=chart\.querySelector\('\.p16-tone-toolbar'\)/);
   assert.match(source, /--p16-toolbar-width/);
-  assert.match(source, /const horizontalScale=scaledWidth<availableWidth\?availableWidth\/Math\.max\(1,scaledWidth\):1/);
-  assert.match(source, /if\(toolbar\)panel\.style\.setProperty\('--p16-toolbar-width',`\$\{availableWidth\}px`\)/);
+  assert.match(source, /const scale=Math\.min\(1,availableWidth\/Math\.max\(1,width\)\)/);
+  assert.match(source, /p16-fullscreen \.p16-table-viewport\{width:100%!important;height:100%!important;max-width:none!important;overflow:auto!important/);
+  assert.doesNotMatch(source, /scaleX\(var\(--p16-chart-scale-x/);
   assert.match(source, /Math\.ceil\(width\*appliedScale\)/);
   assert.match(source, /p16-fullscreen \.p16-chart-table\{width:100%!important;min-width:100%!important\}/);
   assert.match(source, /data-chart-play/);
