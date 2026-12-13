@@ -36,3 +36,10 @@ test('Menu 16.1 fullscreen prioritizes the chart over auxiliary chrome', () => {
   assert.match(source, /p16-fullscreen \.p16-tone-tab,#panel-pinyin-audio\.p16-fullscreen \.p16-read-btn\{width:100%!important;min-width:0!important;min-height:28px!important;box-sizing:border-box!important/);
   assert.match(source, /body\.p16-fullscreen-lock>\.launcher,body\.p16-fullscreen-lock>\.panel\{display:none!important/);
 });
+
+test('Menu 16.1 normal mobile controls are compact and use three columns without changing fullscreen', () => {
+  assert.match(source, /id="bvt-menu16-mobile-compact-controls"/);
+  assert.match(source, /#panel-pinyin-audio:not\(.p16-fullscreen\) \.p16-tone-toolbar\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)!important;gap:4px!important;margin-bottom:8px!important\}/);
+  assert.match(source, /#panel-pinyin-audio:not\(.p16-fullscreen\) \.p16-tone-tab,#panel-pinyin-audio:not\(.p16-fullscreen\) \.p16-read-btn\{min-height:32px!important;padding:4px 3px!important/);
+  assert.match(source, /#panel-pinyin-audio:not\(.p16-fullscreen\) \.p16-tone-tab,#panel-pinyin-audio:not\(.p16-fullscreen\) \.p16-read-btn\{min-height:30px!important;padding:3px 2px!important;font-size:9px!important/);
+});

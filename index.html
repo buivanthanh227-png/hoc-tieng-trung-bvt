@@ -3293,6 +3293,17 @@ body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!
 @media (orientation:portrait){#panel-pinyin-audio.p16-fullscreen .p16-tone-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))!important}#panel-pinyin-audio.p16-fullscreen .p16-tone-tab,#panel-pinyin-audio.p16-fullscreen .p16-read-btn{min-height:26px!important;font-size:clamp(8px,2.2vw,10px)!important}}
 @media (max-width:520px){#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart{padding:7px!important}#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-close{width:38px;height:38px;font-size:22px}}
 </style>
+
+<style id="bvt-menu16-mobile-compact-controls">
+/* Menu 16.1 normal mobile view: keep the six chart controls compact like Menu 1.1. */
+@media(max-width:760px){
+ #panel-pinyin-audio:not(.p16-fullscreen) .p16-tone-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important;margin-bottom:8px!important}
+ #panel-pinyin-audio:not(.p16-fullscreen) .p16-tone-tab,#panel-pinyin-audio:not(.p16-fullscreen) .p16-read-btn{min-height:32px!important;padding:4px 3px!important;border-radius:6px!important;font-size:10px!important;line-height:1.08!important}
+}
+@media(max-width:420px){
+ #panel-pinyin-audio:not(.p16-fullscreen) .p16-tone-tab,#panel-pinyin-audio:not(.p16-fullscreen) .p16-read-btn{min-height:30px!important;padding:3px 2px!important;font-size:9px!important}
+}
+</style>
 <section id="panel-pinyin-audio" class="panel p16-panel">
  <div class="p16-wrap">
   <div class="p16-hero">
