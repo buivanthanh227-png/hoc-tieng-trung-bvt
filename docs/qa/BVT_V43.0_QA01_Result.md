@@ -1,10 +1,9 @@
 # Báo cáo sửa lỗi QA-01 — Menu 1.2 Từ vựng HSK 3.0
 
-
-**Dự án:** Học tiếng Trung BVT V43.0
+**Dự án:** Học tiếng Trung BVT V43.0  
 **Ngày:** 14/12/2026
 
-**Trạng thái:** Đã sửa trong working tree; chưa commit, push hoặc triển khai.
+**Trạng thái:** Đã sửa và push lên nhánh `fix/qa-01-hsk-gloss`; PR #85 đang chờ merge. Chưa merge vào `main` và chưa triển khai GitHub Pages.
 
 ## Kết quả
 
@@ -20,10 +19,10 @@ Bản ghi `后` khớp hai dòng CVDICT cùng chữ Hán giản thể và cùng 
 
 | Tệp | Thay đổi |
 |---|---|
-| [`hsk-dictionary.js`](/tmp/bvt-qa-readonly/repo/hsk-dictionary.js) | Thêm cấu hình ưu tiên nghĩa theo từ, Pinyin và cấp HSK; thêm `sensePreferenceScore()` và cộng điểm ưu tiên trong `glossScore()`. Chỉ có luật `后` / `hòu` / `一级`, ưu tiên các cụm “phía sau”, “đằng sau”, “sau này”, “sau đó”, “sau”. |
-| [`qa-tests/hsk-dictionary.test.cjs`](/tmp/bvt-qa-readonly/repo/qa-tests/hsk-dictionary.test.cjs) | Bổ sung `后` vào hồi quy nghĩa chính; kiểm tra tìm kiếm bằng `后`, `hòu`, `sau`; kiểm tra thẻ hiển thị nghĩa đúng, nút tra từ điển chuyển chữ `后`, và AI nhận đúng chữ, Pinyin, nghĩa. |
+| `hsk-dictionary.js` | Thêm cấu hình ưu tiên nghĩa theo từ, Pinyin và cấp HSK; thêm `sensePreferenceScore()` và cộng điểm ưu tiên trong `glossScore()`. Chỉ có luật `后` / `hòu` / `一级`, ưu tiên các cụm “phía sau”, “đằng sau”, “sau này”, “sau đó”, “sau”. |
+| `qa-tests/hsk-dictionary.test.cjs` | Bổ sung `后` vào hồi quy nghĩa chính; kiểm tra tìm kiếm bằng `后`, `hòu`, `sau`; kiểm tra thẻ hiển thị nghĩa đúng, nút tra từ điển chuyển chữ `后`, và AI nhận đúng chữ, Pinyin, nghĩa. |
 
-Không sửa dữ liệu JSON, `primarySense()`, HTML, CSS, widget AI dùng chung, Service Worker, Menu 1.3, dữ liệu ngữ pháp, README hay chuỗi phiên bản.
+Không sửa dữ liệu JSON, `primarySense()` chung, HTML, CSS, widget AI dùng chung, Service Worker, Menu 1.3, dữ liệu ngữ pháp, README hay chuỗi phiên bản.
 
 ## Kết quả hồi quy
 
@@ -41,19 +40,23 @@ Các test Menu 1.2 xác nhận bộ lọc HSK 1 tìm được `后` qua chữ H�
 
 - `node --test qa-tests/hsk-dictionary.test.cjs`: **19/19 đạt**.
 - `node --test qa-tests/*.test.cjs`: **206/206 đạt**, exit code 0.
+- `node --check` cho hai tệp JavaScript: đạt.
 - `git diff --check`: đạt.
 - Test dữ liệu tiếp tục xác nhận **11.000** từ và phân bổ HSK không đổi: 300 / 200 / 500 / 1.000 / 1.600 / 1.800 / 5.600.
 - Test phân trang tiếp tục đạt; kích thước trang vẫn là 10.
 - Bộ test hiện tại xác nhận Menu 1.3 và 593 cấu trúc ngữ pháp giữ nguyên.
+- GitHub Actions cho commit QA-01: **Repository regression tests — success**.
 
 Kiểm tra chức năng được thực hiện trong môi trường test DOM tự động của repository; website công khai không được triển khai hay thay đổi trong QA-01.
 
 ## Diff và trạng thái Git
 
-- HEAD ban đầu và hiện tại: `a12bbad8e49f89c10bf3758464e0a218213e6469` trên nhánh `main`.
-- Chỉ hai tệp đã nêu ở trên có thay đổi cục bộ; không có thay đổi sẵn có tại thời điểm bắt đầu.
+- Commit nền của PR và `main` tại thời điểm kiểm tra: `a12bbad8e49f89c10bf3758464e0a218213e6469`.
+- Commit sửa mã QA-01 ban đầu: `d5d0c6a0b7723c9ce3175c2783124295ca042f1e`.
+- PR #85: `fix/qa-01-hsk-gloss` → `main`.
+- PR gồm đúng ba tệp: `hsk-dictionary.js`, `qa-tests/hsk-dictionary.test.cjs`, và báo cáo này.
 - Không có tệp ngoài phạm vi trong diff.
-- Không commit, push, merge, tạo Pull Request hoặc triển khai GitHub Pages.
+- Chưa merge vào `main`; chưa triển khai GitHub Pages.
 - Phiên bản vẫn là V43.0.
 
 ## Phát hiện ngoài phạm vi cần theo dõi riêng
