@@ -25,9 +25,26 @@
     '助': 'trợ từ', '叹': 'thán từ', '拟声': 'từ tượng thanh', '前缀': 'tiền tố', '后缀': 'hậu tố'
   };
 
+  // HSK records can disambiguate common senses when CVDICT has homographs with
+  // identical headwords and readings. Keep these priorities scoped to the record.
+  const HSK_GLOSS_PREFERENCES = [
+    { word: '后', pinyin: 'hòu', level: '一级', preferredTerms: ['phía sau', 'đằng sau', 'sau này', 'sau đó', 'sau'] }
+  ];
+
   function primaryLevel(levelName) {
     const match = String(levelName || '').match(/^(七-九级|[一二三四五六]级)/);
     return match ? match[1] : '';
+  }
+
+  function sensePreferenceScore(row, record) {
+    const rule = HSK_GLOSS_PREFERENCES.find(item =>
+      normalizeWord(record && record.word) === normalizeWord(item.word) &&
+      normalizePinyin(record && record.pinyin) === normalizePinyin(item.pinyin) &&
+      primaryLevel(record && record.levelName) === item.level
+    );
+    if (!rule) return 0;
+    const gloss = normalizeSearch(row && row[3]);
+    return rule.preferredTerms.some(term => gloss.includes(normalizeSearch(term))) ? 100 : 0;
   }
 
   function normalizeWord(value) {
@@ -90,6 +107,7 @@
     if (/^[A-ZÀ-ỸĀ-ſ]/.test(String(row[2] || '').trim())) score -= 5;
     if (normalizeWord(row[0]) === recordWord) score += 5;
     else if (normalizeWord(row[1]) === recordWord) score += 2;
+    score += sensePreferenceScore(row, record);
     // When CVDICT has several rows with the same Hanzi and reading, prefer a
     // gloss whose Vietnamese part-of-speech label agrees with the official HSK
     // record. This resolves cases such as 只 zhī (量) without borrowing the
