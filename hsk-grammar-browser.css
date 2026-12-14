@@ -104,3 +104,9 @@
 #hsk-grammar-browser.has-selected-grammar .hsk-grammar-filters > label[for="hsk-grammar-structure-search"]{display:none}
 #hsk-grammar-browser #hsk-grammar-change-search{display:inline-flex;align-items:center;justify-content:center;min-height:36px;margin:0 0 10px}
 #hsk-grammar-browser #hsk-grammar-change-search[hidden]{display:none}
+
+
+/* Keep the mobile grammar suggestion list clear of the reset control and fixed AI launcher. */
+@media(max-width:700px){
+ #hsk-grammar-browser .hsk-grammar-structure-list{top:calc(100% + 40px);max-height:190px}
+}
