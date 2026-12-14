@@ -21,8 +21,8 @@ test('Menu 16.1 fullscreen gives portrait guidance without forced orientation', 
 test('Menu 16.1 fullscreen fits the existing chart and preserves chart playback hooks', () => {
   assert.match(source, /\.p16-chart-table\{transform:scale\(var\(--p16-chart-scale,1\)\)/);
   assert.match(source, /const widthScale=availableWidth\/Math\.max\(1,width\),heightScale=availableHeight\/Math\.max\(1,height\)/);
-  assert.match(source, /const appliedScale=Math\.max\(widthScale,heightScale\)/);
-  assert.doesNotMatch(source, /const appliedScale=Math\.min\(/);
+  assert.match(source, /const appliedScale=Math\.min\(widthScale,heightScale\)/);
+  assert.doesNotMatch(source, /const appliedScale=Math\.max\(/);
   assert.match(source, /table\.style\.transform=`scale\(\$\{appliedScale\}\)`/);
   assert.match(source, /p16-fullscreen-chart\{display:grid!important;grid-template-columns:minmax\(0,1fr\) minmax\(86px,120px\)!important;grid-template-rows:1fr!important/);
   assert.match(source, /p16-fullscreen \.p16-tone-toolbar\{display:grid!important;grid-column:2!important;grid-row:1!important;grid-template-columns:1fr!important;grid-template-rows:repeat\(6,minmax\(0,1fr\)\)!important/);
