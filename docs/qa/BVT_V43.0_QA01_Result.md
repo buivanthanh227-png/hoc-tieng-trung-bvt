@@ -13,7 +13,7 @@ Mục HSK 1 `后` (`hòu`) hiện chọn nghĩa CVDICT “phía sau; đằng sau
 
 Bản ghi `后` khớp hai dòng CVDICT cùng chữ Hán giản thể và cùng Pinyin. Hai dòng có dạng chữ phồn thể khác nhau: `后` cho nghĩa hoàng hậu và `後` cho nghĩa phía sau/sau đó. Điểm của hai ứng viên bằng nhau nên `findExactGloss()` dùng `primarySense()` để phân biệt nghĩa trước khi chọn.
 
-`primarySense()` hiện tách theo dấu chấm phẩy ASCII (`;`) và dấu `·`, nhưng CVDICT phân tách nghĩa bằng dấu chấm phẩy toàn chiều rộng (`；`). Vì mỗi nghĩa bắt đầu bằng `·`, hàm rút cả hai về chuỗi rỗng. Bộ kiểm tra hòa điểm vì thế xem hai nghĩa là cùng nghĩa và trả về ứng viên đầu tiên trong thứ tự dữ liệu — dòng “hoàng hậu”.
+`primarySense()` gọi `normalizeSearch()` trước khi tách nghĩa. Bước NFKC trong `normalizeSearch()` đã chuẩn hóa dấu chấm phẩy toàn chiều rộng (`；`) thành dấu ASCII (`;`), nên bản thân dấu chấm phẩy không phải nguyên nhân. Nguyên nhân là cả hai gloss CVDICT đều bắt đầu bằng dấu phân cách `·`; biểu thức `split(/[;·]/)[0]` vì vậy trả về chuỗi rỗng cho cả hai ứng viên. Bộ kiểm tra hòa điểm xem hai nghĩa là cùng nghĩa và trả về ứng viên đầu tiên theo thứ tự dữ liệu — dòng “hoàng hậu”.
 
 ## Thay đổi được thực hiện
 
