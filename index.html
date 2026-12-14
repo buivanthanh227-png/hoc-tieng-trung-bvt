@@ -2640,6 +2640,12 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  select,textarea{font-size:16px!important}
 }
 </style>
+<style id="bvt-hsk-mobile-search-placeholder">
+@media(max-width:520px){
+ #hsk-search::placeholder,#hsk-grammar-structure-search::placeholder{font-size:13px!important;font-weight:400!important;opacity:1}
+ #hsk-search,#hsk-grammar-structure-search{min-width:0}
+}
+</style>
 <style id="bvt-menu1-three-submenu-layout">
 #panel-dict .menu1-submenu-grid{
  display:grid;
@@ -2838,7 +2844,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
      </div>
-     <label for="hsk-search"><span>Tìm trong cấp HSK đã chọn</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt" disabled></label>
+     <label for="hsk-search"><span>Tìm trong cấp HSK đã chọn</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Hán tự, Pinyin hoặc nghĩa" disabled></label>
     </div>
     <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span></div>
     <div class="hsk-pagination hsk-pagination-top"><button type="button" class="btn secondary tiny" id="hsk-prev-page-top" data-hsk-prev disabled>← Trước</button><span class="subtle" id="hsk-page-label">Trang 0/0</span><button type="button" class="btn secondary tiny" id="hsk-next-page-top" data-hsk-next disabled>Tiếp →</button></div>
@@ -2855,7 +2861,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     <label for="hsk-grammar-structure-search">TÌM NGỮ PHÁP HSK 3.0
      <div class="hsk-grammar-structure-picker">
       <div class="hsk-grammar-structure-control">
-       <input id="hsk-grammar-structure-search" type="search" autocomplete="off" placeholder="Nhập ID, Hán tự, Pinyin hoặc tiếng Việt">
+       <input id="hsk-grammar-structure-search" type="search" autocomplete="off" placeholder="ID, Hán tự, Pinyin, nghĩa">
        <button type="button" id="hsk-grammar-structure-clear" aria-label="Xóa cấu trúc đã chọn" hidden>×</button>
       </div>
       <div id="hsk-grammar-structure-list" class="hsk-grammar-structure-list" role="listbox" hidden></div>
