@@ -265,6 +265,7 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
       replaceChildren() { this.children = []; },
       addEventListener(type, fn) { (this.listeners[type] = this.listeners[type] || []).push(fn); },
       focus() { this.focused = true; },
+      click() { this.clicked = true; },
       dispatchEvent() { return true; }
     };
     return el;
@@ -279,7 +280,12 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
     'hsk-prev-page-top': createEl('button'),
     'hsk-next-page-top': createEl('button'),
     'hsk-prev-page': createEl('button'),
-    'hsk-next-page': createEl('button')
+    'hsk-next-page': createEl('button'),
+    'menu1-tab-dict': createEl('button'),
+    'dict-search-hanzi': createEl('input'),
+    'dict-search-pinyin': createEl('input'),
+    'dict-search-meaning': createEl('input'),
+    'hsk-lookup-back-row': createEl('div')
   };
   const levelBtn = createEl('button');
   levelBtn.dataset.hskLevel = '一级';
@@ -305,9 +311,9 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   };
   const sampleRecords = Array.from({ length: 11000 }, (_, i) => ({
     id: String(i + 1),
-    word: i === 0 ? '爱' : (i === 1 ? '本1' : '词' + i),
-    pinyin: i === 0 ? 'ài' : (i === 1 ? 'běn' : 'cí'),
-    cixing: '动',
+    word: i === 0 ? '爱' : (i === 1 ? '本1' : (i === 2 ? '后' : '词' + i)),
+    pinyin: i === 0 ? 'ài' : (i === 1 ? 'běn' : (i === 2 ? 'hòu' : 'cí')),
+    cixing: i === 2 ? '名' : '动',
     levelName: '一级'
   }));
   const docMock = {
@@ -323,7 +329,9 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
     document: docMock,
     dictionary: [
       ['爱', '愛', 'ài', 'yêu; thích'],
-      ['本', '本', 'běn', 'quyển; gốc']
+      ['本', '本', 'běn', 'quyển; gốc'],
+      ['后', '后', 'hòu', '· hoàng hậu；· nữ hoàng；· (cổ đại) quân vương；· người cai trị', ''],
+      ['后', '後', 'hòu', '· phía sau；· đằng sau；· sau này；· sau；· sau đó；· hậu-', '']
     ],
     localStorage: { setItem() {}, getItem() { return null; } },
     fetch: async () => ({ ok: true, status: 200, json: async () => ({ records: sampleRecords }) }),
@@ -354,6 +362,23 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   assert.match(openedPrompts[0], /- Nghĩa tiếng Việt: quyển; gốc/);
   assert.match(openedPrompts[0], /- Cấp độ HSK: 一级/);
   assert.doesNotMatch(openedPrompts[0], /爱/);
+
+  const thirdCard = cards[2];
+  assert.match(thirdCard.children[1].children[2].textContent, /phía sau.*sau đó/);
+  const thirdCardActions = thirdCard.children[3];
+  assert.equal(thirdCardActions.children[0].dataset.hskLookup, '后');
+  assert.equal(thirdCardActions.children[0].dataset.hskLookupPinyin, 'hòu');
+  elements['hsk-vocabulary-list'].listeners.click[0]({
+    target: { closest: selector => selector === '[data-hsk-lookup]' ? thirdCardActions.children[0] : null }
+  });
+  assert.equal(elements['dict-search-hanzi'].value, '后');
+  assert.equal(elements['dict-search-pinyin'].value, '');
+  assert.equal(elements['dict-search-meaning'].value, '');
+  thirdCardActions.children[1].listeners.click[0]();
+  assert.equal(openedPrompts.length, 2);
+  assert.match(openedPrompts[1], /- Chữ Hán: 后/);
+  assert.match(openedPrompts[1], /- Pinyin: hòu/);
+  assert.match(openedPrompts[1], /- Nghĩa tiếng Việt: · phía sau.*sau đó/);
 
   delete sandbox.BVTAiChat;
   sandbox.parent = sandbox;
@@ -386,6 +411,7 @@ test('primary gloss picks the common HSK sense over surname/variant first rows (
   const index = hsk.buildDictionaryIndex(cvdict);
   const byWord = (word, pinyin) => data.records.find(record => record.word === word && record.pinyin === pinyin);
   const cases = [
+    { record: byWord('后', 'hòu'), forbidden: 'hoàng hậu', expect: 'sau đó' },
     { record: byWord('车', 'chē'), forbidden: 'họ [Che1]', expect: 'xe' },
     { record: byWord('国', 'guó'), forbidden: 'họ [Guo2]', expect: 'quốc gia' },
     { record: byWord('百', 'bǎi'), forbidden: 'họ [Bai3]', expect: 'một trăm' },
@@ -398,6 +424,10 @@ test('primary gloss picks the common HSK sense over surname/variant first rows (
     assert.ok(gloss, 'a primary gloss should be selected for ' + record.word);
     assert.doesNotMatch(String(gloss[3] || ''), new RegExp(forbidden.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     assert.ok(String(gloss[3]).includes(expect), record.word + ' should prefer "' + expect + '", got: ' + gloss[3]);
+  }
+  const houRecord = byWord('后', 'hòu');
+  for (const query of ['后', 'hòu', 'sau']) {
+    assert.deepEqual(hsk.filterRecords([houRecord], '一级', query, index), [houRecord], '后 should be searchable by ' + query);
   }
   const andRecord = byWord('和2', 'hé');
   const andGloss = hsk.findExactGloss(andRecord, index);
