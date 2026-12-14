@@ -3277,7 +3277,11 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <style id="bvt-menu16-fullscreen-styles">
 /* Menu 16.1: app-level fullscreen overlay. This deliberately does not rely on forced orientation/fullscreen APIs. */
 body.p16-fullscreen-lock{overflow:hidden!important}
-body.p16-fullscreen-lock>.launcher,body.p16-fullscreen-lock>.panel{display:none!important;visibility:hidden!important}
+body.p16-fullscreen-lock>.topbar,
+body.p16-fullscreen-lock>.app-shell>#menu-toggle,
+body.p16-fullscreen-lock>.app-shell>#main-tabs,
+body.p16-fullscreen-lock>.app-shell>main>.panel:not(#panel-pinyin-audio),
+body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidden!important}
 #panel-pinyin-audio.p16-fullscreen{display:block!important;position:fixed!important;inset:0!important;z-index:10000!important;max-width:none!important;width:100vw!important;height:100dvh!important;margin:0!important;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)!important;overflow:hidden!important;background:#0f172a!important}
 #panel-pinyin-audio.p16-fullscreen .p16-wrap{display:block!important;width:100%!important;height:100%!important;max-width:none!important}
 #panel-pinyin-audio.p16-fullscreen .p16-hero,#panel-pinyin-audio.p16-fullscreen .p16-fullscreen-chart~*{display:none!important}
