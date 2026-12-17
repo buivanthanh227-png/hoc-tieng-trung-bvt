@@ -158,7 +158,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
  const play={dataset:{coursePlayAll:'vocabulary'}},write={dataset:{writeWord:'你好'}};
- const listen={dataset:{listenAnswer:'0'},classList:{add(){},remove(){}}};
+ const listen={dataset:{listenAnswer:'0'},classList:{add(){},remove(){}},closest(s){return s==='[data-listen-question]'?listenNode:null;}};
  const feedback={textContent:''};
  const listenNode={querySelectorAll(){return[listen];},querySelector(){return feedback;}};
  const cases=[
@@ -200,7 +200,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-isolated-course-actions-20261217d/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-capture-actions-20261217e/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
