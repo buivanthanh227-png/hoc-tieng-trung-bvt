@@ -17,9 +17,9 @@ test('Menu 1 field order and tone controls', () => {
 });
 
 test('Menu 1.1 dictionary cards add an Ask AI action that sends the selected entry to the general AI chat',()=>{
- assert.ok(html.includes('data-related="\${i}"'));
- assert.ok(html.includes('data-dict-ask-ai="\${i}"'));
- assert.ok(html.indexOf('data-dict-ask-ai="\${i}"')>html.indexOf('data-related="\${i}"'));
+ assert.ok(html.includes('data-related="${i}"'));
+ assert.ok(html.includes('data-dict-ask-ai="${i}"'));
+ assert.ok(html.indexOf('data-dict-ask-ai="${i}"')>html.indexOf('data-related="${i}"'));
  assert.ok(html.includes('function askDictionaryAi(row)'));
  assert.ok(html.includes("e.target.closest('[data-dict-ask-ai]')"));
  assert.ok(html.includes('target.BVTAiChat.ask(prompt)'));
