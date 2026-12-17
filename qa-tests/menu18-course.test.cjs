@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217q'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217r'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -67,7 +67,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217q'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217r'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -222,4 +222,17 @@ test('Every HSK lesson view offers direct navigation to the next lesson', () => 
   assert.ok(script.includes("function navActions(){const last=activeLessonNumber>=15"));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(activeLessonNumber<15)open(activeLessonNumber+1);return;}"));
   assert.ok(script.includes('course-footer') && script.includes("'+navActions()+'"));
+});
+
+test('Menu 18 title replaces the level picker heading and does not show count/status notes under levels', () => {
+  assert.ok(script.includes('<h3>18. GIÁO TRÌNH HSK 3.0</h3>'));
+  assert.ok(!script.includes('CHỌN CẤP ĐỘ'));
+  assert.ok(!script.includes('id="course-status"'));
+  assert.doesNotMatch(script, /status\.textContent/);
+  assert.ok(!script.includes('Đang tải danh sách 15 bài HSK'));
+  assert.ok(!script.includes('Tham chiếu New HSK Course 1 và 2 trên Bdemy'));
+});
+
+test('The HSK 1 and 2 course source note is listed in the global footer, not inside Menu 18', () => {
+  assert.ok(html.includes('Giáo trình HSK 1 và HSK 2: tham chiếu New HSK Course 1 và 2 trên Bdemy; phần giải thích tiếng Việt, ví dụ và hoạt động luyện tập được biên soạn cho BVT.'));
 });

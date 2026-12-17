@@ -67,5 +67,5 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
     assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217a'));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk3-6-menu18-20261217a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217b/);
 });
