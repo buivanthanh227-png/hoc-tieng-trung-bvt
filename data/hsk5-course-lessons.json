@@ -20,31 +20,31 @@
       "pronunciation": [
         [
           "哎",
-          "Chú ý nhịp và trọng âm trong cụm 哎; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对哎带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì āi dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: này!. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“哎”，再把它放进自己的句子里。",
+          "qǐng xiān dú āi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “哎” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "哎呀",
-          "Chú ý nhịp và trọng âm trong cụm 哎呀; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为哎呀能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi āi yā néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: thán từ thể hiện sự ngạc nhiên, sốc hoặc ngưỡng mộ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“哎呀”的声调和词义，不要只记住字形。",
+          "zhù yì āiyā de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “哎呀”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "唉",
-          "Chú ý nhịp và trọng âm trong cụm 唉; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论唉时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn āi shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: than ôi. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“唉”以后，试着用它表达一个完整的意思。",
+          "xué huì ài yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “唉”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "超—、多—、反—、无—、亚—、准—",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
           "zh": "这是一种超出预期的现象。",
           "py": "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
           "vi": "tiền tố"
@@ -52,7 +52,7 @@
         {
           "id": 0,
           "title": "—化、—式、—型、—性",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các yếu tố này đứng sau từ gốc để tạo danh từ hoặc tính chất mới; ví dụ “长期性” dùng hậu tố 性 để chỉ tính chất.",
           "zh": "这种变化具有长期性。",
           "py": "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
           "vi": "hậu tố"
@@ -60,7 +60,7 @@
         {
           "id": 0,
           "title": "人家",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "人家 có thể chỉ người khác hoặc dùng trong lời nói để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp để hiểu đúng.",
           "zh": "人家已经把材料交上去了。",
           "py": "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
           "vi": "người ta"
@@ -68,7 +68,7 @@
         {
           "id": 0,
           "title": "串、滴、枝、扇、卷",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一串钥匙掉在地上。",
           "py": "yī chuàn yào shi diào zài dì shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -76,7 +76,7 @@
         {
           "id": 0,
           "title": "番",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "一番 thường kết hợp với danh từ chỉ hoạt động như 讨论, nhấn mạnh một lượt hoặc một quá trình diễn ra đáng kể.",
           "zh": "经过一番讨论，双方达成了共识。",
           "py": "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
           "vi": "một phen"
@@ -996,31 +996,31 @@
       "pronunciation": [
         [
           "产业",
-          "Chú ý nhịp và trọng âm trong cụm 产业; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对产业带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì chǎn yè dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: công nghiệp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“产业”，再把它放进自己的句子里。",
+          "qǐng xiān dú chǎnyè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “产业” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "长处",
-          "Chú ý nhịp và trọng âm trong cụm 长处; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为长处能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi cháng chù néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: điểm tốt. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“长处”的声调和词义，不要只记住字形。",
+          "zhù yì chángchù de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “长处”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "长度",
-          "Chú ý nhịp và trọng âm trong cụm 长度; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论长度时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn cháng dù shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: chiều dài. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“长度”以后，试着用它表达一个完整的意思。",
+          "xué huì chángdù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “长度”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "特、异常、较为",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
           "zh": "这个解释较为合理。",
           "py": "zhè ge jiě shì jiào wéi hé lǐ 。",
           "vi": "mức độ"
@@ -1028,7 +1028,7 @@
         {
           "id": 0,
           "title": "净、一同、大都",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "参加者大都同意这个方案。",
           "py": "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
           "vi": "phạm vi"
@@ -1036,7 +1036,7 @@
         {
           "id": 0,
           "title": "一时、不时、仍旧、依旧、一向",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "他一向重视证据。",
           "py": "tā yí xiàng zhòng shì zhèng jù 。",
           "vi": "thời gian/tần suất"
@@ -1044,7 +1044,7 @@
         {
           "id": 0,
           "title": "一再、再三",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các phó từ này nhấn mạnh hành động được thực hiện lặp đi lặp lại; thường đứng trước động từ.",
           "zh": "工作人员再三提醒风险。",
           "py": "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
           "vi": "lặp lại nhiều lần"
@@ -1052,7 +1052,7 @@
         {
           "id": 0,
           "title": "不禁、赶忙、特地、特意、偷偷",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
           "zh": "她不禁想起那段经历。",
           "py": "tā bù jīn xiǎng qǐ nà duàn jīng lì 。",
           "vi": "cách thức"
@@ -1978,31 +1978,31 @@
       "pronunciation": [
         [
           "打包",
-          "Chú ý nhịp và trọng âm trong cụm 打包; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对打包带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì dǎ bāo dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: gói. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“打包”，再把它放进自己的句子里。",
+          "qǐng xiān dú dǎbāo ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “打包” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "打断",
-          "Chú ý nhịp và trọng âm trong cụm 打断; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为打断能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi dǎ duàn néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: gián đoạn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“打断”的声调和词义，不要只记住字形。",
+          "zhù yì dǎduàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “打断”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "打破",
-          "Chú ý nhịp và trọng âm trong cụm 打破; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论打破时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn dǎ pò shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: làm vỡ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“打破”以后，试着用它表达一个完整的意思。",
+          "xué huì dǎpò yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “打破”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "未必",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Mẫu này biểu thị phán đoán chưa khẳng định hoặc kết quả không nhất thiết xảy ra; không nên dịch thành phủ định tuyệt đối.",
           "zh": "表面平静未必没有问题。",
           "py": "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
           "vi": "chưa chắc"
@@ -2010,7 +2010,7 @@
         {
           "id": 0,
           "title": "恰好、倒是、干脆、明明、总算",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "我们总算找到了可行方案。",
           "py": "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
           "vi": "ngữ khí"
@@ -2018,7 +2018,7 @@
         {
           "id": 0,
           "title": "于、至于",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "至于细节，留待下次讨论。",
           "py": "zhì yú xì jié ， liú dài xià cì tǎo lùn 。",
           "vi": "đối tượng/phạm vi"
@@ -2026,7 +2026,7 @@
         {
           "id": 0,
           "title": "因",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Cấu trúc này nêu nguyên nhân. Xác định thành phần chỉ nguyên nhân và kết quả để tránh đảo sai quan hệ logic.",
           "zh": "因设备故障，实验暂停。",
           "py": "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
           "vi": "vì"
@@ -2034,7 +2034,7 @@
         {
           "id": 0,
           "title": "除",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Cấu trúc này dùng để loại trừ một đối tượng khỏi phạm vi chung; cần xác định rõ phần được loại trừ và phần còn lại.",
           "zh": "除特殊情况外，会议照常举行。",
           "py": "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。",
           "vi": "ngoại trừ"
@@ -2960,31 +2960,31 @@
       "pronunciation": [
         [
           "发起",
-          "Chú ý nhịp và trọng âm trong cụm 发起; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对发起带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì fā qǐ dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: khởi xướng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“发起”，再把它放进自己的句子里。",
+          "qǐng xiān dú fāqǐ ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “发起” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "发言",
-          "Chú ý nhịp và trọng âm trong cụm 发言; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为发言能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi fā yán néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: phát biểu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“发言”的声调和词义，不要只记住字形。",
+          "zhù yì fāyán de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “发言”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "发音",
-          "Chú ý nhịp và trọng âm trong cụm 发音; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论发音时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn fā yīn shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: phát âm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“发音”以后，试着用它表达一个完整的意思。",
+          "xué huì fāyīn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “发音”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "不料",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “他本来准备出发，不料突然下雨。”, mẫu “不料” được dùng để diễn đạt ý “không ngờ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他本来准备出发，不料突然下雨。",
           "py": "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
           "vi": "không ngờ"
@@ -2992,7 +2992,7 @@
         {
           "id": 0,
           "title": "所",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这是我们所关心的问题。”, mẫu “所” được dùng để diễn đạt ý “所 + động từ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这是我们所关心的问题。",
           "py": "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
           "vi": "所 + động từ"
@@ -3000,7 +3000,7 @@
         {
           "id": 0,
           "title": "啦、嘛",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "别急嘛，问题总能解决。",
           "py": "bié jí ma ， wèn tí zǒng néng jiě jué 。",
           "vi": "trợ từ ngữ khí"
@@ -3008,7 +3008,7 @@
         {
           "id": 0,
           "title": "也好",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "你留在这里也好，先回去也好。",
           "py": "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
           "vi": "dù...cũng được"
@@ -3016,7 +3016,7 @@
         {
           "id": 0,
           "title": "左A右B",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “他左思右想，仍然没有决定。”, mẫu “左A右B” được dùng để diễn đạt ý “mẫu bốn chữ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他左思右想，仍然没有决定。",
           "py": "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。",
           "vi": "mẫu bốn chữ"
@@ -3936,31 +3936,31 @@
       "pronunciation": [
         [
           "固定",
-          "Chú ý nhịp và trọng âm trong cụm 固定; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对固定带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì gù dìng dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: cố định. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“固定”，再把它放进自己的句子里。",
+          "qǐng xiān dú gùdìng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “固定” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "故乡",
-          "Chú ý nhịp và trọng âm trong cụm 故乡; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为故乡能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi gù xiāng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: quê hương. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“故乡”的声调和词义，不要只记住字形。",
+          "zhù yì gùxiāng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “故乡”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "挂号",
-          "Chú ý nhịp và trọng âm trong cụm 挂号; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论挂号时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn guà hào shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: đăng ký (tại bệnh viện, v.v.). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“挂号”以后，试着用它表达一个完整的意思。",
+          "xué huì guàhào yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “挂号”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "好（不）容易",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “我们好不容易才取得进展。”, mẫu “好（不）容易” được dùng để diễn đạt ý “vất vả mới”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我们好不容易才取得进展。",
           "py": "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
           "vi": "vất vả mới"
@@ -3968,7 +3968,7 @@
         {
           "id": 0,
           "title": "那倒（也）是",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “那倒也是一个合理的解释。”, mẫu “那倒（也）是” được dùng để diễn đạt ý “đúng là vậy”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "那倒也是一个合理的解释。",
           "py": "nà dào yě shì yí gè hé lǐ de jiě shì 。",
           "vi": "đúng là vậy"
@@ -3976,7 +3976,7 @@
         {
           "id": 0,
           "title": "算了",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “既然无法改变，算了。”, mẫu “算了” được dùng để diễn đạt ý “thôi bỏ đi”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "既然无法改变，算了。",
           "py": "jì rán wú fǎ gǎi biàn ， suàn le 。",
           "vi": "thôi bỏ đi"
@@ -3984,7 +3984,7 @@
         {
           "id": 0,
           "title": "得了",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “你得了，别再争了。”, mẫu “得了” được dùng để diễn đạt ý “thôi đi”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "你得了，别再争了。",
           "py": "nǐ dé le ， bié zài zhēng le 。",
           "vi": "thôi đi"
@@ -3992,7 +3992,7 @@
         {
           "id": 0,
           "title": "A一+量词，B一+量词",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “大家一人一份，公平分配。”, mẫu “A一+量词，B一+量词” được dùng để diễn đạt ý “mỗi người một”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "大家一人一份，公平分配。",
           "py": "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。",
           "vi": "mỗi người một"
@@ -4918,31 +4918,31 @@
       "pronunciation": [
         [
           "集",
-          "Chú ý nhịp và trọng âm trong cụm 集; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对集带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì jí dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: tập hợp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“集”，再把它放进自己的句子里。",
+          "qǐng xiān dú jí ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “集” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "集合",
-          "Chú ý nhịp và trọng âm trong cụm 集合; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为集合能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi jí hé néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: tập hợp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“集合”的声调和词义，不要只记住字形。",
+          "zhù yì jíhé de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “集合”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "集体",
-          "Chú ý nhịp và trọng âm trong cụm 集体; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论集体时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn jí tǐ shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: tập thể (quyết định). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“集体”以后，试着用它表达一个完整的意思。",
+          "xué huì jítǐ yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “集体”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "东一A，西一A",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “房间里东一堆，西一堆，十分凌乱。”, mẫu “东一A，西一A” được dùng để diễn đạt ý “rải rác”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "房间里东一堆，西一堆，十分凌乱。",
           "py": "fáng jiān lǐ dōng yī duī ， xī yī duī ， shí fēn líng luàn 。",
           "vi": "rải rác"
@@ -4950,7 +4950,7 @@
         {
           "id": 0,
           "title": "到……为止",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “截至目前为止，结果仍未公布。”, mẫu “到……为止” được dùng để diễn đạt ý “cho đến”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "截至目前为止，结果仍未公布。",
           "py": "jié zhì mù qián wéi zhǐ ， jié guǒ réng wèi gōng bù 。",
           "vi": "cho đến"
@@ -4958,7 +4958,7 @@
         {
           "id": 0,
           "title": "X到Y头上来了",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “怎么把责任推到我头上来了？”, mẫu “X到Y头上来了” được dùng để diễn đạt ý “đổ lên đầu”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "怎么把责任推到我头上来了？",
           "py": "zěn me bǎ zé rèn tuī dào wǒ tóu shàng lái le ？",
           "vi": "đổ lên đầu"
@@ -4966,7 +4966,7 @@
         {
           "id": 0,
           "title": "不X不……，一X……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “不看不知道，一看吓一跳。”, mẫu “不X不……，一X……” được dùng để diễn đạt ý “mẫu tăng tiến”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "不看不知道，一看吓一跳。",
           "py": "bù kàn bù zhī dào ， yī kàn xià yī tiào 。",
           "vi": "mẫu tăng tiến"
@@ -4974,7 +4974,7 @@
         {
           "id": 0,
           "title": "好你个X",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "好你个聪明人，居然早就知道。",
           "py": "hǎo nǐ gè cōng míng rén ， jū rán zǎo jiù zhī dào 。",
           "vi": "cách gọi cảm thán"
@@ -5900,31 +5900,31 @@
       "pronunciation": [
         [
           "据",
-          "Chú ý nhịp và trọng âm trong cụm 据; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对据带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì jù dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: theo. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“据”，再把它放进自己的句子里。",
+          "qǐng xiān dú jù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “据” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "据说",
-          "Chú ý nhịp và trọng âm trong cụm 据说; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为据说能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi jù shuō néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: nghe nói rằng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“据说”的声调和词义，不要只记住字形。",
+          "zhù yì jùshuō de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “据说”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "距",
-          "Chú ý nhịp và trọng âm trong cụm 距; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论距时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn jù shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: cách một khoảng ... từ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“距”以后，试着用它表达一个完整的意思。",
+          "xué huì jù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “距”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "早（也）不X，晚（也）不X",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “早也不通知，晚也不说明。”, mẫu “早（也）不X，晚（也）不X” được dùng để diễn đạt ý “không...mà...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "早也不通知，晚也不说明。",
           "py": "zǎo yě bù tōng zhī ， wǎn yě bù shuō míng 。",
           "vi": "không...mà..."
@@ -5932,7 +5932,7 @@
         {
           "id": 0,
           "title": "看/瞧+把+宾语+X得",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “瞧你把事情说得多复杂。”, mẫu “看/瞧+把+宾语+X得” được dùng để diễn đạt ý “把 + bổ ngữ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "瞧你把事情说得多复杂。",
           "py": "qiáo nǐ bǎ shì qíng shuō dé duō fù zá 。",
           "vi": "把 + bổ ngữ"
@@ -5940,7 +5940,7 @@
         {
           "id": 0,
           "title": "放着X不Y",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “放着现成的机会不利用。”, mẫu “放着X不Y” được dùng để diễn đạt ý “bỏ đó không...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "放着现成的机会不利用。",
           "py": "fàng zhe xiàn chéng de jī huì bù lì yòng 。",
           "vi": "bỏ đó không..."
@@ -5948,7 +5948,7 @@
         {
           "id": 0,
           "title": "X了就X了",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “输了就输了，关键是总结经验。”, mẫu “X了就X了” được dùng để diễn đạt ý “đã...thì...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "输了就输了，关键是总结经验。",
           "py": "shū le jiù shū le ， guān jiàn shì zǒng jié jīng yàn 。",
           "vi": "đã...thì..."
@@ -5956,7 +5956,7 @@
         {
           "id": 0,
           "title": "这/那也不X，那/这也不Y",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这也不行，那也不行，怎么推进？”, mẫu “这/那也不X，那/这也不Y” được dùng để diễn đạt ý “cái này không...cái kia không”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这也不行，那也不行，怎么推进？",
           "py": "zhè yě bù xíng ， nà yě bù xíng ， zěn me tuī jìn ？",
           "vi": "cái này không...cái kia không"
@@ -6876,31 +6876,31 @@
       "pronunciation": [
         [
           "逻辑",
-          "Chú ý nhịp và trọng âm trong cụm 逻辑; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对逻辑带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì luó jí dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: logic (từ mượn). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“逻辑”，再把它放进自己的句子里。",
+          "qǐng xiān dú luójí ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “逻辑” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "骂",
-          "Chú ý nhịp và trọng âm trong cụm 骂; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为骂能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi mà néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: biến thể của 罵|骂[ma4]. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“骂”的声调和词义，不要只记住字形。",
+          "zhù yì mà de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “骂”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "买卖",
-          "Chú ý nhịp và trọng âm trong cụm 买卖; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论买卖时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn mǎi mài shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: mua bán. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“买卖”以后，试着用它表达一个完整的意思。",
+          "xué huì mǎimai yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “买卖”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "X归X，Y归Y",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “理论归理论，实践归实践。”, mẫu “X归X，Y归Y” được dùng để diễn đạt ý “phân biệt hai mặt”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "理论归理论，实践归实践。",
           "py": "lǐ lùn guī lǐ lùn ， shí jiàn guī shí jiàn 。",
           "vi": "phân biệt hai mặt"
@@ -6908,7 +6908,7 @@
         {
           "id": 0,
           "title": "看你X的/瞧他X的",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "看你高兴的，像中了大奖一样。",
           "py": "kàn nǐ gāo xìng de ， xiàng zhōng le dà jiǎng yī yàng 。",
           "vi": "ngữ khí"
@@ -6916,7 +6916,7 @@
         {
           "id": 0,
           "title": "动词/形容词+透了",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这件事把我累透了。”, mẫu “动词/形容词+透了” được dùng để diễn đạt ý “cực kỳ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这件事把我累透了。",
           "py": "zhè jiàn shì bǎ wǒ lèi tòu le 。",
           "vi": "cực kỳ"
@@ -6924,7 +6924,7 @@
         {
           "id": 0,
           "title": "非生物主语把字句",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这场大雨把道路冲坏了。”, mẫu “非生物主语把字句” được dùng để diễn đạt ý “把 nâng cao”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这场大雨把道路冲坏了。",
           "py": "zhè chǎng dà yǔ bǎ dào lù chōng huài le 。",
           "vi": "把 nâng cao"
@@ -6932,7 +6932,7 @@
         {
           "id": 0,
           "title": "被字句 với tác nhân",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Câu bị động đặt đối tượng chịu tác động làm chủ đề; chú ý tác nhân, dấu hiệu bị động và kết quả của hành động.",
           "zh": "方案被委员会一致通过了。",
           "py": "fāng àn bèi wěi yuán huì yí zhì tōng guò le 。",
           "vi": "bị động"
@@ -7858,31 +7858,31 @@
       "pronunciation": [
         [
           "其余",
-          "Chú ý nhịp và trọng âm trong cụm 其余; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对其余带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì qí yú dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: phần còn lại. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“其余”，再把它放进自己的句子里。",
+          "qǐng xiān dú qíyú ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “其余” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "奇迹",
-          "Chú ý nhịp và trọng âm trong cụm 奇迹; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为奇迹能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi qí jì néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: phép màu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“奇迹”的声调和词义，不要只记住字形。",
+          "zhù yì qíjì de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “奇迹”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "企业",
-          "Chú ý nhịp và trọng âm trong cụm 企业; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论企业时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn qǐ yè shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: công ty. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“企业”以后，试着用它表达一个完整的意思。",
+          "xué huì qǐyè yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “企业”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "要么……要么……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “要么调整目标，要么增加资源。”, mẫu “要么……要么……” được dùng để diễn đạt ý “lựa chọn”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "要么调整目标，要么增加资源。",
           "py": "yào me tiáo zhěng mù biāo ， yào me zēng jiā zī yuán 。",
           "vi": "lựa chọn"
@@ -7890,7 +7890,7 @@
         {
           "id": 0,
           "title": "虽……但/可/却/也……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “虽有困难，但方向不能改变。”, mẫu “虽……但/可/却/也……” được dùng để diễn đạt ý “nhượng bộ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "虽有困难，但方向不能改变。",
           "py": "suī yǒu kùn nán ， dàn fāng xiàng bù néng gǎi biàn 。",
           "vi": "nhượng bộ"
@@ -7898,7 +7898,7 @@
         {
           "id": 0,
           "title": "凡是……都……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "凡是涉及安全的问题都要记录。",
           "py": "fán shì shè jí ān quán de wèn tí dōu yào jì lù 。",
           "vi": "điều kiện khái quát"
@@ -7906,7 +7906,7 @@
         {
           "id": 0,
           "title": "除非……才……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "除非掌握证据，才可以下结论。",
           "py": "chú fēi zhǎng wò zhèng jù ， cái kě yǐ xià jié lùn 。",
           "vi": "trừ khi...mới"
@@ -7914,7 +7914,7 @@
         {
           "id": 0,
           "title": "除非……否则/不然……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "除非及时修复，否则会扩大损失。",
           "py": "chú fēi jí shí xiū fù ， fǒu zé huì kuò dà sǔn shī 。",
           "vi": "trừ khi...nếu không"
@@ -8840,31 +8840,31 @@
       "pronunciation": [
         [
           "商业",
-          "Chú ý nhịp và trọng âm trong cụm 商业; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对商业带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì shāng yè dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: kinh doanh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“商业”，再把它放进自己的句子里。",
+          "qǐng xiān dú shāngyè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “商业” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "赏",
-          "Chú ý nhịp và trọng âm trong cụm 赏; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为赏能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi shǎng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: ban tặng (phần thưởng). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“赏”的声调和词义，不要只记住字形。",
+          "zhù yì shǎng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “赏”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "上传",
-          "Chú ý nhịp và trọng âm trong cụm 上传; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论上传时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn shàng chuán shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: tải lên. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“上传”以后，试着用它表达一个完整的意思。",
+          "xué huì shàngchuán yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “上传”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "就算……也……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "就算意见不同，也可以理性沟通。",
           "py": "jiù suàn yì jiàn bù tóng ， yě kě yǐ lǐ xìng gōu tōng 。",
           "vi": "dù cho...cũng"
@@ -8872,7 +8872,7 @@
         {
           "id": 0,
           "title": "以便",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “请留下联系方式，以便后续确认。”, mẫu “以便” được dùng để diễn đạt ý “để tiện”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "请留下联系方式，以便后续确认。",
           "py": "qǐng liú xià lián xì fāng shì ， yǐ biàn hòu xù què rèn 。",
           "vi": "để tiện"
@@ -8880,7 +8880,7 @@
         {
           "id": 0,
           "title": "一时……一时……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “他的态度一时积极，一时消极。”, mẫu “一时……一时……” được dùng để diễn đạt ý “lúc...lúc...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他的态度一时积极，一时消极。",
           "py": "tā de tài dù yī shí jī jí ， yī shí xiāo jí 。",
           "vi": "lúc...lúc..."
@@ -8888,7 +8888,7 @@
         {
           "id": 0,
           "title": "不料与转折",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “大家准备充分，不料现场仍然出现变化。”, mẫu “不料与转折” được dùng để diễn đạt ý “không ngờ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "大家准备充分，不料现场仍然出现变化。",
           "py": "dà jiā zhǔn bèi chōng fèn ， bù liào xiàn chǎng réng rán chū xiàn biàn huà 。",
           "vi": "không ngờ"
@@ -8896,7 +8896,7 @@
         {
           "id": 0,
           "title": "不是……而是……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “问题不是能力不足，而是目标不清。”, mẫu “不是……而是……” được dùng để diễn đạt ý “không phải...mà là”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "问题不是能力不足，而是目标不清。",
           "py": "wèn tí bú shì néng lì bù zú ， ér shì mù biāo bù qīng 。",
           "vi": "không phải...mà là"
@@ -9816,31 +9816,31 @@
       "pronunciation": [
         [
           "树木",
-          "Chú ý nhịp và trọng âm trong cụm 树木; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对树木带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì shù mù dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: cây. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“树木”，再把它放进自己的句子里。",
+          "qǐng xiān dú shùmù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “树木” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "数据",
-          "Chú ý nhịp và trọng âm trong cụm 数据; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为数据能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi shù jù néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: dữ liệu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“数据”的声调和词义，不要只记住字形。",
+          "zhù yì shùjù de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “数据”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "摔",
-          "Chú ý nhịp và trọng âm trong cụm 摔; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论摔时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn shuāi shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: ném xuống. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“摔”以后，试着用它表达一个完整的意思。",
+          "xué huì shuāi yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “摔”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "既……又……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这个方法既节省时间，又能降低风险。”, mẫu “既……又……” được dùng để diễn đạt ý “vừa...vừa...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这个方法既节省时间，又能降低风险。",
           "py": "zhè ge fāng fǎ jì jié shěng shí jiān ， yòu néng jiàng dī fēng xiǎn 。",
           "vi": "vừa...vừa..."
@@ -9848,7 +9848,7 @@
         {
           "id": 0,
           "title": "至于……来说",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “至于实际效果来说，还需要更多数据。”, mẫu “至于……来说” được dùng để diễn đạt ý “còn xét về”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "至于实际效果来说，还需要更多数据。",
           "py": "zhì yú shí jì xiào guǒ lái shuō ， hái xū yào gèng duō shù jù 。",
           "vi": "còn xét về"
@@ -9856,7 +9856,7 @@
         {
           "id": 0,
           "title": "难怪",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “难怪大家对这个结果感到意外。”, mẫu “难怪” được dùng để diễn đạt ý “bảo sao”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "难怪大家对这个结果感到意外。",
           "py": "nán guài dà jiā duì zhè ge jié guǒ gǎn dào yì wài 。",
           "vi": "bảo sao"
@@ -9864,7 +9864,7 @@
         {
           "id": 0,
           "title": "幸亏",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “幸亏及时发现，问题没有扩大。”, mẫu “幸亏” được dùng để diễn đạt ý “may mà”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "幸亏及时发现，问题没有扩大。",
           "py": "xìng kuī jí shí fā xiàn ， wèn tí méi yǒu kuò dà 。",
           "vi": "may mà"
@@ -9872,7 +9872,7 @@
         {
           "id": 0,
           "title": "尽管如此",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "尽管如此，我们仍然要继续改进。",
           "py": "jǐn guǎn rú cǐ ， wǒ men réng rán yào jì xù gǎi jìn 。",
           "vi": "mặc dù vậy"
@@ -10798,31 +10798,31 @@
       "pronunciation": [
         [
           "完善",
-          "Chú ý nhịp và trọng âm trong cụm 完善; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对完善带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì wán shàn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: (hệ thống, cơ sở vật chất, v.v.) toàn diện. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“完善”，再把它放进自己的句子里。",
+          "qǐng xiān dú wánshàn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “完善” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "完整",
-          "Chú ý nhịp và trọng âm trong cụm 完整; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为完整能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi wán zhěng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: hoàn chỉnh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“完整”的声调和词义，不要只记住字形。",
+          "zhù yì wánzhěng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “完整”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "玩具",
-          "Chú ý nhịp và trọng âm trong cụm 玩具; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论玩具时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn wán jù shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: đồ chơi. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“玩具”以后，试着用它表达一个完整的意思。",
+          "xué huì wánjù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “玩具”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "与此同时",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "与此同时，另一组正在整理资料。",
           "py": "yǔ cǐ tóng shí ， lìng yī zǔ zhèng zài zhěng lǐ zī liào 。",
           "vi": "đồng thời"
@@ -10830,7 +10830,7 @@
         {
           "id": 0,
           "title": "相反",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "相反，这个方案更适合长期发展。",
           "py": "xiāng fǎn ， zhè ge fāng àn gèng shì hé cháng qī fā zhǎn 。",
           "vi": "ngược lại"
@@ -10838,7 +10838,7 @@
         {
           "id": 0,
           "title": "总而言之",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "总而言之，证据支持这个结论。",
           "py": "zǒng ér yán zhī ， zhèng jù zhī chí zhè ge jié lùn 。",
           "vi": "tóm lại"
@@ -10846,7 +10846,7 @@
         {
           "id": 0,
           "title": "换句话说",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "换句话说，重点在于如何落实。",
           "py": "huàn jù huà shuō ， zhòng diǎn zài yú rú hé luò shí 。",
           "vi": "nói cách khác"
@@ -10854,7 +10854,7 @@
         {
           "id": 0,
           "title": "尤其是",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “尤其是年轻人，需要更多实践机会。”, mẫu “尤其是” được dùng để diễn đạt ý “đặc biệt là”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "尤其是年轻人，需要更多实践机会。",
           "py": "yóu qí shì nián qīng rén ， xū yào gèng duō shí jiàn jī huì 。",
           "vi": "đặc biệt là"
@@ -11780,31 +11780,31 @@
       "pronunciation": [
         [
           "新人",
-          "Chú ý nhịp và trọng âm trong cụm 新人; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对新人带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì xīn rén dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: người mới. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“新人”，再把它放进自己的句子里。",
+          "qǐng xiān dú xīnrén ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “新人” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "新型",
-          "Chú ý nhịp và trọng âm trong cụm 新型; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为新型能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi xīn xíng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: loại mới. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“新型”的声调和词义，不要只记住字形。",
+          "zhù yì xīnxíng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “新型”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "信封",
-          "Chú ý nhịp và trọng âm trong cụm 信封; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论信封时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn xìn fēng shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: phong bì. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“信封”以后，试着用它表达一个完整的意思。",
+          "xué huì xìnfēng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “信封”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "从而",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “优化流程，从而减少重复劳动。”, mẫu “从而” được dùng để diễn đạt ý “từ đó”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "优化流程，从而减少重复劳动。",
           "py": "yōu huà liú chéng ， cóng ér jiǎn shǎo chóng fù láo dòng 。",
           "vi": "từ đó"
@@ -11812,7 +11812,7 @@
         {
           "id": 0,
           "title": "以免",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “请保存备份，以免资料丢失。”, mẫu “以免” được dùng để diễn đạt ý “để tránh”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "请保存备份，以免资料丢失。",
           "py": "qǐng bǎo cún bèi fèn ， yǐ miǎn zī liào diū shī 。",
           "vi": "để tránh"
@@ -11820,7 +11820,7 @@
         {
           "id": 0,
           "title": "以至于",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “雨下得太大，以至于道路暂时关闭。”, mẫu “以至于” được dùng để diễn đạt ý “đến mức”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "雨下得太大，以至于道路暂时关闭。",
           "py": "yǔ xià dé tài dà ， yǐ zhì yú dào lù zàn shí guān bì 。",
           "vi": "đến mức"
@@ -11828,7 +11828,7 @@
         {
           "id": 0,
           "title": "即使……也……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "即使意见不同，也应该保持尊重。",
           "py": "jí shǐ yì jiàn bù tóng ， yě yīng gāi bǎo chí zūn zhòng 。",
           "vi": "dù...cũng"
@@ -11836,7 +11836,7 @@
         {
           "id": 0,
           "title": "既然……就……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “既然已经决定，就按计划执行。”, mẫu “既然……就……” được dùng để diễn đạt ý “đã...thì...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "既然已经决定，就按计划执行。",
           "py": "jì rán yǐ jīng jué dìng ， jiù àn jì huà zhí xíng 。",
           "vi": "đã...thì..."
@@ -12756,31 +12756,31 @@
       "pronunciation": [
         [
           "硬件",
-          "Chú ý nhịp và trọng âm trong cụm 硬件; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对硬件带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì yìng jiàn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: phần cứng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“硬件”，再把它放进自己的句子里。",
+          "qǐng xiān dú yìngjiàn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “硬件” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "拥抱",
-          "Chú ý nhịp và trọng âm trong cụm 拥抱; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为拥抱能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi yōng bào néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: ôm ấp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“拥抱”的声调和词义，不要只记住字形。",
+          "zhù yì yōngbào de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “拥抱”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "拥有",
-          "Chú ý nhịp và trọng âm trong cụm 拥有; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论拥有时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn yōng yǒu shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: có. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“拥有”以后，试着用它表达一个完整的意思。",
+          "xué huì yōngyǒu yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “拥有”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "一旦……就……",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “一旦确认消息，就立即通知大家。”, mẫu “一旦……就……” được dùng để diễn đạt ý “một khi...thì”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "一旦确认消息，就立即通知大家。",
           "py": "yí dàn què rèn xiāo xī ， jiù lì jí tōng zhī dà jiā 。",
           "vi": "một khi...thì"
@@ -12788,7 +12788,7 @@
         {
           "id": 0,
           "title": "越发",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
           "zh": "经过训练，他越发自信。",
           "py": "jīng guò xùn liàn ， tā yuè fā zì xìn 。",
           "vi": "càng thêm"
@@ -12796,7 +12796,7 @@
         {
           "id": 0,
           "title": "未免",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这样的解释未免过于简单。”, mẫu “未免” được dùng để diễn đạt ý “không khỏi/hơi”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这样的解释未免过于简单。",
           "py": "zhè yàng de jiě shì wèi miǎn guò yú jiǎn dān 。",
           "vi": "không khỏi/hơi"
@@ -12804,7 +12804,7 @@
         {
           "id": 0,
           "title": "几乎",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “这项工作几乎按时完成。”, mẫu “几乎” được dùng để diễn đạt ý “gần như”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这项工作几乎按时完成。",
           "py": "zhè xiàng gōng zuò jī hū àn shí wán chéng 。",
           "vi": "gần như"
@@ -12812,7 +12812,7 @@
         {
           "id": 0,
           "title": "难以",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Trong ví dụ “复杂原因难以在短时间内说明。”, mẫu “难以” được dùng để diễn đạt ý “khó mà”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "复杂原因难以在短时间内说明。",
           "py": "fù zá yuán yīn nán yǐ zài duǎn shí jiān nèi shuō míng 。",
           "vi": "khó mà"
@@ -13738,31 +13738,31 @@
       "pronunciation": [
         [
           "证据",
-          "Chú ý nhịp và trọng âm trong cụm 证据; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "面对证据带来的变化，社会不能只看眼前利益，而应当从长期影响出发。",
-          "miàn duì zhèng jù dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。",
-          "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn."
+          "Từ trọng tâm: bằng chứng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“证据”，再把它放进自己的句子里。",
+          "qǐng xiān dú zhèngjù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “证据” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "证书",
-          "Chú ý nhịp và trọng âm trong cụm 证书; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "有些人认为证书能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。",
-          "yǒu xiē rén rèn wéi zhèng shū néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。",
-          "Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng."
+          "Từ trọng tâm: chứng chỉ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“证书”的声调和词义，不要只记住字形。",
+          "zhù yì zhèngshū de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “证书”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "政府",
-          "Chú ý nhịp và trọng âm trong cụm 政府; phân biệt âm nhẹ và ngữ điệu trình bày lập luận.",
-          "因此，讨论政府时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。",
-          "yīn cǐ ， tǎo lùn zhèng fǔ shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。",
-          "Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau."
+          "Từ trọng tâm: chính phủ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“政府”以后，试着用它表达一个完整的意思。",
+          "xué huì zhèngfǔ yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “政府”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "超—、多—、反—、无—、亚—、准—",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
           "zh": "这是一种超出预期的现象。",
           "py": "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
           "vi": "tiền tố"
@@ -13770,7 +13770,7 @@
         {
           "id": 0,
           "title": "—化、—式、—型、—性",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Các yếu tố này đứng sau từ gốc để tạo danh từ hoặc tính chất mới; ví dụ “长期性” dùng hậu tố 性 để chỉ tính chất.",
           "zh": "这种变化具有长期性。",
           "py": "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
           "vi": "hậu tố"
@@ -13778,7 +13778,7 @@
         {
           "id": 0,
           "title": "人家",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "人家 có thể chỉ người khác hoặc dùng trong lời nói để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp để hiểu đúng.",
           "zh": "人家已经把材料交上去了。",
           "py": "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
           "vi": "người ta"
@@ -13786,7 +13786,7 @@
         {
           "id": 0,
           "title": "串、滴、枝、扇、卷",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一串钥匙掉在地上。",
           "py": "yī chuàn yào shi diào zài dì shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -13794,7 +13794,7 @@
         {
           "id": 0,
           "title": "番",
-          "note": "Cấu trúc được diễn giải trong ngữ cảnh lập luận và văn viết trình độ cao.",
+          "note": "一番 thường kết hợp với danh từ chỉ hoạt động như 讨论, nhấn mạnh một lượt hoặc một quá trình diễn ra đáng kể.",
           "zh": "经过一番讨论，双方达成了共识。",
           "py": "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
           "vi": "một phen"
