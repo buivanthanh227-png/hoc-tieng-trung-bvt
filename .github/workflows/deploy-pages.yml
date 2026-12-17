@@ -30,6 +30,10 @@ jobs:
           python -m pip install --quiet pypinyin
           python scripts/build_hsk_grammar.py data/hsk-grammar-3.0-cti-2026-12-10.json
           python -c 'import json;d=json.load(open("data/hsk-grammar-3.0-cti-2026-12-10.json"));assert len(d["records"])==593;assert d["records"][0].get("examplesPinyin");print("grammar ok",len(d["records"]))'
+      - name: Menu 18 HSK course regression
+        run: |
+          node --check menu18-hsk-course.js
+          node --test qa-tests/menu18-course.test.cjs
       - name: Package site
         run: |
           set -euo pipefail

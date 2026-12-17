@@ -2711,6 +2711,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 
 
 <link rel="stylesheet" href="./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l">
+<!-- Menu 18 HSK course styles are injected by its isolated runtime. -->
 
 <style id="menu12-mobile-actions-inline-v2">
 /* Menu 1.2 mobile: place both action buttons in the same two-column row.
@@ -3535,7 +3536,7 @@ const BVT_FUNCTION_COLORS = {
  number:{main:'#4DD0E1',alt:'#3796A2'}, radicals:{main:'#9575CD',alt:'#6B5494'},
  library:{main:'#90A4AE',alt:'#68767D'},
  'multilingual-image':{main:'#E4575D',alt:'#C7434A'}, 'multilingual-voice':{main:'#2FA66A',alt:'#228653'},
- 'pinyin-audio':{main:'#2563EB',alt:'#1D4ED8'}, 'hanzi-memory':{main:'#DB2777',alt:'#9D174D'}
+ 'pinyin-audio':{main:'#2563EB',alt:'#1D4ED8'}, 'hanzi-memory':{main:'#DB2777',alt:'#9D174D'}, 'hsk-course':{main:'#0F766E',alt:'#115E59'}
 };
 let combineScope = 'common';
 let selectedCombine = new Map();
@@ -10557,5 +10558,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  else if(typeof media.addListener==='function')media.addListener(syncPlaceholders);
 })();
 </script>
+<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261217a" defer></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
 
 ## 1. Các tính năng chính
 
-Ứng dụng gồm **17 menu** độc lập, người học có thể chọn công cụ theo nhu cầu mà không bắt buộc đi theo một lộ trình tuyến tính:
+Ứng dụng gồm **18 menu** độc lập, người học có thể chọn công cụ theo nhu cầu mà không bắt buộc đi theo một lộ trình tuyến tính:
 
 1. **Từ điển tiếng Trung (Menu 1):**
    - **1.1 Tra cứu từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt từ bộ dữ liệu CVDICT; hỗ trợ phát âm, xem nét viết và phân tích bộ thủ/thành phần chữ. Mỗi thẻ từ có nút **`Hỏi AI về cách dùng`** bên cạnh **`Liên kết từ vựng`**, tự mở và gửi câu hỏi kèm ngữ cảnh từ đang chọn đến AI chat đa năng.
@@ -37,6 +37,7 @@
 15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
 16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
 17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
+18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9; hiện mở HSK 1 – Bài 1 với mục tiêu, 12 từ vựng liên kết ID kho HSK BVT, phát âm, ngữ pháp, hội thoại, audio tham khảo Bdemy, vùng hoạt hình chờ tích hợp, ôn tập Việt → Hán tự, luyện viết qua Menu 7 và kiểm tra cuối bài.
 
 ---
 
@@ -115,9 +116,10 @@ python3 -m py_compile tools/*.py
 
 | Đường dẫn | Vai trò |
 |---|---|
-| `index.html` | Điểm vào chính của ứng dụng (giao diện 17 menu và logic trình duyệt). |
+| `index.html` | Điểm vào chính của ứng dụng (giao diện 18 menu và logic trình duyệt). |
 | `hsk-dictionary.js` | Bộ duyệt, lọc và hiển thị từ vựng HSK 3.0 tại Menu 1.2 (kèm nút tra từ điển và Hỏi AI). |
 | `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Bộ duyệt và lọc 593 cấu trúc ngữ pháp HSK 3.0 tại Menu 1.3. |
+| `menu18-hsk-course.js` | Runtime riêng cho giao diện cấp độ và bài học thử nghiệm Menu 18 – GIÁO TRÌNH HSK 3.0. |
 | `menu3-pinyin-fix-v42.10.24.js` | Runtime hỗ trợ Menu 3 (dịch nhanh và Pinyin; giữ nguyên mã định danh tệp riêng). |
 | `bvt-ai-chat-widget.js` | Widget AI chat đa năng trên trình duyệt. |
 | `bvt-ai-chat-worker.js`, `wrangler.toml` | Cloudflare Worker xử lý yêu cầu AI ở phía máy chủ. |

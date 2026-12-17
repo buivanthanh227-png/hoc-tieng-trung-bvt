@@ -36,11 +36,11 @@ Before inspecting or changing application code, read:
 
 ## Current Menu 18 display identity
 
-- The exact public-facing name is **AI BOT, BẠN HỌC ĐỒNG HÀNH** (uppercase, including the comma). Use this consistently in the outer navigation label, iframe title/fallback, embedded page title/header, and related documentation.
-- Do not revert to the former wording “AI Bạn Học Đồng Hành”. Keep internal code identifiers such as `companion`, `companion-frame`, and `BVTMenu18` unchanged unless a technical migration is explicitly needed.
-- Menu 18's shared brand palette is deep violet: primary `#6D28D9`, active/darker `#5B21B6`, and pale surface `#EDE9FE`. Keep the outer menu, selected category/navigation, dashboard banner, and related visual surfaces coherent.
-- The outer Menu 18 number badge must match the other menu badges: light-gray background, black numeral, not white text on a transparent tile.
-- On mobile, the login card must start near the top of the embedded view; do not vertically center it inside a tall iframe or add large blank space above and below it.
-
-- Menu 18 number badge must match the other menu badges exactly: translucent white `#ffffffb8`, dark text `#17212b`, border `#17212b30`. Do not use a solid pale-gray tile.
-- The Menu 18 iframe must collapse to the measured visible login header + login form height while signed out; remove forced viewport min-heights from the outer panel and iframe. After authentication, restore the normal full workspace iframe height. The parent may accept resize messages only from its own Menu 18 iframe and same origin.
+- Exact public-facing name: **GIÁO TRÌNH HSK 3.0**.
+- Menu 18 is now a course/lesson browser, replacing the older AI BOT/private knowledge-base concept. This decision dated 2026-12-17 supersedes the old sections in `docs/PROJECT_CONTEXT_MENU18.md`.
+- Keep app release **V43.0**; Menu 18 has no independent version.
+- Use deep teal `#0F766E` / `#115E59` / pale `#ECFDF5`; do not recolor the other 17 menus.
+- Preserve all existing menus. Provide HSK 1–6 and HSK 7–9; only HSK 1 – Lesson 01 is implemented now. Other levels must show a clear not-yet-prepared state.
+- Lesson title `AI小语，你好！` – `Xin chào, AI Tiểu Ngữ!`; map vocabulary to exact IDs in `data/hsk-3.0-cti-2026-12-05.json` and never change that dataset for this feature.
+- Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook/read` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
+- Distinguish audio from the future animation placeholder. Reuse the Menu 7 writing tool.
