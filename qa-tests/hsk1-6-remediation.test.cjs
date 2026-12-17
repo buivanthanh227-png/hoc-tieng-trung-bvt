@@ -94,7 +94,7 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  for (const [level,version] of [[2,'d'],[3,'b'],[4,'f'],[5,'f'],[6,'f']]) {
+  for (const [level,version] of [[2,'e'],[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
@@ -129,5 +129,23 @@ test('The shared renderer provides section playback and a complete lesson audio 
     assert.ok(target.innerHTML.includes('Nghe toàn bộ bài học'));
     assert.ok(target.innerHTML.includes('data-write-word='));
     assert.ok(target.innerHTML.includes('data-course-play-text='));
+  }
+});
+
+
+test('HSK 1–6 dialogue texts are complete and have no exact duplicates within or across levels', () => {
+  const seen = new Map();
+  for (const level of levels) {
+    for (const lesson of courses[level].lessons) {
+      for (let index = 0; index < lesson.dialogues.length; index++) {
+        const dialogue = lesson.dialogues[index];
+        assert.ok(dialogue.lines.length >= 3, 'Dialogue must contain at least three lines in HSK'+level+' lesson '+lesson.n);
+        for (const line of dialogue.lines) assert.ok(line[1] && line[2] && line[3], 'Every dialogue line needs Hanzi, Pinyin and Vietnamese translation');
+        const normalized = dialogue.lines.map(line => String(line[1]).replace(/\\s+/g, ' ').trim()).join(' ');
+        const location = 'HSK'+level+' lesson '+lesson.n+' dialogue '+(index+1);
+        assert.ok(!seen.has(normalized), 'Exact duplicate dialogue: '+location+' duplicates '+seen.get(normalized));
+        seen.set(normalized, location);
+      }
+    }
   }
 });
