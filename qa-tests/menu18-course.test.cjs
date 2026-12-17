@@ -14,7 +14,7 @@ const data = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -61,7 +61,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
 });
