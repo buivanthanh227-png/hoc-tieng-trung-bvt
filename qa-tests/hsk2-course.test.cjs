@@ -1,0 +1,86 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.join(__dirname, '..');
+const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const script = read('menu18-hsk-course.js');
+const sw = read('sw.js');
+const deploy = read('.github/workflows/deploy-pages.yml');
+const vocab = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
+const course = JSON.parse(read('data/hsk2-course-lessons.json'));
+
+test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
+  assert.doesNotThrow(() => new vm.Script(script));
+  assert.equal(course.level, 2);
+  assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
+  assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
+  assert.match(script, /function loadHsk2Data\(/);
+  assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
+});
+
+test('HSK 2 has all 15 textbook lessons in the approved printed order', () => {
+  assert.equal(course.lessons.length, 15);
+  assert.deepEqual(course.lessons.map(x => x.n), Array.from({length:15}, (_,i)=>i+1));
+  assert.deepEqual(course.lessons.map(x => x.title), [
+    '她请我们吃了北京烤鸭','还是打车去北大吧','我想去西安旅游','你穿红色的很好看',
+    '第一次去中国朋友家','小雪，生日快乐！','他篮球打得很好','虽然你忘了，但是我记得',
+    '我去买杯奶茶','就要考试了','我最喜欢吃中国菜','这里比北京冷多了',
+    '我们爱上中文课','一个人过年多没意思啊','我想再去一次中国'
+  ]);
+});
+
+test('All 200 HSK 2 words map one-to-one to official BVT vocabulary IDs 301–500', () => {
+  const words = course.lessons.flatMap(x => x.words);
+  assert.equal(words.length, 200);
+  assert.equal(new Set(words.map(x => x[0])).size, 200);
+  for (const [id, word, pinyin, meaning] of words) {
+    assert.ok(id && word && pinyin && meaning, 'Incomplete HSK 2 vocabulary row: '+id);
+    const record = vocab.records.find(x => String(x.id) === id);
+    assert.ok(record, 'Unknown HSK ID '+id);
+    assert.equal(String(record.word).replace(/[0-9]+$/, ''), word, 'Wrong headword for ID '+id);
+    assert.ok(Number(id) >= 301 && Number(id) <= 500);
+  }
+});
+
+test('Every HSK 2 lesson contains all eleven sections and working-practice data', () => {
+  for (const lesson of course.lessons) {
+    assert.ok(lesson.goals.length >= 3);
+    assert.ok(lesson.words.length >= 10);
+    assert.equal(lesson.pronunciation.length, 3);
+    assert.equal(lesson.grammar.length, 3);
+    assert.equal(lesson.dialogues.length, 3);
+    assert.ok(lesson.dialogues.every(d => d.lines.length >= 3));
+    assert.ok(lesson.listening.zh && lesson.listening.question);
+    assert.equal(lesson.listening.options.length, 3);
+    assert.ok(lesson.reading.zh && lesson.reading.vi);
+    assert.ok(lesson.recall.length >= 4);
+    assert.equal(lesson.quiz.length, 5);
+    assert.ok(lesson.writing.length >= 4);
+    assert.ok(lesson.words.every(w => !w[3].startsWith('từ vựng HSK 2')));
+  }
+  assert.equal(course.lessons.reduce((n,x)=>n+x.grammar.length,0),45);
+  assert.equal(course.lessons.reduce((n,x)=>n+x.words.length,0),200);
+});
+
+test('HSK 2 uses its own purple theme while sharing HSK 1 audio and handwriting handlers', () => {
+  assert.match(script, /#6d28d9/);
+  assert.match(script, /#4c1d95/);
+  assert.match(script, /#f5f3ff/);
+  assert.match(script, /#ddd6fe/);
+  assert.match(script, /data-course-play-all/);
+  assert.match(script, /window\.speakAuto\(/);
+  assert.match(script, /window\.__BVTMenu18OpenWriting\(/);
+  assert.match(script, /data-listen-answer/);
+  assert.match(script, /currentRecall\[Number\(input\.dataset\.recall\)\]\[1\]/);
+  assert.match(script, /currentQuiz\[Number\(a\.closest/);
+});
+
+test('HSK 2 is packaged and precached for first-load and offline use', () => {
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-all-lessons-20261217a/);
+  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
+  assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
+  assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
+});

@@ -37,7 +37,7 @@
 15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
 16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
 17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
-18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9; HSK 1 hiện có đầy đủ 15 bài theo thứ tự New HSK Course 1. Mỗi bài dùng chung giao diện và cấu trúc 11 phần đã chốt ở Bài 1: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. Toàn bộ 300 mục từ vựng HSK 1 được phân bổ và liên kết theo ID dữ liệu BVT; phần giải thích, hội thoại, bài đọc và câu hỏi được biên soạn mới bằng tiếng Việt.
+18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1 và HSK 2 đều có đủ 15 bài theo thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. HSK 1 giữ tông xanh ngọc; HSK 2 dùng bảng màu tím riêng.
 
 ---
 
@@ -45,6 +45,7 @@
 
 - **Từ điển CVDICT (`data/cvdict-vi-2024-tones-122523.json`):** 122.523 mục từ điển tiếng Trung – Pinyin – nghĩa tiếng Việt, được tải riêng và lưu cache trên thiết bị qua Service Worker/IndexedDB.
 - **Từ vựng HSK 3.0 (`data/hsk-3.0-cti-2026-12-05.json`, `hsk-dictionary.js`):** Snapshot đề cương HSK 3.0 của CTI gồm 11.000 mục, phân loại theo cấp độ HSK và đối chiếu nghĩa chính xác với CVDICT. Xem chi tiết tại [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
+- **Giáo trình HSK 3.0 (`data/hsk1-course-lessons.json`, `data/hsk2-course-lessons.json`, `menu18-hsk-course.js`):** HSK 1 gồm 15 bài/300 từ; HSK 2 gồm 15 bài/200 từ mới, 45 điểm ngôn ngữ được triển khai theo bài, giao diện tím riêng, audio phát âm và luyện viết qua Menu 7. Dữ liệu HSK 2 được precache để mở bài khi offline.
 - **Ngữ pháp HSK 3.0 (`data/hsk-grammar-3.0-cti-2026-12-10.json`, `data/menu1-grammar-593-vi.json`, `hsk-grammar-browser.js`):** Bộ dữ liệu 593 cấu trúc ngữ pháp HSK 3.0 kèm giải thích tiếng Việt, Pinyin và câu ví dụ. Xem chi tiết tại [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
 
 ---
@@ -119,7 +120,7 @@ python3 -m py_compile tools/*.py
 | `index.html` | Điểm vào chính của ứng dụng (giao diện 18 menu và logic trình duyệt). |
 | `hsk-dictionary.js` | Bộ duyệt, lọc và hiển thị từ vựng HSK 3.0 tại Menu 1.2 (kèm nút tra từ điển và Hỏi AI). |
 | `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Bộ duyệt và lọc 593 cấu trúc ngữ pháp HSK 3.0 tại Menu 1.3. |
-| `menu18-hsk-course.js` | Runtime riêng cho giao diện cấp độ và bài học thử nghiệm Menu 18 – GIÁO TRÌNH HSK 3.0. |
+| `menu18-hsk-course.js` | Runtime cho giao diện cấp độ HSK 1–2 và các bài học Menu 18 – GIÁO TRÌNH HSK 3.0. |
 | `menu3-pinyin-fix-v42.10.24.js` | Runtime hỗ trợ Menu 3 (dịch nhanh và Pinyin; giữ nguyên mã định danh tệp riêng). |
 | `bvt-ai-chat-widget.js` | Widget AI chat đa năng trên trình duyệt. |
 | `bvt-ai-chat-worker.js`, `wrangler.toml` | Cloudflare Worker xử lý yêu cầu AI ở phía máy chủ. |

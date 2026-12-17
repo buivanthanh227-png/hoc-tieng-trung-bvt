@@ -33,7 +33,7 @@ jobs:
       - name: Menu 18 HSK course regression
         run: |
           node --check menu18-hsk-course.js
-          node --test qa-tests/menu18-course.test.cjs
+          node --test qa-tests/*.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
@@ -52,6 +52,7 @@ jobs:
           cp data/hsk-grammar-3.0-cti-2026-12-10.json site/data/
           cp data/menu1-grammar-593-vi.json site/data/
           cp data/hsk1-course-lessons.json site/data/
+          cp data/hsk2-course-lessons.json site/data/
           for worker in asr-worker.js asr-voice-worker.js asr-cloudflare-worker.js ocr-worker.js; do
             [ -f "$worker" ] && cp "$worker" site/ || true
           done
@@ -66,6 +67,7 @@ jobs:
           test -f site/data/hsk-grammar-3.0-cti-2026-12-10.json && echo "grammar data OK"
           test -f site/data/menu1-grammar-593-vi.json && echo "Vietnamese grammar data OK"
           test -f site/data/hsk1-course-lessons.json && echo "HSK 1 lesson data OK"
+          test -f site/data/hsk2-course-lessons.json && echo "HSK 2 lesson data OK"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
