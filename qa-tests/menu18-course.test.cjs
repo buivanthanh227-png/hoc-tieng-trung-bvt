@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217o'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217p'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -67,7 +67,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217o'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217p'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -90,7 +90,7 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
   assert.ok(script.includes("const writingPart=active==='1'&&activeLessonNumber===1?8:9"));
   assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
-  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
+  assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
 });
 
@@ -151,7 +151,7 @@ test('New HSK 1 lessons provide audio, handwriting, live recall and graded liste
   assert.ok(script.includes('currentRecall[Number(input.dataset.recall)][1]'));
   assert.ok(script.includes('currentQuiz[Number(a.closest'));
   assert.ok(script.includes('data-open-lesson'));
-  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261217f'"));
+  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261217g'"));
 });
 test('All lesson data is stored separately from protected HSK source snapshots', () => {
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
@@ -164,4 +164,58 @@ test('Lesson clicks are not mistaken for level selection because the panel also 
   assert.ok(!script.includes("const l=target.closest('[data-level]');if(l){choose(l.dataset.level);return;}"));
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
   assert.ok(script.includes("const rawTarget=e.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
+});
+
+test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
+  assert.ok(script.includes('AI Xiǎoyǔ, nǐ hǎo!'));
+  assert.ok(script.includes('你 (nǐ)'));
+  assert.ok(script.includes('学生们 (xuéshengmen)'));
+  assert.ok(script.includes('你 (nǐ)、好 (hǎo)'));
+  assert.ok(script.includes("['Xin chào','你好','nǐ hǎo']"));
+  for (const lesson of courseData.lessons) {
+    assert.ok(lesson.titlePinyin);
+    assert.equal(lesson.goalsPinyin.length, lesson.goals.length);
+    for (const grammar of lesson.grammar) {
+      if (/[\u3400-\u9fff]/.test(grammar.title || '')) assert.ok(grammar.titlePinyin);
+      if (/[\u3400-\u9fff]/.test(grammar.note || '')) assert.ok(grammar.notePinyin);
+      if (/[\u3400-\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
+      if (/[\u3400-\u9fff]/.test(grammar.vi || '')) assert.ok(grammar.viPinyin);
+    }
+    for (const item of lesson.pronunciation) {
+      if (/[\u3400-\u9fff]/.test(item[1] || '')) assert.ok(item[6]);
+      if (/[\u3400-\u9fff]/.test(item[2] || '')) assert.ok(item[5]);
+      if (/[\u3400-\u9fff]/.test(item[4] || '')) assert.ok(item[7]);
+    }
+    for (const dialogue of lesson.dialogues) {
+      if (/[\u3400-\u9fff]/.test(dialogue.title || '')) assert.ok(dialogue.titlePinyin);
+      for (const line of dialogue.lines) {
+      if (/[\u3400-\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
+      if (/[\u3400-\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
+      if (/[\u3400-\u9fff]/.test(line[3] || '')) assert.ok(line[5]);
+      }
+    }
+    assert.ok(lesson.listening.py);
+    if (/[\u3400-\u9fff]/.test(lesson.listening.question || '')) assert.ok(lesson.listening.questionPinyin);
+    if (/[\u3400-\u9fff]/.test(lesson.listening.why || '')) assert.ok(lesson.listening.whyPinyin);
+    for (let i=0;i<lesson.listening.options.length;i++) if (/[\u3400-\u9fff]/.test(lesson.listening.options[i] || '')) assert.ok(lesson.listening.optionsPinyin[i]);
+    assert.ok(lesson.reading.py);
+    if (/[\u3400-\u9fff]/.test(lesson.reading.title || '')) assert.ok(lesson.reading.titlePinyin);
+    if (/[\u3400-\u9fff]/.test(lesson.reading.vi || '')) assert.ok(lesson.reading.viPinyin);
+    for (const item of lesson.recall) {
+      if (/[\u3400-\u9fff]/.test(item[0] || '')) assert.ok(item[3]);
+      if (/[\u3400-\u9fff]/.test(item[1] || '')) assert.ok(item[2]);
+    }
+    for (const q of lesson.quiz) {
+      if (/[\u3400-\u9fff]/.test(q[0] || '')) assert.ok(q[4]);
+      for (let i=0;i<q[1].length;i++) if (/[\u3400-\u9fff]/.test(q[1][i] || '')) assert.ok(q[5][i]);
+      if (/[\u3400-\u9fff]/.test(q[3] || '')) assert.ok(q[6]);
+    }
+    for (let i=0;i<lesson.writing.length;i++) assert.ok(lesson.writingPinyin[i]);
+  }
+});
+
+test('Every HSK lesson view offers direct navigation to the next lesson', () => {
+  assert.ok(script.includes("function navActions(){const last=activeLessonNumber>=15"));
+  assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(activeLessonNumber<15)open(activeLessonNumber+1);return;}"));
+  assert.ok(script.includes('course-footer') && script.includes("'+navActions()+'"));
 });
