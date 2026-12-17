@@ -14,7 +14,7 @@ const data = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217e'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -61,7 +61,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217e'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
 });
@@ -100,4 +100,12 @@ test('Lesson 2 offers one full vocabulary audio control and lesson 5 offers one 
 
 test('Lesson 7 offers full-section audio playback', () => {
   assert.ok(script.includes('data-course-play-text="妈种麻，我放马。马吃麻，妈骂马。"'));
+});
+
+test('Lesson header uses a compact light surface with unified readable blue text and larger part navigation labels', () => {
+  assert.ok(script.includes('background:linear-gradient(135deg,#eff6ff,#f8fbff)'));
+  assert.ok(script.includes('color:#1e3a8a!important;-webkit-text-fill-color:#1e3a8a!important'));
+  assert.ok(script.includes('padding:8px 10px;border:1px solid #bfdbfe;border-radius:9px'));
+  assert.ok(script.includes('.course-part-nav button{font-size:12px;min-height:36px}'));
+  assert.ok(script.includes('.course-part-nav button{font-size:11px;padding:6px 2px}'));
 });
