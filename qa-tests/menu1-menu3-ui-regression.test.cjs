@@ -16,6 +16,21 @@ test('Menu 1 field order and tone controls', () => {
  for(let n=1;n<=5;n++)assert.ok(html.includes('data-dict-tone="'+n+'"'));
 });
 
+test('Menu 1.1 dictionary cards add an Ask AI action that sends the selected entry to the general AI chat',()=>{
+ assert.ok(html.includes('data-related="\${i}"'));
+ assert.ok(html.includes('data-dict-ask-ai="\${i}"'));
+ assert.ok(html.indexOf('data-dict-ask-ai="\${i}"')>html.indexOf('data-related="\${i}"'));
+ assert.ok(html.includes('function askDictionaryAi(row)'));
+ assert.ok(html.includes("e.target.closest('[data-dict-ask-ai]')"));
+ assert.ok(html.includes('target.BVTAiChat.ask(prompt)'));
+ assert.ok(html.includes('Chữ Hán giản thể:'));
+ assert.ok(html.includes('Chữ Hán phồn thể:'));
+ assert.ok(html.includes('Pinyin:'));
+ assert.ok(html.includes('Nghĩa tiếng Việt:'));
+ assert.ok(html.includes('Đã gửi câu hỏi cách dùng từ sang AI chat.'));
+ assert.ok(html.includes('grid-template-columns:repeat(6,minmax(0,1fr))!important'));
+});
+ 
 test('Menu 1 removes the duplicate total from the title and keeps the lower loaded-count status',()=>{
  assert.doesNotMatch(html,/Tổng số từ vựng:/);
  assert.doesNotMatch(html,/id="count-pill"|bvt-dictionary-count-placement/);

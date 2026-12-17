@@ -18,7 +18,7 @@
 Ứng dụng gồm **17 menu** độc lập, người học có thể chọn công cụ theo nhu cầu mà không bắt buộc đi theo một lộ trình tuyến tính:
 
 1. **Từ điển tiếng Trung (Menu 1):**
-   - **1.1 Tra cứu từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt từ bộ dữ liệu CVDICT; hỗ trợ phát âm, xem nét viết và phân tích bộ thủ/thành phần chữ.
+   - **1.1 Tra cứu từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt từ bộ dữ liệu CVDICT; hỗ trợ phát âm, xem nét viết và phân tích bộ thủ/thành phần chữ. Mỗi thẻ từ có nút **`Hỏi AI về cách dùng`** bên cạnh **`Liên kết từ vựng`**, tự mở và gửi câu hỏi kèm ngữ cảnh từ đang chọn đến AI chat đa năng.
    - **1.2 Từ vựng HSK 3.0:** Duyệt và lọc từ vựng theo cấp độ HSK, xem Pinyin và nghĩa tiếng Việt; mỗi từ đều có nút **`TRA TRONG TỪ ĐIỂN`** và nút **`Hỏi AI về cách dùng`** để mở nhanh AI chat đa năng kèm ngữ cảnh của từ đang chọn.
    - **1.3 Ngữ pháp HSK 3.0:** Tra cứu 593 cấu trúc ngữ pháp theo đề cương CTI, lọc theo cấp độ/nhóm, xem ví dụ kèm Pinyin và bản dịch tiếng Việt, đồng thời có nút **`Hỏi AI về cách dùng`**.
 2. **Nhận diện chữ Hán bằng hình ảnh:** Trích xuất chữ Trung từ ảnh bằng OCR, tách từ gợi ý kèm Pinyin/nghĩa và hỗ trợ luyện viết/nghe phát âm.
@@ -54,6 +54,7 @@
 
 - **AI chat đa năng:** Trả lời các câu hỏi tự do về tiếng Trung, từ vựng, ngữ pháp và cách diễn đạt; hỗ trợ đính kèm ảnh/tệp (tối đa 3 tệp). Lịch sử hội thoại được lưu cục bộ trên trình duyệt (`localStorage`).
 - **Hỏi AI về ngữ pháp (Menu 1.3):** Khi bấm nút `Hỏi AI về cách dùng` ở một cấu trúc ngữ pháp, ứng dụng tự động mở AI chat đa năng và điền sẵn câu hỏi kèm cấu trúc, Pinyin, nghĩa và cấp độ HSK.
+- **Hỏi AI về cách dùng từ điển (Menu 1.1):** Khi bấm nút `Hỏi AI về cách dùng` trên một thẻ từ điển, ứng dụng tự động mở AI chat đa năng và gửi ngay câu hỏi kèm chữ Hán giản thể/phồn thể, Pinyin, nghĩa và thông tin HSK của đúng mục từ đang chọn.
 - **Hỏi AI về cách dùng từ vựng (Menu 1.2):** Khi bấm nút `Hỏi AI về cách dùng` ở một từ vựng HSK, ứng dụng tự động mở AI chat đa năng và điền sẵn yêu cầu giải thích cách dùng, ngữ cảnh thực tế, lỗi thường gặp, câu ví dụ kèm Pinyin/nghĩa và phân biệt từ gần nghĩa (nếu có) dựa trên đúng bản ghi từ vựng đang chọn.
 
 **Cấu hình & bảo mật AI:**
@@ -70,6 +71,7 @@
    - Trên Android (Chrome): chọn **Cài đặt ứng dụng** hoặc **Thêm vào màn hình chính**.
 3. **Tra cứu & học tập:**
    - Chọn **Menu 1** để tra từ điển (1.1), duyệt từ vựng HSK 3.0 (1.2) hoặc tra 593 cấu trúc ngữ pháp HSK 3.0 (1.3).
+   - Tại Menu 1.1, bấm **`Hỏi AI về cách dùng`** ngay cạnh **`Liên kết từ vựng`** trên thẻ từ để gửi câu hỏi trực tiếp đến AI chat đa năng.
    - Tại Menu 1.2, bấm **`TRA TRONG TỪ ĐIỂN`** để xem chi tiết từ trong từ điển, hoặc bấm **`Hỏi AI về cách dùng`** để mở AI chat đa năng với ngữ cảnh của từ đó.
    - Tại Menu 1.3, bấm **`Hỏi AI về cách dùng`** để hỏi AI về cấu trúc ngữ pháp đang xem.
    - Chọn các menu 2–17 để nhận diện ảnh OCR, dịch nhanh, luyện viết, luyện đọc, nghe Pinyin hoặc quản lý tài liệu cá nhân.
