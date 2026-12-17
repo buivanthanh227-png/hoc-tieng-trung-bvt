@@ -23,7 +23,9 @@
           "她请我们吃了北京烤鸭。",
           "bāngmáng",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Tā qǐng wǒmen chī le Běijīng kǎoyā."
+          "Tā qǐng wǒmen chī le Běijīng kǎoyā.",
+          "",
+          ""
         ],
         [
           "不好意思 bù hǎoyìsi",
@@ -31,7 +33,9 @@
           "她已经到北京了。",
           "bù hǎoyìsi",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Tā yǐjīng dào Běijīng le."
+          "Tā yǐjīng dào Běijīng le.",
+          "",
+          ""
         ],
         [
           "次 cì",
@@ -39,7 +43,9 @@
           "我有时不太懂她的意思。",
           "cì",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Wǒ yǒushí bú tài dǒng tā de yìsi."
+          "Wǒ yǒushí bú tài dǒng tā de yìsi.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -49,7 +55,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "她请我们吃了北京烤鸭。",
           "py": "Tā qǐng wǒmen chī le Běijīng kǎoyā.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "le"
         },
         {
           "id": 0,
@@ -57,7 +64,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "她已经到北京了。",
           "py": "Tā yǐjīng dào Běijīng le.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "qǐng"
         },
         {
           "id": 0,
@@ -65,7 +73,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我有时不太懂她的意思。",
           "py": "Wǒ yǒushí bú tài dǒng tā de yìsi.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "gěi"
         }
       ],
       "dialogues": [
@@ -77,21 +86,24 @@
               "王老师，我们已经到北京了。",
               "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le.",
               "Thưa cô Vương, chúng em đã đến Bắc Kinh rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "王老师",
               "太好了！谁来接你们？",
               "Tài hǎo le! Shéi lái jiē nǐmen?",
               "Tốt quá! Ai đến đón các em?",
-              "Wáng lǎoshī"
+              "Wáng lǎoshī",
+              ""
             ],
             [
               "小安",
               "您姐姐来接我们，还请我们吃了北京烤鸭。",
               "Nín jiějie lái jiē wǒmen, hái qǐng wǒmen chī le Běijīng kǎoyā.",
               "Chị cô đến đón và còn mời chúng em ăn vịt quay Bắc Kinh.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -103,21 +115,24 @@
               "王老师，我们已经到北京了。",
               "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le.",
               "Thưa cô Vương, chúng em đã đến Bắc Kinh rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "王老师",
               "太好了！谁来接你们？",
               "Tài hǎo le! Shéi lái jiē nǐmen?",
               "Tốt quá! Ai đến đón các em?",
-              "Wáng lǎoshī"
+              "Wáng lǎoshī",
+              ""
             ],
             [
               "小安",
               "您姐姐来接我们，还请我们吃了北京烤鸭。",
               "Nín jiějie lái jiē wǒmen, hái qǐng wǒmen chī le Běijīng kǎoyā.",
               "Chị cô đến đón và còn mời chúng em ăn vịt quay Bắc Kinh.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -129,21 +144,24 @@
               "王老师，我们已经到北京了。",
               "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le.",
               "Thưa cô Vương, chúng em đã đến Bắc Kinh rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "王老师",
               "太好了！谁来接你们？",
               "Tài hǎo le! Shéi lái jiē nǐmen?",
               "Tốt quá! Ai đến đón các em?",
-              "Wáng lǎoshī"
+              "Wáng lǎoshī",
+              ""
             ],
             [
               "小安",
               "您姐姐来接我们，还请我们吃了北京烤鸭。",
               "Nín jiějie lái jiē wǒmen, hái qǐng wǒmen chī le Běijīng kǎoyā.",
               "Chị cô đến đón và còn mời chúng em ăn vịt quay Bắc Kinh.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -371,7 +389,7 @@
           "trạm; bến"
         ]
       ],
-      "titlePinyin": "Tā qǐng wǒmen chī le Běijīng kǎoyā",
+      "titlePinyin": "tā qǐng wǒmen chī le Běijīng kǎoyā",
       "goalsPinyin": [
         "",
         "",
@@ -404,7 +422,9 @@
           "公交车站离北大很远。",
           "a",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Gōngjiāochē zhàn lí běi dà hěn yuǎn."
+          "Gōngjiāochē zhàn lí běi dà hěn yuǎn.",
+          "",
+          ""
         ],
         [
           "别1 bié",
@@ -412,7 +432,9 @@
           "我们还是打车去吧。",
           "bié",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Wǒmen háishi dǎchē qù ba."
+          "Wǒmen háishi dǎchē qù ba.",
+          "",
+          ""
         ],
         [
           "车站 chēzhàn",
@@ -420,7 +442,9 @@
           "别忘了带门票。",
           "chēzhàn",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Bié wàng le dài ménpiào."
+          "Bié wàng le dài ménpiào.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -430,7 +454,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "公交车站离北大很远。",
           "py": "Gōngjiāochē zhàn lí běi dà hěn yuǎn.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "háishi ba"
         },
         {
           "id": 0,
@@ -438,7 +463,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我们还是打车去吧。",
           "py": "Wǒmen háishi dǎchē qù ba.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "bié"
         },
         {
           "id": 0,
@@ -446,7 +472,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "别忘了带门票。",
           "py": "Bié wàng le dài ménpiào.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "wàn"
         }
       ],
       "dialogues": [
@@ -458,21 +485,24 @@
               "公交车站离北大远吗？",
               "Gōngjiāochē zhàn lí Běidà yuǎn ma?",
               "Bến xe buýt có xa Đại học Bắc Kinh không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "有点儿远，我们还是打车去吧。",
               "Yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba.",
               "Hơi xa, hay là chúng ta đi taxi nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好啊，我已经买好票了。",
               "Hǎo a, wǒ yǐjīng mǎi hǎo piào le.",
               "Được đó, tôi đã mua vé rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -484,21 +514,24 @@
               "公交车站离北大远吗？",
               "Gōngjiāochē zhàn lí Běidà yuǎn ma?",
               "Bến xe buýt có xa Đại học Bắc Kinh không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "有点儿远，我们还是打车去吧。",
               "Yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba.",
               "Hơi xa, hay là chúng ta đi taxi nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好啊，我已经买好票了。",
               "Hǎo a, wǒ yǐjīng mǎi hǎo piào le.",
               "Được đó, tôi đã mua vé rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -510,21 +543,24 @@
               "公交车站离北大远吗？",
               "Gōngjiāochē zhàn lí Běidà yuǎn ma?",
               "Bến xe buýt có xa Đại học Bắc Kinh không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "有点儿远，我们还是打车去吧。",
               "Yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba.",
               "Hơi xa, hay là chúng ta đi taxi nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好啊，我已经买好票了。",
               "Hǎo a, wǒ yǐjīng mǎi hǎo piào le.",
               "Được đó, tôi đã mua vé rồi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -770,7 +806,7 @@
           "xa"
         ]
       ],
-      "titlePinyin": "Háishi dǎchē qù běi dà ba",
+      "titlePinyin": "háishi dǎchē qù běi dà ba",
       "goalsPinyin": [
         "",
         "",
@@ -803,7 +839,9 @@
           "我想去西安旅游。",
           "chūqù",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒ xiǎng qù xī ān lǚyóu."
+          "Wǒ xiǎng qù xī ān lǚyóu.",
+          "",
+          ""
         ],
         [
           "回来 huílái",
@@ -811,7 +849,9 @@
           "你为什么这么累？",
           "huílái",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Nǐ wèi shénme zhème lèi?"
+          "Nǐ wèi shénme zhème lèi?",
+          "",
+          ""
         ],
         [
           "回去 huíqù",
@@ -819,7 +859,9 @@
           "我回来以后给你打电话。",
           "huíqù",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Wǒ huílái yǐhòu gěi nǐ dǎ diànhuà."
+          "Wǒ huílái yǐhòu gěi nǐ dǎ diànhuà.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -829,7 +871,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我想去西安旅游。",
           "py": "Wǒ xiǎng qù xī ān lǚyóu.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "xiǎng"
         },
         {
           "id": 0,
@@ -837,7 +880,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "你为什么这么累？",
           "py": "Nǐ wèi shénme zhème lèi?",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "wán"
         },
         {
           "id": 0,
@@ -845,7 +889,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我回来以后给你打电话。",
           "py": "Wǒ huílái yǐhòu gěi nǐ dǎ diànhuà.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "zìjǐ"
         }
       ],
       "dialogues": [
@@ -857,21 +902,24 @@
               "你为什么想去西安？",
               "Nǐ wèishénme xiǎng qù Xī’ān?",
               "Vì sao bạn muốn đi Tây An?",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我想看看那里的历史，也想吃当地的面。",
               "Wǒ xiǎng kànkan nàli de lìshǐ, yě xiǎng chī dāngdì de miàn.",
               "Tôi muốn xem lịch sử nơi đó và ăn mì địa phương.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "回来以后，给我介绍一下吧。",
               "Huílái yǐhòu, gěi wǒ jièshào yíxià ba.",
               "Khi về, hãy kể cho tôi nghe nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         },
@@ -883,21 +931,24 @@
               "你为什么想去西安？",
               "Nǐ wèishénme xiǎng qù Xī’ān?",
               "Vì sao bạn muốn đi Tây An?",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我想看看那里的历史，也想吃当地的面。",
               "Wǒ xiǎng kànkan nàli de lìshǐ, yě xiǎng chī dāngdì de miàn.",
               "Tôi muốn xem lịch sử nơi đó và ăn mì địa phương.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "回来以后，给我介绍一下吧。",
               "Huílái yǐhòu, gěi wǒ jièshào yíxià ba.",
               "Khi về, hãy kể cho tôi nghe nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         },
@@ -909,21 +960,24 @@
               "你为什么想去西安？",
               "Nǐ wèishénme xiǎng qù Xī’ān?",
               "Vì sao bạn muốn đi Tây An?",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我想看看那里的历史，也想吃当地的面。",
               "Wǒ xiǎng kànkan nàli de lìshǐ, yě xiǎng chī dāngdì de miàn.",
               "Tôi muốn xem lịch sử nơi đó và ăn mì địa phương.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "回来以后，给我介绍一下吧。",
               "Huílái yǐhòu, gěi wǒ jièshào yíxià ba.",
               "Khi về, hãy kể cho tôi nghe nhé.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         }
@@ -1151,7 +1205,7 @@
           "bản thân"
         ]
       ],
-      "titlePinyin": "Wǒ xiǎng qù xī ān lǚyóu",
+      "titlePinyin": "wǒ xiǎng qù xī ān lǚyóu",
       "goalsPinyin": [
         "",
         "",
@@ -1184,7 +1238,9 @@
           "因为这件衣服是红色的，所以我想试一试。",
           "báisè",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Yīnwèi zhè jiàn yīfu shì hóngsè de, suǒyǐ wǒ xiǎng shì yī shì."
+          "Yīnwèi zhè jiàn yīfu shì hóngsè de, suǒyǐ wǒ xiǎng shì yī shì.",
+          "",
+          ""
         ],
         [
           "过 guo",
@@ -1192,7 +1248,9 @@
           "你穿白色的很好看。",
           "guo",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Nǐ chuān báisè de hěn hǎokàn."
+          "Nǐ chuān báisè de hěn hǎokàn.",
+          "",
+          ""
         ],
         [
           "黑色 hēisè",
@@ -1200,7 +1258,9 @@
           "绿色比黑色更漂亮吗？",
           "hēisè",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Lǜsè bǐ hēisè gèng piàoliang ma?"
+          "Lǜsè bǐ hēisè gèng piàoliang ma?",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -1210,7 +1270,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "因为这件衣服是红色的，所以我想试一试。",
           "py": "Yīnwèi zhè jiàn yīfu shì hóngsè de, suǒyǐ wǒ xiǎng shì yī shì.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "yīnwèi suǒyǐ"
         },
         {
           "id": 0,
@@ -1218,7 +1279,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "你穿白色的很好看。",
           "py": "Nǐ chuān báisè de hěn hǎokàn.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "de"
         },
         {
           "id": 0,
@@ -1226,7 +1288,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "绿色比黑色更漂亮吗？",
           "py": "Lǜsè bǐ hēisè gèng piàoliang ma?",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "gèng"
         }
       ],
       "dialogues": [
@@ -1238,21 +1301,24 @@
               "你想试哪一条裤子？",
               "Nǐ xiǎng shì nǎ yì tiáo kùzi?",
               "Bạn muốn thử chiếc quần nào?",
-              "diàn yuán"
+              "diàn yuán",
+              ""
             ],
             [
               "小安",
               "我想试红色的。",
               "Wǒ xiǎng shì hóngsè de.",
               "Tôi muốn thử chiếc màu đỏ.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "因为红色很适合你，所以我也觉得好看。",
               "Yīnwèi hóngsè hěn shìhé nǐ, suǒyǐ wǒ yě juéde hǎokàn.",
               "Vì màu đỏ rất hợp với bạn nên tôi cũng thấy đẹp.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         },
@@ -1264,21 +1330,24 @@
               "你想试哪一条裤子？",
               "Nǐ xiǎng shì nǎ yì tiáo kùzi?",
               "Bạn muốn thử chiếc quần nào?",
-              "diàn yuán"
+              "diàn yuán",
+              ""
             ],
             [
               "小安",
               "我想试红色的。",
               "Wǒ xiǎng shì hóngsè de.",
               "Tôi muốn thử chiếc màu đỏ.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "因为红色很适合你，所以我也觉得好看。",
               "Yīnwèi hóngsè hěn shìhé nǐ, suǒyǐ wǒ yě juéde hǎokàn.",
               "Vì màu đỏ rất hợp với bạn nên tôi cũng thấy đẹp.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         },
@@ -1290,21 +1359,24 @@
               "你想试哪一条裤子？",
               "Nǐ xiǎng shì nǎ yì tiáo kùzi?",
               "Bạn muốn thử chiếc quần nào?",
-              "diàn yuán"
+              "diàn yuán",
+              ""
             ],
             [
               "小安",
               "我想试红色的。",
               "Wǒ xiǎng shì hóngsè de.",
               "Tôi muốn thử chiếc màu đỏ.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "因为红色很适合你，所以我也觉得好看。",
               "Yīnwèi hóngsè hěn shìhé nǐ, suǒyǐ wǒ yě juéde hǎokàn.",
               "Vì màu đỏ rất hợp với bạn nên tôi cũng thấy đẹp.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ]
           ]
         }
@@ -1532,7 +1604,7 @@
           "bởi vì"
         ]
       ],
-      "titlePinyin": "Nǐ chuān hóngsè de hěn hǎokàn",
+      "titlePinyin": "nǐ chuān hóngsè de hěn hǎokàn",
       "goalsPinyin": [
         "",
         "",
@@ -1565,7 +1637,9 @@
           "我第一次去中国朋友家。",
           "děng",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒ dì yí cì qù Zhōngguó péngyou jiā."
+          "Wǒ dì yí cì qù Zhōngguó péngyou jiā.",
+          "",
+          ""
         ],
         [
           "跟 gēn",
@@ -1573,7 +1647,9 @@
           "爷爷奶奶在楼上等我们。",
           "gēn",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Yéye nǎinai zài lóu shàng děng wǒmen."
+          "Yéye nǎinai zài lóu shàng děng wǒmen.",
+          "",
+          ""
         ],
         [
           "进来 jìnlái",
@@ -1581,7 +1657,9 @@
           "礼物准备好了吗？",
           "jìnlái",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Lǐwù zhǔnbèi hǎo le ma?"
+          "Lǐwù zhǔnbèi hǎo le ma?",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -1591,7 +1669,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我第一次去中国朋友家。",
           "py": "Wǒ dì yí cì qù Zhōngguó péngyou jiā.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "lái qù"
         },
         {
           "id": 0,
@@ -1599,7 +1678,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "爷爷奶奶在楼上等我们。",
           "py": "Yéye nǎinai zài lóu shàng děng wǒmen.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "gēn"
         },
         {
           "id": 0,
@@ -1607,7 +1687,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "礼物准备好了吗？",
           "py": "Lǐwù zhǔnbèi hǎo le ma?",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "yíhuìr"
         }
       ],
       "dialogues": [
@@ -1619,21 +1700,24 @@
               "这是我第一次来你家。",
               "Zhè shì wǒ dì-yī cì lái nǐ jiā.",
               "Đây là lần đầu tôi đến nhà bạn.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "欢迎！爷爷奶奶在楼上。",
               "Huānyíng! Yéye nǎinai zài lóushàng.",
               "Hoan nghênh! Ông bà đang ở trên tầng.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我给他们准备了一份礼物。",
               "Wǒ gěi tāmen zhǔnbèi le yí fèn lǐwù.",
               "Tôi đã chuẩn bị một món quà cho ông bà.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -1645,21 +1729,24 @@
               "这是我第一次来你家。",
               "Zhè shì wǒ dì-yī cì lái nǐ jiā.",
               "Đây là lần đầu tôi đến nhà bạn.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "欢迎！爷爷奶奶在楼上。",
               "Huānyíng! Yéye nǎinai zài lóushàng.",
               "Hoan nghênh! Ông bà đang ở trên tầng.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我给他们准备了一份礼物。",
               "Wǒ gěi tāmen zhǔnbèi le yí fèn lǐwù.",
               "Tôi đã chuẩn bị một món quà cho ông bà.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -1671,21 +1758,24 @@
               "这是我第一次来你家。",
               "Zhè shì wǒ dì-yī cì lái nǐ jiā.",
               "Đây là lần đầu tôi đến nhà bạn.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "欢迎！爷爷奶奶在楼上。",
               "Huānyíng! Yéye nǎinai zài lóushàng.",
               "Hoan nghênh! Ông bà đang ở trên tầng.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我给他们准备了一份礼物。",
               "Wǒ gěi tāmen zhǔnbèi le yí fèn lǐwù.",
               "Tôi đã chuẩn bị một món quà cho ông bà.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -1931,7 +2021,7 @@
           "đi; đi bộ"
         ]
       ],
-      "titlePinyin": "Dì yí cì qù Zhōngguó péngyou jiā",
+      "titlePinyin": "dì yí cì qù Zhōngguó péngyou jiā",
       "goalsPinyin": [
         "",
         "",
@@ -1964,7 +2054,9 @@
           "祝你生日快乐！",
           "cháng",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Zhù nǐ shēngrì kuàilè!"
+          "Zhù nǐ shēngrì kuàilè!",
+          "",
+          ""
         ],
         [
           "床 chuáng",
@@ -1972,7 +2064,9 @@
           "请打开蛋糕旁边的礼物。",
           "chuáng",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Qǐng dǎkāi dàngāo pángbiān de lǐwù."
+          "Qǐng dǎkāi dàngāo pángbiān de lǐwù.",
+          "",
+          ""
         ],
         [
           "打开 dǎkāi",
@@ -1980,7 +2074,9 @@
           "这张画是我自己画的。",
           "dǎkāi",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Zhè zhāng huà shì wǒ zìjǐ huà de."
+          "Zhè zhāng huà shì wǒ zìjǐ huà de.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -1990,7 +2086,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "祝你生日快乐！",
           "py": "Zhù nǐ shēngrì kuàilè!",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "wàng le"
         },
         {
           "id": 0,
@@ -1998,7 +2095,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "请打开蛋糕旁边的礼物。",
           "py": "Qǐng dǎkāi dàngāo pángbiān de lǐwù.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "dǎkāi"
         },
         {
           "id": 0,
@@ -2018,21 +2116,24 @@
               "小雪，生日快乐！",
               "Xiǎoxuě, shēngrì kuàilè!",
               "Tiểu Tuyết, chúc mừng sinh nhật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "小雪",
               "谢谢！你怎么还带了画？",
               "Xièxie! Nǐ zěnme hái dài le huà?",
               "Cảm ơn! Sao bạn còn mang tranh đến?",
-              "Xiǎo Xuě"
+              "Xiǎo Xuě",
+              ""
             ],
             [
               "小安",
               "这是我自己画的，希望你喜欢。",
               "Zhè shì wǒ zìjǐ huà de, xīwàng nǐ xǐhuan.",
               "Đây là tranh tôi tự vẽ, mong bạn thích.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2044,21 +2145,24 @@
               "小雪，生日快乐！",
               "Xiǎoxuě, shēngrì kuàilè!",
               "Tiểu Tuyết, chúc mừng sinh nhật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "小雪",
               "谢谢！你怎么还带了画？",
               "Xièxie! Nǐ zěnme hái dài le huà?",
               "Cảm ơn! Sao bạn còn mang tranh đến?",
-              "Xiǎo Xuě"
+              "Xiǎo Xuě",
+              ""
             ],
             [
               "小安",
               "这是我自己画的，希望你喜欢。",
               "Zhè shì wǒ zìjǐ huà de, xīwàng nǐ xǐhuan.",
               "Đây là tranh tôi tự vẽ, mong bạn thích.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2070,21 +2174,24 @@
               "小雪，生日快乐！",
               "Xiǎoxuě, shēngrì kuàilè!",
               "Tiểu Tuyết, chúc mừng sinh nhật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "小雪",
               "谢谢！你怎么还带了画？",
               "Xièxie! Nǐ zěnme hái dài le huà?",
               "Cảm ơn! Sao bạn còn mang tranh đến?",
-              "Xiǎo Xuě"
+              "Xiǎo Xuě",
+              ""
             ],
             [
               "小安",
               "这是我自己画的，希望你喜欢。",
               "Zhè shì wǒ zìjǐ huà de, xīwàng nǐ xǐhuan.",
               "Đây là tranh tôi tự vẽ, mong bạn thích.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -2306,7 +2413,7 @@
           "cá"
         ]
       ],
-      "titlePinyin": "Xiǎo Xuě, shēngrì kuàilè!",
+      "titlePinyin": "Xiǎo Xuě shēngrì kuàilè",
       "goalsPinyin": [
         "",
         "",
@@ -2339,7 +2446,9 @@
           "他篮球打得很好。",
           "àihào",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Tā lánqiú dǎ de hěn hǎo."
+          "Tā lánqiú dǎ de hěn hǎo.",
+          "",
+          ""
         ],
         [
           "从 cóng",
@@ -2347,7 +2456,9 @@
           "我每天跑步，也喜欢游泳。",
           "cóng",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Wǒ měi tiān pǎobù, yě xǐhuan yóuyǒng."
+          "Wǒ měi tiān pǎobù, yě xǐhuan yóuyǒng.",
+          "",
+          ""
         ],
         [
           "打1 dǎ",
@@ -2355,7 +2466,9 @@
           "你有什么爱好？",
           "dǎ",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Nǐ yǒu shénme àihào?"
+          "Nǐ yǒu shénme àihào?",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -2365,7 +2478,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "他篮球打得很好。",
           "py": "Tā lánqiú dǎ de hěn hǎo.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "de"
         },
         {
           "id": 0,
@@ -2373,7 +2487,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我每天跑步，也喜欢游泳。",
           "py": "Wǒ měi tiān pǎobù, yě xǐhuan yóuyǒng.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "cóng wǎng"
         },
         {
           "id": 0,
@@ -2381,7 +2496,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "你有什么爱好？",
           "py": "Nǐ yǒu shénme àihào?",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "kāishǐ"
         }
       ],
       "dialogues": [
@@ -2393,21 +2509,24 @@
               "你最喜欢什么运动？",
               "Nǐ zuì xǐhuan shénme yùndòng?",
               "Bạn thích môn thể thao nào nhất?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我喜欢打篮球，也常常跑步。",
               "Wǒ xǐhuan dǎ lánqiú, yě chángcháng pǎobù.",
               "Tôi thích chơi bóng rổ và thường chạy bộ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "你篮球打得真好！",
               "Nǐ lánqiú dǎ de zhēn hǎo!",
               "Bạn chơi bóng rổ giỏi thật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2419,21 +2538,24 @@
               "你最喜欢什么运动？",
               "Nǐ zuì xǐhuan shénme yùndòng?",
               "Bạn thích môn thể thao nào nhất?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我喜欢打篮球，也常常跑步。",
               "Wǒ xǐhuan dǎ lánqiú, yě chángcháng pǎobù.",
               "Tôi thích chơi bóng rổ và thường chạy bộ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "你篮球打得真好！",
               "Nǐ lánqiú dǎ de zhēn hǎo!",
               "Bạn chơi bóng rổ giỏi thật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2445,21 +2567,24 @@
               "你最喜欢什么运动？",
               "Nǐ zuì xǐhuan shénme yùndòng?",
               "Bạn thích môn thể thao nào nhất?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我喜欢打篮球，也常常跑步。",
               "Wǒ xǐhuan dǎ lánqiú, yě chángcháng pǎobù.",
               "Tôi thích chơi bóng rổ và thường chạy bộ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "你篮球打得真好！",
               "Nǐ lánqiú dǎ de zhēn hǎo!",
               "Bạn chơi bóng rổ giỏi thật!",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -2699,7 +2824,7 @@
           "bóng đá"
         ]
       ],
-      "titlePinyin": "Tā lánqiú dǎ de hěn hǎo",
+      "titlePinyin": "tā lánqiú dǎ de hěn hǎo",
       "goalsPinyin": [
         "",
         "",
@@ -2732,7 +2857,9 @@
           "虽然你忘了，但是我记得。",
           "bǐ",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Suīrán nǐ wàng le, dànshì wǒ jìde."
+          "Suīrán nǐ wàng le, dànshì wǒ jìde.",
+          "",
+          ""
         ],
         [
           "但是 dànshì",
@@ -2740,7 +2867,9 @@
           "左边的手表比右边的便宜。",
           "dànshì",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Zuǒbian de shǒubiǎo bǐ yòubian de piányi."
+          "Zuǒbian de shǒubiǎo bǐ yòubian de piányi.",
+          "",
+          ""
         ],
         [
           "点2 diǎn",
@@ -2748,7 +2877,9 @@
           "这部爱情片很有意思。",
           "diǎn",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Zhè bù àiqíng piàn hěn yǒu yìsi."
+          "Zhè bù àiqíng piàn hěn yǒu yìsi.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -2758,7 +2889,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "虽然你忘了，但是我记得。",
           "py": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "suīrán dànshì"
         },
         {
           "id": 0,
@@ -2766,7 +2898,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "左边的手表比右边的便宜。",
           "py": "Zuǒbian de shǒubiǎo bǐ yòubian de piányi.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "bǐ"
         },
         {
           "id": 0,
@@ -2774,7 +2907,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "这部爱情片很有意思。",
           "py": "Zhè bù àiqíng piàn hěn yǒu yìsi.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "huā"
         }
       ],
       "dialogues": [
@@ -2786,21 +2920,24 @@
               "你还记得那部电影吗？",
               "Nǐ hái jìde nà bù diànyǐng ma?",
               "Bạn còn nhớ bộ phim đó không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "虽然你忘了，但是我记得。",
               "Suīrán nǐ wàng le, dànshì wǒ jìde.",
               "Tuy bạn quên rồi nhưng tôi vẫn nhớ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我们下次再一起看吧。",
               "Wǒmen xià cì zài yìqǐ kàn ba.",
               "Lần sau chúng ta lại cùng xem nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2812,21 +2949,24 @@
               "你还记得那部电影吗？",
               "Nǐ hái jìde nà bù diànyǐng ma?",
               "Bạn còn nhớ bộ phim đó không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "虽然你忘了，但是我记得。",
               "Suīrán nǐ wàng le, dànshì wǒ jìde.",
               "Tuy bạn quên rồi nhưng tôi vẫn nhớ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我们下次再一起看吧。",
               "Wǒmen xià cì zài yìqǐ kàn ba.",
               "Lần sau chúng ta lại cùng xem nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -2838,21 +2978,24 @@
               "你还记得那部电影吗？",
               "Nǐ hái jìde nà bù diànyǐng ma?",
               "Bạn còn nhớ bộ phim đó không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "虽然你忘了，但是我记得。",
               "Suīrán nǐ wàng le, dànshì wǒ jìde.",
               "Tuy bạn quên rồi nhưng tôi vẫn nhớ.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我们下次再一起看吧。",
               "Wǒmen xià cì zài yìqǐ kàn ba.",
               "Lần sau chúng ta lại cùng xem nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -3092,7 +3235,7 @@
           "bên trái"
         ]
       ],
-      "titlePinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde",
+      "titlePinyin": "suīrán nǐ wàng le dànshì wǒ jìde",
       "goalsPinyin": [
         "",
         "",
@@ -3125,7 +3268,9 @@
           "我去买杯奶茶。",
           "gāo",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒ qù mǎi bēi nǎichá."
+          "Wǒ qù mǎi bēi nǎichá.",
+          "",
+          ""
         ],
         [
           "个子 gèzi",
@@ -3133,7 +3278,9 @@
           "咖啡店在学校旁边。",
           "gèzi",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Kāfēi diàn zài xuéxiào pángbiān."
+          "Kāfēi diàn zài xuéxiào pángbiān.",
+          "",
+          ""
         ],
         [
           "坏 huài",
@@ -3141,7 +3288,9 @@
           "从这里走路过去很近。",
           "huài",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Cóng zhèlǐ zǒulù guòqù hěn jìn."
+          "Cóng zhèlǐ zǒulù guòqù hěn jìn.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -3151,7 +3300,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我去买杯奶茶。",
           "py": "Wǒ qù mǎi bēi nǎichá.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "lí"
         },
         {
           "id": 0,
@@ -3159,7 +3309,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "咖啡店在学校旁边。",
           "py": "Kāfēi diàn zài xuéxiào pángbiān.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "zhèyàng nàme"
         },
         {
           "id": 0,
@@ -3167,7 +3318,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "从这里走路过去很近。",
           "py": "Cóng zhèlǐ zǒulù guòqù hěn jìn.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "bēi"
         }
       ],
       "dialogues": [
@@ -3179,21 +3331,24 @@
               "我去买杯奶茶，你要什么？",
               "Wǒ qù mǎi bēi nǎichá, nǐ yào shénme?",
               "Tôi đi mua trà sữa, bạn muốn uống gì?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我要一杯咖啡。",
               "Wǒ yào yì bēi kāfēi.",
               "Tôi muốn một cốc cà phê.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好，我在门口等你。",
               "Hǎo, wǒ zài ménkǒu děng nǐ.",
               "Được, tôi đợi bạn ở cửa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3205,21 +3360,24 @@
               "我去买杯奶茶，你要什么？",
               "Wǒ qù mǎi bēi nǎichá, nǐ yào shénme?",
               "Tôi đi mua trà sữa, bạn muốn uống gì?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我要一杯咖啡。",
               "Wǒ yào yì bēi kāfēi.",
               "Tôi muốn một cốc cà phê.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好，我在门口等你。",
               "Hǎo, wǒ zài ménkǒu děng nǐ.",
               "Được, tôi đợi bạn ở cửa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3231,21 +3389,24 @@
               "我去买杯奶茶，你要什么？",
               "Wǒ qù mǎi bēi nǎichá, nǐ yào shénme?",
               "Tôi đi mua trà sữa, bạn muốn uống gì?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "我要一杯咖啡。",
               "Wǒ yào yì bēi kāfēi.",
               "Tôi muốn một cốc cà phê.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "好，我在门口等你。",
               "Hǎo, wǒ zài ménkǒu děng nǐ.",
               "Được, tôi đợi bạn ở cửa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -3473,7 +3634,7 @@
           "đi bộ"
         ]
       ],
-      "titlePinyin": "Wǒ qù mǎi bēi nǎichá",
+      "titlePinyin": "wǒ qù mǎi bēi nǎichá",
       "goalsPinyin": [
         "",
         "",
@@ -3506,7 +3667,9 @@
           "考试就要开始了。",
           "bāng",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Kǎoshì jiù yào kāishǐ le."
+          "Kǎoshì jiù yào kāishǐ le.",
+          "",
+          ""
         ],
         [
           "本子 běnzi",
@@ -3514,7 +3677,9 @@
           "请把本子和笔放在桌子上。",
           "běnzi",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Qǐng bǎ běnzi hé bǐ fàng zài zhuōzi shàng."
+          "Qǐng bǎ běnzi hé bǐ fàng zài zhuōzi shàng.",
+          "",
+          ""
         ],
         [
           "笔 bǐ",
@@ -3522,7 +3687,9 @@
           "这道题我做错了。",
           "bǐ",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Zhè dào tí wǒ zuò cuò le."
+          "Zhè dào tí wǒ zuò cuò le.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -3532,7 +3699,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "考试就要开始了。",
           "py": "Kǎoshì jiù yào kāishǐ le.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "kuàiyào jiù yào le"
         },
         {
           "id": 0,
@@ -3540,7 +3708,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "请把本子和笔放在桌子上。",
           "py": "Qǐng bǎ běnzi hé bǐ fàng zài zhuōzi shàng.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "bāng"
         },
         {
           "id": 0,
@@ -3560,21 +3729,24 @@
               "你准备好考试了吗？",
               "Nǐ zhǔnbèi hǎo kǎoshì le ma?",
               "Bạn chuẩn bị cho kỳ thi xong chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "还没有，我还有两道题没做。",
               "Hái méiyǒu, wǒ hái yǒu liǎng dào tí méi zuò.",
               "Chưa, tôi còn hai câu chưa làm.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "快要开始了，别着急。",
               "Kuàiyào kāishǐ le, bié zhāojí.",
               "Sắp bắt đầu rồi, đừng lo.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3586,21 +3758,24 @@
               "你准备好考试了吗？",
               "Nǐ zhǔnbèi hǎo kǎoshì le ma?",
               "Bạn chuẩn bị cho kỳ thi xong chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "还没有，我还有两道题没做。",
               "Hái méiyǒu, wǒ hái yǒu liǎng dào tí méi zuò.",
               "Chưa, tôi còn hai câu chưa làm.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "快要开始了，别着急。",
               "Kuàiyào kāishǐ le, bié zhāojí.",
               "Sắp bắt đầu rồi, đừng lo.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3612,21 +3787,24 @@
               "你准备好考试了吗？",
               "Nǐ zhǔnbèi hǎo kǎoshì le ma?",
               "Bạn chuẩn bị cho kỳ thi xong chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "还没有，我还有两道题没做。",
               "Hái méiyǒu, wǒ hái yǒu liǎng dào tí méi zuò.",
               "Chưa, tôi còn hai câu chưa làm.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "快要开始了，别着急。",
               "Kuàiyào kāishǐ le, bié zhāojí.",
               "Sắp bắt đầu rồi, đừng lo.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -3854,7 +4032,7 @@
           "cười"
         ]
       ],
-      "titlePinyin": "Jiù yào kǎoshì le",
+      "titlePinyin": "jiù yào kǎoshì le",
       "goalsPinyin": [
         "",
         "",
@@ -3887,7 +4065,9 @@
           "我最喜欢吃中国菜。",
           "dòng",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒ zuì xǐhuan chī Zhōngguó cài."
+          "Wǒ zuì xǐhuan chī Zhōngguó cài.",
+          "",
+          ""
         ],
         [
           "进 jìn",
@@ -3895,7 +4075,9 @@
           "他经常运动，身体很好。",
           "jìn",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Tā jīngcháng yùndòng, shēntǐ hěn hǎo."
+          "Tā jīngcháng yùndòng, shēntǐ hěn hǎo.",
+          "",
+          ""
         ],
         [
           "经常 jīngcháng",
@@ -3903,7 +4085,9 @@
           "头疼的时候要多休息。",
           "jīngcháng",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Tóu téng de shíhou yào duō xiūxi."
+          "Tóu téng de shíhou yào duō xiūxi.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -3913,7 +4097,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我最喜欢吃中国菜。",
           "py": "Wǒ zuì xǐhuan chī Zhōngguó cài.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "zhe"
         },
         {
           "id": 0,
@@ -3921,7 +4106,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "他经常运动，身体很好。",
           "py": "Tā jīngcháng yùndòng, shēntǐ hěn hǎo.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "zuì"
         },
         {
           "id": 0,
@@ -3929,7 +4115,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "头疼的时候要多休息。",
           "py": "Tóu téng de shíhou yào duō xiūxi.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "jīngcháng"
         }
       ],
       "dialogues": [
@@ -3941,21 +4128,24 @@
               "你身体好些了吗？",
               "Nǐ shēntǐ hǎo xiē le ma?",
               "Sức khỏe bạn khá hơn chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "好多了，我经常运动。",
               "Hǎo duō le, wǒ jīngcháng yùndòng.",
               "Khá hơn nhiều rồi, tôi thường tập thể thao.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "头还疼吗？要不要去药店？",
               "Tóu hái téng ma? Yào bú yào qù yàodiàn?",
               "Bạn còn đau đầu không? Có cần đi hiệu thuốc không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3967,21 +4157,24 @@
               "你身体好些了吗？",
               "Nǐ shēntǐ hǎo xiē le ma?",
               "Sức khỏe bạn khá hơn chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "好多了，我经常运动。",
               "Hǎo duō le, wǒ jīngcháng yùndòng.",
               "Khá hơn nhiều rồi, tôi thường tập thể thao.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "头还疼吗？要不要去药店？",
               "Tóu hái téng ma? Yào bú yào qù yàodiàn?",
               "Bạn còn đau đầu không? Có cần đi hiệu thuốc không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -3993,21 +4186,24 @@
               "你身体好些了吗？",
               "Nǐ shēntǐ hǎo xiē le ma?",
               "Sức khỏe bạn khá hơn chưa?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "好多了，我经常运动。",
               "Hǎo duō le, wǒ jīngcháng yùndòng.",
               "Khá hơn nhiều rồi, tôi thường tập thể thao.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "头还疼吗？要不要去药店？",
               "Tóu hái téng ma? Yào bú yào qù yàodiàn?",
               "Bạn còn đau đầu không? Có cần đi hiệu thuốc không?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -4235,7 +4431,7 @@
           "nhất"
         ]
       ],
-      "titlePinyin": "Wǒ zuì xǐhuan chī Zhōngguó cài",
+      "titlePinyin": "wǒ zuì xǐhuan chī Zhōngguó cài",
       "goalsPinyin": [
         "",
         "",
@@ -4268,7 +4464,9 @@
           "这里比北京冷多了。",
           "búcuò",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Zhèlǐ bǐ Běijīng lěng duō le."
+          "Zhèlǐ bǐ Běijīng lěng duō le.",
+          "",
+          ""
         ],
         [
           "出 chū",
@@ -4276,7 +4474,9 @@
           "外面现在晴了。",
           "chū",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Wàimiàn xiànzài qíng le."
+          "Wàimiàn xiànzài qíng le.",
+          "",
+          ""
         ],
         [
           "从小 cóngxiǎo",
@@ -4284,7 +4484,9 @@
           "我小时候住在这座楼里。",
           "cóngxiǎo",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Wǒ xiǎoshíhou zhù zài zhè zuò lóu lǐ."
+          "Wǒ xiǎoshíhou zhù zài zhè zuò lóu lǐ.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -4294,7 +4496,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "这里比北京冷多了。",
           "py": "Zhèlǐ bǐ Běijīng lěng duō le.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "bǐ duō le"
         },
         {
           "id": 0,
@@ -4302,7 +4505,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "外面现在晴了。",
           "py": "Wàimiàn xiànzài qíng le.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "zhèngzài zhèng"
         },
         {
           "id": 0,
@@ -4310,7 +4514,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我小时候住在这座楼里。",
           "py": "Wǒ xiǎoshíhou zhù zài zhè zuò lóu lǐ.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "cóngxiǎo"
         }
       ],
       "dialogues": [
@@ -4322,21 +4527,24 @@
               "这里的天气怎么样？",
               "Zhèlǐ de tiānqì zěnmeyàng?",
               "Thời tiết ở đây thế nào?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "比北京冷多了，外面还有点儿阴。",
               "Bǐ Běijīng lěng duō le, wàimiàn hái yǒudiǎnr yīn.",
               "Lạnh hơn Bắc Kinh nhiều, ngoài trời còn hơi âm u.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我小时候就喜欢下雪。",
               "Wǒ xiǎoshíhou jiù xǐhuan xià xuě.",
               "Từ nhỏ tôi đã thích tuyết rơi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -4348,21 +4556,24 @@
               "这里的天气怎么样？",
               "Zhèlǐ de tiānqì zěnmeyàng?",
               "Thời tiết ở đây thế nào?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "比北京冷多了，外面还有点儿阴。",
               "Bǐ Běijīng lěng duō le, wàimiàn hái yǒudiǎnr yīn.",
               "Lạnh hơn Bắc Kinh nhiều, ngoài trời còn hơi âm u.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我小时候就喜欢下雪。",
               "Wǒ xiǎoshíhou jiù xǐhuan xià xuě.",
               "Từ nhỏ tôi đã thích tuyết rơi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -4374,21 +4585,24 @@
               "这里的天气怎么样？",
               "Zhèlǐ de tiānqì zěnmeyàng?",
               "Thời tiết ở đây thế nào?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "比北京冷多了，外面还有点儿阴。",
               "Bǐ Běijīng lěng duō le, wàimiàn hái yǒudiǎnr yīn.",
               "Lạnh hơn Bắc Kinh nhiều, ngoài trời còn hơi âm u.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "我小时候就喜欢下雪。",
               "Wǒ xiǎoshíhou jiù xǐhuan xià xuě.",
               "Từ nhỏ tôi đã thích tuyết rơi.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -4610,7 +4824,7 @@
           "đang; đúng; thẳng"
         ]
       ],
-      "titlePinyin": "Zhèlǐ bǐ Běijīng lěng duō le",
+      "titlePinyin": "zhèlǐ bǐ Běijīng lěng duō le",
       "goalsPinyin": [
         "",
         "",
@@ -4643,7 +4857,9 @@
           "我们爱上中文课。",
           "bān",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒmen ài shàng Zhōngwén kè."
+          "Wǒmen ài shàng Zhōngwén kè.",
+          "",
+          ""
         ],
         [
           "出来 chūlái",
@@ -4651,7 +4867,9 @@
           "老师告诉我们一个好消息。",
           "chūlái",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Lǎoshī gàosu wǒmen yí ge hǎo xiāoxi."
+          "Lǎoshī gàosu wǒmen yí ge hǎo xiāoxi.",
+          "",
+          ""
         ],
         [
           "告诉 gàosu",
@@ -4659,7 +4877,9 @@
           "下课以后我想上网。",
           "gàosu",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Xiàkè yǐhòu wǒ xiǎng shàngwǎng."
+          "Xiàkè yǐhòu wǒ xiǎng shàngwǎng.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -4669,7 +4889,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我们爱上中文课。",
           "py": "Wǒmen ài shàng Zhōngwén kè.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "kěnéng"
         },
         {
           "id": 0,
@@ -4677,7 +4898,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "老师告诉我们一个好消息。",
           "py": "Lǎoshī gàosu wǒmen yí ge hǎo xiāoxi.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "gàosu"
         },
         {
           "id": 0,
@@ -4685,7 +4907,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "下课以后我想上网。",
           "py": "Xiàkè yǐhòu wǒ xiǎng shàngwǎng.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "shàngmiàn lǐmiàn"
         }
       ],
       "dialogues": [
@@ -4697,21 +4920,24 @@
               "你们为什么喜欢中文课？",
               "Nǐmen wèishénme xǐhuan Zhōngwén kè?",
               "Vì sao các em thích giờ tiếng Trung?",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ],
             [
               "小安",
               "老师教得很好，我们也喜欢学习。",
               "Lǎoshī jiāo de hěn hǎo, wǒmen yě xǐhuan xuéxí.",
               "Thầy/cô dạy rất hay, chúng em cũng thích học.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "老师",
               "希望你们每天都有进步。",
               "Xīwàng nǐmen měitiān dōu yǒu jìnbù.",
               "Mong các em mỗi ngày đều tiến bộ.",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ]
           ]
         },
@@ -4723,21 +4949,24 @@
               "你们为什么喜欢中文课？",
               "Nǐmen wèishénme xǐhuan Zhōngwén kè?",
               "Vì sao các em thích giờ tiếng Trung?",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ],
             [
               "小安",
               "老师教得很好，我们也喜欢学习。",
               "Lǎoshī jiāo de hěn hǎo, wǒmen yě xǐhuan xuéxí.",
               "Thầy/cô dạy rất hay, chúng em cũng thích học.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "老师",
               "希望你们每天都有进步。",
               "Xīwàng nǐmen měitiān dōu yǒu jìnbù.",
               "Mong các em mỗi ngày đều tiến bộ.",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ]
           ]
         },
@@ -4749,21 +4978,24 @@
               "你们为什么喜欢中文课？",
               "Nǐmen wèishénme xǐhuan Zhōngwén kè?",
               "Vì sao các em thích giờ tiếng Trung?",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ],
             [
               "小安",
               "老师教得很好，我们也喜欢学习。",
               "Lǎoshī jiāo de hěn hǎo, wǒmen yě xǐhuan xuéxí.",
               "Thầy/cô dạy rất hay, chúng em cũng thích học.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "老师",
               "希望你们每天都有进步。",
               "Xīwàng nǐmen měitiān dōu yǒu jìnbù.",
               "Mong các em mỗi ngày đều tiến bộ.",
-              "lǎoshī"
+              "lǎoshī",
+              ""
             ]
           ]
         }
@@ -4985,7 +5217,7 @@
           "nhà vệ sinh"
         ]
       ],
-      "titlePinyin": "Wǒmen ài shàng Zhōngwén kè",
+      "titlePinyin": "wǒmen ài shàng Zhōngwén kè",
       "goalsPinyin": [
         "",
         "",
@@ -5018,7 +5250,9 @@
           "一个人过年多没意思啊。",
           "bāo",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Yí ge rén guònián duō méi yìsi a."
+          "Yí ge rén guònián duō méi yìsi a.",
+          "",
+          ""
         ],
         [
           "过 guò",
@@ -5026,7 +5260,9 @@
           "前面那位先生姓王。",
           "guò",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Qiánmiàn nà wèi xiānsheng xìng wáng."
+          "Qiánmiàn nà wèi xiānsheng xìng wáng.",
+          "",
+          ""
         ],
         [
           "过年 guònián",
@@ -5034,7 +5270,9 @@
           "孩子们在房子里跳舞。",
           "guònián",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Háizi men zài fángzi lǐ tiàowǔ."
+          "Háizi men zài fángzi lǐ tiàowǔ.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -5044,7 +5282,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "一个人过年多没意思啊。",
           "py": "Yí ge rén guònián duō méi yìsi a.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "wèi"
         },
         {
           "id": 0,
@@ -5052,7 +5291,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "前面那位先生姓王。",
           "py": "Qiánmiàn nà wèi xiānsheng xìng wáng.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "duō a"
         },
         {
           "id": 0,
@@ -5060,7 +5300,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "孩子们在房子里跳舞。",
           "py": "Háizi men zài fángzi lǐ tiàowǔ.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "xìng"
         }
       ],
       "dialogues": [
@@ -5072,21 +5313,24 @@
               "你过年有什么计划？",
               "Nǐ guònián yǒu shénme jìhuà?",
               "Bạn có kế hoạch gì dịp Tết?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "一个人过年多没意思啊！",
               "Yí ge rén guònián duō méi yìsi a!",
               "Đón Tết một mình thì buồn biết bao!",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "来我家吧，我们一起吃饭、跳舞。",
               "Lái wǒ jiā ba, wǒmen yìqǐ chīfàn, tiàowǔ.",
               "Đến nhà tôi nhé, chúng ta cùng ăn cơm và nhảy múa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -5098,21 +5342,24 @@
               "你过年有什么计划？",
               "Nǐ guònián yǒu shénme jìhuà?",
               "Bạn có kế hoạch gì dịp Tết?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "一个人过年多没意思啊！",
               "Yí ge rén guònián duō méi yìsi a!",
               "Đón Tết một mình thì buồn biết bao!",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "来我家吧，我们一起吃饭、跳舞。",
               "Lái wǒ jiā ba, wǒmen yìqǐ chīfàn, tiàowǔ.",
               "Đến nhà tôi nhé, chúng ta cùng ăn cơm và nhảy múa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -5124,21 +5371,24 @@
               "你过年有什么计划？",
               "Nǐ guònián yǒu shénme jìhuà?",
               "Bạn có kế hoạch gì dịp Tết?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "一个人过年多没意思啊！",
               "Yí ge rén guònián duō méi yìsi a!",
               "Đón Tết một mình thì buồn biết bao!",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "来我家吧，我们一起吃饭、跳舞。",
               "Lái wǒ jiā ba, wǒmen yìqǐ chīfàn, tiàowǔ.",
               "Đến nhà tôi nhé, chúng ta cùng ăn cơm và nhảy múa.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -5360,7 +5610,7 @@
           "mắt"
         ]
       ],
-      "titlePinyin": "Yí ge rén guònián duō méi yìsi a",
+      "titlePinyin": "yí ge rén guònián duō méi yìsi a",
       "goalsPinyin": [
         "",
         "",
@@ -5393,7 +5643,9 @@
           "我想再去一次中国。",
           "chūguó",
           "Câu mẫu sử dụng từ vựng bài học.",
-          "Wǒ xiǎng zài qù yí cì Zhōngguó."
+          "Wǒ xiǎng zài qù yí cì Zhōngguó.",
+          "",
+          ""
         ],
         [
           "出门 chūmén",
@@ -5401,7 +5653,9 @@
           "我们从机场坐车去颐和园。",
           "chūmén",
           "Nghe và nhắc lại theo nhịp tự nhiên.",
-          "Wǒmen cóng jīchǎng zuò chē qù Yíhéyuán."
+          "Wǒmen cóng jīchǎng zuò chē qù Yíhéyuán.",
+          "",
+          ""
         ],
         [
           "飞 fēi",
@@ -5409,7 +5663,9 @@
           "这张机票是明天的。",
           "fēi",
           "Tập trung vào âm tiết mang thanh nhẹ và thanh điệu biến đổi.",
-          "Zhè zhāng jīpiào shì míngtiān de."
+          "Zhè zhāng jīpiào shì míngtiān de.",
+          "",
+          ""
         ]
       ],
       "grammar": [
@@ -5419,7 +5675,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我想再去一次中国。",
           "py": "Wǒ xiǎng zài qù yí cì Zhōngguó.",
-          "vi": "Câu mẫu 1 của bài."
+          "vi": "Câu mẫu 1 của bài.",
+          "titlePinyin": "zài"
         },
         {
           "id": 0,
@@ -5427,7 +5684,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "我们从机场坐车去颐和园。",
           "py": "Wǒmen cóng jīchǎng zuò chē qù Yíhéyuán.",
-          "vi": "Câu mẫu 2 của bài."
+          "vi": "Câu mẫu 2 của bài.",
+          "titlePinyin": "cì"
         },
         {
           "id": 0,
@@ -5435,7 +5693,8 @@
           "note": "Cấu trúc cần nhớ: xác định thành phần đứng trước/sau mẫu câu, sau đó thay từ vựng mới của bài để tạo câu đúng ngữ cảnh.",
           "zh": "这张机票是明天的。",
           "py": "Zhè zhāng jīpiào shì míngtiān de.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "Câu mẫu 3 của bài.",
+          "titlePinyin": "hǎoxiàng"
         }
       ],
       "dialogues": [
@@ -5447,21 +5706,24 @@
               "你想什么时候再去中国？",
               "Nǐ xiǎng shénme shíhou zài qù Zhōngguó?",
               "Bạn muốn khi nào lại đến Trung Quốc?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "明年。我想坐飞机去北京。",
               "Míngnián. Wǒ xiǎng zuò fēijī qù Běijīng.",
               "Năm sau. Tôi muốn đi máy bay đến Bắc Kinh.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "到了机场，记得给我发消息。",
               "Dào le jīchǎng, jìde gěi wǒ fā xiāoxi.",
               "Đến sân bay, nhớ nhắn tin cho tôi nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -5473,21 +5735,24 @@
               "你想什么时候再去中国？",
               "Nǐ xiǎng shénme shíhou zài qù Zhōngguó?",
               "Bạn muốn khi nào lại đến Trung Quốc?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "明年。我想坐飞机去北京。",
               "Míngnián. Wǒ xiǎng zuò fēijī qù Běijīng.",
               "Năm sau. Tôi muốn đi máy bay đến Bắc Kinh.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "到了机场，记得给我发消息。",
               "Dào le jīchǎng, jìde gěi wǒ fā xiāoxi.",
               "Đến sân bay, nhớ nhắn tin cho tôi nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         },
@@ -5499,21 +5764,24 @@
               "你想什么时候再去中国？",
               "Nǐ xiǎng shénme shíhou zài qù Zhōngguó?",
               "Bạn muốn khi nào lại đến Trung Quốc?",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ],
             [
               "李文",
               "明年。我想坐飞机去北京。",
               "Míngnián. Wǒ xiǎng zuò fēijī qù Běijīng.",
               "Năm sau. Tôi muốn đi máy bay đến Bắc Kinh.",
-              "Lǐ Wén"
+              "Lǐ Wén",
+              ""
             ],
             [
               "小安",
               "到了机场，记得给我发消息。",
               "Dào le jīchǎng, jìde gěi wǒ fā xiāoxi.",
               "Đến sân bay, nhớ nhắn tin cho tôi nhé.",
-              "Xiǎo Ān"
+              "Xiǎo Ān",
+              ""
             ]
           ]
         }
@@ -5735,7 +6003,7 @@
           "cùng nhau"
         ]
       ],
-      "titlePinyin": "Wǒ xiǎng zài qù yí cì Zhōngguó",
+      "titlePinyin": "wǒ xiǎng zài qù yí cì Zhōngguó",
       "goalsPinyin": [
         "",
         "",
