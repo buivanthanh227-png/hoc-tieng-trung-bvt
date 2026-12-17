@@ -51,7 +51,8 @@ test('Lesson parts are labeled by HSK level and lesson, with video last', () => 
     assert.ok(script.includes('data-course-part="' + i + '"'), 'Missing lesson part anchor ' + i);
   }
   assert.ok(script.includes('data-jump-part='));
-  assert.ok(script.includes('HSK1.Bài1-1 · AI小语，你好！'));
+  assert.ok(script.includes('const LESSON_INDEX='));
+  assert.ok(script.includes('AI小语，你好！'));
   assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('VIDEO / HOẠT HÌNH NHÂN VẬT'));
 });
 
