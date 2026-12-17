@@ -26,6 +26,7 @@ test('HSK 1–6 lesson files retain complete lesson structures and vocabulary ma
       assert.ok(lesson.recall.length >= 4);
       assert.ok(lesson.quiz.length >= 5);
       assert.ok(lesson.writing.length >= 4);
+      if (level >= 2) assert.equal(lesson.writingPinyin.length, lesson.writing.length, 'Missing writing Pinyin in HSK'+level+' lesson '+lesson.n);
       for (const dialogue of lesson.dialogues) {
         for (const line of dialogue.lines) {
           assert.ok(line[1] && line[2] && line[3]);
