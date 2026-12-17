@@ -23,21 +23,21 @@
           "Từ trọng tâm: bờ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“岸”，再把它放进自己的句子里。",
           "qǐng xiān dú àn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “岸” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "按摩",
           "Từ trọng tâm: mát-xa. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“按摩”的声调和词义，不要只记住字形。",
           "zhù yì ànmó de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “按摩”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "案例",
           "Từ trọng tâm: vụ việc (lừa đảo, viêm gan, hợp tác quốc tế, v.v.). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“案例”以后，试着用它表达一个完整的意思。",
           "xué huì ànlì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “案例”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -255,13 +255,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú rén gōng zhì néng yǔ zé rèn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích tác động và trách nhiệm của AI, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：人工智能与责任",
-        "zh": "面对岸带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为按摩能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论案例时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì àn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi àn mó néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn àn lì shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于人工智能与责任，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú rén gōng zhì néng yǔ zé rèn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích tác động và trách nhiệm của AI, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -1094,21 +1097,21 @@
           "Từ trọng tâm: phá dỡ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“拆除”，再把它放进自己的句子里。",
           "qǐng xiān dú chāichú ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “拆除” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "产出",
           "Từ trọng tâm: sản xuất (sinh viên tốt nghiệp, sữa mẹ, chất thải độc hại, ý tưởng sáng tạo, v.v.). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“产出”的声调和词义，不要只记住字形。",
           "zhù yì chǎnchū de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “产出”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "产地",
           "Từ trọng tâm: nguồn gốc (của sản phẩm). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“产地”以后，试着用它表达一个完整的意思。",
           "xué huì chǎndì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “产地”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -1323,13 +1326,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú jiào yù gōng píng de xiàn shí lù jìng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Bàn về con đường thu hẹp bất bình đẳng giáo dục, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：教育公平的现实路径",
-        "zh": "面对拆除带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为产出能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论产地时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì chāi chú dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi chǎn chū néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn chǎn dì shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于教育公平的现实路径，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú jiào yù gōng píng de xiàn shí lù jìng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Bàn về con đường thu hẹp bất bình đẳng giáo dục, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -2162,21 +2168,21 @@
           "Từ trọng tâm: sấm rền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“打雷”，再把它放进自己的句子里。",
           "qǐng xiān dú dǎléi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “打雷” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "打造",
           "Từ trọng tâm: tạo ra. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“打造”的声调和词义，不要只记住字形。",
           "zhù yì dǎzào de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “打造”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "打仗",
           "Từ trọng tâm: đánh trận. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“打仗”以后，试着用它表达一个完整的意思。",
           "xué huì dǎzhàng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “打仗”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -2391,13 +2397,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú chéng shì gēng xīn yǔ jì yì ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đánh giá sự cân bằng giữa phát triển và ký ức đô thị, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：城市更新与记忆",
-        "zh": "面对打雷带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为打造能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论打仗时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì dǎ léi dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi dǎ zào néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn dǎ zhàng shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于城市更新与记忆，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú chéng shì gēng xīn yǔ jì yì ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đánh giá sự cân bằng giữa phát triển và ký ức đô thị, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -3230,21 +3239,21 @@
           "Từ trọng tâm: luật pháp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“法规”，再把它放进自己的句子里。",
           "qǐng xiān dú fǎguī ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “法规” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "番",
           "Từ trọng tâm: (hình thức kết hợp) ngoại (không phải Trung Quốc). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“番”的声调和词义，不要只记住字形。",
           "zhù yì fān de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “番”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "凡是",
           "Từ trọng tâm: mỗi và mọi. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“凡是”以后，试着用它表达一个完整的意思。",
           "xué huì fánshì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “凡是”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -3462,13 +3471,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú qì hòu shì yìng yǔ gè rén xuǎn zé ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Lập luận về thích ứng khí hậu, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：气候适应与个人选择",
-        "zh": "面对法规带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为番能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论凡是时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì fǎ guī dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi fān néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn fán shì shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于气候适应与个人选择，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú qì hòu shì yìng yǔ gè rén xuǎn zé ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Lập luận về thích ứng khí hậu, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -4301,21 +4313,21 @@
           "Từ trọng tâm: chất rắn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“固体”，再把它放进自己的句子里。",
           "qǐng xiān dú gùtǐ ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “固体” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "故障",
           "Từ trọng tâm: trục trặc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“故障”的声调和词义，不要只记住字形。",
           "zhù yì gùzhàng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “故障”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "顾",
           "Từ trọng tâm: chăm sóc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“顾”以后，试着用它表达一个完整的意思。",
           "xué huì gù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “顾”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -4535,13 +4547,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú méi tǐ xù shì yǔ shì shí pàn duàn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân biệt diễn giải truyền thông và dữ kiện, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：媒体叙事与事实判断",
-        "zh": "面对固体带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为故障能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论顾时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì gù tǐ dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi gù zhàng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn gù shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于媒体叙事与事实判断，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú méi tǐ xù shì yǔ shì shí pàn duàn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân biệt diễn giải truyền thông và dữ kiện, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -5374,21 +5389,21 @@
           "Từ trọng tâm: xe tải. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“货车”，再把它放进自己的句子里。",
           "qǐng xiān dú huòchē ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “货车” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "击败",
           "Từ trọng tâm: đánh bại. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“击败”的声调和词义，不要只记住字形。",
           "zhù yì jībài de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “击败”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "饥饿",
           "Từ trọng tâm: đói. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“饥饿”以后，试着用它表达一个完整的意思。",
           "xué huì jī’è yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “饥饿”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -5607,13 +5622,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú gōng zuò xiào lǜ yǔ zǔ zhī wén huà ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích hiệu quả và văn hóa tổ chức, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：工作效率与组织文化",
-        "zh": "面对货车带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为击败能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论饥饿时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì huò chē dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi jī bài néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn jī è shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于工作效率与组织文化，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú gōng zuò xiào lǜ yǔ zǔ zhī wén huà ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích hiệu quả và văn hóa tổ chức, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -6446,21 +6464,21 @@
           "Từ trọng tâm: chính xác. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“精准”，再把它放进自己的句子里。",
           "qǐng xiān dú jīngzhǔn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “精准” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "井",
           "Từ trọng tâm: cái giếng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“井”的声调和词义，不要只记住字形。",
           "zhù yì jǐng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “井”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "颈椎",
           "Từ trọng tâm: đốt sống cổ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“颈椎”以后，试着用它表达一个完整的意思。",
           "xué huì jǐngzhuī yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “颈椎”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -6680,13 +6698,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú rén kǒu biàn huà yǔ gōng gòng fú wù ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Thảo luận hệ quả của biến động dân số, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：人口变化与公共服务",
-        "zh": "面对精准带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为井能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论颈椎时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì jīng zhǔn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi jǐng néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn jǐng chuí shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于人口变化与公共服务，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú rén kǒu biàn huà yǔ gōng gòng fú wù ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Thảo luận hệ quả của biến động dân số, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -7519,21 +7540,21 @@
           "Từ trọng tâm: ngoại lệ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“例外”，再把它放进自己的句子里。",
           "qǐng xiān dú lìwài ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “例外” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "粒",
           "Từ trọng tâm: hạt. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“粒”的声调和词义，不要只记住字形。",
           "zhù yì lì de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “粒”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "联合国",
           "Từ trọng tâm: Liên Hợp Quốc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“联合国”以后，试着用它表达一个完整的意思。",
           "xué huì Liánhéguó yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “联合国”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -7751,13 +7772,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú xiāo fèi xuǎn zé yǔ kě chí xù xìng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Cân nhắc tiêu dùng và phát triển bền vững, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：消费选择与可持续性",
-        "zh": "面对例外带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为粒能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论联合国时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì lì wài dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi lì néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn lián hé guó shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于消费选择与可持续性，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú xiāo fèi xuǎn zé yǔ kě chí xù xìng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Cân nhắc tiêu dùng và phát triển bền vững, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -8590,21 +8614,21 @@
           "Từ trọng tâm: đất nông nghiệp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“农田”，再把它放进自己的句子里。",
           "qǐng xiān dú nóngtián ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “农田” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "浓厚",
           "Từ trọng tâm: dày. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“浓厚”的声调和词义，不要只记住字形。",
           "zhù yì nónghòu de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “浓厚”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "暖",
           "Từ trọng tâm: biến thể của 暖[nuan3], ấm áp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“暖”以后，试着用它表达一个完整的意思。",
           "xué huì nuǎn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “暖”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -8821,13 +8845,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú wén huà yí chǎn dí dàng dài biǎo dá ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đề xuất cách truyền đạt di sản, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：文化遗产的当代表达",
-        "zh": "面对农田带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为浓厚能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论暖时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì nóng tián dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi nóng hòu néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn nuǎn shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于文化遗产的当代表达，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú wén huà yí chǎn dí dàng dài biǎo dá ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đề xuất cách truyền đạt di sản, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -9660,21 +9687,21 @@
           "Từ trọng tâm: toàn bộ quãng đường. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“全程”，再把它放进自己的句子里。",
           "qǐng xiān dú quánchéng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “全程” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "券",
           "Từ trọng tâm: biến thể của 券[quan4]. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“券”的声调和词义，不要只记住字形。",
           "zhù yì quàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “券”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "缺陷",
           "Từ trọng tâm: khuyết điểm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“缺陷”以后，试着用它表达一个完整的意思。",
           "xué huì quēxiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “缺陷”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -9893,13 +9920,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú kē yán chéng guǒ rú hé zǒu xiàng gōng zhòng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Giải thích chuyển giao tri thức, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：科研成果如何走向公众",
-        "zh": "面对全程带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为券能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论缺陷时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì quán chéng dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi quàn néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn quē xiàn shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于科研成果如何走向公众，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú kē yán chéng guǒ rú hé zǒu xiàng gōng zhòng ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Giải thích chuyển giao tri thức, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -10732,21 +10762,21 @@
           "Từ trọng tâm: sự việc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“事项”，再把它放进自己的句子里。",
           "qǐng xiān dú shìxiàng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “事项” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "试图",
           "Từ trọng tâm: cố gắng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“试图”的声调和词义，不要只记住字形。",
           "zhù yì shìtú de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “试图”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "视觉",
           "Từ trọng tâm: thị giác. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“视觉”以后，试着用它表达一个完整的意思。",
           "xué huì shìjué yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “视觉”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -10964,13 +10994,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú wǎng luò shè qū yǔ gōng gòng tǎo lùn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đưa quan điểm về tranh luận trực tuyến, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：网络社区与公共讨论",
-        "zh": "面对事项带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为试图能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论视觉时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì shì xiàng dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi shì tú néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn shì jué shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于网络社区与公共讨论，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú wǎng luò shè qū yǔ gōng gòng tǎo lùn ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Đưa quan điểm về tranh luận trực tuyến, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -11803,21 +11836,21 @@
           "Từ trọng tâm: đầu tư. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“投资”，再把它放进自己的句子里。",
           "qǐng xiān dú tóuzī ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “投资” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "透",
           "Từ trọng tâm: (hình thức kết hợp) thâm nhập. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“透”的声调和词义，不要只记住字形。",
           "zhù yì tòu de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “透”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "透过",
           "Từ trọng tâm: đi qua. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“透过”以后，试着用它表达一个完整的意思。",
           "xué huì tòuguò yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “透过”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -12032,13 +12065,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú qiān yí 、 shēn fèn yǔ guī shǔ ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích trải nghiệm di chuyển và thuộc về, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：迁移、身份与归属",
-        "zh": "面对投资带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为透能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论透过时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì tóu zī dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi tòu néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn tòu guò shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于迁移、身份与归属，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú qiān yí 、 shēn fèn yǔ guī shǔ ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Phân tích trải nghiệm di chuyển và thuộc về, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -12871,21 +12907,21 @@
           "Từ trọng tâm: khao khát. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“向往”，再把它放进自己的句子里。",
           "qǐng xiān dú xiàngwǎng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “向往” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "项链",
           "Từ trọng tâm: dây chuyền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“项链”的声调和词义，不要只记住字形。",
           "zhù yì xiàngliàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “项链”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "相声",
           "Từ trọng tâm: đối thoại hài. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“相声”以后，试着用它表达一个完整的意思。",
           "xué huì xiàngsheng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “相声”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -13100,13 +13136,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Thực hành truyền đạt trong khủng hoảng, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：风险沟通与危机管理",
-        "zh": "面对向往带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为项链能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论相声时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì xiàng wǎng dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi xiàng liàn néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn xiàng shēng shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于风险沟通与危机管理，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Thực hành truyền đạt trong khủng hoảng, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -13939,21 +13978,21 @@
           "Từ trọng tâm: di sản. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“遗产”，再把它放进自己的句子里。",
           "qǐng xiān dú yíchǎn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “遗产” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "遗传",
           "Từ trọng tâm: di truyền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“遗传”的声调和词义，不要只记住字形。",
           "zhù yì yíchuán de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “遗传”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "遗址",
           "Từ trọng tâm: di tích. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“遗址”以后，试着用它表达一个完整的意思。",
           "xué huì yízhǐ yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “遗址”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -14171,13 +14210,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú gè rén xuǎn zé yǔ cháng qī guī huà ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về So sánh lựa chọn ngắn hạn/dài hạn, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：个人选择与长期规划",
-        "zh": "面对遗产带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为遗传能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论遗址时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì yí chǎn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi yí chuán néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn yí zhǐ shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于个人选择与长期规划，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú gè rén xuǎn zé yǔ cháng qī guī huà ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về So sánh lựa chọn ngắn hạn/dài hạn, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
@@ -15010,21 +15052,21 @@
           "Từ trọng tâm: đè xuống. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请先读“镇”，再把它放进自己的句子里。",
           "qǐng xiān dú zhèn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc “镇” trước, sau đó đặt từ này vào câu của chính bạn."
+          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "争吵",
           "Từ trọng tâm: cãi nhau. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "注意“争吵”的声调和词义，不要只记住字形。",
           "zhù yì zhēngchǎo de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của “争吵”, không chỉ ghi nhớ mặt chữ."
+          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
         ],
         [
           "争夺",
           "Từ trọng tâm: tranh giành. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "学会“争夺”以后，试着用它表达一个完整的意思。",
           "xué huì zhēngduó yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học “争夺”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
@@ -15244,13 +15286,16 @@
           "Vì chỉ cần tăng chi phí"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng."
+        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
+        "py": "lín jiào shòu ， guān yú cóng zhēng yì dào gòng shí ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ zhōu jì zhě ， wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 lín jiào shòu ， kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhōu jì zhě ， zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 lín jiào shòu ， rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ zhōu jì zhě ， xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 lín jiào shòu ， yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 zhōu jì zhě ， duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Tổng hợp lập luận và đạt đồng thuận, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế."
       },
       "reading": {
-        "title": "阅读：从争议到共识",
-        "zh": "面对镇带来的变化，社会不能只看眼前利益，而应当从长期影响出发。 有些人认为争吵能够解决问题，另一些人却指出，若缺乏监管，结果未必理想。 因此，讨论争夺时，既要重视效率，又要考虑公平、责任以及不同群体的实际处境。 在我看来，最可行的办法不是简单否定新变化，而是建立透明规则，以便人们在充分了解风险后作出选择。 只有把数据、经验与具体案例结合起来，公共讨论才不会停留在情绪和口号层面。",
-        "py": "miàn duì zhèn dài lái de biàn huà ， shè huì bù néng zhǐ kàn yǎn qián lì yì ， ér yīng dāng cóng cháng qī yǐng xiǎng chū fā 。  yǒu xiē rén rèn wéi zhēng chǎo néng gòu jiě jué wèn tí ， lìng yī xiē rén què zhǐ chū ， ruò quē fá jiān guǎn ， jié guǒ wèi bì lǐ xiǎng 。  yīn cǐ ， tǎo lùn zhēng duó shí ， jì yào zhòng shì xiào lǜ ， yòu yào kǎo lǜ gōng píng 、 zé rèn yǐ jí bù tóng qún tǐ de shí jì chǔ jìng 。  zài wǒ kàn lái ， zuì kě xíng de bàn fǎ bú shì jiǎn dān fǒu dìng xīn biàn huà ， ér shì jiàn lì tòu míng guī zé ， yǐ biàn rén men zài chōng fèn liǎo jiě fēng xiǎn hòu zuò chū xuǎn zé 。  zhǐ yǒu bǎ shù jù 、 jīng yàn yǔ jù tǐ àn lì jié hé qǐ lái ， gōng gòng tǎo lùn cái bú huì tíng liú zài qíng xù hé kǒu hào céng miàn 。",
-        "vi": "Trước những thay đổi do việc này tạo ra, xã hội không thể chỉ nhìn lợi ích trước mắt mà cần xét tác động dài hạn. Có người cho rằng việc này giải quyết được vấn đề, nhưng người khác chỉ ra rằng nếu thiếu giám sát thì kết quả chưa chắc lý tưởng. Vì vậy khi thảo luận, vừa phải coi trọng hiệu quả vừa phải tính đến công bằng, trách nhiệm và hoàn cảnh thực tế của các nhóm khác nhau. Theo tôi, cách khả thi nhất không phải phủ nhận thay đổi mới mà là xây dựng quy tắc minh bạch để mọi người lựa chọn sau khi hiểu đầy đủ rủi ro. Chỉ khi kết hợp dữ liệu, kinh nghiệm và trường hợp cụ thể, thảo luận công chúng mới không dừng ở cảm xúc và khẩu hiệu."
+        "title": "访谈与界定问题",
+        "zh": "关于从争议到共识，你认为最需要澄清的是什么？ 我认为不能只看单一指标，还要分析长期后果。 可是有人担心这样会增加成本，甚至影响效率。 这确实是现实约束，所以更需要公开证据和可执行的规则。 如果不同群体的利益发生冲突，应该怎么办？ 先承认差异，再通过协商确定优先顺序。 也就是说，结论必须建立在事实和责任之上。 对，而且方案还要接受实践检验。",
+        "py": "guān yú cóng zhēng yì dào gòng shí ， nǐ rèn wéi zuì xū yào chéng qīng de shì shén me ？ wǒ rèn wéi bù néng zhǐ kàn dān yī zhǐ biāo ， hái yào fēn xī cháng qī hòu guǒ 。 kě shì yǒu rén dān xīn zhè yàng huì zēng jiā chéng běn ， shèn zhì yǐng xiǎng xiào lǜ 。 zhè què shí shì xiàn shí yuē shù ， suǒ yǐ gèng xū yào gōng kāi zhèng jù hé kě zhí xíng de guī zé 。 rú guǒ bù tóng qún tǐ de lì yì fā shēng chōng tū ， yīng gāi zěn me bàn ？ xiān chéng rèn chā yì ， zài tōng guò xié shāng què dìng yōu xiān shùn xù 。 yě jiù shì shuō ， jié lùn bì xū jiàn lì zài shì shí hé zé rèn zhī shàng 。 duì ， ér qiě fāng àn hái yào jiē shòu shí jiàn jiǎn yàn 。",
+        "vi": "Về Tổng hợp lập luận và đạt đồng thuận, theo bạn điều cần làm rõ nhất là gì? Tôi cho rằng không thể chỉ nhìn một chỉ số mà còn phải phân tích hệ quả dài hạn. Nhưng có người lo cách này làm tăng chi phí, thậm chí ảnh hưởng hiệu quả. Đó đúng là ràng buộc thực tế, nên càng cần bằng chứng công khai và quy tắc có thể thực hiện. Nếu lợi ích các nhóm xung đột thì nên làm thế nào? Trước hết thừa nhận khác biệt, sau đó thương lượng để xác định thứ tự ưu tiên. Nói cách khác, kết luận phải dựa trên sự thật và trách nhiệm. Đúng vậy, phương án còn phải được kiểm nghiệm trong thực tế.",
+        "titlePinyin": ""
       },
       "recall": [
         [
