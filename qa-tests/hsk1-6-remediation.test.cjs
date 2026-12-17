@@ -45,7 +45,7 @@ test('HSK 2, 4, 5 and 6 pronunciation examples explicitly teach the selected hea
         const row = lesson.words.find(word => String(word[1]) === head);
         assert.ok(row, 'Missing vocabulary mapping for '+head+' in HSK'+level);
         assert.ok(String(item[2]).includes('“'+head+'”'), 'Example does not target '+head+' in HSK'+level);
-        assert.ok(String(item[3]).includes(String(row[2]), 'Pinyin must contain headword reading for '+head);
+        assert.ok(String(item[3]).includes(String(row[2])), 'Pinyin must contain headword reading for '+head);
         assert.ok(item[4] && !/Câu mẫu sử dụng từ vựng bài học|Câu mẫu tự viết/.test(item[4]));
       }
     }
