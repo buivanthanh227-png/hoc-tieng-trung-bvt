@@ -63,7 +63,7 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 });
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
-  for (const [level,version] of [[3,'b'],[4,'f'],[5,'f'],[6,'f']]) {
+  for (const [level,version] of [[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
     assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
