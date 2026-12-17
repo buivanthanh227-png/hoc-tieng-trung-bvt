@@ -137,7 +137,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
 
 test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
   const start = script.indexOf('function handleCourseClick(e){');
-  const end = script.indexOf("panel.addEventListener('click',handleCourseClick)", start);
+  const end = script.indexOf("lesson.addEventListener('click',handleCourseClick,true)", start);
   assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
   const invoked = [];
   let stopped = false;
@@ -149,6 +149,41 @@ test('Menu 18 pronunciation actions stay inside the course and do not bubble to 
   assert.equal(stopped, true);
   assert.equal(invoked.length, 1);
   assert.equal(invoked[0][0], '你好');
+});
+
+test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
+ const start=script.indexOf('function handleCourseClick(e){');
+ const end=script.indexOf("lesson.addEventListener('click',handleCourseClick,true)",start);
+ assert.ok(start>=0&&end>start);
+ const calls=[];
+ const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
+ const play={dataset:{coursePlayAll:'vocabulary'}},write={dataset:{writeWord:'你好'}};
+ const listen={dataset:{listenAnswer:'0'},classList:{add(){},remove(){}},closest(s){return s==='[data-listen-question]'?listenNode:null;}};
+ const feedback={textContent:''};
+ const listenNode={querySelectorAll(){return[listen];},querySelector(){return feedback;}};
+ const cases=[
+  ['play all',{'[data-course-play-all]':play}],
+  ['write',{'[data-write-word]':write}],
+  ['listen answer',{'[data-listen-answer]':listen,'[data-listen-question]':listenNode}],
+  ['recall input',{}]
+ ];
+ const runner=script.slice(start,end)+'handleCourseClick(event);';
+ for(const [name,map] of cases){
+  const target={closest(s){return map[s]||null;}};
+  const event={target,stopped:false,stopPropagation(){this.stopped=true;}};
+  const sandbox={
+   window:{__BVTMenu18Speak(v){calls.push(['speak',v]);},__BVTMenu18OpenWriting(v){calls.push(['write',v]);}},
+   list,lesson,active:'2',activeLessonNumber:1,activeLessonData:{words:[['301','你好']],listening:{answer:0,why:'Đúng'}},
+   writingReturnButton:{textContent:''},currentRecall:[],currentQuiz:[],
+   document:{querySelector(){return null;}},choose(){},open(){}
+  };
+  vm.runInNewContext(runner,{...sandbox,event});
+  assert.equal(event.stopped,true,name+' must stop click bubbling');
+  assert.equal(list.hidden,true,name+' must not reveal the lesson list');
+  assert.equal(lesson.hidden,false,name+' must keep the lesson visible');
+ }
+ assert.deepEqual(calls,[['speak','你好'],['write','你好']]);
+ assert.match(feedback.textContent,/Chính xác/);
 });
 
 test('HSK 1 lesson 1 has ten sections, with external audio last and no video or English label', () => {
@@ -165,7 +200,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-isolated-course-actions-20261217d/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-capture-actions-20261217e/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
