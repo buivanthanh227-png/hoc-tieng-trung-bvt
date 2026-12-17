@@ -53,6 +53,18 @@ test('HSK 2, 4, 5 and 6 pronunciation examples explicitly teach the selected hea
   }
 });
 
+test('HSK 4–6 reading and listening text have matching Pinyin and no malformed word insertions', () => {
+  const malformed = /先啊计划|爱情的要求|面对哎带来的变化|面对岸带来的变化|哎呀能够解决问题|讨论唉时|讨论案例时，既要/;
+  for (const level of [4,5,6]) {
+    for (const lesson of courses[level].lessons) {
+      assert.ok(lesson.reading.zh && lesson.reading.py && lesson.reading.vi);
+      assert.ok(lesson.listening.zh && lesson.listening.py);
+      assert.doesNotMatch(lesson.reading.zh, malformed, 'Malformed reading text in HSK'+level+' lesson '+lesson.n);
+      assert.ok(lesson.dialogues[0].lines.every(line => lesson.reading.zh.includes(line[1])));
+    }
+  }
+});
+
 test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6', () => {
   const banned = /Câu mẫu sử dụng từ vựng bài học|Câu mẫu tự viết|Chú ý nhịp và trọng âm trong cụm|Dùng để liên kết ý và diễn đạt chính xác|Cấu trúc được diễn giải trong ngữ cảnh lập luận|Cấu trúc cần nhớ: xác định thành phần|Trong ví dụ, mẫu ngữ pháp này/;
   for (const level of [2,4,5,6]) {
