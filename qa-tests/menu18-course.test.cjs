@@ -90,7 +90,8 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
   assert.ok(script.includes("const writingPart=active==='1'&&activeLessonNumber===1?8:9"));
   assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
-  assert.ok(script.includes("document.addEventListener('click',event=>{if(!panel.contains(event.target))return;"));
+  assert.ok(script.includes("panel.addEventListener('click',event=>{const target=event.target instanceof Element?event.target:event.target?.parentElement;"));
+  assert.ok(script.includes("const openLesson=e.target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
 });
 
 
