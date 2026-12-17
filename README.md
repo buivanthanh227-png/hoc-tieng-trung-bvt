@@ -37,7 +37,7 @@
 15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
 16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
 17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
-18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1 và HSK 2 đều có đủ 15 bài theo thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. HSK 1 giữ tông xanh ngọc; HSK 2 dùng bảng màu tím riêng.
+18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1 và HSK 2 đều có đủ 15 bài theo thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. Màu trong giáo trình đồng bộ với nút cấp độ ở Menu 1.2: HSK 1 màu tím; HSK 2 màu xanh ngọc. Mỗi bài bỏ khu vực video/hoạt hình; liên kết audio ngoài đặt ở phần cuối bài.
 
 ---
 
