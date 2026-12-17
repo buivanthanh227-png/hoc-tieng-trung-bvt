@@ -33,7 +33,7 @@ jobs:
       - name: Menu 18 HSK course regression
         run: |
           node --check menu18-hsk-course.js
-          node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs
+          node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
