@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217j'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217k'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -45,15 +45,17 @@ test('Lesson 1 contains Vietnamese learning sections, Bdemy audio, review and qu
   assert.ok(script.includes('data-writing'));
 });
 
-test('Lesson parts are labeled by HSK level and lesson, with video last', () => {
-  for (let i = 1; i <= 11; i++) {
+test('HSK 1 Lesson 1 has ten sections with audio last and no video', () => {
+  for (let i = 1; i <= 10; i++) {
     assert.ok(script.includes('HSK1.Bài1-' + i), 'Missing lesson part label ' + i);
     assert.ok(script.includes('data-course-part="' + i + '"'), 'Missing lesson part anchor ' + i);
   }
   assert.ok(script.includes('data-jump-part='));
   assert.ok(script.includes('const LESSON_INDEX='));
   assert.ok(script.includes('AI小语，你好！'));
-  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('VIDEO / HOẠT HÌNH NHÂN VẬT'));
+  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('NGHE – AUDIO BÀI HỌC'));
+  assert.ok(!script.includes('VIDEO / HOẠT HÌNH NHÂN VẬT'));
+  assert.ok(!script.includes('TONGUE TWISTER'));
 });
 
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
@@ -64,7 +66,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217j'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217k'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -84,7 +86,8 @@ test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
 
 test('Lesson 8 validates each answer live and Menu 7 returns to part 9', () => {
   assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
-  assert.ok(script.includes("lesson.querySelector('#course-part-9')?.scrollIntoView"));
+  assert.ok(script.includes("const writingPart=active==='1'&&activeLessonNumber===1?8:9"));
+  assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
 });
 
