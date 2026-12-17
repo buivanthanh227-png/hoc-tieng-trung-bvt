@@ -8126,7 +8126,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261211e').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261217b').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10560,6 +10560,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  else if(typeof media.addListener==='function')media.addListener(syncPlaceholders);
 })();
 </script>
-<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261217o" defer></script>
+<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261217p" defer></script>
 </body>
 </html>
