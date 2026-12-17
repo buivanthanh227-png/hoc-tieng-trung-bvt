@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217p'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217q'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -67,11 +67,15 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217p'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217q'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk1-course-lessons.json'));
+  for (const level of [3,4,5,6]) {
+    assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217a'));
+    assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
+  }
 });
 
 

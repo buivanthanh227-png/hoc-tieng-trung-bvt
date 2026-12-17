@@ -1,0 +1,7416 @@
+{
+  "version": "HSK3-15-lesson-content-v1",
+  "level": 3,
+  "source": "https://www.chinesetest.cn/syllabus",
+  "vocabularySource": "data/hsk-3.0-cti-2026-12-05.json · primary level 三级",
+  "totalVocabulary": 500,
+  "lessons": [
+    {
+      "n": 1,
+      "level": 3,
+      "title": "身边的人",
+      "vi": "Những người quanh tôi",
+      "theme": "Giới thiệu người thân, bạn bè, hàng xóm và các mối quan hệ quanh mình",
+      "goals": [
+        "Gọi đúng cách xưng hô thân quen và trang trọng: 阿姨, 叔叔, 老人, 邻居, 老师",
+        "Hỏi và trả lời về số người trong nhà, nghề nghiệp và quan hệ bằng câu đơn giản",
+        "Dùng 别人, 咱们 và các hậu tố 家, 子, 员 để nói về người và nghề",
+        "Viết 2 câu giới thiệu một người quen bằng cấu trúc đồng vị 我的朋友王老师"
+      ],
+      "pronunciation": [
+        [
+          "老",
+          "Trong 老师, 老 đọc lǎo (thanh 3). Khi là tiền tố họ, 老 vẫn đọc lǎo; hãy phát âm 'l' rồi nguyên âm 'ao' kéo dài nhẹ.",
+          "我的老师姓王。",
+          "Wǒ de lǎoshī xìng Wáng.",
+          "Thầy giáo của tôi họ Vương."
+        ],
+        [
+          "咱们",
+          "zán men: 咱 thanh 2, 们 là âm nhẹ. Luyện nối 'zán' và 'men' liền mạch, không đọc 'men' thành thanh 1.",
+          "咱们一起去吃饭吧。",
+          "Zánmen yìqǐ qù chīfàn ba.",
+          "Chúng ta cùng đi ăn cơm nhé."
+        ],
+        [
+          "别人",
+          "bié rén: hai thanh 2 đứng cạnh nhau. Nhấn nhẹ âm 'r' đầu của 人 và kéo dài âm 'én' để tránh nhầm với 'rèn'.",
+          "不要麻烦别人。",
+          "Búyào máfán biérén.",
+          "Đừng làm phiền người khác."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Tiền tố 老",
+          "note": "CTI #149 (语素/前缀): 老 đứng trước họ hoặc số thứ tự để gọi thân mật, kính trọng (老王, 老三). Trong 老人, 老 mang nghĩa 'già'.",
+          "zh": "我们都叫他老王。",
+          "py": "Wǒmen dōu jiào tā lǎowáng.",
+          "vi": "Chúng tôi đều gọi ông ấy là chú Vương."
+        },
+        {
+          "id": 0,
+          "title": "Hậu tố 家, 子, 员",
+          "note": "CTI #150 (语素/后缀): 家 chỉ người có nghề hoặc chuyên môn (画家); 子 là hậu tố danh từ (妻子); 员 chỉ người thuộc một nghề hay nhóm (运动员, 服务员).",
+          "zh": "他是一位画家，画得很好。",
+          "py": "Tā shì yíwèi huàjiā, huà dé hěn hǎo.",
+          "vi": "Anh ấy là một họa sĩ, vẽ rất đẹp."
+        },
+        {
+          "id": 0,
+          "title": "Đại từ 别人, 咱们",
+          "note": "CTI #158 (词类/代词): 别人 là 'người khác'. 咱们 là 'chúng ta' và luôn bao gồm người nghe.",
+          "zh": "咱们一起帮助别人吧。",
+          "py": "Zánmen yìqǐ bāngzhù biérén ba.",
+          "vi": "Chúng ta cùng giúp đỡ người khác nhé."
+        },
+        {
+          "id": 0,
+          "title": "Chỉ thị 别的, 其他",
+          "note": "CTI #159 (词类/代词): 别的 và 其他 đều nghĩa là 'khác'. 别的 dùng trước danh từ trong khẩu ngữ; 其他 thường dùng trong văn viết.",
+          "zh": "除了这个，我还有别的问题。",
+          "py": "Chú le zhège, wǒ háiyǒu bié de wèntí.",
+          "vi": "Ngoài cái này ra, tôi còn có vấn đề khác."
+        },
+        {
+          "id": 0,
+          "title": "Lượng từ lặp lại",
+          "note": "CTI #163 (词类/量词): Lượng từ lặp lại như 个个, 张张 mang nghĩa 'mỗi, từng cái một' hoặc nhấn mạnh tất cả.",
+          "zh": "老师们个个都很热情。",
+          "py": "Lǎoshī men gègè dōu hěn rèqíng.",
+          "vi": "Các thầy cô ai cũng rất nhiệt tình."
+        },
+        {
+          "id": 0,
+          "title": "Danh ngữ đồng vị",
+          "note": "CTI #180 (短语/结构类型): Hai danh ngữ đặt liền nhau, cái sau giải thích cho cái trước: 我的朋友王老师.",
+          "zh": "我的朋友王老师是医生。",
+          "py": "Wǒ de péngyǒu Wánglǎoshī shì yìshēng.",
+          "vi": "Bạn tôi, thầy Vương, là bác sĩ."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "介绍家人",
+          "lines": [
+            [
+              "A",
+              "你家有几口人？",
+              "Nǐjiā yǒu jǐkǒu rén?",
+              "Nhà bạn có mấy người?"
+            ],
+            [
+              "B",
+              "我家有四口人：爸爸、妈妈、姐姐和我。",
+              "Wǒjiā yǒu sìkǒu rén: bàbà, māmā, jiějiě hé wǒ.",
+              "Nhà tôi có bốn người: bố, mẹ, chị gái và tôi."
+            ],
+            [
+              "A",
+              "你姐姐做什么工作？",
+              "Nǐ jiějiě zuò shénme gōngzuò?",
+              "Chị gái bạn làm nghề gì?"
+            ],
+            [
+              "B",
+              "她是老师，在一所中学教数学。",
+              "Tā shì lǎoshī, zài yìsuǒ zhōngxué jiào shùxué.",
+              "Chị ấy là giáo viên, dạy toán ở một trường trung học."
+            ],
+            [
+              "A",
+              "你爸爸是司机吗？",
+              "Nǐ bàbà shì sījī ma?",
+              "Bố bạn là tài xế à?"
+            ],
+            [
+              "B",
+              "不是，他是医生。",
+              "Búshì, tā shì yìshēng.",
+              "Không phải, bố tôi là bác sĩ."
+            ]
+          ]
+        },
+        {
+          "title": "楼下的邻居",
+          "lines": [
+            [
+              "A",
+              "你认识楼下的邻居吗？",
+              "Nǐ rènshí lóuxià de línjū ma?",
+              "Bạn có biết người hàng xóm ở tầng dưới không?"
+            ],
+            [
+              "B",
+              "认识，他是一位老人，很热情。",
+              "Rènshí, tā shì yíwèi lǎorén, hěn rèqíng.",
+              "Biết chứ, ông ấy là người lớn tuổi, rất nhiệt tình."
+            ],
+            [
+              "A",
+              "他经常帮别人做什么？",
+              "Tā jīngcháng bāngbiérén zuò shénme?",
+              "Ông ấy thường giúp người khác làm gì?"
+            ],
+            [
+              "B",
+              "他常常帮别人搬东西，还教小朋友写字。",
+              "Tā chángcháng bāngbiérén bāndōngxī, háijiào xiǎopéngyǒu xiězì.",
+              "Ông ấy thường giúp người khác chuyển đồ, còn dạy trẻ con viết chữ."
+            ],
+            [
+              "A",
+              "那咱们也去帮帮他吧。",
+              "Nà zánmen yě qù bāngbāng tā ba.",
+              "Vậy chúng ta cũng đi giúp ông ấy nhé."
+            ],
+            [
+              "B",
+              "好的，我们明天下午去。",
+              "Hǎo de, wǒmen míngtiān xiàwǔ qù.",
+              "Được, chiều mai chúng ta đi."
+            ]
+          ]
+        },
+        {
+          "title": "婚礼上的客人",
+          "lines": [
+            [
+              "A",
+              "那位女士是谁？",
+              "Nàwèi nǚshì shì shuí?",
+              "Người phụ nữ kia là ai vậy?"
+            ],
+            [
+              "B",
+              "她是新娘的姐妹，也是我的老朋友。",
+              "Tā shì xīnniáng de jiěmèi, yě shì wǒ de lǎopéngyǒu.",
+              "Cô ấy là chị em của cô dâu, cũng là bạn cũ của tôi."
+            ],
+            [
+              "A",
+              "新郎和新娘是什么时候结婚的？",
+              "Xīnláng hé xīnniáng shì shénme shíhòu jiéhūn de?",
+              "Chú rể và cô dâu kết hôn lúc nào?"
+            ],
+            [
+              "B",
+              "去年春天，他们是在一起工作的同事。",
+              "Qùnián chūntiān, tāmen shì zài yìqǐ gōngzuò de tóngshì.",
+              "Mùa xuân năm ngoái, họ là đồng nghiệp làm việc cùng nhau."
+            ],
+            [
+              "A",
+              "他们现在是夫妻，看起来很幸福。",
+              "Tāmen xiànzài shì fūqī, kànqǐlái hěn xìngfú.",
+              "Bây giờ họ là vợ chồng, trông rất hạnh phúc."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我爷爷是老师，我奶奶是医生。他们都很喜欢帮助别人。",
+        "py": "Wǒ yéyé shì lǎoshī, wǒ nǎinǎi shì yìshēng. Tāmen dōu hěn xǐhuān bāngzhù biérén.",
+        "question": "Ông nội của người nói làm nghề gì?",
+        "options": [
+          "Bác sĩ",
+          "Giáo viên",
+          "Tài xế"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói rõ 'Ông nội là giáo viên' (我爷爷是老师)."
+      },
+      "reading": {
+        "title": "我的邻居",
+        "zh": "我家对面住着一位老人，大家都叫她王阿姨。她的丈夫以前是司机，现在已经退休了。王阿姨每天早上都去公园散步，遇到别人就笑着打招呼。我们是好朋友，咱们周末可以一起去她家喝茶。",
+        "py": "Wǒjiā duìmiàn zhù zhe yíwèi lǎorén, dàjiā dōu jiào tā Wáng āyí. Tā de zhàngfū yǐqián shì sījī, xiànzài yǐjīng tuìxiū le. Wáng āyí měitiān zǎoshàng dōu qù gōngyuán sànbù, yùdào biérén jiù xiào zhe dǎzhāohū. Wǒmen shì hǎo péngyǒu, zánmen zhōumò kěyǐ yìqǐ qù tājiā hēchá.",
+        "vi": "Đối diện nhà tôi có một cụ bà, mọi người đều gọi là dì Vương. Chồng bà trước đây là tài xế, bây giờ đã nghỉ hưu. Mỗi sáng dì Vương đều đi dạo công viên, gặp ai cũng cười chào. Chúng tôi là bạn tốt, cuối tuần chúng ta có thể cùng đến nhà bà uống trà."
+      },
+      "recall": [
+        [
+          "người lớn",
+          "大人"
+        ],
+        [
+          "người khác",
+          "别人"
+        ],
+        [
+          "khách",
+          "客人"
+        ],
+        [
+          "hàng xóm",
+          "邻居"
+        ],
+        [
+          "chú (em trai của bố)",
+          "叔叔"
+        ]
+      ],
+      "quiz": [
+        [
+          "“老” trong 老师 đọc là thanh nào?",
+          [
+            "lǎo",
+            "lào",
+            "lāo"
+          ],
+          0,
+          "老 trong 老师 đọc lǎo (thanh 3)."
+        ],
+        [
+          "Từ nào có nghĩa là 'vợ hoặc chồng'?",
+          [
+            "爱人",
+            "客人",
+            "名人"
+          ],
+          0,
+          "爱人 là vợ hoặc chồng; 客人 là khách; 名人 là người nổi tiếng."
+        ],
+        [
+          "Chọn từ phù hợp: 我们______一起去图书馆吧。",
+          [
+            "咱们",
+            "别人",
+            "夫妻"
+          ],
+          0,
+          "咱们 = chúng ta, bao gồm người nghe nên hợp với lời rủ rê."
+        ],
+        [
+          "阿姨 nghĩa là gì?",
+          [
+            "cô, dì",
+            "chú",
+            "ông nội"
+          ],
+          0,
+          "阿姨 dùng để gọi phụ nữ lớn tuổi hơn mình, như cô hoặc dì."
+        ],
+        [
+          "Hậu tố 员 trong 运动员 nghĩa là gì?",
+          [
+            "người thuộc một nghề hoặc nhóm",
+            "cái, chiếc",
+            "tính chất"
+          ],
+          0,
+          "员 chỉ người tham gia một hoạt động hoặc nghề nghiệp; 运动员 là vận động viên."
+        ],
+        [
+          "名人 nghĩa là gì?",
+          [
+            "người nổi tiếng",
+            "nhà thi đấu",
+            "khách sạn"
+          ],
+          0,
+          "名人 là người nổi tiếng, được nhiều người biết đến."
+        ]
+      ],
+      "writing": [
+        "老师",
+        "邻居",
+        "咱们",
+        "爱人"
+      ],
+      "words": [
+        [
+          "501",
+          "阿姨",
+          "āyí",
+          "cô; dì; bảo mẫu"
+        ],
+        [
+          "503",
+          "爱人",
+          "àiren",
+          "vợ hoặc chồng"
+        ],
+        [
+          "532",
+          "别人",
+          "biérén",
+          "người khác"
+        ],
+        [
+          "563",
+          "出生",
+          "chūshēng",
+          "sinh ra; ra đời"
+        ],
+        [
+          "574",
+          "大人",
+          "dàren",
+          "người lớn"
+        ],
+        [
+          "631",
+          "夫妻",
+          "fūqī",
+          "vợ chồng"
+        ],
+        [
+          "654",
+          "关系",
+          "guānxì",
+          "quan hệ"
+        ],
+        [
+          "701",
+          "见面",
+          "jiànmiàn",
+          "gặp mặt"
+        ],
+        [
+          "711",
+          "结婚",
+          "jiéhūn",
+          "kết hôn"
+        ],
+        [
+          "713",
+          "姐妹",
+          "jiěmèi",
+          "chị em gái"
+        ],
+        [
+          "736",
+          "客人",
+          "kèrén",
+          "khách"
+        ],
+        [
+          "743",
+          "来自",
+          "láizì",
+          "đến từ"
+        ],
+        [
+          "745",
+          "老",
+          "lǎo",
+          "già; cũ"
+        ],
+        [
+          "746",
+          "老人",
+          "lǎorén",
+          "người già"
+        ],
+        [
+          "758",
+          "邻居",
+          "línjū",
+          "hàng xóm"
+        ],
+        [
+          "772",
+          "名人",
+          "míngrén",
+          "người nổi tiếng"
+        ],
+        [
+          "774",
+          "男人",
+          "nánrén",
+          "đàn ông"
+        ],
+        [
+          "775",
+          "男生",
+          "nánshēng",
+          "nam sinh"
+        ],
+        [
+          "787",
+          "女人",
+          "nǚrén",
+          "phụ nữ"
+        ],
+        [
+          "788",
+          "女生",
+          "nǚshēng",
+          "nữ sinh"
+        ],
+        [
+          "815",
+          "认得",
+          "rènde",
+          "nhận ra; quen biết"
+        ],
+        [
+          "826",
+          "身边",
+          "shēnbiān",
+          "bên cạnh"
+        ],
+        [
+          "841",
+          "叔叔",
+          "shūshu",
+          "chú"
+        ],
+        [
+          "962",
+          "咱们",
+          "zánmen",
+          "chúng ta"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "level": 3,
+      "title": "外貌与性格",
+      "vi": "Ngoại hình và tính cách",
+      "theme": "Miêu tả ngoại hình, tính cách và cảm xúc của người khác và bản thân",
+      "goals": [
+        "Miêu tả ngoại hình người khác bằng các tính từ: 矮, 胖, 瘦, 年轻, 头发, 身高",
+        "So sánh hai người bằng 比, 跟...一样, 不比 và mức độ 挺, 特别, 越",
+        "Diễn đạt cảm xúc và phản ứng: 担心, 着急, 生气, 开心, 满意",
+        "Dùng 一点儿也不 và 又…又… để nhấn mạnh và miêu tả đặc điểm"
+      ],
+      "pronunciation": [
+        [
+          "挺",
+          "tǐng (thanh 3). 挺 đứng trước tính từ để nhấn mức độ, đọc ngắn và dứt khoát, không kéo dài.",
+          "这个想法挺好。",
+          "Zhège xiǎngfǎ tǐng hǎo.",
+          "Ý tưởng này khá hay."
+        ],
+        [
+          "耳朵",
+          "ěr duo: âm 'duo' là thanh nhẹ. Đọc nhẹ, ngắn ở âm sau, không nhấn mạnh.",
+          "他的耳朵很大。",
+          "Tā de ěrduǒ hěndà.",
+          "Tai anh ấy rất to."
+        ],
+        [
+          "一点儿也不",
+          "一 đứng trước 点 (thanh 3) nên đọc yì; 不 đứng trước thanh 4 sẽ đổi thành bú. Chú ý nối 'yì diǎnr' và 'yě bù'.",
+          "我一点儿也不累。",
+          "Wǒ yìdiǎnr yě búlèi.",
+          "Tôi chút nào cũng không mệt."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Phó từ chỉ mức độ",
+          "note": "CTI #164 (词类/副词): 比较, 还, 更, 特别, 挺, 有些, 越, 极 đặt trước tính từ để nhấn mức độ. Ví dụ: 挺好, 特别好, 越来越好.",
+          "zh": "这个房间特别安静。",
+          "py": "Zhège fángjiān tèbié ānjìng.",
+          "vi": "Căn phòng này đặc biệt yên tĩnh."
+        },
+        {
+          "id": 0,
+          "title": "不怎么样",
+          "note": "CTI #191 (短语/固定短语): Dùng để đánh giá không cao: 'không được tốt lắm'.",
+          "zh": "这家饭店的菜不怎么样。",
+          "py": "Zhèjiā fàndiàn de cài bùzěnmeyàng.",
+          "vi": "Món ăn ở quán này không ngon lắm."
+        },
+        {
+          "id": 0,
+          "title": "一……也/都+不/没",
+          "note": "CTI #195 (固定格式): Cấu trúc nhấn mạnh phủ định toàn bộ: 一 + lượng từ + 也/都 + 不/没 + động từ.",
+          "zh": "他一句话也不说。",
+          "py": "Tā yíjù huà yě bù shuō.",
+          "vi": "Anh ấy không nói một câu nào."
+        },
+        {
+          "id": 0,
+          "title": "一点儿也不",
+          "note": "CTI #196 (固定格式): Nhấn mạnh 'chút nào cũng không', dùng với tính từ hoặc động từ.",
+          "zh": "我一点儿也不生气。",
+          "py": "Wǒ yìdiǎnr yě bù shēngqì.",
+          "vi": "Tôi chút nào cũng không giận."
+        },
+        {
+          "id": 0,
+          "title": "形容词+得很",
+          "note": "CTI #210 (句子成分/补语): Tính từ + 得很 diễn tả mức độ cao.",
+          "zh": "这个孩子聪明得很。",
+          "py": "Zhège háizi cōngmíng dé hěn.",
+          "vi": "Đứa bé này thông minh vô cùng."
+        },
+        {
+          "id": 0,
+          "title": "形容词/动词+极了",
+          "note": "CTI #211 (句子成分/补语): 极了 đứng sau tính từ hoặc động từ để nhấn mức độ cực cao.",
+          "zh": "今天天气好极了。",
+          "py": "Jīntiāntiānqì hǎojí le.",
+          "vi": "Hôm nay thời tiết tốt cực kỳ."
+        },
+        {
+          "id": 0,
+          "title": "A比B+更/还+形容词",
+          "note": "CTI #221 (句子的类型/特殊句型): So sánh hơn có thêm 更/还 để nhấn mức độ.",
+          "zh": "他比我还高。",
+          "py": "Tā bǐ wǒ hái gāo.",
+          "vi": "Anh ấy còn cao hơn tôi."
+        },
+        {
+          "id": 0,
+          "title": "A跟B一样",
+          "note": "CTI #222 (句子的类型/特殊句型): So sánh ngang bằng: A 跟 B 一样.",
+          "zh": "我的妈妈跟你的妈妈一样漂亮。",
+          "py": "Wǒ de māmā gēn nǐ de māmā yíyàng piàoliàng.",
+          "vi": "Mẹ tôi đẹp giống mẹ bạn."
+        },
+        {
+          "id": 0,
+          "title": "A跟B一样+形容词",
+          "note": "CTI #223 (句子的类型/特殊句型): So sánh ngang bằng về một tính chất cụ thể.",
+          "zh": "他跟我一样矮。",
+          "py": "Tā gēn wǒ yíyàng ǎi.",
+          "vi": "Anh ấy thấp giống tôi."
+        },
+        {
+          "id": 0,
+          "title": "A不比B+形容词",
+          "note": "CTI #224 (句子的类型/特殊句型): Phủ định so sánh hơn: A không hơn B về tính chất đó.",
+          "zh": "我的妹妹不比我高。",
+          "py": "Wǒ de mèimèi bùbǐ wǒ gāo.",
+          "vi": "Em gái tôi không cao hơn tôi."
+        },
+        {
+          "id": 0,
+          "title": "A比B+多/少/早/晚+动词+数量短语",
+          "note": "CTI #225 (句子的类型/特殊句型): So sánh về số lượng hoặc thời gian của hành động.",
+          "zh": "他比我多看了两本书。",
+          "py": "Tā bǐ wǒ duō kàn le liǎngběnshū.",
+          "vi": "Anh ấy đã đọc nhiều hơn tôi hai quyển sách."
+        },
+        {
+          "id": 0,
+          "title": "又……又……",
+          "note": "CTI #233 (句子的类型/复句): Diễn đạt hai đặc điểm cùng tồn tại, thường là tính từ.",
+          "zh": "她又聪明又可爱。",
+          "py": "Tā yòu cōngmíng yòu kěài.",
+          "vi": "Cô ấy vừa thông minh vừa dễ thương."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "形容朋友",
+          "lines": [
+            [
+              "A",
+              "你的朋友长什么样？",
+              "Nǐ de péngyǒu zhǎng shénmeyàng?",
+              "Bạn của bạn trông như thế nào?"
+            ],
+            [
+              "B",
+              "她个子不高，头发很长，是黑色的。",
+              "Tā gèzi bùgāo, tóufà hěnzhǎng, shì hēisè de.",
+              "Cô ấy không cao lắm, tóc rất dài và màu đen."
+            ],
+            [
+              "A",
+              "她的性格怎么样？",
+              "Tā de xìnggé zěnmeyàng?",
+              "Tính cách cô ấy thế nào?"
+            ],
+            [
+              "B",
+              "她很热情，对别人特别好，而且很认真。",
+              "Tā hěn rèqíng, duì biérén tèbié hǎo, érqiě hěn rènzhēn.",
+              "Cô ấy rất nhiệt tình, đối xử với người khác đặc biệt tốt, và lại rất nghiêm túc."
+            ]
+          ]
+        },
+        {
+          "title": "兄弟俩",
+          "lines": [
+            [
+              "A",
+              "你哥哥比你高吗？",
+              "Nǐ gēgē bǐ nǐ gāo ma?",
+              "Anh trai bạn có cao hơn bạn không?"
+            ],
+            [
+              "B",
+              "他比我高一点儿，但是没有我胖。",
+              "Tā bǐ wǒ gāo yìdiǎnr, dànshì méiyǒu wǒ pàng.",
+              "Anh ấy cao hơn tôi một chút, nhưng không mập bằng tôi."
+            ],
+            [
+              "A",
+              "你们俩的爱好一样吗？",
+              "Nǐmen liǎ de àihào yíyàng ma?",
+              "Hai anh em có sở thích giống nhau không?"
+            ],
+            [
+              "B",
+              "不一样，他喜欢唱歌，我喜欢画画。",
+              "Bù yíyàng, tā xǐhuān chànggē, wǒ xǐhuān huàhuà.",
+              "Không giống, anh ấy thích hát, còn tôi thích vẽ."
+            ],
+            [
+              "A",
+              "你们俩都很聪明吧？",
+              "Nǐmen liǎ dōu hěn cōngmíng ba?",
+              "Hai người đều thông minh nhỉ?"
+            ],
+            [
+              "B",
+              "他又聪明又努力，我比他差远了。",
+              "Tā yòu cōngmíng yòu nǔlì, wǒ bǐ tā chàyuǎn le.",
+              "Anh ấy vừa thông minh vừa chăm chỉ, tôi kém anh ấy xa."
+            ]
+          ]
+        },
+        {
+          "title": "心情不好",
+          "lines": [
+            [
+              "A",
+              "你今天怎么不开心？",
+              "Nǐ jīntiān zěnme bù kāixīn?",
+              "Sao hôm nay bạn không vui vậy?"
+            ],
+            [
+              "B",
+              "我的手机坏了，我很着急。",
+              "Wǒ de shǒujī huài le, wǒ hěnzháojí.",
+              "Điện thoại của tôi hỏng rồi, tôi rất lo."
+            ],
+            [
+              "A",
+              "别担心，我帮你看看。",
+              "Bié dānxīn, wǒ bāng nǐ kànkàn.",
+              "Đừng lo, để mình xem giúp cho."
+            ],
+            [
+              "B",
+              "谢谢你，你真热情。",
+              "Xièxiè nǐ, nǐ zhēn rèqíng.",
+              "Cảm ơn bạn, bạn thật nhiệt tình."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我妹妹今年二十岁，个子比我矮一点儿，但是比我更聪明。她很认真，学习的时候从来不生气。",
+        "py": "Wǒ mèimèi jīnnián èrshísuì, gèzi bǐ wǒ ǎi yìdiǎnr, dànshì bǐ wǒ gèng cōngmíng. Tā hěn rènzhēn, xuéxí de shíhòu cóngláibù shēngqì.",
+        "question": "Đoạn văn nói em gái người nói có đặc điểm nào?",
+        "options": [
+          "Không chăm chỉ",
+          "Thấp hơn người nói một chút",
+          "Hay nổi giận"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 个子比我矮一点儿, còn 很认真 và 从来不生气."
+      },
+      "reading": {
+        "title": "我的新朋友",
+        "zh": "我的新朋友叫小美，她的眼睛大大的，笑起来特别可爱。她的身高跟我一样，但是比我瘦一点儿。小美很安静，平时说话不多，可是很有兴趣，喜欢画画和跳舞。她做事认真，从来不着急，我们都觉得她很好。",
+        "py": "Wǒ de xīn péngyǒu jiàoxiǎoměi, tā de yǎnjīng dàdà de, xiào qǐlái tèbié kěài. Tā de shēngāo gēn wǒ yíyàng, dànshì bǐ wǒ shòu yìdiǎnr. Xiǎoměi hěn ānjìng, píngshí shuōhuà bù duō, kěshì hěn yǒu xìngqù, xǐhuān huàhuà hé tiàowǔ. Tā zuòshì rènzhēn, cóngláibù zháojí, wǒmen dōu jué dé tā hěn hǎo.",
+        "vi": "Người bạn mới của tôi tên là Tiểu Mỹ, đôi mắt to tròn, cười lên đặc biệt đáng yêu. Chiều cao của cô ấy bằng tôi, nhưng gầy hơn tôi một chút. Tiểu Mỹ rất trầm tính, thường ngày nói không nhiều, nhưng lại rất có hứng thú, thích vẽ và nhảy múa. Cô làm việc nghiêm túc, không bao giờ vội vàng, chúng tôi đều thấy cô ấy rất tốt."
+      },
+      "recall": [
+        [
+          "xấu",
+          "难看"
+        ],
+        [
+          "thông minh",
+          "聪明"
+        ],
+        [
+          "lo lắng",
+          "担心"
+        ],
+        [
+          "dễ thương",
+          "可爱"
+        ],
+        [
+          "mập",
+          "胖"
+        ]
+      ],
+      "quiz": [
+        [
+          "Từ nào miêu tả người có chiều cao thấp?",
+          [
+            "矮",
+            "胖",
+            "瘦"
+          ],
+          0,
+          "矮 là thấp; 胖 là mập; 瘦 là gầy."
+        ],
+        [
+          "Chọn từ đúng: 他______着急，一直在等电话。",
+          [
+            "挺",
+            "一点儿也不",
+            "又……又"
+          ],
+          0,
+          "挺 + tính từ hoặc động từ diễn tả mức độ; ở đây chọn 挺 để nhấn mức độ."
+        ],
+        [
+          "“跟……一样” dùng để làm gì?",
+          [
+            "So sánh ngang bằng",
+            "So sánh hơn",
+            "Phủ định"
+          ],
+          0,
+          "跟 A 一样 diễn tả hai đối tượng giống nhau về một đặc điểm."
+        ],
+        [
+          "Câu “我一点儿也不生气。” diễn đạt điều gì?",
+          [
+            "Không giận chút nào",
+            "Rất giận",
+            "Hơi giận"
+          ],
+          0,
+          "一点儿也不 nhấn mạnh phủ định hoàn toàn."
+        ],
+        [
+          "Từ nào chỉ tâm trạng 'hài lòng'?",
+          [
+            "满意",
+            "难过",
+            "奇怪"
+          ],
+          0,
+          "满意 là hài lòng; 难过 là buồn; 奇怪 là kỳ lạ."
+        ],
+        [
+          "“又……又……” trong 又聪明又可爱 có nghĩa là gì?",
+          [
+            "vừa… vừa…",
+            "không những… mà còn…",
+            "hoặc… hoặc…"
+          ],
+          0,
+          "又…又… nối hai đặc điểm cùng tồn tại."
+        ]
+      ],
+      "writing": [
+        "可爱",
+        "聪明",
+        "认真",
+        "热情"
+      ],
+      "words": [
+        [
+          "502",
+          "矮",
+          "ǎi",
+          "thấp; lùn"
+        ],
+        [
+          "504",
+          "安静",
+          "ānjìng",
+          "yên tĩnh; điềm tĩnh"
+        ],
+        [
+          "520",
+          "比较",
+          "bǐjiào",
+          "so sánh; tương đối"
+        ],
+        [
+          "570",
+          "聪明",
+          "cōngmíng",
+          "thông minh"
+        ],
+        [
+          "579",
+          "担心",
+          "dānxīn",
+          "lo lắng"
+        ],
+        [
+          "612",
+          "耳朵",
+          "ěrduo",
+          "tai"
+        ],
+        [
+          "637",
+          "感到",
+          "gǎndào",
+          "cảm thấy"
+        ],
+        [
+          "662",
+          "害怕",
+          "hàipà",
+          "sợ hãi"
+        ],
+        [
+          "681",
+          "黄色",
+          "huángsè",
+          "màu vàng"
+        ],
+        [
+          "691",
+          "急",
+          "jí",
+          "gấp; sốt ruột"
+        ],
+        [
+          "705",
+          "脚",
+          "jiǎo",
+          "chân"
+        ],
+        [
+          "729",
+          "开心",
+          "kāixīn",
+          "vui vẻ"
+        ],
+        [
+          "732",
+          "可爱",
+          "kě’ài",
+          "dễ thương"
+        ],
+        [
+          "740",
+          "哭",
+          "kū",
+          "khóc"
+        ],
+        [
+          "744",
+          "蓝",
+          "lán",
+          "xanh dương"
+        ],
+        [
+          "750",
+          "脸",
+          "liǎn",
+          "mặt"
+        ],
+        [
+          "767",
+          "满意",
+          "mǎnyì",
+          "hài lòng"
+        ],
+        [
+          "779",
+          "难过",
+          "nánguò",
+          "buồn; khó chịu"
+        ],
+        [
+          "780",
+          "难看",
+          "nánkàn",
+          "xấu"
+        ],
+        [
+          "784",
+          "年轻",
+          "niánqīng",
+          "trẻ"
+        ],
+        [
+          "790",
+          "怕",
+          "pà",
+          "sợ"
+        ],
+        [
+          "793",
+          "胖",
+          "pàng",
+          "mập"
+        ],
+        [
+          "799",
+          "奇怪",
+          "qíguài",
+          "kỳ lạ"
+        ],
+        [
+          "814",
+          "热情",
+          "rèqíng",
+          "nhiệt tình"
+        ],
+        [
+          "817",
+          "认真",
+          "rènzhēn",
+          "nghiêm túc"
+        ],
+        [
+          "827",
+          "身高",
+          "shēngāo",
+          "chiều cao"
+        ],
+        [
+          "829",
+          "生气",
+          "shēngqì",
+          "tức giận"
+        ],
+        [
+          "840",
+          "瘦",
+          "shòu",
+          "gầy"
+        ],
+        [
+          "851",
+          "特别",
+          "tèbié",
+          "đặc biệt"
+        ],
+        [
+          "858",
+          "挺",
+          "tǐng",
+          "khá"
+        ],
+        [
+          "861",
+          "头发",
+          "tóufa",
+          "tóc"
+        ],
+        [
+          "864",
+          "腿",
+          "tuǐ",
+          "chân"
+        ],
+        [
+          "888",
+          "喜爱",
+          "xǐ’ài",
+          "yêu thích"
+        ],
+        [
+          "902",
+          "心里",
+          "xīnlǐ",
+          "trong lòng"
+        ],
+        [
+          "969",
+          "着急",
+          "zháojí",
+          "lo lắng"
+        ],
+        [
+          "995",
+          "嘴",
+          "zuǐ",
+          "miệng"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "level": 3,
+      "title": "我的一天",
+      "vi": "Một ngày của tôi",
+      "theme": "Thói quen sinh hoạt hằng ngày, thời gian và kế hoạch cá nhân",
+      "goals": [
+        "Kể về thói quen hằng ngày bằng 常常, 总是, 平时, 一般 và các mốc thời gian",
+        "Nói về việc đã xảy ra hoặc sắp xảy ra bằng 刚, 刚刚, 马上, 先…再…",
+        "Dùng ly hợp từ 放假, 见面, 结婚, 洗澡 đúng cấu trúc",
+        "Diễn đạt khoảng thời gian bằng 从…起, 以前/以后, 不一会儿"
+      ],
+      "pronunciation": [
+        [
+          "习惯",
+          "xí guàn: 习 thanh 2, 惯 thanh 4. Đọc rõ ràng 'guàn' với thanh xuống để phân biệt với 'guān'.",
+          "我的生活习惯很好。",
+          "Wǒ de shēnghuóxíguàn hěn hǎo.",
+          "Thói quen sinh hoạt của tôi rất tốt."
+        ],
+        [
+          "洗澡",
+          "xǐ zǎo: 洗 thanh 3, 澡 thanh 3. Hai thanh 3 liên tiếp: thanh 3 đứng trước thanh 3 đọc như thanh 2 trong lời nói nhanh (biến điệu), nhưng cách viết vẫn là xǐ zǎo.",
+          "我每天晚上洗澡。",
+          "Wǒ měitiānwǎnshàng xǐzǎo.",
+          "Tối nào tôi cũng tắm."
+        ],
+        [
+          "一会儿",
+          "yí huìr: 一 đứng trước 会 (thanh 4) nên đọc yí. Âm 'r' cuối tạo âm uốn lưỡi nhẹ, không đọc thành 'yí huì'.",
+          "我们等一会儿吧。",
+          "Wǒmen děng yíhuìr ba.",
+          "Chúng ta đợi một lát nhé."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Ly hợp từ: động + tân ngữ",
+          "note": "CTI #153 (词类/动词): Các từ như 放假, 见面, 结婚, 洗澡 là động từ ghép có tân ngữ bên trong. Khi muốn thêm 了 hay 过, đặt chúng vào giữa: 放了假, 见过面.",
+          "zh": "我们明天放假，可以去公园。",
+          "py": "Wǒmen míngtiān fàngjià, kěyǐ qù gōngyuán.",
+          "vi": "Ngày mai chúng tôi nghỉ, có thể đi công viên."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ thời gian",
+          "note": "CTI #166 (词类/副词): 刚, 刚刚, 才, 马上, 先, 一直 chỉ thời điểm hoặc trình tự của hành động.",
+          "zh": "我刚到家，马上就去做饭。",
+          "py": "Wǒgāng dào jiā, mǎshàng jiù qù zuòfàn.",
+          "vi": "Tôi vừa về đến nhà, lập tức đi nấu cơm."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ tần suất",
+          "note": "CTI #167 (词类/副词): 总, 总是, 又, 常常 chỉ mức độ lặp lại của hành động.",
+          "zh": "他总是早上七点起床，又常常去跑步。",
+          "py": "Tā zǒngshì zǎoshàng qīdiǎn qǐchuáng, yòu chángcháng qù pǎobù.",
+          "vi": "Anh ấy luôn dậy lúc bảy giờ sáng, lại thường xuyên đi chạy bộ."
+        },
+        {
+          "id": 0,
+          "title": "不一会儿",
+          "note": "CTI #184 (短语/固定短语): Dùng để nói 'chẳng bao lâu sau', 'một lát sau'.",
+          "zh": "不一会儿，天就黑了。",
+          "py": "Bùyíhuìr, tiān jiù hēi le.",
+          "vi": "Chẳng bao lâu, trời đã tối."
+        },
+        {
+          "id": 0,
+          "title": "从……起",
+          "note": "CTI #193 (固定格式): Chỉ điểm bắt đầu của một việc trong tương lai hoặc quá khứ.",
+          "zh": "从明天起，我每天早上学习汉语。",
+          "py": "Cóng míngtiān qǐ, wǒ měitiān zǎoshàng xuéxí hànyǔ.",
+          "vi": "Từ ngày mai trở đi, sáng nào tôi cũng học tiếng Trung."
+        },
+        {
+          "id": 0,
+          "title": "(在)……以前/以后",
+          "note": "CTI #198 (固定格式): 以前 và 以后 chỉ trước hoặc sau một mốc thời gian hay sự việc.",
+          "zh": "吃饭以前要洗手。",
+          "py": "Chīfàn yǐqián yào xǐshǒu.",
+          "vi": "Trước khi ăn cơm phải rửa tay."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ số lượng chỉ khoảng cách thời gian",
+          "note": "CTI #212 (句子成分/补语): Dùng để nói khoảng thời gian đã trôi qua từ một hành động đến một mốc thời gian, thường đi với 前, 后.",
+          "zh": "我们三年前见过面。",
+          "py": "Wǒmen sānnián qián jiànguòmiàn.",
+          "vi": "Chúng tôi đã gặp nhau cách đây ba năm."
+        },
+        {
+          "id": 0,
+          "title": "先…再/然后…",
+          "note": "CTI #230 (句子的类型/复句): Phức câu thể hiện trình tự: làm việc này trước, sau đó làm việc khác.",
+          "zh": "我先洗澡，然后吃早饭。",
+          "py": "Wǒxiān xǐzǎo, ránhòu chī zǎofàn.",
+          "vi": "Tôi tắm trước, rồi ăn sáng."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "早上的安排",
+          "lines": [
+            [
+              "A",
+              "你平时几点起床？",
+              "Nǐ píngshí jǐdiǎn qǐchuáng?",
+              "Bình thường mấy giờ bạn dậy?"
+            ],
+            [
+              "B",
+              "我常常六点半起床，先洗澡，然后吃早饭。",
+              "Wǒ chángcháng liùdiǎnbàn qǐchuáng, xiān xǐzǎo, ránhòu chī zǎofàn.",
+              "Tôi thường dậy lúc sáu giờ rưỡi, tắm trước rồi ăn sáng."
+            ],
+            [
+              "A",
+              "你打算什么时候去上班？",
+              "Nǐ dǎsuàn shénme shíhòu qù shàngbān?",
+              "Bạn định khi nào đi làm?"
+            ],
+            [
+              "B",
+              "八点以前出发，马上就走。",
+              "Bādiǎn yǐqián chūfā, mǎshàng jiù zǒu.",
+              "Trước tám giờ tôi xuất phát, đi ngay thôi."
+            ]
+          ]
+        },
+        {
+          "title": "周末计划",
+          "lines": [
+            [
+              "A",
+              "这个周末你有什么安排？",
+              "Zhège zhōumò nǐ yǒu shénme ānpái?",
+              "Cuối tuần này bạn có kế hoạch gì không?"
+            ],
+            [
+              "B",
+              "我打算去看朋友，我们好久没见面了。",
+              "Wǒ dǎsuàn qù kàn péngyǒu, wǒmen hǎojiǔméi jiànmiàn le.",
+              "Tôi định đi thăm bạn, chúng tôi lâu rồi không gặp."
+            ],
+            [
+              "A",
+              "你们打算去哪儿？",
+              "Nǐmen dǎsuàn qù nǎr?",
+              "Các bạn định đi đâu?"
+            ],
+            [
+              "B",
+              "我们先去公园散步，然后一起吃晚饭。",
+              "Wǒmen xiān qù gōngyuán sànbù, ránhòu yìqǐ chīwǎnfàn.",
+              "Chúng tôi đi dạo công viên trước, rồi cùng ăn tối."
+            ],
+            [
+              "A",
+              "听起来很不错。",
+              "Tīng qǐlái hěn búcuò.",
+              "Nghe có vẻ hay đấy."
+            ]
+          ]
+        },
+        {
+          "title": "最近的生活",
+          "lines": [
+            [
+              "A",
+              "你最近忙不忙？",
+              "Nǐ zuìjìn máng bùmáng?",
+              "Dạo này bạn có bận không?"
+            ],
+            [
+              "B",
+              "很忙，我每天都很累。",
+              "Hěn máng, wǒ měitiān dōu hěn lèi.",
+              "Rất bận, ngày nào tôi cũng mệt."
+            ],
+            [
+              "A",
+              "你平时周末做什么？",
+              "Nǐ píngshí zhōumò zuò shénme?",
+              "Cuối tuần bạn thường làm gì?"
+            ],
+            [
+              "B",
+              "我常常在家休息，有时候看书。",
+              "Wǒ chángcháng zàijiā xiūxī, yǒushíhòu kànshū.",
+              "Tôi thường ở nhà nghỉ ngơi, thỉnh thoảng đọc sách."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我每天六点起床，洗澡以后吃早饭。周末我一般不工作，有时候去公园散步。",
+        "py": "Wǒ měitiān liùdiǎn qǐchuáng, xǐzǎo yǐhòu chī zǎofàn. Zhōumò wǒ yìbān bù gōngzuò, yǒushíhòu qù gōngyuán sànbù.",
+        "question": "Vào cuối tuần, người nói thường làm gì?",
+        "options": [
+          "Đi làm",
+          "Đi công viên",
+          "Ngủ cả ngày"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 有时候去公园散步, và 一般不工作."
+      },
+      "reading": {
+        "title": "一个周末",
+        "zh": "周六早上我起得很早，先洗了澡，然后去超市买水果。回家以后，我刚把水果放好，朋友就来了。我们一边吃水果，一边聊天儿。不一会儿，我们决定从下个月起每周一起锻炼一次。这个周末过得很愉快。",
+        "py": "Zhōuliù zǎoshàng wǒqǐ dé hěnzǎo, xiānxǐ le zǎo, ránhòu qù chāoshì mǎi shuǐguǒ. Huíjiā yǐhòu, wǒgāng bǎ shuǐguǒ fàng hǎo, péngyǒu jiù lái le. Wǒmen yìbiān chīshuǐguǒ, yìbiān liáotiānr. Bùyíhuìr, wǒmen juédìng cóng xiàgèyuè qǐ měizhōu yìqǐ duànliàn yícì. Zhège zhōumò guò dé hěn yúkuài.",
+        "vi": "Sáng thứ bảy tôi dậy rất sớm, tắm trước rồi đi siêu thị mua trái cây. Về đến nhà, tôi vừa xếp xong trái cây thì bạn đến. Chúng tôi vừa ăn trái cây vừa trò chuyện. Chẳng bao lâu, chúng tôi quyết định từ tháng sau mỗi tuần cùng tập thể dục một lần. Cuối tuần này trôi qua rất vui vẻ."
+      },
+      "recall": [
+        [
+          "thói quen",
+          "习惯"
+        ],
+        [
+          "tắm",
+          "洗澡"
+        ],
+        [
+          "một lát",
+          "一会儿"
+        ],
+        [
+          "thường xuyên",
+          "常常"
+        ],
+        [
+          "trước đây",
+          "以前"
+        ]
+      ],
+      "quiz": [
+        [
+          "Từ nào có nghĩa 'thường xuyên, luôn luôn' trong câu 他总是早上七点起床?",
+          [
+            "总是",
+            "马上",
+            "以前"
+          ],
+          0,
+          "总是 chỉ tần suất luôn luôn."
+        ],
+        [
+          "“刚刚” trong 我刚刚到 nghĩa là gì?",
+          [
+            "vừa mới",
+            "sắp",
+            "chưa bao giờ"
+          ],
+          0,
+          "刚刚 chỉ việc vừa xảy ra không lâu."
+        ],
+        [
+          "Chọn từ đúng: 我们先吃饭，______去看电影。",
+          [
+            "然后",
+            "以前",
+            "不一会儿"
+          ],
+          0,
+          "先…然后… diễn đạt trình tự hành động."
+        ],
+        [
+          "“假期”nghĩa là gì?",
+          [
+            "kỳ nghỉ",
+            "tan học",
+            "bài tập"
+          ],
+          0,
+          "假期 là kỳ nghỉ; 放假 là nghỉ học/nghỉ làm (ly hợp từ)."
+        ],
+        [
+          "从…起 dùng để làm gì?",
+          [
+            "Chỉ điểm bắt đầu",
+            "Chỉ kết thúc",
+            "Chỉ số lượng"
+          ],
+          0,
+          "从…起 chỉ thời điểm bắt đầu của một việc."
+        ],
+        [
+          "“不一会儿” có nghĩa là gì?",
+          [
+            "chẳng bao lâu",
+            "rất lâu",
+            "không bao giờ"
+          ],
+          0,
+          "不一会儿 là 'một lát sau, chẳng bao lâu'."
+        ]
+      ],
+      "writing": [
+        "习惯",
+        "洗澡",
+        "一会儿",
+        "马上"
+      ],
+      "words": [
+        [
+          "513",
+          "半天",
+          "bàntiān",
+          "nửa ngày; khá lâu"
+        ],
+        [
+          "544",
+          "才1",
+          "cái",
+          "mới (chỉ thời gian); tài năng"
+        ],
+        [
+          "555",
+          "常常",
+          "chángcháng",
+          "thường xuyên"
+        ],
+        [
+          "572",
+          "打算",
+          "dǎsuàn",
+          "dự định; kế hoạch"
+        ],
+        [
+          "625",
+          "放假",
+          "fàngjià",
+          "nghỉ (học, làm)"
+        ],
+        [
+          "641",
+          "刚",
+          "gāng",
+          "vừa mới"
+        ],
+        [
+          "642",
+          "刚才",
+          "gāngcái",
+          "vừa nãy"
+        ],
+        [
+          "643",
+          "刚刚",
+          "gānggāng",
+          "vừa mới"
+        ],
+        [
+          "660",
+          "过去2",
+          "guòqù",
+          "quá khứ; trước đây"
+        ],
+        [
+          "664",
+          "好久",
+          "hǎojiǔ",
+          "lâu"
+        ],
+        [
+          "671",
+          "后来",
+          "hòulái",
+          "sau này; về sau"
+        ],
+        [
+          "672",
+          "后年",
+          "hòunián",
+          "năm sau nữa"
+        ],
+        [
+          "673",
+          "后天",
+          "hòutiān",
+          "ngày kia"
+        ],
+        [
+          "719",
+          "久",
+          "jiǔ",
+          "lâu"
+        ],
+        [
+          "735",
+          "刻",
+          "kè",
+          "khắc (15 phút)"
+        ],
+        [
+          "766",
+          "马上",
+          "mǎshàng",
+          "ngay lập tức"
+        ],
+        [
+          "795",
+          "平时",
+          "píngshí",
+          "thường ngày"
+        ],
+        [
+          "801",
+          "起",
+          "qǐ",
+          "dậy; bắt đầu"
+        ],
+        [
+          "805",
+          "前年",
+          "qiánnián",
+          "năm kia"
+        ],
+        [
+          "806",
+          "前天",
+          "qiántiān",
+          "hôm kia"
+        ],
+        [
+          "828",
+          "生活",
+          "shēnghuó",
+          "cuộc sống"
+        ],
+        [
+          "862",
+          "突然",
+          "tūrán",
+          "đột ngột"
+        ],
+        [
+          "885",
+          "习惯",
+          "xíguàn",
+          "thói quen"
+        ],
+        [
+          "887",
+          "洗澡",
+          "xǐzǎo",
+          "tắm"
+        ],
+        [
+          "890",
+          "先",
+          "xiān",
+          "trước tiên"
+        ],
+        [
+          "928",
+          "一直",
+          "yìzhí",
+          "liên tục; thẳng"
+        ],
+        [
+          "929",
+          "以后",
+          "yǐhòu",
+          "sau này"
+        ],
+        [
+          "930",
+          "以前",
+          "yǐqián",
+          "trước đây"
+        ],
+        [
+          "986",
+          "周末",
+          "zhōumò",
+          "cuối tuần"
+        ],
+        [
+          "993",
+          "总",
+          "zǒng",
+          "tổng; chung"
+        ],
+        [
+          "994",
+          "总是",
+          "zǒngshì",
+          "luôn luôn"
+        ],
+        [
+          "997",
+          "最后",
+          "zuìhòu",
+          "cuối cùng"
+        ],
+        [
+          "998",
+          "最近",
+          "zuìjìn",
+          "gần đây"
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "level": 3,
+      "title": "点菜和饮料",
+      "vi": "Gọi món và đồ uống",
+      "theme": "Ăn uống hằng ngày: gọi món, đồ uống, cảm giác đói no và đồ ăn mang về",
+      "goals": [
+        "Gọi món và hỏi thực đơn bằng 菜单, 请客, 尝 và câu đề nghị đơn giản",
+        "Diễn đạt cảm giác 饿, 饱, 渴 và khẩu vị 甜, 新鲜",
+        "Dùng lượng từ mượn 碗, 盘子, 瓶子 đúng với danh từ",
+        "Nói về việc đặt đồ ăn mang về và thanh toán"
+      ],
+      "pronunciation": [
+        [
+          "饿",
+          "è (thanh 4). Âm 'e' ở đây đọc gần như 'ưa' ngắn, miệng mở vừa, thanh xuống dứt khoát.",
+          "我很饿，想先吃点儿东西。",
+          "Wǒ hěn è, xiǎngxiān chī diǎnr dōngxī.",
+          "Tôi đói lắm, muốn ăn chút gì trước."
+        ],
+        [
+          "甜",
+          "tián (thanh 2). Thanh 2 đi lên: bắt đầu từ mức giữa rồi lên cao, không đọc như thanh 1.",
+          "这个西瓜很甜。",
+          "Zhège xīguā hěntián.",
+          "Quả dưa hấu này rất ngọt."
+        ],
+        [
+          "冰激凌",
+          "bīng jī líng: ba âm tiết thanh 1, 1, 2. Chú ý âm 'ng' cuối của 冰 và âm 'l' đầu của 凌.",
+          "我想吃一个冰激凌。",
+          "Wǒ xiǎng chī yígè bīngjīlíng.",
+          "Tôi muốn ăn một cây kem."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Lượng từ mượn: 碗, 盘子",
+          "note": "CTI #161 (词类/量词): Một số danh từ dùng với lượng từ mượn theo đồ đựng: 一碗面条 (một bát mì), 一盘青菜 (một đĩa rau). Dùng 碗 cho đồ đựng sâu, 盘 cho đĩa.",
+          "zh": "我想要一碗米饭和一盘青菜。",
+          "py": "Wǒ xiǎngyào yìwǎn mǐfàn hé yìpán qīngcài.",
+          "vi": "Tôi muốn một bát cơm và một đĩa rau xanh."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "点菜",
+          "lines": [
+            [
+              "A",
+              "请给我菜单，谢谢。",
+              "Qǐng gěi wǒ càidān, xièxiè.",
+              "Làm ơn đưa tôi thực đơn, cảm ơn."
+            ],
+            [
+              "B",
+              "好的，您想喝点儿什么？",
+              "Hǎo de, nín xiǎng hē diǎnr shénme?",
+              "Vâng, quý khách muốn uống gì ạ?"
+            ],
+            [
+              "A",
+              "请给我一瓶矿泉水，再来一碗米饭。",
+              "Qǐng gěi wǒ yìpíng kuàngquánshuǐ, zài lái yìwǎn mǐfàn.",
+              "Cho tôi một chai nước khoáng, thêm một bát cơm."
+            ],
+            [
+              "B",
+              "您还要别的吗？",
+              "Nín háiyào bié de ma?",
+              "Quý khách còn gọi thêm món nào khác không ạ?"
+            ],
+            [
+              "A",
+              "再来一盘青菜，我们就够了。",
+              "Zài lái yìpán qīngcài, wǒmen jiùgòu le.",
+              "Thêm một đĩa rau xanh nữa là đủ rồi."
+            ]
+          ]
+        },
+        {
+          "title": "饿了",
+          "lines": [
+            [
+              "A",
+              "我饿极了，我们快点儿吃饭吧。",
+              "Wǒ èjí le, wǒmen kuàidiǎnr chīfàn ba.",
+              "Tôi đói quá rồi, chúng ta ăn nhanh lên đi."
+            ],
+            [
+              "B",
+              "好，先来两碗面条，再尝尝这个西瓜。",
+              "Hǎo, xiān lái liǎngwǎn miàntiáo, zài chángcháng zhège xīguā.",
+              "Được, gọi hai bát mì trước, rồi nếm thử quả dưa hấu này."
+            ],
+            [
+              "A",
+              "这个西瓜很新鲜，也很甜。",
+              "Zhège xīguā hěn xīnxiān, yě hěntián.",
+              "Quả dưa này tươi, lại ngọt nữa."
+            ],
+            [
+              "B",
+              "我吃饱了，你慢慢吃。",
+              "Wǒ chībǎo le, nǐ mànmàn chī.",
+              "Tôi ăn no rồi, bạn cứ từ từ ăn nhé."
+            ]
+          ]
+        },
+        {
+          "title": "点外卖",
+          "lines": [
+            [
+              "A",
+              "今天不想做饭，我们点外卖吧。",
+              "Jīntiān bùxiǎng zuòfàn, wǒmen diǎn wàimài ba.",
+              "Hôm nay không muốn nấu cơm, chúng ta đặt đồ ăn mang về nhé."
+            ],
+            [
+              "B",
+              "好主意，你想吃什么？",
+              "Hǎo zhǔyì, nǐ xiǎng chī shénme?",
+              "Ý hay đấy, bạn muốn ăn gì?"
+            ],
+            [
+              "A",
+              "我想吃鸡肉，还要一瓶饮料。",
+              "Wǒ xiǎng chī jīròu, háiyào yìpíng yǐnliào.",
+              "Tôi muốn ăn thịt gà, và thêm một chai đồ uống."
+            ],
+            [
+              "B",
+              "好的，我来下单，你等一会儿。",
+              "Hǎo de, wǒlái xiàdān, nǐ děng yíhuìr.",
+              "Được, mình đặt đơn, bạn chờ một lát nhé."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我今天很饿，在饭店点了一碗牛肉面，还点了一盘青菜。饭店的西瓜很新鲜，我吃了两块，觉得很甜。",
+        "py": "Wǒ jīntiān hěn è, zài fàndiàn diǎn le yìwǎn niúròumiàn, háidiǎn le yìpán qīngcài. Fàndiàn de xīguā hěn xīnxiān, wǒ chī le liǎngkuài, jué dé hěntián.",
+        "question": "Người nói ăn gì để tráng miệng?",
+        "options": [
+          "Kem",
+          "Dưa hấu",
+          "Bánh ngọt"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói người nói ăn hai miếng 西瓜 và thấy rất ngọt."
+      },
+      "reading": {
+        "title": "周末的午饭",
+        "zh": "周六中午，我和朋友去一家小饭店吃饭。菜单上的菜很多，我们点了鸡肉和一盘青菜。服务员很热情，还帮我们拿了筷子和碗。吃完饭，我们觉得很饱，又喝了两瓶矿泉水。这家饭店的菜虽然不贵，可是味道很好。",
+        "py": "Zhōuliù zhōngwǔ, wǒ hé péngyǒu qù yìjiā xiǎo fàndiàn chīfàn. Càidān shàng de cài hěnduō, wǒmen diǎn le jīròu hé yìpán qīngcài. Fúwùyuán hěn rèqíng, hái bāng wǒmen ná le kuàizi hé wǎn. Chīwánfàn, wǒmen jué dé hěnbǎo, yòu hē le liǎngpíng kuàngquánshuǐ. Zhèjiā fàndiàn de cài suīrán bú guì, kěshì wèidào hěn hǎo.",
+        "vi": "Trưa thứ bảy, tôi và bạn đến một quán ăn nhỏ. Trên thực đơn có rất nhiều món, chúng tôi gọi thịt gà và một đĩa rau xanh. Nhân viên phục vụ rất nhiệt tình, còn mang giúp chúng tôi đũa và bát. Ăn xong, chúng tôi thấy no nê, lại uống thêm hai chai nước khoáng. Quán này món ăn tuy không đắt, nhưng hương vị rất ngon."
+      },
+      "recall": [
+        [
+          "đói",
+          "饿"
+        ],
+        [
+          "no",
+          "饱"
+        ],
+        [
+          "khát",
+          "渴"
+        ],
+        [
+          "ngọt",
+          "甜"
+        ],
+        [
+          "đũa",
+          "筷子"
+        ]
+      ],
+      "quiz": [
+        [
+          "“饿”có nghĩa là gì?",
+          [
+            "đói",
+            "no",
+            "khát"
+          ],
+          0,
+          "饿 là đói; 饱 là no; 渴 là khát."
+        ],
+        [
+          "“请客”có nghĩa là gì?",
+          [
+            "mời khách, khoản đãi",
+            "gọi món",
+            "đặt bàn"
+          ],
+          0,
+          "请客 là mời khách, thường là bao ăn uống."
+        ],
+        [
+          "Lượng từ phù hợp: 一____面条",
+          [
+            "碗",
+            "个",
+            "本"
+          ],
+          0,
+          "面条 được đựng trong bát nên dùng 碗 (lượng từ mượn)."
+        ],
+        [
+          "矿泉水 là gì?",
+          [
+            "nước khoáng",
+            "nước ngọt có gas",
+            "sữa"
+          ],
+          0,
+          "矿泉水 là nước khoáng, uống trực tiếp."
+        ],
+        [
+          "“外卖”nghĩa là gì?",
+          [
+            "đồ ăn mang về hoặc giao tận nơi",
+            "món ăn truyền thống",
+            "tiệc cưới"
+          ],
+          0,
+          "外卖 là đồ ăn được đặt và giao hoặc mang đi."
+        ],
+        [
+          "Chọn từ đúng: 这个西瓜很______，我们再吃一块。",
+          [
+            "甜",
+            "饱",
+            "渴"
+          ],
+          0,
+          "甜 là ngọt, phù hợp với mô tả vị của dưa hấu."
+        ]
+      ],
+      "writing": [
+        "饿",
+        "甜",
+        "碗",
+        "菜单"
+      ],
+      "words": [
+        [
+          "515",
+          "饱",
+          "bǎo",
+          "no"
+        ],
+        [
+          "534",
+          "冰",
+          "bīng",
+          "băng; đá lạnh"
+        ],
+        [
+          "535",
+          "冰激凌",
+          "bīngjīlíng",
+          "kem"
+        ],
+        [
+          "545",
+          "菜单",
+          "càidān",
+          "thực đơn"
+        ],
+        [
+          "553",
+          "尝",
+          "cháng",
+          "nếm; thử"
+        ],
+        [
+          "580",
+          "蛋糕",
+          "dàngāo",
+          "bánh ngọt"
+        ],
+        [
+          "610",
+          "饿",
+          "è",
+          "đói"
+        ],
+        [
+          "620",
+          "方便面",
+          "fāngbiànmiàn",
+          "mì ăn liền"
+        ],
+        [
+          "689",
+          "鸡",
+          "jī",
+          "gà"
+        ],
+        [
+          "720",
+          "酒",
+          "jiǔ",
+          "rượu"
+        ],
+        [
+          "734",
+          "渴",
+          "kě",
+          "khát"
+        ],
+        [
+          "741",
+          "筷子",
+          "kuàizi",
+          "đũa"
+        ],
+        [
+          "742",
+          "矿泉水",
+          "kuàngquánshuǐ",
+          "nước khoáng"
+        ],
+        [
+          "792",
+          "盘子",
+          "pánzi",
+          "đĩa"
+        ],
+        [
+          "794",
+          "啤酒",
+          "píjiǔ",
+          "bia"
+        ],
+        [
+          "796",
+          "瓶子",
+          "píngzi",
+          "chai"
+        ],
+        [
+          "809",
+          "请客",
+          "qǐngkè",
+          "mời khách"
+        ],
+        [
+          "825",
+          "勺子",
+          "sháozi",
+          "thìa"
+        ],
+        [
+          "850",
+          "糖",
+          "táng",
+          "đường"
+        ],
+        [
+          "855",
+          "甜",
+          "tián",
+          "ngọt"
+        ],
+        [
+          "866",
+          "外卖",
+          "wàimài",
+          "đồ ăn mang về"
+        ],
+        [
+          "871",
+          "碗",
+          "wǎn",
+          "bát"
+        ],
+        [
+          "883",
+          "西瓜",
+          "xīguā",
+          "dưa hấu"
+        ],
+        [
+          "892",
+          "香蕉",
+          "xiāngjiāo",
+          "chuối"
+        ],
+        [
+          "905",
+          "新鲜",
+          "xīnxiān",
+          "tươi mới"
+        ],
+        [
+          "938",
+          "饮料",
+          "yǐnliào",
+          "đồ uống"
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "level": 3,
+      "title": "在商店买东西",
+      "vi": "Mua sắm ở cửa hàng",
+      "theme": "Mua quần áo, giày dép, hỏi giá, thanh toán và so sánh kích cỡ",
+      "goals": [
+        "Hỏi và nói về giá tiền, số lượng bằng 一共, 差不多, 大概, lượng từ 双, 张, 斤, 公斤",
+        "Chọn quần áo phù hợp kích cỡ bằng 合适, 大小, 长, 短, 换",
+        "Thanh toán bằng 银行卡 hoặc 信用卡 và đọc số tiền đúng cách",
+        "Dùng 一个/两三个 và các số gần nhau để nói số lượng ước chừng"
+      ],
+      "pronunciation": [
+        [
+          "衬衫",
+          "chèn shān: 衬 thanh 4, 衫 thanh 1. Đọc chữ 'ch' bật hơi nhẹ, sau đó kéo dài 'shān' ở thanh 1.",
+          "这件衬衫很合适。",
+          "Zhèjiàn chènshān hěn héshì.",
+          "Chiếc áo sơ mi này rất vừa vặn."
+        ],
+        [
+          "一共",
+          "一 đứng trước 共 (thanh 4) nên đọc yí, thành yígòng (ở đây 一 là yí). Cần nhớ quy tắc biến điệu khi đọc câu.",
+          "一共多少钱？",
+          "Yígòng duōshǎo qián?",
+          "Tổng cộng bao nhiêu tiền?"
+        ],
+        [
+          "角",
+          "jiǎo (thanh 3), khác với 叫 jiào (thanh 4). Chú ý đọc thanh 3 để không nhầm khi nói tiền lẻ.",
+          "这个本子三块五角。",
+          "Zhège běnzi sānkuài wǔjiǎo.",
+          "Quyển vở này ba đồng năm hào."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Lượng từ chuyên dụng",
+          "note": "CTI #160 (词类/量词): Mỗi danh từ có lượng từ đi kèm: 双 (đôi: 双鞋), 张 (tấm: 张桌子, 张纸), 辆 (chiếc xe), 斤 và 公斤 (cân, kilôgam), 角 và 毛 (hào). Ví dụ 一双鞋, 一张纸.",
+          "zh": "我买了一双鞋和一张地图。",
+          "py": "Wǒ mǎi le yìshuāng xié hé yìzhāng dìtú.",
+          "vi": "Tôi mua một đôi giày và một tấm bản đồ."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ phạm vi",
+          "note": "CTI #165 (词类/副词): 一共, 只, 只是, 到处, 一块儿 chỉ phạm vi hoặc tính tổng: 一共 = tổng cộng; 只 = chỉ; 一块儿 = cùng nhau.",
+          "zh": "这些衣服一共三百块。",
+          "py": "Zhèxiē yìfú yígòng sānbǎikuài.",
+          "vi": "Những bộ quần áo này tổng cộng ba trăm đồng."
+        },
+        {
+          "id": 0,
+          "title": "Lặp lại số lượng: số + lượng từ + số + lượng từ",
+          "note": "CTI #182 (短语/结构类型): Dùng hai cặp số lượng liền nhau để chỉ số lượng ước chừng: 一个两个 (một hai cái), 三斤四斤.",
+          "zh": "这个西瓜有五六斤。",
+          "py": "Zhège xīguā yǒu wǔliùjīn.",
+          "vi": "Quả dưa hấu này nặng khoảng năm sáu cân."
+        },
+        {
+          "id": 0,
+          "title": "Số ước lượng bằng 大概",
+          "note": "CTI #243 (特殊表达法/数的表达法): 大概 đặt trước số lượng để chỉ ước chừng.",
+          "zh": "这件大衣大概要两百块。",
+          "py": "Zhèjiàn dàyí dàgài yào liǎngbǎikuài.",
+          "vi": "Chiếc áo khoác này khoảng hai trăm đồng."
+        },
+        {
+          "id": 0,
+          "title": "Hai số liền nhau để chỉ ước lượng",
+          "note": "CTI #244 (特殊表达法/数的表达法): Hai số gần nhau kết hợp với nhau để chỉ số lượng xấp xỉ: 三四天 (khoảng ba bốn ngày), 十五六岁.",
+          "zh": "我去那儿要三四天。",
+          "py": "Wǒ qù nàr yào sānsìtiān.",
+          "vi": "Tôi đi đến đó mất khoảng ba bốn ngày."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "试穿衬衫",
+          "lines": [
+            [
+              "A",
+              "这件衬衫怎么样？",
+              "Zhèjiàn chènshān zěnmeyàng?",
+              "Chiếc áo sơ mi này thế nào?"
+            ],
+            [
+              "B",
+              "颜色不错，就是有点儿大，你换小一号的吧。",
+              "Yánsè búcuò, jiùshì yǒudiǎnr dà, nǐ huàn xiǎo yíhào de ba.",
+              "Màu đẹp, chỉ là hơi rộng, bạn đổi cỡ nhỏ hơn đi."
+            ],
+            [
+              "A",
+              "我穿 M 号合适吗？",
+              "Wǒ chuān M hào héshì ma?",
+              "Mặc cỡ M có vừa không?"
+            ],
+            [
+              "B",
+              "你先试一下，试衣间在那边。",
+              "Nǐ xiān shìyíxià, shìyìjiān zài nàbiān.",
+              "Bạn thử trước đi, phòng thử đồ ở đằng kia."
+            ],
+            [
+              "A",
+              "好的，谢谢你。",
+              "Hǎo de, xièxiè nǐ.",
+              "Được rồi, cảm ơn bạn."
+            ]
+          ]
+        },
+        {
+          "title": "超市结账",
+          "lines": [
+            [
+              "A",
+              "您好，这些水果一共多少钱？",
+              "Nínhǎo, zhèxiē shuǐguǒ yígòng duōshǎo qián?",
+              "Chào chị, những loại trái cây này tổng cộng bao nhiêu tiền?"
+            ],
+            [
+              "B",
+              "苹果三公斤，一共二十八块五。",
+              "Píngguǒ sān gōngjīn, yígòng èrshíbā kuài wǔ.",
+              "Táo ba kilôgam, tổng cộng hai mươi tám đồng rưỡi."
+            ],
+            [
+              "A",
+              "我用信用卡付款，可以吗？",
+              "Wǒyòng xìnyòngkǎ fùkuǎn, kěyǐ ma?",
+              "Tôi dùng thẻ tín dụng thanh toán được không?"
+            ],
+            [
+              "B",
+              "可以，请您刷卡。",
+              "Kěyǐ, qǐng nín shuākǎ.",
+              "Được ạ, mời anh quẹt thẻ."
+            ]
+          ]
+        },
+        {
+          "title": "挑选鞋子",
+          "lines": [
+            [
+              "A",
+              "这双鞋太旧了，我想买一双新的。",
+              "Zhèshuāngxié tàijiù le, wǒ xiǎng mǎi yìshuāng xīn de.",
+              "Đôi giày này cũ quá rồi, tôi muốn mua một đôi mới."
+            ],
+            [
+              "B",
+              "你喜欢什么样的？长的还是短的？",
+              "Nǐ xǐhuān shénmeyàng de? Zhǎng de háishì duǎn de?",
+              "Bạn thích kiểu nào? Kiểu dài hay kiểu ngắn?"
+            ],
+            [
+              "A",
+              "短的就行，价格差不多就好。",
+              "Duǎn de jiù xíng, jiàgé chàbuduō jiù hǎo.",
+              "Kiểu ngắn là được, giá cả xấp xỉ là ổn."
+            ],
+            [
+              "B",
+              "这双大小合适，也很便宜。",
+              "Zhè shuāng dàxiǎo héshì, yě hěn piányi.",
+              "Đôi này vừa cỡ và cũng rất rẻ."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我买了一件大衣，花了大概三百块。店员说这件大衣很合适，还送了我一双袜子。我用银行卡付的钱。",
+        "py": "Wǒ mǎi le yíjiàn dàyī, huā le dàgài sānbǎikuài. Diànyuán shuō zhèjiàn dàyì hěn héshì, hái sòng le wǒ yìshuāng wàzi. Wǒyòng yínhángkǎ fù de qián.",
+        "question": "Người nói trả tiền bằng cách nào?",
+        "options": [
+          "Tiền mặt",
+          "Thẻ ngân hàng",
+          "Thẻ tín dụng"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 我用银行卡付的钱."
+      },
+      "reading": {
+        "title": "我的新衣服",
+        "zh": "上个星期，我去商场买衣服。我看中了一件蓝色的上衣，可是有点儿短。店员帮我找了一条长裙子，我试了一下，大小很合适。最后我一共花了二百五十块，用信用卡付的钱。我很满意这次购物。",
+        "py": "Shànggèxīngqī, wǒ qù shāngchǎng mǎi yìfú. Wǒ kànzhòng le yíjiàn lánsè de shàngyī, kěshì yǒudiǎnr duǎn. Diànyuán bāng wǒ zhǎo le yìtiáo zhǎng qúnzi, wǒshì le yíxià, dàxiǎo hěn héshì. Zuìhòu wǒ yígòng huā le èrbǎiwǔshí kuài, yòng xìnyòngkǎ fù de qián. Wǒ hěn mǎnyì zhècì gòuwù.",
+        "vi": "Tuần trước tôi đến trung tâm thương mại mua quần áo. Tôi để ý một chiếc áo màu xanh nhưng hơi ngắn. Nhân viên tìm giúp tôi một chiếc váy dài, tôi thử và thấy cỡ rất vừa. Cuối cùng tôi tổng cộng tiêu hai trăm năm mươi đồng, trả bằng thẻ tín dụng. Lần mua sắm này tôi rất hài lòng."
+      },
+      "recall": [
+        [
+          "áo sơ mi",
+          "衬衫"
+        ],
+        [
+          "váy",
+          "裙子"
+        ],
+        [
+          "vừa vặn",
+          "合适"
+        ],
+        [
+          "đôi",
+          "双"
+        ],
+        [
+          "thẻ tín dụng",
+          "信用卡"
+        ]
+      ],
+      "quiz": [
+        [
+          "Lượng từ đúng cho 鞋 là gì?",
+          [
+            "双",
+            "张",
+            "辆"
+          ],
+          0,
+          "Giày đi thành đôi nên dùng 双."
+        ],
+        [
+          "“一共”nghĩa là gì?",
+          [
+            "tổng cộng",
+            "một lần",
+            "một mình"
+          ],
+          0,
+          "一共 chỉ tổng số tiền hoặc số lượng."
+        ],
+        [
+          "Chọn từ đúng: 这件衣服的______不合适，要换一件大的。",
+          [
+            "大小",
+            "颜色",
+            "价格"
+          ],
+          0,
+          "大小 chỉ kích cỡ; cần đổi cỡ lớn hơn nên đây là đáp án đúng."
+        ],
+        [
+          "“角” trong 三块五角 đọc là gì?",
+          [
+            "jiǎo",
+            "jiào",
+            "jué"
+          ],
+          0,
+          "角 đọc là jiǎo (thanh 3) khi chỉ đơn vị tiền."
+        ],
+        [
+          "“大概”trong 大概三百块 nghĩa là gì?",
+          [
+            "khoảng, ước chừng",
+            "chắc chắn",
+            "trọn vẹn"
+          ],
+          0,
+          "大概 đặt trước số lượng để chỉ ước chừng."
+        ],
+        [
+          "Từ nào nghĩa là 'thẻ ngân hàng'?",
+          [
+            "银行卡",
+            "信用卡",
+            "地图"
+          ],
+          0,
+          "银行卡 là thẻ ngân hàng; 信用卡 là thẻ tín dụng."
+        ]
+      ],
+      "writing": [
+        "衬衫",
+        "合适",
+        "信用卡",
+        "一共"
+      ],
+      "words": [
+        [
+          "552",
+          "差不多",
+          "chàbuduō",
+          "gần như; xấp xỉ"
+        ],
+        [
+          "558",
+          "衬衫",
+          "chènshān",
+          "áo sơ mi"
+        ],
+        [
+          "575",
+          "大小",
+          "dàxiǎo",
+          "kích cỡ; lớn nhỏ"
+        ],
+        [
+          "577",
+          "大衣",
+          "dàyī",
+          "áo khoác dài"
+        ],
+        [
+          "605",
+          "短",
+          "duǎn",
+          "ngắn"
+        ],
+        [
+          "606",
+          "短裤",
+          "duǎnkù",
+          "quần đùi"
+        ],
+        [
+          "648",
+          "公斤",
+          "gōngjīn",
+          "kilôgam"
+        ],
+        [
+          "667",
+          "合适",
+          "héshì",
+          "vừa; phù hợp"
+        ],
+        [
+          "680",
+          "换",
+          "huàn",
+          "đổi"
+        ],
+        [
+          "704",
+          "角",
+          "jiǎo",
+          "hào (đơn vị tiền)"
+        ],
+        [
+          "716",
+          "斤",
+          "jīn",
+          "cân (500 g)"
+        ],
+        [
+          "721",
+          "旧",
+          "jiù",
+          "cũ"
+        ],
+        [
+          "725",
+          "卡",
+          "kǎ",
+          "thẻ"
+        ],
+        [
+          "768",
+          "毛",
+          "máo",
+          "lông; hào"
+        ],
+        [
+          "769",
+          "米",
+          "mǐ",
+          "mét"
+        ],
+        [
+          "812",
+          "裙子",
+          "qúnzi",
+          "váy"
+        ],
+        [
+          "824",
+          "上衣",
+          "shàngyī",
+          "áo"
+        ],
+        [
+          "836",
+          "收",
+          "shōu",
+          "nhận; thu"
+        ],
+        [
+          "845",
+          "双",
+          "shuāng",
+          "đôi"
+        ],
+        [
+          "901",
+          "鞋",
+          "xié",
+          "giày"
+        ],
+        [
+          "907",
+          "信用卡",
+          "xìnyòngkǎ",
+          "thẻ tín dụng"
+        ],
+        [
+          "913",
+          "选",
+          "xuǎn",
+          "chọn"
+        ],
+        [
+          "914",
+          "选择",
+          "xuǎnzé",
+          "lựa chọn"
+        ],
+        [
+          "925",
+          "一共",
+          "yígòng",
+          "tổng cộng"
+        ],
+        [
+          "936",
+          "银行",
+          "yínháng",
+          "ngân hàng"
+        ],
+        [
+          "937",
+          "银行卡",
+          "yínhángkǎ",
+          "thẻ ngân hàng"
+        ],
+        [
+          "967",
+          "张",
+          "zhāng",
+          "tờ; tấm"
+        ],
+        [
+          "968",
+          "长",
+          "zhǎng",
+          "dài"
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "level": 3,
+      "title": "出门和交通",
+      "vi": "Ra ngoài và đi lại",
+      "theme": "Đi lại trong thành phố và đi xa: hỏi đường, phương tiện, giấy tờ và giờ khởi hành",
+      "goals": [
+        "Hỏi và chỉ đường bằng 向, 往, 附近, 路口, 红绿灯, 中间, 面前",
+        "Nói về phương tiện bằng 辆, 汽车, 自行车, 高铁, 骑, 带",
+        "Chuẩn bị hành lý và giấy tờ khi đi xa: 护照, 行李, 箱子, 检票",
+        "Dùng 是……的 để nhấn mạnh cách thức hoặc thời gian đã xảy ra"
+      ],
+      "pronunciation": [
+        [
+          "红绿灯",
+          "hóng lǜ dēng: 绿 đọc lǜ với nguyên âm ü (viết là ü, không viết là u). Chú ý môi tròn khi đọc ü.",
+          "红绿灯变绿了，我们可以走了。",
+          "Hónglǜdēng biànlǜ le, wǒmen kěyǐ zǒu le.",
+          "Đèn giao thông chuyển xanh rồi, chúng ta có thể đi được rồi."
+        ],
+        [
+          "出发",
+          "chū fā: 发 đọc fā (thanh 1), không nhầm với fà. Âm 'ch' đầu chữ 出 là âm bật hơi, hơi thở mạnh.",
+          "我们明天早上七点出发。",
+          "Wǒmen míngtiān zǎoshàng qīdiǎn chūfā.",
+          "Sáng mai bảy giờ chúng ta xuất phát."
+        ],
+        [
+          "行李",
+          "xíng li: 李 đọc nhẹ (thanh nhẹ). Âm sau nhẹ và ngắn, không nhấn mạnh.",
+          "我的行李很重。",
+          "Wǒ de xínglǐ hěn zhòng.",
+          "Hành lý của tôi rất nặng."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Giới từ 向 chỉ phương hướng",
+          "note": "CTI #173 (词类/介词): 向 + phương hướng + động từ: 向右拐 (rẽ phải), 向前走 (đi về phía trước).",
+          "zh": "请你向右拐，然后一直向前走。",
+          "py": "Qǐng nǐ xiàng yòu guǎi, ránhòu yìzhí xiàngqiánzǒu.",
+          "vi": "Bạn hãy rẽ phải, rồi cứ đi thẳng về phía trước."
+        },
+        {
+          "id": 0,
+          "title": "Câu 是……的 nhấn mạnh",
+          "note": "CTI #228 (句子的类型/特殊句型): Dùng 是……的 để nhấn mạnh thời gian, địa điểm hoặc cách thức của một hành động đã xảy ra.",
+          "zh": "我们是坐高铁来的。",
+          "py": "Wǒmen shì zuò gāotiě lái de.",
+          "vi": "Chúng tôi đến bằng tàu cao tốc."
+        },
+        {
+          "id": 0,
+          "title": "Hai lựa chọn: 或者……，或者……",
+          "note": "CTI #231 (句子的类型/复句): Dùng để nêu hai khả năng hoặc hai lựa chọn.",
+          "zh": "我们或者坐飞机，或者坐高铁去。",
+          "py": "Wǒmen huòzhě zuòfēijī, huòzhě zuò gāotiě qù.",
+          "vi": "Chúng ta hoặc đi máy bay, hoặc đi tàu cao tốc."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "问路去车站",
+          "lines": [
+            [
+              "A",
+              "请问，去火车站怎么走？",
+              "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+              "Xin hỏi, đi đến ga tàu hỏa thế nào ạ?"
+            ],
+            [
+              "B",
+              "你可以骑自行车，一直往前走，在路口向右拐。",
+              "Nǐ kěyǐ qí zìxíngchē, yìzhí wǎngqiánzǒu, zài lùkǒu xiàng yòu guǎi.",
+              "Bạn có thể đi xe đạp, cứ đi thẳng rồi rẽ phải ở ngã tư."
+            ],
+            [
+              "A",
+              "附近有地铁站吗？",
+              "Fùjìn yǒu dìtiězhàn ma?",
+              "Gần đây có ga tàu điện ngầm không?"
+            ],
+            [
+              "B",
+              "有，就在红绿灯的中间那个路口。",
+              "Yǒu, jiù zài hónglǜdēng de zhōngjiān nàge lùkǒu.",
+              "Có, ngay ở ngã tư giữa đèn giao thông."
+            ]
+          ]
+        },
+        {
+          "title": "出门前",
+          "lines": [
+            [
+              "A",
+              "你的护照带了吗？",
+              "Nǐ de hùzhào dài le ma?",
+              "Bạn có mang hộ chiếu chưa?"
+            ],
+            [
+              "B",
+              "带了，我的箱子也收拾好了。",
+              "Dài le, wǒ de xiāngzi yě shōushí hǎo le.",
+              "Mang rồi, vali của mình cũng xếp xong rồi."
+            ],
+            [
+              "A",
+              "我们几点出发？",
+              "Wǒmen jǐdiǎn chūfā?",
+              "Chúng ta xuất phát lúc mấy giờ?"
+            ],
+            [
+              "B",
+              "七点半离开家，八点以前到机场检票。",
+              "Qīdiǎn bàn líkāi jiā, bādiǎn yǐqián dào jīchǎng jiǎnpiào.",
+              "Bảy giờ rưỡi rời nhà, trước tám giờ đến sân bay làm thủ tục."
+            ],
+            [
+              "A",
+              "你是怎么来的，骑车还是打车？",
+              "Nǐ shì zěnme lái de, qíchē háishì dǎchē?",
+              "Bạn đến bằng cách nào, đi xe đạp hay bắt taxi?"
+            ],
+            [
+              "B",
+              "我是坐地铁来的，很方便。",
+              "Wǒ shì zuòdìtiě lái de, hěn fāngbiàn.",
+              "Tôi đi tàu điện ngầm đến, rất tiện."
+            ]
+          ]
+        },
+        {
+          "title": "坐出租车",
+          "lines": [
+            [
+              "A",
+              "司机师傅，请到这个地址。",
+              "Sījī shīfù, qǐng dào zhège dìzhǐ.",
+              "Bác tài ơi, làm ơn đi đến địa chỉ này."
+            ],
+            [
+              "B",
+              "好的，前面的路口有点儿堵车。",
+              "Hǎo de, qiánmiàn de lùkǒu yǒudiǎnr dǔchē.",
+              "Được, ngã tư phía trước hơi kẹt xe."
+            ],
+            [
+              "A",
+              "那我们在路边下车吧。",
+              "Nà wǒmen zài lùbiān xiàchē ba.",
+              "Vậy chúng ta xuống xe ở lề đường nhé."
+            ],
+            [
+              "B",
+              "好，您在那个站下车比较快。",
+              "Hǎo, nín zài nàge zhàn xiàchē bǐjiào kuài.",
+              "Được, xuống ở trạm đằng kia sẽ nhanh hơn."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "这辆汽车本来九点出发，因为晚点，现在要等到十点。游客们都在车站中间等，有人骑自行车去附近的地铁站。",
+        "py": "Zhèliàng qìchē běnlái jiǔdiǎn chūfā, yīnwèi wǎndiǎn, xiànzài yào děngdào shídiǎn. Yóukè men dōu zài chēzhàn zhōngjiān děng, yǒurén qí zìxíngchē qù fùjìn de dìtiězhàn.",
+        "question": "Xe thực tế khởi hành lúc mấy giờ?",
+        "options": [
+          "9 giờ",
+          "10 giờ",
+          "11 giờ"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói xe vốn 9 giờ khởi hành nhưng bị trễ, phải đợi đến 10 giờ."
+      },
+      "reading": {
+        "title": "去旅游",
+        "zh": "这个暑假，我和朋友去外地旅游。我们先去宾馆的附近看地图，然后坐高铁去另一个城市。我们的行李不多，只带了一个箱子和一个小背包。到了车站，我们检票以后就在中间的椅子上坐下来，等着出发。",
+        "py": "Zhège shǔjià, wǒ hé péngyǒu qù wài dì lǚyóu. Wǒmen xiān qù bīnguǎn de fùjìn kàn dìtú, ránhòu zuò gāotiě qù lìng yígè chéngshì. Wǒmen de xínglǐ bù duō, zhǐdài le yígè xiāngzi hé yígè xiǎo bēibāo. Dào le chēzhàn, wǒmen jiǎnpiào yǐhòu jiù zài zhōngjiān de yǐzi shàng zuòxià lái, děng zhe chūfā.",
+        "vi": "Kỳ nghỉ hè này, tôi và bạn đi du lịch ở tỉnh khác. Trước tiên chúng tôi xem bản đồ quanh khách sạn, rồi đi tàu cao tốc đến một thành phố khác. Hành lý của chúng tôi không nhiều, chỉ mang một vali và một ba lô nhỏ. Đến ga, sau khi soát vé, chúng tôi ngồi xuống ghế ở giữa và chờ khởi hành."
+      },
+      "recall": [
+        [
+          "hộ chiếu",
+          "护照"
+        ],
+        [
+          "vali",
+          "箱子"
+        ],
+        [
+          "ngã tư",
+          "路口"
+        ],
+        [
+          "xe đạp",
+          "自行车"
+        ],
+        [
+          "tàu cao tốc",
+          "高铁"
+        ]
+      ],
+      "quiz": [
+        [
+          "“向”trong 向右拐 chỉ điều gì?",
+          [
+            "hướng đi",
+            "thời gian",
+            "số lượng"
+          ],
+          0,
+          "向 dùng để chỉ phương hướng."
+        ],
+        [
+          "“辆”là lượng từ dùng cho gì?",
+          [
+            "xe cộ",
+            "người",
+            "sách"
+          ],
+          0,
+          "辆 là lượng từ dùng cho xe có bánh như ô tô, xe đạp."
+        ],
+        [
+          "Chọn từ đúng: 我们______坐飞机去，______坐高铁去。",
+          [
+            "或者……或者",
+            "虽然……但是",
+            "只要……就"
+          ],
+          0,
+          "或者……，或者…… diễn đạt hai lựa chọn."
+        ],
+        [
+          "Câu “我是坐地铁来的”nhấn mạnh điều gì?",
+          [
+            "cách đi đến",
+            "số tiền",
+            "thời tiết"
+          ],
+          0,
+          "是……的 nhấn mạnh cách thức đã thực hiện."
+        ],
+        [
+          "“晚点”nghĩa là gì?",
+          [
+            "trễ giờ",
+            "đúng giờ",
+            "sớm giờ"
+          ],
+          0,
+          "晚点 là trễ giờ (tàu, xe)."
+        ],
+        [
+          "“检票”nghĩa là gì?",
+          [
+            "soát vé",
+            "mua vé",
+            "đổi vé"
+          ],
+          0,
+          "检票 là soát vé khi lên tàu hoặc vào cổng."
+        ]
+      ],
+      "writing": [
+        "出发",
+        "地图",
+        "护照",
+        "红绿灯"
+      ],
+      "words": [
+        [
+          "533",
+          "宾馆",
+          "bīnguǎn",
+          "khách sạn"
+        ],
+        [
+          "562",
+          "出发",
+          "chūfā",
+          "khởi hành"
+        ],
+        [
+          "567",
+          "船",
+          "chuán",
+          "thuyền; tàu"
+        ],
+        [
+          "578",
+          "带",
+          "dài",
+          "mang theo; dải"
+        ],
+        [
+          "582",
+          "到处",
+          "dàochù",
+          "khắp nơi"
+        ],
+        [
+          "590",
+          "地点",
+          "dìdiǎn",
+          "địa điểm"
+        ],
+        [
+          "591",
+          "地方",
+          "dìfang",
+          "nơi; chỗ"
+        ],
+        [
+          "592",
+          "地图",
+          "dìtú",
+          "bản đồ"
+        ],
+        [
+          "622",
+          "方向",
+          "fāngxiàng",
+          "phương hướng"
+        ],
+        [
+          "633",
+          "附近",
+          "fùjìn",
+          "gần đây; lân cận"
+        ],
+        [
+          "644",
+          "高铁",
+          "gāotiě",
+          "tàu cao tốc"
+        ],
+        [
+          "670",
+          "红绿灯",
+          "hóng-lǜdēng",
+          "đèn giao thông"
+        ],
+        [
+          "674",
+          "护照",
+          "hùzhào",
+          "hộ chiếu"
+        ],
+        [
+          "699",
+          "检票",
+          "jiǎnpiào",
+          "soát vé"
+        ],
+        [
+          "707",
+          "街",
+          "jiē",
+          "đường phố"
+        ],
+        [
+          "747",
+          "离开",
+          "líkāi",
+          "rời khỏi"
+        ],
+        [
+          "754",
+          "辆",
+          "liàng",
+          "chiếc (xe)"
+        ],
+        [
+          "762",
+          "路边",
+          "lùbiān",
+          "lề đường"
+        ],
+        [
+          "763",
+          "路口",
+          "lùkǒu",
+          "ngã tư"
+        ],
+        [
+          "765",
+          "马路",
+          "mǎlù",
+          "đường phố"
+        ],
+        [
+          "770",
+          "面前",
+          "miànqián",
+          "trước mặt"
+        ],
+        [
+          "800",
+          "骑",
+          "qí",
+          "cưỡi; đi (xe đạp)"
+        ],
+        [
+          "802",
+          "起飞",
+          "qǐfēi",
+          "cất cánh"
+        ],
+        [
+          "803",
+          "汽车",
+          "qìchē",
+          "ô tô"
+        ],
+        [
+          "847",
+          "司机",
+          "sījī",
+          "tài xế"
+        ],
+        [
+          "865",
+          "外地",
+          "wàidì",
+          "ngoại tỉnh"
+        ],
+        [
+          "869",
+          "晚点",
+          "wǎndiǎn",
+          "trễ (tàu xe)"
+        ],
+        [
+          "893",
+          "箱子",
+          "xiāngzi",
+          "vali"
+        ],
+        [
+          "908",
+          "行",
+          "xíng",
+          "đi; được"
+        ],
+        [
+          "909",
+          "行李",
+          "xíngli",
+          "hành lý"
+        ],
+        [
+          "944",
+          "游客",
+          "yóukè",
+          "khách du lịch"
+        ],
+        [
+          "966",
+          "站2",
+          "zhàn",
+          "trạm; đứng"
+        ],
+        [
+          "982",
+          "中间",
+          "zhōngjiān",
+          "giữa"
+        ],
+        [
+          "991",
+          "自行车",
+          "zìxíngchē",
+          "xe đạp"
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "level": 3,
+      "title": "四季与自然",
+      "vi": "Bốn mùa và thiên nhiên",
+      "theme": "Thời tiết, các mùa trong năm, phương hướng và cảnh vật thiên nhiên",
+      "goals": [
+        "Nói về bốn mùa và thời tiết bằng 春天, 夏天, 秋天, 冬天, 刮风, 开花",
+        "Chỉ phương hướng bằng 东, 南, 西, 北, 东北, 西南 và 北方, 南方",
+        "Mô tả động vật và cây cối: 大熊猫, 牛, 羊, 树, 草地, 山, 河",
+        "Dùng 四季 và 凉快 để nói về cảm nhận khí hậu"
+      ],
+      "pronunciation": [
+        [
+          "春天",
+          "chūn tiān: cả hai âm đều thanh 1. Giữ cao độ bằng phẳng, không hạ giọng.",
+          "春天的时候，花开了。",
+          "Chūntiān de shíhòu, huākāi le.",
+          "Vào mùa xuân, hoa nở rồi."
+        ],
+        [
+          "刮风",
+          "guā fēng: 刮 đọc guā (thanh 1), 风 đọc fēng (thanh 1). Chú ý âm 'g' và 'f' là hai phụ âm khác hẳn nhau.",
+          "今天刮大风，要带伞。",
+          "Jīntiān guā dàfēng, yào dài sǎn.",
+          "Hôm nay có gió lớn, nhớ mang ô."
+        ],
+        [
+          "大熊猫",
+          "dà xióng māo: 熊 thanh 2 và 猫 thanh 1. Đọc liền mạch 'xióng māo', không tách thành hai từ.",
+          "大熊猫很可爱。",
+          "Dàxióngmāo hěn kěài.",
+          "Gấu trúc rất dễ thương."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Phương hướng và địa danh",
+          "note": "CTI #151 (词类/名词): 东, 南, 西, 北 là phương hướng; 北方, 南方 chỉ miền Bắc, miền Nam; 东方, 西方 chỉ phương Đông, phương Tây; 中间 chỉ khoảng giữa.",
+          "zh": "我家在学校的东边，北方的冬天很冷。",
+          "py": "Wǒjiā zài xuéxiào de dōngbiān, běifāng de dōngtiān hěn lěng.",
+          "vi": "Nhà tôi ở phía đông trường, mùa đông miền Bắc rất lạnh."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "北方和南方",
+          "lines": [
+            [
+              "A",
+              "北方的冬天冷吗？",
+              "Běifāng de dōngtiān lěng ma?",
+              "Mùa đông ở miền Bắc có lạnh không?"
+            ],
+            [
+              "B",
+              "很冷，有时候还会下大雪。",
+              "Hěn lěng, yǒushíhòu háihuì xià dàxuě.",
+              "Rất lạnh, có lúc còn có tuyết rơi lớn."
+            ],
+            [
+              "A",
+              "南方呢？",
+              "Nánfāng ne?",
+              "Còn miền Nam thì sao?"
+            ],
+            [
+              "B",
+              "南方的冬天没那么冷，夏天却很热。",
+              "Nánfāng de dōngtiān méi nàme lěng, xiàtiān què hěn rè.",
+              "Mùa đông miền Nam không lạnh như vậy, còn mùa hè thì rất nóng."
+            ],
+            [
+              "A",
+              "那你喜欢哪儿的天气？",
+              "Nà nǐ xǐhuān nǎr de tiānqì?",
+              "Vậy bạn thích thời tiết ở đâu hơn?"
+            ],
+            [
+              "B",
+              "我喜欢秋天，凉快又舒服。",
+              "Wǒ xǐhuān qiūtiān, liángkuài yòu shūfú.",
+              "Tôi thích mùa thu, mát mẻ lại dễ chịu."
+            ]
+          ]
+        },
+        {
+          "title": "去动物园",
+          "lines": [
+            [
+              "A",
+              "我们去动物园看大熊猫吧。",
+              "Wǒmen qù dòngwùyuán kàn dàxióngmāo ba.",
+              "Chúng ta đi sở thú xem gấu trúc đi."
+            ],
+            [
+              "B",
+              "好啊，我听说那儿的熊猫很可爱。",
+              "Hǎo a, wǒ tīngshuō nàr de xióngmāo hěn kěài.",
+              "Được đấy, tôi nghe nói gấu trúc ở đó rất dễ thương."
+            ],
+            [
+              "A",
+              "动物园在山的东边，骑车要一个小时。",
+              "Dòngwùyuán zài shān de dōngbiān, qíchē yào yígè xiǎoshí.",
+              "Sở thú ở phía đông ngọn núi, đi xe đạp mất một tiếng."
+            ],
+            [
+              "B",
+              "那我们带一把伞吧，秋天经常刮风。",
+              "Nà wǒmen dài yìbǎ sǎn ba, qiūtiān jīngcháng guāfēng.",
+              "Vậy mình mang một cây ô nhé, mùa thu hay có gió."
+            ]
+          ]
+        },
+        {
+          "title": "春天的花园",
+          "lines": [
+            [
+              "A",
+              "春天是我最喜欢的季节。",
+              "Chūntiān shì wǒ zuì xǐhuān de jìjié.",
+              "Mùa xuân là mùa tôi thích nhất."
+            ],
+            [
+              "B",
+              "为什么？",
+              "Wèishénme?",
+              "Vì sao vậy?"
+            ],
+            [
+              "A",
+              "树都开花了，草地也变绿了。",
+              "Shù dōu kāihuā le, cǎo dì yě biànlǜ le.",
+              "Cây đều đã ra hoa, bãi cỏ cũng xanh lên."
+            ],
+            [
+              "B",
+              "是啊，四季里春天最漂亮。",
+              "Shì a, sìjì lǐ chūntiān zuì piàoliàng.",
+              "Đúng vậy, trong bốn mùa mùa xuân đẹp nhất."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "这个城市的春天很短，夏天却很长。北方的秋天最漂亮，树叶都变成了黄色。",
+        "py": "Zhège chéngshì de chūntiān hěn duǎn, xiàtiān què hěnzhǎng. Běifāng de qiūtiān zuì piàoliàng, shùyè dōu biànchéng le huángsè.",
+        "question": "Mùa nào dài nhất ở thành phố này?",
+        "options": [
+          "Mùa xuân",
+          "Mùa hè",
+          "Mùa thu"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói mùa hè rất dài (夏天很长)."
+      },
+      "reading": {
+        "title": "我家的春天",
+        "zh": "我家住在城市的北边，门前有一片草地。春天到了，草地变得很绿，树上开满了花。早上我常常和爸爸去河边散步，有时候还能看到几只鸟和一头牛。春天的风很舒服，我真喜欢这个季节。",
+        "py": "Wǒ jiāzhù zài chéngshì de běibiān, ménqián yǒu yípiàn cǎo dì. Chūntiān dào le, cǎo dì biàn dé hěn lǜ, shùshàng kāimǎn le huā. Zǎoshàng wǒ chángcháng hé bàbà qù hébiān sànbù, yǒushíhòu hái néng kàndào jǐzhī niǎo hé yìtóu niú. Chūntiān de fēng hěn shūfú, wǒ zhēn xǐhuān zhège jìjié.",
+        "vi": "Nhà tôi ở phía bắc thành phố, trước cửa có một bãi cỏ. Mùa xuân đến, bãi cỏ xanh mướt, trên cây nở đầy hoa. Buổi sáng tôi thường đi dạo bên sông với bố, có khi còn thấy vài con chim và một con bò. Gió mùa xuân rất dễ chịu, tôi thật thích mùa này."
+      },
+      "recall": [
+        [
+          "mùa đông",
+          "冬天"
+        ],
+        [
+          "mùa hè",
+          "夏天"
+        ],
+        [
+          "gió",
+          "风"
+        ],
+        [
+          "mặt trăng",
+          "月亮"
+        ],
+        [
+          "ngọn núi",
+          "山"
+        ]
+      ],
+      "quiz": [
+        [
+          "“北方”nghĩa là gì?",
+          [
+            "miền Bắc",
+            "phía Đông",
+            "phía Tây"
+          ],
+          0,
+          "北方 chỉ miền Bắc."
+        ],
+        [
+          "Phương hướng “东南” là gì?",
+          [
+            "đông nam",
+            "tây bắc",
+            "tây nam"
+          ],
+          0,
+          "东南 là đông nam."
+        ],
+        [
+          "“凉快”trong câu này mô tả điều gì?",
+          [
+            "mát mẻ",
+            "nóng bức",
+            "ẩm ướt"
+          ],
+          0,
+          "凉快 là mát mẻ, dễ chịu."
+        ],
+        [
+          "“开花”nghĩa là gì?",
+          [
+            "nở hoa",
+            "rụng lá",
+            "đâm chồi"
+          ],
+          0,
+          "开花 là nở hoa."
+        ],
+        [
+          "Từ nào chỉ động vật mà người Trung Quốc rất yêu thích?",
+          [
+            "大熊猫",
+            "大象",
+            "老虎"
+          ],
+          0,
+          "大熊猫 là gấu trúc, biểu tượng của Trung Quốc."
+        ],
+        [
+          "“四季”nghĩa là gì?",
+          [
+            "bốn mùa",
+            "bốn phương",
+            "bốn ngày"
+          ],
+          0,
+          "四季 là bốn mùa trong năm."
+        ]
+      ],
+      "writing": [
+        "春天",
+        "东西南北",
+        "太阳",
+        "大熊猫"
+      ],
+      "words": [
+        [
+          "517",
+          "北",
+          "běi",
+          "phía bắc"
+        ],
+        [
+          "518",
+          "北方",
+          "běifāng",
+          "miền Bắc"
+        ],
+        [
+          "547",
+          "草",
+          "cǎo",
+          "cỏ"
+        ],
+        [
+          "548",
+          "草地",
+          "cǎodì",
+          "bãi cỏ"
+        ],
+        [
+          "568",
+          "春天",
+          "chūntiān",
+          "mùa xuân"
+        ],
+        [
+          "576",
+          "大熊猫",
+          "dàxióngmāo",
+          "gấu trúc"
+        ],
+        [
+          "589",
+          "地",
+          "dì",
+          "đất; mặt đất"
+        ],
+        [
+          "597",
+          "东",
+          "dōng",
+          "phía đông"
+        ],
+        [
+          "598",
+          "东北",
+          "dōngběi",
+          "đông bắc"
+        ],
+        [
+          "600",
+          "东南",
+          "dōngnán",
+          "đông nam"
+        ],
+        [
+          "601",
+          "冬天",
+          "dōngtiān",
+          "mùa đông"
+        ],
+        [
+          "603",
+          "动物",
+          "dòngwù",
+          "động vật"
+        ],
+        [
+          "629",
+          "风",
+          "fēng",
+          "gió"
+        ],
+        [
+          "651",
+          "刮",
+          "guā",
+          "thổi (gió); cạo"
+        ],
+        [
+          "661",
+          "海",
+          "hǎi",
+          "biển"
+        ],
+        [
+          "668",
+          "河",
+          "hé",
+          "sông"
+        ],
+        [
+          "679",
+          "环境",
+          "huánjìng",
+          "môi trường"
+        ],
+        [
+          "693",
+          "季",
+          "jì",
+          "mùa"
+        ],
+        [
+          "694",
+          "季节",
+          "jìjié",
+          "mùa; thời kỳ"
+        ],
+        [
+          "726",
+          "开花",
+          "kāihuā",
+          "nở hoa"
+        ],
+        [
+          "753",
+          "凉快",
+          "liángkuai",
+          "mát mẻ"
+        ],
+        [
+          "764",
+          "马",
+          "mǎ",
+          "ngựa"
+        ],
+        [
+          "776",
+          "南",
+          "nán",
+          "phía nam"
+        ],
+        [
+          "777",
+          "南方",
+          "nánfāng",
+          "miền Nam"
+        ],
+        [
+          "785",
+          "牛",
+          "niú",
+          "bò"
+        ],
+        [
+          "810",
+          "秋天",
+          "qiūtiān",
+          "mùa thu"
+        ],
+        [
+          "820",
+          "伞",
+          "sǎn",
+          "ô; dù"
+        ],
+        [
+          "823",
+          "山",
+          "shān",
+          "núi"
+        ],
+        [
+          "842",
+          "树",
+          "shù",
+          "cây"
+        ],
+        [
+          "848",
+          "四季",
+          "sìjì",
+          "bốn mùa"
+        ],
+        [
+          "849",
+          "太阳",
+          "tàiyáng",
+          "mặt trời"
+        ],
+        [
+          "880",
+          "西",
+          "xī",
+          "phía tây"
+        ],
+        [
+          "881",
+          "西北",
+          "xīběi",
+          "tây bắc"
+        ],
+        [
+          "884",
+          "西南",
+          "xīnán",
+          "tây nam"
+        ],
+        [
+          "889",
+          "夏天",
+          "xiàtiān",
+          "mùa hè"
+        ],
+        [
+          "918",
+          "羊",
+          "yáng",
+          "cừu"
+        ],
+        [
+          "919",
+          "养",
+          "yǎng",
+          "nuôi"
+        ],
+        [
+          "951",
+          "雨衣",
+          "yǔyī",
+          "áo mưa"
+        ],
+        [
+          "958",
+          "月亮",
+          "yuèliang",
+          "mặt trăng"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "level": 3,
+      "title": "我的家",
+      "vi": "Nhà của tôi",
+      "theme": "Nhà cửa, đồ đạc trong nhà, dọn dẹp và chuyển nhà",
+      "goals": [
+        "Miêu tả vị trí đồ vật bằng 在……上/下/中 và câu tồn tại 存现句",
+        "Dùng câu chữ 把 để nói về việc sắp xếp và dọn dẹp",
+        "Gọi tên đồ đạc và thiết bị: 冰箱, 空调, 洗衣机, 沙发, 电梯, 楼梯",
+        "Nói về việc chuyển nhà và dọn dẹp bằng 搬家, 打扫, 干净, 方便"
+      ],
+      "pronunciation": [
+        [
+          "卫生间",
+          "wèi shēng jiān: ba âm tiết, 生 và 间 đều thanh 1 (shēng, jiān). Đọc rõ 'sh' và 'j' để phân biệt.",
+          "卫生间在房子的右边。",
+          "Wèishēngjiān zài fángzi de yòubiān.",
+          "Nhà vệ sinh ở bên phải căn nhà."
+        ],
+        [
+          "沙发",
+          "shā fā: 沙 đọc shā (thanh 1), 发 đọc fā (thanh 1). Cả hai đều bằng phẳng, không lên xuống.",
+          "客人坐在沙发上。",
+          "Kèrén zuòzài shāfā shàng.",
+          "Khách ngồi trên ghế sô pha."
+        ],
+        [
+          "洗衣机",
+          "xǐ yī jī: 洗 thanh 3, 衣 thanh 1, 机 thanh 1. Thanh 3 đứng đầu chỉ hạ xuống rồi lên nhẹ, không kéo dài.",
+          "我把衣服放进洗衣机里。",
+          "Wǒ bǎ yìfú fàngjìn xǐyìjī lǐ.",
+          "Tôi bỏ quần áo vào máy giặt."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Vị trí với 在……上/下/中",
+          "note": "CTI #201 (固定格式): 在 + danh từ + 上/下/中/里 dùng để chỉ vị trí: 桌子上 (trên bàn), 房间里 (trong phòng), 沙发下 (dưới ghế sô pha).",
+          "zh": "在桌子上有一本书。",
+          "py": "Zài zhuōzi shàng yǒu yì běnshū.",
+          "vi": "Trên bàn có một quyển sách."
+        },
+        {
+          "id": 0,
+          "title": "Nhiều định ngữ",
+          "note": "CTI #204 (句子成分/定语): Có thể đặt nhiều định ngữ trước danh từ theo thứ tự: 我家的新沙发.",
+          "zh": "我家的新客厅很大。",
+          "py": "Wǒjiā de xīn kètīng hěndà.",
+          "vi": "Phòng khách mới của nhà tôi rất rộng."
+        },
+        {
+          "id": 0,
+          "title": "Câu chữ 把: vị trí",
+          "note": "CTI #215 (句子的类型/特殊句型): 主语 + 把 + 宾语 + 动词 + 在/到 + 处所 dùng để chuyển tân ngữ và chỉ nơi chốn.",
+          "zh": "我把书放在桌子上。",
+          "py": "Wǒ bǎ shū fàngzài zhuōzi shàng.",
+          "vi": "Tôi đặt quyển sách lên bàn."
+        },
+        {
+          "id": 0,
+          "title": "Câu chữ 把: hai tân ngữ",
+          "note": "CTI #216 (句子的类型/特殊句型): 主语 + 把 + 宾语1 + 动词 + 给 + 宾语2 dùng khi có hai tân ngữ.",
+          "zh": "我把钥匙给了妈妈。",
+          "py": "Wǒ bǎ yàoshi gěi le māmā.",
+          "vi": "Tôi đưa chìa khóa cho mẹ."
+        },
+        {
+          "id": 0,
+          "title": "Câu chữ 把: bổ ngữ kết quả",
+          "note": "CTI #217 (句子的类型/特殊句型): 主语 + 把 + 宾语 + 动词 + 结果补语/趋向补语/状态补语 để nói kết quả của việc.",
+          "zh": "我已经把房间打扫干净了。",
+          "py": "Wǒ yǐjīng bǎ fángjiān dǎsǎo gānjìng le.",
+          "vi": "Tôi đã dọn phòng sạch sẽ rồi."
+        },
+        {
+          "id": 0,
+          "title": "Câu tồn tại: xuất hiện",
+          "note": "CTI #226 (句子的类型/特殊句型): 处所词 + 动词 + 趋向补语/结果补语 + 了 + số lượng + người/vật nói về sự xuất hiện.",
+          "zh": "屋子里走进来了一个人。",
+          "py": "Wūzilǐ zǒujìn lái le yígè rén.",
+          "vi": "Trong nhà có một người đi vào."
+        },
+        {
+          "id": 0,
+          "title": "Câu tồn tại: biến mất",
+          "note": "CTI #227 (句子的类型/特殊句型): 处所词 + 动词 + 结果补语 + 了 + số lượng + người/vật nói về sự biến mất.",
+          "zh": "桌子上少了一个杯子。",
+          "py": "Zhuōzi shàngshǎo le yígè bēizi.",
+          "vi": "Trên bàn thiếu mất một cái cốc."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "搬家",
+          "lines": [
+            [
+              "A",
+              "你们什么时候搬家？",
+              "Nǐmen shénme shíhòu bānjiā?",
+              "Khi nào các bạn chuyển nhà?"
+            ],
+            [
+              "B",
+              "下个星期六，房子已经打扫干净了。",
+              "Xiàgè xīngqīliù, fángzi yǐjīng dǎsǎo gānjìng le.",
+              "Thứ bảy tuần sau, nhà đã dọn dẹp sạch sẽ rồi."
+            ],
+            [
+              "A",
+              "需要帮忙吗？我可以把箱子搬到楼下。",
+              "Xūyào bāngmáng ma? Wǒ kěyǐ bǎ xiāngzi bān dào lóuxià.",
+              "Có cần giúp không? Mình có thể chuyển hộp xuống dưới tầng."
+            ],
+            [
+              "B",
+              "太好了，谢谢你。",
+              "Tàihǎo le, xièxiè nǐ.",
+              "Tuyệt quá, cảm ơn bạn."
+            ]
+          ]
+        },
+        {
+          "title": "参观新家",
+          "lines": [
+            [
+              "A",
+              "你的房子真漂亮。",
+              "Nǐ de fángzi zhēn piàoliàng.",
+              "Nhà bạn đẹp thật."
+            ],
+            [
+              "B",
+              "谢谢，客厅的沙发在窗户的旁边。",
+              "Xièxiè, kètīng de shāfā zài chuānghù de pángbiān.",
+              "Cảm ơn, ghế sô pha trong phòng khách ở cạnh cửa sổ."
+            ],
+            [
+              "A",
+              "房间里有空调吗？",
+              "Fángjiān lǐ yǒu kōngtiáo ma?",
+              "Trong phòng có điều hòa không?"
+            ],
+            [
+              "B",
+              "有，夏天很凉快。阳台上还开了很多花。",
+              "Yǒu, xiàtiān hěn liángkuài. Yángtái shàng hái kāi le hěnduō huā.",
+              "Có, mùa hè rất mát. Trên ban công còn nở rất nhiều hoa."
+            ]
+          ]
+        },
+        {
+          "title": "周末大扫除",
+          "lines": [
+            [
+              "A",
+              "你把屋子打扫得真干净！",
+              "Nǐ bǎ wūzi dǎsǎo dé zhēn gānjìng!",
+              "Bạn dọn nhà sạch quá!"
+            ],
+            [
+              "B",
+              "我把洗衣机里的衣服拿出来，放到阳台上。",
+              "Wǒ bǎ xǐyìjī lǐ de yìfú ná chūlái, fàngdào yángtái shàng.",
+              "Mình lấy quần áo trong máy giặt ra, để lên ban công."
+            ],
+            [
+              "A",
+              "电梯坏了，我们走楼梯下去吧。",
+              "Diàntī huài le, wǒmen zǒu lóutī xiàqù ba.",
+              "Thang máy hỏng rồi, chúng ta đi cầu thang xuống nhé."
+            ],
+            [
+              "B",
+              "好，你把垃圾也带下去。",
+              "Hǎo, nǐ bǎ lājī yě dài xiàqù.",
+              "Được, bạn mang rác xuống luôn nhé."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我们家的客厅很大，沙发放在窗户下面，桌子上有一盆花。卫生间在房间的旁边，我每天早上都把牙刷放在洗手台上。",
+        "py": "Wǒmen jiā de kètīng hěndà, shāfā fàngzài chuānghù xiàmiàn, zhuōzi shàng yǒu yì pénhuā. Wèishēngjiān zài fángjiān de pángbiān, wǒ měitiān zǎoshàng dōu bǎ yáshuā fàngzài xǐshǒutái shàng.",
+        "question": "Bàn chải đánh răng của người nói được để ở đâu?",
+        "options": [
+          "Trên bàn",
+          "Trên bồn rửa tay",
+          "Trong tủ lạnh"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 我每天早上都把牙刷放在洗手台上."
+      },
+      "reading": {
+        "title": "我的新家",
+        "zh": "我们上个月搬到了新小区。新房子有一个小花园，楼下还有一个电梯，上楼很方便。客厅里放着一张大沙发，沙发上面挂着一幅画。卧室里有空调，冬天也很暖和。我们把冰箱放在厨房的角落里，现在屋子看起来干净又舒服。",
+        "py": "Wǒmen shànggèyuè bāndào le xīn xiǎoqū. Xīnfángzi yǒu yígè xiǎo huāyuán, lóuxià háiyǒu yígè diàntī, shànglóu hěn fāngbiàn. Kètīng lǐ fàng zhe yìzhāng dà shāfā, shāfā shàngmiàn guà zhe yìfú huà. Wòshì lǐ yǒu kōngtiáo, dōngtiān yě hěn nuǎnhuo. Wǒmen bǎ bīngxiāng fàngzài chúfáng de jiǎoluòlǐ, xiànzài wūzi kànqǐlái gānjìng yòu shūfú.",
+        "vi": "Tháng trước chúng tôi chuyển đến khu dân cư mới. Căn nhà mới có một khu vườn nhỏ, dưới tầng có thang máy nên lên xuống rất tiện. Trong phòng khách đặt một chiếc ghế sô pha lớn, trên tường treo một bức tranh. Phòng ngủ có điều hòa, mùa đông cũng rất ấm. Chúng tôi để tủ lạnh ở góc bếp, bây giờ căn nhà trông vừa sạch sẽ vừa dễ chịu."
+      },
+      "recall": [
+        [
+          "tủ lạnh",
+          "冰箱"
+        ],
+        [
+          "điều hòa",
+          "空调"
+        ],
+        [
+          "quét dọn",
+          "打扫"
+        ],
+        [
+          "thang máy",
+          "电梯"
+        ],
+        [
+          "bẩn",
+          "脏"
+        ]
+      ],
+      "quiz": [
+        [
+          "Chọn đúng: 桌子______有一本书。",
+          [
+            "上",
+            "里",
+            "下"
+          ],
+          0,
+          "在……上 chỉ vị trí trên mặt bàn."
+        ],
+        [
+          "Câu chữ 把 nào đúng?",
+          [
+            "我把书放在桌子上。",
+            "我书把放在桌子上。",
+            "我放把书在桌子上。"
+          ],
+          0,
+          "Cấu trúc: chủ ngữ + 把 + tân ngữ + động từ + 在 + nơi chốn."
+        ],
+        [
+          "“电梯”nghĩa là gì?",
+          [
+            "thang máy",
+            "cầu thang",
+            "cửa sổ"
+          ],
+          0,
+          "电梯 là thang máy; 楼梯 là cầu thang."
+        ],
+        [
+          "“方便”nghĩa là gì?",
+          [
+            "tiện lợi",
+            "khó khăn",
+            "bẩn thỉu"
+          ],
+          0,
+          "方便 là tiện lợi."
+        ],
+        [
+          "Cặp từ nào đều là đồ dùng trong nhà?",
+          [
+            "冰箱、沙发",
+            "大熊猫、草地",
+            "红绿灯、护照"
+          ],
+          0,
+          "冰箱 và 沙发 đều là đồ đạc trong nhà."
+        ],
+        [
+          "“搬家”nghĩa là gì?",
+          [
+            "chuyển nhà",
+            "mua nhà",
+            "sửa nhà"
+          ],
+          0,
+          "搬家 là chuyển nhà."
+        ]
+      ],
+      "writing": [
+        "打扫",
+        "房子",
+        "沙发",
+        "干净"
+      ],
+      "words": [
+        [
+          "508",
+          "搬",
+          "bān",
+          "chuyển; dọn; bê"
+        ],
+        [
+          "509",
+          "搬家",
+          "bānjiā",
+          "chuyển nhà"
+        ],
+        [
+          "536",
+          "冰箱",
+          "bīngxiāng",
+          "tủ lạnh"
+        ],
+        [
+          "549",
+          "层",
+          "céng",
+          "tầng; lớp"
+        ],
+        [
+          "571",
+          "打扫",
+          "dǎsǎo",
+          "quét dọn"
+        ],
+        [
+          "588",
+          "灯",
+          "dēng",
+          "đèn"
+        ],
+        [
+          "593",
+          "电",
+          "diàn",
+          "điện"
+        ],
+        [
+          "594",
+          "电梯",
+          "diàntī",
+          "thang máy"
+        ],
+        [
+          "619",
+          "方便",
+          "fāngbiàn",
+          "tiện lợi; thuận tiện"
+        ],
+        [
+          "623",
+          "房子",
+          "fángzi",
+          "nhà; căn nhà"
+        ],
+        [
+          "624",
+          "放",
+          "fàng",
+          "đặt; để; thả"
+        ],
+        [
+          "636",
+          "干净",
+          "gānjìng",
+          "sạch sẽ"
+        ],
+        [
+          "652",
+          "关",
+          "guān",
+          "đóng; tắt"
+        ],
+        [
+          "675",
+          "花园",
+          "huāyuán",
+          "vườn hoa"
+        ],
+        [
+          "739",
+          "空调",
+          "kōngtiáo",
+          "điều hòa"
+        ],
+        [
+          "761",
+          "楼梯",
+          "lóutī",
+          "cầu thang"
+        ],
+        [
+          "821",
+          "扫",
+          "sǎo",
+          "quét"
+        ],
+        [
+          "822",
+          "沙发",
+          "shāfā",
+          "ghế sô pha"
+        ],
+        [
+          "835",
+          "室",
+          "shì",
+          "phòng"
+        ],
+        [
+          "844",
+          "刷",
+          "shuā",
+          "chải; quét"
+        ],
+        [
+          "863",
+          "图书馆",
+          "túshūguǎn",
+          "thư viện"
+        ],
+        [
+          "875",
+          "卫生间",
+          "wèishēngjiān",
+          "nhà vệ sinh"
+        ],
+        [
+          "879",
+          "屋子",
+          "wūzi",
+          "phòng"
+        ],
+        [
+          "886",
+          "洗衣机",
+          "xǐyījī",
+          "máy giặt"
+        ],
+        [
+          "897",
+          "小区",
+          "xiǎoqū",
+          "khu dân cư"
+        ],
+        [
+          "917",
+          "牙刷",
+          "yáshuā",
+          "bàn chải"
+        ],
+        [
+          "955",
+          "园",
+          "yuán",
+          "vườn"
+        ],
+        [
+          "963",
+          "脏",
+          "zāng",
+          "bẩn"
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "level": 3,
+      "title": "身体与就医",
+      "vi": "Sức khỏe và khám chữa bệnh",
+      "theme": "Triệu chứng bệnh thường gặp, khám bệnh, nhập viện và chăm sóc người bệnh",
+      "goals": [
+        "Nói về triệu chứng như 发烧, 感冒 và yêu cầu khám bệnh bằng 检查, 住院, 出院",
+        "Diễn đạt bị tác động bằng câu bị động 被",
+        "Khuyên người khác giữ gìn sức khỏe bằng 小心, 注意, 锻炼, 照顾",
+        "Hiểu và dùng từ 健康, 安全, 受到, 病人 trong bối cảnh bệnh viện"
+      ],
+      "pronunciation": [
+        [
+          "感冒",
+          "gǎn mào: 感 thanh 3 và 冒 thanh 4. Chú ý thanh 3 đọc xuống rồi lên nhẹ, sau đó xuống thanh 4 dứt khoát.",
+          "我感冒了，要多喝水。",
+          "Wǒ gǎnmào le, yào duōhēshuǐ.",
+          "Tôi bị cảm rồi, phải uống nhiều nước."
+        ],
+        [
+          "锻炼",
+          "duàn liàn: 锻 thanh 4, 炼 thanh 4. Hai thanh 4 liên tiếp, đọc dứt khoát, không kéo dài.",
+          "我每天早上锻炼身体。",
+          "Wǒ měitiān zǎoshàng duànliànshēntǐ.",
+          "Mỗi sáng tôi tập thể dục."
+        ],
+        [
+          "发烧",
+          "fā shāo: 发 thanh 1, 烧 thanh 1. Đọc bằng, ngân nhẹ âm 'shāo'.",
+          "他发烧了，去医院检查一下。",
+          "Tā fāshāo le, qù yíyuàn jiǎncháyíxià.",
+          "Anh ấy bị sốt rồi, đi bệnh viện kiểm tra một chút."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Câu bị động với 被",
+          "note": "CTI #218 (句子的类型/特殊句型): 主语 + 被 + 宾语 + 动词 + 其他成分: người hoặc vật chịu tác động từ người khác.",
+          "zh": "我的牙刷被妹妹拿走了。",
+          "py": "Wǒ de yáshuā bèi mèimèi názǒu le.",
+          "vi": "Bàn chải đánh răng của tôi bị em gái lấy đi mất rồi."
+        },
+        {
+          "id": 0,
+          "title": "Câu bị động không nêu người thực hiện",
+          "note": "CTI #219 (句子的类型/特殊句型): 主语 + 被 + 动词 + 其他成分: không cần nói rõ ai thực hiện hành động.",
+          "zh": "他的钱包被偷了。",
+          "py": "Tā de qiánbāo bèi tōu le.",
+          "vi": "Ví của anh ấy bị lấy trộm rồi."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "去医院",
+          "lines": [
+            [
+              "A",
+              "你怎么了？脸色不太好。",
+              "Nǐ zěnme le? Liǎnsè bútàihǎo.",
+              "Bạn làm sao vậy? Sắc mặt trông không tốt lắm."
+            ],
+            [
+              "B",
+              "我发烧了，还有点儿感冒。",
+              "Wǒ fāshāo le, hái yǒudiǎnr gǎnmào.",
+              "Tôi bị sốt, còn hơi cảm nữa."
+            ],
+            [
+              "A",
+              "去医院检查了吗？",
+              "Qù yíyuàn jiǎnchá le ma?",
+              "Bạn đã đi khám ở bệnh viện chưa?"
+            ],
+            [
+              "B",
+              "检查了，医生让我多休息，多喝水。",
+              "Jiǎnchá le, yìshēng ràng wǒ duō xiūxī, duōhēshuǐ.",
+              "Khám rồi, bác sĩ bảo tôi nghỉ ngơi nhiều, uống nhiều nước."
+            ]
+          ]
+        },
+        {
+          "title": "去看望朋友",
+          "lines": [
+            [
+              "A",
+              "你现在身体怎么样？",
+              "Nǐ xiànzài shēntǐ zěnmeyàng?",
+              "Bây giờ bạn thấy khỏe hơn chưa?"
+            ],
+            [
+              "B",
+              "好多了，下周就可以出院了。",
+              "Hǎoduō le, xiàzhōu jiù kěyǐ chūyuàn le.",
+              "Khỏe nhiều rồi, tuần sau là có thể xuất viện."
+            ],
+            [
+              "A",
+              "你要注意安全，别着急。",
+              "Nǐ yào zhùyìānquán, biézháojí.",
+              "Bạn phải chú ý an toàn, đừng vội."
+            ],
+            [
+              "B",
+              "谢谢你来照顾我，你真好。",
+              "Xièxiè nǐ lái zhàogù wǒ, nǐ zhēn hǎo.",
+              "Cảm ơn bạn đã đến chăm sóc tôi, bạn thật tốt."
+            ]
+          ]
+        },
+        {
+          "title": "健康的习惯",
+          "lines": [
+            [
+              "A",
+              "你的身体真健康。",
+              "Nǐ de shēntǐ zhēn jiànkāng.",
+              "Cơ thể bạn thật khỏe mạnh."
+            ],
+            [
+              "B",
+              "我每天锻炼，还要小心饮食。",
+              "Wǒ měitiān duànliàn, háiyào xiǎoxīn yǐnshí.",
+              "Mỗi ngày tôi tập thể dục, còn phải cẩn thận ăn uống."
+            ],
+            [
+              "A",
+              "你的牙刷怎么不见了？",
+              "Nǐ de yáshuā zěnme bújiàn le?",
+              "Sao bàn chải đánh răng của bạn không thấy đâu vậy?"
+            ],
+            [
+              "B",
+              "我的牙刷被妹妹借走了。",
+              "Wǒ de yáshuā bèi mèimèi jiè zǒu le.",
+              "Bàn chải của tôi bị em gái lấy đi mất rồi."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "张阿姨感冒了，医生让她多喝水、多休息。她的房间很干净，她的女儿每天来照顾她。",
+        "py": "Zhāng āyí gǎnmào le, yìshēng ràng tā duōhēshuǐ, duō xiūxī. Tā de fángjiān hěn gānjìng, tā de nǚér měitiān lái zhàogù tā.",
+        "question": "Ai chăm sóc Dì Trương mỗi ngày?",
+        "options": [
+          "Con gái",
+          "Bác sĩ",
+          "Bạn bè"
+        ],
+        "answer": 0,
+        "why": "Đoạn văn nói 她的女儿每天来照顾她."
+      },
+      "reading": {
+        "title": "注意健康",
+        "zh": "昨天我的朋友小王受到了一次小伤，他的手被门碰了一下。医生检查以后说没有大问题，但是让他最近不要做重活。小王以后很小心，每天都锻炼身体，也注意饮食。他说，身体健康才是最重要的。",
+        "py": "Zuótiān wǒ de péngyǒu Xiǎowáng shòudào le yícì xiǎoshāng, tā de shǒu bèi mén pèng le yíxià. Yìshēng jiǎnchá yǐhòu shuō méiyǒu dà wèntí, dànshì ràng tā zuìjìn búyào zuò zhònghuó. Xiǎowáng yǐhòu hěn xiǎoxīn, měitiān dōu duànliànshēntǐ, yě zhùyì yǐnshí. Tā shuō, shēntǐjiànkāng cái shì zuì zhòngyào de.",
+        "vi": "Hôm qua người bạn Tiểu Vương của tôi bị một vết thương nhỏ, tay anh bị cánh cửa đập vào. Bác sĩ khám xong nói không có vấn đề lớn, nhưng bảo dạo này anh đừng làm việc nặng. Từ đó Tiểu Vương rất cẩn thận, mỗi ngày đều tập thể dục và chú ý ăn uống. Anh nói sức khỏe mới là điều quan trọng nhất."
+      },
+      "recall": [
+        [
+          "bệnh nhân",
+          "病人"
+        ],
+        [
+          "xuất viện",
+          "出院"
+        ],
+        [
+          "sốt",
+          "发烧"
+        ],
+        [
+          "an toàn",
+          "安全"
+        ],
+        [
+          "cẩn thận",
+          "小心"
+        ]
+      ],
+      "quiz": [
+        [
+          "“感冒”nghĩa là gì?",
+          [
+            "cảm cúm",
+            "đau bụng",
+            "bị thương"
+          ],
+          0,
+          "感冒 là bị cảm lạnh, cảm cúm."
+        ],
+        [
+          "Chọn đúng: 我的手机______借走了。",
+          [
+            "被",
+            "把",
+            "给"
+          ],
+          0,
+          "Câu bị động dùng 被: 手机被借走了."
+        ],
+        [
+          "“住院”nghĩa là gì?",
+          [
+            "nhập viện",
+            "xuất viện",
+            "đi khám"
+          ],
+          0,
+          "住院 là nhập viện điều trị."
+        ],
+        [
+          "“照顾”trong câu 来照顾我 nghĩa là gì?",
+          [
+            "chăm sóc",
+            "làm phiền",
+            "theo dõi"
+          ],
+          0,
+          "照顾 là chăm sóc, lo lắng cho người khác."
+        ],
+        [
+          "Từ nào chỉ 'sức khỏe'?",
+          [
+            "健康",
+            "安全",
+            "受到"
+          ],
+          0,
+          "健康 là sức khỏe, khỏe mạnh."
+        ],
+        [
+          "“锻炼”nghĩa là gì?",
+          [
+            "rèn luyện, tập thể dục",
+            "nghỉ ngơi",
+            "ăn uống"
+          ],
+          0,
+          "锻炼 là rèn luyện, tập thể dục để khỏe mạnh."
+        ]
+      ],
+      "writing": [
+        "健康",
+        "感冒",
+        "锻炼",
+        "照顾"
+      ],
+      "words": [
+        [
+          "505",
+          "安全",
+          "ānquán",
+          "an toàn"
+        ],
+        [
+          "537",
+          "病人",
+          "bìngrén",
+          "bệnh nhân"
+        ],
+        [
+          "564",
+          "出院",
+          "chūyuàn",
+          "xuất viện"
+        ],
+        [
+          "608",
+          "锻炼",
+          "duànliàn",
+          "rèn luyện; tập thể dục"
+        ],
+        [
+          "615",
+          "发烧",
+          "fāshāo",
+          "bị sốt"
+        ],
+        [
+          "638",
+          "感冒",
+          "gǎnmào",
+          "cảm cúm"
+        ],
+        [
+          "698",
+          "检查",
+          "jiǎnchá",
+          "kiểm tra"
+        ],
+        [
+          "702",
+          "健康",
+          "jiànkāng",
+          "sức khỏe"
+        ],
+        [
+          "838",
+          "受",
+          "shòu",
+          "chịu; nhận"
+        ],
+        [
+          "839",
+          "受到",
+          "shòudào",
+          "chịu (ảnh hưởng)"
+        ],
+        [
+          "898",
+          "小心",
+          "xiǎoxīn",
+          "cẩn thận"
+        ],
+        [
+          "916",
+          "牙",
+          "yá",
+          "răng"
+        ],
+        [
+          "971",
+          "照顾",
+          "zhàogù",
+          "chăm sóc"
+        ],
+        [
+          "988",
+          "住院",
+          "zhùyuàn",
+          "nhập viện"
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "level": 3,
+      "title": "学校和学习",
+      "vi": "Trường học và việc học",
+      "theme": "Đi học, bài tập, ôn tập, kỳ thi và các công cụ học tập",
+      "goals": [
+        "Nói về việc học và bài tập bằng 作业, 练习, 复习, 课文, 句子, 页",
+        "Diễn đạt mức độ hiểu bài bằng 明白, 清楚, 懂得, 忘记, 认为",
+        "Miêu tả độ khó của bài bằng 简单, 容易, 难, 难题, 差",
+        "Dùng 放学, 放假, 假期, 学期 để nói về thời gian học tập"
+      ],
+      "pronunciation": [
+        [
+          "作业",
+          "zuò yè: 作 thanh 4, 业 thanh 4. Hai thanh 4 đứng cạnh nhau, đọc dứt khoát và giữ khoảng nghỉ nhẹ giữa hai âm.",
+          "我的作业做完了。",
+          "Wǒ de zuòyè zuò wán le.",
+          "Tôi đã làm xong bài tập."
+        ],
+        [
+          "数学",
+          "shù xué: 数 thanh 4, 学 thanh 2. Âm 'sh' và 'x' cần đọc tách bạch, đầu lưỡi không chạm vòm miệng.",
+          "数学很难，但是很有意思。",
+          "Shùxué hěnnán, dànshì hěn yǒuyìsi.",
+          "Môn toán khó, nhưng rất thú vị."
+        ],
+        [
+          "句子",
+          "jù zi: 句 thanh 4, 子 là âm nhẹ. Âm 'zi' đọc nhẹ, ngắn và không nhấn mạnh.",
+          "这个句子很简单。",
+          "Zhège jùzi hěn jiǎndān.",
+          "Câu này rất đơn giản."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Cấu trúc khẩu ngữ X什么(啊)",
+          "note": "CTI #199 (固定格式): Dùng 什么 sau một từ để phủ định hoặc bày tỏ thái độ không đồng ý, mang sắc thái thân mật trong khẩu ngữ.",
+          "zh": "你说什么啊，我根本没听懂！",
+          "py": "Nǐ shuō shénme a, wǒ gēnběn méi tīngdǒng!",
+          "vi": "Bạn nói gì vậy, mình chẳng hiểu gì cả!"
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "复习考试",
+          "lines": [
+            [
+              "A",
+              "明天要考试，你复习得怎么样？",
+              "Míngtiān yào kǎoshì, nǐ fùxí dé zěnmeyàng?",
+              "Mai thi rồi, bạn ôn tập thế nào?"
+            ],
+            [
+              "B",
+              "我每天都复习，课本和词典都看了。",
+              "Wǒ měitiān dōu fùxí, kèběn hé cídiǎn dōu kàn le.",
+              "Ngày nào mình cũng ôn, sách giáo khoa và từ điển đều đã xem."
+            ],
+            [
+              "A",
+              "数学作业你做完了吗？",
+              "Shùxué zuòyè nǐ zuò wán le ma?",
+              "Bài tập toán bạn làm xong chưa?"
+            ],
+            [
+              "B",
+              "做完了，有几道题很难，但是我明白了。",
+              "Zuò wán le, yǒu jǐdào tí hěn nán, dànshì wǒ míngbái le.",
+              "Làm xong rồi, có mấy câu khó, nhưng mình đã hiểu."
+            ]
+          ]
+        },
+        {
+          "title": "班级生活",
+          "lines": [
+            [
+              "A",
+              "你们班级的成绩怎么样？",
+              "Nǐmen bānjí de chéngjì zěnmeyàng?",
+              "Thành tích của lớp các bạn thế nào?"
+            ],
+            [
+              "B",
+              "我们班的水平很高，校长经常表扬我们。",
+              "Wǒmen bān de shuǐpíng hěn gāo, xiàozhǎng jīngcháng biǎoyáng wǒmen.",
+              "Trình độ lớp mình rất cao, hiệu trưởng thường khen chúng mình."
+            ],
+            [
+              "A",
+              "你放学以后做什么？",
+              "Nǐ fàngxué yǐhòu zuò shénme?",
+              "Tan học rồi bạn làm gì?"
+            ],
+            [
+              "B",
+              "我去图书馆看书，或者练习写汉字。",
+              "Wǒ qù túshūguǎn kànshū, huòzhě liànxí xiě hànzì.",
+              "Mình đến thư viện đọc sách, hoặc luyện viết chữ Hán."
+            ]
+          ]
+        },
+        {
+          "title": "放假计划",
+          "lines": [
+            [
+              "A",
+              "假期你打算做什么？",
+              "Jiàqī nǐ dǎsuàn zuò shénme?",
+              "Kỳ nghỉ bạn định làm gì?"
+            ],
+            [
+              "B",
+              "我想在家看电子书，学习新的句子。",
+              "Wǒ xiǎng zàijiā kàn diànzishū, xuéxí xīn de jùzi.",
+              "Mình muốn ở nhà đọc sách điện tử, học các câu mới."
+            ],
+            [
+              "A",
+              "别忘记带笔记本。",
+              "Biéwàngjì dài bǐjìběn.",
+              "Đừng quên mang sổ tay nhé."
+            ],
+            [
+              "B",
+              "好的，我认为这样复习最有效。",
+              "Hǎo de, wǒ rènwéi zhèyàng fùxí zuì yǒuxiào.",
+              "Được, mình nghĩ ôn như vậy là hiệu quả nhất."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "我们班的同学都很努力。老师每天放学前都会给我们一些练习，大家认真做完，然后再复习课文。",
+        "py": "Wǒmen bān de tóngxué dōu hěn nǔlì. Lǎoshī měitiān fàngxué qián dōu huì gěi wǒmen yìxiē liànxí, dàjiā rènzhēn zuò wán, ránhòu zài fùxí kèwén.",
+        "question": "Trước khi tan học, giáo viên thường làm gì?",
+        "options": [
+          "Giao bài tập",
+          "Cho nghỉ học",
+          "Kiểm tra miệng"
+        ],
+        "answer": 0,
+        "why": "Đoạn văn nói 老师每天放学前都会给我们一些练习."
+      },
+      "reading": {
+        "title": "期末考试",
+        "zh": "这个学期的期末考试快到了。我每天放学以后都在家复习，先看课文，再做练习。有些句子很容易，有些语法很难，我就把不明白的地方记在笔记本上。我的朋友说，只要坚持复习，成绩一定会提高。",
+        "py": "Zhège xuéqī de qīmòkǎoshì kuàidào le. Wǒ měitiān fàngxué yǐhòu dōu zàijiā fùxí, xiānkàn kèwén, zài zuò liànxí. Yǒuxiē jùzi hěn róngyì, yǒuxiē yǔfǎ hěnnán, wǒ jiù bǎ bù míngbái de dìfāng jìzài bǐjìběn shàng. Wǒ de péngyǒu shuō, zhǐyào jiānchí fùxí, chéngjì yídìng huì tígāo.",
+        "vi": "Kỳ thi cuối học kỳ này sắp đến. Mỗi ngày tan học tôi đều ôn tập ở nhà, đọc bài khóa trước, rồi làm bài luyện tập. Có câu rất dễ, có ngữ pháp rất khó, tôi liền ghi những chỗ chưa hiểu vào sổ tay. Bạn tôi nói chỉ cần kiên trì ôn tập, thành tích nhất định sẽ tốt lên."
+      },
+      "recall": [
+        [
+          "bài tập",
+          "作业"
+        ],
+        [
+          "từ điển",
+          "词典"
+        ],
+        [
+          "bảng đen",
+          "黑板"
+        ],
+        [
+          "quên",
+          "忘记"
+        ],
+        [
+          "học kỳ",
+          "学期"
+        ]
+      ],
+      "quiz": [
+        [
+          "Từ nào nghĩa là 'hiểu rõ'?",
+          [
+            "明白",
+            "忘记",
+            "作业"
+          ],
+          0,
+          "明白 là hiểu rõ; 忘记 là quên; 作业 là bài tập."
+        ],
+        [
+          "“难”trong 很难 nghĩa là gì?",
+          [
+            "khó",
+            "dễ",
+            "lạ"
+          ],
+          0,
+          "难 là khó; 容易 là dễ."
+        ],
+        [
+          "“放学”nghĩa là gì?",
+          [
+            "tan học",
+            "nghỉ học",
+            "vào học"
+          ],
+          0,
+          "放学 là tan học, về nhà."
+        ],
+        [
+          "Câu nào đúng với 'X什么(啊)'?",
+          [
+            "你说什么啊，我没听懂！",
+            "什么啊，我今天很好！",
+            "我很好，什么啊。"
+          ],
+          0,
+          "X什么(啊) dùng trong khẩu ngữ để phủ định, bày tỏ thái độ."
+        ],
+        [
+          "Chọn từ đúng: 这个______很简单，你读一下。",
+          [
+            "句子",
+            "假期",
+            "成绩"
+          ],
+          0,
+          "句子 là câu; cần danh từ chỉ câu để đọc."
+        ],
+        [
+          "“认为”nghĩa là gì?",
+          [
+            "cho rằng",
+            "quên đi",
+            "giải thích"
+          ],
+          0,
+          "认为 là cho rằng, nghĩ rằng."
+        ]
+      ],
+      "writing": [
+        "作业",
+        "复习",
+        "明白",
+        "学期"
+      ],
+      "words": [
+        [
+          "507",
+          "班级",
+          "bānjí",
+          "lớp học"
+        ],
+        [
+          "523",
+          "笔记",
+          "bǐjì",
+          "ghi chú"
+        ],
+        [
+          "524",
+          "笔记本",
+          "bǐjìběn",
+          "sổ tay; máy tính xách tay"
+        ],
+        [
+          "540",
+          "不久",
+          "bùjiǔ",
+          "không lâu sau"
+        ],
+        [
+          "551",
+          "差",
+          "chà",
+          "kém; thiếu; sai"
+        ],
+        [
+          "559",
+          "成绩",
+          "chéngjì",
+          "thành tích; điểm số"
+        ],
+        [
+          "565",
+          "初中",
+          "chūzhōng",
+          "trung học cơ sở"
+        ],
+        [
+          "569",
+          "词典",
+          "cídiǎn",
+          "từ điển"
+        ],
+        [
+          "595",
+          "电子书",
+          "diànzǐshū",
+          "sách điện tử"
+        ],
+        [
+          "602",
+          "懂得",
+          "dǒngde",
+          "hiểu; biết"
+        ],
+        [
+          "609",
+          "对话",
+          "duìhuà",
+          "đối thoại; hội thoại"
+        ],
+        [
+          "617",
+          "发现",
+          "fāxiàn",
+          "phát hiện"
+        ],
+        [
+          "621",
+          "方法",
+          "fāngfǎ",
+          "phương pháp; cách học"
+        ],
+        [
+          "627",
+          "放学",
+          "fàngxué",
+          "tan học"
+        ],
+        [
+          "634",
+          "复习",
+          "fùxí",
+          "ôn tập"
+        ],
+        [
+          "669",
+          "黑板",
+          "hēibǎn",
+          "bảng đen"
+        ],
+        [
+          "692",
+          "记",
+          "jì",
+          "ghi nhớ; ghi chép"
+        ],
+        [
+          "696",
+          "假期",
+          "jiàqī",
+          "kỳ nghỉ"
+        ],
+        [
+          "700",
+          "简单",
+          "jiǎndān",
+          "đơn giản"
+        ],
+        [
+          "712",
+          "结束",
+          "jiéshù",
+          "kết thúc"
+        ],
+        [
+          "722",
+          "句",
+          "jù",
+          "câu (lượng từ)"
+        ],
+        [
+          "723",
+          "句子",
+          "jùzi",
+          "câu"
+        ],
+        [
+          "737",
+          "课本",
+          "kèběn",
+          "sách giáo khoa"
+        ],
+        [
+          "738",
+          "课文",
+          "kèwén",
+          "bài khóa"
+        ],
+        [
+          "752",
+          "练习",
+          "liànxí",
+          "bài tập; luyện tập"
+        ],
+        [
+          "773",
+          "明白",
+          "míngbai",
+          "hiểu; rõ ràng"
+        ],
+        [
+          "778",
+          "难",
+          "nán",
+          "khó"
+        ],
+        [
+          "781",
+          "难题",
+          "nántí",
+          "câu hỏi khó"
+        ],
+        [
+          "783",
+          "年级",
+          "niánjí",
+          "khối lớp"
+        ],
+        [
+          "804",
+          "铅笔",
+          "qiānbǐ",
+          "bút chì"
+        ],
+        [
+          "807",
+          "清楚",
+          "qīngchu",
+          "rõ ràng"
+        ],
+        [
+          "816",
+          "认为",
+          "rènwéi",
+          "cho rằng"
+        ],
+        [
+          "818",
+          "容易",
+          "róngyì",
+          "dễ"
+        ],
+        [
+          "834",
+          "试",
+          "shì",
+          "thử"
+        ],
+        [
+          "843",
+          "数学",
+          "shùxué",
+          "toán học"
+        ],
+        [
+          "846",
+          "水平",
+          "shuǐpíng",
+          "trình độ"
+        ],
+        [
+          "874",
+          "忘记",
+          "wàngjì",
+          "quên"
+        ],
+        [
+          "899",
+          "校园",
+          "xiàoyuán",
+          "khuôn viên trường"
+        ],
+        [
+          "900",
+          "校长",
+          "xiàozhǎng",
+          "hiệu trưởng"
+        ],
+        [
+          "915",
+          "学期",
+          "xuéqī",
+          "học kỳ"
+        ],
+        [
+          "921",
+          "页",
+          "yè",
+          "trang"
+        ],
+        [
+          "980",
+          "纸",
+          "zhǐ",
+          "giấy"
+        ],
+        [
+          "992",
+          "字典",
+          "zìdiǎn",
+          "từ điển chữ Hán"
+        ],
+        [
+          "999",
+          "作业",
+          "zuòyè",
+          "bài tập"
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "level": 3,
+      "title": "工作与会议",
+      "vi": "Công việc và cuộc họp",
+      "theme": "Đi làm, họp hành, xin nghỉ phép và trao đổi công việc trong văn phòng",
+      "goals": [
+        "Nói về lịch họp và nhiệm vụ bằng 开会, 会议, 必须, 应该, 需要",
+        "Xin nghỉ phép, báo đến muộn bằng 请假, 迟到, 休假",
+        "Diễn đạt hành động song song và trình tự bằng 一边……一边……, 该……了",
+        "Dùng 同事, 经理, 员, 办公室, 名单 trong bối cảnh công sở"
+      ],
+      "pronunciation": [
+        [
+          "办公室",
+          "bàn gōng shì: 办 thanh 4, 公 thanh 1, 室 thanh 4. Đọc rõ 'gōng' bằng phẳng, không kéo dài.",
+          "我的办公室在三楼。",
+          "Wǒ de bàngōngshì zài sānlóu.",
+          "Văn phòng của tôi ở tầng ba."
+        ],
+        [
+          "必须",
+          "bì xū: 必 thanh 4, 须 thanh 1. Chú ý nguyên âm 'ì' ngắn và dứt, rồi chuyển sang 'xū' bằng phẳng.",
+          "明天必须交作业。",
+          "Míngtiān bìxū jiāo zuòyè.",
+          "Ngày mai bắt buộc phải nộp bài tập."
+        ],
+        [
+          "会议",
+          "huì yì: 会 thanh 4, 议 thanh 4. Hai thanh 4 liên tiếp, đọc dứt khoát và không lên giọng ở cuối.",
+          "今天下午有一个重要的会议。",
+          "Jīntiānxiàwǔ yǒu yígè zhòngyào de huìyì.",
+          "Chiều nay có một cuộc họp quan trọng."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Động từ năng nguyện",
+          "note": "CTI #152 (词类/动词): 需要, 该, 应该, 愿意, 得 biểu thị mong muốn, nghĩa vụ hoặc khả năng: 应该 = nên; 需要 = cần; 愿意 = sẵn lòng.",
+          "zh": "你应该早点儿到办公室。",
+          "py": "Nǐ yīnggāi zǎodiǎnr dào bàngōngshì.",
+          "vi": "Bạn nên đến văn phòng sớm hơn một chút."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ quan hệ 一边",
+          "note": "CTI #168 (词类/副词): 一边……一边…… dùng để nói hai hành động xảy ra cùng lúc.",
+          "zh": "我一边吃饭，一边看邮件。",
+          "py": "Wǒ yìbiān chīfàn, yìbiān kàn yóujiàn.",
+          "vi": "Tôi vừa ăn cơm, vừa xem thư điện tử."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ tình thái",
+          "note": "CTI #169 (词类/副词): 大概, 必须, 差不多, 一定, 好像, 几乎 nhấn mạnh mức độ chắc chắn hoặc khả năng của hành động.",
+          "zh": "他必须准时参加会议。",
+          "py": "Tā bìxū zhǔnshí cānjiā huìyì.",
+          "vi": "Anh ấy bắt buộc phải tham dự cuộc họp đúng giờ."
+        },
+        {
+          "id": 0,
+          "title": "该……了",
+          "note": "CTI #200 (固定格式): 该 + động từ + 了 nhắc nhở đã đến lúc phải làm việc gì.",
+          "zh": "该开会了，大家快来。",
+          "py": "Gāi kāihuì le, dàjiā kuài lái.",
+          "vi": "Đến giờ họp rồi, mọi người mau đến nhé."
+        },
+        {
+          "id": 0,
+          "title": "Động từ làm chủ ngữ",
+          "note": "CTI #202 (句子成分/主语): Động từ hoặc cụm động từ có thể làm chủ ngữ: 工作很重要 (làm việc rất quan trọng).",
+          "zh": "开会需要很长时间。",
+          "py": "Kāihuì xūyào hěn zhǎngshíjiān.",
+          "vi": "Việc họp cần rất nhiều thời gian."
+        },
+        {
+          "id": 0,
+          "title": "Cụm chủ vị làm chủ ngữ",
+          "note": "CTI #203 (句子成分/主语): Một cụm chủ vị có thể làm chủ ngữ của câu.",
+          "zh": "他迟到，经理很生气。",
+          "py": "Tā chídào, jīnglǐ hěn shēngqì.",
+          "vi": "Anh ấy đến muộn khiến giám đốc rất giận."
+        },
+        {
+          "id": 0,
+          "title": "Câu động từ lặp (重动句)",
+          "note": "CTI #229 (句子的类型/特殊句型): 主语 + 动词 + 宾语 + 动词 + 补语: lặp lại động từ để nhấn mạnh kết quả.",
+          "zh": "他说话说得很清楚。",
+          "py": "Tā shuōhuà shuō dé hěn qīngchǔ.",
+          "vi": "Anh ấy nói rất rõ ràng."
+        },
+        {
+          "id": 0,
+          "title": "Hai hành động song song: 一边……一边……",
+          "note": "CTI #234 (句子的类型/复句): Hai động từ đi với 一边 để chỉ hai việc cùng lúc.",
+          "zh": "同事们一边喝茶，一边讨论工作。",
+          "py": "Tóngshì men yìbiān hēchá, yìbiān tǎolùn gōngzuò.",
+          "vi": "Các đồng nghiệp vừa uống trà, vừa bàn công việc."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "下午的会议",
+          "lines": [
+            [
+              "A",
+              "下午的会议几点开始？",
+              "Xiàwǔ de huìyì jǐdiǎn kāishǐ?",
+              "Cuộc họp chiều nay mấy giờ bắt đầu?"
+            ],
+            [
+              "B",
+              "三点开，经理说大家必须准时到。",
+              "Sāndiǎn kāi, jīnglǐ shuō dàjiā bìxū zhǔnshí dào.",
+              "Ba giờ, giám đốc nói mọi người bắt buộc phải đến đúng giờ."
+            ],
+            [
+              "A",
+              "我下午有点儿事，要请假吗？",
+              "Wǒ xiàwǔ yǒudiǎnr shì, yào qǐngjià ma?",
+              "Chiều nay mình có chút việc, có cần xin nghỉ không?"
+            ],
+            [
+              "B",
+              "你先告诉经理，然后再决定。",
+              "Nǐ xiān gàosù jīnglǐ, ránhòu zài juédìng.",
+              "Bạn báo với giám đốc trước, rồi quyết định sau."
+            ]
+          ]
+        },
+        {
+          "title": "上班迟到",
+          "lines": [
+            [
+              "A",
+              "你今天怎么迟到了？",
+              "Nǐ jīntiān zěnme chídào le?",
+              "Sao hôm nay bạn đến muộn vậy?"
+            ],
+            [
+              "B",
+              "对不起，我的手机关机了，闹钟也没响。",
+              "Duìbùqǐ, wǒ de shǒujī guānjī le, nàozhōng yě méixiǎng.",
+              "Xin lỗi, điện thoại của mình bị tắt máy, đồng hồ báo thức cũng không kêu."
+            ],
+            [
+              "A",
+              "以后你应该早点儿起床。",
+              "Yǐhòu nǐ yīnggāi zǎodiǎnr qǐchuáng.",
+              "Sau này bạn nên dậy sớm hơn một chút."
+            ],
+            [
+              "B",
+              "好的，我一边吃早饭，一边看邮件。",
+              "Hǎo de, wǒ yìbiān chī zǎofàn, yìbiān kàn yóujiàn.",
+              "Được, mình sẽ vừa ăn sáng vừa xem thư điện tử."
+            ]
+          ]
+        },
+        {
+          "title": "工作成绩",
+          "lines": [
+            [
+              "A",
+              "这个月的工作完成得怎么样？",
+              "Zhège yuè de gōngzuò wánchéng dé zěnmeyàng?",
+              "Công việc tháng này hoàn thành thế nào rồi?"
+            ],
+            [
+              "B",
+              "我和同事一起努力，业绩提高了不少。",
+              "Wǒ hé tóngshì yìqǐ nǔlì, yèjì tígāo le bùshǎo.",
+              "Mình cùng đồng nghiệp cố gắng, thành tích tăng lên nhiều."
+            ],
+            [
+              "A",
+              "太好了，你要坚持下去。",
+              "Tàihǎo le, nǐ yào jiānchíxiàqù.",
+              "Tuyệt quá, bạn phải kiên trì tiếp tục nhé."
+            ],
+            [
+              "B",
+              "谢谢，这是办公室的名单，需要你看一下。",
+              "Xièxiè, zhèshì bàngōngshì de míngdān, xūyào nǐ kàn yíxià.",
+              "Cảm ơn, đây là danh sách của văn phòng, cần bạn xem qua."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "明天下午有一个会议，所有员工都要参加。经理说，大家应该提前十分钟到办公室，如果有事必须请假。",
+        "py": "Míngtiān xiàwǔ yǒu yígè huìyì, suǒyǒu yuángōng dōu yào cānjiā. Jīnglǐ shuō, dàjiā yīnggāi tíqián shífēnzhōng dào bàngōngshì, rúguǒ yǒushì bìxū qǐngjià.",
+        "question": "Theo đoạn văn, nhân viên có việc bận thì phải làm gì?",
+        "options": [
+          "Đến muộn",
+          "Xin nghỉ phép",
+          "Không cần báo"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 如果有事必须请假."
+      },
+      "reading": {
+        "title": "我的工作",
+        "zh": "我在一家公司的办公室工作，经理每周都会开会。我的工作是查资料和整理名单，有时候还要回答客人的邮件。同事们都很热情，我们一边工作，一边互相帮助。这份工作虽然很忙，但是让我的能力不断提高。",
+        "py": "Wǒ zài yìjiā gōngsī de bàngōngshì gōngzuò, jīnglǐ měizhōu dōu huì kāihuì. Wǒ de gōngzuò shì cházīliào hé zhěnglǐ míngdān, yǒushíhòu háiyào huídá kèrén de yóujiàn. Tóngshì men dōu hěn rèqíng, wǒmen yìbiān gōngzuò, yìbiān hùxiāngbāngzhù. Zhèfèn gōngzuò suīrán hěn máng, dànshì ràng wǒ de nénglì búduàn tígāo.",
+        "vi": "Mình làm việc ở văn phòng của một công ty, giám đốc mỗi tuần đều họp. Công việc của mình là tra cứu tài liệu và sắp xếp danh sách, đôi khi còn phải trả lời thư của khách. Đồng nghiệp đều rất nhiệt tình, chúng mình vừa làm việc vừa giúp đỡ nhau. Công việc này tuy bận nhưng giúp năng lực của mình ngày càng nâng cao."
+      },
+      "recall": [
+        [
+          "văn phòng",
+          "办公室"
+        ],
+        [
+          "cuộc họp",
+          "会议"
+        ],
+        [
+          "cơ hội",
+          "机会"
+        ],
+        [
+          "giám đốc",
+          "经理"
+        ],
+        [
+          "đồng nghiệp",
+          "同事"
+        ]
+      ],
+      "quiz": [
+        [
+          "“一边……一边……”diễn đạt điều gì?",
+          [
+            "hai việc cùng lúc",
+            "hai lựa chọn",
+            "trình tự"
+          ],
+          0,
+          "一边……一边…… chỉ hai hành động xảy ra cùng lúc."
+        ],
+        [
+          "Chọn đúng: 你______早点儿起床。",
+          [
+            "应该",
+            "迟到",
+            "办法"
+          ],
+          0,
+          "应该 = nên, dùng để khuyên bảo."
+        ],
+        [
+          "“请假”nghĩa là gì?",
+          [
+            "xin nghỉ phép",
+            "mời khách",
+            "xin lỗi"
+          ],
+          0,
+          "请假 là xin nghỉ phép."
+        ],
+        [
+          "Từ nào chỉ 'cơ hội'?",
+          [
+            "机会",
+            "会议",
+            "开会"
+          ],
+          0,
+          "机会 là cơ hội."
+        ],
+        [
+          "“必须”có nghĩa là gì?",
+          [
+            "bắt buộc, nhất thiết",
+            "có thể",
+            "không cần"
+          ],
+          0,
+          "必须 là bắt buộc, phải."
+        ],
+        [
+          "Câu nào dùng đúng “该……了”?",
+          [
+            "该开会了，大家快来。",
+            "该我们了开会。",
+            "开会该了大家。"
+          ],
+          0,
+          "该……了 nhắc đã đến lúc làm việc gì; cấu trúc đúng là câu đầu tiên."
+        ]
+      ],
+      "writing": [
+        "同事",
+        "会议",
+        "努力",
+        "机会"
+      ],
+      "words": [
+        [
+          "512",
+          "办公室",
+          "bàngōngshì",
+          "văn phòng"
+        ],
+        [
+          "525",
+          "必须",
+          "bìxū",
+          "phải; nhất thiết"
+        ],
+        [
+          "550",
+          "查",
+          "chá",
+          "kiểm tra; tra cứu"
+        ],
+        [
+          "561",
+          "迟到",
+          "chídào",
+          "đến muộn"
+        ],
+        [
+          "632",
+          "服务",
+          "fúwù",
+          "dịch vụ; phục vụ"
+        ],
+        [
+          "635",
+          "该1",
+          "gāi",
+          "nên; phải"
+        ],
+        [
+          "640",
+          "干",
+          "gàn",
+          "làm; làm việc"
+        ],
+        [
+          "647",
+          "工作日",
+          "gōngzuòrì",
+          "ngày làm việc"
+        ],
+        [
+          "653",
+          "关机",
+          "guānjī",
+          "tắt máy"
+        ],
+        [
+          "683",
+          "会2",
+          "huì",
+          "hội họp"
+        ],
+        [
+          "684",
+          "会议",
+          "huìyì",
+          "cuộc họp"
+        ],
+        [
+          "688",
+          "机会",
+          "jīhuì",
+          "cơ hội"
+        ],
+        [
+          "695",
+          "加",
+          "jiā",
+          "thêm; cộng"
+        ],
+        [
+          "697",
+          "坚持",
+          "jiānchí",
+          "kiên trì"
+        ],
+        [
+          "718",
+          "经理",
+          "jīnglǐ",
+          "giám đốc; quản lý"
+        ],
+        [
+          "724",
+          "决定",
+          "juédìng",
+          "quyết định"
+        ],
+        [
+          "727",
+          "开会",
+          "kāihuì",
+          "họp"
+        ],
+        [
+          "728",
+          "开机",
+          "kāijī",
+          "bật máy"
+        ],
+        [
+          "771",
+          "名单",
+          "míngdān",
+          "danh sách"
+        ],
+        [
+          "786",
+          "努力",
+          "nǔlì",
+          "nỗ lực"
+        ],
+        [
+          "808",
+          "请假",
+          "qǐngjià",
+          "xin nghỉ phép"
+        ],
+        [
+          "852",
+          "提高",
+          "tígāo",
+          "nâng cao"
+        ],
+        [
+          "859",
+          "同事",
+          "tóngshì",
+          "đồng nghiệp"
+        ],
+        [
+          "868",
+          "完成",
+          "wánchéng",
+          "hoàn thành"
+        ],
+        [
+          "873",
+          "网站",
+          "wǎngzhàn",
+          "trang web"
+        ],
+        [
+          "911",
+          "休假",
+          "xiūjià",
+          "nghỉ phép"
+        ],
+        [
+          "912",
+          "需要",
+          "xūyào",
+          "cần"
+        ],
+        [
+          "939",
+          "应该",
+          "yīnggāi",
+          "nên"
+        ],
+        [
+          "942",
+          "邮件",
+          "yóujiàn",
+          "thư điện tử"
+        ],
+        [
+          "943",
+          "邮箱",
+          "yóuxiāng",
+          "hộp thư"
+        ],
+        [
+          "956",
+          "员",
+          "yuán",
+          "nhân viên"
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "level": 3,
+      "title": "办事与交往",
+      "vi": "Giải quyết việc và giao tiếp",
+      "theme": "Nhờ giúp đỡ, giải quyết sự việc, tặng quà và trò chuyện thân tình",
+      "goals": [
+        "Hỏi cách xử lý khi gặp chuyện bằng 怎么办, 怎样, 办法, 解决",
+        "Nhờ và nhận giúp đỡ bằng 帮助, 借, 还, 接, 收到, 关心",
+        "Dùng bổ ngữ kết quả và xu hướng: 打开, 看见, 离开, 分开, 放下, 下来",
+        "Tặng quà, đón khách và trò chuyện bằng 礼物, 欢迎, 做客, 聊天儿, 同意"
+      ],
+      "pronunciation": [
+        [
+          "怎么办",
+          "zěn me bàn: 么 là âm nhẹ. Đọc '怎' thanh 3 rồi nhẹ 'me', kết thúc bằng 'bàn' thanh 4.",
+          "我的钱包丢了，怎么办？",
+          "Wǒ de qiánbāo diū le, zěnmebàn?",
+          "Ví của tôi bị mất rồi, phải làm sao đây?"
+        ],
+        [
+          "遇见",
+          "yù jiàn: 遇 thanh 4, 见 thanh 4. Đọc hai thanh 4 liên tiếp, nhấn nhẹ âm 'yù' ở đầu.",
+          "我在路上遇见了老朋友。",
+          "Wǒ zài lùshàng yùjiàn le lǎopéngyǒu.",
+          "Trên đường tôi gặp được người bạn cũ."
+        ],
+        [
+          "礼物",
+          "lǐ wù: 礼 thanh 3, 物 thanh 4. Thanh 3 đọc xuống rồi lên ngắn, sau đó xuống dứt khoát ở 'wù'.",
+          "这是送给你的礼物。",
+          "Zhèshì sònggěi nǐ de lǐwù.",
+          "Đây là món quà tặng cho bạn."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Ly hợp từ bổ ngữ: 打开, 看见, 离开, 完成, 分开",
+          "note": "CTI #154 (词类/动词): Động từ ghép có bổ ngữ kết quả bên trong: 打开 (mở ra), 看见 (nhìn thấy). Chúng không mang tân ngữ trực tiếp đặt xen giữa.",
+          "zh": "门已经打开了。",
+          "py": "Mén yǐjīng dǎkāi le.",
+          "vi": "Cửa đã mở ra rồi."
+        },
+        {
+          "id": 0,
+          "title": "Đại từ nghi vấn 怎样",
+          "note": "CTI #155 (词类/代词): 怎样 dùng để hỏi cách thức hoặc tình trạng: 怎样 + động từ hoặc 怎样 làm vị ngữ.",
+          "zh": "你打算怎样解决这个问题？",
+          "py": "Nǐ dǎsuàn zěnyàng jiějué zhège wèntí?",
+          "vi": "Bạn định giải quyết vấn đề này thế nào?"
+        },
+        {
+          "id": 0,
+          "title": "Đại từ nghi vấn chỉ nghĩa 'bất cứ'",
+          "note": "CTI #156 (词类/代词): Đại từ nghi vấn + 都 mang nghĩa 'bất kỳ, ai cũng/gì cũng'.",
+          "zh": "谁都喜欢他。",
+          "py": "Shuí dōu xǐhuān tā.",
+          "vi": "Ai cũng thích anh ấy."
+        },
+        {
+          "id": 0,
+          "title": "Đại từ nghi vấn chỉ nghĩa 'không xác định'",
+          "note": "CTI #157 (词类/代词): Đại từ nghi vấn dùng để nói một người, một vật không xác định.",
+          "zh": "我好像在哪儿见过他。",
+          "py": "Wǒ hǎoxiàng zài nǎr jiàn guò tā.",
+          "vi": "Hình như tôi đã gặp anh ấy ở đâu đó."
+        },
+        {
+          "id": 0,
+          "title": "Lượng từ động tác: 口, 回, 遍, 声",
+          "note": "CTI #162 (词类/量词): Lượng từ đi sau động từ để đếm số lần hành động: 看一遍 (xem một lần), 叫一声 (gọi một tiếng).",
+          "zh": "这个句子我念了三遍。",
+          "py": "Zhège jùzi wǒniàn le sānbiàn.",
+          "vi": "Câu này tôi đọc ba lần."
+        },
+        {
+          "id": 0,
+          "title": "Phó từ phủ định 不必, 不用",
+          "note": "CTI #171 (词类/副词): 不必 và 不用 dùng để nói không cần làm gì.",
+          "zh": "你不用担心，我们不必着急。",
+          "py": "Nǐ búyòng dānxīn, wǒmen búbì zháojí.",
+          "vi": "Bạn không cần lo, chúng ta không cần vội."
+        },
+        {
+          "id": 0,
+          "title": "Cụm bổ ngữ",
+          "note": "CTI #181 (短语/结构类型): Động từ + bổ ngữ tạo thành cụm động từ hoàn chỉnh: 说清楚, 看明白.",
+          "zh": "我没看清楚这个字。",
+          "py": "Wǒ méi kànqīngchǔ zhège zì.",
+          "vi": "Mình chưa nhìn rõ chữ này."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ kết quả: 到, 住, 走, 上",
+          "note": "CTI #205 (句子成分/补语): Động từ + 到/住/走/上 chỉ kết quả đạt được.",
+          "zh": "我终于找到了钥匙。",
+          "py": "Wǒ zhōngyú zhǎodào le yàoshi.",
+          "vi": "Cuối cùng tôi đã tìm thấy chìa khóa."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ xu hướng: 出, 起, 下",
+          "note": "CTI #206 (句子成分/补语): Động từ + 出/起/下 chỉ hướng hoặc kết quả mở rộng.",
+          "zh": "他想出了一个好办法。",
+          "py": "Tā xiǎng chū le yígè hǎo bànfǎ.",
+          "vi": "Anh ấy nghĩ ra một cách hay."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ xu hướng: 上, 起来",
+          "note": "CTI #207 (句子成分/补语): Động từ + 上/起来 chỉ sự bắt đầu hành động.",
+          "zh": "大家笑起来了。",
+          "py": "Dàjiā xiào qǐlái le.",
+          "vi": "Mọi người bắt đầu cười lên."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ xu hướng: 下去, 下来",
+          "note": "CTI #208 (句子成分/补语): Động từ + 下去 chỉ tiếp tục; 下来 chỉ kết thúc hoặc ổn định.",
+          "zh": "请你坚持下去。",
+          "py": "Qǐng nǐ jiānchíxiàqù.",
+          "vi": "Mời bạn cứ kiên trì tiếp tục."
+        },
+        {
+          "id": 0,
+          "title": "Bổ ngữ khả năng: 得/不",
+          "note": "CTI #209 (句子成分/补语): Động từ + 得 + bổ ngữ (có thể) hoặc + 不 + bổ ngữ (không thể).",
+          "zh": "这个问题我解决不了。",
+          "py": "Zhège wèntí wǒ jiějué bùliǎo.",
+          "vi": "Vấn đề này tôi không giải quyết được."
+        },
+        {
+          "id": 0,
+          "title": "Câu hỏi đặc biệt với 怎样",
+          "note": "CTI #213 (句子的类型/句类): 怎样 + động từ dùng để hỏi cách thức làm việc gì.",
+          "zh": "你怎样学习汉语？",
+          "py": "Nǐ zěnyàng xuéxí hànyǔ?",
+          "vi": "Bạn học tiếng Trung như thế nào?"
+        },
+        {
+          "id": 0,
+          "title": "Câu hỏi tu từ: 不是……吗？",
+          "note": "CTI #214 (句子的类型/句类): Dùng 不是……吗 để nhấn mạnh điều đã rõ, mang ý khẳng định.",
+          "zh": "这不是你的礼物吗？",
+          "py": "Zhè búshì nǐ de lǐwù ma?",
+          "vi": "Chẳng phải đây là quà của bạn sao?"
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "钥匙丢了",
+          "lines": [
+            [
+              "A",
+              "我的钥匙丢了，怎么办？",
+              "Wǒ de yàoshi diū le, zěnmebàn?",
+              "Chìa khóa của mình bị mất rồi, phải làm sao?"
+            ],
+            [
+              "B",
+              "别着急，你回想一下，最后在哪儿用过。",
+              "Biézháojí, nǐ huíxiǎng yíxià, zuìhòu zài nǎr yòngguò.",
+              "Đừng vội, bạn nhớ lại xem lần cuối dùng nó ở đâu."
+            ],
+            [
+              "A",
+              "我记得在超市里拿出来过。",
+              "Wǒ jì dé zài chāoshì lǐ ná chūlái guò.",
+              "Mình nhớ là đã lấy ra ở trong siêu thị."
+            ],
+            [
+              "B",
+              "那你打个电话问问吧，我帮你一起找。",
+              "Nà nǐ dǎgè diànhuà wènwèn ba, wǒ bāng nǐ yìqǐ zhǎo.",
+              "Vậy bạn gọi điện hỏi thử đi, mình giúp bạn tìm."
+            ]
+          ]
+        },
+        {
+          "title": "挑选礼物",
+          "lines": [
+            [
+              "A",
+              "这个礼物是送给谁的？",
+              "Zhège lǐwù shì sònggěi shuí de?",
+              "Món quà này là tặng cho ai vậy?"
+            ],
+            [
+              "B",
+              "送给我的好朋友，你觉得怎么样？",
+              "Sònggěi wǒ de hǎo péngyǒu, nǐ jué dé zěnmeyàng?",
+              "Tặng cho bạn thân của mình, bạn thấy thế nào?"
+            ],
+            [
+              "A",
+              "这不是挺好的吗？她一定会喜欢。",
+              "Zhè búshì tǐng hǎo de ma? Tā yídìng huì xǐhuān.",
+              "Chẳng phải rất hay sao? Cô ấy nhất định sẽ thích."
+            ],
+            [
+              "B",
+              "谢谢你的建议，我同意你的看法。",
+              "Xièxiè nǐ de jiànyì, wǒ tóngyì nǐ de kànfǎ.",
+              "Cảm ơn lời khuyên của bạn, mình đồng ý với ý kiến của bạn."
+            ]
+          ]
+        },
+        {
+          "title": "到家做客",
+          "lines": [
+            [
+              "A",
+              "欢迎你来我家做客！",
+              "Huānyíng nǐ lái wǒjiā zuòkè!",
+              "Chào mừng bạn đến nhà mình chơi!"
+            ],
+            [
+              "B",
+              "谢谢，你家真热闹。",
+              "Xièxiè, nǐjiā zhēn rènào.",
+              "Cảm ơn, nhà bạn thật náo nhiệt."
+            ],
+            [
+              "A",
+              "你来得正好，我们一起聊聊天儿吧。",
+              "Nǐ lái dé zhènghǎo, wǒmen yìqǐ liáoliáotiān ér ba.",
+              "Bạn đến đúng lúc lắm, chúng ta cùng trò chuyện nhé."
+            ],
+            [
+              "B",
+              "好的，我听说你要搬家，需要帮忙吗？",
+              "Hǎo de, wǒ tīngshuō nǐ yào bānjiā, xūyào bāngmáng ma?",
+              "Được, mình nghe nói bạn sắp chuyển nhà, có cần mình giúp không?"
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "小李丢了一个包，里面有他的护照和银行卡。他很着急，朋友帮他打电话给警察，还帮他解决了问题。",
+        "py": "Xiǎo Lǐ diū le yígèbāo, lǐmiàn yǒu tā de hùzhào hé yínhángkǎ. Tā hěnzháojí, péngyǒu bāng tā dǎdiànhuà gěi jǐngchá, hái bāng tā jiějué le wèntí.",
+        "question": "Điều gì khiến Tiểu Lý lo lắng?",
+        "options": [
+          "Mất túi",
+          "Bị bệnh",
+          "Đi trễ"
+        ],
+        "answer": 0,
+        "why": "Đoạn văn nói 小李丢了一个包, 他很着急."
+      },
+      "reading": {
+        "title": "一次做客",
+        "zh": "周末我去朋友家做客。他的妈妈很热情，看见我就说：“欢迎你来！”我们一块儿做饭，一边聊天儿，一边听音乐。她听说我最近在学汉语，就给我推荐了几本书。离开的时候，我收到了一份小礼物，心里很感动。",
+        "py": "Zhōumò wǒ qù péngyǒujiā zuòkè. Tā de māmā hěn rèqíng, kànjiàn wǒ jiù shuō:\" Huānyíng nǐ lái!\" Wǒmen yíkuàir zuòfàn, yìbiān liáotiānr, yìbiān tīng yīnyuè. Tā tīngshuō wǒ zuìjìn zài xué hànyǔ, jiù gěi wǒ tuījiàn le jǐběnshū. Líkāi de shíhòu, wǒ shōudào le yífèn xiǎo lǐwù, xīnlǐ hěn gǎndòng.",
+        "vi": "Cuối tuần tôi đến nhà một người bạn chơi. Mẹ của bạn rất nhiệt tình, vừa thấy tôi đã nói: “Chào mừng con đến!” Chúng tôi cùng nấu cơm, vừa trò chuyện vừa nghe nhạc. Bà nghe nói tôi đang học tiếng Trung, liền giới thiệu cho tôi mấy quyển sách. Lúc ra về, tôi nhận được một món quà nhỏ, trong lòng rất cảm động."
+      },
+      "recall": [
+        [
+          "giúp đỡ",
+          "帮助"
+        ],
+        [
+          "quà",
+          "礼物"
+        ],
+        [
+          "trả lời",
+          "回答"
+        ],
+        [
+          "yên tâm",
+          "放心"
+        ],
+        [
+          "hoan nghênh",
+          "欢迎"
+        ]
+      ],
+      "quiz": [
+        [
+          "“怎么办”dùng khi nào?",
+          [
+            "Hỏi cách giải quyết",
+            "Chào hỏi",
+            "Cảm ơn"
+          ],
+          0,
+          "怎么办 dùng để hỏi phải làm gì trong tình huống khó."
+        ],
+        [
+          "Chọn đúng: 我______你，别担心。",
+          [
+            "放心",
+            "借",
+            "接"
+          ],
+          0,
+          "Đây là câu nói an ủi, cần từ chỉ việc yên tâm."
+        ],
+        [
+          "“遇见”nghĩa là gì?",
+          [
+            "gặp (tình cờ)",
+            "chia tay",
+            "đón tiếp"
+          ],
+          0,
+          "遇见 là gặp tình cờ."
+        ],
+        [
+          "Câu nào nhấn mạnh 'ai cũng thích'?",
+          [
+            "谁都喜欢他。",
+            "谁喜欢他。",
+            "他谁都不喜欢。"
+          ],
+          0,
+          "Đại từ nghi vấn + 都 mang nghĩa 'ai cũng'."
+        ],
+        [
+          "“不用”nghĩa là gì?",
+          [
+            "không cần",
+            "không thể",
+            "không muốn"
+          ],
+          0,
+          "不用 là không cần."
+        ],
+        [
+          "Chọn bổ ngữ đúng: 门已经______了。",
+          [
+            "打开",
+            "打开门",
+            "开门开"
+          ],
+          0,
+          "Bổ ngữ kết quả 开 + 了 chỉ cửa đã mở."
+        ]
+      ],
+      "writing": [
+        "礼物",
+        "帮助",
+        "回答",
+        "欢迎"
+      ],
+      "words": [
+        [
+          "510",
+          "办",
+          "bàn",
+          "làm; xử lý"
+        ],
+        [
+          "511",
+          "办法",
+          "bànfǎ",
+          "cách; biện pháp"
+        ],
+        [
+          "514",
+          "帮助",
+          "bāngzhù",
+          "giúp đỡ; sự giúp đỡ"
+        ],
+        [
+          "596",
+          "丢",
+          "diū",
+          "mất; đánh mất"
+        ],
+        [
+          "614",
+          "发",
+          "fā",
+          "gửi đi; phát ra"
+        ],
+        [
+          "626",
+          "放心",
+          "fàngxīn",
+          "yên tâm"
+        ],
+        [
+          "628",
+          "分开",
+          "fēnkāi",
+          "tách ra; chia ra"
+        ],
+        [
+          "630",
+          "封",
+          "fēng",
+          "lượng từ (bức thư)"
+        ],
+        [
+          "655",
+          "关心",
+          "guānxīn",
+          "quan tâm"
+        ],
+        [
+          "666",
+          "号码",
+          "hàomǎ",
+          "số; dãy số"
+        ],
+        [
+          "677",
+          "欢迎",
+          "huānyíng",
+          "chào mừng"
+        ],
+        [
+          "678",
+          "还",
+          "huán",
+          "trả lại; vẫn còn"
+        ],
+        [
+          "682",
+          "回答",
+          "huídá",
+          "trả lời"
+        ],
+        [
+          "703",
+          "讲",
+          "jiǎng",
+          "nói; kể"
+        ],
+        [
+          "706",
+          "接",
+          "jiē",
+          "đón; nhận"
+        ],
+        [
+          "714",
+          "解决",
+          "jiějué",
+          "giải quyết"
+        ],
+        [
+          "715",
+          "借",
+          "jiè",
+          "mượn; cho mượn"
+        ],
+        [
+          "748",
+          "礼物",
+          "lǐwù",
+          "quà"
+        ],
+        [
+          "755",
+          "聊",
+          "liáo",
+          "trò chuyện"
+        ],
+        [
+          "756",
+          "聊天儿",
+          "liáotiānr",
+          "tán gẫu"
+        ],
+        [
+          "837",
+          "收到",
+          "shōudào",
+          "nhận được"
+        ],
+        [
+          "857",
+          "听说",
+          "tīngshuō",
+          "nghe nói"
+        ],
+        [
+          "860",
+          "同意",
+          "tóngyì",
+          "đồng ý"
+        ],
+        [
+          "891",
+          "相信",
+          "xiāngxìn",
+          "tin tưởng"
+        ],
+        [
+          "906",
+          "信",
+          "xìn",
+          "thư"
+        ],
+        [
+          "920",
+          "要求",
+          "yāoqiú",
+          "yêu cầu"
+        ],
+        [
+          "926",
+          "一块儿",
+          "yíkuàir",
+          "cùng nhau"
+        ],
+        [
+          "941",
+          "用",
+          "yòng",
+          "dùng"
+        ],
+        [
+          "948",
+          "有用",
+          "yǒuyòng",
+          "hữu ích"
+        ],
+        [
+          "953",
+          "遇到",
+          "yùdào",
+          "gặp"
+        ],
+        [
+          "954",
+          "遇见",
+          "yùjiàn",
+          "gặp (tình cờ)"
+        ],
+        [
+          "957",
+          "愿意",
+          "yuànyì",
+          "sẵn lòng"
+        ],
+        [
+          "964",
+          "怎么办",
+          "zěnme bàn",
+          "làm sao đây"
+        ],
+        [
+          "965",
+          "怎样",
+          "zěnyàng",
+          "như thế nào"
+        ],
+        [
+          "989",
+          "注意",
+          "zhùyì",
+          "chú ý"
+        ],
+        [
+          "1000",
+          "做客",
+          "zuòkè",
+          "làm khách"
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "level": 3,
+      "title": "休闲与运动",
+      "vi": "Giải trí và thể thao",
+      "theme": "Sở thích, thể thao, âm nhạc, chụp ảnh và các hoạt động vui chơi",
+      "goals": [
+        "Nói về sở thích và hoạt động giải trí bằng 兴趣, 感兴趣, 游戏, 音乐, 节目",
+        "Kể về thi đấu thể thao bằng 比赛, 运动会, 运动员, 得分, 参加",
+        "Diễn đạt hành động đồng thời bằng 着 và trình tự xen kẽ bằng 一会儿……一会儿……",
+        "Dùng 拍照, 照相, 照片, 相机 để nói về chụp ảnh"
+      ],
+      "pronunciation": [
+        [
+          "运动员",
+          "yùn dòng yuán: 运 thanh 4, 动 thanh 4, 员 thanh 2. Hai thanh 4 liền nhau, đọc dứt khoát; 员 đọc lên nhẹ ở cuối.",
+          "他是一名优秀的运动员。",
+          "Tā shì yìmíng yōuxiù de yùndòngyuán.",
+          "Anh ấy là một vận động viên xuất sắc."
+        ],
+        [
+          "羽毛球",
+          "yǔ máo qiú: 羽 thanh 3, 毛 thanh 2, 球 thanh 2. Hai thanh 2 liền nhau đọc lên nhẹ, 羽 đọc xuống trước.",
+          "我们周末去打羽毛球吧。",
+          "Wǒmen zhōumò qù dǎ yǔmáoqiú ba.",
+          "Cuối tuần chúng mình đi đánh cầu lông nhé."
+        ],
+        [
+          "照相",
+          "zhào xiàng: 照 thanh 4, 相 thanh 4. Đọc dứt khoát từng âm, chú ý âm 'zh' đầu của 照.",
+          "我们一起照相吧。",
+          "Wǒmen yìqǐ zhàoxiàng ba.",
+          "Chúng mình cùng chụp ảnh đi."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Động từ + 着 chỉ hành động đi kèm",
+          "note": "CTI #220 (句子的类型/特殊句型): 动词1 + 着 + 动词2 dùng để nói hành động thứ hai xảy ra trong trạng thái của hành động thứ nhất.",
+          "zh": "她拿着相机走进了公园。",
+          "py": "Tā ná zhe xiàngjī zǒujìn le gōngyuán.",
+          "vi": "Cô ấy cầm máy ảnh đi vào công viên."
+        },
+        {
+          "id": 0,
+          "title": "一会儿……一会儿……",
+          "note": "CTI #232 (句子的类型/复句): Dùng để nói hai hành động xen kẽ hoặc thay đổi liên tục.",
+          "zh": "他一会儿唱歌，一会儿跳舞。",
+          "py": "Tā yíhuìr chànggē, yíhuìr tiàowǔ.",
+          "vi": "Anh ấy lúc thì hát, lúc thì nhảy."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "运动会",
+          "lines": [
+            [
+              "A",
+              "周末的运动会你参加了吗？",
+              "Zhōumò de yùndònghuì nǐ cānjiā le ma?",
+              "Bạn có tham gia hội thi thể thao cuối tuần không?"
+            ],
+            [
+              "B",
+              "参加了，我参加了羽毛球比赛。",
+              "Cānjiā le, wǒ cānjiā le yǔmáoqiú bǐsài.",
+              "Có, mình tham gia thi đấu cầu lông."
+            ],
+            [
+              "A",
+              "你们班得了第一名吗？",
+              "Nǐmen bān dé le dìyìmíng ma?",
+              "Lớp bạn có đoạt giải nhất không?"
+            ],
+            [
+              "B",
+              "得了第一，我得了八分，大家都很高兴。",
+              "Dé le dìyī, wǒ dé le bāfēn, dàjiā dōu hěn gāoxìng.",
+              "Được giải nhất, mình ghi được tám điểm, mọi người đều rất vui."
+            ]
+          ]
+        },
+        {
+          "title": "周末的音乐",
+          "lines": [
+            [
+              "A",
+              "你在干什么呢？",
+              "Nǐ zài gànshénme ne?",
+              "Bạn đang làm gì vậy?"
+            ],
+            [
+              "B",
+              "我一边听音乐，一边玩游戏。",
+              "Wǒ yìbiān tīng yīnyuè, yìbiān wányóuxì.",
+              "Mình vừa nghe nhạc vừa chơi trò chơi."
+            ],
+            [
+              "A",
+              "你喜欢什么音乐？",
+              "Nǐ xǐhuān shénme yīnyuè?",
+              "Bạn thích loại nhạc nào?"
+            ],
+            [
+              "B",
+              "我的兴趣很广，一会儿唱歌，一会儿画画。",
+              "Wǒ de xìngqù hěnguǎng, yíhuìr chànggē, yíhuìr huàhuà.",
+              "Sở thích của mình rất nhiều, lúc thì hát, lúc thì vẽ tranh."
+            ]
+          ]
+        },
+        {
+          "title": "公园拍照",
+          "lines": [
+            [
+              "A",
+              "你们在公园里拍照吗？",
+              "Nǐmen zài gōngyuán lǐ pāizhào ma?",
+              "Các bạn chụp ảnh trong công viên à?"
+            ],
+            [
+              "B",
+              "是的，我拿着相机，走着走着就拍了很多照片。",
+              "Shì de, wǒ ná zhe xiàngjī, zǒu zhe zǒu zhe jiù pāi le hěnduō zhàopiān.",
+              "Đúng vậy, mình cầm máy ảnh vừa đi vừa chụp được rất nhiều tấm."
+            ],
+            [
+              "A",
+              "那里的动物园怎么样？",
+              "Nàlǐ de dòngwùyuán zěnmeyàng?",
+              "Sở thú ở đó thế nào?"
+            ],
+            [
+              "B",
+              "很好，还有精彩的表演和很多有意思的故事。",
+              "Hěn hǎo, háiyǒu jīngcǎi de biǎoyǎn hé hěnduō yǒuyìsi de gùshì.",
+              "Rất hay, còn có các màn biểu diễn đặc sắc và nhiều câu chuyện thú vị."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "周末我们学校开运动会。我参加了篮球和羽毛球比赛，还拍了很多照片，又看了一场精彩的表演。",
+        "py": "Zhōumò wǒmen xuéxiào kāi yùndònghuì. Wǒ cānjiā le lánqiú hé yǔmáoqiú bǐsài, hái pāi le hěnduō zhàopiān, yòu kàn le yìcháng jīngcǎi de biǎoyǎn.",
+        "question": "Người nói không tham gia môn nào?",
+        "options": [
+          "Bóng rổ",
+          "Cầu lông",
+          "Bơi lội"
+        ],
+        "answer": 2,
+        "why": "Đoạn văn chỉ nói bóng rổ và cầu lông; không có bơi lội."
+      },
+      "reading": {
+        "title": "我的爱好",
+        "zh": "我的爱好很多，最喜欢的是音乐和运动。每个星期六，我都去体育馆打网球，有时候也跟朋友一起去球场踢球。我对摄影特别感兴趣，常常拿着相机去公园拍照。拍到一张好照片，我就觉得很开心。",
+        "py": "Wǒ de àihào hěnduō, zuì xǐhuān de shì yīnyuè hé yùndòng. Měigè xīngqīliù, wǒ dōu qù tǐyùguǎn dǎwǎngqiú, yǒushíhòu yě gēn péngyǒu yìqǐ qù qiúchǎng tīqiú. Wǒ duì shèyǐng tèbié gǎnxìngqù, chángcháng ná zhe xiàngjī qù gōngyuán pāizhào. Pāi dào yìzhāng hǎo zhàopiān, wǒ jiù jué dé hěn kāixīn.",
+        "vi": "Sở thích của mình rất nhiều, thích nhất là âm nhạc và thể thao. Thứ bảy nào mình cũng đến nhà thi đấu chơi tennis, có khi còn cùng bạn ra sân đá bóng. Mình đặc biệt có hứng thú với nhiếp ảnh, thường cầm máy ảnh đến công viên chụp hình. Chụp được một tấm ảnh đẹp là mình thấy rất vui."
+      },
+      "recall": [
+        [
+          "thể thao",
+          "体育"
+        ],
+        [
+          "âm nhạc",
+          "音乐"
+        ],
+        [
+          "trò chơi",
+          "游戏"
+        ],
+        [
+          "công viên",
+          "公园"
+        ],
+        [
+          "cầu lông",
+          "羽毛球"
+        ]
+      ],
+      "quiz": [
+        [
+          "“感兴趣”nghĩa là gì?",
+          [
+            "có hứng thú",
+            "không thích",
+            "chán nản"
+          ],
+          0,
+          "感兴趣 là có hứng thú."
+        ],
+        [
+          "Chọn đúng: 他一边唱歌，一边______。",
+          [
+            "跳舞",
+            "因为",
+            "只要"
+          ],
+          0,
+          "一边……一边…… cần động từ thứ hai, 跳舞 là hành động hợp lý."
+        ],
+        [
+          "“运动员”nghĩa là gì?",
+          [
+            "vận động viên",
+            "huấn luyện viên",
+            "khán giả"
+          ],
+          0,
+          "运动员 là vận động viên."
+        ],
+        [
+          "Từ nào chỉ 'chiếc máy ảnh'?",
+          [
+            "相机",
+            "照片",
+            "耳机"
+          ],
+          0,
+          "相机 là máy ảnh; 照片 là ảnh; 耳机 là tai nghe."
+        ],
+        [
+          "“着”trong 拿着相机 thể hiện điều gì?",
+          [
+            "hành động đang duy trì",
+            "quá khứ",
+            "phủ định"
+          ],
+          0,
+          "着 chỉ trạng thái đang tiếp diễn khi làm việc khác."
+        ],
+        [
+          "“一会儿……一会儿……”diễn đạt điều gì?",
+          [
+            "xen kẽ, thay đổi",
+            "phủ định",
+            "điều kiện"
+          ],
+          0,
+          "一会儿……一会儿…… chỉ hai hành động xen kẽ nhau."
+        ]
+      ],
+      "writing": [
+        "音乐",
+        "比赛",
+        "照片",
+        "运动员"
+      ],
+      "words": [
+        [
+          "522",
+          "比赛",
+          "bǐsài",
+          "thi đấu; trận đấu"
+        ],
+        [
+          "530",
+          "表演",
+          "biǎoyǎn",
+          "biểu diễn"
+        ],
+        [
+          "546",
+          "参加",
+          "cānjiā",
+          "tham gia"
+        ],
+        [
+          "585",
+          "得分",
+          "défēn",
+          "ghi điểm"
+        ],
+        [
+          "604",
+          "动物园",
+          "dòngwùyuán",
+          "sở thú"
+        ],
+        [
+          "613",
+          "耳机",
+          "ěrjī",
+          "tai nghe"
+        ],
+        [
+          "639",
+          "感兴趣",
+          "gǎn xìngqù",
+          "hứng thú"
+        ],
+        [
+          "649",
+          "公园",
+          "gōngyuán",
+          "công viên"
+        ],
+        [
+          "650",
+          "故事",
+          "gùshi",
+          "câu chuyện"
+        ],
+        [
+          "676",
+          "画家",
+          "huàjiā",
+          "họa sĩ"
+        ],
+        [
+          "709",
+          "节目",
+          "jiémù",
+          "chương trình"
+        ],
+        [
+          "751",
+          "练",
+          "liàn",
+          "luyện tập"
+        ],
+        [
+          "789",
+          "爬",
+          "pá",
+          "leo; trèo"
+        ],
+        [
+          "791",
+          "拍照",
+          "pāizhào",
+          "chụp ảnh"
+        ],
+        [
+          "811",
+          "球场",
+          "qiúchǎng",
+          "sân bóng"
+        ],
+        [
+          "830",
+          "声",
+          "shēng",
+          "tiếng; thanh"
+        ],
+        [
+          "831",
+          "声音",
+          "shēngyīn",
+          "âm thanh; giọng"
+        ],
+        [
+          "853",
+          "体育",
+          "tǐyù",
+          "thể thao"
+        ],
+        [
+          "854",
+          "体育馆",
+          "tǐyùguǎn",
+          "nhà thi đấu"
+        ],
+        [
+          "856",
+          "跳",
+          "tiào",
+          "nhảy"
+        ],
+        [
+          "870",
+          "晚会",
+          "wǎnhuì",
+          "buổi tiệc tối"
+        ],
+        [
+          "872",
+          "网球",
+          "wǎngqiú",
+          "quần vợt"
+        ],
+        [
+          "895",
+          "相机",
+          "xiàngjī",
+          "máy ảnh"
+        ],
+        [
+          "910",
+          "兴趣",
+          "xìngqù",
+          "sở thích"
+        ],
+        [
+          "935",
+          "音乐",
+          "yīnyuè",
+          "âm nhạc"
+        ],
+        [
+          "945",
+          "游戏",
+          "yóuxì",
+          "trò chơi"
+        ],
+        [
+          "950",
+          "羽毛球",
+          "yǔmáoqiú",
+          "cầu lông"
+        ],
+        [
+          "960",
+          "运动会",
+          "yùndònghuì",
+          "hội thi thể thao"
+        ],
+        [
+          "961",
+          "运动员",
+          "yùndòngyuán",
+          "vận động viên"
+        ],
+        [
+          "970",
+          "照",
+          "zhào",
+          "chụp (ảnh)"
+        ],
+        [
+          "972",
+          "照片",
+          "zhàopiàn",
+          "ảnh"
+        ],
+        [
+          "973",
+          "照相",
+          "zhàoxiàng",
+          "chụp ảnh"
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "level": 3,
+      "title": "社会与文化",
+      "vi": "Xã hội và văn hóa",
+      "theme": "Văn hóa, lịch sử, ngày lễ, tin tức và sự phát triển của xã hội",
+      "goals": [
+        "Nói về văn hóa, lịch sử và ngày lễ bằng 文化, 历史, 节日, 过节, 新年",
+        "Trình bày quan điểm bằng 根据, 关于, 在……看来, 看来, 对……来说",
+        "Diễn đạt sự thay đổi bằng 变化, 变成, 越来越, 发展, 影响",
+        "Dùng 为了, 越……越……, 一般来说 để nối ý và nhấn mạnh trong bài nói"
+      ],
+      "pronunciation": [
+        [
+          "文化",
+          "wén huà: 文 thanh 2, 化 thanh 4. Đọc 'wén' lên giọng rồi xuống 'huà' dứt khoát.",
+          "中国文化很有意思。",
+          "Zhōngguó wénhuà hěn yǒuyìsi.",
+          "Văn hóa Trung Quốc rất thú vị."
+        ],
+        [
+          "历史",
+          "lì shǐ: 历 thanh 4, 史 thanh 3. Thanh 3 đọc xuống rồi lên nhẹ, đặc biệt chú ý khi kết thúc câu.",
+          "我很喜欢历史。",
+          "Wǒ hěn xǐhuān lìshǐ.",
+          "Tôi rất thích lịch sử."
+        ],
+        [
+          "新闻",
+          "xīn wén: 新 thanh 1, 闻 thanh 2. Thanh 1 bằng phẳng, thanh 2 lên dần; đọc 'wén' nhẹ, không nhấn mạnh.",
+          "我每天都看新闻。",
+          "Wǒ měitiān dōu kàn xīnwén.",
+          "Tôi xem tin tức mỗi ngày."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Giới từ 为, 向, 关于",
+          "note": "CTI #172 (词类/介词): 为 chỉ đối tượng hoặc mục đích, 向 chỉ hướng về ai, 关于 nghĩa là 'về điều gì'.",
+          "zh": "关于中国历史，我还想了解得更多。",
+          "py": "Guānyú zhōngguó lìshǐ, wǒ hái xiǎng liǎojiě dé gèng duō.",
+          "vi": "Về lịch sử Trung Quốc, tôi còn muốn tìm hiểu thêm."
+        },
+        {
+          "id": 0,
+          "title": "Giới từ 为了 chỉ mục đích",
+          "note": "CTI #174 (词类/介词): 为了 + mục đích + ……： để làm gì, nhằm mục đích gì.",
+          "zh": "为了学好汉语，我每天都练习。",
+          "py": "Wèi le xuéhǎo hànyǔ, wǒ měitiān dōu liànxí.",
+          "vi": "Để học tốt tiếng Trung, ngày nào tôi cũng luyện tập."
+        },
+        {
+          "id": 0,
+          "title": "Giới từ 根据",
+          "note": "CTI #176 (词类/介词): 根据 + căn cứ: dựa theo điều gì.",
+          "zh": "根据新闻报道，这里的天气很好。",
+          "py": "Gēnjù xīnwénbàodào, zhèlǐ de tiānqì hěn hǎo.",
+          "vi": "Theo báo đưa tin, thời tiết ở đây rất đẹp."
+        },
+        {
+          "id": 0,
+          "title": "Thành ngữ bốn chữ 不A不B",
+          "note": "CTI #183 (短语/固定短语): Cấu trúc bốn chữ phủ định hai mặt: 不好不坏 (không tốt không xấu).",
+          "zh": "这个电影不好不坏。",
+          "py": "Zhège diànyǐng bùhǎobúhuài.",
+          "vi": "Bộ phim này không hay cũng không dở."
+        },
+        {
+          "id": 0,
+          "title": "看来",
+          "note": "CTI #185 (短语/固定短语): 看来 dùng để đưa ra nhận định dựa trên quan sát: xem ra.",
+          "zh": "看来今天会下雨。",
+          "py": "Kànlái jīntiān huì xiàyǔ.",
+          "vi": "Xem ra hôm nay sẽ mưa."
+        },
+        {
+          "id": 0,
+          "title": "在……看来",
+          "note": "CTI #186 (短语/固定短语): 在 + người + 看来 dùng để nêu quan điểm của một người hay một nhóm.",
+          "zh": "在我看来，学习语言很重要。",
+          "py": "Zàiwǒkànlái, xuéxí yǔyán hěn zhòngyào.",
+          "vi": "Theo tôi, học ngôn ngữ rất quan trọng."
+        },
+        {
+          "id": 0,
+          "title": "越来越",
+          "note": "CTI #187 (短语/固定短语): 越来越 + tính từ/động từ: ngày càng.",
+          "zh": "城市的发展越来越快。",
+          "py": "Chéngshì de fāzhǎn yuèláiyuèkuài.",
+          "vi": "Sự phát triển của thành phố ngày càng nhanh."
+        },
+        {
+          "id": 0,
+          "title": "看起来",
+          "note": "CTI #188 (短语/固定短语): 看起来 nêu nhận xét dựa trên vẻ bề ngoài.",
+          "zh": "这个菜看起来很好吃。",
+          "py": "Zhège cài kànqǐlái hěn hǎochī.",
+          "vi": "Món này trông rất ngon."
+        },
+        {
+          "id": 0,
+          "title": "看上去",
+          "note": "CTI #189 (短语/固定短语): 看上去 tương tự 看起来, nhấn mạnh cảm nhận qua hình thức bên ngoài.",
+          "zh": "他看上去很累。",
+          "py": "Tā kànshàngqù hěnlèi.",
+          "vi": "Anh ấy trông có vẻ rất mệt."
+        },
+        {
+          "id": 0,
+          "title": "一般来说",
+          "note": "CTI #190 (短语/固定短语): 一般来说 dùng để nêu nhận định chung.",
+          "zh": "一般来说，春天是最舒服的季节。",
+          "py": "Yìbānláishuō, chūntiān shì zuìshūfú de jìjié.",
+          "vi": "Nói chung, mùa xuân là mùa dễ chịu nhất."
+        },
+        {
+          "id": 0,
+          "title": "对……来说",
+          "note": "CTI #194 (固定格式): 对 + người/vật + 来说: đối với ai/cái gì mà nói.",
+          "zh": "对学生来说，考试很重要。",
+          "py": "Duì xuéshēng láishuō, kǎoshì hěn zhòngyào.",
+          "vi": "Đối với học sinh, kỳ thi rất quan trọng."
+        },
+        {
+          "id": 0,
+          "title": "越……越……",
+          "note": "CTI #197 (固定格式): Cấu trúc tăng tiến: càng ... càng ...",
+          "zh": "天气越热，我越想喝水。",
+          "py": "Tiānqì yuèrè, wǒ yuè xiǎng hēshuǐ.",
+          "vi": "Trời càng nóng, tôi càng muốn uống nước."
+        },
+        {
+          "id": 0,
+          "title": "为了……，……",
+          "note": "CTI #241 (句子的类型/复句): 为了 + mục đích, sau đó là hành động thực hiện để đạt mục đích đó.",
+          "zh": "为了参加比赛，他每天都锻炼。",
+          "py": "Wèi le cānjiā bǐsài, tā měitiān dōu duànliàn.",
+          "vi": "Để tham gia cuộc thi, anh ấy tập luyện mỗi ngày."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "为什么学汉语",
+          "lines": [
+            [
+              "A",
+              "你为什么学习汉语？",
+              "Nǐ wèishénme xuéxí hànyǔ?",
+              "Vì sao bạn học tiếng Trung?"
+            ],
+            [
+              "B",
+              "因为我想去中国留学，对我来说很重要。",
+              "Yīnwèi wǒ xiǎng qù zhōngguó liúxué, duì wǒ láishuō hěn zhòngyào.",
+              "Vì mình muốn đi du học Trung Quốc, đối với mình điều đó rất quan trọng."
+            ],
+            [
+              "A",
+              "你对中国文化了解吗？",
+              "Nǐ duì zhōngguó wénhuà liǎojiě ma?",
+              "Bạn có hiểu về văn hóa Trung Quốc không?"
+            ],
+            [
+              "B",
+              "了解一些，我对历史和节日特别感兴趣。",
+              "Liǎojiě yìxiē, wǒ duì lìshǐ hé jiérì tèbié gǎnxìngqù.",
+              "Có hiểu một chút, mình đặc biệt quan tâm đến lịch sử và các ngày lễ."
+            ]
+          ]
+        },
+        {
+          "title": "城市的变化",
+          "lines": [
+            [
+              "A",
+              "你每天看报纸还是看新闻？",
+              "Nǐ měitiān kàn bàozhǐ háishì kàn xīnwén?",
+              "Mỗi ngày bạn đọc báo hay xem tin tức?"
+            ],
+            [
+              "B",
+              "我常常看手机上的新闻，了解世界上发生的事。",
+              "Wǒ chángcháng kàn shǒujī shàng de xīnwén, liǎojiě shìjiè shàng fāshēng de shì.",
+              "Mình thường xem tin tức trên điện thoại, để hiểu những chuyện xảy ra trên thế giới."
+            ],
+            [
+              "A",
+              "你觉得城市变化大吗？",
+              "Nǐ jué dé chéngshì biànhuà dà ma?",
+              "Bạn thấy thành phố thay đổi nhiều không?"
+            ],
+            [
+              "B",
+              "很大，现在城市发展得越来越快。",
+              "Hěndà, xiànzài chéngshì fāzhǎn dé yuèláiyuèkuài.",
+              "Rất nhiều, bây giờ thành phố phát triển ngày càng nhanh."
+            ]
+          ]
+        },
+        {
+          "title": "东方和西方",
+          "lines": [
+            [
+              "A",
+              "在你看来，东方和西方的文化有什么区别？",
+              "Zàinǐkànlái, dōngfāng hé xīfāng de wénhuà yǒu shénme qūbié?",
+              "Theo bạn, văn hóa phương Đông và phương Tây khác nhau ở điểm nào?"
+            ],
+            [
+              "B",
+              "一般来说，东方更重视家庭，西方更重视个人。",
+              "Yìbānláishuō, dōngfāng gèng zhòngshì jiātíng, xīfāng gèng zhòngshì gèrén.",
+              "Nói chung, phương Đông coi trọng gia đình hơn, còn phương Tây coi trọng cá nhân hơn."
+            ],
+            [
+              "A",
+              "你说得对，为了更好地交流，我们要学习外语。",
+              "Nǐ shuōdéduì, wèi le gènghǎo dì jiāoliú, wǒmen yào xuéxíwàiyǔ.",
+              "Bạn nói đúng, để giao lưu tốt hơn, chúng ta phải học ngoại ngữ."
+            ],
+            [
+              "B",
+              "看来语言真的是了解国家的重要方式。",
+              "Kànlái yǔyán zhēn de shì liǎojiě guójiā de zhòngyào fāngshì.",
+              "Xem ra ngôn ngữ thật sự là cách quan trọng để hiểu một quốc gia."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "根据报纸上的介绍，这个城市的留学生越来越多，城市发展也越来越快。很多人认为，这是城市变化的主要原因。",
+        "py": "Gēnjù bàozhǐ shàng de jièshào, zhège chéngshì de liúxuéshēng yuèláiyuè duō, chéngshì fāzhǎn yě yuèláiyuèkuài. Hěnduō rén rènwéi, zhèshì chéngshì biànhuà de zhǔyào yuányīn.",
+        "question": "Theo đoạn văn, nhiều người cho rằng nguyên nhân chính của sự thay đổi thành phố là gì?",
+        "options": [
+          "Thời tiết tốt",
+          "Số du học sinh tăng nhiều",
+          "Giá nhà giảm"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 留学生越来越多 và cho đó là nguyên nhân chính."
+      },
+      "reading": {
+        "title": "文化之旅",
+        "zh": "在我看来，了解一个国家最好的方法就是学习它的文化。中国的节日很多，春节是最重要的节日。根据历史记载，春节已经有很长的历史了。对外国人来说，过春节能感受到中国人的热情。为了更好地理解中国，我决定每个月都去一次博物馆。",
+        "py": "Zàiwǒkànlái, liǎojiě yígè guójiā zuìhǎo de fāngfǎ jiùshì xuéxí tā de wénhuà. Zhōngguó de jiérì hěnduō, chūnjié shì zuì zhòngyào de jiérì. Gēnjù lìshǐ jìzǎi, chūnjié yǐjīng yǒu hěnzhǎng de lìshǐ le. Duì wàiguórén láishuō, guò chūnjié néng gǎnshòu dào zhōngguó rén de rèqíng. Wèi le gènghǎo dì lǐjiě zhōngguó, wǒ juédìng měigè yuè dōu qù yícì bówùguǎn.",
+        "vi": "Theo mình, cách tốt nhất để hiểu một quốc gia là tìm hiểu văn hóa của nơi đó. Trung Quốc có rất nhiều ngày lễ, trong đó Tết Nguyên Đán là quan trọng nhất. Theo ghi chép lịch sử, Tết đã có từ rất lâu. Đối với người nước ngoài, được đón Tết có thể cảm nhận được sự nhiệt tình của người Trung Quốc. Để hiểu Trung Quốc tốt hơn, mình quyết định mỗi tháng đều đến bảo tàng một lần."
+      },
+      "recall": [
+        [
+          "lịch sử",
+          "历史"
+        ],
+        [
+          "quốc gia",
+          "国家"
+        ],
+        [
+          "tin tức",
+          "新闻"
+        ],
+        [
+          "văn hóa",
+          "文化"
+        ],
+        [
+          "phát triển",
+          "发展"
+        ]
+      ],
+      "quiz": [
+        [
+          "Chọn đúng: 天气______热，我______想喝水。",
+          [
+            "越……越",
+            "一会儿……一会儿",
+            "或者……或者"
+          ],
+          0,
+          "越……越…… chỉ mức độ tăng dần, rất phù hợp với câu này."
+        ],
+        [
+          "“为了”trong 为了学好汉语 chỉ điều gì?",
+          [
+            "mục đích",
+            "thời gian",
+            "phủ định"
+          ],
+          0,
+          "为了 đứng trước mục đích."
+        ],
+        [
+          "“在我看来”dùng để làm gì?",
+          [
+            "nêu quan điểm",
+            "xin lỗi",
+            "cảm ơn"
+          ],
+          0,
+          "在…看来 dùng để nêu quan điểm của người nói."
+        ],
+        [
+          "Từ nào nghĩa là 'ngày lễ'?",
+          [
+            "节日",
+            "历史",
+            "新闻"
+          ],
+          0,
+          "节日 là ngày lễ."
+        ],
+        [
+          "“越来越快”nghĩa là gì?",
+          [
+            "ngày càng nhanh",
+            "rất chậm",
+            "vừa nhanh vừa chậm"
+          ],
+          0,
+          "越来越 chỉ sự thay đổi tăng dần."
+        ],
+        [
+          "“根据”trong 根据报纸 nghĩa là gì?",
+          [
+            "dựa theo",
+            "trái với",
+            "giống với"
+          ],
+          0,
+          "根据 chỉ căn cứ: dựa vào điều gì."
+        ]
+      ],
+      "writing": [
+        "历史",
+        "文化",
+        "城市",
+        "新闻"
+      ],
+      "words": [
+        [
+          "516",
+          "报纸",
+          "bàozhǐ",
+          "báo giấy"
+        ],
+        [
+          "526",
+          "变",
+          "biàn",
+          "thay đổi; trở nên khác"
+        ],
+        [
+          "527",
+          "变成",
+          "biànchéng",
+          "trở thành; biến thành"
+        ],
+        [
+          "528",
+          "变化",
+          "biànhuà",
+          "sự thay đổi; biến đổi"
+        ],
+        [
+          "554",
+          "常",
+          "cháng",
+          "thường; luôn"
+        ],
+        [
+          "556",
+          "常见",
+          "cháng jiàn",
+          "thường thấy; phổ biến"
+        ],
+        [
+          "557",
+          "常用",
+          "cháng yòng",
+          "dùng thường xuyên"
+        ],
+        [
+          "560",
+          "城市",
+          "chéngshì",
+          "thành phố"
+        ],
+        [
+          "599",
+          "东方",
+          "dōngfāng",
+          "phương Đông"
+        ],
+        [
+          "616",
+          "发生",
+          "fāshēng",
+          "xảy ra"
+        ],
+        [
+          "618",
+          "发展",
+          "fāzhǎn",
+          "phát triển"
+        ],
+        [
+          "645",
+          "根据",
+          "gēnjù",
+          "căn cứ; theo"
+        ],
+        [
+          "656",
+          "关于",
+          "guānyú",
+          "về (liên quan đến)"
+        ],
+        [
+          "657",
+          "关注",
+          "guānzhù",
+          "chú ý; theo dõi"
+        ],
+        [
+          "658",
+          "国家",
+          "guójiā",
+          "quốc gia"
+        ],
+        [
+          "659",
+          "过节",
+          "guòjié",
+          "ăn mừng lễ"
+        ],
+        [
+          "708",
+          "节",
+          "jié",
+          "tiết; đoạn"
+        ],
+        [
+          "710",
+          "节日",
+          "jiérì",
+          "ngày lễ"
+        ],
+        [
+          "749",
+          "历史",
+          "lìshǐ",
+          "lịch sử"
+        ],
+        [
+          "757",
+          "了解",
+          "liǎojiě",
+          "tìm hiểu"
+        ],
+        [
+          "759",
+          "留学",
+          "liúxué",
+          "du học"
+        ],
+        [
+          "760",
+          "留学生",
+          "liúxuéshēng",
+          "du học sinh"
+        ],
+        [
+          "832",
+          "世界",
+          "shìjiè",
+          "thế giới"
+        ],
+        [
+          "833",
+          "市",
+          "shì",
+          "chợ; thành phố"
+        ],
+        [
+          "867",
+          "外语",
+          "wàiyǔ",
+          "ngoại ngữ"
+        ],
+        [
+          "878",
+          "文化",
+          "wénhuà",
+          "văn hóa"
+        ],
+        [
+          "882",
+          "西方",
+          "xīfāng",
+          "phương Tây"
+        ],
+        [
+          "903",
+          "新年",
+          "xīnnián",
+          "năm mới"
+        ],
+        [
+          "904",
+          "新闻",
+          "xīnwén",
+          "tin tức"
+        ],
+        [
+          "940",
+          "影响",
+          "yǐngxiǎng",
+          "ảnh hưởng"
+        ],
+        [
+          "946",
+          "有关",
+          "yǒuguān",
+          "liên quan"
+        ],
+        [
+          "947",
+          "有名",
+          "yǒumíng",
+          "nổi tiếng"
+        ],
+        [
+          "952",
+          "语言",
+          "yǔyán",
+          "ngôn ngữ"
+        ],
+        [
+          "981",
+          "中",
+          "zhōng",
+          "Trung (Trung Quốc)"
+        ],
+        [
+          "984",
+          "种",
+          "zhǒng",
+          "loại; giống"
+        ],
+        [
+          "985",
+          "重要",
+          "zhòngyào",
+          "quan trọng"
+        ],
+        [
+          "987",
+          "主要",
+          "zhǔyào",
+          "chủ yếu"
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "level": 3,
+      "title": "如果和但是",
+      "vi": "Nếu và nhưng",
+      "theme": "Câu phức và từ nối: giả thiết, điều kiện, nhượng bộ, lựa chọn và nhấn mạnh",
+      "goals": [
+        "Diễn đạt điều kiện và kết quả bằng 如果……就……, 只要……就……, 只有……才……",
+        "Nối hai ý tương phản hoặc tăng tiến bằng 虽然……可是……, 不但……而且……, 除了……还……",
+        "Dùng 把, 被 để chuyển tân ngữ và nói về câu bị động",
+        "Dùng 其实, 当然, 终于, 一定 để bày tỏ thái độ và mức độ chắc chắn"
+      ],
+      "pronunciation": [
+        [
+          "不但",
+          "bú dàn: 不 đứng trước thanh 4 (dàn) nên đọc bú. Nhớ chuyển thanh điệu này khi nói liền mạch.",
+          "他不但聪明，而且很努力。",
+          "Tā búdàn cōngmíng, érqiě hěn nǔlì.",
+          "Anh ấy không những thông minh mà còn rất chăm chỉ."
+        ],
+        [
+          "一定",
+          "yí dìng: 一 đứng trước thanh 4 (dìng) nên đọc yí. Đọc dứt khoát, không kéo dài âm 'dìng'.",
+          "我一定会去看你。",
+          "Wǒ yídìng huì qù kàn nǐ.",
+          "Tôi nhất định sẽ đến thăm bạn."
+        ],
+        [
+          "然后",
+          "rán hòu: trong thực tế, 后 thường đọc nhẹ. Pinyin trong bài ghi chuẩn 'hòu', người học đọc nhẹ, ngắn hơn khi nói tự nhiên.",
+          "我先吃饭，然后去散步。",
+          "Wǒxiān chīfàn, ránhòu qù sànbù.",
+          "Tôi ăn cơm trước, rồi đi dạo."
+        ]
+      ],
+      "grammar": [
+        {
+          "id": 0,
+          "title": "Phó từ ngữ khí: 当然, 其实, 终于, 才, 就",
+          "note": "CTI #170 (词类/副词): Dùng để bày tỏ thái độ, sắc thái của người nói: 当然 = dĩ nhiên; 其实 = thật ra; 终于 = cuối cùng thì; 才 = mới (trễ); 就 = ngay (sớm).",
+          "zh": "我终于明白了，其实很简单。",
+          "py": "Wǒ zhōngyú míngbái le, qíshí hěn jiǎndān.",
+          "vi": "Cuối cùng tôi cũng hiểu rồi, thật ra rất đơn giản."
+        },
+        {
+          "id": 0,
+          "title": "Giới từ 把 và 被",
+          "note": "CTI #175 (词类/介词): 把 đưa tân ngữ lên trước động từ; 被 dùng trong câu bị động để chỉ người tác động.",
+          "zh": "我把书放在桌子上，书被我放好了。",
+          "py": "Wǒ bǎ shū fàngzài zhuōzi shàng, shū bèi wǒ fàng hǎo le.",
+          "vi": "Tôi đặt quyển sách lên bàn, quyển sách đã được tôi xếp gọn."
+        },
+        {
+          "id": 0,
+          "title": "Liên từ 或, 或者",
+          "note": "CTI #177 (词类/连词): 或 và 或者 nối hai lựa chọn trong câu: hoặc.",
+          "zh": "你可以喝茶，或者喝咖啡。",
+          "py": "Nǐ kěyǐ hēchá, huòzhě hēkāfēi.",
+          "vi": "Bạn có thể uống trà, hoặc uống cà phê."
+        },
+        {
+          "id": 0,
+          "title": "Liên từ nối phân câu",
+          "note": "CTI #178 (词类/连词): 只有, 只要, 不但, 而且, 如果, 可是, 然后 nối các vế câu với nhau: điều kiện, tăng tiến, chuyển ý và trình tự.",
+          "zh": "只要你努力，就一定能成功。",
+          "py": "Zhǐyào nǐ nǔlì, jiù yídìng néng chénggōng.",
+          "vi": "Chỉ cần bạn cố gắng, nhất định sẽ thành công."
+        },
+        {
+          "id": 0,
+          "title": "Trợ từ 的话",
+          "note": "CTI #179 (词类/助词): 的话 đặt sau mệnh đề giả thiết để nêu điều kiện.",
+          "zh": "如果你有时间的话，就来我家吧。",
+          "py": "Rúguǒ nǐ yǒu shíjiān dehuà, jiù lái wǒjiā ba.",
+          "vi": "Nếu bạn có thời gian, thì đến nhà tôi chơi nhé."
+        },
+        {
+          "id": 0,
+          "title": "除了……（以外），……还/也/都……",
+          "note": "CTI #192 (固定格式): 除了 + A (以外), 还/也/都 + B: ngoài A ra còn có B.",
+          "zh": "除了汉语，他还会说英语。",
+          "py": "Chú le hànyǔ, tā hái huì shuō yīngyǔ.",
+          "vi": "Ngoài tiếng Trung, anh ấy còn biết nói tiếng Anh."
+        },
+        {
+          "id": 0,
+          "title": "不但……，而且……",
+          "note": "CTI #235 (句子的类型/复句): Nối hai ý tăng tiến: không những ... mà còn ...",
+          "zh": "这家饭店不但菜好，而且服务也很好。",
+          "py": "Zhèjiā fàndiàn búdàn cài hǎo, érqiě fúwù yě hěn hǎo.",
+          "vi": "Quán ăn này không những món ngon mà dịch vụ cũng rất tốt."
+        },
+        {
+          "id": 0,
+          "title": "虽然……，可是……",
+          "note": "CTI #236 (句子的类型/复句): Nối hai ý tương phản: tuy ... nhưng ...",
+          "zh": "虽然天气很冷，可是大家都很高兴。",
+          "py": "Suīrán tiānqì hěn lěng, kěshì dàjiā dōu hěn gāoxìng.",
+          "vi": "Tuy trời rất lạnh, nhưng mọi người đều rất vui."
+        },
+        {
+          "id": 0,
+          "title": "如果……，就……",
+          "note": "CTI #237 (句子的类型/复句): Câu điều kiện giả thiết: nếu ... thì ...",
+          "zh": "如果明天下雨，我们就在家看书。",
+          "py": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù zàijiā kànshū.",
+          "vi": "Nếu ngày mai trời mưa, chúng ta sẽ ở nhà đọc sách."
+        },
+        {
+          "id": 0,
+          "title": "……的话，就……",
+          "note": "CTI #238 (句子的类型/复句): Điều kiện với 的话 ở cuối mệnh đề giả thiết.",
+          "zh": "你要是有空的话，就来帮我吧。",
+          "py": "Nǐ yàoshì yǒukòng dehuà, jiù lái bāng wǒ ba.",
+          "vi": "Nếu bạn rảnh thì đến giúp mình nhé."
+        },
+        {
+          "id": 0,
+          "title": "只有……，才……",
+          "note": "CTI #239 (句子的类型/复句): Chỉ khi có điều kiện này thì mới có kết quả đó.",
+          "zh": "只有努力，才能提高成绩。",
+          "py": "Zhǐyǒu nǔlì, cáinéng tígāo chéngjì.",
+          "vi": "Chỉ khi cố gắng thì mới nâng cao được thành tích."
+        },
+        {
+          "id": 0,
+          "title": "只要……，就……",
+          "note": "CTI #240 (句子的类型/复句): Chỉ cần có điều kiện thì sẽ có kết quả.",
+          "zh": "只要天气好，我们就去爬山。",
+          "py": "Zhǐyào tiānqì hǎo, wǒmen jiù qù páshān.",
+          "vi": "Chỉ cần trời đẹp, chúng ta sẽ đi leo núi."
+        },
+        {
+          "id": 0,
+          "title": "……了……（就）……",
+          "note": "CTI #242 (句子的类型/复句): Hai hành động liên tiếp, hành động sau xảy ra ngay sau hành động trước.",
+          "zh": "他吃了饭就去上班了。",
+          "py": "Tā chīlefàn jiù qù shàngbān le.",
+          "vi": "Anh ấy ăn cơm xong là đi làm ngay."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "周末的计划",
+          "lines": [
+            [
+              "A",
+              "如果明天天气好，我们就去爬山。",
+              "Rúguǒ míngtiān tiānqì hǎo, wǒmen jiù qù páshān.",
+              "Nếu ngày mai trời đẹp, chúng ta sẽ đi leo núi."
+            ],
+            [
+              "B",
+              "不一定，只要下雨，我们就在家看书。",
+              "Bù yídìng, zhǐyào xiàyǔ, wǒmen jiù zàijiā kànshū.",
+              "Chưa chắc, chỉ cần trời mưa là mình sẽ ở nhà đọc sách."
+            ],
+            [
+              "A",
+              "那我们或者看电影，或者在家听音乐。",
+              "Nà wǒmen huòzhě kàn diànyǐng, huòzhě zàijiā tīng yīnyuè.",
+              "Vậy thì hoặc là đi xem phim, hoặc là ở nhà nghe nhạc."
+            ],
+            [
+              "B",
+              "好主意，我一定去。",
+              "Hǎo zhǔyì, wǒ yídìng qù.",
+              "Ý hay đấy, mình nhất định sẽ đi."
+            ]
+          ]
+        },
+        {
+          "title": "学习的方法",
+          "lines": [
+            [
+              "A",
+              "你为什么学习那么认真？",
+              "Nǐ wèishénme xuéxí nàme rènzhēn?",
+              "Sao bạn học hành chăm chỉ thế?"
+            ],
+            [
+              "B",
+              "只有努力，才能提高成绩。",
+              "Zhǐyǒu nǔlì, cáinéng tígāo chéngjì.",
+              "Chỉ có cố gắng thì mới nâng cao được thành tích."
+            ],
+            [
+              "A",
+              "那位同学不但会说汉语，而且会写汉字。",
+              "Nàwèi tóngxué búdàn huì shuō hànyǔ, érqiě huì xiě hànzì.",
+              "Bạn học kia không những biết nói tiếng Trung mà còn biết viết chữ Hán."
+            ],
+            [
+              "B",
+              "对，他除了学习，还喜欢帮助别人。",
+              "Duì, tā chú le xuéxí, hái xǐhuān bāngzhù biérén.",
+              "Đúng vậy, ngoài việc học, bạn ấy còn thích giúp đỡ người khác."
+            ]
+          ]
+        },
+        {
+          "title": "餐厅评价",
+          "lines": [
+            [
+              "A",
+              "这家饭店虽然贵，可是菜很好吃。",
+              "Zhèjiā fàndiàn suīrán guì, kěshì cài hěn hǎochī.",
+              "Quán ăn này tuy đắt, nhưng món ăn rất ngon."
+            ],
+            [
+              "B",
+              "除了菜好吃，它的服务也很热情。",
+              "Chú le cài hǎochī, tā de fúwù yě hěn rèqíng.",
+              "Ngoài món ăn ngon, phục vụ ở đây cũng rất nhiệt tình."
+            ],
+            [
+              "A",
+              "是的，我下次还想再来。",
+              "Shì de, wǒ xiàcì hái xiǎng zài lái.",
+              "Đúng vậy, lần sau mình vẫn muốn quay lại."
+            ],
+            [
+              "B",
+              "其实我也很喜欢这里。",
+              "Qíshí wǒ yě hěn xǐhuān zhèlǐ.",
+              "Thật ra mình cũng rất thích chỗ này."
+            ]
+          ]
+        }
+      ],
+      "listening": {
+        "zh": "如果明天天气好，我们就去爬山；如果下雨，我们就在家看书。除了这两个计划，我们还可以去图书馆。",
+        "py": "Rúguǒ míngtiān tiānqì hǎo, wǒmen jiù qù páshān; rúguǒ xiàyǔ, wǒmen jiù zàijiā kànshū. Chú le zhè liǎnggè jìhuà, wǒmen hái kěyǐ qù túshūguǎn.",
+        "question": "Nếu trời mưa vào ngày mai thì họ làm gì?",
+        "options": [
+          "Leo núi",
+          "Ở nhà đọc sách",
+          "Đi thư viện"
+        ],
+        "answer": 1,
+        "why": "Đoạn văn nói 如果下雨，我们就在家看书."
+      },
+      "reading": {
+        "title": "一次难忘的周末",
+        "zh": "上周末，我虽然很忙，可是还是决定好好休息。如果天气好，我就去公园散步；只要有时间，我就去看朋友。其实我最想做的，是一个人去图书馆看书。那天我终于做到了，不但看完了一本书，而且还学会了几个新句子。",
+        "py": "Shàngzhōumò, wǒ suīrán hěn máng, kěshì háishì juédìng hǎohǎo xiūxī. Rúguǒ tiānqì hǎo, wǒ jiù qù gōngyuán sànbù; zhǐyào yǒu shíjiān, wǒ jiù qù kàn péngyǒu. Qíshí wǒ zuì xiǎng zuò de, shì yígè rénqù túshūguǎn kànshū. Nàtiān wǒ zhōngyú zuòdào le, búdàn kàn wán le yì běnshū, érqiě hái xuéhuì le jǐgè xīn jùzi.",
+        "vi": "Cuối tuần trước, tuy mình rất bận, nhưng vẫn quyết định nghỉ ngơi cho tốt. Nếu thời tiết đẹp, mình sẽ đi dạo công viên; chỉ cần có thời gian, mình sẽ đi thăm bạn bè. Thật ra điều mình muốn làm nhất là đến thư viện đọc sách một mình. Hôm đó cuối cùng mình cũng làm được, không những đọc xong một quyển sách mà còn học được vài câu mới."
+      },
+      "recall": [
+        [
+          "nếu",
+          "如果"
+        ],
+        [
+          "chỉ cần",
+          "只要"
+        ],
+        [
+          "không những",
+          "不但"
+        ],
+        [
+          "hoặc",
+          "或者"
+        ],
+        [
+          "thật ra",
+          "其实"
+        ]
+      ],
+      "quiz": [
+        [
+          "Chọn đúng: 只有努力，______能提高成绩。",
+          [
+            "才",
+            "就",
+            "又"
+          ],
+          0,
+          "只有……，才…… diễn đạt điều kiện cần thiết."
+        ],
+        [
+          "“虽然……，可是……”diễn đạt điều gì?",
+          [
+            "tương phản",
+            "nguyên nhân",
+            "lựa chọn"
+          ],
+          0,
+          "虽然……可是…… nối hai ý trái ngược nhau."
+        ],
+        [
+          "“不但……，而且……”diễn đạt điều gì?",
+          [
+            "tăng tiến",
+            "phủ định",
+            "điều kiện"
+          ],
+          0,
+          "不但……而且…… nối hai ý tăng tiến."
+        ],
+        [
+          "Chọn từ đúng: 你可以喝茶，______喝咖啡。",
+          [
+            "或者",
+            "因为",
+            "所以"
+          ],
+          0,
+          "或者 nối hai lựa chọn."
+        ],
+        [
+          "“其实”nghĩa là gì?",
+          [
+            "thật ra",
+            "chắc chắn",
+            "có lẽ"
+          ],
+          0,
+          "其实 dùng để nói điều thực sự xảy ra."
+        ],
+        [
+          "“终于”nghĩa là gì?",
+          [
+            "cuối cùng",
+            "bắt đầu",
+            "thường xuyên"
+          ],
+          0,
+          "终于 chỉ kết quả đạt được sau thời gian dài."
+        ]
+      ],
+      "writing": [
+        "如果",
+        "其实",
+        "然后",
+        "不但"
+      ],
+      "words": [
+        [
+          "506",
+          "把",
+          "bǎ",
+          "lượng từ (cái, chiếc); giới từ \"đem, lấy\""
+        ],
+        [
+          "519",
+          "被",
+          "bèi",
+          "bị (câu bị động)"
+        ],
+        [
+          "521",
+          "比如",
+          "bǐrú",
+          "ví dụ; chẳng hạn"
+        ],
+        [
+          "529",
+          "遍",
+          "biàn",
+          "lượng từ (lần)"
+        ],
+        [
+          "531",
+          "别的",
+          "biéde",
+          "khác"
+        ],
+        [
+          "538",
+          "不但",
+          "búdàn",
+          "không những"
+        ],
+        [
+          "539",
+          "不见",
+          "bújiàn",
+          "không gặp; biến mất"
+        ],
+        [
+          "541",
+          "不同",
+          "bù tóng",
+          "khác nhau"
+        ],
+        [
+          "542",
+          "不行",
+          "bùxíng",
+          "không được; không ổn"
+        ],
+        [
+          "543",
+          "不用",
+          "búyòng",
+          "không cần"
+        ],
+        [
+          "566",
+          "除了",
+          "chúle",
+          "ngoài ... ra"
+        ],
+        [
+          "573",
+          "大概",
+          "dàgài",
+          "đại khái; có lẽ"
+        ],
+        [
+          "581",
+          "当然",
+          "dāngrán",
+          "đương nhiên"
+        ],
+        [
+          "583",
+          "得",
+          "dé",
+          "được; đạt được"
+        ],
+        [
+          "584",
+          "得到",
+          "dédào",
+          "nhận được; đạt được"
+        ],
+        [
+          "586",
+          "的话",
+          "dehuà",
+          "nếu (trợ từ điều kiện)"
+        ],
+        [
+          "587",
+          "得",
+          "děi",
+          "phải; cần"
+        ],
+        [
+          "607",
+          "段",
+          "duàn",
+          "đoạn; khúc"
+        ],
+        [
+          "611",
+          "而且",
+          "érqiě",
+          "hơn nữa; mà còn"
+        ],
+        [
+          "646",
+          "更",
+          "gèng",
+          "hơn; càng"
+        ],
+        [
+          "663",
+          "好多",
+          "hǎoduō",
+          "nhiều"
+        ],
+        [
+          "665",
+          "好像",
+          "hǎoxiàng",
+          "dường như"
+        ],
+        [
+          "685",
+          "或",
+          "huò",
+          "hoặc"
+        ],
+        [
+          "686",
+          "或者",
+          "huòzhě",
+          "hoặc; có thể"
+        ],
+        [
+          "687",
+          "几乎",
+          "jīhū",
+          "hầu như"
+        ],
+        [
+          "690",
+          "极",
+          "jí",
+          "cực kỳ"
+        ],
+        [
+          "717",
+          "经过",
+          "jīngguò",
+          "trải qua; quá trình"
+        ],
+        [
+          "730",
+          "看来",
+          "kànlái",
+          "xem ra"
+        ],
+        [
+          "731",
+          "可",
+          "kě",
+          "có thể; khả năng"
+        ],
+        [
+          "733",
+          "可是",
+          "kěshì",
+          "nhưng; tuy nhiên"
+        ],
+        [
+          "782",
+          "难听",
+          "nántīng",
+          "khó nghe"
+        ],
+        [
+          "797",
+          "其实",
+          "qíshí",
+          "thật ra"
+        ],
+        [
+          "798",
+          "其他",
+          "qítā",
+          "khác"
+        ],
+        [
+          "813",
+          "然后",
+          "ránhòu",
+          "sau đó"
+        ],
+        [
+          "819",
+          "如果",
+          "rúguǒ",
+          "nếu"
+        ],
+        [
+          "876",
+          "为",
+          "wèi",
+          "vì"
+        ],
+        [
+          "877",
+          "为了",
+          "wèile",
+          "để; nhằm"
+        ],
+        [
+          "894",
+          "向",
+          "xiàng",
+          "hướng về"
+        ],
+        [
+          "896",
+          "像",
+          "xiàng",
+          "giống như"
+        ],
+        [
+          "922",
+          "一般",
+          "yìbān",
+          "thông thường"
+        ],
+        [
+          "923",
+          "一边",
+          "yìbiān",
+          "một bên"
+        ],
+        [
+          "924",
+          "一定",
+          "yídìng",
+          "nhất định"
+        ],
+        [
+          "927",
+          "一样",
+          "yíyàng",
+          "giống nhau"
+        ],
+        [
+          "931",
+          "以上",
+          "yǐshàng",
+          "trở lên"
+        ],
+        [
+          "932",
+          "以外",
+          "yǐwài",
+          "ngoài"
+        ],
+        [
+          "933",
+          "以为",
+          "yǐwéi",
+          "tưởng rằng"
+        ],
+        [
+          "934",
+          "以下",
+          "yǐxià",
+          "trở xuống"
+        ],
+        [
+          "949",
+          "又",
+          "yòu",
+          "lại"
+        ],
+        [
+          "959",
+          "越",
+          "yuè",
+          "càng"
+        ],
+        [
+          "974",
+          "直到",
+          "zhídào",
+          "cho đến"
+        ],
+        [
+          "975",
+          "只",
+          "zhǐ",
+          "chỉ"
+        ],
+        [
+          "976",
+          "只能",
+          "zhǐ néng",
+          "chỉ có thể"
+        ],
+        [
+          "977",
+          "只是",
+          "zhǐshì",
+          "chỉ là"
+        ],
+        [
+          "978",
+          "只要",
+          "zhǐyào",
+          "chỉ cần"
+        ],
+        [
+          "979",
+          "只有",
+          "zhǐyǒu",
+          "chỉ có"
+        ],
+        [
+          "983",
+          "终于",
+          "zhōngyú",
+          "cuối cùng"
+        ],
+        [
+          "990",
+          "子",
+          "zi",
+          "hậu tố danh từ"
+        ],
+        [
+          "996",
+          "最好",
+          "zuìhǎo",
+          "tốt nhất"
+        ]
+      ]
+    }
+  ]
+}
