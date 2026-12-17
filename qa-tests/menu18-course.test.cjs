@@ -24,7 +24,7 @@ test('Seven HSK levels and HSK 1 Lesson 01 are present', () => {
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7-9']"));
   assert.ok(script.includes('AI小语，你好！'));
   assert.ok(script.includes('Xin chào, AI Tiểu Ngữ'));
-  assert.ok(script.includes('Nội dung cấp độ này chưa được biên soạn'));
+  assert.ok(script.includes('Cấp độ này đang được chuẩn bị.'));
 });
 
 test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
@@ -58,7 +58,7 @@ test('Lesson parts are labeled by HSK level and lesson, with video last', () => 
 
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
   assert.ok(script.includes('course-return-btn'));
-  assert.ok(script.includes('← Quay lại HSK1.Bài1'));
+  assert.ok(script.includes('← Quay lại bài học'));
   assert.ok(script.includes("tab.click();lesson.hidden=false"));
   assert.ok(script.includes("if(writingReturnButton)writingReturnButton.hidden=false"));
 });
