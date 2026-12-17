@@ -67,7 +67,7 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  for (const [level,version] of [[2,'c'],[3,'a'],[4,'c'],[5,'c'],[6,'c']]) {
+  for (const [level,version] of [[2,'c'],[3,'b'],[4,'d'],[5,'d'],[6,'d']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
