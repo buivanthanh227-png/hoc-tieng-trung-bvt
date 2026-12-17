@@ -195,14 +195,41 @@ test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing sec
   for (const lesson of course.lessons) {
     assert.ok(lesson.titlePinyin);
     assert.equal(lesson.goalsPinyin.length, lesson.goals.length);
-    for (const grammar of lesson.grammar) if (/[\u3400-\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
-    for (const dialogue of lesson.dialogues) for (const line of dialogue.lines) {
+    for (const grammar of lesson.grammar) {
+      if (/[\u3400-\u9fff]/.test(grammar.title || '')) assert.ok(grammar.titlePinyin);
+      if (/[\u3400-\u9fff]/.test(grammar.note || '')) assert.ok(grammar.notePinyin);
+      if (/[\u3400-\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
+      if (/[\u3400-\u9fff]/.test(grammar.vi || '')) assert.ok(grammar.viPinyin);
+    }
+    for (const item of lesson.pronunciation) {
+      if (/[\u3400-\u9fff]/.test(item[1] || '')) assert.ok(item[6]);
+      if (/[\u3400-\u9fff]/.test(item[2] || '')) assert.ok(item[5]);
+      if (/[\u3400-\u9fff]/.test(item[4] || '')) assert.ok(item[7]);
+    }
+    for (const dialogue of lesson.dialogues) {
+      if (/[\u3400-\u9fff]/.test(dialogue.title || '')) assert.ok(dialogue.titlePinyin);
+      for (const line of dialogue.lines) {
       if (/[\u3400-\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
       if (/[\u3400-\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
+      if (/[\u3400-\u9fff]/.test(line[3] || '')) assert.ok(line[5]);
+      }
     }
     assert.ok(lesson.listening.py);
+    if (/[\u3400-\u9fff]/.test(lesson.listening.question || '')) assert.ok(lesson.listening.questionPinyin);
+    if (/[\u3400-\u9fff]/.test(lesson.listening.why || '')) assert.ok(lesson.listening.whyPinyin);
+    for (let i=0;i<lesson.listening.options.length;i++) if (/[\u3400-\u9fff]/.test(lesson.listening.options[i] || '')) assert.ok(lesson.listening.optionsPinyin[i]);
     assert.ok(lesson.reading.py);
-    for (const item of lesson.recall) assert.ok(item[2]);
+    if (/[\u3400-\u9fff]/.test(lesson.reading.title || '')) assert.ok(lesson.reading.titlePinyin);
+    if (/[\u3400-\u9fff]/.test(lesson.reading.vi || '')) assert.ok(lesson.reading.viPinyin);
+    for (const item of lesson.recall) {
+      if (/[\u3400-\u9fff]/.test(item[0] || '')) assert.ok(item[3]);
+      if (/[\u3400-\u9fff]/.test(item[1] || '')) assert.ok(item[2]);
+    }
+    for (const q of lesson.quiz) {
+      if (/[\u3400-\u9fff]/.test(q[0] || '')) assert.ok(q[4]);
+      for (let i=0;i<q[1].length;i++) if (/[\u3400-\u9fff]/.test(q[1][i] || '')) assert.ok(q[5][i]);
+      if (/[\u3400-\u9fff]/.test(q[3] || '')) assert.ok(q[6]);
+    }
     for (let i=0;i<lesson.writing.length;i++) assert.ok(lesson.writingPinyin[i]);
     for (const question of lesson.quiz) {
       if (/[\u3400-\u9fff]/.test(question[0] || '')) assert.ok(question[4]);
