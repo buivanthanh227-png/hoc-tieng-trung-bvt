@@ -37,7 +37,7 @@
 15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
 16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
 17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
-18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9; hiện mở HSK 1 – Bài 1 với mục tiêu, 12 từ vựng liên kết ID kho HSK BVT, phát âm, ngữ pháp, hội thoại, audio tham khảo Bdemy, vùng hoạt hình chờ tích hợp, ôn tập Việt → Hán tự, luyện viết qua Menu 7 và kiểm tra cuối bài.
+18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9; HSK 1 hiện có đầy đủ 15 bài theo thứ tự New HSK Course 1. Mỗi bài dùng chung giao diện và cấu trúc 11 phần đã chốt ở Bài 1: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. Toàn bộ 300 mục từ vựng HSK 1 được phân bổ và liên kết theo ID dữ liệu BVT; phần giải thích, hội thoại, bài đọc và câu hỏi được biên soạn mới bằng tiếng Việt.
 
 ---
 
