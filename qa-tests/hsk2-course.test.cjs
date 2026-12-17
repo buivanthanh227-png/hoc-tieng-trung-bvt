@@ -18,6 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
+  assert.match(script, /levelBox\.querySelectorAll\('\[data-level\]'\)\.forEach\(button=>button\.addEventListener\('click'/, 'Each level button must have a direct click handler.');
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
@@ -79,7 +80,7 @@ test('HSK 2 uses its own purple theme while sharing HSK 1 audio and handwriting 
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-all-lessons-20261217a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-clickfix-20261217b/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
