@@ -3440,7 +3440,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
  </div>
  <div id="local-visit-stats">Đang cập nhật thống kê trên thiết bị…</div>
  <div>Thống kê này chỉ đếm lượt mở trên thiết bị/trình duyệt hiện tại, không phải số người online toàn hệ thống.</div>
-  <div class="footer-note">Nguồn: CVDICT Chinese–Vietnamese (dữ liệu CC-CEDICT contributors), giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Dữ liệu được đóng gói từ bộ term_bank trong kho yomilens-dictionaries. Bản dịch có thể cần kiểm chứng theo ngữ cảnh. Ứng dụng không tạo từ giả để làm tăng số lượng.<br>Thứ tự nét chữ: <a href="https://github.com/chanind/hanzi-writer" target="_blank" rel="noreferrer">Hanzi Writer</a> và dữ liệu <a href="https://github.com/chanind/hanzi-writer-data" target="_blank" rel="noreferrer">Hanzi Writer Data</a>, dựa trên <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi</a> / Arphic Public License. Một số chữ hiếm có thể không có dữ liệu; khi đó có liên kết dự phòng tới <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net</a>.</div>
+  <div class="footer-note">Nguồn: CVDICT Chinese–Vietnamese (dữ liệu CC-CEDICT contributors), giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Dữ liệu được đóng gói từ bộ term_bank trong kho yomilens-dictionaries. Bản dịch có thể cần kiểm chứng theo ngữ cảnh. Ứng dụng không tạo từ giả để làm tăng số lượng.<br>Thứ tự nét chữ: <a href="https://github.com/chanind/hanzi-writer" target="_blank" rel="noreferrer">Hanzi Writer</a> và dữ liệu <a href="https://github.com/chanind/hanzi-writer-data" target="_blank" rel="noreferrer">Hanzi Writer Data</a>, dựa trên <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi</a> / Arphic Public License. Một số chữ hiếm có thể không có dữ liệu; khi đó có liên kết dự phòng tới <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net</a>.<br>Giáo trình HSK 1 và HSK 2: tham chiếu New HSK Course 1 và 2 trên Bdemy; phần giải thích tiếng Việt, ví dụ và hoạt động luyện tập được biên soạn cho BVT.</div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <button id="back-to-top" type="button" aria-label="Về đầu trang" title="Về đầu trang">↑</button>
@@ -8126,7 +8126,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261217c').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261217d').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10560,6 +10560,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  else if(typeof media.addListener==='function')media.addListener(syncPlaceholders);
 })();
 </script>
-<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261217q" defer></script>
+<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261217r" defer></script>
 </body>
 </html>
