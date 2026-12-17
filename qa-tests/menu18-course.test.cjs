@@ -14,7 +14,7 @@ const data = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -61,7 +61,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217d'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
 });
@@ -81,4 +81,23 @@ test('Lesson 8 validates each answer live and Menu 7 returns to part 9', () => {
   assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
   assert.ok(script.includes("lesson.querySelector('#course-part-9')?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
+});
+
+
+test('Lesson header is compact and part navigation is a two-row grid without horizontal scrolling', () => {
+  assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
+  assert.ok(script.includes('overflow-wrap:anywhere'));
+  assert.ok(script.includes('Bài 1-'+"'+(i+1)+'"));
+  assert.ok(!script.includes('overflow-x:auto'));
+});
+
+test('Lesson 2 offers one full vocabulary audio control and lesson 5 offers one audio control per dialogue text', () => {
+  assert.ok(script.includes('data-course-play-all="vocabulary"'));
+  for (const label of ['Nghe văn bản 1','Nghe văn bản 2','Nghe văn bản 3']) assert.ok(script.includes(label));
+  assert.ok(script.includes('WORDS.map(w=>w[1]).join'));
+  assert.ok(script.includes('window.speakAuto(playText.dataset.coursePlayText,playText)'));
+});
+
+test('Lesson 7 offers full-section audio playback', () => {
+  assert.ok(script.includes('data-course-play-text="妈种麻，我放马。马吃麻，妈骂马。"'));
 });
