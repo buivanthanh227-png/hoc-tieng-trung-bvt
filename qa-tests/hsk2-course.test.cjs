@@ -18,7 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
-  assert.match(script, /levelBox\.querySelectorAll\('\[data-level\]'\)\.forEach\(button=>button\.addEventListener\('click'/, 'Each level button must have a direct click handler.');
+  assert.match(script, /document\.addEventListener\('click',event=>\{if\(!panel\.contains\(event\.target\)\)return;[\s\S]*?\},true\)/, 'All course interactions must be isolated in a document capture handler.');
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
@@ -76,8 +76,8 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   assert.match(script, /function handleCourseClick\(e\)\{e\.stopPropagation\(\)/);
   assert.doesNotMatch(script, /document\.documentElement\.style\.setProperty\('--red'/);
   assert.doesNotMatch(script, /tab\.style\.setProperty\('--menu-color'/);
-  assert.match(script, /bindLessonButtons\(\)/);
-  assert.match(script, /button\.addEventListener\('click',event=>\{event\.preventDefault\(\);event\.stopPropagation\(\);open\(Number\(button\.dataset\.openLesson\)\)/);
+  assert.match(script, /document\.addEventListener\('click',event=>\{if\(!panel\.contains\(event\.target\)\)return/);
+  assert.doesNotMatch(script, /bindLessonButtons\(\)/);
   assert.match(script, /data-course-play-all/);
   assert.match(script, /window\.__BVTMenu18Speak\(/);
   assert.match(script, /window\.__BVTMenu18OpenWriting\(/);
@@ -86,32 +86,12 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   assert.match(script, /currentQuiz\[Number\(a\.closest/);
 });
 
-test('Lesson rows are bound to direct click handlers after data load for HSK 1 and HSK 2', () => {
-  assert.match(script, /list\.innerHTML=d\.lessons\.map[\s\S]*?bindLessonButtons\(\)/);
-  assert.match(script, /list\.innerHTML=LESSON_INDEX\.map[\s\S]*?bindLessonButtons\(\)/);
-  assert.match(script, /async function open\(n=1\)/);
-});
-
-test('A real HSK 2 lesson click invokes the opener directly', () => {
-  const start = script.indexOf('function bindLessonButtons()');
-  const end = script.indexOf('function choose(', start);
-  assert.ok(start >= 0 && end > start, 'Missing direct lesson-button binder');
-  const opened = [];
-  let handler = null;
-  const button = {
-    dataset: {openLesson: '8'},
-    addEventListener(type, callback) { assert.equal(type, 'click'); handler = callback; }
-  };
-  const sandbox = {
-    list: {querySelectorAll(selector) { assert.equal(selector, '[data-open-lesson]'); return [button]; }},
-    open(number) { opened.push(number); }
-  };
-  vm.runInNewContext(script.slice(start, end) + 'bindLessonButtons();', sandbox);
-  let prevented = false, stopped = false;
-  handler({preventDefault() { prevented = true; }, stopPropagation() { stopped = true; }});
-  assert.deepEqual(opened, [8]);
-  assert.equal(prevented, true);
-  assert.equal(stopped, true);
+test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', () => {
+  assert.match(script, /function handleCourseClick\\(e\\)\\{/);
+  assert.match(script, /const openLesson=e\\.target\\.closest\\('\\[data-open-lesson\\]'\\);if\\(openLesson\\)\\{open\\(Number\\(openLesson\\.dataset\\.openLesson\\)\\);return;\\}/);
+  assert.match(script, /document\\.addEventListener\\('click',event=>\\{if\\(!panel\\.contains\\(event\\.target\\)\\)return/);
+  assert.doesNotMatch(script, /bindLessonButtons/);
+  assert.doesNotMatch(script, /lesson\\.addEventListener\\('click'/);
 });
 
 test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
@@ -137,7 +117,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
 
 test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
   const start = script.indexOf('function handleCourseClick(e){');
-  const end = script.indexOf("lesson.addEventListener('click',handleCourseClick,true)", start);
+  const end = script.indexOf("document.addEventListener('click',event=>{if(!panel.contains(event.target))return", start);
   assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
   const invoked = [];
   let stopped = false;
@@ -153,7 +133,7 @@ test('Menu 18 pronunciation actions stay inside the course and do not bubble to 
 
 test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const start=script.indexOf('function handleCourseClick(e){');
- const end=script.indexOf("lesson.addEventListener('click',handleCourseClick,true)",start);
+ const end=script.indexOf("document.addEventListener('click',event=>{if(!panel.contains(event.target))return",start);
  assert.ok(start>=0&&end>start);
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
@@ -200,7 +180,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-capture-actions-20261217e/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-navigation-fix-20261217a/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
