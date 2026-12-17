@@ -20,47 +20,49 @@
       "pronunciation": [
         [
           "啊",
-          "Chú ý đọc đủ thanh điệu trong từ 啊; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先啊计划，再按照爱情的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān a jì huà ， zài àn zhào ài qíng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · thán từ biểu thị sự ngạc nhiên. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“啊”，再把它放进自己的句子里。",
+          "qǐng xiān dú ā ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “啊” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "爱情",
-          "Chú ý đọc đủ thanh điệu trong từ 爱情; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然爱心带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán ài xīn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lãng mạn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“爱情”的声调和词义，不要只记住字形。",
+          "zhù yì àiqíng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “爱情”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "爱心",
-          "Chú ý đọc đủ thanh điệu trong từ 爱心; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于安检的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú ān jiǎn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lòng trắc ẩn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“爱心”以后，试着用它表达一个完整的意思。",
+          "xué huì àixīn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “爱心”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "敢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "敢 đứng trước động từ để diễn tả sự can đảm hoặc dám thực hiện hành động; câu mẫu dùng nó để nhấn mạnh cam kết của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
-          "vi": "dám"
+          "vi": "dám",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "各 chỉ từng/mỗi; 各位 là cách gọi lịch sự; 各种 chỉ nhiều loại; 任何 mang nghĩa bất kỳ; 此 thường gặp trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
-          "vi": "mỗi/các; bất kỳ; này"
+          "vi": "mỗi/các; bất kỳ; này",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "专用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
           "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -68,7 +70,7 @@
         {
           "id": 0,
           "title": "借用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
           "py": "zhuō zi shàng fàng zhe yī hé chá 。",
           "vi": "lượng từ mượn"
@@ -76,7 +78,7 @@
         {
           "id": 0,
           "title": "动量词 场/顿/趟",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "lượng từ chỉ lần"
@@ -84,7 +86,7 @@
         {
           "id": 0,
           "title": "十分/更加/稍/稍微/尤其/多么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
           "zh": "今天比昨天更加方便。",
           "py": "jīn tiān bǐ zuó tiān gèng jiā fāng biàn 。",
           "vi": "mức độ"
@@ -92,7 +94,7 @@
         {
           "id": 0,
           "title": "共/全/光/仅/仅仅/至少",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "全班至少有三十人。",
           "py": "quán bān zhì shǎo yǒu sān shí rén 。",
           "vi": "phạm vi"
@@ -104,37 +106,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的制定学习计划，我们应该先确认什么？",
+              "关于今天的制定学习计划，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de zhì dìng xué xí jì huà ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 制定学习计划, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -145,13 +147,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解制定学习计划的具体安排。",
+              "我想了解制定学习计划的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě zhì dìng xué xí jì huà de jù tǐ ān pái 。",
               "Về 制定学习计划, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -163,19 +165,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -186,13 +188,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于制定学习计划，客户刚才提出了一个问题。",
+              "关于制定学习计划，客户刚才提出了一个问题。",
               "wáng míng ， guān yú zhì dìng xué xí jì huà ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 制定学习计划, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -204,19 +206,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -719,6 +721,14 @@
           "cèsuǒ",
           "· nhà vệ sinh"
         ]
+      ],
+      "writingPinyin": [
+        "ā",
+        "àiqíng",
+        "àixīn",
+        "ānjiǎn",
+        "ānpái",
+        "àn"
       ]
     },
     {
@@ -736,31 +746,31 @@
       "pronunciation": [
         [
           "茶叶",
-          "Chú ý đọc đủ thanh điệu trong từ 茶叶; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先茶叶计划，再按照查看的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān chá yè jì huà ， zài àn zhào chá kàn de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trà. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“茶叶”，再把它放进自己的句子里。",
+          "qǐng xiān dú cháyè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “茶叶” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "查看",
-          "Chú ý đọc đủ thanh điệu trong từ 查看; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然查找带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán chá zhǎo dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · xem xét. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“查看”的声调和词义，不要只记住字形。",
+          "zhù yì chákàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “查看”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "查找",
-          "Chú ý đọc đủ thanh điệu trong từ 查找; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于差点儿的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú chà diǎn ér de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · tìm kiếm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“查找”以后，试着用它表达一个完整的意思。",
+          "xué huì cházhǎo yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “查找”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "按时/从来/赶紧/赶快/已/忽然/将要/本来",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "他本来要来，忽然有事。",
           "py": "tā běn lái yào lái ， hū rán yǒu shì 。",
           "vi": "thời gian"
@@ -768,7 +778,7 @@
         {
           "id": 0,
           "title": "重新/往往/偶尔/再次/老",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "她往往先听，再重新确认。",
           "py": "tā wǎng wǎng xiān tīng ， zài chóng xīn què rèn 。",
           "vi": "tần suất"
@@ -776,7 +786,7 @@
         {
           "id": 0,
           "title": "故意/互相/相互",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
           "zh": "我们应该互相帮助。",
           "py": "wǒ men yīng gāi hù xiāng bāng zhù 。",
           "vi": "cách thức"
@@ -784,23 +794,25 @@
         {
           "id": 0,
           "title": "却",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "却 đứng trước vị ngữ để tạo ý tương phản với thông tin ở vế trước, thường dịch là nhưng/thế mà.",
           "zh": "他很忙，却仍然按时到场。",
           "py": "tā hěn máng ， què réng rán àn shí dào chǎng 。",
-          "vi": "lại/thế mà"
+          "vi": "lại/thế mà",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "也许/恐怕",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "也许 biểu thị khả năng chưa chắc chắn; 恐怕 thường thể hiện dự đoán kèm lo ngại hoặc dè dặt của người nói.",
           "zh": "恐怕会议要推迟。",
           "py": "kǒng pà huì yì yào tuī chí 。",
-          "vi": "tình thái"
+          "vi": "tình thái",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "才/就/并/还/竟然/究竟/正好/到底/难道/千万/确实/只好/差一点儿",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "你到底想怎么安排？",
           "py": "nǐ dào dǐ xiǎng zěn me ān pái ？",
           "vi": "phó từ ngữ khí"
@@ -808,7 +820,7 @@
         {
           "id": 0,
           "title": "自/当/由/随着",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "随着经验增加，他更有信心。",
           "py": "suí zhe jīng yàn zēng jiā ， tā gèng yǒu xìn xīn 。",
           "vi": "giới từ thời gian/nơi chốn"
@@ -820,37 +832,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的办理报名手续，我们应该先确认什么？",
+              "关于今天的办理报名手续，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de bàn lǐ bào míng shǒu xù ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 办理报名手续, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -861,13 +873,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解办理报名手续的具体安排。",
+              "我想了解办理报名手续的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě bàn lǐ bào míng shǒu xù de jù tǐ ān pái 。",
               "Về 办理报名手续, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -879,19 +891,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -902,13 +914,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于办理报名手续，客户刚才提出了一个问题。",
+              "关于办理报名手续，客户刚才提出了一个问题。",
               "wáng míng ， guān yú bàn lǐ bào míng shǒu xù ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 办理报名手续, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -920,19 +932,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -1441,6 +1453,14 @@
           "dài",
           "· đeo (kính, mũ, găng tay,...)"
         ]
+      ],
+      "writingPinyin": [
+        "cháyè",
+        "chákàn",
+        "cházhǎo",
+        "chàdiǎnr",
+        "chǎnshēng",
+        "chǎng"
       ]
     },
     {
@@ -1458,82 +1478,89 @@
       "pronunciation": [
         [
           "单位",
-          "Chú ý đọc đủ thanh điệu trong từ 单位; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先单位计划，再按照当的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān dān wèi jì huà ， zài àn zhào dāng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đơn vị (đo lường). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“单位”，再把它放进自己的句子里。",
+          "qǐng xiān dú dānwèi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “单位” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "当",
-          "Chú ý đọc đủ thanh điệu trong từ 当; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然当时带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán dāng shí dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · làm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“当”的声调和词义，不要只记住字形。",
+          "zhù yì dāng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “当”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "当时",
-          "Chú ý đọc đủ thanh điệu trong từ 当时; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于刀的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú dāo de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lúc đó. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“当时”以后，试着用它表达一个完整的意思。",
+          "xué huì dāngshí yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “当时”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "将/由/叫/让",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "由 thường giới thiệu người chịu trách nhiệm hoặc tác nhân; 叫/让 có thể giới thiệu người được yêu cầu hoặc khiến thực hiện hành động; 将 thường xuất hiện trong văn viết.",
           "zh": "这件事由经理负责。",
           "py": "zhè jiàn shì yóu jīng lǐ fù zé 。",
-          "vi": "giới thiệu chủ thể"
+          "vi": "giới thiệu chủ thể",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "由于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "由于 giới thiệu nguyên nhân, thường dùng trong văn viết hoặc lời trình bày trang trọng; mệnh đề sau nêu kết quả.",
           "zh": "由于下雨，活动改期了。",
           "py": "yóu yú xià yǔ ， huó dòng gǎi qī le 。",
-          "vi": "vì/do"
+          "vi": "vì/do",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "对于/与",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "对于 giới thiệu đối tượng được bàn luận hoặc đánh giá; 与 nối các đối tượng có quan hệ với nhau.",
           "zh": "对于这个问题，我有不同看法。",
           "py": "duì yú zhè ge wèn tí ， wǒ yǒu bù tóng kàn fǎ 。",
-          "vi": "đối tượng"
+          "vi": "đối tượng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "作为/按/按照",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "作为 nêu vai trò/tư cách; 按/按照 giới thiệu căn cứ hoặc quy tắc cần tuân theo.",
           "zh": "请按照规定办理。",
           "py": "qǐng àn zhào guī dìng bàn lǐ 。",
-          "vi": "căn cứ/phương thức"
+          "vi": "căn cứ/phương thức",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "并/而/与",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "并 có thể bổ sung hoặc nhấn mạnh; 而 nối hai vế có quan hệ đối chiếu/cách thức; 与 nối danh từ hoặc cụm danh từ.",
           "zh": "他认真而耐心地解释。",
           "py": "tā rèn zhēn ér nài xīn dì jiě shì 。",
-          "vi": "nối từ/cụm từ"
+          "vi": "nối từ/cụm từ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "此外/既然/甚至/不过/并且",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "此外 bổ sung ý; 既然 nêu điều đã được xác nhận; 甚至 nhấn mạnh mức độ; 不过 chuyển ý; 并且 bổ sung hành động hoặc thông tin.",
           "zh": "既然决定了，就认真准备。",
           "py": "jì rán jué dìng le ， jiù rèn zhēn zhǔn bèi 。",
-          "vi": "nối mệnh đề"
+          "vi": "nối mệnh đề",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "不光/不仅/另外/要是/因此/由于/加上",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "不仅/不光 mở đầu ý chưa đầy đủ và thường đi với 而且; 要是 nêu điều kiện; 因此 nêu kết quả; 加上 bổ sung nguyên nhân hoặc yếu tố.",
           "zh": "他不仅完成任务，而且提前交了。",
           "py": "tā bù jǐn wán chéng rèn wù ， ér qiě tí qián jiāo le 。",
-          "vi": "quan hệ logic"
+          "vi": "quan hệ logic",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -1542,37 +1569,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的第一次参加实习，我们应该先确认什么？",
+              "关于今天的第一次参加实习，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de dì yī cì cān jiā shí xí ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 第一次参加实习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -1583,13 +1610,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解第一次参加实习的具体安排。",
+              "我想了解第一次参加实习的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě dì yī cì cān jiā shí xí de jù tǐ ān pái 。",
               "Về 第一次参加实习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -1601,19 +1628,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -1624,13 +1651,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于第一次参加实习，客户刚才提出了一个问题。",
+              "关于第一次参加实习，客户刚才提出了一个问题。",
               "wáng míng ， guān yú dì yī cì cān jiā shí xí ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 第一次参加实习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -1642,19 +1669,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -2163,6 +2190,14 @@
           "fèiyong",
           "· chi phí"
         ]
+      ],
+      "writingPinyin": [
+        "dānwèi",
+        "dàng",
+        "dāngshí",
+        "dāo",
+        "dǎoyóu",
+        "dàodǐ"
       ]
     },
     {
@@ -2180,39 +2215,40 @@
       "pronunciation": [
         [
           "分数",
-          "Chú ý đọc đủ thanh điệu trong từ 分数; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先分数计划，再按照分为的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān fēn shù jì huà ， zài àn zhào fēn wéi de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điểm (thi). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“分数”，再把它放进自己的句子里。",
+          "qǐng xiān dú fēnshù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “分数” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "分为",
-          "Chú ý đọc đủ thanh điệu trong từ 分为; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然份带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán fèn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: chia thành (các phần). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“分为”的声调和词义，不要只记住字形。",
+          "zhù yì fēnwéi de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “分为”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "份",
-          "Chú ý đọc đủ thanh điệu trong từ 份; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于丰富的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú fēng fù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“份”以后，试着用它表达一个完整的意思。",
+          "xué huì fèn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “份”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "等/者/之/就是",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "等 dùng để liệt kê chưa hết; 者 tạo danh từ chỉ người/đối tượng; 之 là yếu tố văn viết; 就是 có thể dùng để nhấn mạnh hoặc xác định.",
           "zh": "学习者要记录自己的错误。",
           "py": "xué xí zhě yào jì lù zì jǐ de cuò wù 。",
-          "vi": "trợ từ"
+          "vi": "trợ từ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "啊/嗯",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "嗯，我明白了。",
           "py": "ń ， wǒ míng bái le 。",
           "vi": "thán từ"
@@ -2220,15 +2256,16 @@
         {
           "id": 0,
           "title": "数词+形容词+量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu số từ + tính từ + lượng từ mô tả số lượng kèm đặc điểm của đơn vị được đếm; cần đặt đúng thứ tự trước danh từ.",
           "zh": "三大杯咖啡不够大家喝。",
           "py": "sān dà bēi kā fēi bù gòu dà jiā hē 。",
-          "vi": "cụm số từ"
+          "vi": "cụm số từ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "一A一B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
           "zh": "我们一边走一边讨论。",
           "py": "wǒ men yī biān zǒu yī biān tǎo lùn 。",
           "vi": "mẫu lặp"
@@ -2236,26 +2273,29 @@
         {
           "id": 0,
           "title": "无A无B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu bốn chữ dùng hai yếu tố phủ định để diễn tả trạng thái thiếu vắng cả hai mặt được nêu.",
           "zh": "这项工作无论大小都要认真。",
           "py": "zhè xiàng gōng zuò wú lùn dà xiǎo dōu yào rèn zhēn 。",
-          "vi": "mẫu vô...vô..."
+          "vi": "mẫu vô...vô...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "有A有B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu song hành nêu hai mặt cùng tồn tại; trong ví dụ, hai yếu tố được đặt cân xứng để thể hiện ưu và nhược điểm.",
           "zh": "这个方案有利有弊。",
           "py": "zhè ge fāng àn yǒu lì yǒu bì 。",
-          "vi": "mẫu có...có..."
+          "vi": "mẫu có...có...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "来得及/来不及",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "来得及 diễn tả còn đủ thời gian để làm; 来不及 diễn tả không còn đủ thời gian. Thường đứng sau chủ ngữ hoặc trước động từ chỉ hành động.",
           "zh": "现在出发还来得及。",
           "py": "xiàn zài chū fā hái lái de jí 。",
-          "vi": "kịp/không kịp"
+          "vi": "kịp/không kịp",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -2264,37 +2304,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的安排团队会议，我们应该先确认什么？",
+              "关于今天的安排团队会议，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de ān pái tuán duì huì yì ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 安排团队会议, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -2305,13 +2345,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解安排团队会议的具体安排。",
+              "我想了解安排团队会议的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě ān pái tuán duì huì yì de jù tǐ ān pái 。",
               "Về 安排团队会议, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -2323,19 +2363,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -2346,13 +2386,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于安排团队会议，客户刚才提出了一个问题。",
+              "关于安排团队会议，客户刚才提出了一个问题。",
               "wáng míng ， guān yú ān pái tuán duì huì yì ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 安排团队会议, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -2364,19 +2404,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -2879,6 +2919,14 @@
           "gùyì",
           "cố ý"
         ]
+      ],
+      "writingPinyin": [
+        "fēnshù",
+        "fēnwéi",
+        "fèn",
+        "fēngfù",
+        "fēngjǐng",
+        "fǒuzé"
       ]
     },
     {
@@ -2896,55 +2944,58 @@
       "pronunciation": [
         [
           "顾客",
-          "Chú ý đọc đủ thanh điệu trong từ 顾客; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先顾客计划，再按照挂的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān gù kè jì huà ， zài àn zhào guà de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · khách hàng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“顾客”，再把它放进自己的句子里。",
+          "qǐng xiān dú gùkè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “顾客” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "挂",
-          "Chú ý đọc đủ thanh điệu trong từ 挂; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然关键带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán guān jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · treo. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“挂”的声调和词义，不要只记住字形。",
+          "zhù yì guà de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “挂”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "关键",
-          "Chú ý đọc đủ thanh điệu trong từ 关键; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于观看的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú guān kàn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điểm mấu chốt. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“关键”以后，试着用它表达一个完整的意思。",
+          "xué huì guānjiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “关键”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "有的是",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "有的是 nhấn mạnh số lượng rất nhiều hoặc nguồn cung dồi dào của sự vật được nhắc đến.",
           "zh": "会议室里有的是座位。",
           "py": "huì yì shì lǐ yǒu de shì zuò wèi 。",
-          "vi": "có rất nhiều"
+          "vi": "có rất nhiều",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "说不定",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "说不定 biểu thị phỏng đoán không chắc chắn, tương đương có thể/biết đâu.",
           "zh": "他说明天说不定会下雪。",
           "py": "tā shuō míng tiān shuō bù dìng huì xià xuě 。",
-          "vi": "biết đâu"
+          "vi": "biết đâu",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "不怎么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "不怎么 + động từ/tính từ diễn tả mức độ hoặc tần suất thấp, thường mang nghĩa không ... mấy.",
           "zh": "我最近不怎么喝咖啡。",
           "py": "wǒ zuì jìn bù zěn me hē kā fēi 。",
-          "vi": "không...lắm"
+          "vi": "không...lắm",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "就是说/这就是说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "就是说，我们需要重新安排。",
           "py": "jiù shì shuō ， wǒ men xū yào chóng xīn ān pái 。",
           "vi": "nói cách khác"
@@ -2952,7 +3003,7 @@
         {
           "id": 0,
           "title": "一+量词+比+一+量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
           "zh": "一个比一个认真。",
           "py": "yí gè bǐ yí gè rèn zhēn 。",
           "vi": "càng...càng..."
@@ -2960,18 +3011,20 @@
         {
           "id": 0,
           "title": "在……方面",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Cụm này giới hạn phạm vi đánh giá hoặc năng lực ở một phương diện cụ thể; thường đứng trước vị ngữ.",
           "zh": "他在沟通方面很有经验。",
           "py": "tā zài gōu tōng fāng miàn hěn yǒu jīng yàn 。",
-          "vi": "về phương diện"
+          "vi": "về phương diện",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "够……的",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu này nhấn mạnh mức độ đủ cao hoặc đáng kể của tính chất; thường mang sắc thái nhận xét.",
           "zh": "这次准备够充分的。",
           "py": "zhè cì zhǔn bèi gòu chōng fèn de 。",
-          "vi": "khá là/đủ..."
+          "vi": "khá là/đủ...",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -2980,37 +3033,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的处理客户意见，我们应该先确认什么？",
+              "关于今天的处理客户意见，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de chǔ lǐ kè hù yì jiàn ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 处理客户意见, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -3021,13 +3074,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解处理客户意见的具体安排。",
+              "我想了解处理客户意见的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě chǔ lǐ kè hù yì jiàn de jù tǐ ān pái 。",
               "Về 处理客户意见, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -3039,19 +3092,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -3062,13 +3115,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于处理客户意见，客户刚才提出了一个问题。",
+              "关于处理客户意见，客户刚才提出了一个问题。",
               "wáng míng ， guān yú chǔ lǐ kè hù yì jiàn ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 处理客户意见, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -3080,19 +3133,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -3601,6 +3654,14 @@
           "jì",
           "· gửi"
         ]
+      ],
+      "writingPinyin": [
+        "gùkè",
+        "guà",
+        "guānjiàn",
+        "guānkàn",
+        "guānzhòng",
+        "guǎn"
       ]
     },
     {
@@ -3618,79 +3679,85 @@
       "pronunciation": [
         [
           "加班",
-          "Chú ý đọc đủ thanh điệu trong từ 加班; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先加班计划，再按照加快的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān jiā bān jì huà ， zài àn zhào jiā kuài de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: làm thêm giờ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“加班”，再把它放进自己的句子里。",
+          "qǐng xiān dú jiābān ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “加班” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "加快",
-          "Chú ý đọc đủ thanh điệu trong từ 加快; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然加强带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán jiā qiáng dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · tăng tốc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“加快”的声调和词义，不要只记住字形。",
+          "zhù yì jiākuài de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “加快”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "加强",
-          "Chú ý đọc đủ thanh điệu trong từ 加强; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于加入的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú jiā rù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: củng cố. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“加强”以后，试着用它表达一个完整的意思。",
+          "xué huì jiāqiáng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “加强”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "拿……来说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Dùng để chọn một trường hợp làm ví dụ rồi phân tích; cụm được nêu sau 拿 là đối tượng đem ra bàn.",
           "zh": "拿时间来说，线上会议更方便。",
           "py": "ná shí jiān lái shuō ， xiàn shàng huì yì gèng fāng biàn 。",
-          "vi": "lấy...mà nói"
+          "vi": "lấy...mà nói",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "再也不/没……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "再也不/没 diễn tả từ nay về sau không còn lặp lại hành động hoặc tình trạng đó.",
           "zh": "我再也不迟到了。",
           "py": "wǒ zài yě bù chí dào le 。",
-          "vi": "không...nữa"
+          "vi": "không...nữa",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "怎么都/也+不/没……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu này nhấn mạnh dù thử bằng cách nào hoặc trong hoàn cảnh nào thì kết quả phủ định vẫn không thay đổi.",
           "zh": "我怎么也没想到结果会这样。",
           "py": "wǒ zěn me yě méi xiǎng dào jié guǒ huì zhè yàng 。",
-          "vi": "thế nào cũng không"
+          "vi": "thế nào cũng không",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "为了……而……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "为了 nêu mục đích; 而 nối mục đích với hành động được thực hiện nhằm đạt mục đích đó.",
           "zh": "为了提高效率而调整流程。",
           "py": "wèi le tí gāo xiào lǜ ér tiáo zhěng liú chéng 。",
-          "vi": "để...mà..."
+          "vi": "để...mà...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "动词+一X是一X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp động từ với 一 tạo sắc thái thử hoặc làm một hành động trong chốc lát, như 看一看.",
           "zh": "你先看一看再决定。",
           "py": "nǐ xiān kàn yī kàn zài jué dìng 。",
-          "vi": "làm thử"
+          "vi": "làm thử",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "（没）有什么（好）X的",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu này dùng để nói không có lý do hoặc không có điều gì đáng phải X; thường dùng để trấn an hoặc đánh giá.",
           "zh": "没什么好担心的。",
           "py": "méi shén me hǎo dān xīn de 。",
-          "vi": "không có gì phải..."
+          "vi": "không có gì phải...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "X是X，Y是Y",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "规定是规定，情况是情况。",
           "py": "guī dìng shì guī dìng ， qíng kuàng shì qíng kuàng 。",
           "vi": "dù...nhưng..."
@@ -3702,37 +3769,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的城市交通选择，我们应该先确认什么？",
+              "关于今天的城市交通选择，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de chéng shì jiāo tōng xuǎn zé ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 城市交通选择, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -3743,13 +3810,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解城市交通选择的具体安排。",
+              "我想了解城市交通选择的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě chéng shì jiāo tōng xuǎn zé de jù tǐ ān pái 。",
               "Về 城市交通选择, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -3761,19 +3828,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -3784,13 +3851,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于城市交通选择，客户刚才提出了一个问题。",
+              "关于城市交通选择，客户刚才提出了一个问题。",
               "wáng míng ， guān yú chéng shì jiāo tōng xuǎn zé ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 城市交通选择, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -3802,19 +3869,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -4323,6 +4390,14 @@
           "jǐngdiǎn",
           "điểm du lịch"
         ]
+      ],
+      "writingPinyin": [
+        "jiābān",
+        "jiākuài",
+        "jiāqiáng",
+        "jiārù",
+        "jiāshàng",
+        "jiāyóu"
       ]
     },
     {
@@ -4340,31 +4415,31 @@
       "pronunciation": [
         [
           "景区",
-          "Chú ý đọc đủ thanh điệu trong từ 景区; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先景区计划，再按照景色的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān jǐng qū jì huà ， zài àn zhào jǐng sè de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: khu danh lam thắng cảnh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“景区”，再把它放进自己的句子里。",
+          "qǐng xiān dú jǐngqū ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “景区” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "景色",
-          "Chú ý đọc đủ thanh điệu trong từ 景色; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然警察带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán jǐng chá dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · phong cảnh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“景色”的声调和词义，不要只记住字形。",
+          "zhù yì jǐngsè de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “景色”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "警察",
-          "Chú ý đọc đủ thanh điệu trong từ 警察; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于竞争的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú jìng zhēng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: cảnh sát. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“警察”以后，试着用它表达一个完整的意思。",
+          "xué huì jǐngchá yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “警察”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "X也得X，不X也得X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "今天也得完成，不完成也得完成。",
           "py": "jīn tiān yě dé wán chéng ， bù wán chéng yě dé wán chéng 。",
           "vi": "dù thế nào cũng phải"
@@ -4372,39 +4447,43 @@
         {
           "id": 0,
           "title": "X就是了",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đặt 就是了 ở cuối câu để nói chỉ cần làm như vậy là đủ, không cần thêm bước khác.",
           "zh": "按计划做就是了。",
           "py": "àn jì huà zuò jiù shì le 。",
-          "vi": "cứ...là được"
+          "vi": "cứ...là được",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "还X呢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "还...呢 nhấn mạnh một tình trạng vẫn đang tiếp diễn hoặc phản bác nhận xét của người khác.",
           "zh": "他还忙着呢。",
           "py": "tā hái máng zhe ne 。",
-          "vi": "vẫn còn...đấy"
+          "vi": "vẫn còn...đấy",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "你X你的吧",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu này cho phép người nghe tiếp tục việc của mình, đồng thời ngụ ý người nói sẽ tự xử lý phần còn lại.",
           "zh": "你忙你的吧，我自己处理。",
           "py": "nǐ máng nǐ de ba ， wǒ zì jǐ chǔ lǐ 。",
-          "vi": "cứ làm việc của bạn"
+          "vi": "cứ làm việc của bạn",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "让/叫你X你就X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu mệnh lệnh này nhấn mạnh việc làm theo yêu cầu; vế sau lặp lại hành động được yêu cầu.",
           "zh": "叫你先登记你就先登记。",
           "py": "jiào nǐ xiān dēng jì nǐ jiù xiān dēng jì 。",
-          "vi": "bảo...thì..."
+          "vi": "bảo...thì...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "说什么/怎么也得X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "说什么也得按时交。",
           "py": "shuō shén me yě dé àn shí jiāo 。",
           "vi": "dù thế nào cũng phải"
@@ -4412,10 +4491,11 @@
         {
           "id": 0,
           "title": "X就X（点儿）吧",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu này chấp nhận một phương án hoặc mức độ, thường mang sắc thái nhượng bộ hoặc khuyên nhẹ.",
           "zh": "少说就少说吧。",
           "py": "shǎo shuō jiù shǎo shuō ba 。",
-          "vi": "thì cứ...đi"
+          "vi": "thì cứ...đi",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -4424,37 +4504,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的健康与生活习惯，我们应该先确认什么？",
+              "关于今天的健康与生活习惯，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de jiàn kāng yǔ shēng huó xí guàn ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 健康与生活习惯, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -4465,13 +4545,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解健康与生活习惯的具体安排。",
+              "我想了解健康与生活习惯的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě jiàn kāng yǔ shēng huó xí guàn de jù tǐ ān pái 。",
               "Về 健康与生活习惯, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -4483,19 +4563,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -4506,13 +4586,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于健康与生活习惯，客户刚才提出了一个问题。",
+              "关于健康与生活习惯，客户刚才提出了一个问题。",
               "wáng míng ， guān yú jiàn kāng yǔ shēng huó xí guàn ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 健康与生活习惯, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -4524,19 +4604,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5039,6 +5119,14 @@
           "lìrú",
           "ví dụ"
         ]
+      ],
+      "writingPinyin": [
+        "jǐngqū",
+        "jǐngsè",
+        "jǐngchá",
+        "jìngzhēng",
+        "jìngrán",
+        "jìngzi"
       ]
     },
     {
@@ -5056,82 +5144,89 @@
       "pronunciation": [
         [
           "例子",
-          "Chú ý đọc đủ thanh điệu trong từ 例子; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先例子计划，再按照俩的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān lì zi jì huà ， zài àn zhào liǎ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trường hợp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“例子”，再把它放进自己的句子里。",
+          "qǐng xiān dú lìzi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “例子” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "俩",
-          "Chú ý đọc đủ thanh điệu trong từ 俩; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然连带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán lián dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · hai (cách nói thông tục của 兩個|两个). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“俩”的声调和词义，不要只记住字形。",
+          "zhù yì liǎ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “俩”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "连",
-          "Chú ý đọc đủ thanh điệu trong từ 连; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于联系的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú lián xì de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · liên kết. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“连”以后，试着用它表达一个完整的意思。",
+          "xué huì lián yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “连”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "X是X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp này thừa nhận đặc điểm ở vế đầu nhưng thường dẫn đến một ý bổ sung hoặc hạn chế ở vế sau.",
           "zh": "贵是贵，但是质量好。",
           "py": "guì shì guì ， dàn shì zhì liàng hǎo 。",
-          "vi": "đúng là...nhưng..."
+          "vi": "đúng là...nhưng...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "形容词/心理动词+死了/厉害",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Bổ ngữ này nhấn mạnh mức độ rất cao của cảm xúc hoặc trạng thái; đây là cách nói khẩu ngữ giàu sắc thái.",
           "zh": "这部电影感人极了。",
           "py": "zhè bù diàn yǐng gǎn rén jí le 。",
-          "vi": "cực kỳ"
+          "vi": "cực kỳ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "动词+得/不+了",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "得了/不了 đứng sau động từ để biểu thị khả năng hoặc không có khả năng hoàn thành hành động trong điều kiện nhất định.",
           "zh": "今天的工作做得完。",
           "py": "jīn tiān de gōng zuò zuò dé wán 。",
-          "vi": "bổ ngữ khả năng"
+          "vi": "bổ ngữ khả năng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "难道……吗/疑问代词反问",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu hỏi tu từ dùng hình thức nghi vấn nhưng hàm ý khẳng định hoặc phủ định mạnh; người nói thường không chờ câu trả lời trung lập.",
           "zh": "难道你不知道吗？",
           "py": "nán dào nǐ bù zhī dào ma ？",
-          "vi": "câu hỏi tu từ"
+          "vi": "câu hỏi tu từ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "把字句1",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 đưa tân ngữ chịu tác động lên trước động từ; phần vị ngữ cần nêu hành động xử lý đối tượng.",
           "zh": "请把资料放在桌上。",
           "py": "qǐng bǎ zī liào fàng zài zhuō shàng 。",
-          "vi": "câu 把"
+          "vi": "câu 把",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "把字句2",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 kết hợp bổ ngữ kết quả để cho biết đối tượng đã được xử lý đến trạng thái nào.",
           "zh": "他把报告改好了。",
           "py": "tā bǎ bào gào gǎi hǎo le 。",
-          "vi": "câu 把 hoàn thành"
+          "vi": "câu 把 hoàn thành",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "把字句3",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 có thể kết hợp số lần hoặc lượng bổ ngữ sau động từ để nêu số lần tác động lên đối tượng.",
           "zh": "我把这本书看了两遍。",
           "py": "wǒ bǎ zhè běn shū kàn le liǎng biàn 。",
-          "vi": "câu 把 với số lần"
+          "vi": "câu 把 với số lần",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -5140,37 +5235,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的一次有计划的旅行，我们应该先确认什么？",
+              "关于今天的一次有计划的旅行，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de yī cì yǒu jì huà de lǚ xíng ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 一次有计划的旅行, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5181,13 +5276,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解一次有计划的旅行的具体安排。",
+              "我想了解一次有计划的旅行的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě yī cì yǒu jì huà de lǚ xíng de jù tǐ ān pái 。",
               "Về 一次有计划的旅行, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -5199,19 +5294,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5222,13 +5317,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于一次有计划的旅行，客户刚才提出了一个问题。",
+              "关于一次有计划的旅行，客户刚才提出了一个问题。",
               "wáng míng ， guān yú yī cì yǒu jì huà de lǚ xíng ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 一次有计划的旅行, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -5240,19 +5335,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5761,6 +5856,14 @@
           "nénglì",
           "· năng lực"
         ]
+      ],
+      "writingPinyin": [
+        "lìzi",
+        "liǎ",
+        "lián",
+        "liánxì",
+        "liáng",
+        "liàng"
       ]
     },
     {
@@ -5778,39 +5881,40 @@
       "pronunciation": [
         [
           "嗯",
-          "Chú ý đọc đủ thanh điệu trong từ 嗯; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先嗯计划，再按照年底的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān ń jì huà ， zài àn zhào nián dǐ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: (âm thanh rên rỉ). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“嗯”，再把它放进自己的句子里。",
+          "qǐng xiān dú ǹg ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “嗯” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "年底",
-          "Chú ý đọc đủ thanh điệu trong từ 年底; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然年龄带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán nián líng dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: cuối năm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“年底”的声调和词义，不要只记住字形。",
+          "zhù yì niándǐ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “年底”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "年龄",
-          "Chú ý đọc đủ thanh điệu trong từ 年龄; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于农村的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú nóng cūn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · (tuổi tác của một người). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“年龄”以后，试着用它表达一个完整的意思。",
+          "xué huì niánlíng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “年龄”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "把字句4",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 có trạng ngữ chỉ cách thức trước động từ; trạng ngữ làm rõ người nói muốn xử lý đối tượng như thế nào.",
           "zh": "请把文件认真检查一遍。",
           "py": "qǐng bǎ wén jiàn rèn zhēn jiǎn chá yī biàn 。",
-          "vi": "câu 把 với trạng ngữ"
+          "vi": "câu 把 với trạng ngữ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "被动句",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu bị động đặt đối tượng chịu tác động làm chủ đề; chú ý tác nhân, dấu hiệu bị động và kết quả của hành động.",
           "zh": "我的申请被学校批准了。",
           "py": "wǒ de shēn qǐng bèi xué xiào pī zhǔn le 。",
           "vi": "câu bị động"
@@ -5818,31 +5922,34 @@
         {
           "id": 0,
           "title": "兼语句表爱憎",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu kiêm ngữ có động từ biểu thị tình cảm/đánh giá; danh từ sau động từ thứ nhất đồng thời là chủ thể của động từ tiếp theo.",
           "zh": "老师表扬小李回答得好。",
           "py": "lǎo shī biǎo yáng xiǎo lǐ huí dá dé hǎo 。",
-          "vi": "câu kiêm ngữ"
+          "vi": "câu kiêm ngữ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "兼语句表称谓/认定",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu kiêm ngữ dùng để chỉ định hoặc công nhận một người giữ vai trò/danh xưng nào đó.",
           "zh": "公司选他当负责人。",
           "py": "gōng sī xuǎn tā dāng fù zé rén 。",
-          "vi": "câu kiêm ngữ nhận định"
+          "vi": "câu kiêm ngữ nhận định",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "兼语句表致使",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu kiêm ngữ sai khiến: động từ đầu nêu tác động khiến người được nhắc đến thực hiện hành động ở vế sau.",
           "zh": "经理让我们重新安排。",
           "py": "jīng lǐ ràng wǒ men chóng xīn ān pái 。",
-          "vi": "câu kiêm ngữ sai khiến"
+          "vi": "câu kiêm ngữ sai khiến",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "A不如B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu so sánh đặt hai đối tượng trong cùng tiêu chí; cần giữ đúng thứ tự đối tượng được so sánh và tiêu chí so sánh.",
           "zh": "坐地铁不如坐车方便。",
           "py": "zuò dì tiě bù rú zuò chē fāng biàn 。",
           "vi": "A không bằng B"
@@ -5850,7 +5957,7 @@
         {
           "id": 0,
           "title": "跟……相比",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu so sánh đặt hai đối tượng trong cùng tiêu chí; cần giữ đúng thứ tự đối tượng được so sánh và tiêu chí so sánh.",
           "zh": "跟去年相比，今年进步很大。",
           "py": "gēn qù nián xiāng bǐ ， jīn nián jìn bù hěn dà 。",
           "vi": "so với"
@@ -5862,37 +5969,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的家庭中的沟通，我们应该先确认什么？",
+              "关于今天的家庭中的沟通，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de jiā tíng zhōng de gōu tōng ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 家庭中的沟通, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5903,13 +6010,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解家庭中的沟通的具体安排。",
+              "我想了解家庭中的沟通的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě jiā tíng zhōng de gōu tōng de jù tǐ ān pái 。",
               "Về 家庭中的沟通, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -5921,19 +6028,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -5944,13 +6051,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于家庭中的沟通，客户刚才提出了一个问题。",
+              "关于家庭中的沟通，客户刚才提出了一个问题。",
               "wáng míng ， guān yú jiā tíng zhōng de gōu tōng ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 家庭中的沟通, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -5962,19 +6069,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -6483,6 +6590,14 @@
           "quándōu",
           "· tất cả"
         ]
+      ],
+      "writingPinyin": [
+        "ǹg",
+        "niándǐ",
+        "niánlíng",
+        "nóngcūn",
+        "nòng",
+        "nǚxìng"
       ]
     },
     {
@@ -6500,82 +6615,89 @@
       "pronunciation": [
         [
           "全球",
-          "Chú ý đọc đủ thanh điệu trong từ 全球; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先全球计划，再按照全身的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān quán qiú jì huà ， zài àn zhào quán shēn de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · toàn thế giới. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“全球”，再把它放进自己的句子里。",
+          "qǐng xiān dú quánqiú ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “全球” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "全身",
-          "Chú ý đọc đủ thanh điệu trong từ 全身; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然缺带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán quē dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · toàn bộ cơ thể. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“全身”的声调和词义，不要只记住字形。",
+          "zhù yì quánshēn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “全身”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "缺",
-          "Chú ý đọc đủ thanh điệu trong từ 缺; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于缺点的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú quē diǎn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · sự thiếu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“缺”以后，试着用它表达一个完整的意思。",
+          "xué huì quē yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “缺”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "双重否定强调",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Hai yếu tố phủ định kết hợp để tạo ý khẳng định mạnh, không phải phủ định hai lần theo nghĩa đối lập.",
           "zh": "没有人不喜欢清楚的说明。",
           "py": "méi yǒu rén bù xǐ huān qīng chǔ de shuō míng 。",
-          "vi": "phủ định kép"
+          "vi": "phủ định kép",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "不是……而是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Cấu trúc sửa lại hoặc bác bỏ cách hiểu thứ nhất rồi nêu phương án đúng ở vế sau.",
           "zh": "这不是借口，而是事实。",
           "py": "zhè bú shì jiè kǒu ， ér shì shì shí 。",
-          "vi": "không phải...mà là..."
+          "vi": "không phải...mà là...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "既……又/也……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "既...又/也 nối hai đặc điểm hoặc hành động cùng tồn tại ở một chủ thể.",
           "zh": "这个方案既省钱又有效。",
           "py": "zhè ge fāng àn jì shěng qián yòu yǒu xiào 。",
-          "vi": "vừa...vừa..."
+          "vi": "vừa...vừa...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "一方面……另一方面……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Cấu trúc trình bày hai phương diện của cùng một vấn đề, thường dùng khi phân tích hoặc cân nhắc.",
           "zh": "一方面要控制成本，另一方面要保证质量。",
           "py": "yì fāng miàn yào kòng zhì chéng běn ， lìng yì fāng miàn yào bǎo zhèng zhì liàng 。",
-          "vi": "một mặt...mặt khác"
+          "vi": "một mặt...mặt khác",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "首先……其次……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Dùng để sắp xếp các luận điểm hoặc bước thực hiện theo thứ tự ưu tiên.",
           "zh": "首先确认信息，其次再作决定。",
           "py": "shǒu xiān què rèn xìn xī ， qí cì zài zuò jué dìng 。",
-          "vi": "trước hết...sau đó"
+          "vi": "trước hết...sau đó",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "首先……然后……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Dùng để trình bày trình tự hành động: bước đầu tiên rồi đến bước tiếp theo.",
           "zh": "首先登记，然后领取号码。",
           "py": "shǒu xiān dēng jì ， rán hòu lǐng qǔ hào mǎ 。",
-          "vi": "trước hết...rồi..."
+          "vi": "trước hết...rồi...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "一边……一边……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Hai hành động diễn ra đồng thời, thường do cùng một chủ thể thực hiện.",
           "zh": "她一边记录一边提问。",
           "py": "tā yī biān jì lù yī biān tí wèn 。",
-          "vi": "vừa...vừa..."
+          "vi": "vừa...vừa...",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -6584,37 +6706,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的社区志愿服务，我们应该先确认什么？",
+              "关于今天的社区志愿服务，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de shè qū zhì yuàn fú wù ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 社区志愿服务, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -6625,13 +6747,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解社区志愿服务的具体安排。",
+              "我想了解社区志愿服务的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě shè qū zhì yuàn fú wù de jù tǐ ān pái 。",
               "Về 社区志愿服务, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -6643,19 +6765,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -6666,13 +6788,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于社区志愿服务，客户刚才提出了一个问题。",
+              "关于社区志愿服务，客户刚才提出了一个问题。",
               "wáng míng ， guān yú shè qū zhì yuàn fú wù ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 社区志愿服务, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -6684,19 +6806,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -7199,6 +7321,14 @@
           "shǐ",
           "· khiến"
         ]
+      ],
+      "writingPinyin": [
+        "quánqiú",
+        "quánshēn",
+        "quē",
+        "quēdiǎn",
+        "quēshǎo",
+        "què"
       ]
     },
     {
@@ -7216,55 +7346,58 @@
       "pronunciation": [
         [
           "使馆",
-          "Chú ý đọc đủ thanh điệu trong từ 使馆; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先使馆计划，再按照使用的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān shǐ guǎn jì huà ， zài àn zhào shǐ yòng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lãnh sự quán. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“使馆”，再把它放进自己的句子里。",
+          "qǐng xiān dú shǐguǎn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “使馆” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "使用",
-          "Chú ý đọc đủ thanh điệu trong từ 使用; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然世纪带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán shì jì dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · sử dụng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“使用”的声调和词义，不要只记住字形。",
+          "zhù yì shǐyòng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “使用”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "世纪",
-          "Chú ý đọc đủ thanh điệu trong từ 世纪; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于市场的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú shì chǎng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · thế kỷ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“世纪”以后，试着用它表达一个完整的意思。",
+          "xué huì shìjì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “世纪”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "先……再……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Cấu trúc trình tự: hoàn thành hành động thứ nhất trước rồi mới thực hiện hành động thứ hai.",
           "zh": "先说明原因，再提出办法。",
           "py": "xiān shuō míng yuán yīn ， zài tí chū bàn fǎ 。",
-          "vi": "trước...sau..."
+          "vi": "trước...sau...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "因为……所以……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Vế 因为 nêu nguyên nhân; vế 所以 nêu kết quả phát sinh từ nguyên nhân đó.",
           "zh": "因为堵车，所以他迟到了。",
           "py": "yīn wèi dǔ chē ， suǒ yǐ tā chí dào le 。",
-          "vi": "vì...nên..."
+          "vi": "vì...nên...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "既然……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "既然 nêu điều đã được xác nhận; 就 giới thiệu kết luận hoặc hành động hợp lý dựa trên điều đó.",
           "zh": "既然来了，就一起讨论吧。",
           "py": "jì rán lái le ， jiù yì qǐ tǎo lùn ba 。",
-          "vi": "đã...thì..."
+          "vi": "đã...thì...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "如果/要是……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "要是下雨，活动就改到室内。",
           "py": "yào shì xià yǔ ， huó dòng jiù gǎi dào shì nèi 。",
           "vi": "nếu...thì..."
@@ -7272,7 +7405,7 @@
         {
           "id": 0,
           "title": "即使/即便……也……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "即使很困难，我们也不放弃。",
           "py": "jí shǐ hěn kùn nán ， wǒ men yě bù fàng qì 。",
           "vi": "dù...cũng..."
@@ -7280,7 +7413,7 @@
         {
           "id": 0,
           "title": "只要……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "只要准备充分，就能通过。",
           "py": "zhǐ yào zhǔn bèi chōng fèn ， jiù néng tōng guò 。",
           "vi": "chỉ cần...thì..."
@@ -7288,7 +7421,7 @@
         {
           "id": 0,
           "title": "只有……才……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "只有按时练习，才能进步。",
           "py": "zhǐ yǒu àn shí liàn xí ， cái néng jìn bù 。",
           "vi": "chỉ khi...mới..."
@@ -7300,37 +7433,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的保护环境从小事做起，我们应该先确认什么？",
+              "关于今天的保护环境从小事做起，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de bǎo hù huán jìng cóng xiǎo shì zuò qǐ ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 保护环境从小事做起, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -7341,13 +7474,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解保护环境从小事做起的具体安排。",
+              "我想了解保护环境从小事做起的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě bǎo hù huán jìng cóng xiǎo shì zuò qǐ de jù tǐ ān pái 。",
               "Về 保护环境从小事做起, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -7359,19 +7492,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -7382,13 +7515,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于保护环境从小事做起，客户刚才提出了一个问题。",
+              "关于保护环境从小事做起，客户刚才提出了一个问题。",
               "wáng míng ， guān yú bǎo hù huán jìng cóng xiǎo shì zuò qǐ ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 保护环境从小事做起, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -7400,19 +7533,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -7921,6 +8054,14 @@
           "tǐwēn",
           "nhiệt độ (cơ thể)"
         ]
+      ],
+      "writingPinyin": [
+        "shǐguǎn",
+        "shǐyòng",
+        "shìjì",
+        "shìchǎng",
+        "shìqū",
+        "shìtí"
       ]
     },
     {
@@ -7938,31 +8079,31 @@
       "pronunciation": [
         [
           "体重",
-          "Chú ý đọc đủ thanh điệu trong từ 体重; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先体重计划，再按照填写的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān tǐ zhòng jì huà ， zài àn zhào tián xiě de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: trọng lượng cơ thể. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“体重”，再把它放进自己的句子里。",
+          "qǐng xiān dú tǐzhòng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “体重” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "填写",
-          "Chú ý đọc đủ thanh điệu trong từ 填写; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然条件带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán tiáo jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điền vào biểu mẫu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“填写”的声调和词义，不要只记住字形。",
+          "zhù yì tiánxiě de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “填写”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "条件",
-          "Chú ý đọc đủ thanh điệu trong từ 条件; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于听力的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú tīng lì de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điều kiện. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“条件”以后，试着用它表达一个完整的意思。",
+          "xué huì tiáojiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “条件”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "除非……否则……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "除非有变化，否则按原计划进行。",
           "py": "chú fēi yǒu biàn huà ， fǒu zé àn yuán jì huà jìn xíng 。",
           "vi": "trừ khi...nếu không..."
@@ -7970,15 +8111,16 @@
         {
           "id": 0,
           "title": "不但……而且……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Cấu trúc tăng tiến: vế sau bổ sung thông tin mạnh hơn hoặc đáng chú ý hơn vế trước.",
           "zh": "他不但会分析，而且能清楚表达。",
           "py": "tā bù dàn huì fēn xī ， ér qiě néng qīng chǔ biǎo dá 。",
-          "vi": "không những...mà còn..."
+          "vi": "không những...mà còn...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "虽然……但是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "虽然时间紧，但是质量不能降低。",
           "py": "suī rán shí jiān jǐn ， dàn shì zhì liàng bù néng jiàng dī 。",
           "vi": "mặc dù...nhưng..."
@@ -7986,7 +8128,7 @@
         {
           "id": 0,
           "title": "尽管……可是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "尽管遇到困难，可是大家没有退缩。",
           "py": "jǐn guǎn yù dào kùn nán ， kě shì dà jiā méi yǒu tuì suō 。",
           "vi": "mặc dù...nhưng..."
@@ -7994,7 +8136,7 @@
         {
           "id": 0,
           "title": "无论……都……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "无论结果怎样，都要总结经验。",
           "py": "wú lùn jié guǒ zěn yàng ， dōu yào zǒng jié jīng yàn 。",
           "vi": "bất kể...đều..."
@@ -8002,7 +8144,7 @@
         {
           "id": 0,
           "title": "不管……也/都……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "不管谁负责，都要留下记录。",
           "py": "bù guǎn shuí fù zé ， dōu yào liú xià jì lù 。",
           "vi": "bất kể...đều..."
@@ -8010,10 +8152,11 @@
         {
           "id": 0,
           "title": "除了……以外，还……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nêu một đối tượng/khía cạnh rồi bổ sung những đối tượng hoặc khía cạnh khác ngoài phần đã nêu.",
           "zh": "除了中文以外，他还学习日语。",
           "py": "chú le zhōng wén yǐ wài ， tā hái xué xí rì yǔ 。",
-          "vi": "ngoài...còn..."
+          "vi": "ngoài...còn...",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -8022,37 +8165,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的网络信息与判断，我们应该先确认什么？",
+              "关于今天的网络信息与判断，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de wǎng luò xìn xī yǔ pàn duàn ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 网络信息与判断, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -8063,13 +8206,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解网络信息与判断的具体安排。",
+              "我想了解网络信息与判断的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě wǎng luò xìn xī yǔ pàn duàn de jù tǐ ān pái 。",
               "Về 网络信息与判断, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -8081,19 +8224,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -8104,13 +8247,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于网络信息与判断，客户刚才提出了一个问题。",
+              "关于网络信息与判断，客户刚才提出了一个问题。",
               "wáng míng ， guān yú wǎng luò xìn xī yǔ pàn duàn ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 网络信息与判断, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -8122,19 +8265,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -8643,6 +8786,14 @@
           "xiànxià",
           "· ngoại tuyến"
         ]
+      ],
+      "writingPinyin": [
+        "tǐzhòng",
+        "tiánxiě",
+        "tiáojiàn",
+        "tīnglì",
+        "tīngzhòng",
+        "tíng"
       ]
     },
     {
@@ -8660,55 +8811,58 @@
       "pronunciation": [
         [
           "羡慕",
-          "Chú ý đọc đủ thanh điệu trong từ 羡慕; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先羡慕计划，再按照相比的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān xiàn mù jì huà ， zài àn zhào xiàng bǐ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · ganh tị. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“羡慕”，再把它放进自己的句子里。",
+          "qǐng xiān dú xiànmù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “羡慕” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "相比",
-          "Chú ý đọc đủ thanh điệu trong từ 相比; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然相反带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán xiāng fǎn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: so sánh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“相比”的声调和词义，不要只记住字形。",
+          "zhù yì xiāngbǐ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “相比”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "相反",
-          "Chú ý đọc đủ thanh điệu trong từ 相反; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于相互的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú xiāng hù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đối lập. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“相反”以后，试着用它表达一个完整的意思。",
+          "xué huì xiāngfǎn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “相反”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "与其……不如……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đặt hai lựa chọn cạnh nhau và khuyên chọn phương án ở vế 不如.",
           "zh": "与其等待，不如主动联系。",
           "py": "yǔ qí děng dài ， bù rú zhǔ dòng lián xì 。",
-          "vi": "thà...còn hơn..."
+          "vi": "thà...còn hơn...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "宁可……也不……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Diễn tả lựa chọn kiên quyết: thà chấp nhận điều ở vế đầu còn hơn làm điều ở vế sau.",
           "zh": "我宁可少休息，也不耽误进度。",
           "py": "wǒ nìng kě shǎo xiū xī ， yě bù dān wù jìn dù 。",
-          "vi": "thà...cũng không..."
+          "vi": "thà...cũng không...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "只不过……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Dùng để bổ sung một hạn chế hoặc điều kiện nhỏ sau khi đã đồng ý về ý chính.",
           "zh": "我同意，只不过需要一点时间。",
           "py": "wǒ tóng yì ， zhǐ bù guò xū yào yì diǎn shí jiān 。",
-          "vi": "chỉ có điều"
+          "vi": "chỉ có điều",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "因此/所以",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "资料不完整，因此不能提交。",
           "py": "zī liào bù wán zhěng ， yīn cǐ bù néng tí jiāo 。",
           "vi": "vì vậy"
@@ -8716,7 +8870,7 @@
         {
           "id": 0,
           "title": "总之/总的来说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "总的来说，这次安排很合理。",
           "py": "zǒng de lái shuō ， zhè cì ān pái hěn hé lǐ 。",
           "vi": "tóm lại"
@@ -8724,7 +8878,7 @@
         {
           "id": 0,
           "title": "否则/不然",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "请及时回复，否则会错过期限。",
           "py": "qǐng jí shí huí fù ， fǒu zé huì cuò guò qī xiàn 。",
           "vi": "nếu không"
@@ -8732,7 +8886,7 @@
         {
           "id": 0,
           "title": "甚至",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "他甚至主动帮助新同事。",
           "py": "tā shèn zhì zhǔ dòng bāng zhù xīn tóng shì 。",
           "vi": "thậm chí"
@@ -8744,37 +8898,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的选择工作还是继续学习，我们应该先确认什么？",
+              "关于今天的选择工作还是继续学习，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de xuǎn zé gōng zuò hái shì jì xù xué xí ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 选择工作还是继续学习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -8785,13 +8939,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解选择工作还是继续学习的具体安排。",
+              "我想了解选择工作还是继续学习的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě xuǎn zé gōng zuò hái shì jì xù xué xí de jù tǐ ān pái 。",
               "Về 选择工作还是继续学习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -8803,19 +8957,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -8826,13 +8980,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于选择工作还是继续学习，客户刚才提出了一个问题。",
+              "关于选择工作还是继续学习，客户刚才提出了一个问题。",
               "wáng míng ， guān yú xuǎn zé gōng zuò hái shì jì xù xué xí ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 选择工作还是继续学习, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -8844,19 +8998,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -9359,6 +9513,14 @@
           "yìshēng",
           "cả đời"
         ]
+      ],
+      "writingPinyin": [
+        "xiànmù",
+        "xiāngbǐ",
+        "xiāngfǎn",
+        "xiānghù",
+        "xiāngtóng",
+        "xiāng"
       ]
     },
     {
@@ -9376,31 +9538,31 @@
       "pronunciation": [
         [
           "已",
-          "Chú ý đọc đủ thanh điệu trong từ 已; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先已计划，再按照以内的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān yǐ jì huà ， zài àn zhào yǐ nèi de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đã. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“已”，再把它放进自己的句子里。",
+          "qǐng xiān dú yǐ ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “已” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "以内",
-          "Chú ý đọc đủ thanh điệu trong từ 以内; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然艺术带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán yì shù dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trong vòng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“以内”的声调和词义，不要只记住字形。",
+          "zhù yì yǐnèi de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “以内”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "艺术",
-          "Chú ý đọc đủ thanh điệu trong từ 艺术; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于意见的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú yì jiàn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: nghệ thuật. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“艺术”以后，试着用它表达一个完整的意思。",
+          "xué huì yìshù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “艺术”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "而且/并且",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "天气变冷了，而且风很大。",
           "py": "tiān qì biàn lěng le ， ér qiě fēng hěn dà 。",
           "vi": "hơn nữa"
@@ -9408,47 +9570,52 @@
         {
           "id": 0,
           "title": "以及",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Từ nối dùng để liệt kê thêm thành phần cùng loại, thường xuất hiện trong văn viết.",
           "zh": "请准备身份证以及报名表。",
           "py": "qǐng zhǔn bèi shēn fèn zhèng yǐ jí bào míng biǎo 。",
-          "vi": "và cũng như"
+          "vi": "và cũng như",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "关于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Giới thiệu chủ đề hoặc vấn đề được bàn luận; thường đặt đầu câu hoặc đầu cụm danh từ.",
           "zh": "关于费用问题，我们下次再谈。",
           "py": "guān yú fèi yòng wèn tí ， wǒ men xià cì zài tán 。",
-          "vi": "về"
+          "vi": "về",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "至于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Chuyển sang một khía cạnh khác của chủ đề, thường mở đầu phần giải thích riêng.",
           "zh": "至于细节，等会议后再确认。",
           "py": "zhì yú xì jié ， děng huì yì hòu zài què rèn 。",
-          "vi": "còn về"
+          "vi": "còn về",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "敢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "敢 đứng trước động từ để diễn tả sự can đảm hoặc dám thực hiện hành động; câu mẫu dùng nó để nhấn mạnh cam kết của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
-          "vi": "dám"
+          "vi": "dám",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "各 chỉ từng/mỗi; 各位 là cách gọi lịch sự; 各种 chỉ nhiều loại; 任何 mang nghĩa bất kỳ; 此 thường gặp trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
-          "vi": "mỗi/các; bất kỳ; này"
+          "vi": "mỗi/các; bất kỳ; này",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "专用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
           "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -9460,37 +9627,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的解决分歧并达成共识，我们应该先确认什么？",
+              "关于今天的解决分歧并达成共识，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de jiě jué fēn qí bìng dá chéng gòng shí ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 解决分歧并达成共识, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -9501,13 +9668,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解解决分歧并达成共识的具体安排。",
+              "我想了解解决分歧并达成共识的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě jiě jué fēn qí bìng dá chéng gòng shí de jù tǐ ān pái 。",
               "Về 解决分歧并达成共识, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -9519,19 +9686,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -9542,13 +9709,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于解决分歧并达成共识，客户刚才提出了一个问题。",
+              "关于解决分歧并达成共识，客户刚才提出了一个问题。",
               "wáng míng ， guān yú jiě jué fēn qí bìng dá chéng gòng shí ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 解决分歧并达成共识, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -9560,19 +9727,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -10081,6 +10248,14 @@
           "zhèngquè",
           "đúng"
         ]
+      ],
+      "writingPinyin": [
+        "yǐ",
+        "yǐnèi",
+        "yìshù",
+        "yìjiàn",
+        "yīncǐ",
+        "yǐnqǐ"
       ]
     },
     {
@@ -10098,31 +10273,31 @@
       "pronunciation": [
         [
           "正式",
-          "Chú ý đọc đủ thanh điệu trong từ 正式; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先正式计划，再按照证的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān zhèng shì jì huà ， zài àn zhào zhèng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: trang trọng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“正式”，再把它放进自己的句子里。",
+          "qǐng xiān dú zhèngshì ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “正式” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "证",
-          "Chú ý đọc đủ thanh điệu trong từ 证; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然证件带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán zhèng jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · chứng chỉ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“证”的声调和词义，不要只记住字形。",
+          "zhù yì zhèng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “证”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "证件",
-          "Chú ý đọc đủ thanh điệu trong từ 证件; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于证明的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú zhèng míng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: giấy chứng nhận. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“证件”以后，试着用它表达一个完整的意思。",
+          "xué huì zhèngjiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “证件”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "借用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
           "py": "zhuō zi shàng fàng zhe yī hé chá 。",
           "vi": "lượng từ mượn"
@@ -10130,7 +10305,7 @@
         {
           "id": 0,
           "title": "动量词 场/顿/趟",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "lượng từ chỉ lần"
@@ -10138,7 +10313,7 @@
         {
           "id": 0,
           "title": "十分/更加/稍/稍微/尤其/多么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
           "zh": "今天比昨天更加方便。",
           "py": "jīn tiān bǐ zuó tiān gèng jiā fāng biàn 。",
           "vi": "mức độ"
@@ -10146,7 +10321,7 @@
         {
           "id": 0,
           "title": "共/全/光/仅/仅仅/至少",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "全班至少有三十人。",
           "py": "quán bān zhì shǎo yǒu sān shí rén 。",
           "vi": "phạm vi"
@@ -10154,7 +10329,7 @@
         {
           "id": 0,
           "title": "按时/从来/赶紧/赶快/已/忽然/将要/本来",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "他本来要来，忽然有事。",
           "py": "tā běn lái yào lái ， hū rán yǒu shì 。",
           "vi": "thời gian"
@@ -10162,7 +10337,7 @@
         {
           "id": 0,
           "title": "重新/往往/偶尔/再次/老",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "她往往先听，再重新确认。",
           "py": "tā wǎng wǎng xiān tīng ， zài chóng xīn què rèn 。",
           "vi": "tần suất"
@@ -10170,7 +10345,7 @@
         {
           "id": 0,
           "title": "故意/互相/相互",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
           "zh": "我们应该互相帮助。",
           "py": "wǒ men yīng gāi hù xiāng bāng zhù 。",
           "vi": "cách thức"
@@ -10182,37 +10357,37 @@
           "lines": [
             [
               "小林",
-              "小林，关于今天的总结经验，继续前进，我们应该先确认什么？",
+              "关于今天的总结经验，继续前进，我们应该先确认什么？",
               "xiǎo lín ， guān yú jīn tiān de zǒng jié jīng yàn ， jì xù qián jìn ， wǒ men yīng gāi xiān què rèn shén me ？",
               "Về 总结经验，继续前进, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "林老师",
-              "林老师，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "lín lǎo shī ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
             [
               "小林",
-              "小林，如果中途出现问题，我们怎么处理？",
+              "如果中途出现问题，我们怎么处理？",
               "xiǎo lín ， rú guǒ zhōng tú chū xiàn wèn tí ， wǒ men zěn me chǔ lǐ ？",
               "Nếu giữa chừng có vấn đề thì chúng ta xử lý thế nào?"
             ],
             [
               "林老师",
-              "林老师，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "lín lǎo shī ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "林老师",
-              "林老师，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "lín lǎo shī ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -10223,13 +10398,13 @@
           "lines": [
             [
               "小林",
-              "小林，我想了解总结经验，继续前进的具体安排。",
+              "我想了解总结经验，继续前进的具体安排。",
               "xiǎo lín ， wǒ xiǎng liǎo jiě zǒng jié jīng yàn ， jì xù qián jìn de jù tǐ ān pái 。",
               "Về 总结经验，继续前进, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "小周",
-              "小周，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "xiǎo zhōu ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -10241,19 +10416,19 @@
             ],
             [
               "小周",
-              "小周，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "xiǎo zhōu ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "小林",
-              "小林，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "xiǎo lín ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "小周",
-              "小周，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "xiǎo zhōu ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -10264,13 +10439,13 @@
           "lines": [
             [
               "王明",
-              "王明，关于总结经验，继续前进，客户刚才提出了一个问题。",
+              "关于总结经验，继续前进，客户刚才提出了一个问题。",
               "wáng míng ， guān yú zǒng jié jīng yàn ， jì xù qián jìn ， kè hù gāng cái tí chū le yí gè wèn tí 。",
               "Về 总结经验，继续前进, trước hết chúng ta nên xác nhận điều gì?"
             ],
             [
               "陈经理",
-              "陈经理，先确认时间和目标，然后再分配任务。",
+              "先确认时间和目标，然后再分配任务。",
               "chén jīng lǐ ， xiān què rèn shí jiān hé mù biāo ， rán hòu zài fēn pèi rèn wù 。",
               "Trước hết hãy xác nhận thời gian và mục tiêu, sau đó phân công nhiệm vụ."
             ],
@@ -10282,19 +10457,19 @@
             ],
             [
               "陈经理",
-              "陈经理，及时说明情况，大家一起找办法。",
+              "及时说明情况，大家一起找办法。",
               "chén jīng lǐ ， jí shí shuō míng qíng kuàng ， dà jiā yì qǐ zhǎo bàn fǎ 。",
               "Hãy báo tình hình kịp thời rồi cùng nhau tìm cách."
             ],
             [
               "王明",
-              "王明，明白了。我会按时完成自己的部分。",
+              "明白了。我会按时完成自己的部分。",
               "wáng míng ， míng bái le 。 wǒ huì àn shí wán chéng zì jǐ de bù fèn 。",
               "Tôi hiểu rồi. Tôi sẽ hoàn thành phần của mình đúng hạn."
             ],
             [
               "陈经理",
-              "陈经理，很好，完成后请再检查一次。",
+              "很好，完成后请再检查一次。",
               "chén jīng lǐ ， hěn hǎo ， wán chéng hòu qǐng zài jiǎn chá yī cì 。",
               "Tốt. Sau khi hoàn thành, hãy kiểm tra lại một lần."
             ]
@@ -10803,6 +10978,14 @@
           "zuòmèng",
           "· mơ"
         ]
+      ],
+      "writingPinyin": [
+        "zhèngshì",
+        "zhèng",
+        "zhèngjiàn",
+        "zhèngmíng",
+        "zhī",
+        "zhīhòu"
       ]
     }
   ]

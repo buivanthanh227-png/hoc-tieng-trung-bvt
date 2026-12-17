@@ -1,0 +1,21 @@
+name: Menu 18 HSK 1-6 QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - qa/menu18-hsk1-6-p0-p1-remediation
+permissions:
+  contents: read
+jobs:
+  hsk-course-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate Menu 18 runtime syntax
+        run: node --check menu18-hsk-course.js
+      - name: Run HSK 1-6 regression and remediation tests
+        run: node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs

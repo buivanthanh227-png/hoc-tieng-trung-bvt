@@ -63,9 +63,9 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 });
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
-  for (const level of [3,4,5,6]) {
-    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217a'));
+  for (const [level,version] of [[3,'b'],[4,'d'],[5,'d'],[6,'d']]) {
+    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217d/);
 });
