@@ -73,10 +73,13 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   }
   assert.match(script, /LEVEL_THEME_STYLE/);
   assert.match(script, /--course-main/);
+  assert.match(script, /function handleCourseClick\(e\)\{e\.stopPropagation\(\)/);
+  assert.doesNotMatch(script, /document\.documentElement\.style\.setProperty\('--red'/);
+  assert.doesNotMatch(script, /tab\.style\.setProperty\('--menu-color'/);
   assert.match(script, /bindLessonButtons\(\)/);
   assert.match(script, /button\.addEventListener\('click',event=>\{event\.preventDefault\(\);event\.stopPropagation\(\);open\(Number\(button\.dataset\.openLesson\)\)/);
   assert.match(script, /data-course-play-all/);
-  assert.match(script, /window\.speakAuto\(/);
+  assert.match(script, /window\.__BVTMenu18Speak\(/);
   assert.match(script, /window\.__BVTMenu18OpenWriting\(/);
   assert.match(script, /data-listen-answer/);
   assert.match(script, /currentRecall\[Number\(input\.dataset\.recall\)\]\[1\]/);
@@ -132,8 +135,37 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
   assert.ok(target.innerHTML.includes('ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC'));
 });
 
+test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
+  const start = script.indexOf('function handleCourseClick(e){');
+  const end = script.indexOf("panel.addEventListener('click',handleCourseClick)", start);
+  assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
+  const invoked = [];
+  let stopped = false;
+  const speaker = {dataset: {speak: '你好'}};
+  const target = {closest(selector) { return selector === '[data-speak]' ? speaker : null; }};
+  const sandbox = {window: {__BVTMenu18Speak(text, button) { invoked.push([text, button]); }}};
+  const event = {target, stopPropagation() { stopped = true; }};
+  vm.runInNewContext(script.slice(start, end) + 'handleCourseClick(event);', {...sandbox, event});
+  assert.equal(stopped, true);
+  assert.equal(invoked.length, 1);
+  assert.equal(invoked[0][0], '你好');
+});
+
+test('HSK 1 lesson 1 has ten sections, with external audio last and no video or English label', () => {
+  assert.match(script, /Array\.from\(\{length:10\}/);
+  assert.ok(script.includes('HSK1.Bài1-10</span> · NGHE – AUDIO BÀI HỌC'));
+  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('HSK1.Bài1-10</span> · NGHE – AUDIO BÀI HỌC'));
+  assert.doesNotMatch(script, /VIDEO \/ HOẠT HÌNH|course-animation|TONGUE TWISTER/);
+});
+
+test('Data-driven HSK lessons put external audio after the quiz', () => {
+  assert.ok(script.indexOf('const quiz=part(10') < script.indexOf("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
+  assert.ok(script.includes('quiz,audio'));
+  assert.doesNotMatch(script, /VIDEO \/ HOẠT HÌNH|course-animation/);
+});
+
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-course-color-sync-20261217c/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-isolated-course-actions-20261217d/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);

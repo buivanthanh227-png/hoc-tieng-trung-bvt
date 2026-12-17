@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217j'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217k'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,25 +35,28 @@ test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
   }
 });
 
-test('Lesson 1 contains Vietnamese learning sections, Bdemy audio, review and quiz', () => {
-  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','ĐIỂM NGÔN NGỮ VÀ LỄ NGHI GIAO TIẾP','BÀI KHÓA','NGHE – AUDIO','VIDEO / HOẠT HÌNH','LUYỆN ĐỌC NHANH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
+test('Lesson 1 contains the approved Vietnamese learning sections and keeps external audio last', () => {
+  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','ĐIỂM NGÔN NGỮ VÀ LỄ NGHI GIAO TIẾP','BÀI KHÓA','NGHE – AUDIO BÀI HỌC','CÂU LUYỆN NÓI NHANH','LUYỆN ĐỌC NHANH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
     assert.ok(script.includes(section), 'Missing lesson section: ' + section);
   }
   assert.ok(script.includes('https://bdemy.co/library/new-hsk-course-1-textbook/read'));
   assert.ok(script.includes('data-check'));
   assert.ok(script.includes('data-answer'));
   assert.ok(script.includes('data-writing'));
+  assert.ok(!script.includes('VIDEO / HOẠT HÌNH NHÂN VẬT'));
 });
 
-test('Lesson parts are labeled by HSK level and lesson, with video last', () => {
-  for (let i = 1; i <= 11; i++) {
+test('HSK 1 Lesson 1 has ten sections with audio last and no video', () => {
+  for (let i = 1; i <= 10; i++) {
     assert.ok(script.includes('HSK1.Bài1-' + i), 'Missing lesson part label ' + i);
     assert.ok(script.includes('data-course-part="' + i + '"'), 'Missing lesson part anchor ' + i);
   }
   assert.ok(script.includes('data-jump-part='));
   assert.ok(script.includes('const LESSON_INDEX='));
   assert.ok(script.includes('AI小语，你好！'));
-  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('VIDEO / HOẠT HÌNH NHÂN VẬT'));
+  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('NGHE – AUDIO BÀI HỌC'));
+  assert.ok(!script.includes('VIDEO / HOẠT HÌNH NHÂN VẬT'));
+  assert.ok(!script.includes('TONGUE TWISTER'));
 });
 
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
@@ -64,7 +67,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217j'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217k'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -82,9 +85,10 @@ test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
   for (const word of ['你好','不客气','您','大家好！','老师，再见！','妈种麻，我放马。','马吃麻，妈骂马。']) assert.ok(script.includes('data-speak="' + word + '"'), 'Missing speech control for ' + word);
 });
 
-test('Lesson 8 validates each answer live and Menu 7 returns to part 9', () => {
+test('Lesson recall validates answers live and Menu 7 returns to the correct lesson section', () => {
   assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
-  assert.ok(script.includes("lesson.querySelector('#course-part-9')?.scrollIntoView"));
+  assert.ok(script.includes("const writingPart=active==='1'&&activeLessonNumber===1?8:9"));
+  assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
 });
 
@@ -100,19 +104,20 @@ test('Lesson 2 offers one full vocabulary audio control and lesson 5 offers one 
   assert.ok(script.includes('data-course-play-all="vocabulary"'));
   for (const label of ['Nghe văn bản 1','Nghe văn bản 2','Nghe văn bản 3']) assert.ok(script.includes(label));
   assert.ok(script.includes('WORDS.map(w=>w[1]).join'));
-  assert.ok(script.includes('window.speakAuto(playText.dataset.coursePlayText,playText)'));
+  assert.ok(script.includes('window.__BVTMenu18Speak(playText.dataset.coursePlayText,playText)'));
 });
 
 test('Lesson 7 offers full-section audio playback', () => {
   assert.ok(script.includes('data-course-play-text="妈种麻，我放马。马吃麻，妈骂马。"'));
 });
 
-test('Lesson header uses a compact light surface with unified readable blue text and larger part navigation labels', () => {
-  assert.ok(script.includes('background:linear-gradient(135deg,#eff6ff,#f8fbff)'));
-  assert.ok(script.includes('color:#1e3a8a!important;-webkit-text-fill-color:#1e3a8a!important'));
-  assert.ok(script.includes('padding:8px 10px;border:1px solid #bfdbfe;border-radius:9px'));
-  assert.ok(script.includes('.course-part-nav button{font-size:12px;min-height:36px}'));
-  assert.ok(script.includes('.course-part-nav button{font-size:11px;padding:6px 2px}'));
+test('Lesson sections use the selected HSK palette rather than one fixed color', () => {
+  assert.ok(script.includes('--course-main'));
+  assert.ok(script.includes('var(--course-main),var(--course-dark)'));
+  assert.ok(script.includes('.course-part-code{color:var(--course-main)}'));
+  assert.ok(script.includes('.course-part-nav button{border-color:var(--course-border);background:var(--course-light);color:var(--course-ink)}'));
+  assert.ok(script.includes('.course-word>div small{color:var(--course-main)}'));
+  assert.ok(script.includes('.course-recall input.correct{border-color:var(--course-main);background:var(--course-light)}'));
 });
 
 test('HSK 1 course contains all 15 lessons and maps all 300 level-one vocabulary IDs exactly once', () => {
