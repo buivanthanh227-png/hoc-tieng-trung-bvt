@@ -52,7 +52,7 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
       SOURCE: 'https://example.test/hsk1',
       SOURCE2: 'https://example.test/hsk2',
       lesson: target,
-      navActions: () => '<div class="course-nav-actions"></div>',
+      navActions: () => '<div class="course-nav-actions"><button data-next-lesson>Bài tiếp theo →</button></div>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
     vm.runInNewContext(renderer, sandbox);
