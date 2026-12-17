@@ -89,8 +89,51 @@ test('Lesson rows are bound to direct click handlers after data load for HSK 1 a
   assert.match(script, /async function open\(n=1\)/);
 });
 
+test('A real HSK 2 lesson click invokes the opener directly', () => {
+  const start = script.indexOf('function bindLessonButtons()');
+  const end = script.indexOf('function choose(', start);
+  assert.ok(start >= 0 && end > start, 'Missing direct lesson-button binder');
+  const opened = [];
+  let handler = null;
+  const button = {
+    dataset: {openLesson: '8'},
+    addEventListener(type, callback) { assert.equal(type, 'click'); handler = callback; }
+  };
+  const sandbox = {
+    list: {querySelectorAll(selector) { assert.equal(selector, '[data-open-lesson]'); return [button]; }},
+    open(number) { opened.push(number); }
+  };
+  vm.runInNewContext(script.slice(start, end) + 'bindLessonButtons();', sandbox);
+  let prevented = false, stopped = false;
+  handler({preventDefault() { prevented = true; }, stopPropagation() { stopped = true; }});
+  assert.deepEqual(opened, [8]);
+  assert.equal(prevented, true);
+  assert.equal(stopped, true);
+});
+
+test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
+  const start = script.indexOf('function renderOtherLesson()');
+  const end = script.indexOf('function render()', start);
+  assert.ok(start >= 0 && end > start, 'Missing generic lesson renderer');
+  const target = {innerHTML: ''};
+  const sandbox = {
+    activeLessonData: course.lessons[0],
+    SOURCE: 'https://bdemy.co/library/new-hsk-course-1-textbook/read',
+    SOURCE2: 'https://bdemy.co/library/new-hsk-course-2-textbook/read',
+    esc(value) { return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); },
+    lesson: target
+  };
+  vm.runInNewContext(script.slice(start, end) + 'renderOtherLesson();', sandbox);
+  for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
+    assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
+  }
+  assert.ok(target.innerHTML.includes('HSK2.Bài1'));
+  assert.ok(target.innerHTML.includes('她请我们吃了北京烤鸭'));
+  assert.ok(target.innerHTML.includes('ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC'));
+});
+
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-clickfix-20261217b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-course-color-sync-20261217c/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
