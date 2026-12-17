@@ -66,17 +66,27 @@ test('Every HSK 2 lesson contains all eleven sections and working-practice data'
   assert.equal(course.lessons.reduce((n,x)=>n+x.words.length,0),200);
 });
 
-test('HSK 2 uses its own purple theme while sharing HSK 1 audio and handwriting handlers', () => {
-  assert.match(script, /#6d28d9/);
-  assert.match(script, /#4c1d95/);
-  assert.match(script, /#f5f3ff/);
-  assert.match(script, /#ddd6fe/);
+test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
+  const expected = {'1':'#6b21a8','2':'#0f766e','3':'#be185d','4':'#4d7c0f','5':'#a21caf','6':'#854d0e','7-9':'#3730a3'};
+  for (const [level, color] of Object.entries(expected)) {
+    assert.match(script, new RegExp("'"+level+"':\\{main:'"+color.replace('#','\\#')+"'"), 'Wrong Menu 1.2 color for HSK '+level);
+  }
+  assert.match(script, /LEVEL_THEME_STYLE/);
+  assert.match(script, /--course-main/);
+  assert.match(script, /bindLessonButtons\(\)/);
+  assert.match(script, /button\.addEventListener\('click',event=>\{event\.preventDefault\(\);event\.stopPropagation\(\);open\(Number\(button\.dataset\.openLesson\)\)/);
   assert.match(script, /data-course-play-all/);
   assert.match(script, /window\.speakAuto\(/);
   assert.match(script, /window\.__BVTMenu18OpenWriting\(/);
   assert.match(script, /data-listen-answer/);
   assert.match(script, /currentRecall\[Number\(input\.dataset\.recall\)\]\[1\]/);
   assert.match(script, /currentQuiz\[Number\(a\.closest/);
+});
+
+test('Lesson rows are bound to direct click handlers after data load for HSK 1 and HSK 2', () => {
+  assert.match(script, /list\.innerHTML=d\.lessons\.map[\s\S]*?bindLessonButtons\(\)/);
+  assert.match(script, /list\.innerHTML=LESSON_INDEX\.map[\s\S]*?bindLessonButtons\(\)/);
+  assert.match(script, /async function open\(n=1\)/);
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
