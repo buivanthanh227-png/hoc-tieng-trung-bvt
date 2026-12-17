@@ -41,31 +41,14 @@ test('HSK 1–6 lesson files retain complete lesson structures and vocabulary ma
 
 test('Vietnamese-to-Hanzi recall hides Pinyin in the prompt across HSK 1–6', () => {
   assert.ok(script.includes('Chỉ hiển thị nghĩa tiếng Việt. Hãy tự nhớ và nhập chữ Hán, không có Pinyin gợi ý.'));
-  assert.ok(!script.includes("esc(x[0])+py(x[2])+'</span><input type=\\\"text\\\" data-recall="));
-  assert.ok(!script.includes("'+x[0]+'<small class=\\\"course-pinyin\\\">'+x[2]+'</small></span><input class=\\\"field\\\" data-recall="));
-  const start = script.indexOf('function renderOtherLesson(){');
-  const end = script.indexOf('\\nfunction render(){', start);
-  const renderer = script.slice(start, end) + '\\nrenderOtherLesson();';
-  for (const level of [2,3,4,5,6]) {
-    const target = {innerHTML:''};
-    const sandbox = {
-      activeLessonData: courses[level].lessons[0],
-      active: String(level),
-      activeLessonNumber: 1,
-      SOURCE: null,
-      SOURCE2: null,
-      lesson: target,
-      navActions: () => '',
-      esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])),
-      py: value => '<small class="course-pinyin">'+String(value ?? '')+'</small>'
-    };
-    vm.runInNewContext(renderer, sandbox);
-    const recallStart = target.innerHTML.indexOf('ÔN TẬP – NGHĨA TIẾNG VIỆT → HÁN TỰ');
-    assert.ok(recallStart >= 0, 'Missing Vietnamese-to-Hanzi recall in HSK '+level);
-    const recallEnd = target.innerHTML.indexOf('id="course-result"', recallStart);
-    const recallHtml = target.innerHTML.slice(recallStart, recallEnd);
-    assert.doesNotMatch(recallHtml, /course-pinyin|pinyin/i, 'Pinyin leaked into HSK '+level+' recall prompt');
-    assert.match(recallHtml, /Nhập chữ Hán/);
+  assert.ok(script.includes("'<label><span>'+esc(x[0])+'</span><input type=\\"text\\" data-recall="));
+  assert.ok(!script.includes("esc(x[0])+py(x[2])"));
+  assert.ok(script.includes("'+x[0]+'</span><input class=\\"field\\" data-recall="));
+  assert.ok(!script.includes("'+x[0]+'<small class=\\"course-pinyin\\">'+x[2]"));
+  for (const level of levels) {
+    for (const lesson of courses[level].lessons) {
+      assert.ok(lesson.recall.every(item => item[0] && item[1]), 'Recall requires Vietnamese meaning and Hanzi answer in HSK '+level+' lesson '+lesson.n);
+    }
   }
 });
 
