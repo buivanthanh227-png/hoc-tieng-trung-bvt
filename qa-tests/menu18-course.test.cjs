@@ -91,7 +91,7 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
   assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
   assert.ok(script.includes("panel.addEventListener('click',event=>{const target=event.target instanceof Element?event.target:event.target?.parentElement;"));
-  assert.ok(script.includes("const openLesson=e.target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
+  assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
 });
 
 
@@ -163,5 +163,5 @@ test('Lesson clicks are not mistaken for level selection because the panel also 
   assert.ok(script.includes("const l=target.closest('#course-levels [data-level]');if(l){choose(l.dataset.level);return;}"));
   assert.ok(!script.includes("const l=target.closest('[data-level]');if(l){choose(l.dataset.level);return;}"));
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
-  assert.ok(script.includes("const target=e.target instanceof Element?e.target:e.target?.parentElement;if(!target)return;"));
+  assert.ok(script.includes("const rawTarget=e.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
 });
