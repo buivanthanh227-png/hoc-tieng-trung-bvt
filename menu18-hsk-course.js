@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const SOURCE='https://bdemy.co/library/new-hsk-course-1-textbook/read';
+const SOURCE='https://bdemy.co/library/new-hsk-course-1-textbook';
 const LEVELS=['1','2','3','4','5','6','7-9'];
 const WORDS=[['147','你好','nǐ hǎo','xin chào'],['26','大家','dàjiā','mọi người'],['71','好','hǎo','tốt, khỏe; được'],['248','学生','xuéshēng','học sinh, sinh viên'],['124','们','men','hậu tố số nhiều'],['107','老师','lǎoshī','thầy giáo, cô giáo'],['150','您','nín','đại từ kính trọng “bạn”'],['148','你们','nǐmen','các bạn'],['241','谢谢','xièxie','cảm ơn'],['14','不客气','bú kèqi','không có gì'],['211','同学','tóngxué','bạn học'],['271','再见','zàijiàn','tạm biệt']];
 const RECALL=[['Xin chào','你好'],['Cảm ơn','谢谢'],['Không có gì','不客气'],['Thầy/cô','老师'],['Các bạn','你们'],['Tạm biệt','再见']];
