@@ -144,7 +144,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
  const play={dataset:{coursePlayAll:'vocabulary'}},write={dataset:{writeWord:'你好'}};
  const listen={dataset:{listenAnswer:'0'},classList:{add(){},remove(){}},closest(s){return s==='[data-listen-question]'?listenNode:null;}};
- const feedback={textContent:''};
+ const feedback={textContent:'',innerHTML:''};
  const listenNode={querySelectorAll(){return[listen];},querySelector(){return feedback;}};
  const cases=[
   ['play all',{'[data-course-play-all]':play}],
@@ -158,6 +158,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
   const event={target,stopped:false,stopPropagation(){this.stopped=true;}};
   const sandbox={
    window:{__BVTMenu18Speak(v){calls.push(['speak',v]);},__BVTMenu18OpenWriting(v){calls.push(['write',v]);}},
+   esc(value){return String(value??'');},
    list,lesson,active:'2',activeLessonNumber:1,activeLessonData:{words:[['301','你好']],listening:{answer:0,why:'Đúng'}},
    writingReturnButton:{textContent:''},currentRecall:[],currentQuiz:[],
    document:{querySelector(){return null;}},choose(){},open(){}
@@ -168,7 +169,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
   assert.equal(lesson.hidden,false,name+' must keep the lesson visible');
  }
  assert.deepEqual(calls,[['speak','你好'],['write','你好']]);
- assert.match(feedback.textContent,/Chính xác/);
+ assert.match(feedback.innerHTML,/Chính xác/);
 });
 
 test('HSK 1 lesson 1 has ten sections, with external audio last and no video or English label', () => {
