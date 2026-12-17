@@ -18,7 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
-  assert.match(script, /document\.addEventListener\('click',event=>\{if\(!panel\.contains\(event\.target\)\)return;[\s\S]*?\},true\)/, 'All course interactions must be isolated in a document capture handler.');
+  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;[\s\S]*?handleCourseClick\(event\);\},true\)/, 'Lesson clicks must be delegated directly on the course panel.');
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
