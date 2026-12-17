@@ -14,7 +14,7 @@ const data = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -61,7 +61,24 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217c'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
+});
+
+
+test('Lesson vocabulary handwriting uses the shared Menu 1.1 writing modal without duplicate speech handlers', () => {
+  assert.ok(script.includes('data-write-word="\'+w[1]+\'"'));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
+  assert.ok(!script.includes('new SpeechSynthesisUtterance(s.dataset.speak)'));
+});
+
+test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
+  for (const word of ['你好','不客气','您','大家好！','老师，再见！','妈种麻，我放马。','马吃麻，妈骂马。']) assert.ok(script.includes('data-speak="' + word + '"'), 'Missing speech control for ' + word);
+});
+
+test('Lesson 8 validates each answer live and Menu 7 returns to part 9', () => {
+  assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
+  assert.ok(script.includes("lesson.querySelector('#course-part-9')?.scrollIntoView"));
+  assert.ok(script.includes('aria-live="polite"'));
 });
