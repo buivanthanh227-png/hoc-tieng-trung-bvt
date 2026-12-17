@@ -170,15 +170,15 @@ test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
   assert.ok(script.includes('AI Xiǎoyǔ, nǐ hǎo!'));
   assert.ok(script.includes('你 (nǐ)'));
   assert.ok(script.includes('学生们 (xuéshengmen)'));
-  assert.ok(script.includes('你、好、老、师、您、们、谢、再、见'));
+  assert.ok(script.includes('你 (nǐ)、好 (hǎo)'));
   assert.ok(script.includes("['Xin chào','你好','nǐ hǎo']"));
   for (const lesson of courseData.lessons) {
     assert.ok(lesson.titlePinyin);
     assert.equal(lesson.goalsPinyin.length, lesson.goals.length);
-    for (const grammar of lesson.grammar) if (/[\\u3400-\\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
+    for (const grammar of lesson.grammar) if (/[\u3400-\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
     for (const dialogue of lesson.dialogues) for (const line of dialogue.lines) {
-      if (/[\\u3400-\\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
-      if (/[\\u3400-\\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
+      if (/[\u3400-\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
+      if (/[\u3400-\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
     }
     assert.ok(lesson.listening.py);
     assert.ok(lesson.reading.py);
