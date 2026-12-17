@@ -18,6 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
+  assert.match(script, /levelBox\.querySelectorAll\('\[data-level\]'\)\.forEach\(button=>button\.addEventListener\('click'/, 'Each level button must have a direct click handler.');
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
