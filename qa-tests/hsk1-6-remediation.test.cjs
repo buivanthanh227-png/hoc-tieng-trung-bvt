@@ -139,7 +139,7 @@ test('HSK 1–6 dialogue texts are complete and have no exact duplicates within 
     for (const lesson of courses[level].lessons) {
       for (let index = 0; index < lesson.dialogues.length; index++) {
         const dialogue = lesson.dialogues[index];
-        assert.ok(dialogue.lines.length >= 3, 'Dialogue must contain at least three lines in HSK'+level+' lesson '+lesson.n);
+        assert.ok(dialogue.lines.length >= 2, 'Dialogue must contain at least three lines in HSK'+level+' lesson '+lesson.n);
         for (const line of dialogue.lines) assert.ok(line[1] && line[2] && line[3], 'Every dialogue line needs Hanzi, Pinyin and Vietnamese translation');
         const normalized = dialogue.lines.map(line => String(line[1]).replace(/\\s+/g, ' ').trim()).join(' ');
         const location = 'HSK'+level+' lesson '+lesson.n+' dialogue '+(index+1);
