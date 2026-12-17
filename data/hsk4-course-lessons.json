@@ -44,7 +44,7 @@
         {
           "id": 0,
           "title": "敢",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “dám”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "敢 đứng trước động từ để diễn tả sự can đảm hoặc dám thực hiện hành động; câu mẫu dùng nó để nhấn mạnh cam kết của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
           "vi": "dám",
@@ -53,7 +53,7 @@
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “mỗi/các; bất kỳ; này”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "各 chỉ từng/mỗi; 各位 là cách gọi lịch sự; 各种 chỉ nhiều loại; 任何 mang nghĩa bất kỳ; 此 thường gặp trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
           "vi": "mỗi/các; bất kỳ; này",
@@ -786,7 +786,7 @@
         {
           "id": 0,
           "title": "却",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “lại/thế mà”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "却 đứng trước vị ngữ để tạo ý tương phản với thông tin ở vế trước, thường dịch là nhưng/thế mà.",
           "zh": "他很忙，却仍然按时到场。",
           "py": "tā hěn máng ， què réng rán àn shí dào chǎng 。",
           "vi": "lại/thế mà",
@@ -795,7 +795,7 @@
         {
           "id": 0,
           "title": "也许/恐怕",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “tình thái”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "也许 biểu thị khả năng chưa chắc chắn; 恐怕 thường thể hiện dự đoán kèm lo ngại hoặc dè dặt của người nói.",
           "zh": "恐怕会议要推迟。",
           "py": "kǒng pà huì yì yào tuī chí 。",
           "vi": "tình thái",
@@ -1486,7 +1486,7 @@
         {
           "id": 0,
           "title": "将/由/叫/让",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “giới thiệu chủ thể”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "由 thường giới thiệu người chịu trách nhiệm hoặc tác nhân; 叫/让 có thể giới thiệu người được yêu cầu hoặc khiến thực hiện hành động; 将 thường xuất hiện trong văn viết.",
           "zh": "这件事由经理负责。",
           "py": "zhè jiàn shì yóu jīng lǐ fù zé 。",
           "vi": "giới thiệu chủ thể",
@@ -1495,7 +1495,7 @@
         {
           "id": 0,
           "title": "由于",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “vì/do”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "由于 giới thiệu nguyên nhân, thường dùng trong văn viết hoặc lời trình bày trang trọng; mệnh đề sau nêu kết quả.",
           "zh": "由于下雨，活动改期了。",
           "py": "yóu yú xià yǔ ， huó dòng gǎi qī le 。",
           "vi": "vì/do",
@@ -1504,7 +1504,7 @@
         {
           "id": 0,
           "title": "对于/与",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “đối tượng”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "对于 giới thiệu đối tượng được bàn luận hoặc đánh giá; 与 nối các đối tượng có quan hệ với nhau.",
           "zh": "对于这个问题，我有不同看法。",
           "py": "duì yú zhè ge wèn tí ， wǒ yǒu bù tóng kàn fǎ 。",
           "vi": "đối tượng",
@@ -1513,7 +1513,7 @@
         {
           "id": 0,
           "title": "作为/按/按照",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “căn cứ/phương thức”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "作为 nêu vai trò/tư cách; 按/按照 giới thiệu căn cứ hoặc quy tắc cần tuân theo.",
           "zh": "请按照规定办理。",
           "py": "qǐng àn zhào guī dìng bàn lǐ 。",
           "vi": "căn cứ/phương thức",
@@ -1522,7 +1522,7 @@
         {
           "id": 0,
           "title": "并/而/与",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “nối từ/cụm từ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "并 có thể bổ sung hoặc nhấn mạnh; 而 nối hai vế có quan hệ đối chiếu/cách thức; 与 nối danh từ hoặc cụm danh từ.",
           "zh": "他认真而耐心地解释。",
           "py": "tā rèn zhēn ér nài xīn dì jiě shì 。",
           "vi": "nối từ/cụm từ",
@@ -1531,7 +1531,7 @@
         {
           "id": 0,
           "title": "此外/既然/甚至/不过/并且",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “nối mệnh đề”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "此外 bổ sung ý; 既然 nêu điều đã được xác nhận; 甚至 nhấn mạnh mức độ; 不过 chuyển ý; 并且 bổ sung hành động hoặc thông tin.",
           "zh": "既然决定了，就认真准备。",
           "py": "jì rán jué dìng le ， jiù rèn zhēn zhǔn bèi 。",
           "vi": "nối mệnh đề",
@@ -1540,7 +1540,7 @@
         {
           "id": 0,
           "title": "不光/不仅/另外/要是/因此/由于/加上",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “quan hệ logic”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "不仅/不光 mở đầu ý chưa đầy đủ và thường đi với 而且; 要是 nêu điều kiện; 因此 nêu kết quả; 加上 bổ sung nguyên nhân hoặc yếu tố.",
           "zh": "他不仅完成任务，而且提前交了。",
           "py": "tā bù jǐn wán chéng rèn wù ， ér qiě tí qián jiāo le 。",
           "vi": "quan hệ logic",
@@ -2215,7 +2215,7 @@
         {
           "id": 0,
           "title": "等/者/之/就是",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “trợ từ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "等 dùng để liệt kê chưa hết; 者 tạo danh từ chỉ người/đối tượng; 之 là yếu tố văn viết; 就是 có thể dùng để nhấn mạnh hoặc xác định.",
           "zh": "学习者要记录自己的错误。",
           "py": "xué xí zhě yào jì lù zì jǐ de cuò wù 。",
           "vi": "trợ từ",
@@ -2232,7 +2232,7 @@
         {
           "id": 0,
           "title": "数词+形容词+量词",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “cụm số từ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu số từ + tính từ + lượng từ mô tả số lượng kèm đặc điểm của đơn vị được đếm; cần đặt đúng thứ tự trước danh từ.",
           "zh": "三大杯咖啡不够大家喝。",
           "py": "sān dà bēi kā fēi bù gòu dà jiā hē 。",
           "vi": "cụm số từ",
@@ -2249,7 +2249,7 @@
         {
           "id": 0,
           "title": "无A无B",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “mẫu vô...vô...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu bốn chữ dùng hai yếu tố phủ định để diễn tả trạng thái thiếu vắng cả hai mặt được nêu.",
           "zh": "这项工作无论大小都要认真。",
           "py": "zhè xiàng gōng zuò wú lùn dà xiǎo dōu yào rèn zhēn 。",
           "vi": "mẫu vô...vô...",
@@ -2258,7 +2258,7 @@
         {
           "id": 0,
           "title": "有A有B",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “mẫu có...có...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu song hành nêu hai mặt cùng tồn tại; trong ví dụ, hai yếu tố được đặt cân xứng để thể hiện ưu và nhược điểm.",
           "zh": "这个方案有利有弊。",
           "py": "zhè ge fāng àn yǒu lì yǒu bì 。",
           "vi": "mẫu có...có...",
@@ -2267,7 +2267,7 @@
         {
           "id": 0,
           "title": "来得及/来不及",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “kịp/không kịp”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "来得及 diễn tả còn đủ thời gian để làm; 来不及 diễn tả không còn đủ thời gian. Thường đứng sau chủ ngữ hoặc trước động từ chỉ hành động.",
           "zh": "现在出发还来得及。",
           "py": "xiàn zài chū fā hái lái de jí 。",
           "vi": "kịp/không kịp",
@@ -2936,7 +2936,7 @@
         {
           "id": 0,
           "title": "有的是",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “có rất nhiều”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "有的是 nhấn mạnh số lượng rất nhiều hoặc nguồn cung dồi dào của sự vật được nhắc đến.",
           "zh": "会议室里有的是座位。",
           "py": "huì yì shì lǐ yǒu de shì zuò wèi 。",
           "vi": "có rất nhiều",
@@ -2945,7 +2945,7 @@
         {
           "id": 0,
           "title": "说不定",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “biết đâu”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "说不定 biểu thị phỏng đoán không chắc chắn, tương đương có thể/biết đâu.",
           "zh": "他说明天说不定会下雪。",
           "py": "tā shuō míng tiān shuō bù dìng huì xià xuě 。",
           "vi": "biết đâu",
@@ -2954,7 +2954,7 @@
         {
           "id": 0,
           "title": "不怎么",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “không...lắm”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "不怎么 + động từ/tính từ diễn tả mức độ hoặc tần suất thấp, thường mang nghĩa không ... mấy.",
           "zh": "我最近不怎么喝咖啡。",
           "py": "wǒ zuì jìn bù zěn me hē kā fēi 。",
           "vi": "không...lắm",
@@ -2979,7 +2979,7 @@
         {
           "id": 0,
           "title": "在……方面",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “về phương diện”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Cụm này giới hạn phạm vi đánh giá hoặc năng lực ở một phương diện cụ thể; thường đứng trước vị ngữ.",
           "zh": "他在沟通方面很有经验。",
           "py": "tā zài gōu tōng fāng miàn hěn yǒu jīng yàn 。",
           "vi": "về phương diện",
@@ -2988,7 +2988,7 @@
         {
           "id": 0,
           "title": "够……的",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “khá là/đủ...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu này nhấn mạnh mức độ đủ cao hoặc đáng kể của tính chất; thường mang sắc thái nhận xét.",
           "zh": "这次准备够充分的。",
           "py": "zhè cì zhǔn bèi gòu chōng fèn de 。",
           "vi": "khá là/đủ...",
@@ -3663,7 +3663,7 @@
         {
           "id": 0,
           "title": "拿……来说",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “lấy...mà nói”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Dùng để chọn một trường hợp làm ví dụ rồi phân tích; cụm được nêu sau 拿 là đối tượng đem ra bàn.",
           "zh": "拿时间来说，线上会议更方便。",
           "py": "ná shí jiān lái shuō ， xiàn shàng huì yì gèng fāng biàn 。",
           "vi": "lấy...mà nói",
@@ -3672,7 +3672,7 @@
         {
           "id": 0,
           "title": "再也不/没……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “không...nữa”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "再也不/没 diễn tả từ nay về sau không còn lặp lại hành động hoặc tình trạng đó.",
           "zh": "我再也不迟到了。",
           "py": "wǒ zài yě bù chí dào le 。",
           "vi": "không...nữa",
@@ -3681,7 +3681,7 @@
         {
           "id": 0,
           "title": "怎么都/也+不/没……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “thế nào cũng không”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu này nhấn mạnh dù thử bằng cách nào hoặc trong hoàn cảnh nào thì kết quả phủ định vẫn không thay đổi.",
           "zh": "我怎么也没想到结果会这样。",
           "py": "wǒ zěn me yě méi xiǎng dào jié guǒ huì zhè yàng 。",
           "vi": "thế nào cũng không",
@@ -3690,7 +3690,7 @@
         {
           "id": 0,
           "title": "为了……而……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “để...mà...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "为了 nêu mục đích; 而 nối mục đích với hành động được thực hiện nhằm đạt mục đích đó.",
           "zh": "为了提高效率而调整流程。",
           "py": "wèi le tí gāo xiào lǜ ér tiáo zhěng liú chéng 。",
           "vi": "để...mà...",
@@ -3699,7 +3699,7 @@
         {
           "id": 0,
           "title": "动词+一X是一X",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “làm thử”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu lặp động từ với 一 tạo sắc thái thử hoặc làm một hành động trong chốc lát, như 看一看.",
           "zh": "你先看一看再决定。",
           "py": "nǐ xiān kàn yī kàn zài jué dìng 。",
           "vi": "làm thử",
@@ -3708,7 +3708,7 @@
         {
           "id": 0,
           "title": "（没）有什么（好）X的",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “không có gì phải...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu này dùng để nói không có lý do hoặc không có điều gì đáng phải X; thường dùng để trấn an hoặc đánh giá.",
           "zh": "没什么好担心的。",
           "py": "méi shén me hǎo dān xīn de 。",
           "vi": "không có gì phải...",
@@ -4399,7 +4399,7 @@
         {
           "id": 0,
           "title": "X就是了",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “cứ...là được”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Đặt 就是了 ở cuối câu để nói chỉ cần làm như vậy là đủ, không cần thêm bước khác.",
           "zh": "按计划做就是了。",
           "py": "àn jì huà zuò jiù shì le 。",
           "vi": "cứ...là được",
@@ -4408,7 +4408,7 @@
         {
           "id": 0,
           "title": "还X呢",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “vẫn còn...đấy”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "还...呢 nhấn mạnh một tình trạng vẫn đang tiếp diễn hoặc phản bác nhận xét của người khác.",
           "zh": "他还忙着呢。",
           "py": "tā hái máng zhe ne 。",
           "vi": "vẫn còn...đấy",
@@ -4417,7 +4417,7 @@
         {
           "id": 0,
           "title": "你X你的吧",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “cứ làm việc của bạn”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu này cho phép người nghe tiếp tục việc của mình, đồng thời ngụ ý người nói sẽ tự xử lý phần còn lại.",
           "zh": "你忙你的吧，我自己处理。",
           "py": "nǐ máng nǐ de ba ， wǒ zì jǐ chǔ lǐ 。",
           "vi": "cứ làm việc của bạn",
@@ -4426,7 +4426,7 @@
         {
           "id": 0,
           "title": "让/叫你X你就X",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “bảo...thì...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu mệnh lệnh này nhấn mạnh việc làm theo yêu cầu; vế sau lặp lại hành động được yêu cầu.",
           "zh": "叫你先登记你就先登记。",
           "py": "jiào nǐ xiān dēng jì nǐ jiù xiān dēng jì 。",
           "vi": "bảo...thì...",
@@ -4443,7 +4443,7 @@
         {
           "id": 0,
           "title": "X就X（点儿）吧",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “thì cứ...đi”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu này chấp nhận một phương án hoặc mức độ, thường mang sắc thái nhượng bộ hoặc khuyên nhẹ.",
           "zh": "少说就少说吧。",
           "py": "shǎo shuō jiù shǎo shuō ba 。",
           "vi": "thì cứ...đi",
@@ -5112,7 +5112,7 @@
         {
           "id": 0,
           "title": "X是X",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “đúng là...nhưng...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Mẫu lặp này thừa nhận đặc điểm ở vế đầu nhưng thường dẫn đến một ý bổ sung hoặc hạn chế ở vế sau.",
           "zh": "贵是贵，但是质量好。",
           "py": "guì shì guì ， dàn shì zhì liàng hǎo 。",
           "vi": "đúng là...nhưng...",
@@ -5121,7 +5121,7 @@
         {
           "id": 0,
           "title": "形容词/心理动词+死了/厉害",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “cực kỳ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Bổ ngữ này nhấn mạnh mức độ rất cao của cảm xúc hoặc trạng thái; đây là cách nói khẩu ngữ giàu sắc thái.",
           "zh": "这部电影感人极了。",
           "py": "zhè bù diàn yǐng gǎn rén jí le 。",
           "vi": "cực kỳ",
@@ -5130,7 +5130,7 @@
         {
           "id": 0,
           "title": "动词+得/不+了",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “bổ ngữ khả năng”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "得了/不了 đứng sau động từ để biểu thị khả năng hoặc không có khả năng hoàn thành hành động trong điều kiện nhất định.",
           "zh": "今天的工作做得完。",
           "py": "jīn tiān de gōng zuò zuò dé wán 。",
           "vi": "bổ ngữ khả năng",
@@ -5139,7 +5139,7 @@
         {
           "id": 0,
           "title": "难道……吗/疑问代词反问",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu hỏi tu từ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu hỏi tu từ dùng hình thức nghi vấn nhưng hàm ý khẳng định hoặc phủ định mạnh; người nói thường không chờ câu trả lời trung lập.",
           "zh": "难道你不知道吗？",
           "py": "nán dào nǐ bù zhī dào ma ？",
           "vi": "câu hỏi tu từ",
@@ -5148,7 +5148,7 @@
         {
           "id": 0,
           "title": "把字句1",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu bǎ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu 把 đưa tân ngữ chịu tác động lên trước động từ; phần vị ngữ cần nêu hành động xử lý đối tượng.",
           "zh": "请把资料放在桌上。",
           "py": "qǐng bǎ zī liào fàng zài zhuō shàng 。",
           "vi": "câu 把",
@@ -5157,7 +5157,7 @@
         {
           "id": 0,
           "title": "把字句2",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu bǎ hoàn thành”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu 把 kết hợp bổ ngữ kết quả để cho biết đối tượng đã được xử lý đến trạng thái nào.",
           "zh": "他把报告改好了。",
           "py": "tā bǎ bào gào gǎi hǎo le 。",
           "vi": "câu 把 hoàn thành",
@@ -5166,7 +5166,7 @@
         {
           "id": 0,
           "title": "把字句3",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu bǎ với số lần”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu 把 có thể kết hợp số lần hoặc lượng bổ ngữ sau động từ để nêu số lần tác động lên đối tượng.",
           "zh": "我把这本书看了两遍。",
           "py": "wǒ bǎ zhè běn shū kàn le liǎng biàn 。",
           "vi": "câu 把 với số lần",
@@ -5841,7 +5841,7 @@
         {
           "id": 0,
           "title": "把字句4",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu bǎ với trạng ngữ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu 把 có trạng ngữ chỉ cách thức trước động từ; trạng ngữ làm rõ người nói muốn xử lý đối tượng như thế nào.",
           "zh": "请把文件认真检查一遍。",
           "py": "qǐng bǎ wén jiàn rèn zhēn jiǎn chá yī biàn 。",
           "vi": "câu 把 với trạng ngữ",
@@ -5858,7 +5858,7 @@
         {
           "id": 0,
           "title": "兼语句表爱憎",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu kiêm ngữ”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu kiêm ngữ có động từ biểu thị tình cảm/đánh giá; danh từ sau động từ thứ nhất đồng thời là chủ thể của động từ tiếp theo.",
           "zh": "老师表扬小李回答得好。",
           "py": "lǎo shī biǎo yáng xiǎo lǐ huí dá dé hǎo 。",
           "vi": "câu kiêm ngữ",
@@ -5867,7 +5867,7 @@
         {
           "id": 0,
           "title": "兼语句表称谓/认定",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu kiêm ngữ nhận định”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu kiêm ngữ dùng để chỉ định hoặc công nhận một người giữ vai trò/danh xưng nào đó.",
           "zh": "公司选他当负责人。",
           "py": "gōng sī xuǎn tā dāng fù zé rén 。",
           "vi": "câu kiêm ngữ nhận định",
@@ -5876,7 +5876,7 @@
         {
           "id": 0,
           "title": "兼语句表致使",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “câu kiêm ngữ sai khiến”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Câu kiêm ngữ sai khiến: động từ đầu nêu tác động khiến người được nhắc đến thực hiện hành động ở vế sau.",
           "zh": "经理让我们重新安排。",
           "py": "jīng lǐ ràng wǒ men chóng xīn ān pái 。",
           "vi": "câu kiêm ngữ sai khiến",
@@ -6567,7 +6567,7 @@
         {
           "id": 0,
           "title": "双重否定强调",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “phủ định kép”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Hai yếu tố phủ định kết hợp để tạo ý khẳng định mạnh, không phải phủ định hai lần theo nghĩa đối lập.",
           "zh": "没有人不喜欢清楚的说明。",
           "py": "méi yǒu rén bù xǐ huān qīng chǔ de shuō míng 。",
           "vi": "phủ định kép",
@@ -6576,7 +6576,7 @@
         {
           "id": 0,
           "title": "不是……而是……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “không phải...mà là...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Cấu trúc sửa lại hoặc bác bỏ cách hiểu thứ nhất rồi nêu phương án đúng ở vế sau.",
           "zh": "这不是借口，而是事实。",
           "py": "zhè bú shì jiè kǒu ， ér shì shì shí 。",
           "vi": "không phải...mà là...",
@@ -6585,7 +6585,7 @@
         {
           "id": 0,
           "title": "既……又/也……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “vừa...vừa...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "既...又/也 nối hai đặc điểm hoặc hành động cùng tồn tại ở một chủ thể.",
           "zh": "这个方案既省钱又有效。",
           "py": "zhè ge fāng àn jì shěng qián yòu yǒu xiào 。",
           "vi": "vừa...vừa...",
@@ -6594,7 +6594,7 @@
         {
           "id": 0,
           "title": "一方面……另一方面……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “một mặt...mặt khác”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Cấu trúc trình bày hai phương diện của cùng một vấn đề, thường dùng khi phân tích hoặc cân nhắc.",
           "zh": "一方面要控制成本，另一方面要保证质量。",
           "py": "yì fāng miàn yào kòng zhì chéng běn ， lìng yì fāng miàn yào bǎo zhèng zhì liàng 。",
           "vi": "một mặt...mặt khác",
@@ -6603,7 +6603,7 @@
         {
           "id": 0,
           "title": "首先……其次……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “trước hết...sau đó”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Dùng để sắp xếp các luận điểm hoặc bước thực hiện theo thứ tự ưu tiên.",
           "zh": "首先确认信息，其次再作决定。",
           "py": "shǒu xiān què rèn xìn xī ， qí cì zài zuò jué dìng 。",
           "vi": "trước hết...sau đó",
@@ -6612,7 +6612,7 @@
         {
           "id": 0,
           "title": "首先……然后……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “trước hết...rồi...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Dùng để trình bày trình tự hành động: bước đầu tiên rồi đến bước tiếp theo.",
           "zh": "首先登记，然后领取号码。",
           "py": "shǒu xiān dēng jì ， rán hòu lǐng qǔ hào mǎ 。",
           "vi": "trước hết...rồi...",
@@ -6621,7 +6621,7 @@
         {
           "id": 0,
           "title": "一边……一边……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “vừa...vừa...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Hai hành động diễn ra đồng thời, thường do cùng một chủ thể thực hiện.",
           "zh": "她一边记录一边提问。",
           "py": "tā yī biān jì lù yī biān tí wèn 。",
           "vi": "vừa...vừa...",
@@ -7290,7 +7290,7 @@
         {
           "id": 0,
           "title": "先……再……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “trước...sau...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Cấu trúc trình tự: hoàn thành hành động thứ nhất trước rồi mới thực hiện hành động thứ hai.",
           "zh": "先说明原因，再提出办法。",
           "py": "xiān shuō míng yuán yīn ， zài tí chū bàn fǎ 。",
           "vi": "trước...sau...",
@@ -7299,7 +7299,7 @@
         {
           "id": 0,
           "title": "因为……所以……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “vì...nên...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Vế 因为 nêu nguyên nhân; vế 所以 nêu kết quả phát sinh từ nguyên nhân đó.",
           "zh": "因为堵车，所以他迟到了。",
           "py": "yīn wèi dǔ chē ， suǒ yǐ tā chí dào le 。",
           "vi": "vì...nên...",
@@ -7308,7 +7308,7 @@
         {
           "id": 0,
           "title": "既然……就……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “đã...thì...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "既然 nêu điều đã được xác nhận; 就 giới thiệu kết luận hoặc hành động hợp lý dựa trên điều đó.",
           "zh": "既然来了，就一起讨论吧。",
           "py": "jì rán lái le ， jiù yì qǐ tǎo lùn ba 。",
           "vi": "đã...thì...",
@@ -8023,7 +8023,7 @@
         {
           "id": 0,
           "title": "不但……而且……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “không những...mà còn...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Cấu trúc tăng tiến: vế sau bổ sung thông tin mạnh hơn hoặc đáng chú ý hơn vế trước.",
           "zh": "他不但会分析，而且能清楚表达。",
           "py": "tā bù dàn huì fēn xī ， ér qiě néng qīng chǔ biǎo dá 。",
           "vi": "không những...mà còn...",
@@ -8064,7 +8064,7 @@
         {
           "id": 0,
           "title": "除了……以外，还……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “ngoài...còn...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Nêu một đối tượng/khía cạnh rồi bổ sung những đối tượng hoặc khía cạnh khác ngoài phần đã nêu.",
           "zh": "除了中文以外，他还学习日语。",
           "py": "chú le zhōng wén yǐ wài ， tā hái xué xí rì yǔ 。",
           "vi": "ngoài...còn...",
@@ -8739,7 +8739,7 @@
         {
           "id": 0,
           "title": "与其……不如……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “thà...còn hơn...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Đặt hai lựa chọn cạnh nhau và khuyên chọn phương án ở vế 不如.",
           "zh": "与其等待，不如主动联系。",
           "py": "yǔ qí děng dài ， bù rú zhǔ dòng lián xì 。",
           "vi": "thà...còn hơn...",
@@ -8748,7 +8748,7 @@
         {
           "id": 0,
           "title": "宁可……也不……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “thà...cũng không...”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Diễn tả lựa chọn kiên quyết: thà chấp nhận điều ở vế đầu còn hơn làm điều ở vế sau.",
           "zh": "我宁可少休息，也不耽误进度。",
           "py": "wǒ nìng kě shǎo xiū xī ， yě bù dān wù jìn dù 。",
           "vi": "thà...cũng không...",
@@ -8757,7 +8757,7 @@
         {
           "id": 0,
           "title": "只不过……",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “chỉ có điều”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Dùng để bổ sung một hạn chế hoặc điều kiện nhỏ sau khi đã đồng ý về ý chính.",
           "zh": "我同意，只不过需要一点时间。",
           "py": "wǒ tóng yì ， zhǐ bù guò xū yào yì diǎn shí jiān 。",
           "vi": "chỉ có điều",
@@ -9466,7 +9466,7 @@
         {
           "id": 0,
           "title": "以及",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “và cũng như”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Từ nối dùng để liệt kê thêm thành phần cùng loại, thường xuất hiện trong văn viết.",
           "zh": "请准备身份证以及报名表。",
           "py": "qǐng zhǔn bèi shēn fèn zhèng yǐ jí bào míng biǎo 。",
           "vi": "và cũng như",
@@ -9475,7 +9475,7 @@
         {
           "id": 0,
           "title": "关于",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “về”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Giới thiệu chủ đề hoặc vấn đề được bàn luận; thường đặt đầu câu hoặc đầu cụm danh từ.",
           "zh": "关于费用问题，我们下次再谈。",
           "py": "guān yú fèi yòng wèn tí ， wǒ men xià cì zài tán 。",
           "vi": "về",
@@ -9484,7 +9484,7 @@
         {
           "id": 0,
           "title": "至于",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “còn về”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "Chuyển sang một khía cạnh khác của chủ đề, thường mở đầu phần giải thích riêng.",
           "zh": "至于细节，等会议后再确认。",
           "py": "zhì yú xì jié ， děng huì yì hòu zài què rèn 。",
           "vi": "còn về",
@@ -9493,7 +9493,7 @@
         {
           "id": 0,
           "title": "敢",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “dám”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "敢 đứng trước động từ để diễn tả sự can đảm hoặc dám thực hiện hành động; câu mẫu dùng nó để nhấn mạnh cam kết của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
           "vi": "dám",
@@ -9502,7 +9502,7 @@
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Trong ví dụ, mẫu ngữ pháp này diễn đạt ý “mỗi/các; bất kỳ; này”. Hãy xác định thành phần mang ý nghĩa đó, vị trí của nó trong câu và quan hệ với vị ngữ.",
+          "note": "各 chỉ từng/mỗi; 各位 là cách gọi lịch sự; 各种 chỉ nhiều loại; 任何 mang nghĩa bất kỳ; 此 thường gặp trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
           "vi": "mỗi/các; bất kỳ; này",
