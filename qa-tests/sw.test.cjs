@@ -235,7 +235,7 @@ test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
   assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu18-hsk1-all-lessons-20261217f/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
-  assert.match(SOURCE, /'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261217f'/);
+  assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261217f'/);
   assert.match(SOURCE, /skipWaiting/);
   assert.match(SOURCE, /clients\.claim/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|bvt-ai-chat-widget-runtime/);
