@@ -195,18 +195,18 @@ test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing sec
   for (const lesson of course.lessons) {
     assert.ok(lesson.titlePinyin);
     assert.equal(lesson.goalsPinyin.length, lesson.goals.length);
-    for (const grammar of lesson.grammar) if (/[\\u3400-\\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
+    for (const grammar of lesson.grammar) if (/[\u3400-\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
     for (const dialogue of lesson.dialogues) for (const line of dialogue.lines) {
-      if (/[\\u3400-\\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
-      if (/[\\u3400-\\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
+      if (/[\u3400-\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
+      if (/[\u3400-\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
     }
     assert.ok(lesson.listening.py);
     assert.ok(lesson.reading.py);
     for (const item of lesson.recall) assert.ok(item[2]);
     for (let i=0;i<lesson.writing.length;i++) assert.ok(lesson.writingPinyin[i]);
     for (const question of lesson.quiz) {
-      if (/[\\u3400-\\u9fff]/.test(question[0] || '')) assert.ok(question[4]);
-      for (let i=0;i<question[1].length;i++) if (/[\\u3400-\\u9fff]/.test(question[1][i] || '')) assert.ok(question[5][i]);
+      if (/[\u3400-\u9fff]/.test(question[0] || '')) assert.ok(question[4]);
+      for (let i=0;i<question[1].length;i++) if (/[\u3400-\u9fff]/.test(question[1][i] || '')) assert.ok(question[5][i]);
     }
   }
 });
