@@ -53,7 +53,7 @@ test('HSK 2, 4, 5 and 6 pronunciation examples explicitly teach the selected hea
 });
 
 test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6', () => {
-  const banned = /Câu mẫu sử dụng từ vựng bài học|Câu mẫu tự viết|Chú ý nhịp và trọng âm trong cụm|Dùng để liên kết ý và diễn đạt chính xác|Cấu trúc được diễn giải trong ngữ cảnh lập luận|Cấu trúc cần nhớ: xác định thành phần/;
+  const banned = /Câu mẫu sử dụng từ vựng bài học|Câu mẫu tự viết|Chú ý nhịp và trọng âm trong cụm|Dùng để liên kết ý và diễn đạt chính xác|Cấu trúc được diễn giải trong ngữ cảnh lập luận|Cấu trúc cần nhớ: xác định thành phần|Trong ví dụ, mẫu ngữ pháp này/;
   for (const level of [2,4,5,6]) {
     for (const lesson of courses[level].lessons) {
       for (const item of lesson.pronunciation) assert.doesNotMatch(JSON.stringify(item), banned);
