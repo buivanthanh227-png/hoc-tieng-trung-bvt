@@ -52,29 +52,32 @@
         {
           "id": 0,
           "title": "了 biểu thị hành động đã hoàn thành",
-          "note": "了 đặt sau động từ để đánh dấu hành động đã xảy ra/hoàn tất; trong câu này, 请我们吃 là hành động được hoàn thành.",
+          "note": "le đặt sau động từ để đánh dấu hành động đã xảy ra/hoàn tất; trong câu này, qǐng我们吃 là hành động được hoàn thành.",
           "zh": "她请我们吃了北京烤鸭。",
           "py": "Tā qǐng wǒmen chī le Běijīng kǎoyā.",
           "vi": "đã mời chúng tôi ăn vịt quay Bắc Kinh",
-          "titlePinyin": "le"
+          "titlePinyin": "le",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "已经 + cụm vị ngữ + 了",
-          "note": "已经 nhấn mạnh việc đã xảy ra; 了 ở cuối câu đánh dấu tình trạng mới hoặc sự việc đã hoàn tất.",
+          "note": "yǐjīng nhấn mạnh việc đã xảy ra; le ở cuối câu đánh dấu tình trạng mới hoặc sự việc đã hoàn tất.",
           "zh": "她已经到北京了。",
           "py": "Tā yǐjīng dào Běijīng le.",
           "vi": "đã đến Bắc Kinh rồi",
-          "titlePinyin": ""
+          "titlePinyin": "",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "有时 + vị ngữ",
-          "note": "有时 là phó từ chỉ tần suất, nghĩa là đôi khi; thường đứng trước cụm vị ngữ.",
+          "note": "yǒushí là phó từ chỉ tần suất, nghĩa là đôi khi; thường đứng trước cụm vị ngữ.",
           "zh": "我有时不太懂她的意思。",
           "py": "Wǒ yǒushí bú tài dǒng tā de yìsi.",
           "vi": "đôi khi không hiểu ý của cô ấy",
-          "titlePinyin": ""
+          "titlePinyin": "",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -451,29 +454,32 @@
         {
           "id": 0,
           "title": "离 + địa điểm + 远/近",
-          "note": "离 đặt giữa chủ thể và mốc địa điểm để nói khoảng cách; 远 diễn tả xa.",
+          "note": "lí đặt giữa chủ thể và mốc địa điểm để nói khoảng cách; yuǎn diễn tả xa.",
           "zh": "公交车站离北大很远。",
           "py": "Gōngjiāochē zhàn lí běi dà hěn yuǎn.",
           "vi": "bến xe buýt cách Đại học Bắc Kinh rất xa",
-          "titlePinyin": ""
+          "titlePinyin": "",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "还是……吧",
-          "note": "还是……吧 dùng để đề xuất hoặc khuyên chọn một phương án; 吧 làm câu nhẹ và tự nhiên hơn.",
+          "note": "háishì……吧 dùng để đề xuất hoặc khuyên chọn một phương án; 吧 làm câu nhẹ và tự nhiên hơn.",
           "zh": "我们还是打车去吧。",
           "py": "Wǒmen háishi dǎchē qù ba.",
           "vi": "hay là đi taxi nhé",
-          "titlePinyin": "hái shì ... ba"
+          "titlePinyin": "hái shì ... ba",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "别 + động từ",
-          "note": "别 đứng trước động từ để đưa ra lời nhắc hoặc yêu cầu không làm việc gì.",
+          "note": "bié đứng trước động từ để đưa ra lời nhắc hoặc yêu cầu không làm việc gì.",
           "zh": "别忘了带门票。",
           "py": "Bié wàng le dài ménpiào.",
           "vi": "đừng quên mang vé vào cửa",
-          "titlePinyin": "bié"
+          "titlePinyin": "bié",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -868,20 +874,22 @@
         {
           "id": 0,
           "title": "想 + động từ",
-          "note": "想 đứng trước động từ để diễn đạt mong muốn hoặc dự định làm việc gì.",
+          "note": "xiǎng đứng trước động từ để diễn đạt mong muốn hoặc dự định làm việc gì.",
           "zh": "我想去西安旅游。",
           "py": "Wǒ xiǎng qù xī ān lǚyóu.",
           "vi": "muốn đi du lịch Tây An",
-          "titlePinyin": "xiǎng"
+          "titlePinyin": "xiǎng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "为什么 + câu hỏi",
-          "note": "为什么 dùng để hỏi nguyên nhân; thường đứng trước phần vị ngữ được hỏi.",
+          "note": "为shénme dùng để hỏi nguyên nhân; thường đứng trước phần vị ngữ được hỏi.",
           "zh": "你为什么这么累？",
           "py": "Nǐ wèi shénme zhème lèi?",
           "vi": "vì sao bạn mệt như vậy",
-          "titlePinyin": "wèi shén me"
+          "titlePinyin": "wèi shén me",
+          "notePinyin": ""
         },
         {
           "id": 0,
@@ -1267,29 +1275,32 @@
         {
           "id": 0,
           "title": "因为……所以……",
-          "note": "因为 giới thiệu nguyên nhân, 所以 giới thiệu kết quả; hai vế phải thể hiện quan hệ nhân quả rõ ràng.",
+          "note": "yīnwèi giới thiệu nguyên nhân, suǒyǐ giới thiệu kết quả; hai vế phải thể hiện quan hệ nhân quả rõ ràng.",
           "zh": "因为这件衣服是红色的，所以我想试一试。",
           "py": "Yīnwèi zhè jiàn yīfu shì hóngsè de, suǒyǐ wǒ xiǎng shì yī shì.",
           "vi": "vì chiếc áo màu đỏ nên tôi muốn thử",
-          "titlePinyin": "yīn wèi ... suǒ yǐ ..."
+          "titlePinyin": "yīn wèi ... suǒ yǐ ...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "的 danh từ hóa",
-          "note": "的 có thể đứng sau tính từ/màu sắc để thay cho danh từ đã biết, nghĩa là “cái/người ...”.",
+          "note": "de có thể đứng sau tính từ/màu sắc để thay cho danh từ đã biết, nghĩa là “cái/người ...”.",
           "zh": "你穿白色的很好看。",
           "py": "Nǐ chuān báisè de hěn hǎokàn.",
           "vi": "cái màu trắng bạn mặc trông rất đẹp",
-          "titlePinyin": "de"
+          "titlePinyin": "de",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "比 + đối tượng + 更 + tính từ",
-          "note": "比 dùng để so sánh hai đối tượng; 更 đứng trước tính từ để nhấn mạnh mức độ cao hơn.",
+          "note": "bǐ dùng để so sánh hai đối tượng; gèng đứng trước tính từ để nhấn mạnh mức độ cao hơn.",
           "zh": "绿色比黑色更漂亮吗？",
           "py": "Lǜsè bǐ hēisè gèng piàoliang ma?",
           "vi": "màu xanh còn đẹp hơn màu đen",
-          "titlePinyin": "bǐ ... gèng"
+          "titlePinyin": "bǐ ... gèng",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -1666,20 +1677,22 @@
         {
           "id": 0,
           "title": "第一次 + hành động",
-          "note": "第一次 đặt trước động từ để nói về lần đầu tiên thực hiện một việc.",
+          "note": "dìyīcì đặt trước động từ để nói về lần đầu tiên thực hiện một việc.",
           "zh": "我第一次去中国朋友家。",
           "py": "Wǒ dì yí cì qù Zhōngguó péngyou jiā.",
           "vi": "lần đầu đến nhà bạn Trung Quốc",
-          "titlePinyin": "dì yī cì"
+          "titlePinyin": "dì yī cì",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "在 + địa điểm + động từ",
-          "note": "在 giới thiệu nơi hành động diễn ra; cụm địa điểm thường đứng trước động từ.",
+          "note": "zài giới thiệu nơi hành động diễn ra; cụm địa điểm thường đứng trước động từ.",
           "zh": "爷爷奶奶在楼上等我们。",
           "py": "Yéye nǎinai zài lóu shàng děng wǒmen.",
           "vi": "ông bà đang đợi chúng tôi ở tầng trên",
-          "titlePinyin": "zài"
+          "titlePinyin": "zài",
+          "notePinyin": ""
         },
         {
           "id": 0,
@@ -2083,29 +2096,32 @@
         {
           "id": 0,
           "title": "祝 + người + lời chúc",
-          "note": "祝 dùng để gửi lời chúc; theo sau là người nhận lời chúc và nội dung chúc mừng.",
+          "note": "zhù dùng để gửi lời chúc; theo sau là người nhận lời chúc và nội dung chúc mừng.",
           "zh": "祝你生日快乐！",
           "py": "Zhù nǐ shēngrì kuàilè!",
           "vi": "chúc bạn sinh nhật vui vẻ",
-          "titlePinyin": "zhù"
+          "titlePinyin": "zhù",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "请 + động từ",
-          "note": "请 đứng trước động từ để đưa ra lời mời hoặc yêu cầu lịch sự.",
+          "note": "qǐng đứng trước động từ để đưa ra lời mời hoặc yêu cầu lịch sự.",
           "zh": "请打开蛋糕旁边的礼物。",
           "py": "Qǐng dǎkāi dàngāo pángbiān de lǐwù.",
           "vi": "hãy mở món quà bên cạnh chiếc bánh",
-          "titlePinyin": "qǐng"
+          "titlePinyin": "qǐng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "是……的 nhấn mạnh thông tin",
-          "note": "是……的 dùng để nhấn mạnh một khía cạnh của sự việc đã xảy ra, chẳng hạn người thực hiện hoặc cách thức.",
+          "note": "是……de dùng để nhấn mạnh một khía cạnh của sự việc đã xảy ra, chẳng hạn người thực hiện hoặc cách thức.",
           "zh": "这张画是我自己画的。",
           "py": "Zhè zhāng huà shì wǒ zìjǐ huà de.",
           "vi": "bức tranh này là do tôi tự vẽ",
-          "titlePinyin": "shì ... de"
+          "titlePinyin": "shì ... de",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -2476,11 +2492,12 @@
         {
           "id": 0,
           "title": "động từ + 得 + bổ ngữ mức độ",
-          "note": "得 nối động từ với bổ ngữ đánh giá mức độ/kết quả; 很好 mô tả cách chơi bóng rổ.",
+          "note": "de nối động từ với bổ ngữ đánh giá mức độ/kết quả; 很好 mô tả cách chơi bóng rổ.",
           "zh": "他篮球打得很好。",
           "py": "Tā lánqiú dǎ de hěn hǎo.",
           "vi": "chơi bóng rổ rất giỏi",
-          "titlePinyin": "de"
+          "titlePinyin": "de",
+          "notePinyin": ""
         },
         {
           "id": 0,
@@ -2494,11 +2511,12 @@
         {
           "id": 0,
           "title": "有什么 + danh từ",
-          "note": "有什么 dùng để hỏi người nghe có/sở hữu điều gì; danh từ đứng sau 有什么.",
+          "note": "有shénme dùng để hỏi người nghe có/sở hữu điều gì; danh từ đứng sau 有shénme.",
           "zh": "你有什么爱好？",
           "py": "Nǐ yǒu shénme àihào?",
           "vi": "bạn có sở thích gì",
-          "titlePinyin": "yǒu shén me"
+          "titlePinyin": "yǒu shén me",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -2887,20 +2905,22 @@
         {
           "id": 0,
           "title": "虽然……但是……",
-          "note": "虽然 nêu tình huống nhượng bộ, 但是 dẫn ra ý trái với điều người nghe có thể dự đoán.",
+          "note": "suīrán nêu tình huống nhượng bộ, dànshì dẫn ra ý trái với điều người nghe có thể dự đoán.",
           "zh": "虽然你忘了，但是我记得。",
           "py": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
           "vi": "mặc dù bạn quên nhưng tôi vẫn nhớ",
-          "titlePinyin": "suī rán ... dàn shì ..."
+          "titlePinyin": "suī rán ... dàn shì ...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "A 比 B + tính từ",
-          "note": "比 nối hai đối tượng để so sánh; tính từ đứng sau B nêu tiêu chí so sánh.",
+          "note": "bǐ nối hai đối tượng để so sánh; tính từ đứng sau B nêu tiêu chí so sánh.",
           "zh": "左边的手表比右边的便宜。",
           "py": "Zuǒbian de shǒubiǎo bǐ yòubian de piányi.",
           "vi": "đồng hồ bên trái rẻ hơn đồng hồ bên phải",
-          "titlePinyin": "bǐ"
+          "titlePinyin": "bǐ",
+          "notePinyin": ""
         },
         {
           "id": 0,
@@ -3298,29 +3318,32 @@
         {
           "id": 0,
           "title": "去 + động từ",
-          "note": "去 đứng trước động từ để diễn đạt việc đi đến đâu đó nhằm thực hiện hành động.",
+          "note": "qù đứng trước động từ để diễn đạt việc đi đến đâu đó nhằm thực hiện hành động.",
           "zh": "我去买杯奶茶。",
           "py": "Wǒ qù mǎi bēi nǎichá.",
           "vi": "đi mua một cốc trà sữa",
-          "titlePinyin": "qù"
+          "titlePinyin": "qù",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "在 + địa điểm + 方位词",
-          "note": "在 giới thiệu địa điểm; 方位词 như 旁边 cho biết vị trí tương đối của sự vật.",
+          "note": "zài giới thiệu địa điểm; 方wèi词 như 旁边 cho biết vị trí tương đối của sự vật.",
           "zh": "咖啡店在学校旁边。",
           "py": "Kāfēi diàn zài xuéxiào pángbiān.",
           "vi": "quán cà phê ở bên cạnh trường học",
-          "titlePinyin": "zài"
+          "titlePinyin": "zài",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "从 + địa điểm + cụm hành động",
-          "note": "从 giới thiệu điểm xuất phát; cụm hành động phía sau mô tả lộ trình hoặc hướng di chuyển.",
+          "note": "cóng giới thiệu điểm xuất phát; cụm hành động phía sau mô tả lộ trình hoặc hướng di chuyển.",
           "zh": "从这里走路过去很近。",
           "py": "Cóng zhèlǐ zǒulù guòqù hěn jìn.",
           "vi": "đi bộ từ đây qua đó rất gần",
-          "titlePinyin": "cóng"
+          "titlePinyin": "cóng",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -3697,29 +3720,32 @@
         {
           "id": 0,
           "title": "快要/就要……了",
-          "note": "快要/就要……了 diễn tả sự việc sắp xảy ra trong tương lai gần.",
+          "note": "kuàiyào/jiùyào……le diễn tả sự việc sắp xảy ra trong tương lai gần.",
           "zh": "考试就要开始了。",
           "py": "Kǎoshì jiù yào kāishǐ le.",
           "vi": "kỳ thi sắp bắt đầu rồi",
-          "titlePinyin": "kuài yào / jiù yào ... le"
+          "titlePinyin": "kuài yào / jiù yào ... le",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "把 + tân ngữ + động từ + vị trí",
-          "note": "把 đưa đối tượng chịu tác động lên trước động từ; phần sau nêu cách xử lý hoặc vị trí đặt đối tượng.",
+          "note": "bǎ đưa đối tượng chịu tác động lên trước động từ; phần sau nêu cách xử lý hoặc vị trí đặt đối tượng.",
           "zh": "请把本子和笔放在桌子上。",
           "py": "Qǐng bǎ běnzi hé bǐ fàng zài zhuōzi shàng.",
           "vi": "hãy đặt vở và bút lên bàn",
-          "titlePinyin": "bǎ"
+          "titlePinyin": "bǎ",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "động từ + 错 + 了",
-          "note": "错 đứng sau động từ để chỉ kết quả làm sai; 了 đánh dấu sự việc đã xảy ra.",
+          "note": "cuò đứng sau động từ để chỉ kết quả làm sai; le đánh dấu sự việc đã xảy ra.",
           "zh": "这道题我做错了。",
           "py": "Zhè dào tí wǒ zuò cuò le.",
           "vi": "tôi đã làm sai câu hỏi này",
-          "titlePinyin": "cuò ... le"
+          "titlePinyin": "cuò ... le",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -4096,29 +4122,32 @@
         {
           "id": 0,
           "title": "最 + động từ/tính từ",
-          "note": "最 đứng trước vị ngữ để biểu thị mức cao nhất trong phạm vi so sánh.",
+          "note": "zuì đứng trước vị ngữ để biểu thị mức cao nhất trong phạm vi so sánh.",
           "zh": "我最喜欢吃中国菜。",
           "py": "Wǒ zuì xǐhuan chī Zhōngguó cài.",
           "vi": "thích ăn món Trung Quốc nhất",
-          "titlePinyin": "zuì"
+          "titlePinyin": "zuì",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "经常 + động từ",
-          "note": "经常 là phó từ tần suất, đứng trước động từ để nói về thói quen thường xuyên.",
+          "note": "jīngcháng là phó từ tần suất, đứng trước động từ để nói về thói quen thường xuyên.",
           "zh": "他经常运动，身体很好。",
           "py": "Tā jīngcháng yùndòng, shēntǐ hěn hǎo.",
           "vi": "anh ấy thường xuyên tập thể thao",
-          "titlePinyin": "jīng cháng"
+          "titlePinyin": "jīng cháng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "……的时候",
-          "note": "的时候 đặt sau từ/cụm chỉ thời gian hoặc mệnh đề, nghĩa là “khi/lúc ...”.",
+          "note": "de时候 đặt sau từ/cụm chỉ thời gian hoặc mệnh đề, nghĩa là “khi/lúc ...”.",
           "zh": "头疼的时候要多休息。",
           "py": "Tóu téng de shíhou yào duō xiūxi.",
           "vi": "khi đau đầu thì nên nghỉ ngơi nhiều",
-          "titlePinyin": "... de shí hou"
+          "titlePinyin": "... de shí hou",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -4495,29 +4524,32 @@
         {
           "id": 0,
           "title": "A 比 B + tính từ + 多了",
-          "note": "比 tạo cấu trúc so sánh; 多了 đặt sau tính từ để nhấn mạnh chênh lệch đáng kể.",
+          "note": "bǐ tạo cấu trúc so sánh; duōle đặt sau tính từ để nhấn mạnh chênh lệch đáng kể.",
           "zh": "这里比北京冷多了。",
           "py": "Zhèlǐ bǐ Běijīng lěng duō le.",
           "vi": "ở đây lạnh hơn Bắc Kinh nhiều",
-          "titlePinyin": "bǐ ... duō le"
+          "titlePinyin": "bǐ ... duō le",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "现在 + trạng thái + 了",
-          "note": "现在 xác định thời điểm hiện tại; 了 ở cuối câu cho biết trạng thái đã thay đổi.",
+          "note": "现zài xác định thời điểm hiện tại; le ở cuối câu cho biết trạng thái đã thay đổi.",
           "zh": "外面现在晴了。",
           "py": "Wàimiàn xiànzài qíng le.",
           "vi": "bên ngoài bây giờ đã nắng lên",
-          "titlePinyin": "xiàn zài ... le"
+          "titlePinyin": "xiàn zài ... le",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "小时候 + hành động/trạng thái",
-          "note": "小时候 là cụm thời gian chỉ thời thơ ấu, thường đứng đầu câu hoặc trước vị ngữ.",
+          "note": "xiǎoshíhou là cụm thời gian chỉ thời thơ ấu, thường đứng đầu câu hoặc trước vị ngữ.",
           "zh": "我小时候住在这座楼里。",
           "py": "Wǒ xiǎoshíhou zhù zài zhè zuò lóu lǐ.",
           "vi": "hồi nhỏ tôi sống trong tòa nhà này",
-          "titlePinyin": "xiǎo shí hou"
+          "titlePinyin": "xiǎo shí hou",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -4888,20 +4920,22 @@
         {
           "id": 0,
           "title": "爱上 + đối tượng",
-          "note": "爱上 diễn tả bắt đầu có tình cảm/yêu thích đối với một đối tượng hoặc hoạt động.",
+          "note": "àishàng diễn tả bắt đầu có tình cảm/yêu thích đối với một đối tượng hoặc hoạt động.",
           "zh": "我们爱上中文课。",
           "py": "Wǒmen ài shàng Zhōngwén kè.",
           "vi": "chúng tôi đã yêu thích giờ học tiếng Trung",
-          "titlePinyin": "ài shàng"
+          "titlePinyin": "ài shàng",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "告诉 + người nghe + nội dung",
-          "note": "告诉 là động từ hai tân ngữ: người nhận thông tin đứng sau động từ, tiếp theo là nội dung được thông báo.",
+          "note": "gàosu là động từ hai tân ngữ: người nhận thông tin đứng sau động từ, tiếp theo là nội dung được thông báo.",
           "zh": "老师告诉我们一个好消息。",
           "py": "Lǎoshī gàosu wǒmen yí ge hǎo xiāoxi.",
           "vi": "thầy giáo báo cho chúng tôi một tin vui",
-          "titlePinyin": "gào sù"
+          "titlePinyin": "gào sù",
+          "notePinyin": ""
         },
         {
           "id": 0,
@@ -5281,29 +5315,32 @@
         {
           "id": 0,
           "title": "多 + tính từ + 啊",
-          "note": "多 đứng trước tính từ trong câu cảm thán để nhấn mạnh mức độ; 啊 làm sắc thái cảm thán rõ hơn.",
+          "note": "duō đứng trước tính từ trong câu cảm thán để nhấn mạnh mức độ; a làm sắc thái cảm thán rõ hơn.",
           "zh": "一个人过年多没意思啊。",
           "py": "Yí ge rén guònián duō méi yìsi a.",
           "vi": "đón Tết một mình thật vô vị biết bao",
-          "titlePinyin": "duō ... a"
+          "titlePinyin": "duō ... a",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "位 là lượng từ lịch sự",
-          "note": "位 là lượng từ dùng khi đếm người với sắc thái lịch sự, thường dùng trong giao tiếp trang trọng.",
+          "note": "wèi là lượng từ dùng khi đếm người với sắc thái lịch sự, thường dùng trong giao tiếp trang trọng.",
           "zh": "前面那位先生姓王。",
           "py": "Qiánmiàn nà wèi xiānsheng xìng wáng.",
           "vi": "vị tiên sinh phía trước họ Vương",
-          "titlePinyin": "wèi"
+          "titlePinyin": "wèi",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "在 + địa điểm + động từ",
-          "note": "在 giới thiệu nơi hành động diễn ra; cụm địa điểm đứng trước động từ.",
+          "note": "zài giới thiệu nơi hành động diễn ra; cụm địa điểm đứng trước động từ.",
           "zh": "孩子们在房子里跳舞。",
           "py": "Háizi men zài fángzi lǐ tiàowǔ.",
           "vi": "bọn trẻ đang nhảy múa trong nhà",
-          "titlePinyin": "zài"
+          "titlePinyin": "zài",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -5683,20 +5720,22 @@
         {
           "id": 0,
           "title": "从 + điểm xuất phát + 去 + điểm đến",
-          "note": "从 giới thiệu nơi xuất phát; 去 dẫn đến địa điểm đích.",
+          "note": "cóng giới thiệu nơi xuất phát; qù dẫn đến địa điểm đích.",
           "zh": "我们从机场坐车去颐和园。",
           "py": "Wǒmen cóng jīchǎng zuò chē qù Yíhéyuán.",
           "vi": "chúng tôi đi xe từ sân bay đến Di Hòa Viên",
-          "titlePinyin": "cóng ... qù ..."
+          "titlePinyin": "cóng ... qù ...",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "的 chỉ sở hữu/liên hệ",
-          "note": "的 đứng sau cụm bổ nghĩa để liên kết với danh từ được lược bỏ khi danh từ đã rõ trong ngữ cảnh.",
+          "note": "de đứng sau cụm bổ nghĩa để liên kết với danh từ được lược bỏ khi danh từ đã rõ trong ngữ cảnh.",
           "zh": "这张机票是明天的。",
           "py": "Zhè zhāng jīpiào shì míngtiān de.",
           "vi": "vé máy bay này là vé ngày mai",
-          "titlePinyin": "de"
+          "titlePinyin": "de",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
