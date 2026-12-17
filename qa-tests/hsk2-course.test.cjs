@@ -80,7 +80,7 @@ test('HSK 2 uses its own purple theme while sharing HSK 1 audio and handwriting 
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-all-lessons-20261217a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk2-clickfix-20261217b/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
