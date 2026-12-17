@@ -34,7 +34,7 @@ test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
 });
 
 test('Lesson 1 contains Vietnamese learning sections, Bdemy audio, review and quiz', () => {
-  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','NGỮ PHÁP VÀ CÁCH DÙNG','BÀI KHÓA','NGHE – AUDIO','VIDEO / HOẠT HÌNH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
+  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','ĐIỂM NGÔN NGỮ VÀ LỄ NGHI GIAO TIẾP','BÀI KHÓA','NGHE – AUDIO','VIDEO / HOẠT HÌNH','LUYỆN ĐỌC NHANH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
     assert.ok(script.includes(section), 'Missing lesson section: ' + section);
   }
   assert.ok(script.includes('https://bdemy.co/library/new-hsk-course-1-textbook/read'));
