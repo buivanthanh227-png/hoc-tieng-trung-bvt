@@ -158,7 +158,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
  const play={dataset:{coursePlayAll:'vocabulary'}},write={dataset:{writeWord:'你好'}};
- const listen={dataset:{listenAnswer:'0'},classList:{add(){}}};
+ const listen={dataset:{listenAnswer:'0'},classList:{add(){},remove(){}}};
  const feedback={textContent:''};
  const listenNode={querySelectorAll(){return[listen];},querySelector(){return feedback;}};
  const cases=[
