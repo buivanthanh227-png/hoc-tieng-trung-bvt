@@ -42,5 +42,5 @@ Before inspecting or changing application code, read:
 - Use deep teal `#0F766E` / `#115E59` / pale `#ECFDF5`; do not recolor the other 17 menus.
 - Preserve all existing menus. Provide HSK 1–6 and HSK 7–9; only HSK 1 – Lesson 01 is implemented now. Other levels must show a clear not-yet-prepared state.
 - Lesson title `AI小语，你好！` – `Xin chào, AI Tiểu Ngữ!`; map vocabulary to exact IDs in `data/hsk-3.0-cti-2026-12-05.json` and never change that dataset for this feature.
-- Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook/read` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
+- Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
 - Distinguish audio from the future animation placeholder. Reuse the Menu 7 writing tool.
