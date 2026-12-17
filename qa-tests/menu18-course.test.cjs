@@ -43,6 +43,23 @@ test('Lesson 1 contains Vietnamese learning sections, Bdemy audio, review and qu
   assert.ok(script.includes('data-writing'));
 });
 
+test('Lesson parts are labeled by HSK level and lesson, with video last', () => {
+  for (let i = 1; i <= 11; i++) {
+    assert.ok(script.includes('HSK1.Bài1-' + i), 'Missing lesson part label ' + i);
+    assert.ok(script.includes('data-course-part="' + i + '"'), 'Missing lesson part anchor ' + i);
+  }
+  assert.ok(script.includes('data-jump-part='));
+  assert.ok(script.includes('HSK1.Bài1-1 · AI小语，你好！'));
+  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('VIDEO / HOẠT HÌNH NHÂN VẬT'));
+});
+
+test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
+  assert.ok(script.includes('course-return-btn'));
+  assert.ok(script.includes('← Quay lại HSK1.Bài1'));
+  assert.ok(script.includes("tab.click();lesson.hidden=false"));
+  assert.ok(script.includes("if(writingReturnButton)writingReturnButton.hidden=false"));
+});
+
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
   assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
