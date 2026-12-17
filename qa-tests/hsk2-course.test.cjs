@@ -18,7 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
-  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
+  assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
@@ -76,7 +76,7 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   assert.match(script, /function handleCourseClick\(e\)\{e\.stopPropagation\(\)/);
   assert.doesNotMatch(script, /document\.documentElement\.style\.setProperty\('--red'/);
   assert.doesNotMatch(script, /tab\.style\.setProperty\('--menu-color'/);
-  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
+  assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
   assert.doesNotMatch(script, /bindLessonButtons\(\)/);
   assert.match(script, /data-course-play-all/);
   assert.match(script, /window\.__BVTMenu18Speak\(/);
@@ -89,7 +89,7 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
 test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', () => {
   assert.match(script, /function handleCourseClick\(e\)\{/);
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
-  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
+  assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
   assert.doesNotMatch(script, /bindLessonButtons/);
   assert.doesNotMatch(script, /lesson\.addEventListener\('click'/);
 });
@@ -104,20 +104,25 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
     SOURCE: 'https://bdemy.co/library/new-hsk-course-1-textbook/read',
     SOURCE2: 'https://bdemy.co/library/new-hsk-course-2-textbook/read',
     esc(value) { return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); },
-    lesson: target
+    lesson: target,
+    active: '2',
+    navActions() { return '<div class="course-nav-actions"><button data-back>back</button><button data-next-lesson>next</button></div>'; }
   };
   vm.runInNewContext(script.slice(start, end) + 'renderOtherLesson();', sandbox);
   for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
     assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
   }
   assert.ok(target.innerHTML.includes('HSK2.Bài1'));
+  assert.ok(target.innerHTML.includes('Tā qǐng wǒmen chī le Běijīng kǎoyā'));
+  assert.ok(target.innerHTML.includes('Wáng lǎoshī'));
+  assert.ok(target.innerHTML.includes('Bài tiếp theo →'));
   assert.ok(target.innerHTML.includes('她请我们吃了北京烤鸭'));
   assert.ok(target.innerHTML.includes('ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC'));
 });
 
 test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
   const start = script.indexOf('function handleCourseClick(e){');
-  const end = script.indexOf("panel.addEventListener('click',event=>{const rawTarget=event.target", start);
+  const end = script.indexOf("window.addEventListener('click',event=>{const rawTarget=event.target", start);
   assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
   const invoked = [];
   let stopped = false;
@@ -133,7 +138,7 @@ test('Menu 18 pronunciation actions stay inside the course and do not bubble to 
 
 test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const start=script.indexOf('function handleCourseClick(e){');
- const end=script.indexOf("panel.addEventListener('click',event=>{const rawTarget=event.target",start);
+ const end=script.indexOf("window.addEventListener('click',event=>{const rawTarget=event.target",start);
  assert.ok(start>=0&&end>start);
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
@@ -180,8 +185,28 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-lesson-selector-fix-20261217c/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk12-pinyin-next-20261217d/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
+});
+
+test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing section', () => {
+  for (const lesson of course.lessons) {
+    assert.ok(lesson.titlePinyin);
+    assert.equal(lesson.goalsPinyin.length, lesson.goals.length);
+    for (const grammar of lesson.grammar) if (/[\\u3400-\\u9fff]/.test(grammar.zh || '')) assert.ok(grammar.py);
+    for (const dialogue of lesson.dialogues) for (const line of dialogue.lines) {
+      if (/[\\u3400-\\u9fff]/.test(line[0] || '')) assert.ok(line[4]);
+      if (/[\\u3400-\\u9fff]/.test(line[1] || '')) assert.ok(line[2]);
+    }
+    assert.ok(lesson.listening.py);
+    assert.ok(lesson.reading.py);
+    for (const item of lesson.recall) assert.ok(item[2]);
+    for (let i=0;i<lesson.writing.length;i++) assert.ok(lesson.writingPinyin[i]);
+    for (const question of lesson.quiz) {
+      if (/[\\u3400-\\u9fff]/.test(question[0] || '')) assert.ok(question[4]);
+      for (let i=0;i<question[1].length;i++) if (/[\\u3400-\\u9fff]/.test(question[1][i] || '')) assert.ok(question[5][i]);
+    }
+  }
 });
