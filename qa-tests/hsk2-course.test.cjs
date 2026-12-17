@@ -76,7 +76,7 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   assert.match(script, /function handleCourseClick\(e\)\{e\.stopPropagation\(\)/);
   assert.doesNotMatch(script, /document\.documentElement\.style\.setProperty\('--red'/);
   assert.doesNotMatch(script, /tab\.style\.setProperty\('--menu-color'/);
-  assert.match(script, /document\.addEventListener\('click',event=>\{if\(!panel\.contains\(event\.target\)\)return/);
+  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;/);
   assert.doesNotMatch(script, /bindLessonButtons\(\)/);
   assert.match(script, /data-course-play-all/);
   assert.match(script, /window\.__BVTMenu18Speak\(/);
@@ -117,7 +117,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
 
 test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
   const start = script.indexOf('function handleCourseClick(e){');
-  const end = script.indexOf("document.addEventListener('click',event=>{if(!panel.contains(event.target))return", start);
+  const end = script.indexOf("panel.addEventListener('click',event=>{const target=event.target instanceof Element", start);
   assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
   const invoked = [];
   let stopped = false;
@@ -133,7 +133,7 @@ test('Menu 18 pronunciation actions stay inside the course and do not bubble to 
 
 test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const start=script.indexOf('function handleCourseClick(e){');
- const end=script.indexOf("document.addEventListener('click',event=>{if(!panel.contains(event.target))return",start);
+ const end=script.indexOf("panel.addEventListener('click',event=>{const target=event.target instanceof Element",start);
  assert.ok(start>=0&&end>start);
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
