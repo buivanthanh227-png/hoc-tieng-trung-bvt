@@ -18,7 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
-  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;[\s\S]*?handleCourseClick\(event\);\},true\)/, 'Lesson clicks must be delegated directly on the course panel.');
+  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;[\s\S]*?handleCourseClick\(event\);\},true\)/, 'Lesson clicks must be delegated directly on the course panel.');
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
@@ -88,7 +88,7 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
 
 test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', () => {
   assert.match(script, /function handleCourseClick\(e\)\{/);
-  assert.match(script, /const openLesson=e\.target\.closest\('\[data-open-lesson\]'\);if\(openLesson\)\{open\(Number\(openLesson\.dataset\.openLesson\)\);return;\}/);
+  assert.match(script, /const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}/);
   assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;/);
   assert.doesNotMatch(script, /bindLessonButtons/);
   assert.doesNotMatch(script, /lesson\.addEventListener\('click'/);
