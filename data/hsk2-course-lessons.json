@@ -52,7 +52,7 @@
         {
           "id": 0,
           "title": "了 biểu thị hành động đã hoàn thành",
-          "note": "le đặt sau động từ để đánh dấu hành động đã xảy ra/hoàn tất; trong câu này, qǐng我们吃 là hành động được hoàn thành.",
+          "note": "le đặt sau động từ để đánh dấu hành động đã xảy ra/hoàn tất; trong câu này, qǐngwǒ menchī là hành động được hoàn thành.",
           "zh": "她请我们吃了北京烤鸭。",
           "py": "Tā qǐng wǒmen chī le Běijīng kǎoyā.",
           "vi": "đã mời chúng tôi ăn vịt quay Bắc Kinh",
@@ -464,7 +464,7 @@
         {
           "id": 0,
           "title": "还是……吧",
-          "note": "háishì……吧 dùng để đề xuất hoặc khuyên chọn một phương án; 吧 làm câu nhẹ và tự nhiên hơn.",
+          "note": "háishì……ba dùng để đề xuất hoặc khuyên chọn một phương án; ba làm câu nhẹ và tự nhiên hơn.",
           "zh": "我们还是打车去吧。",
           "py": "Wǒmen háishi dǎchē qù ba.",
           "vi": "hay là đi taxi nhé",
@@ -884,7 +884,7 @@
         {
           "id": 0,
           "title": "为什么 + câu hỏi",
-          "note": "为shénme dùng để hỏi nguyên nhân; thường đứng trước phần vị ngữ được hỏi.",
+          "note": "shénme dùng để hỏi nguyên nhân; thường đứng trước phần vị ngữ được hỏi.",
           "zh": "你为什么这么累？",
           "py": "Nǐ wèi shénme zhème lèi?",
           "vi": "vì sao bạn mệt như vậy",
@@ -894,11 +894,12 @@
         {
           "id": 0,
           "title": "……以后 + hành động",
-          "note": "以后 đặt sau mốc thời gian hoặc sự việc, nghĩa là sau khi; phần hành động tiếp theo xảy ra sau mốc đó.",
+          "note": "đặt sau mốc thời gian hoặc sự việc, nghĩa là sau khi; phần hành động tiếp theo xảy ra sau mốc đó.",
           "zh": "我回来以后给你打电话。",
           "py": "Wǒ huílái yǐhòu gěi nǐ dǎ diànhuà.",
           "vi": "sau khi tôi về sẽ gọi điện cho bạn",
-          "titlePinyin": "... yǐ hòu"
+          "titlePinyin": "... yǐ hòu",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -1697,11 +1698,12 @@
         {
           "id": 0,
           "title": "động từ + 好",
-          "note": "好 đứng sau động từ để biểu thị việc chuẩn bị hoặc hoàn thành đạt trạng thái tốt.",
+          "note": "đứng sau động từ để biểu thị việc chuẩn bị hoặc hoàn thành đạt trạng thái tốt.",
           "zh": "礼物准备好了吗？",
           "py": "Lǐwù zhǔnbèi hǎo le ma?",
           "vi": "quà đã chuẩn bị xong chưa",
-          "titlePinyin": "hǎo"
+          "titlePinyin": "hǎo",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -2116,7 +2118,7 @@
         {
           "id": 0,
           "title": "是……的 nhấn mạnh thông tin",
-          "note": "是……de dùng để nhấn mạnh một khía cạnh của sự việc đã xảy ra, chẳng hạn người thực hiện hoặc cách thức.",
+          "note": "……de dùng để nhấn mạnh một khía cạnh của sự việc đã xảy ra, chẳng hạn người thực hiện hoặc cách thức.",
           "zh": "这张画是我自己画的。",
           "py": "Zhè zhāng huà shì wǒ zìjǐ huà de.",
           "vi": "bức tranh này là do tôi tự vẽ",
@@ -2492,7 +2494,7 @@
         {
           "id": 0,
           "title": "động từ + 得 + bổ ngữ mức độ",
-          "note": "de nối động từ với bổ ngữ đánh giá mức độ/kết quả; 很好 mô tả cách chơi bóng rổ.",
+          "note": "de nối động từ với bổ ngữ đánh giá mức độ/kết quả; hěn mô tả cách chơi bóng rổ.",
           "zh": "他篮球打得很好。",
           "py": "Tā lánqiú dǎ de hěn hǎo.",
           "vi": "chơi bóng rổ rất giỏi",
@@ -2502,16 +2504,17 @@
         {
           "id": 0,
           "title": "也 + động từ",
-          "note": "也 đứng trước động từ/cụm vị ngữ để bổ sung một hành động hoặc đặc điểm tương tự.",
+          "note": "đứng trước động từ/cụm vị ngữ để bổ sung một hành động hoặc đặc điểm tương tự.",
           "zh": "我每天跑步，也喜欢游泳。",
           "py": "Wǒ měi tiān pǎobù, yě xǐhuan yóuyǒng.",
           "vi": "mỗi ngày chạy bộ và cũng thích bơi",
-          "titlePinyin": "yě"
+          "titlePinyin": "yě",
+          "notePinyin": ""
         },
         {
           "id": 0,
           "title": "有什么 + danh từ",
-          "note": "有shénme dùng để hỏi người nghe có/sở hữu điều gì; danh từ đứng sau 有shénme.",
+          "note": "shénme dùng để hỏi người nghe có/sở hữu điều gì; danh từ đứng sau shénme.",
           "zh": "你有什么爱好？",
           "py": "Nǐ yǒu shénme àihào?",
           "vi": "bạn có sở thích gì",
@@ -2925,11 +2928,12 @@
         {
           "id": 0,
           "title": "很 + tính từ",
-          "note": "很 đứng trước tính từ để làm vị ngữ miêu tả mức độ/đặc điểm; trong câu này 很有意思 nghĩa là rất thú vị.",
+          "note": "hěn đứng trước tính từ để làm vị ngữ miêu tả mức độ/đặc điểm; trong câu này hěn nghĩa là rất thú vị.",
           "zh": "这部爱情片很有意思。",
           "py": "Zhè bù àiqíng piàn hěn yǒu yìsi.",
           "vi": "bộ phim tình cảm này rất thú vị",
-          "titlePinyin": "hěn"
+          "titlePinyin": "hěn",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -3328,7 +3332,7 @@
         {
           "id": 0,
           "title": "在 + địa điểm + 方位词",
-          "note": "zài giới thiệu địa điểm; 方wèi词 như 旁边 cho biết vị trí tương đối của sự vật.",
+          "note": "zài giới thiệu địa điểm; wèi như cho biết vị trí tương đối của sự vật.",
           "zh": "咖啡店在学校旁边。",
           "py": "Kāfēi diàn zài xuéxiào pángbiān.",
           "vi": "quán cà phê ở bên cạnh trường học",
@@ -4142,7 +4146,7 @@
         {
           "id": 0,
           "title": "……的时候",
-          "note": "de时候 đặt sau từ/cụm chỉ thời gian hoặc mệnh đề, nghĩa là “khi/lúc ...”.",
+          "note": "de đặt sau từ/cụm chỉ thời gian hoặc mệnh đề, nghĩa là “khi/lúc ...”.",
           "zh": "头疼的时候要多休息。",
           "py": "Tóu téng de shíhou yào duō xiūxi.",
           "vi": "khi đau đầu thì nên nghỉ ngơi nhiều",
@@ -4534,7 +4538,7 @@
         {
           "id": 0,
           "title": "现在 + trạng thái + 了",
-          "note": "现zài xác định thời điểm hiện tại; le ở cuối câu cho biết trạng thái đã thay đổi.",
+          "note": "zài xác định thời điểm hiện tại; le ở cuối câu cho biết trạng thái đã thay đổi.",
           "zh": "外面现在晴了。",
           "py": "Wàimiàn xiànzài qíng le.",
           "vi": "bên ngoài bây giờ đã nắng lên",
@@ -4940,11 +4944,12 @@
         {
           "id": 0,
           "title": "……以后 + hành động",
-          "note": "以后 đặt sau mốc thời gian/sự việc để nói hành động diễn ra sau đó.",
+          "note": "đặt sau mốc thời gian/sự việc để nói hành động diễn ra sau đó.",
           "zh": "下课以后我想上网。",
           "py": "Xiàkè yǐhòu wǒ xiǎng shàngwǎng.",
           "vi": "sau giờ học tôi muốn lên mạng",
-          "titlePinyin": "... yǐ hòu"
+          "titlePinyin": "... yǐ hòu",
+          "notePinyin": ""
         }
       ],
       "dialogues": [
@@ -5711,11 +5716,12 @@
         {
           "id": 0,
           "title": "再 + động từ",
-          "note": "再 đứng trước động từ để nói hành động sẽ được thực hiện thêm một lần trong tương lai.",
+          "note": "đứng trước động từ để nói hành động sẽ được thực hiện thêm một lần trong tương lai.",
           "zh": "我想再去一次中国。",
           "py": "Wǒ xiǎng zài qù yí cì Zhōngguó.",
           "vi": "muốn lại đến Trung Quốc một lần nữa",
-          "titlePinyin": "zài"
+          "titlePinyin": "zài",
+          "notePinyin": ""
         },
         {
           "id": 0,
