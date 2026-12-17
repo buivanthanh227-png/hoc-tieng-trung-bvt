@@ -157,3 +157,11 @@ test('All lesson data is stored separately from protected HSK source snapshots',
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
   assert.ok(!script.includes('data/hsk-grammar-3.0-cti-2026-12-10.json'));
 });
+
+
+test('Lesson clicks are not mistaken for level selection because the panel also carries data-level for its theme', () => {
+  assert.ok(script.includes("const l=target.closest('#course-levels [data-level]');if(l){choose(l.dataset.level);return;}"));
+  assert.ok(!script.includes("const l=target.closest('[data-level]');if(l){choose(l.dataset.level);return;}"));
+  assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
+  assert.ok(script.includes("const target=e.target instanceof Element?e.target:e.target?.parentElement;if(!target)return;"));
+});
