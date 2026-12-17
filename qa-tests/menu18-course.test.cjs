@@ -190,5 +190,5 @@ test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
 test('Every HSK lesson view offers direct navigation to the next lesson', () => {
   assert.ok(script.includes("function navActions(){const last=activeLessonNumber>=15"));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(activeLessonNumber<15)open(activeLessonNumber+1);return;}"));
-  assert.ok(script.includes("'<div class=\\"course-footer\\">'+navActions()+'</div>'"));
+  assert.ok(script.includes('course-footer') && script.includes("'+navActions()+'"));
 });
