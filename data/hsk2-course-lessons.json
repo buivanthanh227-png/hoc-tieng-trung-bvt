@@ -51,30 +51,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "đã/hoàn thành với 了",
-          "note": "Trong ví dụ “她请我们吃了北京烤鸭。”, mẫu “đã/hoàn thành với 了” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "了 biểu thị hành động đã hoàn thành",
+          "note": "了 đặt sau động từ để đánh dấu hành động đã xảy ra/hoàn tất; trong câu này, 请我们吃 là hành động được hoàn thành.",
           "zh": "她请我们吃了北京烤鸭。",
           "py": "Tā qǐng wǒmen chī le Běijīng kǎoyā.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "le"
+          "vi": "đã mời chúng tôi ăn vịt quay Bắc Kinh",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "请 + người + động từ",
-          "note": "Trong ví dụ “她已经到北京了。”, mẫu “请 + người + động từ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "已经 + cụm vị ngữ + 了",
+          "note": "已经 nhấn mạnh việc đã xảy ra; 了 ở cuối câu đánh dấu tình trạng mới hoặc sự việc đã hoàn tất.",
           "zh": "她已经到北京了。",
           "py": "Tā yǐjīng dào Běijīng le.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "qǐng"
+          "vi": "đã đến Bắc Kinh rồi",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "给 + người + nội dung",
-          "note": "Trong ví dụ “我有时不太懂她的意思。”, mẫu “给 + người + nội dung” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "有时 + vị ngữ",
+          "note": "有时 là phó từ chỉ tần suất, nghĩa là đôi khi; thường đứng trước cụm vị ngữ.",
           "zh": "我有时不太懂她的意思。",
           "py": "Wǒ yǒushí bú tài dǒng tā de yìsi.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "gěi"
+          "vi": "đôi khi không hiểu ý của cô ấy",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -450,30 +450,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "还是……吧 đưa ra đề xuất",
-          "note": "Trong ví dụ “公交车站离北大很远。”, mẫu “还是……吧 đưa ra đề xuất” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "离 + địa điểm + 远/近",
+          "note": "离 đặt giữa chủ thể và mốc địa điểm để nói khoảng cách; 远 diễn tả xa.",
           "zh": "公交车站离北大很远。",
           "py": "Gōngjiāochē zhàn lí běi dà hěn yuǎn.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "háishi ba"
+          "vi": "bến xe buýt cách Đại học Bắc Kinh rất xa",
+          "titlePinyin": ""
+        },
+        {
+          "id": 0,
+          "title": "还是……吧",
+          "note": "还是……吧 dùng để đề xuất hoặc khuyên chọn một phương án; 吧 làm câu nhẹ và tự nhiên hơn.",
+          "zh": "我们还是打车去吧。",
+          "py": "Wǒmen háishi dǎchē qù ba.",
+          "vi": "hay là đi taxi nhé",
+          "titlePinyin": ""
         },
         {
           "id": 0,
           "title": "别 + động từ",
-          "note": "Trong ví dụ “我们还是打车去吧。”, mẫu “别 + động từ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
-          "zh": "我们还是打车去吧。",
-          "py": "Wǒmen háishi dǎchē qù ba.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "bié"
-        },
-        {
-          "id": 0,
-          "title": "số lượng lớn với 万",
-          "note": "Trong ví dụ “别忘了带门票。”, mẫu “số lượng lớn với 万” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "别 đứng trước động từ để đưa ra lời nhắc hoặc yêu cầu không làm việc gì.",
           "zh": "别忘了带门票。",
           "py": "Bié wàng le dài ménpiào.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "wàn"
+          "vi": "đừng quên mang vé vào cửa",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -868,29 +868,29 @@
         {
           "id": 0,
           "title": "想 + động từ",
-          "note": "Trong ví dụ “我想去西安旅游。”, mẫu “想 + động từ” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "想 đứng trước động từ để diễn đạt mong muốn hoặc dự định làm việc gì.",
           "zh": "我想去西安旅游。",
           "py": "Wǒ xiǎng qù xī ān lǚyóu.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "xiǎng"
+          "vi": "muốn đi du lịch Tây An",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "bổ ngữ kết quả 完",
-          "note": "Trong ví dụ “你为什么这么累？”, mẫu “bổ ngữ kết quả 完” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "为什么 + câu hỏi",
+          "note": "为什么 dùng để hỏi nguyên nhân; thường đứng trước phần vị ngữ được hỏi.",
           "zh": "你为什么这么累？",
           "py": "Nǐ wèi shénme zhème lèi?",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "wán"
+          "vi": "vì sao bạn mệt như vậy",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "自己 nhấn mạnh bản thân",
-          "note": "Trong ví dụ “我回来以后给你打电话。”, mẫu “自己 nhấn mạnh bản thân” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "……以后 + hành động",
+          "note": "以后 đặt sau mốc thời gian hoặc sự việc, nghĩa là sau khi; phần hành động tiếp theo xảy ra sau mốc đó.",
           "zh": "我回来以后给你打电话。",
           "py": "Wǒ huílái yǐhòu gěi nǐ dǎ diànhuà.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "zìjǐ"
+          "vi": "sau khi tôi về sẽ gọi điện cho bạn",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -1267,29 +1267,29 @@
         {
           "id": 0,
           "title": "因为……所以……",
-          "note": "Trong ví dụ “因为这件衣服是红色的，所以我想试一试。”, mẫu “因为……所以……” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "因为 giới thiệu nguyên nhân, 所以 giới thiệu kết quả; hai vế phải thể hiện quan hệ nhân quả rõ ràng.",
           "zh": "因为这件衣服是红色的，所以我想试一试。",
           "py": "Yīnwèi zhè jiàn yīfu shì hóngsè de, suǒyǐ wǒ xiǎng shì yī shì.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "yīnwèi suǒyǐ"
+          "vi": "vì chiếc áo màu đỏ nên tôi muốn thử",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "的 làm định ngữ",
-          "note": "Trong ví dụ “你穿白色的很好看。”, mẫu “的 làm định ngữ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "的 danh từ hóa",
+          "note": "的 có thể đứng sau tính từ/màu sắc để thay cho danh từ đã biết, nghĩa là “cái/người ...”.",
           "zh": "你穿白色的很好看。",
           "py": "Nǐ chuān báisè de hěn hǎokàn.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "de"
+          "vi": "cái màu trắng bạn mặc trông rất đẹp",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "更 biểu thị mức độ hơn",
-          "note": "Trong ví dụ “绿色比黑色更漂亮吗？”, mẫu “更 biểu thị mức độ hơn” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "比 + đối tượng + 更 + tính từ",
+          "note": "比 dùng để so sánh hai đối tượng; 更 đứng trước tính từ để nhấn mạnh mức độ cao hơn.",
           "zh": "绿色比黑色更漂亮吗？",
           "py": "Lǜsè bǐ hēisè gèng piàoliang ma?",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "gèng"
+          "vi": "màu xanh còn đẹp hơn màu đen",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -1665,30 +1665,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "bổ ngữ xu hướng 来/去",
-          "note": "Trong ví dụ “我第一次去中国朋友家。”, mẫu “bổ ngữ xu hướng 来/去” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "第一次 + hành động",
+          "note": "第一次 đặt trước động từ để nói về lần đầu tiên thực hiện một việc.",
           "zh": "我第一次去中国朋友家。",
           "py": "Wǒ dì yí cì qù Zhōngguó péngyou jiā.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "lái qù"
+          "vi": "lần đầu đến nhà bạn Trung Quốc",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "跟 + người",
-          "note": "Trong ví dụ “爷爷奶奶在楼上等我们。”, mẫu “跟 + người” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "在 + địa điểm + động từ",
+          "note": "在 giới thiệu nơi hành động diễn ra; cụm địa điểm thường đứng trước động từ.",
           "zh": "爷爷奶奶在楼上等我们。",
           "py": "Yéye nǎinai zài lóu shàng děng wǒmen.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "gēn"
+          "vi": "ông bà đang đợi chúng tôi ở tầng trên",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "一会儿 chỉ khoảng thời gian ngắn",
-          "note": "Trong ví dụ “礼物准备好了吗？”, mẫu “一会儿 chỉ khoảng thời gian ngắn” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "động từ + 好",
+          "note": "好 đứng sau động từ để biểu thị việc chuẩn bị hoặc hoàn thành đạt trạng thái tốt.",
           "zh": "礼物准备好了吗？",
           "py": "Lǐwù zhǔnbèi hǎo le ma?",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "yíhuìr"
+          "vi": "quà đã chuẩn bị xong chưa",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -2082,29 +2082,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "忘了 biểu thị quên",
-          "note": "Trong ví dụ “祝你生日快乐！”, mẫu “忘了 biểu thị quên” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "祝 + người + lời chúc",
+          "note": "祝 dùng để gửi lời chúc; theo sau là người nhận lời chúc và nội dung chúc mừng.",
           "zh": "祝你生日快乐！",
           "py": "Zhù nǐ shēngrì kuàilè!",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "wàng le"
+          "vi": "chúc bạn sinh nhật vui vẻ",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "打开 + tân ngữ",
-          "note": "Trong ví dụ “请打开蛋糕旁边的礼物。”, mẫu “打开 + tân ngữ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "请 + động từ",
+          "note": "请 đứng trước động từ để đưa ra lời mời hoặc yêu cầu lịch sự.",
           "zh": "请打开蛋糕旁边的礼物。",
           "py": "Qǐng dǎkāi dàngāo pángbiān de lǐwù.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "dǎkāi"
+          "vi": "hãy mở món quà bên cạnh chiếc bánh",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "tính từ làm vị ngữ",
-          "note": "Trong ví dụ “这张画是我自己画的。”, mẫu “tính từ làm vị ngữ” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "是……的 nhấn mạnh thông tin",
+          "note": "是……的 dùng để nhấn mạnh một khía cạnh của sự việc đã xảy ra, chẳng hạn người thực hiện hoặc cách thức.",
           "zh": "这张画是我自己画的。",
           "py": "Zhè zhāng huà shì wǒ zìjǐ huà de.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "bức tranh này là do tôi tự vẽ",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -2475,29 +2476,29 @@
         {
           "id": 0,
           "title": "động từ + 得 + bổ ngữ mức độ",
-          "note": "Trong ví dụ “他篮球打得很好。”, mẫu “động từ + 得 + bổ ngữ mức độ” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "得 nối động từ với bổ ngữ đánh giá mức độ/kết quả; 很好 mô tả cách chơi bóng rổ.",
           "zh": "他篮球打得很好。",
           "py": "Tā lánqiú dǎ de hěn hǎo.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "de"
+          "vi": "chơi bóng rổ rất giỏi",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "从……往……",
-          "note": "Trong ví dụ “我每天跑步，也喜欢游泳。”, mẫu “从……往……” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "也 + động từ",
+          "note": "也 đứng trước động từ/cụm vị ngữ để bổ sung một hành động hoặc đặc điểm tương tự.",
           "zh": "我每天跑步，也喜欢游泳。",
           "py": "Wǒ měi tiān pǎobù, yě xǐhuan yóuyǒng.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "cóng wǎng"
+          "vi": "mỗi ngày chạy bộ và cũng thích bơi",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "开始 + động từ",
-          "note": "Trong ví dụ “你有什么爱好？”, mẫu “开始 + động từ” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "有什么 + danh từ",
+          "note": "有什么 dùng để hỏi người nghe có/sở hữu điều gì; danh từ đứng sau 有什么.",
           "zh": "你有什么爱好？",
           "py": "Nǐ yǒu shénme àihào?",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "kāishǐ"
+          "vi": "bạn có sở thích gì",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -2886,29 +2887,29 @@
         {
           "id": 0,
           "title": "虽然……但是……",
-          "note": "Trong ví dụ “虽然你忘了，但是我记得。”, mẫu “虽然……但是……” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "虽然 nêu tình huống nhượng bộ, 但是 dẫn ra ý trái với điều người nghe có thể dự đoán.",
           "zh": "虽然你忘了，但是我记得。",
           "py": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "suīrán dànshì"
+          "vi": "mặc dù bạn quên nhưng tôi vẫn nhớ",
+          "titlePinyin": ""
         },
         {
           "id": 0,
           "title": "A 比 B + tính từ",
-          "note": "Trong ví dụ “左边的手表比右边的便宜。”, mẫu “A 比 B + tính từ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "比 nối hai đối tượng để so sánh; tính từ đứng sau B nêu tiêu chí so sánh.",
           "zh": "左边的手表比右边的便宜。",
           "py": "Zuǒbian de shǒubiǎo bǐ yòubian de piányi.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "bǐ"
+          "vi": "đồng hồ bên trái rẻ hơn đồng hồ bên phải",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "花 + tiền/thời gian",
-          "note": "Trong ví dụ “这部爱情片很有意思。”, mẫu “花 + tiền/thời gian” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "很 + tính từ",
+          "note": "很 đứng trước tính từ để làm vị ngữ miêu tả mức độ/đặc điểm; trong câu này 很有意思 nghĩa là rất thú vị.",
           "zh": "这部爱情片很有意思。",
           "py": "Zhè bù àiqíng piàn hěn yǒu yìsi.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "huā"
+          "vi": "bộ phim tình cảm này rất thú vị",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -3296,30 +3297,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "离 + địa điểm + gần/xa",
-          "note": "Trong ví dụ “我去买杯奶茶。”, mẫu “离 + địa điểm + gần/xa” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "去 + động từ",
+          "note": "去 đứng trước động từ để diễn đạt việc đi đến đâu đó nhằm thực hiện hành động.",
           "zh": "我去买杯奶茶。",
           "py": "Wǒ qù mǎi bēi nǎichá.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "lí"
+          "vi": "đi mua một cốc trà sữa",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "这样/那么",
-          "note": "Trong ví dụ “咖啡店在学校旁边。”, mẫu “这样/那么” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "在 + địa điểm + 方位词",
+          "note": "在 giới thiệu địa điểm; 方位词 như 旁边 cho biết vị trí tương đối của sự vật.",
           "zh": "咖啡店在学校旁边。",
           "py": "Kāfēi diàn zài xuéxiào pángbiān.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "zhèyàng nàme"
+          "vi": "quán cà phê ở bên cạnh trường học",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "lượng từ 杯",
-          "note": "Trong ví dụ “从这里走路过去很近。”, mẫu “lượng từ 杯” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "从 + địa điểm + cụm hành động",
+          "note": "从 giới thiệu điểm xuất phát; cụm hành động phía sau mô tả lộ trình hoặc hướng di chuyển.",
           "zh": "从这里走路过去很近。",
           "py": "Cóng zhèlǐ zǒulù guòqù hěn jìn.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "bēi"
+          "vi": "đi bộ từ đây qua đó rất gần",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -3696,28 +3697,29 @@
         {
           "id": 0,
           "title": "快要/就要……了",
-          "note": "Trong ví dụ “考试就要开始了。”, mẫu “快要/就要……了” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "快要/就要……了 diễn tả sự việc sắp xảy ra trong tương lai gần.",
           "zh": "考试就要开始了。",
           "py": "Kǎoshì jiù yào kāishǐ le.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "kuàiyào jiù yào le"
+          "vi": "kỳ thi sắp bắt đầu rồi",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "帮 + người + động từ",
-          "note": "Trong ví dụ “请把本子和笔放在桌子上。”, mẫu “帮 + người + động từ” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "把 + tân ngữ + động từ + vị trí",
+          "note": "把 đưa đối tượng chịu tác động lên trước động từ; phần sau nêu cách xử lý hoặc vị trí đặt đối tượng.",
           "zh": "请把本子和笔放在桌子上。",
           "py": "Qǐng bǎ běnzi hé bǐ fàng zài zhuōzi shàng.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "bāng"
+          "vi": "hãy đặt vở và bút lên bàn",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "từ vựng và lượng từ",
-          "note": "Trong ví dụ “这道题我做错了。”, mẫu “từ vựng và lượng từ” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "động từ + 错 + 了",
+          "note": "错 đứng sau động từ để chỉ kết quả làm sai; 了 đánh dấu sự việc đã xảy ra.",
           "zh": "这道题我做错了。",
           "py": "Zhè dào tí wǒ zuò cuò le.",
-          "vi": "Câu mẫu 3 của bài."
+          "vi": "tôi đã làm sai câu hỏi này",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -4093,30 +4095,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "着 biểu thị trạng thái tiếp diễn",
-          "note": "Trong ví dụ “我最喜欢吃中国菜。”, mẫu “着 biểu thị trạng thái tiếp diễn” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "最 + động từ/tính từ",
+          "note": "最 đứng trước vị ngữ để biểu thị mức cao nhất trong phạm vi so sánh.",
           "zh": "我最喜欢吃中国菜。",
           "py": "Wǒ zuì xǐhuan chī Zhōngguó cài.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "zhe"
+          "vi": "thích ăn món Trung Quốc nhất",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "最 biểu thị mức cao nhất",
-          "note": "Trong ví dụ “他经常运动，身体很好。”, mẫu “最 biểu thị mức cao nhất” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "经常 + động từ",
+          "note": "经常 là phó từ tần suất, đứng trước động từ để nói về thói quen thường xuyên.",
           "zh": "他经常运动，身体很好。",
           "py": "Tā jīngcháng yùndòng, shēntǐ hěn hǎo.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "zuì"
+          "vi": "anh ấy thường xuyên tập thể thao",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "经常 nói thói quen",
-          "note": "Trong ví dụ “头疼的时候要多休息。”, mẫu “经常 nói thói quen” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "……的时候",
+          "note": "的时候 đặt sau từ/cụm chỉ thời gian hoặc mệnh đề, nghĩa là “khi/lúc ...”.",
           "zh": "头疼的时候要多休息。",
           "py": "Tóu téng de shíhou yào duō xiūxi.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "jīngcháng"
+          "vi": "khi đau đầu thì nên nghỉ ngơi nhiều",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -4493,29 +4495,29 @@
         {
           "id": 0,
           "title": "A 比 B + tính từ + 多了",
-          "note": "Trong ví dụ “这里比北京冷多了。”, mẫu “A 比 B + tính từ + 多了” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "比 tạo cấu trúc so sánh; 多了 đặt sau tính từ để nhấn mạnh chênh lệch đáng kể.",
           "zh": "这里比北京冷多了。",
           "py": "Zhèlǐ bǐ Běijīng lěng duō le.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "bǐ duō le"
+          "vi": "ở đây lạnh hơn Bắc Kinh nhiều",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "正在/正",
-          "note": "Trong ví dụ “外面现在晴了。”, mẫu “正在/正” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "现在 + trạng thái + 了",
+          "note": "现在 xác định thời điểm hiện tại; 了 ở cuối câu cho biết trạng thái đã thay đổi.",
           "zh": "外面现在晴了。",
           "py": "Wàimiàn xiànzài qíng le.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "zhèngzài zhèng"
+          "vi": "bên ngoài bây giờ đã nắng lên",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "从小……",
-          "note": "Trong ví dụ “我小时候住在这座楼里。”, mẫu “从小……” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "小时候 + hành động/trạng thái",
+          "note": "小时候 là cụm thời gian chỉ thời thơ ấu, thường đứng đầu câu hoặc trước vị ngữ.",
           "zh": "我小时候住在这座楼里。",
           "py": "Wǒ xiǎoshíhou zhù zài zhè zuò lóu lǐ.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "cóngxiǎo"
+          "vi": "hồi nhỏ tôi sống trong tòa nhà này",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -4885,30 +4887,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "可能 biểu thị khả năng",
-          "note": "Trong ví dụ “我们爱上中文课。”, mẫu “可能 biểu thị khả năng” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "爱上 + đối tượng",
+          "note": "爱上 diễn tả bắt đầu có tình cảm/yêu thích đối với một đối tượng hoặc hoạt động.",
           "zh": "我们爱上中文课。",
           "py": "Wǒmen ài shàng Zhōngwén kè.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "kěnéng"
+          "vi": "chúng tôi đã yêu thích giờ học tiếng Trung",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "告诉 + người + nội dung",
-          "note": "Trong ví dụ “老师告诉我们一个好消息。”, mẫu “告诉 + người + nội dung” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "告诉 + người nghe + nội dung",
+          "note": "告诉 là động từ hai tân ngữ: người nhận thông tin đứng sau động từ, tiếp theo là nội dung được thông báo.",
           "zh": "老师告诉我们一个好消息。",
           "py": "Lǎoshī gàosu wǒmen yí ge hǎo xiāoxi.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "gàosu"
+          "vi": "thầy giáo báo cho chúng tôi một tin vui",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "上面/里面",
-          "note": "Trong ví dụ “下课以后我想上网。”, mẫu “上面/里面” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "……以后 + hành động",
+          "note": "以后 đặt sau mốc thời gian/sự việc để nói hành động diễn ra sau đó.",
           "zh": "下课以后我想上网。",
           "py": "Xiàkè yǐhòu wǒ xiǎng shàngwǎng.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "shàngmiàn lǐmiàn"
+          "vi": "sau giờ học tôi muốn lên mạng",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -5278,30 +5280,30 @@
       "grammar": [
         {
           "id": 0,
-          "title": "位 là lượng từ kính trọng",
-          "note": "Trong ví dụ “一个人过年多没意思啊。”, mẫu “位 là lượng từ kính trọng” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "多 + tính từ + 啊",
+          "note": "多 đứng trước tính từ trong câu cảm thán để nhấn mạnh mức độ; 啊 làm sắc thái cảm thán rõ hơn.",
           "zh": "一个人过年多没意思啊。",
           "py": "Yí ge rén guònián duō méi yìsi a.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "wèi"
+          "vi": "đón Tết một mình thật vô vị biết bao",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "多……啊 cảm thán",
-          "note": "Trong ví dụ “前面那位先生姓王。”, mẫu “多……啊 cảm thán” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "位 là lượng từ lịch sự",
+          "note": "位 là lượng từ dùng khi đếm người với sắc thái lịch sự, thường dùng trong giao tiếp trang trọng.",
           "zh": "前面那位先生姓王。",
           "py": "Qiánmiàn nà wèi xiānsheng xìng wáng.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "duō a"
+          "vi": "vị tiên sinh phía trước họ Vương",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "姓 + họ",
-          "note": "Trong ví dụ “孩子们在房子里跳舞。”, mẫu “姓 + họ” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "在 + địa điểm + động từ",
+          "note": "在 giới thiệu nơi hành động diễn ra; cụm địa điểm đứng trước động từ.",
           "zh": "孩子们在房子里跳舞。",
           "py": "Háizi men zài fángzi lǐ tiàowǔ.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "xìng"
+          "vi": "bọn trẻ đang nhảy múa trong nhà",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
@@ -5672,29 +5674,29 @@
         {
           "id": 0,
           "title": "再 + động từ",
-          "note": "Trong ví dụ “我想再去一次中国。”, mẫu “再 + động từ” được dùng để diễn đạt ý “Câu mẫu 1 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "note": "再 đứng trước động từ để nói hành động sẽ được thực hiện thêm một lần trong tương lai.",
           "zh": "我想再去一次中国。",
           "py": "Wǒ xiǎng zài qù yí cì Zhōngguó.",
-          "vi": "Câu mẫu 1 của bài.",
-          "titlePinyin": "zài"
+          "vi": "muốn lại đến Trung Quốc một lần nữa",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "次 là lượng từ số lần",
-          "note": "Trong ví dụ “我们从机场坐车去颐和园。”, mẫu “次 là lượng từ số lần” được dùng để diễn đạt ý “Câu mẫu 2 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "从 + điểm xuất phát + 去 + điểm đến",
+          "note": "从 giới thiệu nơi xuất phát; 去 dẫn đến địa điểm đích.",
           "zh": "我们从机场坐车去颐和园。",
           "py": "Wǒmen cóng jīchǎng zuò chē qù Yíhéyuán.",
-          "vi": "Câu mẫu 2 của bài.",
-          "titlePinyin": "cì"
+          "vi": "chúng tôi đi xe từ sân bay đến Di Hòa Viên",
+          "titlePinyin": ""
         },
         {
           "id": 0,
-          "title": "好像 biểu thị phỏng đoán",
-          "note": "Trong ví dụ “这张机票是明天的。”, mẫu “好像 biểu thị phỏng đoán” được dùng để diễn đạt ý “Câu mẫu 3 của bài.”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
+          "title": "的 chỉ sở hữu/liên hệ",
+          "note": "的 đứng sau cụm bổ nghĩa để liên kết với danh từ được lược bỏ khi danh từ đã rõ trong ngữ cảnh.",
           "zh": "这张机票是明天的。",
           "py": "Zhè zhāng jīpiào shì míngtiān de.",
-          "vi": "Câu mẫu 3 của bài.",
-          "titlePinyin": "hǎoxiàng"
+          "vi": "vé máy bay này là vé ngày mai",
+          "titlePinyin": ""
         }
       ],
       "dialogues": [
