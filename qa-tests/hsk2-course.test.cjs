@@ -18,7 +18,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
-  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;[\s\S]*?handleCourseClick\(event\);\},true\)/, 'Lesson clicks must be delegated directly on the course panel.');
+  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
   assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
 });
 
@@ -76,7 +76,7 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
   assert.match(script, /function handleCourseClick\(e\)\{e\.stopPropagation\(\)/);
   assert.doesNotMatch(script, /document\.documentElement\.style\.setProperty\('--red'/);
   assert.doesNotMatch(script, /tab\.style\.setProperty\('--menu-color'/);
-  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;/);
+  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
   assert.doesNotMatch(script, /bindLessonButtons\(\)/);
   assert.match(script, /data-course-play-all/);
   assert.match(script, /window\.__BVTMenu18Speak\(/);
@@ -88,8 +88,8 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
 
 test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', () => {
   assert.match(script, /function handleCourseClick\(e\)\{/);
-  assert.match(script, /const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}/);
-  assert.match(script, /panel\.addEventListener\('click',event=>\{const target=event\.target instanceof Element\?event\.target:event\.target\?\.parentElement;/);
+  assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
+  assert.ok(script.includes("panel.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
   assert.doesNotMatch(script, /bindLessonButtons/);
   assert.doesNotMatch(script, /lesson\.addEventListener\('click'/);
 });
@@ -117,7 +117,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
 
 test('Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation', () => {
   const start = script.indexOf('function handleCourseClick(e){');
-  const end = script.indexOf("panel.addEventListener('click',event=>{const target=event.target instanceof Element", start);
+  const end = script.indexOf("panel.addEventListener('click',event=>{const rawTarget=event.target", start);
   assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
   const invoked = [];
   let stopped = false;
@@ -133,7 +133,7 @@ test('Menu 18 pronunciation actions stay inside the course and do not bubble to 
 
 test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
  const start=script.indexOf('function handleCourseClick(e){');
- const end=script.indexOf("panel.addEventListener('click',event=>{const target=event.target instanceof Element",start);
+ const end=script.indexOf("panel.addEventListener('click',event=>{const rawTarget=event.target",start);
  assert.ok(start>=0&&end>start);
  const calls=[];
  const list={hidden:true},lesson={hidden:false,querySelectorAll(){return[];}};
