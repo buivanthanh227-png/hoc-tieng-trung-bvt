@@ -20,31 +20,31 @@
       "pronunciation": [
         [
           "啊",
-          "Chú ý đọc đủ thanh điệu trong từ 啊; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先啊计划，再按照爱情的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān a jì huà ， zài àn zhào ài qíng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · thán từ biểu thị sự ngạc nhiên. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“啊”，再把它放进自己的句子里。",
+          "qǐng xiān dú ā ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “啊” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "爱情",
-          "Chú ý đọc đủ thanh điệu trong từ 爱情; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然爱心带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán ài xīn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lãng mạn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“爱情”的声调和词义，不要只记住字形。",
+          "zhù yì àiqíng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “爱情”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "爱心",
-          "Chú ý đọc đủ thanh điệu trong từ 爱心; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于安检的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú ān jiǎn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lòng trắc ẩn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“爱心”以后，试着用它表达一个完整的意思。",
+          "xué huì àixīn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “爱心”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "敢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "敢 + động từ diễn tả có đủ can đảm hoặc dám thực hiện hành động. Trong câu mẫu, 敢 đứng trước 保证 để nhấn mạnh sự tự tin của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
           "vi": "dám"
@@ -52,7 +52,7 @@
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "各 thường chỉ từng/mỗi nhóm hoặc từng người; 各位 là cách gọi lịch sự, 任何 mang nghĩa bất kỳ, còn 此 thường dùng trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
           "vi": "mỗi/các; bất kỳ; này"
@@ -60,7 +60,7 @@
         {
           "id": 0,
           "title": "专用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
           "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -68,7 +68,7 @@
         {
           "id": 0,
           "title": "借用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
           "py": "zhuō zi shàng fàng zhe yī hé chá 。",
           "vi": "lượng từ mượn"
@@ -76,7 +76,7 @@
         {
           "id": 0,
           "title": "动量词 场/顿/趟",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "lượng từ chỉ lần"
@@ -84,7 +84,7 @@
         {
           "id": 0,
           "title": "十分/更加/稍/稍微/尤其/多么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
           "zh": "今天比昨天更加方便。",
           "py": "jīn tiān bǐ zuó tiān gèng jiā fāng biàn 。",
           "vi": "mức độ"
@@ -92,7 +92,7 @@
         {
           "id": 0,
           "title": "共/全/光/仅/仅仅/至少",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "全班至少有三十人。",
           "py": "quán bān zhì shǎo yǒu sān shí rén 。",
           "vi": "phạm vi"
@@ -736,31 +736,31 @@
       "pronunciation": [
         [
           "茶叶",
-          "Chú ý đọc đủ thanh điệu trong từ 茶叶; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先茶叶计划，再按照查看的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān chá yè jì huà ， zài àn zhào chá kàn de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trà. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“茶叶”，再把它放进自己的句子里。",
+          "qǐng xiān dú cháyè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “茶叶” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "查看",
-          "Chú ý đọc đủ thanh điệu trong từ 查看; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然查找带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán chá zhǎo dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · xem xét. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“查看”的声调和词义，不要只记住字形。",
+          "zhù yì chákàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “查看”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "查找",
-          "Chú ý đọc đủ thanh điệu trong từ 查找; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于差点儿的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú chà diǎn ér de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · tìm kiếm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“查找”以后，试着用它表达一个完整的意思。",
+          "xué huì cházhǎo yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “查找”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "按时/从来/赶紧/赶快/已/忽然/将要/本来",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "他本来要来，忽然有事。",
           "py": "tā běn lái yào lái ， hū rán yǒu shì 。",
           "vi": "thời gian"
@@ -768,7 +768,7 @@
         {
           "id": 0,
           "title": "重新/往往/偶尔/再次/老",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "她往往先听，再重新确认。",
           "py": "tā wǎng wǎng xiān tīng ， zài chóng xīn què rèn 。",
           "vi": "tần suất"
@@ -776,7 +776,7 @@
         {
           "id": 0,
           "title": "故意/互相/相互",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
           "zh": "我们应该互相帮助。",
           "py": "wǒ men yīng gāi hù xiāng bāng zhù 。",
           "vi": "cách thức"
@@ -784,7 +784,7 @@
         {
           "id": 0,
           "title": "却",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他很忙，却仍然按时到场。”, mẫu “却” được dùng để diễn đạt ý “lại/thế mà”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他很忙，却仍然按时到场。",
           "py": "tā hěn máng ， què réng rán àn shí dào chǎng 。",
           "vi": "lại/thế mà"
@@ -792,7 +792,7 @@
         {
           "id": 0,
           "title": "也许/恐怕",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “恐怕会议要推迟。”, mẫu “也许/恐怕” được dùng để diễn đạt ý “tình thái”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "恐怕会议要推迟。",
           "py": "kǒng pà huì yì yào tuī chí 。",
           "vi": "tình thái"
@@ -800,7 +800,7 @@
         {
           "id": 0,
           "title": "才/就/并/还/竟然/究竟/正好/到底/难道/千万/确实/只好/差一点儿",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "你到底想怎么安排？",
           "py": "nǐ dào dǐ xiǎng zěn me ān pái ？",
           "vi": "phó từ ngữ khí"
@@ -808,7 +808,7 @@
         {
           "id": 0,
           "title": "自/当/由/随着",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "随着经验增加，他更有信心。",
           "py": "suí zhe jīng yàn zēng jiā ， tā gèng yǒu xìn xīn 。",
           "vi": "giới từ thời gian/nơi chốn"
@@ -1458,31 +1458,31 @@
       "pronunciation": [
         [
           "单位",
-          "Chú ý đọc đủ thanh điệu trong từ 单位; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先单位计划，再按照当的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān dān wèi jì huà ， zài àn zhào dāng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đơn vị (đo lường). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“单位”，再把它放进自己的句子里。",
+          "qǐng xiān dú dānwèi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “单位” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "当",
-          "Chú ý đọc đủ thanh điệu trong từ 当; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然当时带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán dāng shí dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · làm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“当”的声调和词义，不要只记住字形。",
+          "zhù yì dāng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “当”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "当时",
-          "Chú ý đọc đủ thanh điệu trong từ 当时; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于刀的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú dāo de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lúc đó. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“当时”以后，试着用它表达一个完整的意思。",
+          "xué huì dāngshí yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “当时”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "将/由/叫/让",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这件事由经理负责。”, mẫu “将/由/叫/让” được dùng để diễn đạt ý “giới thiệu chủ thể”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这件事由经理负责。",
           "py": "zhè jiàn shì yóu jīng lǐ fù zé 。",
           "vi": "giới thiệu chủ thể"
@@ -1490,7 +1490,7 @@
         {
           "id": 0,
           "title": "由于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “由于下雨，活动改期了。”, mẫu “由于” được dùng để diễn đạt ý “vì/do”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "由于下雨，活动改期了。",
           "py": "yóu yú xià yǔ ， huó dòng gǎi qī le 。",
           "vi": "vì/do"
@@ -1498,7 +1498,7 @@
         {
           "id": 0,
           "title": "对于/与",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “对于这个问题，我有不同看法。”, mẫu “对于/与” được dùng để diễn đạt ý “đối tượng”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "对于这个问题，我有不同看法。",
           "py": "duì yú zhè ge wèn tí ， wǒ yǒu bù tóng kàn fǎ 。",
           "vi": "đối tượng"
@@ -1506,7 +1506,7 @@
         {
           "id": 0,
           "title": "作为/按/按照",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “请按照规定办理。”, mẫu “作为/按/按照” được dùng để diễn đạt ý “căn cứ/phương thức”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "请按照规定办理。",
           "py": "qǐng àn zhào guī dìng bàn lǐ 。",
           "vi": "căn cứ/phương thức"
@@ -1514,7 +1514,7 @@
         {
           "id": 0,
           "title": "并/而/与",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他认真而耐心地解释。”, mẫu “并/而/与” được dùng để diễn đạt ý “nối từ/cụm từ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他认真而耐心地解释。",
           "py": "tā rèn zhēn ér nài xīn dì jiě shì 。",
           "vi": "nối từ/cụm từ"
@@ -1522,7 +1522,7 @@
         {
           "id": 0,
           "title": "此外/既然/甚至/不过/并且",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “既然决定了，就认真准备。”, mẫu “此外/既然/甚至/不过/并且” được dùng để diễn đạt ý “nối mệnh đề”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "既然决定了，就认真准备。",
           "py": "jì rán jué dìng le ， jiù rèn zhēn zhǔn bèi 。",
           "vi": "nối mệnh đề"
@@ -1530,7 +1530,7 @@
         {
           "id": 0,
           "title": "不光/不仅/另外/要是/因此/由于/加上",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他不仅完成任务，而且提前交了。”, mẫu “不光/不仅/另外/要是/因此/由于/加上” được dùng để diễn đạt ý “quan hệ logic”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他不仅完成任务，而且提前交了。",
           "py": "tā bù jǐn wán chéng rèn wù ， ér qiě tí qián jiāo le 。",
           "vi": "quan hệ logic"
@@ -2180,31 +2180,31 @@
       "pronunciation": [
         [
           "分数",
-          "Chú ý đọc đủ thanh điệu trong từ 分数; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先分数计划，再按照分为的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān fēn shù jì huà ， zài àn zhào fēn wéi de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điểm (thi). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“分数”，再把它放进自己的句子里。",
+          "qǐng xiān dú fēnshù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “分数” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "分为",
-          "Chú ý đọc đủ thanh điệu trong từ 分为; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然份带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán fèn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: chia thành (các phần). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“分为”的声调和词义，不要只记住字形。",
+          "zhù yì fēnwéi de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “分为”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "份",
-          "Chú ý đọc đủ thanh điệu trong từ 份; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于丰富的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú fēng fù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“份”以后，试着用它表达一个完整的意思。",
+          "xué huì fèn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “份”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "等/者/之/就是",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “学习者要记录自己的错误。”, mẫu “等/者/之/就是” được dùng để diễn đạt ý “trợ từ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "学习者要记录自己的错误。",
           "py": "xué xí zhě yào jì lù zì jǐ de cuò wù 。",
           "vi": "trợ từ"
@@ -2212,7 +2212,7 @@
         {
           "id": 0,
           "title": "啊/嗯",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
           "zh": "嗯，我明白了。",
           "py": "ń ， wǒ míng bái le 。",
           "vi": "thán từ"
@@ -2220,7 +2220,7 @@
         {
           "id": 0,
           "title": "数词+形容词+量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “三大杯咖啡不够大家喝。”, mẫu “数词+形容词+量词” được dùng để diễn đạt ý “cụm số từ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "三大杯咖啡不够大家喝。",
           "py": "sān dà bēi kā fēi bù gòu dà jiā hē 。",
           "vi": "cụm số từ"
@@ -2228,7 +2228,7 @@
         {
           "id": 0,
           "title": "一A一B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
           "zh": "我们一边走一边讨论。",
           "py": "wǒ men yī biān zǒu yī biān tǎo lùn 。",
           "vi": "mẫu lặp"
@@ -2236,7 +2236,7 @@
         {
           "id": 0,
           "title": "无A无B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这项工作无论大小都要认真。”, mẫu “无A无B” được dùng để diễn đạt ý “mẫu vô...vô...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这项工作无论大小都要认真。",
           "py": "zhè xiàng gōng zuò wú lùn dà xiǎo dōu yào rèn zhēn 。",
           "vi": "mẫu vô...vô..."
@@ -2244,7 +2244,7 @@
         {
           "id": 0,
           "title": "有A有B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这个方案有利有弊。”, mẫu “有A有B” được dùng để diễn đạt ý “mẫu có...có...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这个方案有利有弊。",
           "py": "zhè ge fāng àn yǒu lì yǒu bì 。",
           "vi": "mẫu có...có..."
@@ -2252,7 +2252,7 @@
         {
           "id": 0,
           "title": "来得及/来不及",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “现在出发还来得及。”, mẫu “来得及/来不及” được dùng để diễn đạt ý “kịp/không kịp”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "现在出发还来得及。",
           "py": "xiàn zài chū fā hái lái de jí 。",
           "vi": "kịp/không kịp"
@@ -2896,31 +2896,31 @@
       "pronunciation": [
         [
           "顾客",
-          "Chú ý đọc đủ thanh điệu trong từ 顾客; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先顾客计划，再按照挂的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān gù kè jì huà ， zài àn zhào guà de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · khách hàng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“顾客”，再把它放进自己的句子里。",
+          "qǐng xiān dú gùkè ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “顾客” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "挂",
-          "Chú ý đọc đủ thanh điệu trong từ 挂; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然关键带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán guān jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · treo. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“挂”的声调和词义，不要只记住字形。",
+          "zhù yì guà de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “挂”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "关键",
-          "Chú ý đọc đủ thanh điệu trong từ 关键; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于观看的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú guān kàn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điểm mấu chốt. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“关键”以后，试着用它表达一个完整的意思。",
+          "xué huì guānjiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “关键”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "有的是",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “会议室里有的是座位。”, mẫu “有的是” được dùng để diễn đạt ý “có rất nhiều”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "会议室里有的是座位。",
           "py": "huì yì shì lǐ yǒu de shì zuò wèi 。",
           "vi": "có rất nhiều"
@@ -2928,7 +2928,7 @@
         {
           "id": 0,
           "title": "说不定",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他说明天说不定会下雪。”, mẫu “说不定” được dùng để diễn đạt ý “biết đâu”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他说明天说不定会下雪。",
           "py": "tā shuō míng tiān shuō bù dìng huì xià xuě 。",
           "vi": "biết đâu"
@@ -2936,7 +2936,7 @@
         {
           "id": 0,
           "title": "不怎么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “我最近不怎么喝咖啡。”, mẫu “不怎么” được dùng để diễn đạt ý “không...lắm”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我最近不怎么喝咖啡。",
           "py": "wǒ zuì jìn bù zěn me hē kā fēi 。",
           "vi": "không...lắm"
@@ -2944,7 +2944,7 @@
         {
           "id": 0,
           "title": "就是说/这就是说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "就是说，我们需要重新安排。",
           "py": "jiù shì shuō ， wǒ men xū yào chóng xīn ān pái 。",
           "vi": "nói cách khác"
@@ -2952,7 +2952,7 @@
         {
           "id": 0,
           "title": "一+量词+比+一+量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
           "zh": "一个比一个认真。",
           "py": "yí gè bǐ yí gè rèn zhēn 。",
           "vi": "càng...càng..."
@@ -2960,7 +2960,7 @@
         {
           "id": 0,
           "title": "在……方面",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他在沟通方面很有经验。”, mẫu “在……方面” được dùng để diễn đạt ý “về phương diện”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他在沟通方面很有经验。",
           "py": "tā zài gōu tōng fāng miàn hěn yǒu jīng yàn 。",
           "vi": "về phương diện"
@@ -2968,7 +2968,7 @@
         {
           "id": 0,
           "title": "够……的",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这次准备够充分的。”, mẫu “够……的” được dùng để diễn đạt ý “khá là/đủ...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这次准备够充分的。",
           "py": "zhè cì zhǔn bèi gòu chōng fèn de 。",
           "vi": "khá là/đủ..."
@@ -3618,31 +3618,31 @@
       "pronunciation": [
         [
           "加班",
-          "Chú ý đọc đủ thanh điệu trong từ 加班; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先加班计划，再按照加快的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān jiā bān jì huà ， zài àn zhào jiā kuài de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: làm thêm giờ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“加班”，再把它放进自己的句子里。",
+          "qǐng xiān dú jiābān ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “加班” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "加快",
-          "Chú ý đọc đủ thanh điệu trong từ 加快; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然加强带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán jiā qiáng dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · tăng tốc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“加快”的声调和词义，不要只记住字形。",
+          "zhù yì jiākuài de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “加快”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "加强",
-          "Chú ý đọc đủ thanh điệu trong từ 加强; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于加入的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú jiā rù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: củng cố. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“加强”以后，试着用它表达一个完整的意思。",
+          "xué huì jiāqiáng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “加强”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "拿……来说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “拿时间来说，线上会议更方便。”, mẫu “拿……来说” được dùng để diễn đạt ý “lấy...mà nói”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "拿时间来说，线上会议更方便。",
           "py": "ná shí jiān lái shuō ， xiàn shàng huì yì gèng fāng biàn 。",
           "vi": "lấy...mà nói"
@@ -3650,7 +3650,7 @@
         {
           "id": 0,
           "title": "再也不/没……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “我再也不迟到了。”, mẫu “再也不/没……” được dùng để diễn đạt ý “không...nữa”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我再也不迟到了。",
           "py": "wǒ zài yě bù chí dào le 。",
           "vi": "không...nữa"
@@ -3658,7 +3658,7 @@
         {
           "id": 0,
           "title": "怎么都/也+不/没……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “我怎么也没想到结果会这样。”, mẫu “怎么都/也+不/没……” được dùng để diễn đạt ý “thế nào cũng không”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我怎么也没想到结果会这样。",
           "py": "wǒ zěn me yě méi xiǎng dào jié guǒ huì zhè yàng 。",
           "vi": "thế nào cũng không"
@@ -3666,7 +3666,7 @@
         {
           "id": 0,
           "title": "为了……而……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “为了提高效率而调整流程。”, mẫu “为了……而……” được dùng để diễn đạt ý “để...mà...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "为了提高效率而调整流程。",
           "py": "wèi le tí gāo xiào lǜ ér tiáo zhěng liú chéng 。",
           "vi": "để...mà..."
@@ -3674,7 +3674,7 @@
         {
           "id": 0,
           "title": "动词+一X是一X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “你先看一看再决定。”, mẫu “动词+一X是一X” được dùng để diễn đạt ý “làm thử”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "你先看一看再决定。",
           "py": "nǐ xiān kàn yī kàn zài jué dìng 。",
           "vi": "làm thử"
@@ -3682,7 +3682,7 @@
         {
           "id": 0,
           "title": "（没）有什么（好）X的",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “没什么好担心的。”, mẫu “（没）有什么（好）X的” được dùng để diễn đạt ý “không có gì phải...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "没什么好担心的。",
           "py": "méi shén me hǎo dān xīn de 。",
           "vi": "không có gì phải..."
@@ -3690,7 +3690,7 @@
         {
           "id": 0,
           "title": "X是X，Y是Y",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "规定是规定，情况是情况。",
           "py": "guī dìng shì guī dìng ， qíng kuàng shì qíng kuàng 。",
           "vi": "dù...nhưng..."
@@ -4340,31 +4340,31 @@
       "pronunciation": [
         [
           "景区",
-          "Chú ý đọc đủ thanh điệu trong từ 景区; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先景区计划，再按照景色的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān jǐng qū jì huà ， zài àn zhào jǐng sè de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: khu danh lam thắng cảnh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“景区”，再把它放进自己的句子里。",
+          "qǐng xiān dú jǐngqū ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “景区” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "景色",
-          "Chú ý đọc đủ thanh điệu trong từ 景色; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然警察带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán jǐng chá dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · phong cảnh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“景色”的声调和词义，不要只记住字形。",
+          "zhù yì jǐngsè de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “景色”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "警察",
-          "Chú ý đọc đủ thanh điệu trong từ 警察; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于竞争的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú jìng zhēng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: cảnh sát. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“警察”以后，试着用它表达一个完整的意思。",
+          "xué huì jǐngchá yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “警察”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "X也得X，不X也得X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "今天也得完成，不完成也得完成。",
           "py": "jīn tiān yě dé wán chéng ， bù wán chéng yě dé wán chéng 。",
           "vi": "dù thế nào cũng phải"
@@ -4372,7 +4372,7 @@
         {
           "id": 0,
           "title": "X就是了",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “按计划做就是了。”, mẫu “X就是了” được dùng để diễn đạt ý “cứ...là được”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "按计划做就是了。",
           "py": "àn jì huà zuò jiù shì le 。",
           "vi": "cứ...là được"
@@ -4380,7 +4380,7 @@
         {
           "id": 0,
           "title": "还X呢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他还忙着呢。”, mẫu “还X呢” được dùng để diễn đạt ý “vẫn còn...đấy”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他还忙着呢。",
           "py": "tā hái máng zhe ne 。",
           "vi": "vẫn còn...đấy"
@@ -4388,7 +4388,7 @@
         {
           "id": 0,
           "title": "你X你的吧",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “你忙你的吧，我自己处理。”, mẫu “你X你的吧” được dùng để diễn đạt ý “cứ làm việc của bạn”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "你忙你的吧，我自己处理。",
           "py": "nǐ máng nǐ de ba ， wǒ zì jǐ chǔ lǐ 。",
           "vi": "cứ làm việc của bạn"
@@ -4396,7 +4396,7 @@
         {
           "id": 0,
           "title": "让/叫你X你就X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “叫你先登记你就先登记。”, mẫu “让/叫你X你就X” được dùng để diễn đạt ý “bảo...thì...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "叫你先登记你就先登记。",
           "py": "jiào nǐ xiān dēng jì nǐ jiù xiān dēng jì 。",
           "vi": "bảo...thì..."
@@ -4404,7 +4404,7 @@
         {
           "id": 0,
           "title": "说什么/怎么也得X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "说什么也得按时交。",
           "py": "shuō shén me yě dé àn shí jiāo 。",
           "vi": "dù thế nào cũng phải"
@@ -4412,7 +4412,7 @@
         {
           "id": 0,
           "title": "X就X（点儿）吧",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “少说就少说吧。”, mẫu “X就X（点儿）吧” được dùng để diễn đạt ý “thì cứ...đi”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "少说就少说吧。",
           "py": "shǎo shuō jiù shǎo shuō ba 。",
           "vi": "thì cứ...đi"
@@ -5056,31 +5056,31 @@
       "pronunciation": [
         [
           "例子",
-          "Chú ý đọc đủ thanh điệu trong từ 例子; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先例子计划，再按照俩的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān lì zi jì huà ， zài àn zhào liǎ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trường hợp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“例子”，再把它放进自己的句子里。",
+          "qǐng xiān dú lìzi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “例子” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "俩",
-          "Chú ý đọc đủ thanh điệu trong từ 俩; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然连带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán lián dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · hai (cách nói thông tục của 兩個|两个). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“俩”的声调和词义，不要只记住字形。",
+          "zhù yì liǎ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “俩”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "连",
-          "Chú ý đọc đủ thanh điệu trong từ 连; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于联系的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú lián xì de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · liên kết. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“连”以后，试着用它表达一个完整的意思。",
+          "xué huì lián yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “连”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "X是X",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “贵是贵，但是质量好。”, mẫu “X是X” được dùng để diễn đạt ý “đúng là...nhưng...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "贵是贵，但是质量好。",
           "py": "guì shì guì ， dàn shì zhì liàng hǎo 。",
           "vi": "đúng là...nhưng..."
@@ -5088,7 +5088,7 @@
         {
           "id": 0,
           "title": "形容词/心理动词+死了/厉害",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这部电影感人极了。”, mẫu “形容词/心理动词+死了/厉害” được dùng để diễn đạt ý “cực kỳ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这部电影感人极了。",
           "py": "zhè bù diàn yǐng gǎn rén jí le 。",
           "vi": "cực kỳ"
@@ -5096,7 +5096,7 @@
         {
           "id": 0,
           "title": "动词+得/不+了",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “今天的工作做得完。”, mẫu “动词+得/不+了” được dùng để diễn đạt ý “bổ ngữ khả năng”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "今天的工作做得完。",
           "py": "jīn tiān de gōng zuò zuò dé wán 。",
           "vi": "bổ ngữ khả năng"
@@ -5104,7 +5104,7 @@
         {
           "id": 0,
           "title": "难道……吗/疑问代词反问",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “难道你不知道吗？”, mẫu “难道……吗/疑问代词反问” được dùng để diễn đạt ý “câu hỏi tu từ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "难道你不知道吗？",
           "py": "nán dào nǐ bù zhī dào ma ？",
           "vi": "câu hỏi tu từ"
@@ -5112,7 +5112,7 @@
         {
           "id": 0,
           "title": "把字句1",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 đưa đối tượng chịu tác động lên trước động từ; sau động từ thường cần thành phần thể hiện kết quả, hướng, số lượng hoặc cách xử lý.",
           "zh": "请把资料放在桌上。",
           "py": "qǐng bǎ zī liào fàng zài zhuō shàng 。",
           "vi": "câu 把"
@@ -5120,7 +5120,7 @@
         {
           "id": 0,
           "title": "把字句2",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 đưa đối tượng chịu tác động lên trước động từ; sau động từ thường cần thành phần thể hiện kết quả, hướng, số lượng hoặc cách xử lý.",
           "zh": "他把报告改好了。",
           "py": "tā bǎ bào gào gǎi hǎo le 。",
           "vi": "câu 把 hoàn thành"
@@ -5128,7 +5128,7 @@
         {
           "id": 0,
           "title": "把字句3",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 đưa đối tượng chịu tác động lên trước động từ; sau động từ thường cần thành phần thể hiện kết quả, hướng, số lượng hoặc cách xử lý.",
           "zh": "我把这本书看了两遍。",
           "py": "wǒ bǎ zhè běn shū kàn le liǎng biàn 。",
           "vi": "câu 把 với số lần"
@@ -5778,31 +5778,31 @@
       "pronunciation": [
         [
           "嗯",
-          "Chú ý đọc đủ thanh điệu trong từ 嗯; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先嗯计划，再按照年底的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān ń jì huà ， zài àn zhào nián dǐ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: (âm thanh rên rỉ). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“嗯”，再把它放进自己的句子里。",
+          "qǐng xiān dú ǹg ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “嗯” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "年底",
-          "Chú ý đọc đủ thanh điệu trong từ 年底; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然年龄带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán nián líng dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: cuối năm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“年底”的声调和词义，不要只记住字形。",
+          "zhù yì niándǐ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “年底”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "年龄",
-          "Chú ý đọc đủ thanh điệu trong từ 年龄; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于农村的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú nóng cūn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · (tuổi tác của một người). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“年龄”以后，试着用它表达一个完整的意思。",
+          "xué huì niánlíng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “年龄”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "把字句4",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu 把 đưa đối tượng chịu tác động lên trước động từ; sau động từ thường cần thành phần thể hiện kết quả, hướng, số lượng hoặc cách xử lý.",
           "zh": "请把文件认真检查一遍。",
           "py": "qǐng bǎ wén jiàn rèn zhēn jiǎn chá yī biàn 。",
           "vi": "câu 把 với trạng ngữ"
@@ -5810,7 +5810,7 @@
         {
           "id": 0,
           "title": "被动句",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Câu bị động đặt đối tượng chịu tác động làm chủ đề; chú ý tác nhân, dấu hiệu bị động và kết quả của hành động.",
           "zh": "我的申请被学校批准了。",
           "py": "wǒ de shēn qǐng bèi xué xiào pī zhǔn le 。",
           "vi": "câu bị động"
@@ -5818,7 +5818,7 @@
         {
           "id": 0,
           "title": "兼语句表爱憎",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “老师表扬小李回答得好。”, mẫu “兼语句表爱憎” được dùng để diễn đạt ý “câu kiêm ngữ”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "老师表扬小李回答得好。",
           "py": "lǎo shī biǎo yáng xiǎo lǐ huí dá dé hǎo 。",
           "vi": "câu kiêm ngữ"
@@ -5826,7 +5826,7 @@
         {
           "id": 0,
           "title": "兼语句表称谓/认定",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “公司选他当负责人。”, mẫu “兼语句表称谓/认定” được dùng để diễn đạt ý “câu kiêm ngữ nhận định”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "公司选他当负责人。",
           "py": "gōng sī xuǎn tā dāng fù zé rén 。",
           "vi": "câu kiêm ngữ nhận định"
@@ -5834,7 +5834,7 @@
         {
           "id": 0,
           "title": "兼语句表致使",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “经理让我们重新安排。”, mẫu “兼语句表致使” được dùng để diễn đạt ý “câu kiêm ngữ sai khiến”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "经理让我们重新安排。",
           "py": "jīng lǐ ràng wǒ men chóng xīn ān pái 。",
           "vi": "câu kiêm ngữ sai khiến"
@@ -5842,7 +5842,7 @@
         {
           "id": 0,
           "title": "A不如B",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu so sánh đặt hai đối tượng trong cùng tiêu chí; cần giữ đúng thứ tự đối tượng được so sánh và tiêu chí so sánh.",
           "zh": "坐地铁不如坐车方便。",
           "py": "zuò dì tiě bù rú zuò chē fāng biàn 。",
           "vi": "A không bằng B"
@@ -5850,7 +5850,7 @@
         {
           "id": 0,
           "title": "跟……相比",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Mẫu so sánh đặt hai đối tượng trong cùng tiêu chí; cần giữ đúng thứ tự đối tượng được so sánh và tiêu chí so sánh.",
           "zh": "跟去年相比，今年进步很大。",
           "py": "gēn qù nián xiāng bǐ ， jīn nián jìn bù hěn dà 。",
           "vi": "so với"
@@ -6500,31 +6500,31 @@
       "pronunciation": [
         [
           "全球",
-          "Chú ý đọc đủ thanh điệu trong từ 全球; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先全球计划，再按照全身的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān quán qiú jì huà ， zài àn zhào quán shēn de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · toàn thế giới. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“全球”，再把它放进自己的句子里。",
+          "qǐng xiān dú quánqiú ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “全球” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "全身",
-          "Chú ý đọc đủ thanh điệu trong từ 全身; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然缺带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán quē dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · toàn bộ cơ thể. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“全身”的声调和词义，不要只记住字形。",
+          "zhù yì quánshēn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “全身”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "缺",
-          "Chú ý đọc đủ thanh điệu trong từ 缺; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于缺点的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú quē diǎn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · sự thiếu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“缺”以后，试着用它表达一个完整的意思。",
+          "xué huì quē yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “缺”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "双重否定强调",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “没有人不喜欢清楚的说明。”, mẫu “双重否定强调” được dùng để diễn đạt ý “phủ định kép”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "没有人不喜欢清楚的说明。",
           "py": "méi yǒu rén bù xǐ huān qīng chǔ de shuō míng 。",
           "vi": "phủ định kép"
@@ -6532,7 +6532,7 @@
         {
           "id": 0,
           "title": "不是……而是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这不是借口，而是事实。”, mẫu “不是……而是……” được dùng để diễn đạt ý “không phải...mà là...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这不是借口，而是事实。",
           "py": "zhè bú shì jiè kǒu ， ér shì shì shí 。",
           "vi": "không phải...mà là..."
@@ -6540,7 +6540,7 @@
         {
           "id": 0,
           "title": "既……又/也……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “这个方案既省钱又有效。”, mẫu “既……又/也……” được dùng để diễn đạt ý “vừa...vừa...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "这个方案既省钱又有效。",
           "py": "zhè ge fāng àn jì shěng qián yòu yǒu xiào 。",
           "vi": "vừa...vừa..."
@@ -6548,7 +6548,7 @@
         {
           "id": 0,
           "title": "一方面……另一方面……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “一方面要控制成本，另一方面要保证质量。”, mẫu “一方面……另一方面……” được dùng để diễn đạt ý “một mặt...mặt khác”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "一方面要控制成本，另一方面要保证质量。",
           "py": "yì fāng miàn yào kòng zhì chéng běn ， lìng yì fāng miàn yào bǎo zhèng zhì liàng 。",
           "vi": "một mặt...mặt khác"
@@ -6556,7 +6556,7 @@
         {
           "id": 0,
           "title": "首先……其次……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “首先确认信息，其次再作决定。”, mẫu “首先……其次……” được dùng để diễn đạt ý “trước hết...sau đó”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "首先确认信息，其次再作决定。",
           "py": "shǒu xiān què rèn xìn xī ， qí cì zài zuò jué dìng 。",
           "vi": "trước hết...sau đó"
@@ -6564,7 +6564,7 @@
         {
           "id": 0,
           "title": "首先……然后……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “首先登记，然后领取号码。”, mẫu “首先……然后……” được dùng để diễn đạt ý “trước hết...rồi...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "首先登记，然后领取号码。",
           "py": "shǒu xiān dēng jì ， rán hòu lǐng qǔ hào mǎ 。",
           "vi": "trước hết...rồi..."
@@ -6572,7 +6572,7 @@
         {
           "id": 0,
           "title": "一边……一边……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “她一边记录一边提问。”, mẫu “一边……一边……” được dùng để diễn đạt ý “vừa...vừa...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "她一边记录一边提问。",
           "py": "tā yī biān jì lù yī biān tí wèn 。",
           "vi": "vừa...vừa..."
@@ -7216,31 +7216,31 @@
       "pronunciation": [
         [
           "使馆",
-          "Chú ý đọc đủ thanh điệu trong từ 使馆; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先使馆计划，再按照使用的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān shǐ guǎn jì huà ， zài àn zhào shǐ yòng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · lãnh sự quán. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“使馆”，再把它放进自己的句子里。",
+          "qǐng xiān dú shǐguǎn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “使馆” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "使用",
-          "Chú ý đọc đủ thanh điệu trong từ 使用; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然世纪带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán shì jì dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · sử dụng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“使用”的声调和词义，不要只记住字形。",
+          "zhù yì shǐyòng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “使用”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "世纪",
-          "Chú ý đọc đủ thanh điệu trong từ 世纪; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于市场的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú shì chǎng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · thế kỷ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“世纪”以后，试着用它表达一个完整的意思。",
+          "xué huì shìjì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “世纪”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "先……再……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “先说明原因，再提出办法。”, mẫu “先……再……” được dùng để diễn đạt ý “trước...sau...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "先说明原因，再提出办法。",
           "py": "xiān shuō míng yuán yīn ， zài tí chū bàn fǎ 。",
           "vi": "trước...sau..."
@@ -7248,7 +7248,7 @@
         {
           "id": 0,
           "title": "因为……所以……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “因为堵车，所以他迟到了。”, mẫu “因为……所以……” được dùng để diễn đạt ý “vì...nên...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "因为堵车，所以他迟到了。",
           "py": "yīn wèi dǔ chē ， suǒ yǐ tā chí dào le 。",
           "vi": "vì...nên..."
@@ -7256,7 +7256,7 @@
         {
           "id": 0,
           "title": "既然……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “既然来了，就一起讨论吧。”, mẫu “既然……就……” được dùng để diễn đạt ý “đã...thì...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "既然来了，就一起讨论吧。",
           "py": "jì rán lái le ， jiù yì qǐ tǎo lùn ba 。",
           "vi": "đã...thì..."
@@ -7264,7 +7264,7 @@
         {
           "id": 0,
           "title": "如果/要是……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "要是下雨，活动就改到室内。",
           "py": "yào shì xià yǔ ， huó dòng jiù gǎi dào shì nèi 。",
           "vi": "nếu...thì..."
@@ -7272,7 +7272,7 @@
         {
           "id": 0,
           "title": "即使/即便……也……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "即使很困难，我们也不放弃。",
           "py": "jí shǐ hěn kùn nán ， wǒ men yě bù fàng qì 。",
           "vi": "dù...cũng..."
@@ -7280,7 +7280,7 @@
         {
           "id": 0,
           "title": "只要……就……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "只要准备充分，就能通过。",
           "py": "zhǐ yào zhǔn bèi chōng fèn ， jiù néng tōng guò 。",
           "vi": "chỉ cần...thì..."
@@ -7288,7 +7288,7 @@
         {
           "id": 0,
           "title": "只有……才……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "只有按时练习，才能进步。",
           "py": "zhǐ yǒu àn shí liàn xí ， cái néng jìn bù 。",
           "vi": "chỉ khi...mới..."
@@ -7938,31 +7938,31 @@
       "pronunciation": [
         [
           "体重",
-          "Chú ý đọc đủ thanh điệu trong từ 体重; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先体重计划，再按照填写的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān tǐ zhòng jì huà ， zài àn zhào tián xiě de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: trọng lượng cơ thể. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“体重”，再把它放进自己的句子里。",
+          "qǐng xiān dú tǐzhòng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “体重” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "填写",
-          "Chú ý đọc đủ thanh điệu trong từ 填写; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然条件带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán tiáo jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điền vào biểu mẫu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“填写”的声调和词义，不要只记住字形。",
+          "zhù yì tiánxiě de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “填写”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "条件",
-          "Chú ý đọc đủ thanh điệu trong từ 条件; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于听力的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú tīng lì de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · điều kiện. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“条件”以后，试着用它表达一个完整的意思。",
+          "xué huì tiáojiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “条件”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "除非……否则……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "除非有变化，否则按原计划进行。",
           "py": "chú fēi yǒu biàn huà ， fǒu zé àn yuán jì huà jìn xíng 。",
           "vi": "trừ khi...nếu không..."
@@ -7970,7 +7970,7 @@
         {
           "id": 0,
           "title": "不但……而且……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “他不但会分析，而且能清楚表达。”, mẫu “不但……而且……” được dùng để diễn đạt ý “không những...mà còn...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "他不但会分析，而且能清楚表达。",
           "py": "tā bù dàn huì fēn xī ， ér qiě néng qīng chǔ biǎo dá 。",
           "vi": "không những...mà còn..."
@@ -7978,7 +7978,7 @@
         {
           "id": 0,
           "title": "虽然……但是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "虽然时间紧，但是质量不能降低。",
           "py": "suī rán shí jiān jǐn ， dàn shì zhì liàng bù néng jiàng dī 。",
           "vi": "mặc dù...nhưng..."
@@ -7986,7 +7986,7 @@
         {
           "id": 0,
           "title": "尽管……可是……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "尽管遇到困难，可是大家没有退缩。",
           "py": "jǐn guǎn yù dào kùn nán ， kě shì dà jiā méi yǒu tuì suō 。",
           "vi": "mặc dù...nhưng..."
@@ -7994,7 +7994,7 @@
         {
           "id": 0,
           "title": "无论……都……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "无论结果怎样，都要总结经验。",
           "py": "wú lùn jié guǒ zěn yàng ， dōu yào zǒng jié jīng yàn 。",
           "vi": "bất kể...đều..."
@@ -8002,7 +8002,7 @@
         {
           "id": 0,
           "title": "不管……也/都……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "不管谁负责，都要留下记录。",
           "py": "bù guǎn shuí fù zé ， dōu yào liú xià jì lù 。",
           "vi": "bất kể...đều..."
@@ -8010,7 +8010,7 @@
         {
           "id": 0,
           "title": "除了……以外，还……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “除了中文以外，他还学习日语。”, mẫu “除了……以外，还……” được dùng để diễn đạt ý “ngoài...còn...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "除了中文以外，他还学习日语。",
           "py": "chú le zhōng wén yǐ wài ， tā hái xué xí rì yǔ 。",
           "vi": "ngoài...còn..."
@@ -8660,31 +8660,31 @@
       "pronunciation": [
         [
           "羡慕",
-          "Chú ý đọc đủ thanh điệu trong từ 羡慕; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先羡慕计划，再按照相比的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān xiàn mù jì huà ， zài àn zhào xiàng bǐ de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · ganh tị. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“羡慕”，再把它放进自己的句子里。",
+          "qǐng xiān dú xiànmù ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “羡慕” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "相比",
-          "Chú ý đọc đủ thanh điệu trong từ 相比; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然相反带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán xiāng fǎn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: so sánh. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“相比”的声调和词义，不要只记住字形。",
+          "zhù yì xiāngbǐ de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “相比”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "相反",
-          "Chú ý đọc đủ thanh điệu trong từ 相反; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于相互的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú xiāng hù de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đối lập. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“相反”以后，试着用它表达一个完整的意思。",
+          "xué huì xiāngfǎn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “相反”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "与其……不如……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “与其等待，不如主动联系。”, mẫu “与其……不如……” được dùng để diễn đạt ý “thà...còn hơn...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "与其等待，不如主动联系。",
           "py": "yǔ qí děng dài ， bù rú zhǔ dòng lián xì 。",
           "vi": "thà...còn hơn..."
@@ -8692,7 +8692,7 @@
         {
           "id": 0,
           "title": "宁可……也不……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “我宁可少休息，也不耽误进度。”, mẫu “宁可……也不……” được dùng để diễn đạt ý “thà...cũng không...”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我宁可少休息，也不耽误进度。",
           "py": "wǒ nìng kě shǎo xiū xī ， yě bù dān wù jìn dù 。",
           "vi": "thà...cũng không..."
@@ -8700,7 +8700,7 @@
         {
           "id": 0,
           "title": "只不过……",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “我同意，只不过需要一点时间。”, mẫu “只不过……” được dùng để diễn đạt ý “chỉ có điều”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "我同意，只不过需要一点时间。",
           "py": "wǒ tóng yì ， zhǐ bù guò xū yào yì diǎn shí jiān 。",
           "vi": "chỉ có điều"
@@ -8708,7 +8708,7 @@
         {
           "id": 0,
           "title": "因此/所以",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "资料不完整，因此不能提交。",
           "py": "zī liào bù wán zhěng ， yīn cǐ bù néng tí jiāo 。",
           "vi": "vì vậy"
@@ -8716,7 +8716,7 @@
         {
           "id": 0,
           "title": "总之/总的来说",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "总的来说，这次安排很合理。",
           "py": "zǒng de lái shuō ， zhè cì ān pái hěn hé lǐ 。",
           "vi": "tóm lại"
@@ -8724,7 +8724,7 @@
         {
           "id": 0,
           "title": "否则/不然",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
           "zh": "请及时回复，否则会错过期限。",
           "py": "qǐng jí shí huí fù ， fǒu zé huì cuò guò qī xiàn 。",
           "vi": "nếu không"
@@ -8732,7 +8732,7 @@
         {
           "id": 0,
           "title": "甚至",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "他甚至主动帮助新同事。",
           "py": "tā shèn zhì zhǔ dòng bāng zhù xīn tóng shì 。",
           "vi": "thậm chí"
@@ -9376,31 +9376,31 @@
       "pronunciation": [
         [
           "已",
-          "Chú ý đọc đủ thanh điệu trong từ 已; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先已计划，再按照以内的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān yǐ jì huà ， zài àn zhào yǐ nèi de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · đã. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“已”，再把它放进自己的句子里。",
+          "qǐng xiān dú yǐ ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “已” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "以内",
-          "Chú ý đọc đủ thanh điệu trong từ 以内; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然艺术带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán yì shù dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · trong vòng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“以内”的声调和词义，不要只记住字形。",
+          "zhù yì yǐnèi de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “以内”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "艺术",
-          "Chú ý đọc đủ thanh điệu trong từ 艺术; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于意见的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú yì jiàn de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: nghệ thuật. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“艺术”以后，试着用它表达一个完整的意思。",
+          "xué huì yìshù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “艺术”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "而且/并且",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
           "zh": "天气变冷了，而且风很大。",
           "py": "tiān qì biàn lěng le ， ér qiě fēng hěn dà 。",
           "vi": "hơn nữa"
@@ -9408,7 +9408,7 @@
         {
           "id": 0,
           "title": "以及",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “请准备身份证以及报名表。”, mẫu “以及” được dùng để diễn đạt ý “và cũng như”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "请准备身份证以及报名表。",
           "py": "qǐng zhǔn bèi shēn fèn zhèng yǐ jí bào míng biǎo 。",
           "vi": "và cũng như"
@@ -9416,7 +9416,7 @@
         {
           "id": 0,
           "title": "关于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “关于费用问题，我们下次再谈。”, mẫu “关于” được dùng để diễn đạt ý “về”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "关于费用问题，我们下次再谈。",
           "py": "guān yú fèi yòng wèn tí ， wǒ men xià cì zài tán 。",
           "vi": "về"
@@ -9424,7 +9424,7 @@
         {
           "id": 0,
           "title": "至于",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Trong ví dụ “至于细节，等会议后再确认。”, mẫu “至于” được dùng để diễn đạt ý “còn về”. Hãy chú ý vị trí của mẫu trong câu và quan hệ giữa các thành phần trước khi tự đặt câu.",
           "zh": "至于细节，等会议后再确认。",
           "py": "zhì yú xì jié ， děng huì yì hòu zài què rèn 。",
           "vi": "còn về"
@@ -9432,7 +9432,7 @@
         {
           "id": 0,
           "title": "敢",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "敢 + động từ diễn tả có đủ can đảm hoặc dám thực hiện hành động. Trong câu mẫu, 敢 đứng trước 保证 để nhấn mạnh sự tự tin của người nói.",
           "zh": "我敢保证按时完成。",
           "py": "wǒ gǎn bǎo zhèng àn shí wán chéng 。",
           "vi": "dám"
@@ -9440,7 +9440,7 @@
         {
           "id": 0,
           "title": "各/各位/各种/任何/此",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "各 thường chỉ từng/mỗi nhóm hoặc từng người; 各位 là cách gọi lịch sự, 任何 mang nghĩa bất kỳ, còn 此 thường dùng trong văn viết với nghĩa này.",
           "zh": "各位同学可以提出任何问题。",
           "py": "gè wèi tóng xué kě yǐ tí chū rèn hé wèn tí 。",
           "vi": "mỗi/các; bất kỳ; này"
@@ -9448,7 +9448,7 @@
         {
           "id": 0,
           "title": "专用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
           "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "lượng từ chuyên dụng"
@@ -10098,31 +10098,31 @@
       "pronunciation": [
         [
           "正式",
-          "Chú ý đọc đủ thanh điệu trong từ 正式; nối âm tự nhiên nhưng không nuốt âm.",
-          "为了提高效率，我们先正式计划，再按照证的要求完成任务。",
-          "wèi le tí gāo xiào lǜ ， wǒ men xiān zhèng shì jì huà ， zài àn zhào zhèng de yāo qiú wán chéng rèn wù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: trang trọng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "请先读“正式”，再把它放进自己的句子里。",
+          "qǐng xiān dú zhèngshì ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
+          "Hãy đọc “正式” trước, sau đó đặt từ này vào câu của chính bạn."
         ],
         [
           "证",
-          "Chú ý đọc đủ thanh điệu trong từ 证; nối âm tự nhiên nhưng không nuốt âm.",
-          "虽然证件带来一些困难，但是大家互相帮助，最后还是解决了问题。",
-          "suī rán zhèng jiàn dài lái yī xiē kùn nán ， dàn shì dà jiā hù xiāng bāng zhù ， zuì hòu hái shì jiě jué le wèn tí 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: · chứng chỉ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "注意“证”的声调和词义，不要只记住字形。",
+          "zhù yì zhèng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
+          "Chú ý thanh điệu và nghĩa của “证”, không chỉ ghi nhớ mặt chữ."
         ],
         [
           "证件",
-          "Chú ý đọc đủ thanh điệu trong từ 证件; nối âm tự nhiên nhưng không nuốt âm.",
-          "关于证明的安排，负责人说只要按时准备，就不会影响进度。",
-          "guān yú zhèng míng de ān pái ， fù zé rén shuō zhǐ yào àn shí zhǔn bèi ， jiù bú huì yǐng xiǎng jìn dù 。",
-          "Câu mẫu tự viết; chú ý âm nhẹ và nhịp câu."
+          "Từ trọng tâm: giấy chứng nhận. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "学会“证件”以后，试着用它表达一个完整的意思。",
+          "xué huì zhèngjiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
+          "Sau khi học “证件”, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
         ]
       ],
       "grammar": [
         {
           "id": 0,
           "title": "借用名量词",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
           "py": "zhuō zi shàng fàng zhe yī hé chá 。",
           "vi": "lượng từ mượn"
@@ -10130,7 +10130,7 @@
         {
           "id": 0,
           "title": "动量词 场/顿/趟",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "lượng từ chỉ lần"
@@ -10138,7 +10138,7 @@
         {
           "id": 0,
           "title": "十分/更加/稍/稍微/尤其/多么",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
           "zh": "今天比昨天更加方便。",
           "py": "jīn tiān bǐ zuó tiān gèng jiā fāng biàn 。",
           "vi": "mức độ"
@@ -10146,7 +10146,7 @@
         {
           "id": 0,
           "title": "共/全/光/仅/仅仅/至少",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
           "zh": "全班至少有三十人。",
           "py": "quán bān zhì shǎo yǒu sān shí rén 。",
           "vi": "phạm vi"
@@ -10154,7 +10154,7 @@
         {
           "id": 0,
           "title": "按时/从来/赶紧/赶快/已/忽然/将要/本来",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "他本来要来，忽然有事。",
           "py": "tā běn lái yào lái ， hū rán yǒu shì 。",
           "vi": "thời gian"
@@ -10162,7 +10162,7 @@
         {
           "id": 0,
           "title": "重新/往往/偶尔/再次/老",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
           "zh": "她往往先听，再重新确认。",
           "py": "tā wǎng wǎng xiān tīng ， zài chóng xīn què rèn 。",
           "vi": "tần suất"
@@ -10170,7 +10170,7 @@
         {
           "id": 0,
           "title": "故意/互相/相互",
-          "note": "Dùng để liên kết ý và diễn đạt chính xác trong ngữ cảnh trung cấp.",
+          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
           "zh": "我们应该互相帮助。",
           "py": "wǒ men yīng gāi hù xiāng bāng zhù 。",
           "vi": "cách thức"
