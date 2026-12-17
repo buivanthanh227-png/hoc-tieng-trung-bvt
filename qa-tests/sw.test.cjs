@@ -237,7 +237,7 @@ test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261217g'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217d'/);
-  for (const level of [3,4,5,6]) assert.match(SOURCE, new RegExp("'\\./data/hsk"+level+"-course-lessons\\.json\\?v=hsk"+level+"-course-20261217a'"));
+  for (const [level,version] of [[3,"b"],[4,"f"],[5,"f"],[6,"f"]]) assert.match(SOURCE, new RegExp("'\\./data/hsk"+level+"-course-lessons\\.json\\?v=hsk"+level+"-course-20261217"+version+"'"));
   assert.match(SOURCE, /skipWaiting/);
   assert.match(SOURCE, /clients\.claim/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|bvt-ai-chat-widget-runtime/);
