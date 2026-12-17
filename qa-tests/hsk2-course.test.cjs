@@ -106,7 +106,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
     esc(value) { return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); },
     lesson: target,
     active: '2',
-    navActions() { return '<div class="course-nav-actions"><button data-back>back</button><button data-next-lesson>next</button></div>'; }
+    navActions() { return '<div class="course-nav-actions"><button data-back>← Danh sách bài</button><button data-next-lesson>Bài tiếp theo →</button></div>'; }
   };
   vm.runInNewContext(script.slice(start, end) + 'renderOtherLesson();', sandbox);
   for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
