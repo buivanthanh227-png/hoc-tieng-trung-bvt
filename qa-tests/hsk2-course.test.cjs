@@ -87,11 +87,11 @@ test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
 });
 
 test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', () => {
-  assert.match(script, /function handleCourseClick\\(e\\)\\{/);
-  assert.match(script, /const openLesson=e\\.target\\.closest\\('\\[data-open-lesson\\]'\\);if\\(openLesson\\)\\{open\\(Number\\(openLesson\\.dataset\\.openLesson\\)\\);return;\\}/);
-  assert.match(script, /document\\.addEventListener\\('click',event=>\\{if\\(!panel\\.contains\\(event\\.target\\)\\)return/);
+  assert.match(script, /function handleCourseClick\(e\)\{/);
+  assert.match(script, /const openLesson=e\.target\.closest\('\[data-open-lesson\]'\);if\(openLesson\)\{open\(Number\(openLesson\.dataset\.openLesson\)\);return;\}/);
+  assert.match(script, /document\.addEventListener\('click',event=>\{if\(!panel\.contains\(event\.target\)\)return/);
   assert.doesNotMatch(script, /bindLessonButtons/);
-  assert.doesNotMatch(script, /lesson\\.addEventListener\\('click'/);
+  assert.doesNotMatch(script, /lesson\.addEventListener\('click'/);
 });
 
 test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
