@@ -1,0 +1,50 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.join(__dirname, '..');
+const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const script = read('menu18-hsk-course.js');
+const html = read('index.html');
+const sw = read('sw.js');
+const deploy = read('.github/workflows/deploy-pages.yml');
+const data = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
+
+test('Menu 18 runtime parses and is included in the main app', () => {
+  assert.doesNotThrow(() => new vm.Script(script));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217a'));
+  assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
+});
+
+test('Seven HSK levels and HSK 1 Lesson 01 are present', () => {
+  assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7-9']"));
+  assert.ok(script.includes('AI小语，你好！'));
+  assert.ok(script.includes('Xin chào, AI Tiểu Ngữ'));
+  assert.ok(script.includes('Nội dung cấp độ này chưa được biên soạn'));
+});
+
+test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
+  const expected = [['147','你好'],['26','大家'],['71','好'],['248','学生'],['124','们'],['107','老师'],['150','您'],['148','你们'],['241','谢谢'],['14','不客气'],['211','同学'],['271','再见']];
+  for (const [id, word] of expected) {
+    assert.ok(script.includes("['" + id + "','" + word + "'"));
+    assert.ok(data.records.some(row => String(row.id) === id && row.word === word));
+  }
+});
+
+test('Lesson 1 contains Vietnamese learning sections, Bdemy audio, review and quiz', () => {
+  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','ĐIỂM NGÔN NGỮ VÀ LỄ NGHI GIAO TIẾP','BÀI KHÓA','NGHE – AUDIO','VIDEO / HOẠT HÌNH','LUYỆN ĐỌC NHANH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
+    assert.ok(script.includes(section), 'Missing lesson section: ' + section);
+  }
+  assert.ok(script.includes('https://bdemy.co/library/new-hsk-course-1-textbook/read'));
+  assert.ok(script.includes('data-check'));
+  assert.ok(script.includes('data-answer'));
+  assert.ok(script.includes('data-writing'));
+});
+
+test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217a'));
+  assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
+  assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
+});

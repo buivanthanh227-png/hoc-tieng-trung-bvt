@@ -30,6 +30,10 @@ jobs:
           python -m pip install --quiet pypinyin
           python scripts/build_hsk_grammar.py data/hsk-grammar-3.0-cti-2026-12-10.json
           python -c 'import json;d=json.load(open("data/hsk-grammar-3.0-cti-2026-12-10.json"));assert len(d["records"])==593;assert d["records"][0].get("examplesPinyin");print("grammar ok",len(d["records"]))'
+      - name: Menu 18 HSK course regression
+        run: |
+          node --check menu18-hsk-course.js
+          node --test qa-tests/menu18-course.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
@@ -39,6 +43,7 @@ jobs:
           cp robots.txt sitemap.xml site/
           cp hsk-dictionary.js site/
           cp menu3-pinyin-fix-v42.10.24.js hsk-grammar-browser.js hsk-grammar-browser.css bvt-ai-chat-widget.js site/
+          cp menu18-hsk-course.js site/
           cp icon-v41-192.png icon-v41-512.png apple-touch-icon-v41.png site/ || true
           [ -f icon.svg ] && cp icon.svg site/ || true
           cp assets/bvt-ai-chat-widget-logo-transparent.webp site/assets/
@@ -56,6 +61,7 @@ jobs:
           ls -la site/ site/data/ | head -40
           test ! -f site/menu18.html && echo "menu18 removed OK"
           test -f site/hsk-grammar-browser.js && echo "grammar js OK"
+          test -f site/menu18-hsk-course.js && echo "menu18 course js OK"
           test -f site/data/hsk-grammar-3.0-cti-2026-12-10.json && echo "grammar data OK"
           test -f site/data/menu1-grammar-593-vi.json && echo "Vietnamese grammar data OK"
       - uses: actions/configure-pages@v5
