@@ -42,7 +42,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 149,
           "title": "Tiền tố 老",
           "note": "CTI #149 (语素/前缀): 老 đứng trước họ hoặc số thứ tự để gọi thân mật, kính trọng (老王, 老三). Trong 老人, 老 mang nghĩa 'già'.",
           "zh": "我们都叫他老王。",
@@ -50,7 +50,7 @@
           "vi": "Chúng tôi đều gọi ông ấy là chú Vương."
         },
         {
-          "id": 0,
+          "id": 150,
           "title": "Hậu tố 家, 子, 员",
           "note": "CTI #150 (语素/后缀): 家 chỉ người có nghề hoặc chuyên môn (画家); 子 là hậu tố danh từ (妻子); 员 chỉ người thuộc một nghề hay nhóm (运动员, 服务员).",
           "zh": "他是一位画家，画得很好。",
@@ -58,7 +58,7 @@
           "vi": "Anh ấy là một họa sĩ, vẽ rất đẹp."
         },
         {
-          "id": 0,
+          "id": 158,
           "title": "Đại từ 别人, 咱们",
           "note": "CTI #158 (词类/代词): 别人 là 'người khác'. 咱们 là 'chúng ta' và luôn bao gồm người nghe.",
           "zh": "咱们一起帮助别人吧。",
@@ -66,7 +66,7 @@
           "vi": "Chúng ta cùng giúp đỡ người khác nhé."
         },
         {
-          "id": 0,
+          "id": 159,
           "title": "Chỉ thị 别的, 其他",
           "note": "CTI #159 (词类/代词): 别的 và 其他 đều nghĩa là 'khác'. 别的 dùng trước danh từ trong khẩu ngữ; 其他 thường dùng trong văn viết.",
           "zh": "除了这个，我还有别的问题。",
@@ -74,7 +74,7 @@
           "vi": "Ngoài cái này ra, tôi còn có vấn đề khác."
         },
         {
-          "id": 0,
+          "id": 163,
           "title": "Lượng từ lặp lại",
           "note": "CTI #163 (词类/量词): Lượng từ lặp lại như 个个, 张张 mang nghĩa 'mỗi, từng cái một' hoặc nhấn mạnh tất cả.",
           "zh": "老师们个个都很热情。",
@@ -82,7 +82,7 @@
           "vi": "Các thầy cô ai cũng rất nhiệt tình."
         },
         {
-          "id": 0,
+          "id": 180,
           "title": "Danh ngữ đồng vị",
           "note": "CTI #180 (短语/结构类型): Hai danh ngữ đặt liền nhau, cái sau giải thích cho cái trước: 我的朋友王老师.",
           "zh": "我的朋友王老师是医生。",
@@ -263,21 +263,21 @@
         [
           "Từ nào có nghĩa là 'vợ hoặc chồng'?",
           [
-            "爱人",
             "客人",
+            "爱人",
             "名人"
           ],
-          0,
+          1,
           "爱人 là vợ hoặc chồng; 客人 là khách; 名人 là người nổi tiếng."
         ],
         [
           "Chọn từ phù hợp: 我们______一起去图书馆吧。",
           [
-            "咱们",
             "别人",
-            "夫妻"
+            "夫妻",
+            "咱们"
           ],
-          0,
+          2,
           "咱们 = chúng ta, bao gồm người nghe nên hợp với lời rủ rê."
         ],
         [
@@ -293,26 +293,26 @@
         [
           "Hậu tố 员 trong 运动员 nghĩa là gì?",
           [
-            "người thuộc một nghề hoặc nhóm",
             "cái, chiếc",
+            "người thuộc một nghề hoặc nhóm",
             "tính chất"
           ],
-          0,
+          1,
           "员 chỉ người tham gia một hoạt động hoặc nghề nghiệp; 运动员 là vận động viên."
         ],
         [
           "名人 nghĩa là gì?",
           [
-            "người nổi tiếng",
             "nhà thi đấu",
-            "khách sạn"
+            "khách sạn",
+            "người nổi tiếng"
           ],
-          0,
+          2,
           "名人 là người nổi tiếng, được nhiều người biết đến."
         ]
       ],
       "writing": [
-        "老师",
+        "老人",
         "邻居",
         "咱们",
         "爱人"
@@ -464,7 +464,7 @@
         ]
       ],
       "writingPinyin": [
-        "lǎoshī",
+        "lǎorén",
         "línjū",
         "zánmen",
         "àiren"
@@ -507,7 +507,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 164,
           "title": "Phó từ chỉ mức độ",
           "note": "CTI #164 (词类/副词): 比较, 还, 更, 特别, 挺, 有些, 越, 极 đặt trước tính từ để nhấn mức độ. Ví dụ: 挺好, 特别好, 越来越好.",
           "zh": "这个房间特别安静。",
@@ -515,7 +515,7 @@
           "vi": "Căn phòng này đặc biệt yên tĩnh."
         },
         {
-          "id": 0,
+          "id": 191,
           "title": "不怎么样",
           "note": "CTI #191 (短语/固定短语): Dùng để đánh giá không cao: 'không được tốt lắm'.",
           "zh": "这家饭店的菜不怎么样。",
@@ -523,7 +523,7 @@
           "vi": "Món ăn ở quán này không ngon lắm."
         },
         {
-          "id": 0,
+          "id": 195,
           "title": "一……也/都+不/没",
           "note": "CTI #195 (固定格式): Cấu trúc nhấn mạnh phủ định toàn bộ: 一 + lượng từ + 也/都 + 不/没 + động từ.",
           "zh": "他一句话也不说。",
@@ -531,7 +531,7 @@
           "vi": "Anh ấy không nói một câu nào."
         },
         {
-          "id": 0,
+          "id": 196,
           "title": "一点儿也不",
           "note": "CTI #196 (固定格式): Nhấn mạnh 'chút nào cũng không', dùng với tính từ hoặc động từ.",
           "zh": "我一点儿也不生气。",
@@ -539,7 +539,7 @@
           "vi": "Tôi chút nào cũng không giận."
         },
         {
-          "id": 0,
+          "id": 210,
           "title": "形容词+得很",
           "note": "CTI #210 (句子成分/补语): Tính từ + 得很 diễn tả mức độ cao.",
           "zh": "这个孩子聪明得很。",
@@ -547,7 +547,7 @@
           "vi": "Đứa bé này thông minh vô cùng."
         },
         {
-          "id": 0,
+          "id": 211,
           "title": "形容词/动词+极了",
           "note": "CTI #211 (句子成分/补语): 极了 đứng sau tính từ hoặc động từ để nhấn mức độ cực cao.",
           "zh": "今天天气好极了。",
@@ -555,7 +555,7 @@
           "vi": "Hôm nay thời tiết tốt cực kỳ."
         },
         {
-          "id": 0,
+          "id": 221,
           "title": "A比B+更/还+形容词",
           "note": "CTI #221 (句子的类型/特殊句型): So sánh hơn có thêm 更/还 để nhấn mức độ.",
           "zh": "他比我还高。",
@@ -563,7 +563,7 @@
           "vi": "Anh ấy còn cao hơn tôi."
         },
         {
-          "id": 0,
+          "id": 222,
           "title": "A跟B一样",
           "note": "CTI #222 (句子的类型/特殊句型): So sánh ngang bằng: A 跟 B 一样.",
           "zh": "我的妈妈跟你的妈妈一样漂亮。",
@@ -571,7 +571,7 @@
           "vi": "Mẹ tôi đẹp giống mẹ bạn."
         },
         {
-          "id": 0,
+          "id": 223,
           "title": "A跟B一样+形容词",
           "note": "CTI #223 (句子的类型/特殊句型): So sánh ngang bằng về một tính chất cụ thể.",
           "zh": "他跟我一样矮。",
@@ -579,7 +579,7 @@
           "vi": "Anh ấy thấp giống tôi."
         },
         {
-          "id": 0,
+          "id": 224,
           "title": "A不比B+形容词",
           "note": "CTI #224 (句子的类型/特殊句型): Phủ định so sánh hơn: A không hơn B về tính chất đó.",
           "zh": "我的妹妹不比我高。",
@@ -587,7 +587,7 @@
           "vi": "Em gái tôi không cao hơn tôi."
         },
         {
-          "id": 0,
+          "id": 225,
           "title": "A比B+多/少/早/晚+动词+数量短语",
           "note": "CTI #225 (句子的类型/特殊句型): So sánh về số lượng hoặc thời gian của hành động.",
           "zh": "他比我多看了两本书。",
@@ -595,7 +595,7 @@
           "vi": "Anh ấy đã đọc nhiều hơn tôi hai quyển sách."
         },
         {
-          "id": 0,
+          "id": 233,
           "title": "又……又……",
           "note": "CTI #233 (句子的类型/复句): Diễn đạt hai đặc điểm cùng tồn tại, thường là tính từ.",
           "zh": "她又聪明又可爱。",
@@ -758,21 +758,21 @@
         [
           "Chọn từ đúng: 他______着急，一直在等电话。",
           [
-            "挺",
             "一点儿也不",
+            "挺",
             "又……又"
           ],
-          0,
+          1,
           "挺 + tính từ hoặc động từ diễn tả mức độ; ở đây chọn 挺 để nhấn mức độ."
         ],
         [
           "“跟……一样” dùng để làm gì?",
           [
-            "So sánh ngang bằng",
             "So sánh hơn",
-            "Phủ định"
+            "Phủ định",
+            "So sánh ngang bằng"
           ],
-          0,
+          2,
           "跟 A 一样 diễn tả hai đối tượng giống nhau về một đặc điểm."
         ],
         [
@@ -788,21 +788,21 @@
         [
           "Từ nào chỉ tâm trạng 'hài lòng'?",
           [
-            "满意",
             "难过",
+            "满意",
             "奇怪"
           ],
-          0,
+          1,
           "满意 là hài lòng; 难过 là buồn; 奇怪 là kỳ lạ."
         ],
         [
           "“又……又……” trong 又聪明又可爱 có nghĩa là gì?",
           [
-            "vừa… vừa…",
             "không những… mà còn…",
-            "hoặc… hoặc…"
+            "hoặc… hoặc…",
+            "vừa… vừa…"
           ],
-          0,
+          2,
           "又…又… nối hai đặc điểm cùng tồn tại."
         ]
       ],
@@ -1074,7 +1074,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 153,
           "title": "Ly hợp từ: động + tân ngữ",
           "note": "CTI #153 (词类/动词): Các từ như 放假, 见面, 结婚, 洗澡 là động từ ghép có tân ngữ bên trong. Khi muốn thêm 了 hay 过, đặt chúng vào giữa: 放了假, 见过面.",
           "zh": "我们明天放假，可以去公园。",
@@ -1082,7 +1082,7 @@
           "vi": "Ngày mai chúng tôi nghỉ, có thể đi công viên."
         },
         {
-          "id": 0,
+          "id": 166,
           "title": "Phó từ thời gian",
           "note": "CTI #166 (词类/副词): 刚, 刚刚, 才, 马上, 先, 一直 chỉ thời điểm hoặc trình tự của hành động.",
           "zh": "我刚到家，马上就去做饭。",
@@ -1090,7 +1090,7 @@
           "vi": "Tôi vừa về đến nhà, lập tức đi nấu cơm."
         },
         {
-          "id": 0,
+          "id": 167,
           "title": "Phó từ tần suất",
           "note": "CTI #167 (词类/副词): 总, 总是, 又, 常常 chỉ mức độ lặp lại của hành động.",
           "zh": "他总是早上七点起床，又常常去跑步。",
@@ -1098,7 +1098,7 @@
           "vi": "Anh ấy luôn dậy lúc bảy giờ sáng, lại thường xuyên đi chạy bộ."
         },
         {
-          "id": 0,
+          "id": 184,
           "title": "不一会儿",
           "note": "CTI #184 (短语/固定短语): Dùng để nói 'chẳng bao lâu sau', 'một lát sau'.",
           "zh": "不一会儿，天就黑了。",
@@ -1106,7 +1106,7 @@
           "vi": "Chẳng bao lâu, trời đã tối."
         },
         {
-          "id": 0,
+          "id": 193,
           "title": "从……起",
           "note": "CTI #193 (固定格式): Chỉ điểm bắt đầu của một việc trong tương lai hoặc quá khứ.",
           "zh": "从明天起，我每天早上学习汉语。",
@@ -1114,7 +1114,7 @@
           "vi": "Từ ngày mai trở đi, sáng nào tôi cũng học tiếng Trung."
         },
         {
-          "id": 0,
+          "id": 198,
           "title": "(在)……以前/以后",
           "note": "CTI #198 (固定格式): 以前 và 以后 chỉ trước hoặc sau một mốc thời gian hay sự việc.",
           "zh": "吃饭以前要洗手。",
@@ -1122,15 +1122,15 @@
           "vi": "Trước khi ăn cơm phải rửa tay."
         },
         {
-          "id": 0,
+          "id": 212,
           "title": "Bổ ngữ số lượng chỉ khoảng cách thời gian",
           "note": "CTI #212 (句子成分/补语): Dùng để nói khoảng thời gian đã trôi qua từ một hành động đến một mốc thời gian, thường đi với 前, 后.",
-          "zh": "我们三年前见过面。",
-          "py": "Wǒmen sānnián qián jiànguòmiàn.",
-          "vi": "Chúng tôi đã gặp nhau cách đây ba năm."
+          "zh": "我们分开三年了。",
+          "py": "Wǒmen fēnkāi sān nián le.",
+          "vi": "Chúng tôi xa nhau ba năm rồi."
         },
         {
-          "id": 0,
+          "id": 230,
           "title": "先…再/然后…",
           "note": "CTI #230 (句子的类型/复句): Phức câu thể hiện trình tự: làm việc này trước, sau đó làm việc khác.",
           "zh": "我先洗澡，然后吃早饭。",
@@ -1236,7 +1236,7 @@
       "listening": {
         "zh": "我每天六点起床，洗澡以后吃早饭。周末我一般不工作，有时候去公园散步。",
         "py": "Wǒ měitiān liùdiǎn qǐchuáng, xǐzǎo yǐhòu chī zǎofàn. Zhōumò wǒ yìbān bù gōngzuò, yǒushíhòu qù gōngyuán sànbù.",
-        "question": "Vào cuối tuần, người nói thường làm gì?",
+        "question": "Vào cuối tuần, đôi khi người nói làm gì?",
         "options": [
           "Đi làm",
           "Đi công viên",
@@ -1287,21 +1287,21 @@
         [
           "“刚刚” trong 我刚刚到 nghĩa là gì?",
           [
-            "vừa mới",
             "sắp",
+            "vừa mới",
             "chưa bao giờ"
           ],
-          0,
+          1,
           "刚刚 chỉ việc vừa xảy ra không lâu."
         ],
         [
           "Chọn từ đúng: 我们先吃饭，______去看电影。",
           [
-            "然后",
             "以前",
-            "不一会儿"
+            "不一会儿",
+            "然后"
           ],
-          0,
+          2,
           "先…然后… diễn đạt trình tự hành động."
         ],
         [
@@ -1317,28 +1317,28 @@
         [
           "从…起 dùng để làm gì?",
           [
-            "Chỉ điểm bắt đầu",
             "Chỉ kết thúc",
+            "Chỉ điểm bắt đầu",
             "Chỉ số lượng"
           ],
-          0,
+          1,
           "从…起 chỉ thời điểm bắt đầu của một việc."
         ],
         [
           "“不一会儿” có nghĩa là gì?",
           [
-            "chẳng bao lâu",
             "rất lâu",
-            "không bao giờ"
+            "không bao giờ",
+            "chẳng bao lâu"
           ],
-          0,
+          2,
           "不一会儿 là 'một lát sau, chẳng bao lâu'."
         ]
       ],
       "writing": [
         "习惯",
         "洗澡",
-        "一会儿",
+        "好久",
         "马上"
       ],
       "words": [
@@ -1350,7 +1350,7 @@
         ],
         [
           "544",
-          "才1",
+          "才",
           "cái",
           "mới (chỉ thời gian); tài năng"
         ],
@@ -1392,7 +1392,7 @@
         ],
         [
           "660",
-          "过去2",
+          "过去",
           "guòqù",
           "quá khứ; trước đây"
         ],
@@ -1544,7 +1544,7 @@
       "writingPinyin": [
         "xíguàn",
         "xǐzǎo",
-        "yíhuìr",
+        "hǎojiǔ",
         "mǎshàng"
       ]
     },
@@ -1585,7 +1585,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 161,
           "title": "Lượng từ mượn: 碗, 盘子",
           "note": "CTI #161 (词类/量词): Một số danh từ dùng với lượng từ mượn theo đồ đựng: 一碗面条 (một bát mì), 一盘青菜 (một đĩa rau). Dùng 碗 cho đồ đựng sâu, 盘 cho đĩa.",
           "zh": "我想要一碗米饭和一盘青菜。",
@@ -1641,7 +1641,7 @@
             [
               "B",
               "好，先来两碗面条，再尝尝这个西瓜。",
-              "Hǎo, xiān lái liǎngwǎn miàntiáo, zài chángcháng zhège xīguā.",
+              "zài chángchang zhège xīguā",
               "Được, gọi hai bát mì trước, rồi nếm thử quả dưa hấu này."
             ],
             [
@@ -1742,21 +1742,21 @@
         [
           "“请客”có nghĩa là gì?",
           [
-            "mời khách, khoản đãi",
             "gọi món",
+            "mời khách, khoản đãi",
             "đặt bàn"
           ],
-          0,
+          1,
           "请客 là mời khách, thường là bao ăn uống."
         ],
         [
           "Lượng từ phù hợp: 一____面条",
           [
-            "碗",
             "个",
-            "本"
+            "本",
+            "碗"
           ],
-          0,
+          2,
           "面条 được đựng trong bát nên dùng 碗 (lượng từ mượn)."
         ],
         [
@@ -1772,21 +1772,21 @@
         [
           "“外卖”nghĩa là gì?",
           [
-            "đồ ăn mang về hoặc giao tận nơi",
             "món ăn truyền thống",
+            "đồ ăn mang về hoặc giao tận nơi",
             "tiệc cưới"
           ],
-          0,
+          1,
           "外卖 là đồ ăn được đặt và giao hoặc mang đi."
         ],
         [
           "Chọn từ đúng: 这个西瓜很______，我们再吃一块。",
           [
-            "甜",
             "饱",
-            "渴"
+            "渴",
+            "甜"
           ],
-          0,
+          2,
           "甜 là ngọt, phù hợp với mô tả vị của dưa hấu."
         ]
       ],
@@ -1998,7 +1998,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 160,
           "title": "Lượng từ chuyên dụng",
           "note": "CTI #160 (词类/量词): Mỗi danh từ có lượng từ đi kèm: 双 (đôi: 双鞋), 张 (tấm: 张桌子, 张纸), 辆 (chiếc xe), 斤 và 公斤 (cân, kilôgam), 角 và 毛 (hào). Ví dụ 一双鞋, 一张纸.",
           "zh": "我买了一双鞋和一张地图。",
@@ -2006,7 +2006,7 @@
           "vi": "Tôi mua một đôi giày và một tấm bản đồ."
         },
         {
-          "id": 0,
+          "id": 165,
           "title": "Phó từ phạm vi",
           "note": "CTI #165 (词类/副词): 一共, 只, 只是, 到处, 一块儿 chỉ phạm vi hoặc tính tổng: 一共 = tổng cộng; 只 = chỉ; 一块儿 = cùng nhau.",
           "zh": "这些衣服一共三百块。",
@@ -2014,7 +2014,7 @@
           "vi": "Những bộ quần áo này tổng cộng ba trăm đồng."
         },
         {
-          "id": 0,
+          "id": 182,
           "title": "Lặp lại số lượng: số + lượng từ + số + lượng từ",
           "note": "CTI #182 (短语/结构类型): Dùng hai cặp số lượng liền nhau để chỉ số lượng ước chừng: 一个两个 (một hai cái), 三斤四斤.",
           "zh": "这个西瓜有五六斤。",
@@ -2022,7 +2022,7 @@
           "vi": "Quả dưa hấu này nặng khoảng năm sáu cân."
         },
         {
-          "id": 0,
+          "id": 243,
           "title": "Số ước lượng bằng 大概",
           "note": "CTI #243 (特殊表达法/数的表达法): 大概 đặt trước số lượng để chỉ ước chừng.",
           "zh": "这件大衣大概要两百块。",
@@ -2030,7 +2030,7 @@
           "vi": "Chiếc áo khoác này khoảng hai trăm đồng."
         },
         {
-          "id": 0,
+          "id": 244,
           "title": "Hai số liền nhau để chỉ ước lượng",
           "note": "CTI #244 (特殊表达法/数的表达法): Hai số gần nhau kết hợp với nhau để chỉ số lượng xấp xỉ: 三四天 (khoảng ba bốn ngày), 十五六岁.",
           "zh": "我去那儿要三四天。",
@@ -2114,15 +2114,15 @@
             ],
             [
               "B",
-              "你喜欢什么样的？长的还是短的？",
-              "Nǐ xǐhuān shénmeyàng de? Zhǎng de háishì duǎn de?",
-              "Bạn thích kiểu nào? Kiểu dài hay kiểu ngắn?"
+              "你喜欢什么样的鞋？高跟的还是平底的？",
+              "Nǐ xǐhuan shénme yàng de xié? Gāogēn de háishi píngdǐ de?",
+              "Bạn thích kiểu giày nào? Giày cao gót hay giày đế bằng?"
             ],
             [
               "A",
-              "短的就行，价格差不多就好。",
-              "Duǎn de jiù xíng, jiàgé chàbuduō jiù hǎo.",
-              "Kiểu ngắn là được, giá cả xấp xỉ là ổn."
+              "平底的就行。",
+              "Píngdǐ de jiù xíng.",
+              "Giày đế bằng là được."
             ],
             [
               "B",
@@ -2135,7 +2135,7 @@
       ],
       "listening": {
         "zh": "我买了一件大衣，花了大概三百块。店员说这件大衣很合适，还送了我一双袜子。我用银行卡付的钱。",
-        "py": "Wǒ mǎi le yíjiàn dàyī, huā le dàgài sānbǎikuài. Diànyuán shuō zhèjiàn dàyì hěn héshì, hái sòng le wǒ yìshuāng wàzi. Wǒyòng yínhángkǎ fù de qián.",
+        "py": "Wǒ mǎi le yíjiàn dàyī, huā le dàgài sānbǎikuài. Diànyuán shuō zhèjiàn dàyī hěn héshì, hái sòng le wǒ yìshuāng wàzi. Wǒyòng yínhángkǎ fù de qián.",
         "question": "Người nói trả tiền bằng cách nào?",
         "options": [
           "Tiền mặt",
@@ -2187,21 +2187,21 @@
         [
           "“一共”nghĩa là gì?",
           [
-            "tổng cộng",
             "một lần",
+            "tổng cộng",
             "một mình"
           ],
-          0,
+          1,
           "一共 chỉ tổng số tiền hoặc số lượng."
         ],
         [
           "Chọn từ đúng: 这件衣服的______不合适，要换一件大的。",
           [
-            "大小",
             "颜色",
-            "价格"
+            "价格",
+            "大小"
           ],
-          0,
+          2,
           "大小 chỉ kích cỡ; cần đổi cỡ lớn hơn nên đây là đáp án đúng."
         ],
         [
@@ -2217,21 +2217,21 @@
         [
           "“大概”trong 大概三百块 nghĩa là gì?",
           [
-            "khoảng, ước chừng",
             "chắc chắn",
+            "khoảng, ước chừng",
             "trọn vẹn"
           ],
-          0,
+          1,
           "大概 đặt trước số lượng để chỉ ước chừng."
         ],
         [
           "Từ nào nghĩa là 'thẻ ngân hàng'?",
           [
-            "银行卡",
             "信用卡",
-            "地图"
+            "地图",
+            "银行卡"
           ],
-          0,
+          2,
           "银行卡 là thẻ ngân hàng; 信用卡 là thẻ tín dụng."
         ]
       ],
@@ -2455,7 +2455,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 173,
           "title": "Giới từ 向 chỉ phương hướng",
           "note": "CTI #173 (词类/介词): 向 + phương hướng + động từ: 向右拐 (rẽ phải), 向前走 (đi về phía trước).",
           "zh": "请你向右拐，然后一直向前走。",
@@ -2463,7 +2463,7 @@
           "vi": "Bạn hãy rẽ phải, rồi cứ đi thẳng về phía trước."
         },
         {
-          "id": 0,
+          "id": 228,
           "title": "Câu 是……的 nhấn mạnh",
           "note": "CTI #228 (句子的类型/特殊句型): Dùng 是……的 để nhấn mạnh thời gian, địa điểm hoặc cách thức của một hành động đã xảy ra.",
           "zh": "我们是坐高铁来的。",
@@ -2471,7 +2471,7 @@
           "vi": "Chúng tôi đến bằng tàu cao tốc."
         },
         {
-          "id": 0,
+          "id": 231,
           "title": "Hai lựa chọn: 或者……，或者……",
           "note": "CTI #231 (句子的类型/复句): Dùng để nêu hai khả năng hoặc hai lựa chọn.",
           "zh": "我们或者坐飞机，或者坐高铁去。",
@@ -2634,21 +2634,21 @@
         [
           "“辆”là lượng từ dùng cho gì?",
           [
-            "xe cộ",
             "người",
+            "xe cộ",
             "sách"
           ],
-          0,
+          1,
           "辆 là lượng từ dùng cho xe có bánh như ô tô, xe đạp."
         ],
         [
           "Chọn từ đúng: 我们______坐飞机去，______坐高铁去。",
           [
-            "或者……或者",
             "虽然……但是",
-            "只要……就"
+            "只要……就",
+            "或者……或者"
           ],
-          0,
+          2,
           "或者……，或者…… diễn đạt hai lựa chọn."
         ],
         [
@@ -2664,21 +2664,21 @@
         [
           "“晚点”nghĩa là gì?",
           [
-            "trễ giờ",
             "đúng giờ",
+            "trễ giờ",
             "sớm giờ"
           ],
-          0,
+          1,
           "晚点 là trễ giờ (tàu, xe)."
         ],
         [
           "“检票”nghĩa là gì?",
           [
-            "soát vé",
             "mua vé",
-            "đổi vé"
+            "đổi vé",
+            "soát vé"
           ],
-          0,
+          2,
           "检票 là soát vé khi lên tàu hoặc vào cổng."
         ]
       ],
@@ -2877,7 +2877,7 @@
         ],
         [
           "966",
-          "站2",
+          "站",
           "zhàn",
           "trạm; đứng"
         ],
@@ -2938,7 +2938,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 151,
           "title": "Phương hướng và địa danh",
           "note": "CTI #151 (词类/名词): 东, 南, 西, 北 là phương hướng; 北方, 南方 chỉ miền Bắc, miền Nam; 东方, 西方 chỉ phương Đông, phương Tây; 中间 chỉ khoảng giữa.",
           "zh": "我家在学校的东边，北方的冬天很冷。",
@@ -3050,7 +3050,7 @@
       "listening": {
         "zh": "这个城市的春天很短，夏天却很长。北方的秋天最漂亮，树叶都变成了黄色。",
         "py": "Zhège chéngshì de chūntiān hěn duǎn, xiàtiān què hěnzhǎng. Běifāng de qiūtiān zuì piàoliàng, shùyè dōu biànchéng le huángsè.",
-        "question": "Mùa nào dài nhất ở thành phố này?",
+        "question": "Mùa nào được nhắc đến là dài?",
         "options": [
           "Mùa xuân",
           "Mùa hè",
@@ -3101,22 +3101,23 @@
         [
           "Phương hướng “东南” là gì?",
           [
-            "đông nam",
             "tây bắc",
+            "đông nam",
             "tây nam"
           ],
-          0,
+          1,
           "东南 là đông nam."
         ],
         [
-          "“凉快”trong câu này mô tả điều gì?",
+          "Câu “秋天很凉快” dùng từ “凉快” với nghĩa nào?",
           [
-            "mát mẻ",
             "nóng bức",
-            "ẩm ướt"
+            "ẩm ướt",
+            "mát mẻ"
           ],
-          0,
-          "凉快 là mát mẻ, dễ chịu."
+          2,
+          "凉快 mô tả thời tiết mát mẻ, dễ chịu.",
+          "Qiūtiān hěn liángkuai zhōng de liángkuai yòng nǎge yìsi?"
         ],
         [
           "“开花”nghĩa là gì?",
@@ -3131,27 +3132,27 @@
         [
           "Từ nào chỉ động vật mà người Trung Quốc rất yêu thích?",
           [
-            "大熊猫",
             "大象",
+            "大熊猫",
             "老虎"
           ],
-          0,
+          1,
           "大熊猫 là gấu trúc, biểu tượng của Trung Quốc."
         ],
         [
           "“四季”nghĩa là gì?",
           [
-            "bốn mùa",
             "bốn phương",
-            "bốn ngày"
+            "bốn ngày",
+            "bốn mùa"
           ],
-          0,
+          2,
           "四季 là bốn mùa trong năm."
         ]
       ],
       "writing": [
         "春天",
-        "东西南北",
+        "东北",
         "太阳",
         "大熊猫"
       ],
@@ -3393,7 +3394,7 @@
       ],
       "writingPinyin": [
         "chūntiān",
-        "dōng xī nán běi",
+        "dōngběi",
         "tàiyáng",
         "dàxióngmāo"
       ]
@@ -3435,7 +3436,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 201,
           "title": "Vị trí với 在……上/下/中",
           "note": "CTI #201 (固定格式): 在 + danh từ + 上/下/中/里 dùng để chỉ vị trí: 桌子上 (trên bàn), 房间里 (trong phòng), 沙发下 (dưới ghế sô pha).",
           "zh": "在桌子上有一本书。",
@@ -3443,7 +3444,7 @@
           "vi": "Trên bàn có một quyển sách."
         },
         {
-          "id": 0,
+          "id": 204,
           "title": "Nhiều định ngữ",
           "note": "CTI #204 (句子成分/定语): Có thể đặt nhiều định ngữ trước danh từ theo thứ tự: 我家的新沙发.",
           "zh": "我家的新客厅很大。",
@@ -3451,7 +3452,7 @@
           "vi": "Phòng khách mới của nhà tôi rất rộng."
         },
         {
-          "id": 0,
+          "id": 215,
           "title": "Câu chữ 把: vị trí",
           "note": "CTI #215 (句子的类型/特殊句型): 主语 + 把 + 宾语 + 动词 + 在/到 + 处所 dùng để chuyển tân ngữ và chỉ nơi chốn.",
           "zh": "我把书放在桌子上。",
@@ -3459,7 +3460,7 @@
           "vi": "Tôi đặt quyển sách lên bàn."
         },
         {
-          "id": 0,
+          "id": 216,
           "title": "Câu chữ 把: hai tân ngữ",
           "note": "CTI #216 (句子的类型/特殊句型): 主语 + 把 + 宾语1 + 动词 + 给 + 宾语2 dùng khi có hai tân ngữ.",
           "zh": "我把钥匙给了妈妈。",
@@ -3467,7 +3468,7 @@
           "vi": "Tôi đưa chìa khóa cho mẹ."
         },
         {
-          "id": 0,
+          "id": 217,
           "title": "Câu chữ 把: bổ ngữ kết quả",
           "note": "CTI #217 (句子的类型/特殊句型): 主语 + 把 + 宾语 + 动词 + 结果补语/趋向补语/状态补语 để nói kết quả của việc.",
           "zh": "我已经把房间打扫干净了。",
@@ -3475,7 +3476,7 @@
           "vi": "Tôi đã dọn phòng sạch sẽ rồi."
         },
         {
-          "id": 0,
+          "id": 226,
           "title": "Câu tồn tại: xuất hiện",
           "note": "CTI #226 (句子的类型/特殊句型): 处所词 + 动词 + 趋向补语/结果补语 + 了 + số lượng + người/vật nói về sự xuất hiện.",
           "zh": "屋子里走进来了一个人。",
@@ -3483,7 +3484,7 @@
           "vi": "Trong nhà có một người đi vào."
         },
         {
-          "id": 0,
+          "id": 227,
           "title": "Câu tồn tại: biến mất",
           "note": "CTI #227 (句子的类型/特殊句型): 处所词 + 动词 + 结果补语 + 了 + số lượng + người/vật nói về sự biến mất.",
           "zh": "桌子上少了一个杯子。",
@@ -3503,9 +3504,9 @@
             ],
             [
               "B",
-              "下个星期六，房子已经打扫干净了。",
-              "Xiàgè xīngqīliù, fángzi yǐjīng dǎsǎo gānjìng le.",
-              "Thứ bảy tuần sau, nhà đã dọn dẹp sạch sẽ rồi."
+              "下个星期六，我们就把房子打扫干净。",
+              "Xià ge xīngqīliù, wǒmen jiù bǎ fángzi dǎsǎo gānjìng.",
+              "Thứ Bảy tuần sau, chúng ta sẽ dọn nhà sạch sẽ."
             ],
             [
               "A",
@@ -3634,21 +3635,21 @@
         [
           "Câu chữ 把 nào đúng?",
           [
-            "我把书放在桌子上。",
             "我书把放在桌子上。",
+            "我把书放在桌子上。",
             "我放把书在桌子上。"
           ],
-          0,
+          1,
           "Cấu trúc: chủ ngữ + 把 + tân ngữ + động từ + 在 + nơi chốn."
         ],
         [
           "“电梯”nghĩa là gì?",
           [
-            "thang máy",
             "cầu thang",
-            "cửa sổ"
+            "cửa sổ",
+            "thang máy"
           ],
-          0,
+          2,
           "电梯 là thang máy; 楼梯 là cầu thang."
         ],
         [
@@ -3664,21 +3665,21 @@
         [
           "Cặp từ nào đều là đồ dùng trong nhà?",
           [
-            "冰箱、沙发",
             "大熊猫、草地",
+            "冰箱、沙发",
             "红绿灯、护照"
           ],
-          0,
+          1,
           "冰箱 và 沙发 đều là đồ đạc trong nhà."
         ],
         [
           "“搬家”nghĩa là gì?",
           [
-            "chuyển nhà",
             "mua nhà",
-            "sửa nhà"
+            "sửa nhà",
+            "chuyển nhà"
           ],
-          0,
+          2,
           "搬家 là chuyển nhà."
         ]
       ],
@@ -3902,7 +3903,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 218,
           "title": "Câu bị động với 被",
           "note": "CTI #218 (句子的类型/特殊句型): 主语 + 被 + 宾语 + 动词 + 其他成分: người hoặc vật chịu tác động từ người khác.",
           "zh": "我的牙刷被妹妹拿走了。",
@@ -3910,7 +3911,7 @@
           "vi": "Bàn chải đánh răng của tôi bị em gái lấy đi mất rồi."
         },
         {
-          "id": 0,
+          "id": 219,
           "title": "Câu bị động không nêu người thực hiện",
           "note": "CTI #219 (句子的类型/特殊句型): 主语 + 被 + 动词 + 其他成分: không cần nói rõ ai thực hiện hành động.",
           "zh": "他的钱包被偷了。",
@@ -4061,21 +4062,21 @@
         [
           "Chọn đúng: 我的手机______借走了。",
           [
-            "被",
             "把",
+            "被",
             "给"
           ],
-          0,
+          1,
           "Câu bị động dùng 被: 手机被借走了."
         ],
         [
           "“住院”nghĩa là gì?",
           [
-            "nhập viện",
             "xuất viện",
-            "đi khám"
+            "đi khám",
+            "nhập viện"
           ],
-          0,
+          2,
           "住院 là nhập viện điều trị."
         ],
         [
@@ -4091,21 +4092,21 @@
         [
           "Từ nào chỉ 'sức khỏe'?",
           [
-            "健康",
             "安全",
+            "健康",
             "受到"
           ],
-          0,
+          1,
           "健康 là sức khỏe, khỏe mạnh."
         ],
         [
           "“锻炼”nghĩa là gì?",
           [
-            "rèn luyện, tập thể dục",
             "nghỉ ngơi",
-            "ăn uống"
+            "ăn uống",
+            "rèn luyện, tập thể dục"
           ],
-          0,
+          2,
           "锻炼 là rèn luyện, tập thể dục để khỏe mạnh."
         ]
       ],
@@ -4245,7 +4246,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 199,
           "title": "Cấu trúc khẩu ngữ X什么(啊)",
           "note": "CTI #199 (固定格式): Dùng 什么 sau một từ để phủ định hoặc bày tỏ thái độ không đồng ý, mang sắc thái thân mật trong khẩu ngữ.",
           "zh": "你说什么啊，我根本没听懂！",
@@ -4396,21 +4397,21 @@
         [
           "“难”trong 很难 nghĩa là gì?",
           [
-            "khó",
             "dễ",
+            "khó",
             "lạ"
           ],
-          0,
+          1,
           "难 là khó; 容易 là dễ."
         ],
         [
           "“放学”nghĩa là gì?",
           [
-            "tan học",
             "nghỉ học",
-            "vào học"
+            "vào học",
+            "tan học"
           ],
-          0,
+          2,
           "放学 là tan học, về nhà."
         ],
         [
@@ -4426,21 +4427,21 @@
         [
           "Chọn từ đúng: 这个______很简单，你读一下。",
           [
-            "句子",
             "假期",
+            "句子",
             "成绩"
           ],
-          0,
+          1,
           "句子 là câu; cần danh từ chỉ câu để đọc."
         ],
         [
           "“认为”nghĩa là gì?",
           [
-            "cho rằng",
             "quên đi",
-            "giải thích"
+            "giải thích",
+            "cho rằng"
           ],
-          0,
+          2,
           "认为 là cho rằng, nghĩ rằng."
         ]
       ],
@@ -4760,7 +4761,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 152,
           "title": "Động từ năng nguyện",
           "note": "CTI #152 (词类/动词): 需要, 该, 应该, 愿意, 得 biểu thị mong muốn, nghĩa vụ hoặc khả năng: 应该 = nên; 需要 = cần; 愿意 = sẵn lòng.",
           "zh": "你应该早点儿到办公室。",
@@ -4768,7 +4769,7 @@
           "vi": "Bạn nên đến văn phòng sớm hơn một chút."
         },
         {
-          "id": 0,
+          "id": 168,
           "title": "Phó từ quan hệ 一边",
           "note": "CTI #168 (词类/副词): 一边……一边…… dùng để nói hai hành động xảy ra cùng lúc.",
           "zh": "我一边吃饭，一边看邮件。",
@@ -4776,7 +4777,7 @@
           "vi": "Tôi vừa ăn cơm, vừa xem thư điện tử."
         },
         {
-          "id": 0,
+          "id": 169,
           "title": "Phó từ tình thái",
           "note": "CTI #169 (词类/副词): 大概, 必须, 差不多, 一定, 好像, 几乎 nhấn mạnh mức độ chắc chắn hoặc khả năng của hành động.",
           "zh": "他必须准时参加会议。",
@@ -4784,7 +4785,7 @@
           "vi": "Anh ấy bắt buộc phải tham dự cuộc họp đúng giờ."
         },
         {
-          "id": 0,
+          "id": 200,
           "title": "该……了",
           "note": "CTI #200 (固定格式): 该 + động từ + 了 nhắc nhở đã đến lúc phải làm việc gì.",
           "zh": "该开会了，大家快来。",
@@ -4792,7 +4793,7 @@
           "vi": "Đến giờ họp rồi, mọi người mau đến nhé."
         },
         {
-          "id": 0,
+          "id": 202,
           "title": "Động từ làm chủ ngữ",
           "note": "CTI #202 (句子成分/主语): Động từ hoặc cụm động từ có thể làm chủ ngữ: 工作很重要 (làm việc rất quan trọng).",
           "zh": "开会需要很长时间。",
@@ -4800,15 +4801,15 @@
           "vi": "Việc họp cần rất nhiều thời gian."
         },
         {
-          "id": 0,
+          "id": 203,
           "title": "Cụm chủ vị làm chủ ngữ",
           "note": "CTI #203 (句子成分/主语): Một cụm chủ vị có thể làm chủ ngữ của câu.",
-          "zh": "他迟到，经理很生气。",
-          "py": "Tā chídào, jīnglǐ hěn shēngqì.",
-          "vi": "Anh ấy đến muộn khiến giám đốc rất giận."
+          "zh": "他迟到让经理很生气。",
+          "py": "Tā chídào ràng jīnglǐ hěn shēngqì.",
+          "vi": "Việc anh ấy đến muộn khiến quản lý rất tức giận."
         },
         {
-          "id": 0,
+          "id": 229,
           "title": "Câu động từ lặp (重动句)",
           "note": "CTI #229 (句子的类型/特殊句型): 主语 + 动词 + 宾语 + 动词 + 补语: lặp lại động từ để nhấn mạnh kết quả.",
           "zh": "他说话说得很清楚。",
@@ -4816,7 +4817,7 @@
           "vi": "Anh ấy nói rất rõ ràng."
         },
         {
-          "id": 0,
+          "id": 234,
           "title": "Hai hành động song song: 一边……一边……",
           "note": "CTI #234 (句子的类型/复句): Hai động từ đi với 一边 để chỉ hai việc cùng lúc.",
           "zh": "同事们一边喝茶，一边讨论工作。",
@@ -4967,21 +4968,21 @@
         [
           "Chọn đúng: 你______早点儿起床。",
           [
-            "应该",
             "迟到",
+            "应该",
             "办法"
           ],
-          0,
+          1,
           "应该 = nên, dùng để khuyên bảo."
         ],
         [
           "“请假”nghĩa là gì?",
           [
-            "xin nghỉ phép",
             "mời khách",
-            "xin lỗi"
+            "xin lỗi",
+            "xin nghỉ phép"
           ],
-          0,
+          2,
           "请假 là xin nghỉ phép."
         ],
         [
@@ -4997,21 +4998,21 @@
         [
           "“必须”có nghĩa là gì?",
           [
-            "bắt buộc, nhất thiết",
             "có thể",
+            "bắt buộc, nhất thiết",
             "không cần"
           ],
-          0,
+          1,
           "必须 là bắt buộc, phải."
         ],
         [
           "Câu nào dùng đúng “该……了”?",
           [
-            "该开会了，大家快来。",
             "该我们了开会。",
-            "开会该了大家。"
+            "开会该了大家。",
+            "该开会了，大家快来。"
           ],
-          0,
+          2,
           "该……了 nhắc đã đến lúc làm việc gì; cấu trúc đúng là câu đầu tiên."
         ]
       ],
@@ -5054,7 +5055,7 @@
         ],
         [
           "635",
-          "该1",
+          "该",
           "gāi",
           "nên; phải"
         ],
@@ -5078,7 +5079,7 @@
         ],
         [
           "683",
-          "会2",
+          "会",
           "huì",
           "hội họp"
         ],
@@ -5253,7 +5254,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 154,
           "title": "Ly hợp từ bổ ngữ: 打开, 看见, 离开, 完成, 分开",
           "note": "CTI #154 (词类/动词): Động từ ghép có bổ ngữ kết quả bên trong: 打开 (mở ra), 看见 (nhìn thấy). Chúng không mang tân ngữ trực tiếp đặt xen giữa.",
           "zh": "门已经打开了。",
@@ -5261,7 +5262,7 @@
           "vi": "Cửa đã mở ra rồi."
         },
         {
-          "id": 0,
+          "id": 155,
           "title": "Đại từ nghi vấn 怎样",
           "note": "CTI #155 (词类/代词): 怎样 dùng để hỏi cách thức hoặc tình trạng: 怎样 + động từ hoặc 怎样 làm vị ngữ.",
           "zh": "你打算怎样解决这个问题？",
@@ -5269,7 +5270,7 @@
           "vi": "Bạn định giải quyết vấn đề này thế nào?"
         },
         {
-          "id": 0,
+          "id": 156,
           "title": "Đại từ nghi vấn chỉ nghĩa 'bất cứ'",
           "note": "CTI #156 (词类/代词): Đại từ nghi vấn + 都 mang nghĩa 'bất kỳ, ai cũng/gì cũng'.",
           "zh": "谁都喜欢他。",
@@ -5277,7 +5278,7 @@
           "vi": "Ai cũng thích anh ấy."
         },
         {
-          "id": 0,
+          "id": 157,
           "title": "Đại từ nghi vấn chỉ nghĩa 'không xác định'",
           "note": "CTI #157 (词类/代词): Đại từ nghi vấn dùng để nói một người, một vật không xác định.",
           "zh": "我好像在哪儿见过他。",
@@ -5285,7 +5286,7 @@
           "vi": "Hình như tôi đã gặp anh ấy ở đâu đó."
         },
         {
-          "id": 0,
+          "id": 162,
           "title": "Lượng từ động tác: 口, 回, 遍, 声",
           "note": "CTI #162 (词类/量词): Lượng từ đi sau động từ để đếm số lần hành động: 看一遍 (xem một lần), 叫一声 (gọi một tiếng).",
           "zh": "这个句子我念了三遍。",
@@ -5293,7 +5294,7 @@
           "vi": "Câu này tôi đọc ba lần."
         },
         {
-          "id": 0,
+          "id": 171,
           "title": "Phó từ phủ định 不必, 不用",
           "note": "CTI #171 (词类/副词): 不必 và 不用 dùng để nói không cần làm gì.",
           "zh": "你不用担心，我们不必着急。",
@@ -5301,7 +5302,7 @@
           "vi": "Bạn không cần lo, chúng ta không cần vội."
         },
         {
-          "id": 0,
+          "id": 181,
           "title": "Cụm bổ ngữ",
           "note": "CTI #181 (短语/结构类型): Động từ + bổ ngữ tạo thành cụm động từ hoàn chỉnh: 说清楚, 看明白.",
           "zh": "我没看清楚这个字。",
@@ -5309,7 +5310,7 @@
           "vi": "Mình chưa nhìn rõ chữ này."
         },
         {
-          "id": 0,
+          "id": 205,
           "title": "Bổ ngữ kết quả: 到, 住, 走, 上",
           "note": "CTI #205 (句子成分/补语): Động từ + 到/住/走/上 chỉ kết quả đạt được.",
           "zh": "我终于找到了钥匙。",
@@ -5317,7 +5318,7 @@
           "vi": "Cuối cùng tôi đã tìm thấy chìa khóa."
         },
         {
-          "id": 0,
+          "id": 206,
           "title": "Bổ ngữ xu hướng: 出, 起, 下",
           "note": "CTI #206 (句子成分/补语): Động từ + 出/起/下 chỉ hướng hoặc kết quả mở rộng.",
           "zh": "他想出了一个好办法。",
@@ -5325,7 +5326,7 @@
           "vi": "Anh ấy nghĩ ra một cách hay."
         },
         {
-          "id": 0,
+          "id": 207,
           "title": "Bổ ngữ xu hướng: 上, 起来",
           "note": "CTI #207 (句子成分/补语): Động từ + 上/起来 chỉ sự bắt đầu hành động.",
           "zh": "大家笑起来了。",
@@ -5333,7 +5334,7 @@
           "vi": "Mọi người bắt đầu cười lên."
         },
         {
-          "id": 0,
+          "id": 208,
           "title": "Bổ ngữ xu hướng: 下去, 下来",
           "note": "CTI #208 (句子成分/补语): Động từ + 下去 chỉ tiếp tục; 下来 chỉ kết thúc hoặc ổn định.",
           "zh": "请你坚持下去。",
@@ -5341,7 +5342,7 @@
           "vi": "Mời bạn cứ kiên trì tiếp tục."
         },
         {
-          "id": 0,
+          "id": 209,
           "title": "Bổ ngữ khả năng: 得/不",
           "note": "CTI #209 (句子成分/补语): Động từ + 得 + bổ ngữ (có thể) hoặc + 不 + bổ ngữ (không thể).",
           "zh": "这个问题我解决不了。",
@@ -5349,7 +5350,7 @@
           "vi": "Vấn đề này tôi không giải quyết được."
         },
         {
-          "id": 0,
+          "id": 213,
           "title": "Câu hỏi đặc biệt với 怎样",
           "note": "CTI #213 (句子的类型/句类): 怎样 + động từ dùng để hỏi cách thức làm việc gì.",
           "zh": "你怎样学习汉语？",
@@ -5357,7 +5358,7 @@
           "vi": "Bạn học tiếng Trung như thế nào?"
         },
         {
-          "id": 0,
+          "id": 214,
           "title": "Câu hỏi tu từ: 不是……吗？",
           "note": "CTI #214 (句子的类型/句类): Dùng 不是……吗 để nhấn mạnh điều đã rõ, mang ý khẳng định.",
           "zh": "这不是你的礼物吗？",
@@ -5506,23 +5507,24 @@
           "怎么办 dùng để hỏi phải làm gì trong tình huống khó."
         ],
         [
-          "Chọn đúng: 我______你，别担心。",
+          "Chọn từ thích hợp: 我______你，别担心。",
           [
             "放心",
-            "借",
-            "接"
+            "接",
+            "借"
           ],
-          0,
-          "Đây là câu nói an ủi, cần từ chỉ việc yên tâm."
+          1,
+          "接你 nghĩa là đến đón bạn; 放心 không dùng trực tiếp với tân ngữ 你 theo nghĩa này.",
+          "Wǒ ______ nǐ, bié dānxīn."
         ],
         [
           "“遇见”nghĩa là gì?",
           [
-            "gặp (tình cờ)",
             "chia tay",
-            "đón tiếp"
+            "đón tiếp",
+            "gặp (tình cờ)"
           ],
-          0,
+          2,
           "遇见 là gặp tình cờ."
         ],
         [
@@ -5538,21 +5540,21 @@
         [
           "“不用”nghĩa là gì?",
           [
-            "không cần",
             "không thể",
+            "không cần",
             "không muốn"
           ],
-          0,
+          1,
           "不用 là không cần."
         ],
         [
           "Chọn bổ ngữ đúng: 门已经______了。",
           [
-            "打开",
             "打开门",
-            "开门开"
+            "开门开",
+            "打开"
           ],
-          0,
+          2,
           "Bổ ngữ kết quả 开 + 了 chỉ cửa đã mở."
         ]
       ],
@@ -5824,7 +5826,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 220,
           "title": "Động từ + 着 chỉ hành động đi kèm",
           "note": "CTI #220 (句子的类型/特殊句型): 动词1 + 着 + 动词2 dùng để nói hành động thứ hai xảy ra trong trạng thái của hành động thứ nhất.",
           "zh": "她拿着相机走进了公园。",
@@ -5832,7 +5834,7 @@
           "vi": "Cô ấy cầm máy ảnh đi vào công viên."
         },
         {
-          "id": 0,
+          "id": 232,
           "title": "一会儿……一会儿……",
           "note": "CTI #232 (句子的类型/复句): Dùng để nói hai hành động xen kẽ hoặc thay đổi liên tục.",
           "zh": "他一会儿唱歌，一会儿跳舞。",
@@ -5983,21 +5985,21 @@
         [
           "Chọn đúng: 他一边唱歌，一边______。",
           [
-            "跳舞",
             "因为",
+            "跳舞",
             "只要"
           ],
-          0,
+          1,
           "一边……一边…… cần động từ thứ hai, 跳舞 là hành động hợp lý."
         ],
         [
           "“运动员”nghĩa là gì?",
           [
-            "vận động viên",
             "huấn luyện viên",
-            "khán giả"
+            "khán giả",
+            "vận động viên"
           ],
-          0,
+          2,
           "运动员 là vận động viên."
         ],
         [
@@ -6013,21 +6015,21 @@
         [
           "“着”trong 拿着相机 thể hiện điều gì?",
           [
-            "hành động đang duy trì",
             "quá khứ",
+            "hành động đang duy trì",
             "phủ định"
           ],
-          0,
+          1,
           "着 chỉ trạng thái đang tiếp diễn khi làm việc khác."
         ],
         [
           "“一会儿……一会儿……”diễn đạt điều gì?",
           [
-            "xen kẽ, thay đổi",
             "phủ định",
-            "điều kiện"
+            "điều kiện",
+            "xen kẽ, thay đổi"
           ],
-          0,
+          2,
           "一会儿……一会儿…… chỉ hai hành động xen kẽ nhau."
         ]
       ],
@@ -6275,7 +6277,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 172,
           "title": "Giới từ 为, 向, 关于",
           "note": "CTI #172 (词类/介词): 为 chỉ đối tượng hoặc mục đích, 向 chỉ hướng về ai, 关于 nghĩa là 'về điều gì'.",
           "zh": "关于中国历史，我还想了解得更多。",
@@ -6283,7 +6285,7 @@
           "vi": "Về lịch sử Trung Quốc, tôi còn muốn tìm hiểu thêm."
         },
         {
-          "id": 0,
+          "id": 174,
           "title": "Giới từ 为了 chỉ mục đích",
           "note": "CTI #174 (词类/介词): 为了 + mục đích + ……： để làm gì, nhằm mục đích gì.",
           "zh": "为了学好汉语，我每天都练习。",
@@ -6291,7 +6293,7 @@
           "vi": "Để học tốt tiếng Trung, ngày nào tôi cũng luyện tập."
         },
         {
-          "id": 0,
+          "id": 176,
           "title": "Giới từ 根据",
           "note": "CTI #176 (词类/介词): 根据 + căn cứ: dựa theo điều gì.",
           "zh": "根据新闻报道，这里的天气很好。",
@@ -6299,7 +6301,7 @@
           "vi": "Theo báo đưa tin, thời tiết ở đây rất đẹp."
         },
         {
-          "id": 0,
+          "id": 183,
           "title": "Thành ngữ bốn chữ 不A不B",
           "note": "CTI #183 (短语/固定短语): Cấu trúc bốn chữ phủ định hai mặt: 不好不坏 (không tốt không xấu).",
           "zh": "这个电影不好不坏。",
@@ -6307,7 +6309,7 @@
           "vi": "Bộ phim này không hay cũng không dở."
         },
         {
-          "id": 0,
+          "id": 185,
           "title": "看来",
           "note": "CTI #185 (短语/固定短语): 看来 dùng để đưa ra nhận định dựa trên quan sát: xem ra.",
           "zh": "看来今天会下雨。",
@@ -6315,7 +6317,7 @@
           "vi": "Xem ra hôm nay sẽ mưa."
         },
         {
-          "id": 0,
+          "id": 186,
           "title": "在……看来",
           "note": "CTI #186 (短语/固定短语): 在 + người + 看来 dùng để nêu quan điểm của một người hay một nhóm.",
           "zh": "在我看来，学习语言很重要。",
@@ -6323,7 +6325,7 @@
           "vi": "Theo tôi, học ngôn ngữ rất quan trọng."
         },
         {
-          "id": 0,
+          "id": 187,
           "title": "越来越",
           "note": "CTI #187 (短语/固定短语): 越来越 + tính từ/động từ: ngày càng.",
           "zh": "城市的发展越来越快。",
@@ -6331,7 +6333,7 @@
           "vi": "Sự phát triển của thành phố ngày càng nhanh."
         },
         {
-          "id": 0,
+          "id": 188,
           "title": "看起来",
           "note": "CTI #188 (短语/固定短语): 看起来 nêu nhận xét dựa trên vẻ bề ngoài.",
           "zh": "这个菜看起来很好吃。",
@@ -6339,7 +6341,7 @@
           "vi": "Món này trông rất ngon."
         },
         {
-          "id": 0,
+          "id": 189,
           "title": "看上去",
           "note": "CTI #189 (短语/固定短语): 看上去 tương tự 看起来, nhấn mạnh cảm nhận qua hình thức bên ngoài.",
           "zh": "他看上去很累。",
@@ -6347,7 +6349,7 @@
           "vi": "Anh ấy trông có vẻ rất mệt."
         },
         {
-          "id": 0,
+          "id": 190,
           "title": "一般来说",
           "note": "CTI #190 (短语/固定短语): 一般来说 dùng để nêu nhận định chung.",
           "zh": "一般来说，春天是最舒服的季节。",
@@ -6355,7 +6357,7 @@
           "vi": "Nói chung, mùa xuân là mùa dễ chịu nhất."
         },
         {
-          "id": 0,
+          "id": 194,
           "title": "对……来说",
           "note": "CTI #194 (固定格式): 对 + người/vật + 来说: đối với ai/cái gì mà nói.",
           "zh": "对学生来说，考试很重要。",
@@ -6363,7 +6365,7 @@
           "vi": "Đối với học sinh, kỳ thi rất quan trọng."
         },
         {
-          "id": 0,
+          "id": 197,
           "title": "越……越……",
           "note": "CTI #197 (固定格式): Cấu trúc tăng tiến: càng ... càng ...",
           "zh": "天气越热，我越想喝水。",
@@ -6371,7 +6373,7 @@
           "vi": "Trời càng nóng, tôi càng muốn uống nước."
         },
         {
-          "id": 0,
+          "id": 241,
           "title": "为了……，……",
           "note": "CTI #241 (句子的类型/复句): 为了 + mục đích, sau đó là hành động thực hiện để đạt mục đích đó.",
           "zh": "为了参加比赛，他每天都锻炼。",
@@ -6522,21 +6524,21 @@
         [
           "“为了”trong 为了学好汉语 chỉ điều gì?",
           [
-            "mục đích",
             "thời gian",
+            "mục đích",
             "phủ định"
           ],
-          0,
+          1,
           "为了 đứng trước mục đích."
         ],
         [
           "“在我看来”dùng để làm gì?",
           [
-            "nêu quan điểm",
             "xin lỗi",
-            "cảm ơn"
+            "cảm ơn",
+            "nêu quan điểm"
           ],
-          0,
+          2,
           "在…看来 dùng để nêu quan điểm của người nói."
         ],
         [
@@ -6552,21 +6554,21 @@
         [
           "“越来越快”nghĩa là gì?",
           [
-            "ngày càng nhanh",
             "rất chậm",
+            "ngày càng nhanh",
             "vừa nhanh vừa chậm"
           ],
-          0,
+          1,
           "越来越 chỉ sự thay đổi tăng dần."
         ],
         [
           "“根据”trong 根据报纸 nghĩa là gì?",
           [
-            "dựa theo",
             "trái với",
-            "giống với"
+            "giống với",
+            "dựa theo"
           ],
-          0,
+          2,
           "根据 chỉ căn cứ: dựa vào điều gì."
         ]
       ],
@@ -6844,7 +6846,7 @@
       ],
       "grammar": [
         {
-          "id": 0,
+          "id": 170,
           "title": "Phó từ ngữ khí: 当然, 其实, 终于, 才, 就",
           "note": "CTI #170 (词类/副词): Dùng để bày tỏ thái độ, sắc thái của người nói: 当然 = dĩ nhiên; 其实 = thật ra; 终于 = cuối cùng thì; 才 = mới (trễ); 就 = ngay (sớm).",
           "zh": "我终于明白了，其实很简单。",
@@ -6852,7 +6854,7 @@
           "vi": "Cuối cùng tôi cũng hiểu rồi, thật ra rất đơn giản."
         },
         {
-          "id": 0,
+          "id": 175,
           "title": "Giới từ 把 và 被",
           "note": "CTI #175 (词类/介词): 把 đưa tân ngữ lên trước động từ; 被 dùng trong câu bị động để chỉ người tác động.",
           "zh": "我把书放在桌子上，书被我放好了。",
@@ -6860,7 +6862,7 @@
           "vi": "Tôi đặt quyển sách lên bàn, quyển sách đã được tôi xếp gọn."
         },
         {
-          "id": 0,
+          "id": 177,
           "title": "Liên từ 或, 或者",
           "note": "CTI #177 (词类/连词): 或 và 或者 nối hai lựa chọn trong câu: hoặc.",
           "zh": "你可以喝茶，或者喝咖啡。",
@@ -6868,7 +6870,7 @@
           "vi": "Bạn có thể uống trà, hoặc uống cà phê."
         },
         {
-          "id": 0,
+          "id": 178,
           "title": "Liên từ nối phân câu",
           "note": "CTI #178 (词类/连词): 只有, 只要, 不但, 而且, 如果, 可是, 然后 nối các vế câu với nhau: điều kiện, tăng tiến, chuyển ý và trình tự.",
           "zh": "只要你努力，就一定能成功。",
@@ -6876,7 +6878,7 @@
           "vi": "Chỉ cần bạn cố gắng, nhất định sẽ thành công."
         },
         {
-          "id": 0,
+          "id": 179,
           "title": "Trợ từ 的话",
           "note": "CTI #179 (词类/助词): 的话 đặt sau mệnh đề giả thiết để nêu điều kiện.",
           "zh": "如果你有时间的话，就来我家吧。",
@@ -6884,7 +6886,7 @@
           "vi": "Nếu bạn có thời gian, thì đến nhà tôi chơi nhé."
         },
         {
-          "id": 0,
+          "id": 192,
           "title": "除了……（以外），……还/也/都……",
           "note": "CTI #192 (固定格式): 除了 + A (以外), 还/也/都 + B: ngoài A ra còn có B.",
           "zh": "除了汉语，他还会说英语。",
@@ -6892,7 +6894,7 @@
           "vi": "Ngoài tiếng Trung, anh ấy còn biết nói tiếng Anh."
         },
         {
-          "id": 0,
+          "id": 235,
           "title": "不但……，而且……",
           "note": "CTI #235 (句子的类型/复句): Nối hai ý tăng tiến: không những ... mà còn ...",
           "zh": "这家饭店不但菜好，而且服务也很好。",
@@ -6900,7 +6902,7 @@
           "vi": "Quán ăn này không những món ngon mà dịch vụ cũng rất tốt."
         },
         {
-          "id": 0,
+          "id": 236,
           "title": "虽然……，可是……",
           "note": "CTI #236 (句子的类型/复句): Nối hai ý tương phản: tuy ... nhưng ...",
           "zh": "虽然天气很冷，可是大家都很高兴。",
@@ -6908,7 +6910,7 @@
           "vi": "Tuy trời rất lạnh, nhưng mọi người đều rất vui."
         },
         {
-          "id": 0,
+          "id": 237,
           "title": "如果……，就……",
           "note": "CTI #237 (句子的类型/复句): Câu điều kiện giả thiết: nếu ... thì ...",
           "zh": "如果明天下雨，我们就在家看书。",
@@ -6916,7 +6918,7 @@
           "vi": "Nếu ngày mai trời mưa, chúng ta sẽ ở nhà đọc sách."
         },
         {
-          "id": 0,
+          "id": 238,
           "title": "……的话，就……",
           "note": "CTI #238 (句子的类型/复句): Điều kiện với 的话 ở cuối mệnh đề giả thiết.",
           "zh": "你要是有空的话，就来帮我吧。",
@@ -6924,7 +6926,7 @@
           "vi": "Nếu bạn rảnh thì đến giúp mình nhé."
         },
         {
-          "id": 0,
+          "id": 239,
           "title": "只有……，才……",
           "note": "CTI #239 (句子的类型/复句): Chỉ khi có điều kiện này thì mới có kết quả đó.",
           "zh": "只有努力，才能提高成绩。",
@@ -6932,7 +6934,7 @@
           "vi": "Chỉ khi cố gắng thì mới nâng cao được thành tích."
         },
         {
-          "id": 0,
+          "id": 240,
           "title": "只要……，就……",
           "note": "CTI #240 (句子的类型/复句): Chỉ cần có điều kiện thì sẽ có kết quả.",
           "zh": "只要天气好，我们就去爬山。",
@@ -6940,7 +6942,7 @@
           "vi": "Chỉ cần trời đẹp, chúng ta sẽ đi leo núi."
         },
         {
-          "id": 0,
+          "id": 242,
           "title": "……了……（就）……",
           "note": "CTI #242 (句子的类型/复句): Hai hành động liên tiếp, hành động sau xảy ra ngay sau hành động trước.",
           "zh": "他吃了饭就去上班了。",
@@ -7091,21 +7093,21 @@
         [
           "“虽然……，可是……”diễn đạt điều gì?",
           [
-            "tương phản",
             "nguyên nhân",
+            "tương phản",
             "lựa chọn"
           ],
-          0,
+          1,
           "虽然……可是…… nối hai ý trái ngược nhau."
         ],
         [
           "“不但……，而且……”diễn đạt điều gì?",
           [
-            "tăng tiến",
             "phủ định",
-            "điều kiện"
+            "điều kiện",
+            "tăng tiến"
           ],
-          0,
+          2,
           "不但……而且…… nối hai ý tăng tiến."
         ],
         [
@@ -7121,21 +7123,21 @@
         [
           "“其实”nghĩa là gì?",
           [
-            "thật ra",
             "chắc chắn",
+            "thật ra",
             "có lẽ"
           ],
-          0,
+          1,
           "其实 dùng để nói điều thực sự xảy ra."
         ],
         [
           "“终于”nghĩa là gì?",
           [
-            "cuối cùng",
             "bắt đầu",
-            "thường xuyên"
+            "thường xuyên",
+            "cuối cùng"
           ],
-          0,
+          2,
           "终于 chỉ kết quả đạt được sau thời gian dài."
         ]
       ],
