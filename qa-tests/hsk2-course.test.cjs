@@ -238,3 +238,40 @@ test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing sec
     }
   }
 });
+
+test('HSK 2 reading translations are lesson-specific and do not contain generated filler', () => {
+  const placeholder = /Đọc và hiểu câu theo ngữ cảnh của bài/i;
+  for (const lesson of course.lessons) {
+    assert.ok(lesson.reading.vi && !placeholder.test(lesson.reading.vi),
+      'Reading translation is missing or generic in lesson ' + lesson.n);
+    assert.ok(lesson.reading.vi.length >= 35,
+      'Reading translation is unexpectedly short in lesson ' + lesson.n);
+    assert.ok(!lesson.reading.vi.includes('Đọc và hiểu câu theo ngữ cảnh'),
+      'Placeholder leaked into learner-facing reading in lesson ' + lesson.n);
+    const opinionLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('你觉得“'));
+    if (opinionLine) assert.match(opinionLine[3], /^Bạn thấy chủ đề/,
+      'Opinion question translation must match 你觉得 in lesson ' + lesson.n);
+    const topicLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('关于“'));
+    if (topicLine) assert.match(topicLine[3], /^Về chủ đề/,
+      'Topic question translation must match 关于 in lesson ' + lesson.n);
+  }
+});
+
+test('HSK 2 quiz and listening answers are not always in the first option', () => {
+  const quizPositions = [0, 0, 0];
+  const listeningPositions = [0, 0, 0];
+  for (const lesson of course.lessons) {
+    for (const question of lesson.quiz) quizPositions[question[2]]++;
+    listeningPositions[lesson.listening.answer]++;
+    assert.deepEqual(lesson.listening.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
+      'Listening text must match the main dialogue in lesson ' + lesson.n);
+    assert.deepEqual(lesson.listening.py, lesson.dialogues[0].lines.map(line => line[2]).join(' '),
+      'Listening Pinyin must match the main dialogue in lesson ' + lesson.n);
+    assert.doesNotMatch(lesson.listening.zh, /[。！？][。！？]/,
+      'Listening text contains duplicated punctuation in lesson ' + lesson.n);
+  }
+  assert.ok(quizPositions.every(count => count >= 20),
+    'Quiz correct answers must be distributed across A/B/C; got ' + quizPositions.join('/'));
+  assert.ok(listeningPositions.every(count => count >= 4),
+    'Listening correct answers must not all use the first option; got ' + listeningPositions.join('/'));
+});

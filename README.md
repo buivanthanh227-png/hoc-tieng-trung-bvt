@@ -45,7 +45,7 @@
 
 - **Từ điển CVDICT (`data/cvdict-vi-2024-tones-122523.json`):** 122.523 mục từ điển tiếng Trung – Pinyin – nghĩa tiếng Việt, được tải riêng và lưu cache trên thiết bị qua Service Worker/IndexedDB.
 - **Từ vựng HSK 3.0 (`data/hsk-3.0-cti-2026-12-05.json`, `hsk-dictionary.js`):** Snapshot đề cương HSK 3.0 của CTI gồm 11.000 mục, phân loại theo cấp độ HSK và đối chiếu nghĩa chính xác với CVDICT. Xem chi tiết tại [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
-- **Giáo trình HSK 3.0 (`data/hsk1-course-lessons.json`, `data/hsk2-course-lessons.json`, `menu18-hsk-course.js`):** HSK 1 gồm 15 bài/300 từ; HSK 2 gồm 15 bài/200 từ mới, 45 điểm ngôn ngữ được triển khai theo bài, giao diện tím riêng, audio phát âm và luyện viết qua Menu 7. Dữ liệu HSK 2 được precache để mở bài khi offline.
+- **Giáo trình HSK 3.0 (`data/hsk1-course-lessons.json`, `data/hsk2-course-lessons.json`, `menu18-hsk-course.js`):** HSK 1 gồm 15 bài/300 từ; HSK 2 gồm 15 bài/200 từ mới, 45 điểm ngôn ngữ được triển khai theo bài, giao diện xanh ngọc đồng bộ với màu HSK 2 ở Menu 1.2, audio phát âm và luyện viết qua Menu 7. Dữ liệu HSK 2 được precache để mở bài khi offline.
 - **Ngữ pháp HSK 3.0 (`data/hsk-grammar-3.0-cti-2026-12-10.json`, `data/menu1-grammar-593-vi.json`, `hsk-grammar-browser.js`):** Bộ dữ liệu 593 cấu trúc ngữ pháp HSK 3.0 kèm giải thích tiếng Việt, Pinyin và câu ví dụ. Xem chi tiết tại [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
 
 ---
