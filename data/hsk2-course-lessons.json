@@ -186,20 +186,20 @@
         }
       ],
       "listening": {
-        "zh": "王老师，我们已经到北京了。。太好了！谁来接你们？。您姐姐来接我们，还请我们吃了北京烤鸭。",
+        "zh": "王老师，我们已经到北京了。 太好了！谁来接你们？ 您姐姐来接我们，还请我们吃了北京烤鸭。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
-          "她请我们吃了北京烤鸭",
           "Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh",
-          "Người nói đang ở lớp học"
+          "Người nói đang ở lớp học",
+          "她请我们吃了北京烤鸭"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh.",
-        "py": "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le.. Tài hǎo le! Shéi/shuí lái jiē nǐmen?. Nín jiějie lái jiē wǒmen, hái qǐng wǒmen chī le Běijīng kǎoyā.",
+        "py": "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le. Tài hǎo le! Shéi lái jiē nǐmen? Nín jiějie lái jiē wǒmen, hái qǐng wǒmen chī le Běijīng kǎoyā.",
         "optionsPinyin": [
-          "tā qǐng wǒmen chī le Běijīng kǎoyā",
           "",
-          ""
+          "",
+          "tā qǐng wǒmen chī le Běijīng kǎoyā"
         ],
         "questionPinyin": "",
         "whyPinyin": ""
@@ -237,34 +237,34 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
-            "她请我们吃了北京烤鸭",
             "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Giới thiệu gia đình",
+            "她请我们吃了北京烤鸭"
           ],
-          0,
+          2,
           "Chủ đề chính: Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh.",
           "",
           [
-            "tā qǐng wǒmen chī le Běijīng kǎoyā",
             "",
-            ""
+            "",
+            "tā qǐng wǒmen chī le Běijīng kǎoyā"
           ],
           ""
         ],
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
+            "因为我很但是他。",
             "她请我们吃了北京烤鸭。",
-            "我昨天是学校吗？",
-            "因为我很但是他。"
+            "我昨天是学校吗？"
           ],
-          0,
+          1,
           "Câu mẫu chính của bài là: 她请我们吃了北京烤鸭。",
           "",
           [
+            "yīnwèi wǒ hěn dànshì tā",
             "tā qǐng wǒmen chī le Běijīng kǎoyā",
-            "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "wǒ zuótiān shì xuéxiào ma"
           ],
           "tā qǐng wǒmen chī le Běijīng kǎoyā"
         ],
@@ -288,11 +288,11 @@
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
-            "Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh",
             "Mua vé máy bay",
-            "Chào hỏi"
+            "Chào hỏi",
+            "Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh"
           ],
-          0,
+          2,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -305,11 +305,11 @@
         [
           "Hoàn thành việc học bài:",
           [
+            "Bỏ qua phần ôn tập",
             "Nghe, đọc, luyện viết và tự kiểm tra",
-            "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Chỉ đọc tiêu đề"
           ],
-          0,
+          1,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -604,19 +604,19 @@
         }
       ],
       "listening": {
-        "zh": "公交车站离北大远吗？。有点儿远，我们还是打车去吧。。好啊，我已经买好票了。",
+        "zh": "公交车站离北大远吗？ 有点儿远，我们还是打车去吧。 好啊，我已经买好票了。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
+          "Người nói đang ở lớp học",
           "还是打车去北大吧",
-          "Hay là đi taxi đến Đại học Bắc Kinh nhé",
-          "Người nói đang ở lớp học"
+          "Hay là đi taxi đến Đại học Bắc Kinh nhé"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Hay là đi taxi đến Đại học Bắc Kinh nhé.",
-        "py": "Gōngjiāochē zhàn lí běi dà yuǎn ma?. Yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba.. Hǎo a, wǒ yǐjīng mǎi hǎo piào le.",
+        "py": "Gōngjiāochē zhàn lí Běidà yuǎn ma? Yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba. Hǎo a, wǒ yǐjīng mǎi hǎo piào le.",
         "optionsPinyin": [
-          "háishi dǎchē qù běi dà ba",
           "",
+          "háishi dǎchē qù běi dà ba",
           ""
         ],
         "questionPinyin": "",
@@ -655,16 +655,16 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
+            "Giới thiệu gia đình",
             "还是打车去北大吧",
-            "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Chào hỏi lần đầu"
           ],
-          0,
+          1,
           "Chủ đề chính: Hay là đi taxi đến Đại học Bắc Kinh nhé.",
           "",
           [
-            "háishi dǎchē qù běi dà ba",
             "",
+            "háishi dǎchē qù běi dà ba",
             ""
           ],
           ""
@@ -689,28 +689,28 @@
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
-            "还是……吧 đưa ra đề xuất",
             "你好",
-            "再见"
+            "再见",
+            "还是……吧 đưa ra đề xuất"
           ],
-          0,
+          2,
           "Trọng tâm ngữ pháp: 还是……吧 đưa ra đề xuất; 别 + động từ; số lượng lớn với 万",
           "",
           [
-            "háishi ba",
             "nǐ hǎo",
-            "zàijiàn"
+            "zàijiàn",
+            "háishi ba"
           ],
           "háishi ba bié wàn"
         ],
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
+            "Chào hỏi",
             "Hay là đi taxi đến Đại học Bắc Kinh nhé",
-            "Mua vé máy bay",
-            "Chào hỏi"
+            "Mua vé máy bay"
           ],
-          0,
+          1,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -1040,7 +1040,7 @@
         }
       ],
       "listening": {
-        "zh": "你为什么想去西安？。我想看看那里的历史，也想吃当地的面。。回来以后，给我介绍一下吧。",
+        "zh": "你为什么想去西安？ 我想看看那里的历史，也想吃当地的面。 回来以后，给我介绍一下吧。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
           "我想去西安旅游",
@@ -1049,7 +1049,7 @@
         ],
         "answer": 0,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tôi muốn đi du lịch Tây An.",
-        "py": "Nǐ wèi shénme xiǎng qù xī ān?. Wǒ xiǎng kàn kàn nàlǐ de lìshǐ, yě xiǎng chī dāngdì de miàn.. Huílái yǐhòu, gěi wǒ jièshào yí xià ba.",
+        "py": "Nǐ wèishénme xiǎng qù Xī’ān? Wǒ xiǎng kànkan nàli de lìshǐ, yě xiǎng chī dāngdì de miàn. Huílái yǐhòu, gěi wǒ jièshào yíxià ba.",
         "optionsPinyin": [
           "wǒ xiǎng qù xī ān lǚyóu",
           "",
@@ -1108,34 +1108,34 @@
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
-            "我想去西安旅游。",
             "我昨天是学校吗？",
-            "因为我很但是他。"
+            "因为我很但是他。",
+            "我想去西安旅游。"
           ],
-          0,
+          2,
           "Câu mẫu chính của bài là: 我想去西安旅游。",
           "",
           [
-            "wǒ xiǎng qù xī ān lǚyóu",
             "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "yīnwèi wǒ hěn dànshì tā",
+            "wǒ xiǎng qù xī ān lǚyóu"
           ],
           "wǒ xiǎng qù xī ān lǚyóu"
         ],
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
+            "再见",
             "想 + động từ",
-            "你好",
-            "再见"
+            "你好"
           ],
-          0,
+          1,
           "Trọng tâm ngữ pháp: 想 + động từ; bổ ngữ kết quả 完; 自己 nhấn mạnh bản thân",
           "",
           [
+            "zàijiàn",
             "xiǎng",
-            "nǐ hǎo",
-            "zàijiàn"
+            "nǐ hǎo"
           ],
           "xiǎng wán zìjǐ"
         ],
@@ -1159,11 +1159,11 @@
         [
           "Hoàn thành việc học bài:",
           [
-            "Nghe, đọc, luyện viết và tự kiểm tra",
             "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Bỏ qua phần ôn tập",
+            "Nghe, đọc, luyện viết và tự kiểm tra"
           ],
-          0,
+          2,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -1458,20 +1458,20 @@
         }
       ],
       "listening": {
-        "zh": "你想试哪一条裤子？。我想试红色的。。因为红色很适合你，所以我也觉得好看。",
+        "zh": "你想试哪一条裤子？ 我想试红色的。 因为红色很适合你，所以我也觉得好看。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
-          "你穿红色的很好看",
           "Bạn mặc màu đỏ rất đẹp",
-          "Người nói đang ở lớp học"
+          "Người nói đang ở lớp học",
+          "你穿红色的很好看"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Bạn mặc màu đỏ rất đẹp.",
-        "py": "Nǐ xiǎng shì nǎ yī tiáo kùzi?. Wǒ xiǎng shì hóngsè de.. Yīnwèi hóngsè hěn shìhé nǐ, suǒyǐ wǒ yě juéde hǎokàn.",
+        "py": "Nǐ xiǎng shì nǎ yì tiáo kùzi? Wǒ xiǎng shì hóngsè de. Yīnwèi hóngsè hěn shìhé nǐ, suǒyǐ wǒ yě juéde hǎokàn.",
         "optionsPinyin": [
-          "nǐ chuān hóngsè de hěn hǎokàn",
           "",
-          ""
+          "",
+          "nǐ chuān hóngsè de hěn hǎokàn"
         ],
         "questionPinyin": "",
         "whyPinyin": ""
@@ -1509,34 +1509,34 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
-            "你穿红色的很好看",
             "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Giới thiệu gia đình",
+            "你穿红色的很好看"
           ],
-          0,
+          2,
           "Chủ đề chính: Bạn mặc màu đỏ rất đẹp.",
           "",
           [
-            "nǐ chuān hóngsè de hěn hǎokàn",
             "",
-            ""
+            "",
+            "nǐ chuān hóngsè de hěn hǎokàn"
           ],
           ""
         ],
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
+            "因为我很但是他。",
             "因为这件衣服是红色的，所以我想试一试。",
-            "我昨天是学校吗？",
-            "因为我很但是他。"
+            "我昨天是学校吗？"
           ],
-          0,
+          1,
           "Câu mẫu chính của bài là: 因为这件衣服是红色的，所以我想试一试。",
           "",
           [
+            "yīnwèi wǒ hěn dànshì tā",
             "yīnwèi zhè jiàn yīfu shì hóngsè de suǒyǐ wǒ xiǎng shì yī shì",
-            "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "wǒ zuótiān shì xuéxiào ma"
           ],
           "yīnwèi zhè jiàn yīfu shì hóngsè de suǒyǐ wǒ xiǎng shì yī shì"
         ],
@@ -1560,11 +1560,11 @@
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
-            "Bạn mặc màu đỏ rất đẹp",
             "Mua vé máy bay",
-            "Chào hỏi"
+            "Chào hỏi",
+            "Bạn mặc màu đỏ rất đẹp"
           ],
-          0,
+          2,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -1577,11 +1577,11 @@
         [
           "Hoàn thành việc học bài:",
           [
+            "Bỏ qua phần ôn tập",
             "Nghe, đọc, luyện viết và tự kiểm tra",
-            "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Chỉ đọc tiêu đề"
           ],
-          0,
+          1,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -1876,19 +1876,19 @@
         }
       ],
       "listening": {
-        "zh": "这是我第一次来你家。。欢迎！爷爷奶奶在楼上。。我给他们准备了一份礼物。",
+        "zh": "这是我第一次来你家。 欢迎！爷爷奶奶在楼上。 我给他们准备了一份礼物。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
+          "Người nói đang ở lớp học",
           "第一次去中国朋友家",
-          "Lần đầu đến nhà bạn Trung Quốc",
-          "Người nói đang ở lớp học"
+          "Lần đầu đến nhà bạn Trung Quốc"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Lần đầu đến nhà bạn Trung Quốc.",
-        "py": "Zhè shì wǒ dì yí cì lái nǐ jiā.. Huānyíng! Yéye nǎinai zài lóu shàng.. Wǒ gěi tāmen zhǔnbèi le yī fèn lǐwù.",
+        "py": "Zhè shì wǒ dì-yī cì lái nǐ jiā. Huānyíng! Yéye nǎinai zài lóushàng. Wǒ gěi tāmen zhǔnbèi le yí fèn lǐwù.",
         "optionsPinyin": [
-          "dì yí cì qù Zhōngguó péngyou jiā",
           "",
+          "dì yí cì qù Zhōngguó péngyou jiā",
           ""
         ],
         "questionPinyin": "",
@@ -1927,16 +1927,16 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
+            "Giới thiệu gia đình",
             "第一次去中国朋友家",
-            "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Chào hỏi lần đầu"
           ],
-          0,
+          1,
           "Chủ đề chính: Lần đầu đến nhà bạn Trung Quốc.",
           "",
           [
-            "dì yí cì qù Zhōngguó péngyou jiā",
             "",
+            "dì yí cì qù Zhōngguó péngyou jiā",
             ""
           ],
           ""
@@ -1961,28 +1961,28 @@
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
-            "bổ ngữ xu hướng 来/去",
             "你好",
-            "再见"
+            "再见",
+            "bổ ngữ xu hướng 来/去"
           ],
-          0,
+          2,
           "Trọng tâm ngữ pháp: bổ ngữ xu hướng 来/去; 跟 + người; 一会儿 chỉ khoảng thời gian ngắn",
           "",
           [
-            "lái qù",
             "nǐ hǎo",
-            "zàijiàn"
+            "zàijiàn",
+            "lái qù"
           ],
           "lái qù gēn yíhuìr"
         ],
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
+            "Chào hỏi",
             "Lần đầu đến nhà bạn Trung Quốc",
-            "Mua vé máy bay",
-            "Chào hỏi"
+            "Mua vé máy bay"
           ],
-          0,
+          1,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -2312,7 +2312,7 @@
         }
       ],
       "listening": {
-        "zh": "小雪，生日快乐！。谢谢！你怎么还带了画？。这是我自己画的，希望你喜欢。",
+        "zh": "小雪，生日快乐！ 谢谢！你怎么还带了画？ 这是我自己画的，希望你喜欢。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
           "小雪，生日快乐！",
@@ -2321,7 +2321,7 @@
         ],
         "answer": 0,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tiểu Tuyết, chúc mừng sinh nhật!.",
-        "py": "Xiǎo Xuě, shēngrì kuàilè!. Xièxie! Nǐ zěnme hái dài le huà?. Zhè shì wǒ zìjǐ huà de, xīwàng nǐ xǐhuan.",
+        "py": "Xiǎoxuě, shēngrì kuàilè! Xièxie! Nǐ zěnme hái dài le huà? Zhè shì wǒ zìjǐ huà de, xīwàng nǐ xǐhuan.",
         "optionsPinyin": [
           "Xiǎo Xuě shēngrì kuàilè",
           "",
@@ -2380,34 +2380,34 @@
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
-            "祝你生日快乐！",
             "我昨天是学校吗？",
-            "因为我很但是他。"
+            "因为我很但是他。",
+            "祝你生日快乐！"
           ],
-          0,
+          2,
           "Câu mẫu chính của bài là: 祝你生日快乐！",
           "",
           [
-            "zhù nǐ shēngrì kuàilè",
             "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "yīnwèi wǒ hěn dànshì tā",
+            "zhù nǐ shēngrì kuàilè"
           ],
           "zhù nǐ shēngrì kuàilè"
         ],
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
+            "再见",
             "忘了 biểu thị quên",
-            "你好",
-            "再见"
+            "你好"
           ],
-          0,
+          1,
           "Trọng tâm ngữ pháp: 忘了 biểu thị quên; 打开 + tân ngữ; tính từ làm vị ngữ",
           "",
           [
+            "zàijiàn",
             "wàng le",
-            "nǐ hǎo",
-            "zàijiàn"
+            "nǐ hǎo"
           ],
           "wàng le dǎkāi"
         ],
@@ -2431,11 +2431,11 @@
         [
           "Hoàn thành việc học bài:",
           [
-            "Nghe, đọc, luyện viết và tự kiểm tra",
             "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Bỏ qua phần ôn tập",
+            "Nghe, đọc, luyện viết và tự kiểm tra"
           ],
-          0,
+          2,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -2724,20 +2724,20 @@
         }
       ],
       "listening": {
-        "zh": "你最喜欢什么运动？。我喜欢打篮球，也常常跑步。。你篮球打得真好！",
+        "zh": "你最喜欢什么运动？ 我喜欢打篮球，也常常跑步。 你篮球打得真好！",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
-          "他篮球打得很好",
           "Anh ấy chơi bóng rổ rất giỏi",
-          "Người nói đang ở lớp học"
+          "Người nói đang ở lớp học",
+          "他篮球打得很好"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Anh ấy chơi bóng rổ rất giỏi.",
-        "py": "Nǐ zuì xǐhuan shénme yùndòng?. Wǒ xǐhuan dǎ lánqiú, yě chángcháng pǎobù.. Nǐ lánqiú dǎ de zhēn hǎo!",
+        "py": "Nǐ zuì xǐhuan shénme yùndòng? Wǒ xǐhuan dǎ lánqiú, yě chángcháng pǎobù. Nǐ lánqiú dǎ de zhēn hǎo!",
         "optionsPinyin": [
-          "tā lánqiú dǎ de hěn hǎo",
           "",
-          ""
+          "",
+          "tā lánqiú dǎ de hěn hǎo"
         ],
         "questionPinyin": "",
         "whyPinyin": ""
@@ -2775,34 +2775,34 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
-            "他篮球打得很好",
             "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Giới thiệu gia đình",
+            "他篮球打得很好"
           ],
-          0,
+          2,
           "Chủ đề chính: Anh ấy chơi bóng rổ rất giỏi.",
           "",
           [
-            "tā lánqiú dǎ de hěn hǎo",
             "",
-            ""
+            "",
+            "tā lánqiú dǎ de hěn hǎo"
           ],
           ""
         ],
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
+            "因为我很但是他。",
             "他篮球打得很好。",
-            "我昨天是学校吗？",
-            "因为我很但是他。"
+            "我昨天是学校吗？"
           ],
-          0,
+          1,
           "Câu mẫu chính của bài là: 他篮球打得很好。",
           "",
           [
+            "yīnwèi wǒ hěn dànshì tā",
             "tā lánqiú dǎ de hěn hǎo",
-            "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "wǒ zuótiān shì xuéxiào ma"
           ],
           "tā lánqiú dǎ de hěn hǎo"
         ],
@@ -2826,11 +2826,11 @@
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
-            "Anh ấy chơi bóng rổ rất giỏi",
             "Mua vé máy bay",
-            "Chào hỏi"
+            "Chào hỏi",
+            "Anh ấy chơi bóng rổ rất giỏi"
           ],
-          0,
+          2,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -2843,11 +2843,11 @@
         [
           "Hoàn thành việc học bài:",
           [
+            "Bỏ qua phần ôn tập",
             "Nghe, đọc, luyện viết và tự kiểm tra",
-            "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Chỉ đọc tiêu đề"
           ],
-          0,
+          1,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -3154,19 +3154,19 @@
         }
       ],
       "listening": {
-        "zh": "你还记得那部电影吗？。虽然你忘了，但是我记得。。我们下次再一起看吧。",
+        "zh": "你还记得那部电影吗？ 虽然你忘了，但是我记得。 我们下次再一起看吧。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
+          "Người nói đang ở lớp học",
           "虽然你忘了，但是我记得",
-          "Tuy bạn quên rồi nhưng tôi vẫn nhớ",
-          "Người nói đang ở lớp học"
+          "Tuy bạn quên rồi nhưng tôi vẫn nhớ"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tuy bạn quên rồi nhưng tôi vẫn nhớ.",
-        "py": "Nǐ hái jìde nà bù diànyǐng ma?. Suīrán nǐ wàng le, dànshì wǒ jìde.. Wǒmen xià cì zài yìqǐ kàn ba.",
+        "py": "Nǐ hái jìde nà bù diànyǐng ma? Suīrán nǐ wàng le, dànshì wǒ jìde. Wǒmen xià cì zài yìqǐ kàn ba.",
         "optionsPinyin": [
-          "suīrán nǐ wàng le dànshì wǒ jìde",
           "",
+          "suīrán nǐ wàng le dànshì wǒ jìde",
           ""
         ],
         "questionPinyin": "",
@@ -3205,16 +3205,16 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
+            "Giới thiệu gia đình",
             "虽然你忘了，但是我记得",
-            "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Chào hỏi lần đầu"
           ],
-          0,
+          1,
           "Chủ đề chính: Tuy bạn quên rồi nhưng tôi vẫn nhớ.",
           "",
           [
-            "suīrán nǐ wàng le dànshì wǒ jìde",
             "",
+            "suīrán nǐ wàng le dànshì wǒ jìde",
             ""
           ],
           ""
@@ -3239,28 +3239,28 @@
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
-            "虽然……但是……",
             "你好",
-            "再见"
+            "再见",
+            "虽然……但是……"
           ],
-          0,
+          2,
           "Trọng tâm ngữ pháp: 虽然……但是……; A 比 B + tính từ; 花 + tiền/thời gian",
           "",
           [
-            "suīrán dànshì",
             "nǐ hǎo",
-            "zàijiàn"
+            "zàijiàn",
+            "suīrán dànshì"
           ],
           "suīrán dànshì bǐ huā"
         ],
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
+            "Chào hỏi",
             "Tuy bạn quên rồi nhưng tôi vẫn nhớ",
-            "Mua vé máy bay",
-            "Chào hỏi"
+            "Mua vé máy bay"
           ],
-          0,
+          1,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -3584,7 +3584,7 @@
         }
       ],
       "listening": {
-        "zh": "我去买杯奶茶，你要什么？。我要一杯咖啡。。好，我在门口等你。",
+        "zh": "我去买杯奶茶，你要什么？ 我要一杯咖啡。 好，我在门口等你。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
           "我去买杯奶茶",
@@ -3593,7 +3593,7 @@
         ],
         "answer": 0,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tôi đi mua một cốc trà sữa.",
-        "py": "Wǒ qù mǎi bēi nǎichá, nǐ yào shénme?. Wǒ yào yì bēi kāfēi.. Hǎo, wǒ zài ménkǒu děng nǐ.",
+        "py": "Wǒ qù mǎi bēi nǎichá, nǐ yào shénme? Wǒ yào yì bēi kāfēi. Hǎo, wǒ zài ménkǒu děng nǐ.",
         "optionsPinyin": [
           "wǒ qù mǎi bēi nǎichá",
           "",
@@ -3652,34 +3652,34 @@
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
-            "我去买杯奶茶。",
             "我昨天是学校吗？",
-            "因为我很但是他。"
+            "因为我很但是他。",
+            "我去买杯奶茶。"
           ],
-          0,
+          2,
           "Câu mẫu chính của bài là: 我去买杯奶茶。",
           "",
           [
-            "wǒ qù mǎi bēi nǎichá",
             "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "yīnwèi wǒ hěn dànshì tā",
+            "wǒ qù mǎi bēi nǎichá"
           ],
           "wǒ qù mǎi bēi nǎichá"
         ],
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
+            "再见",
             "离 + địa điểm + gần/xa",
-            "你好",
-            "再见"
+            "你好"
           ],
-          0,
+          1,
           "Trọng tâm ngữ pháp: 离 + địa điểm + gần/xa; 这样/那么; lượng từ 杯",
           "",
           [
+            "zàijiàn",
             "lí",
-            "nǐ hǎo",
-            "zàijiàn"
+            "nǐ hǎo"
           ],
           "lí zhèyàng nàme bēi"
         ],
@@ -3703,11 +3703,11 @@
         [
           "Hoàn thành việc học bài:",
           [
-            "Nghe, đọc, luyện viết và tự kiểm tra",
             "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Bỏ qua phần ôn tập",
+            "Nghe, đọc, luyện viết và tự kiểm tra"
           ],
-          0,
+          2,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -4002,20 +4002,20 @@
         }
       ],
       "listening": {
-        "zh": "你准备好考试了吗？。还没有，我还有两道题没做。。快要开始了，别着急。",
+        "zh": "你准备好考试了吗？ 还没有，我还有两道题没做。 快要开始了，别着急。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
-          "就要考试了",
           "Sắp đến kỳ thi rồi",
-          "Người nói đang ở lớp học"
+          "Người nói đang ở lớp học",
+          "就要考试了"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Sắp đến kỳ thi rồi.",
-        "py": "Nǐ zhǔnbèi hǎo kǎoshì le ma?. Hái méiyǒu, wǒ hái yǒu liǎng dào tí méi zuò.. Kuàiyào kāishǐ le, bié zháojí.",
+        "py": "Nǐ zhǔnbèi hǎo kǎoshì le ma? Hái méiyǒu, wǒ hái yǒu liǎng dào tí méi zuò. Kuàiyào kāishǐ le, bié zhāojí.",
         "optionsPinyin": [
-          "jiù yào kǎoshì le",
           "",
-          ""
+          "",
+          "jiù yào kǎoshì le"
         ],
         "questionPinyin": "",
         "whyPinyin": ""
@@ -4053,34 +4053,34 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
-            "就要考试了",
             "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Giới thiệu gia đình",
+            "就要考试了"
           ],
-          0,
+          2,
           "Chủ đề chính: Sắp đến kỳ thi rồi.",
           "",
           [
-            "jiù yào kǎoshì le",
             "",
-            ""
+            "",
+            "jiù yào kǎoshì le"
           ],
           ""
         ],
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
+            "因为我很但是他。",
             "考试就要开始了。",
-            "我昨天是学校吗？",
-            "因为我很但是他。"
+            "我昨天是学校吗？"
           ],
-          0,
+          1,
           "Câu mẫu chính của bài là: 考试就要开始了。",
           "",
           [
+            "yīnwèi wǒ hěn dànshì tā",
             "kǎoshì jiù yào kāishǐ le",
-            "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "wǒ zuótiān shì xuéxiào ma"
           ],
           "kǎoshì jiù yào kāishǐ le"
         ],
@@ -4104,11 +4104,11 @@
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
-            "Sắp đến kỳ thi rồi",
             "Mua vé máy bay",
-            "Chào hỏi"
+            "Chào hỏi",
+            "Sắp đến kỳ thi rồi"
           ],
-          0,
+          2,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -4121,11 +4121,11 @@
         [
           "Hoàn thành việc học bài:",
           [
+            "Bỏ qua phần ôn tập",
             "Nghe, đọc, luyện viết và tự kiểm tra",
-            "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Chỉ đọc tiêu đề"
           ],
-          0,
+          1,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -4420,19 +4420,19 @@
         }
       ],
       "listening": {
-        "zh": "你身体好些了吗？。好多了，我经常运动。。头还疼吗？要不要去药店？",
+        "zh": "你身体好些了吗？ 好多了，我经常运动。 头还疼吗？要不要去药店？",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
+          "Người nói đang ở lớp học",
           "我最喜欢吃中国菜",
-          "Tôi thích ăn món Trung Quốc nhất",
-          "Người nói đang ở lớp học"
+          "Tôi thích ăn món Trung Quốc nhất"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tôi thích ăn món Trung Quốc nhất.",
-        "py": "Nǐ shēntǐ hǎo xiē le ma?. Hǎoduō le, wǒ jīngcháng yùndòng.. Tóu hái téng ma? Yàobù yào qù yàodiàn?",
+        "py": "Nǐ shēntǐ hǎo xiē le ma? Hǎo duō le, wǒ jīngcháng yùndòng. Tóu hái téng ma? Yào bú yào qù yàodiàn?",
         "optionsPinyin": [
-          "wǒ zuì xǐhuan chī Zhōngguó cài",
           "",
+          "wǒ zuì xǐhuan chī Zhōngguó cài",
           ""
         ],
         "questionPinyin": "",
@@ -4471,16 +4471,16 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
+            "Giới thiệu gia đình",
             "我最喜欢吃中国菜",
-            "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Chào hỏi lần đầu"
           ],
-          0,
+          1,
           "Chủ đề chính: Tôi thích ăn món Trung Quốc nhất.",
           "",
           [
-            "wǒ zuì xǐhuan chī Zhōngguó cài",
             "",
+            "wǒ zuì xǐhuan chī Zhōngguó cài",
             ""
           ],
           ""
@@ -4505,28 +4505,28 @@
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
-            "着 biểu thị trạng thái tiếp diễn",
             "你好",
-            "再见"
+            "再见",
+            "着 biểu thị trạng thái tiếp diễn"
           ],
-          0,
+          2,
           "Trọng tâm ngữ pháp: 着 biểu thị trạng thái tiếp diễn; 最 biểu thị mức cao nhất; 经常 nói thói quen",
           "",
           [
-            "zhe",
             "nǐ hǎo",
-            "zàijiàn"
+            "zàijiàn",
+            "zhe"
           ],
           "zhe zuì jīngcháng"
         ],
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
+            "Chào hỏi",
             "Tôi thích ăn món Trung Quốc nhất",
-            "Mua vé máy bay",
-            "Chào hỏi"
+            "Mua vé máy bay"
           ],
-          0,
+          1,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -4838,7 +4838,7 @@
         }
       ],
       "listening": {
-        "zh": "这里的天气怎么样？。比北京冷多了，外面还有点儿阴。。我小时候就喜欢下雪。",
+        "zh": "这里的天气怎么样？ 比北京冷多了，外面还有点儿阴。 我小时候就喜欢下雪。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
           "这里比北京冷多了",
@@ -4847,7 +4847,7 @@
         ],
         "answer": 0,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Ở đây lạnh hơn Bắc Kinh nhiều.",
-        "py": "Zhèlǐ de tiānqì zěnmeyàng?. Bǐ Běijīng lěng duō le, wàimiàn hái yǒudiǎnr yīn.. Wǒ xiǎoshíhou jiù xǐhuan xià xuě.",
+        "py": "Zhèlǐ de tiānqì zěnmeyàng? Bǐ Běijīng lěng duō le, wàimiàn hái yǒudiǎnr yīn. Wǒ xiǎoshíhou jiù xǐhuan xià xuě.",
         "optionsPinyin": [
           "zhèlǐ bǐ Běijīng lěng duō le",
           "",
@@ -4906,34 +4906,34 @@
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
-            "这里比北京冷多了。",
             "我昨天是学校吗？",
-            "因为我很但是他。"
+            "因为我很但是他。",
+            "这里比北京冷多了。"
           ],
-          0,
+          2,
           "Câu mẫu chính của bài là: 这里比北京冷多了。",
           "",
           [
-            "zhèlǐ bǐ Běijīng lěng duō le",
             "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "yīnwèi wǒ hěn dànshì tā",
+            "zhèlǐ bǐ Běijīng lěng duō le"
           ],
           "zhèlǐ bǐ Běijīng lěng duō le"
         ],
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
+            "再见",
             "A 比 B + tính từ + 多了",
-            "你好",
-            "再见"
+            "你好"
           ],
-          0,
+          1,
           "Trọng tâm ngữ pháp: A 比 B + tính từ + 多了; 正在/正; 从小……",
           "",
           [
+            "zàijiàn",
             "bǐ duō le",
-            "nǐ hǎo",
-            "zàijiàn"
+            "nǐ hǎo"
           ],
           "bǐ duō le zhèngzài zhèng cóngxiǎo"
         ],
@@ -4957,11 +4957,11 @@
         [
           "Hoàn thành việc học bài:",
           [
-            "Nghe, đọc, luyện viết và tự kiểm tra",
             "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Bỏ qua phần ôn tập",
+            "Nghe, đọc, luyện viết và tự kiểm tra"
           ],
-          0,
+          2,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -5250,20 +5250,20 @@
         }
       ],
       "listening": {
-        "zh": "你们为什么喜欢中文课？。老师教得很好，我们也喜欢学习。。希望你们每天都有进步。",
+        "zh": "你们为什么喜欢中文课？ 老师教得很好，我们也喜欢学习。 希望你们每天都有进步。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
-          "我们爱上中文课",
           "Chúng tôi yêu thích giờ học tiếng Trung",
-          "Người nói đang ở lớp học"
+          "Người nói đang ở lớp học",
+          "我们爱上中文课"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Chúng tôi yêu thích giờ học tiếng Trung.",
-        "py": "Nǐmen wèi shénme xǐhuan Zhōngwén kè?. Lǎoshī jiāo de hěn hǎo, wǒmen yě xǐhuan xuéxí.. Xīwàng nǐmen měi tiān dōu yǒu jìnbù.",
+        "py": "Nǐmen wèishénme xǐhuan Zhōngwén kè? Lǎoshī jiāo de hěn hǎo, wǒmen yě xǐhuan xuéxí. Xīwàng nǐmen měitiān dōu yǒu jìnbù.",
         "optionsPinyin": [
-          "wǒmen ài shàng Zhōngwén kè",
           "",
-          ""
+          "",
+          "wǒmen ài shàng Zhōngwén kè"
         ],
         "questionPinyin": "",
         "whyPinyin": ""
@@ -5301,34 +5301,34 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
-            "我们爱上中文课",
             "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Giới thiệu gia đình",
+            "我们爱上中文课"
           ],
-          0,
+          2,
           "Chủ đề chính: Chúng tôi yêu thích giờ học tiếng Trung.",
           "",
           [
-            "wǒmen ài shàng Zhōngwén kè",
             "",
-            ""
+            "",
+            "wǒmen ài shàng Zhōngwén kè"
           ],
           ""
         ],
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
+            "因为我很但是他。",
             "我们爱上中文课。",
-            "我昨天是学校吗？",
-            "因为我很但是他。"
+            "我昨天是学校吗？"
           ],
-          0,
+          1,
           "Câu mẫu chính của bài là: 我们爱上中文课。",
           "",
           [
+            "yīnwèi wǒ hěn dànshì tā",
             "wǒmen ài shàng Zhōngwén kè",
-            "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "wǒ zuótiān shì xuéxiào ma"
           ],
           "wǒmen ài shàng Zhōngwén kè"
         ],
@@ -5352,11 +5352,11 @@
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
-            "Chúng tôi yêu thích giờ học tiếng Trung",
             "Mua vé máy bay",
-            "Chào hỏi"
+            "Chào hỏi",
+            "Chúng tôi yêu thích giờ học tiếng Trung"
           ],
-          0,
+          2,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -5369,11 +5369,11 @@
         [
           "Hoàn thành việc học bài:",
           [
+            "Bỏ qua phần ôn tập",
             "Nghe, đọc, luyện viết và tự kiểm tra",
-            "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Chỉ đọc tiêu đề"
           ],
-          0,
+          1,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
@@ -5662,19 +5662,19 @@
         }
       ],
       "listening": {
-        "zh": "你过年有什么计划？。一个人过年多没意思啊！。来我家吧，我们一起吃饭、跳舞。",
+        "zh": "你过年有什么计划？ 一个人过年多没意思啊！ 来我家吧，我们一起吃饭、跳舞。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
+          "Người nói đang ở lớp học",
           "一个人过年多没意思啊",
-          "Đón Tết một mình thật buồn chán",
-          "Người nói đang ở lớp học"
+          "Đón Tết một mình thật buồn chán"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Đón Tết một mình thật buồn chán.",
-        "py": "Nǐ guònián yǒu shénme jìhuà?. Yí ge rén guònián duō méi yìsi a!. Lái wǒ jiā ba, wǒmen yìqǐ chī fàn、tiàowǔ.",
+        "py": "Nǐ guònián yǒu shénme jìhuà? Yí ge rén guònián duō méi yìsi a! Lái wǒ jiā ba, wǒmen yìqǐ chīfàn, tiàowǔ.",
         "optionsPinyin": [
-          "yí ge rén guònián duō méi yìsi a",
           "",
+          "yí ge rén guònián duō méi yìsi a",
           ""
         ],
         "questionPinyin": "",
@@ -5713,16 +5713,16 @@
         [
           "Bài học này tập trung vào chủ đề nào?",
           [
+            "Giới thiệu gia đình",
             "一个人过年多没意思啊",
-            "Chào hỏi lần đầu",
-            "Giới thiệu gia đình"
+            "Chào hỏi lần đầu"
           ],
-          0,
+          1,
           "Chủ đề chính: Đón Tết một mình thật buồn chán.",
           "",
           [
-            "yí ge rén guònián duō méi yìsi a",
             "",
+            "yí ge rén guònián duō méi yìsi a",
             ""
           ],
           ""
@@ -5747,28 +5747,28 @@
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
-            "位 là lượng từ kính trọng",
             "你好",
-            "再见"
+            "再见",
+            "位 là lượng từ kính trọng"
           ],
-          0,
+          2,
           "Trọng tâm ngữ pháp: 位 là lượng từ kính trọng; 多……啊 cảm thán; 姓 + họ",
           "",
           [
-            "wèi",
             "nǐ hǎo",
-            "zàijiàn"
+            "zàijiàn",
+            "wèi"
           ],
           "wèi duō a xìng"
         ],
         [
           "Nghe hội thoại và chọn chủ đề đúng:",
           [
+            "Chào hỏi",
             "Đón Tết một mình thật buồn chán",
-            "Mua vé máy bay",
-            "Chào hỏi"
+            "Mua vé máy bay"
           ],
-          0,
+          1,
           "Nội dung nghe bám theo chủ đề bài học.",
           "",
           [
@@ -6074,7 +6074,7 @@
         }
       ],
       "listening": {
-        "zh": "你想什么时候再去中国？。明年。我想坐飞机去北京。。到了机场，记得给我发消息。",
+        "zh": "你想什么时候再去中国？ 明年。我想坐飞机去北京。 到了机场，记得给我发消息。",
         "question": "Theo đoạn hội thoại, nội dung nào đúng?",
         "options": [
           "我想再去一次中国",
@@ -6083,7 +6083,7 @@
         ],
         "answer": 0,
         "why": "Nghe từ khóa và đối chiếu với chủ đề chính của bài: Tôi muốn đến Trung Quốc thêm một lần nữa.",
-        "py": "Nǐ xiǎng shénme shíhou zài qù Zhōngguó?. Míngnián. Wǒ xiǎng zuò fēijī qù Běijīng.. Dào le jīchǎng, jìde gěi wǒ fā xiāoxi.",
+        "py": "Nǐ xiǎng shénme shíhou zài qù Zhōngguó? Míngnián. Wǒ xiǎng zuò fēijī qù Běijīng. Dào le jīchǎng, jìde gěi wǒ fā xiāoxi.",
         "optionsPinyin": [
           "wǒ xiǎng zài qù yí cì Zhōngguó",
           "",
@@ -6142,34 +6142,34 @@
         [
           "Chọn câu đúng theo mẫu câu của bài:",
           [
-            "我想再去一次中国。",
             "我昨天是学校吗？",
-            "因为我很但是他。"
+            "因为我很但是他。",
+            "我想再去一次中国。"
           ],
-          0,
+          2,
           "Câu mẫu chính của bài là: 我想再去一次中国。",
           "",
           [
-            "wǒ xiǎng zài qù yí cì Zhōngguó",
             "wǒ zuótiān shì xuéxiào ma",
-            "yīnwèi wǒ hěn dànshì tā"
+            "yīnwèi wǒ hěn dànshì tā",
+            "wǒ xiǎng zài qù yí cì Zhōngguó"
           ],
           "wǒ xiǎng zài qù yí cì Zhōngguó"
         ],
         [
           "Từ/cấu trúc nào cần ghi nhớ?",
           [
+            "再见",
             "再 + động từ",
-            "你好",
-            "再见"
+            "你好"
           ],
-          0,
+          1,
           "Trọng tâm ngữ pháp: 再 + động từ; 次 là lượng từ số lần; 好像 biểu thị phỏng đoán",
           "",
           [
+            "zàijiàn",
             "zài",
-            "nǐ hǎo",
-            "zàijiàn"
+            "nǐ hǎo"
           ],
           "zài cì hǎoxiàng"
         ],
@@ -6193,11 +6193,11 @@
         [
           "Hoàn thành việc học bài:",
           [
-            "Nghe, đọc, luyện viết và tự kiểm tra",
             "Chỉ đọc tiêu đề",
-            "Bỏ qua phần ôn tập"
+            "Bỏ qua phần ôn tập",
+            "Nghe, đọc, luyện viết và tự kiểm tra"
           ],
-          0,
+          2,
           "Nên hoàn thành đủ 11 phần để ghi nhớ chủ động.",
           "",
           [
