@@ -1,0 +1,466 @@
+{
+ "n": 15,
+ "phase": 1,
+ "title": "如何在一堆材料里找到自己的论点",
+ "vi": "Làm sao tìm được luận điểm của mình trong một núi tài liệu",
+ "theme": "Nghiên cứu · phương pháp · dữ liệu · lập luận · trích dẫn",
+ "domains": [
+  "学术",
+  "教育",
+  "科技"
+ ],
+ "keyWords": [
+  "抽样",
+  "样本",
+  "探究",
+  "阐释",
+  "诠释",
+  "摘要"
+ ],
+ "grammarIds": [
+  491,
+  492,
+  493
+ ],
+ "vocabularyIds": [
+  5456,
+  5482,
+  5564,
+  5633,
+  5809,
+  5955,
+  6108,
+  6204,
+  6548,
+  6549,
+  6550,
+  6551,
+  6552,
+  6553,
+  6554,
+  6557,
+  6558,
+  6559,
+  6561,
+  6571,
+  6572,
+  6665,
+  6862,
+  7117,
+  7132,
+  7247,
+  7526,
+  7667,
+  7952,
+  8200,
+  8309,
+  8390,
+  8600,
+  8602,
+  9119,
+  9180,
+  9227,
+  9260,
+  9261,
+  9302,
+  9355,
+  9411,
+  9601,
+  9667,
+  9723,
+  9881,
+  9890,
+  10124,
+  10151,
+  10161,
+  10174,
+  10175,
+  10315,
+  10316,
+  10318,
+  10322,
+  10435,
+  10448,
+  10555,
+  10581,
+  10594,
+  10641,
+  10659,
+  10669,
+  10723,
+  10766,
+  5434,
+  5444,
+  5469,
+  5572,
+  5583,
+  5611,
+  5612,
+  5613,
+  5614,
+  5615,
+  5618,
+  5647,
+  5666,
+  5705,
+  5732,
+  5764,
+  5774,
+  5807,
+  5816,
+  5838,
+  5887,
+  5891,
+  6088,
+  6134,
+  6203,
+  6289,
+  6323,
+  6385,
+  6386,
+  6387,
+  6388,
+  6389,
+  6390,
+  6391,
+  6392,
+  6393,
+  6394,
+  6396,
+  6437,
+  6438,
+  6447,
+  6448,
+  6683,
+  6702,
+  6743,
+  6796,
+  6815,
+  6876,
+  6877,
+  6878,
+  6879,
+  6949,
+  7043,
+  7045,
+  7238,
+  7269,
+  7280,
+  7295
+ ],
+ "goals": [
+  "Phân biệt “tổng quan tài liệu”, “tổng hợp” và “trích dẫn” trong văn bản học thuật.",
+  "Đọc hiểu bài tổng quan ngắn và nhận diện luận điểm, bằng chứng, hạn chế.",
+  "Đánh giá chất lượng một nghiên cứu qua cỡ mẫu, phương pháp và nguồn dữ liệu.",
+  "Viết một đoạn tổng quan có trích dẫn và nhận xét.",
+  "Trình bày và bảo vệ luận điểm trước câu hỏi phản biện."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“率”",
+   "note": "率 đọc lǜ khi nghĩa “tỉ lệ” (误差率, 效率), đọc shuài khi nghĩa “dẫn đầu” (率领). Câu dưới đây là lǜ.",
+   "zh": "误差率要写清楚，不能只写平均值。",
+   "vi": "Tỉ lệ sai số phải ghi rõ, không thể chỉ ghi giá trị trung bình."
+  },
+  {
+   "term": "多音字“卷”",
+   "note": "卷 đọc juàn khi chỉ “quyển, bài thi” (问卷, 试卷), đọc juǎn khi nghĩa “cuộn” (卷起来). Câu dưới đây là juàn.",
+   "zh": "这份问卷回收了三百份，有效样本二百八十七份。",
+   "vi": "Bản khảo sát này thu về ba trăm phiếu, mẫu hợp lệ hai trăm tám mươi bảy."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“文献综述” ngắt 2+2, trọng âm rơi vào 综述; “样本量” ngắt 2+1, trọng âm rơi vào 量. Đọc đúng nhịp giúp phân biệt “tổng quan” với “số lượng mẫu”.",
+   "zh": "文献综述和样本量，是评审最先看的两处。",
+   "vi": "Tổng quan tài liệu và cỡ mẫu là hai chỗ người phản biện xem đầu tiên."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "导师指导：题目太大，等于没有题目",
+   "lines": [
+    [
+     "学生",
+     "老师，我想研究“社交媒体对青少年的影响”。",
+     "Thưa thầy, em muốn nghiên cứu “ảnh hưởng của mạng xã hội đến thanh thiếu niên”."
+    ],
+    [
+     "导师",
+     "这个题目可以写十本书。你能在一学期里回答哪一个具体问题？",
+     "Đề tài này viết được mười cuốn sách. Trong một học kỳ em trả lời được câu hỏi cụ thể nào?"
+    ],
+    [
+     "学生",
+     "比如……使用时间和睡眠质量的关系？",
+     "Ví dụ... quan hệ giữa thời gian sử dụng và chất lượng giấc ngủ?"
+    ],
+    [
+     "导师",
+     "好一些。再缩小：哪个平台、哪个年龄段、多长时间内的数据？",
+     "Khá hơn. Thu hẹp nữa: nền tảng nào, độ tuổi nào, dữ liệu trong bao lâu?"
+    ],
+    [
+     "学生",
+     "短视频平台，初二学生，一个学期。",
+     "Nền tảng video ngắn, học sinh lớp tám, một học kỳ."
+    ],
+    [
+     "导师",
+     "现在这个题目可以做了。记住：题目不是越大越有分量，而是越清楚越有分量。",
+     "Giờ đề tài này làm được. Nhớ: đề tài không phải càng lớn càng có trọng lượng, mà càng rõ càng có trọng lượng."
+    ],
+    [
+     "学生",
+     "那我先去查这个范围内的文献。",
+     "Vậy em đi tra tài liệu trong phạm vi này trước."
+    ]
+   ]
+  },
+  {
+   "title": "组会：数字和访谈，哪个更可信",
+   "lines": [
+    [
+     "研究员甲",
+     "我用问卷做了五百份样本，回归结果显示使用时间与睡眠质量显著负相关。",
+     "Tôi dùng bảng hỏi với năm trăm mẫu, kết quả hồi quy cho thấy thời gian sử dụng tương quan nghịch rõ rệt với chất lượng giấc ngủ."
+    ],
+    [
+     "研究员乙",
+     "相关不等于因果。可能睡不好的孩子本来就更爱刷视频。",
+     "Tương quan không phải nhân quả. Có thể đứa trẻ ngủ không tốt vốn đã thích lướt video hơn."
+    ],
+    [
+     "研究员甲",
+     "所以我加了纵向追踪，同一批人测两次。",
+     "Vì thế tôi thêm theo dõi dọc, cùng một nhóm đo hai lần."
+    ],
+    [
+     "研究员乙",
+     "那很好。但问卷只能测到“自报”，孩子未必说得准。",
+     "Tốt. Nhưng bảng hỏi chỉ đo được “tự khai”, trẻ chưa chắc nói đúng."
+    ],
+    [
+     "研究员甲",
+     "所以我打算再访谈十二个家庭，作为补充。",
+     "Nên tôi định phỏng vấn thêm mười hai gia đình để bổ sung."
+    ],
+    [
+     "研究员乙",
+     "这就对了。定量看趋势，定性看机制，两者不冲突。",
+     "Vậy là đúng. Định lượng xem xu hướng, định tính xem cơ chế, hai cách không xung đột."
+    ],
+    [
+     "研究员甲",
+     "关键是别用定性材料去证明统计结论。",
+     "Mấu chốt là đừng dùng tư liệu định tính để chứng minh kết luận thống kê."
+    ]
+   ]
+  },
+  {
+   "title": "答辩模拟：你的研究有什么局限",
+   "lines": [
+    [
+     "答辩委员",
+     "你的样本只来自一所学校，结论能推广吗？",
+     "Mẫu của bạn chỉ từ một trường, kết luận có khái quát được không?"
+    ],
+    [
+     "学生",
+     "不能。我在论文里明确写了：结论适用于同类城市普通中学，不外推到农村或重点校。",
+     "Không thể. Trong luận văn tôi ghi rõ: kết luận áp dụng cho trường trung học phổ thông ở đô thị cùng loại, không suy rộng ra nông thôn hay trường trọng điểm."
+    ],
+    [
+     "答辩委员",
+     "那你为什么不多做几所？",
+     "Vậy vì sao bạn không làm thêm vài trường?"
+    ],
+    [
+     "学生",
+     "时间和经费有限。与其铺开做浅，不如做深一所，把机制讲清楚。",
+     "Thời gian và kinh phí có hạn. Thà làm sâu một trường còn hơn dàn rộng mà nông, để nói rõ cơ chế."
+    ],
+    [
+     "答辩委员",
+     "如果重来一次，你会改什么？",
+     "Nếu làm lại, bạn sẽ đổi gì?"
+    ],
+    [
+     "学生",
+     "我会在开学初就测一次基线，而不是学期中才开始。",
+     "Tôi sẽ đo đường cơ sở ngay đầu năm học, thay vì bắt đầu giữa kỳ."
+    ],
+    [
+     "答辩委员",
+     "能说清楚局限，本身就是一种能力。",
+     "Nói rõ được hạn chế, tự nó đã là một năng lực."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "某高校研究团队发布了一份关于大学生睡眠的调查。问卷通过校园平台发放，回收有效样本一千二百份。结果显示，平均入睡时间为凌晨零点四十七分，比五年前推迟了三十八分钟。研究者提醒，样本以自愿填写为主，可能存在偏差；此外，自报的入睡时间往往比实际晚。团队计划下一步使用手环数据做对照。",
+  "vi": "Một nhóm nghiên cứu của trường đại học công bố khảo sát về giấc ngủ sinh viên. Bảng hỏi phát qua nền tảng của trường, thu về một nghìn hai trăm mẫu hợp lệ. Kết quả cho thấy giờ đi ngủ trung bình là 0 giờ 47 phút, muộn hơn năm năm trước ba mươi tám phút. Nhà nghiên cứu lưu ý mẫu chủ yếu do tự nguyện điền nên có thể có sai lệch; ngoài ra, giờ đi ngủ tự khai thường muộn hơn thực tế. Nhóm dự định bước tiếp theo dùng dữ liệu vòng đeo tay để đối chiếu.",
+  "question": "Nhà nghiên cứu lưu ý điều gì?",
+  "options": [
+   "Mẫu tự nguyện có thể sai lệch, giờ tự khai không chính xác",
+   "Cỡ mẫu quá lớn",
+   "Khảo sát không cần thiết"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu hai lưu ý: mẫu tự nguyện điền có thể có sai lệch và giờ tự khai thường muộn hơn thực tế."
+ },
+ "reading": {
+  "title": "先找问题，再找材料",
+  "zh": "刚开始写论文的人，常犯一个错误：先读一堆文献，再想自己要说什么。结果是笔记记了厚厚一本，论点却迟迟出不来。更有效的顺序恰好相反：先有问题，再找材料。问题不需要宏大，但必须具体。比如“为什么这所学校的图书馆晚上十点就空了”，比“大学生阅读习惯研究”更容易推进。有了问题，文献才有筛选标准。与问题直接相关的精读，方法相似的做比较，其余只记结论。这样，一百篇文献里真正用得上的可能只有二十篇，但那二十篇是活的。接下来是归纳。把二十篇的结论排在一起，看哪些一致、哪些冲突、哪些没被回答。冲突的地方往往就是研究的入口：为什么同样的方法得出不同的结果？是样本不同，还是测量方式不同？最后才是写作。写作不是把笔记搬上去，而是把“问题—材料—判断”这条线讲清楚。读者关心的不是你读了多少，而是你为什么这样判断。一句话：材料是为问题服务的，不是反过来。",
+  "vi": "Người mới viết luận văn thường mắc một lỗi: đọc một đống tài liệu trước rồi mới nghĩ mình muốn nói gì. Kết quả là ghi chú dày cả một quyển, luận điểm mãi không ra. Trình tự hiệu quả hơn ngược lại: có câu hỏi trước, rồi tìm tài liệu. Câu hỏi không cần lớn, nhưng phải cụ thể. Ví dụ “vì sao thư viện trường này mười giờ tối đã vắng” dễ triển khai hơn “nghiên cứu thói quen đọc của sinh viên”. Có câu hỏi rồi, tài liệu mới có tiêu chuẩn sàng lọc. Loại liên quan trực tiếp thì đọc kỹ, loại phương pháp tương tự thì so sánh, còn lại chỉ ghi kết luận. Như vậy, trong một trăm bài có thể chỉ hai mươi bài thực sự dùng được, nhưng hai mươi bài đó là sống. Tiếp theo là tổng hợp. Xếp kết luận của hai mươi bài cạnh nhau, xem chỗ nào nhất quán, chỗ nào xung đột, chỗ nào chưa được trả lời. Chỗ xung đột thường chính là cửa vào của nghiên cứu: vì sao cùng phương pháp lại ra kết quả khác? Do mẫu khác, hay do cách đo khác? Cuối cùng mới viết. Viết không phải bê ghi chú lên, mà nói rõ đường dây “câu hỏi — tư liệu — phán đoán”. Người đọc quan tâm bạn đọc bao nhiêu hay vì sao bạn phán đoán như vậy? Một câu: tư liệu phục vụ câu hỏi, không phải ngược lại."
+ },
+ "recall": [
+  [
+   "lấy mẫu",
+   "抽样"
+  ],
+  [
+   "mẫu (khảo sát)",
+   "样本"
+  ],
+  [
+   "tìm tòi, nghiên cứu",
+   "探究"
+  ],
+  [
+   "giải thích, làm rõ",
+   "阐释"
+  ],
+  [
+   "diễn giải, cắt nghĩa",
+   "诠释"
+  ]
+ ],
+ "quiz": [
+  [
+   "Lỗi phổ biến của người mới viết luận văn là gì?",
+   [
+    "Đọc một đống tài liệu trước rồi mới nghĩ luận điểm",
+    "Chọn đề tài quá nhỏ",
+    "Không đọc tài liệu"
+   ],
+   0,
+   "Bài đọc mở đầu bằng lỗi “đọc trước, nghĩ sau”."
+  ],
+  [
+   "Câu hỏi tốt cần đặc điểm gì?",
+   [
+    "Lớn lao",
+    "Cụ thể",
+    "Thời thượng"
+   ],
+   1,
+   "Tác giả nói câu hỏi không cần lớn nhưng phải cụ thể."
+  ],
+  [
+   "Có câu hỏi rồi thì xử lý tài liệu thế nào?",
+   [
+    "Đọc kỹ tất cả",
+    "Sàng lọc theo mức liên quan",
+    "Chỉ đọc tóm tắt"
+   ],
+   1,
+   "Bài đọc nêu: liên quan trực tiếp thì đọc kỹ, còn lại chỉ ghi kết luận."
+  ],
+  [
+   "Chỗ xung đột giữa các nghiên cứu có ý nghĩa gì?",
+   [
+    "Thường là cửa vào của nghiên cứu",
+    "Chứng tỏ tài liệu kém",
+    "Có thể bỏ qua"
+   ],
+   0,
+   "Tác giả nói xung đột là nơi đặt câu hỏi nghiên cứu."
+  ],
+  [
+   "Điền từ: 材料是为问题___的。",
+   [
+    "服务",
+    "装饰",
+    "积累"
+   ],
+   0,
+   "Câu kết: tư liệu phục vụ câu hỏi."
+  ]
+ ],
+ "writing": [
+  "文",
+  "献",
+  "论",
+  "证",
+  "样",
+  "本"
+ ],
+ "writingTask": {
+  "prompt": "请写一段 250–300 字的文献综述，主题自定，需包含三处引用（作者+年份形式）、一处结论冲突和一句自己的判断。",
+  "requirements": [
+   "Có ba trích dẫn dạng tác giả + năm",
+   "Nêu rõ một chỗ xung đột giữa các nghiên cứu",
+   "Có một câu phán đoán của người viết",
+   "Không dùng “có nghiên cứu cho thấy” mà không nêu nguồn"
+  ],
+  "outline": [
+   "Mở: phạm vi và cách phân loại tài liệu",
+   "Nhóm 1: nghiên cứu bảng hỏi",
+   "Nhóm 2: nghiên cứu đo bằng thiết bị",
+   "Xung đột và lý do có thể",
+   "Phán đoán và hướng nghiên cứu tiếp"
+  ],
+  "modelZh": "关于短视频与青少年睡眠的关系，近五年的研究大致分成两类。一类以大样本问卷为主。李某（2023）对两千名中学生调查发现，每日使用超过两小时的学生，自报睡眠不足的比例高出二十三个百分点。王某（2024）在三个城市重复了类似调查，结论方向一致，但效应量明显更小。另一类采用设备测量。张某（2025）用可穿戴设备记录三百名学生两周，发现使用时长与入睡时间的关系并不稳定，周末与工作日的差异甚至相反。这与问卷研究的结论形成冲突。冲突可能来自测量方式：自报容易低估使用时长、高估睡眠问题；设备数据准确，但样本小、周期短。两者未必谁对谁错，而是回答了不同层面的问题。我的判断是：现有证据足以支持“长时间使用与睡眠不足相关”，但还不足以证明因果关系。下一步研究应把设备数据与大样本结合，并延长观察周期。",
+  "modelVi": "Về quan hệ giữa video ngắn và giấc ngủ thanh thiếu niên, nghiên cứu năm năm gần đây đại thể chia hai loại. Một loại chủ yếu dùng bảng hỏi mẫu lớn. Lý (2023) khảo sát hai nghìn học sinh trung học, phát hiện học sinh dùng hơn hai giờ mỗi ngày có tỉ lệ tự khai thiếu ngủ cao hơn hai mươi ba điểm phần trăm. Vương (2024) lặp lại khảo sát tương tự ở ba thành phố, hướng kết luận nhất quán nhưng mức ảnh hưởng nhỏ hơn rõ rệt. Loại thứ hai dùng thiết bị đo. Trương (2025) dùng thiết bị đeo ghi lại ba trăm học sinh trong hai tuần, phát hiện quan hệ giữa thời lượng dùng và giờ đi ngủ không ổn định, thậm chí khác biệt giữa cuối tuần và ngày thường theo hướng ngược lại. Điều này xung đột với kết luận của nghiên cứu bảng hỏi. Xung đột có thể đến từ cách đo: tự khai dễ đánh giá thấp thời lượng dùng và đánh giá cao vấn đề giấc ngủ; dữ liệu thiết bị chính xác nhưng mẫu nhỏ, chu kỳ ngắn. Hai bên chưa chắc bên nào đúng, mà trả lời các tầng câu hỏi khác nhau. Phán đoán của tôi là: bằng chứng hiện có đủ để ủng hộ “dùng lâu có liên quan đến thiếu ngủ”, nhưng chưa đủ để chứng minh quan hệ nhân quả. Nghiên cứu tiếp theo nên kết hợp dữ liệu thiết bị với mẫu lớn và kéo dài chu kỳ quan sát.",
+  "criteria": [
+   "Ba trích dẫn có tác giả và năm",
+   "Có xung đột được nêu rõ",
+   "Có câu phán đoán riêng",
+   "Phân biệt tương quan và nhân quả",
+   "Dùng đúng 未必……而是…… hoặc 足以/不足以"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "引用不是为了显示读得多，而是为了让读者能顺着你的线索去核对。一条准确的引注，胜过十句“有研究表明”。",
+   "vi": "Trích dẫn không phải để khoe đọc nhiều, mà để người đọc có thể theo manh mối của bạn mà kiểm chứng. Một chú thích chính xác hơn mười câu “có nghiên cứu cho thấy”.",
+   "notes": [
+    "“显示读得多” dịch “khoe đọc nhiều”, giữ sắc thái phê phán nhẹ.",
+    "“顺着你的线索去核对” dịch “theo manh mối của bạn mà kiểm chứng”, giữ hình ảnh dẫn đường.",
+    "“胜过” dịch “hơn”, so sánh trực tiếp; không dùng “vượt qua” vì quá mạnh.",
+    "Giữ nguyên “có nghiên cứu cho thấy” trong ngoặc kép để chỉ cách viết bị phê phán."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Dữ liệu không tự nói. Cùng một con số, đặt trong khung nào thì mang nghĩa đó; vì thế, người nghiên cứu phải nói rõ mình đã chọn khung nào và vì sao.",
+   "zh": "数据不会自己说话。同一个数字，放进哪个框架，就带上哪种含义；因此，研究者必须说明自己选了哪个框架、为什么。",
+   "notes": [
+    "“không tự nói” dịch 不会自己说话, giữ ẩn dụ nhân cách hóa.",
+    "“đặt trong khung nào thì mang nghĩa đó” dịch 放进哪个框架，就带上哪种含义, giữ cấu trúc điều kiện.",
+    "“phải nói rõ” dịch 必须说明, mức độ nghĩa vụ học thuật.",
+    "Dùng 因此 để tương ứng “vì thế”, tránh 所以 quá khẩu ngữ."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“在线学习比课堂学习更有效”这一观点做 3 分钟发言，要求先支持，再反驳，最后给出自己的判断。",
+  "requirement": "3 phút; cấu trúc: ủng hộ (1 lý do + 1 bằng chứng) → phản biện (1 lý do + 1 bằng chứng) → phán đoán có điều kiện.",
+  "keywords": [
+   "在线学习",
+   "互动",
+   "自律",
+   "效果",
+   "条件"
+  ],
+  "modelZh": "先说支持的一面。在线学习确实有优势：可以回看，可以按自己的节奏，省下通勤时间。对已经工作的学习者，这些优势很实际。有调查显示，同样一门课程，在线学习的完成率在“有明确截止时间”的小组里明显更高。再说反对方的一面。学习不只是接收信息，还需要即时反馈和同伴压力。课堂里老师看一眼就知道谁没听懂，在线很难做到。对缺乏自律的学习者，录播课往往变成“收藏了就等于学了”。因此，我的判断是有条件的：在线学习在“目标明确、反馈及时、学习者自律”的条件下更有效；缺少这三个条件，课堂仍然占优。与其争论哪种方式更好，不如问：这门课需要什么样的互动？",
+  "modelVi": "Trước hết nói mặt ủng hộ. Học trực tuyến quả thật có ưu thế: xem lại được, theo nhịp của mình, tiết kiệm thời gian đi lại. Với người đã đi làm, những ưu thế này rất thực tế. Có khảo sát cho thấy với cùng một khóa học, tỉ lệ hoàn thành của nhóm học trực tuyến có “hạn chót rõ ràng” cao hơn rõ rệt. Sau đó nói mặt phản đối. Học không chỉ là tiếp nhận thông tin, mà còn cần phản hồi tức thì và áp lực bạn học. Trong lớp, giáo viên nhìn một cái là biết ai chưa hiểu, trực tuyến khó làm được. Với người thiếu tự giác, bài giảng ghi sẵn thường thành “lưu lại là coi như đã học”. Vì thế, phán đoán của tôi có điều kiện: học trực tuyến hiệu quả hơn khi “mục tiêu rõ, phản hồi kịp thời, người học tự giác”; thiếu ba điều kiện này, lớp học vẫn chiếm ưu thế. Thay vì tranh cãi cách nào tốt hơn, nên hỏi: khóa học này cần kiểu tương tác nào?",
+  "criteria": [
+   "Có phần ủng hộ và phần phản biện rõ",
+   "Mỗi phần có bằng chứng hoặc ví dụ",
+   "Phán đoán có điều kiện, không cực đoan",
+   "Kết thúc bằng câu hỏi mở có định hướng",
+   "Dùng đúng 先说/再说/因此"
+  ]
+ }
+}

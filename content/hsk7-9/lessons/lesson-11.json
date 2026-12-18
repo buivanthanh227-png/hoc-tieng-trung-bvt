@@ -1,0 +1,472 @@
+{
+ "n": 11,
+ "phase": 1,
+ "title": "文化认同从哪里来",
+ "vi": "Bản sắc văn hóa đến từ đâu",
+ "theme": "Bản sắc · trao đổi văn hóa · định kiến · cộng đồng · quy thuộc",
+ "domains": [
+  "文化",
+  "社会",
+  "心理"
+ ],
+ "keyWords": [
+  "隔阂",
+  "价值观",
+  "华侨",
+  "共同体",
+  "见解",
+  "同胞"
+ ],
+ "grammarIds": [
+  478,
+  479,
+  480
+ ],
+ "vocabularyIds": [
+  5619,
+  5624,
+  5715,
+  5746,
+  5806,
+  5812,
+  5813,
+  5825,
+  5940,
+  5941,
+  5942,
+  5944,
+  5945,
+  5946,
+  6018,
+  6024,
+  6025,
+  6081,
+  6142,
+  6168,
+  6177,
+  6209,
+  6266,
+  6417,
+  6555,
+  6556,
+  6573,
+  6656,
+  6660,
+  6676,
+  6679,
+  6746,
+  6814,
+  6841,
+  6849,
+  6867,
+  6874,
+  6881,
+  6882,
+  6883,
+  6915,
+  6932,
+  6937,
+  7018,
+  7020,
+  7022,
+  7033,
+  7075,
+  7122,
+  7129,
+  7130,
+  7144,
+  7182,
+  7256,
+  7342,
+  7389,
+  7415,
+  7424,
+  7425,
+  7426,
+  7427,
+  7429,
+  7430,
+  7431,
+  7434,
+  7436,
+  7437,
+  7438,
+  7500,
+  7503,
+  7509,
+  7510,
+  7600,
+  7614,
+  7657,
+  7747,
+  7900,
+  7909,
+  7969,
+  7998,
+  8049,
+  8054,
+  8057,
+  8058,
+  8059,
+  8061,
+  8062,
+  8064,
+  8065,
+  8071,
+  8073,
+  8115,
+  8166,
+  8229,
+  8230,
+  8232,
+  8234,
+  8297,
+  8363,
+  8364,
+  8386,
+  8389,
+  8524,
+  8548,
+  8601,
+  8662,
+  8673,
+  8734,
+  8833,
+  8960,
+  8971,
+  8974,
+  8980,
+  9005,
+  9044,
+  9067,
+  9206,
+  9286,
+  9308,
+  9439,
+  9471,
+  9474,
+  9475,
+  9476,
+  9477
+ ],
+ "goals": [
+  "Phân biệt “bản sắc văn hóa”, “định kiến” và “khác biệt văn hóa” bằng định nghĩa và ví dụ.",
+  "Phân tích cách bản sắc hình thành qua gia đình, ngôn ngữ và trải nghiệm di cư.",
+  "Đọc hiểu bài phân tích về khoảng cách giữa người nhập cư và xã hội tiếp nhận.",
+  "Viết đoạn nghị luận về việc giữ bản sắc trong môi trường đa văn hóa.",
+  "Thảo luận có phản biện về giới hạn của việc “tôn trọng khác biệt”."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“解”",
+   "note": "解 đọc jiě khi nghĩa “gỡ, hiểu” (解开, 理解), đọc jiè khi nghĩa “áp giải” (押解), đọc xiè khi chỉ họ hoặc địa danh. Câu dưới đây là jiě.",
+   "zh": "解不开的心结，往往需要时间，而不是道理。",
+   "vi": "Nút thắt trong lòng không gỡ được thường cần thời gian, chứ không phải lý lẽ."
+  },
+  {
+   "term": "多音字“蒙”",
+   "note": "蒙 đọc méng khi nghĩa “che phủ, chịu” (蒙上, 蒙受), đọc mēng khi nghĩa “lừa”, đọc měng khi chỉ Mông Cổ. Câu dưới đây là méng.",
+   "zh": "文化误解有时像蒙了一层雾，越解释越模糊。",
+   "vi": "Hiểu lầm văn hóa đôi khi như bị phủ một lớp sương, càng giải thích càng mờ."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“文化认同” ngắt 2+2, trọng âm rơi vào 认同; “刻板印象” ngắt 2+2, trọng âm rơi vào 印象. Đọc sai nhịp sẽ khiến hai khái niệm nghe như một.",
+   "zh": "文化认同和刻板印象，是两个方向相反的概念。",
+   "vi": "Bản sắc văn hóa và định kiến rập khuôn là hai khái niệm ngược hướng."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "留学生座谈：你什么时候不再是“客人”",
+   "lines": [
+    [
+     "主持人",
+     "在这边生活三年了，你觉得自己还是客人吗？",
+     "Sống ở đây ba năm rồi, bạn thấy mình vẫn là khách không?"
+    ],
+    [
+     "留学生",
+     "看场合。跟同学吃饭时不是，去办手续时又像。",
+     "Tùy hoàn cảnh. Ăn cơm với bạn học thì không, đi làm thủ tục lại giống."
+    ],
+    [
+     "主持人",
+     "这种“像客人”的感觉从哪里来？",
+     "Cảm giác “giống khách” đó đến từ đâu?"
+    ],
+    [
+     "留学生",
+     "一部分是语言。语速一快，我就跟不上，别人就替我回答。另一部分是习惯，比如我习惯先问“可以吗”，他们觉得太客气。",
+     "Một phần là ngôn ngữ. Ai nói nhanh là tôi không theo kịp, người khác trả lời thay. Phần khác là thói quen, ví dụ tôi quen hỏi “được không ạ”, họ thấy khách sáo quá."
+    ],
+    [
+     "主持人",
+     "那你会刻意改吗？",
+     "Vậy bạn có cố ý sửa không?"
+    ],
+    [
+     "留学生",
+     "会改一半。语速和用词可以学，但“先问一句”我不想丢，那是我家里的规矩。",
+     "Sửa một nửa. Tốc độ nói và cách dùng từ có thể học, nhưng “hỏi trước một câu” tôi không muốn mất, đó là nếp nhà tôi."
+    ],
+    [
+     "主持人",
+     "所以认同不是全盘接受，也不是全部保留。",
+     "Vậy bản sắc không phải tiếp nhận toàn bộ, cũng không phải giữ lại tất cả."
+    ]
+   ]
+  },
+  {
+   "title": "侨联活动：回到祖父的村子",
+   "lines": [
+    [
+     "记者",
+     "这是您第一次回来吗？",
+     "Đây là lần đầu bác trở về à?"
+    ],
+    [
+     "华侨",
+     "第三次。第一次是陪父亲，他一路都在找那棵老树。",
+     "Lần thứ ba. Lần đầu là đi cùng bố tôi, ông tìm cây cổ thụ đó suốt dọc đường."
+    ],
+    [
+     "记者",
+     "找到了吗？",
+     "Có tìm thấy không?"
+    ],
+    [
+     "华侨",
+     "找到了，树还在，路变了。父亲站在树下很久，说了一句“回来就好”。",
+     "Tìm thấy, cây còn, đường đã khác. Bố tôi đứng dưới cây rất lâu, chỉ nói một câu “về được là tốt rồi”."
+    ],
+    [
+     "记者",
+     "您自己在国外长大，对这里有什么感觉？",
+     "Bác lớn lên ở nước ngoài, cảm giác về nơi này thế nào?"
+    ],
+    [
+     "华侨",
+     "亲切又陌生。亲切是因为饭菜的味道，陌生是因为我听不懂方言。",
+     "Gần gũi mà xa lạ. Gần gũi vì mùi vị món ăn, xa lạ vì tôi không hiểu tiếng địa phương."
+    ],
+    [
+     "记者",
+     "那您怎么定义自己的身份？",
+     "Vậy bác định nghĩa thân phận mình thế nào?"
+    ],
+    [
+     "华侨",
+     "我不急着定义。能回来，能听懂一半，已经很好了。",
+     "Tôi không vội định nghĩa. Được trở về, nghe hiểu một nửa, đã là tốt lắm rồi."
+    ]
+   ]
+  },
+  {
+   "title": "编辑部：写一个群体，不能只写标签",
+   "lines": [
+    [
+     "编辑",
+     "这篇稿子写外卖骑手，开头三句都是“他们很辛苦”。能不能换一种写法？",
+     "Bài này viết về người giao hàng, ba câu đầu đều là “họ rất vất vả”. Có thể viết cách khác không?"
+    ],
+    [
+     "记者",
+     "可读者就吃这一套。",
+     "Nhưng độc giả thích kiểu đó."
+    ],
+    [
+     "编辑",
+     "读者吃的是故事，不是标签。你写他一天跑多少单、怎么算时间、和谁吵架，读者自然会感到辛苦。",
+     "Độc giả thích câu chuyện, không phải nhãn dán. Bạn viết một ngày anh ấy chạy bao nhiêu đơn, tính giờ thế nào, cãi nhau với ai, độc giả tự cảm được cái vất vả."
+    ],
+    [
+     "记者",
+     "但这样写太慢。",
+     "Nhưng viết vậy chậm quá."
+    ],
+    [
+     "编辑",
+     "慢一点，才不会把他们写成同一个人。标签省事，也最容易造成刻板印象。",
+     "Chậm một chút mới không biến họ thành cùng một người. Nhãn dán tiện, cũng dễ tạo định kiến rập khuôn nhất."
+    ],
+    [
+     "记者",
+     "那我加两个具体的人，一个刚入行，一个干了五年。",
+     "Vậy tôi thêm hai người cụ thể, một người mới vào nghề, một người làm năm năm."
+    ],
+    [
+     "编辑",
+     "对，让差异自己说话。",
+     "Đúng, để sự khác biệt tự nói."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "上周末，本市举办了第十届社区文化节。来自十二个国家的居民在同一个广场上摆摊，做家乡菜、教手工、表演节目。主办方说，最初只想办一场“展示”，后来改成“一起做”：摊位由不同国家的居民合办，节目单也由他们自己排。一位参与者说，最受欢迎的环节不是表演，而是“互相问问题”。",
+  "vi": "Cuối tuần trước, thành phố tổ chức lễ hội văn hóa cộng đồng lần thứ mười. Cư dân đến từ mười hai quốc gia bày quầy trên cùng một quảng trường, nấu món quê, dạy làm thủ công, biểu diễn tiết mục. Ban tổ chức cho biết ban đầu chỉ định làm một buổi “trưng bày”, sau đó đổi thành “cùng làm”: quầy do cư dân các nước cùng mở, danh mục tiết mục cũng do họ tự sắp xếp. Một người tham gia nói rằng phần được yêu thích nhất không phải biểu diễn, mà là “hỏi nhau những câu hỏi”.",
+  "question": "Thay đổi lớn nhất của lễ hội là gì?",
+  "options": [
+   "Từ “trưng bày” chuyển thành “cùng làm”",
+   "Số quốc gia tham gia giảm",
+   "Chỉ tổ chức trong nhà"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ ban tổ chức đổi từ “展示” (trưng bày) sang “一起做” (cùng làm), quầy và tiết mục do cư dân cùng sắp xếp."
+ },
+ "reading": {
+  "title": "认同不是一道选择题",
+  "zh": "谈到文化认同，人们常把它想成一道选择题：要么保留传统，要么融入新环境。这个框架看起来清楚，实际上忽略了大多数人的真实经验。认同更像是一张不断修改的地图。一个人从家乡到城市，从国内到国外，会不断标记新的路线，也会保留旧的坐标。语言、饮食、节日、待人方式，有的被强化，有的被淡化，但它们很少被彻底删除。这种“混合”并不意味着没有原则。有些底线是清楚的：不伤害他人，不否认自己的来处，不把差异当作优劣。在这三条之上，具体怎么生活，可以有很不同的答案。真正让人不安的，往往不是差异本身，而是被要求“只能选一个”。当社会允许一个人同时带着几种经验生活，认同就不再是负担，而是一种能力。这种能力不是天生的，它需要安全的环境、稳定的关系和足够的时间。",
+  "vi": "Khi nói về bản sắc văn hóa, người ta thường hình dung nó như một câu hỏi trắc nghiệm: hoặc giữ truyền thống, hoặc hòa nhập môi trường mới. Cách đặt vấn đề này trông rõ ràng, thực tế bỏ qua trải nghiệm thật của phần lớn người. Bản sắc giống hơn một tấm bản đồ liên tục được sửa. Một người đi từ quê ra thành phố, từ trong nước ra nước ngoài, sẽ liên tục đánh dấu tuyến mới, đồng thời giữ lại tọa độ cũ. Ngôn ngữ, ăn uống, lễ tết, cách đối xử, có cái được củng cố, có cái phai nhạt, nhưng hiếm khi bị xóa hoàn toàn. Sự “pha trộn” này không có nghĩa là không có nguyên tắc. Có những giới hạn rõ ràng: không làm hại người khác, không phủ nhận nguồn cội, không coi khác biệt là hơn kém. Trên ba điều đó, sống cụ thể thế nào có thể có những câu trả lời rất khác nhau. Điều thực sự khiến người ta bất an thường không phải khác biệt, mà là bị yêu cầu “chỉ được chọn một”. Khi xã hội cho phép một người sống với vài kinh nghiệm cùng lúc, bản sắc không còn là gánh nặng mà là một năng lực. Năng lực này không phải bẩm sinh; nó cần một môi trường an toàn, những mối quan hệ ổn định và đủ thời gian."
+ },
+ "recall": [
+  [
+   "khoảng cách, ngăn cách",
+   "隔阂"
+  ],
+  [
+   "hệ giá trị",
+   "价值观"
+  ],
+  [
+   "Hoa kiều",
+   "华侨"
+  ],
+  [
+   "cộng đồng (chung)",
+   "共同体"
+  ],
+  [
+   "kiến giải, quan điểm",
+   "见解"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả đánh giá cách hiểu “bản sắc là một câu hỏi trắc nghiệm” thế nào?",
+   [
+    "Rõ ràng và chính xác",
+    "Bỏ qua trải nghiệm của phần lớn người",
+    "Là cách giải thích tốt nhất"
+   ],
+   1,
+   "Bài đọc nói cách hiểu này trông rõ nhưng bỏ qua trải nghiệm thật của số đông."
+  ],
+  [
+   "Tác giả so sánh bản sắc với gì?",
+   [
+    "Một tấm bản đồ liên tục được sửa",
+    "Một bản hợp đồng",
+    "Một bài toán"
+   ],
+   0,
+   "Ẩn dụ “tấm bản đồ” được dùng để nói về việc bổ sung và giữ lại các mốc."
+  ],
+  [
+   "Điều nào KHÔNG nằm trong ba giới hạn tác giả nêu?",
+   [
+    "Không làm hại người khác",
+    "Không phủ nhận nguồn cội",
+    "Không được đổi giọng nói"
+   ],
+   2,
+   "Ba giới hạn là: không hại người, không phủ nhận cội nguồn, không coi khác biệt là hơn kém."
+  ],
+  [
+   "Điều gì thực sự khiến người ta bất an?",
+   [
+    "Khác biệt văn hóa",
+    "Bị yêu cầu chỉ được chọn một",
+    "Rào cản ngôn ngữ"
+   ],
+   1,
+   "Bài đọc nhấn mạnh áp lực “chỉ được chọn một” mới là nguồn bất an."
+  ],
+  [
+   "Điền từ: 标签省事，也最容易造成___。",
+   [
+    "刻板印象",
+    "文化节",
+    "方言"
+   ],
+   0,
+   "Câu trong hội thoại: nhãn dán dễ tạo định kiến rập khuôn."
+  ]
+ ],
+ "writing": [
+  "认",
+  "同",
+  "差",
+  "异",
+  "融",
+  "合"
+ ],
+ "writingTask": {
+  "prompt": "有人主张移民应“完全融入”，也有人主张“保留原样”。请写 250–300 字，提出你的立场并给出两条理由。",
+  "requirements": [
+   "Nêu lập trường ngay trong đoạn mở",
+   "Hai lý do, mỗi lý do có ví dụ hoặc hệ quả",
+   "Có nhượng bộ với phía đối lập",
+   "Kết đoạn định nghĩa lại khái niệm “hòa nhập”"
+  ],
+  "outline": [
+   "Lập trường: hòa nhập có giới hạn",
+   "Lý do 1: cái giá của việc phủ nhận nguồn cội",
+   "Lý do 2: không thể sống ngoài quy tắc chung",
+   "Ba giới hạn cụ thể",
+   "Kết: hòa nhập là cùng tồn tại, không phải biến mất"
+  ],
+  "modelZh": "我倾向于“有底线的融合”，而不是“完全融入”或“保留原样”。完全融入的代价太大。语言可以学，习惯可以改，但一个人判断是非的方式、对家人的责任，往往来自早年的生活。要求他全部换掉，等于要求他否定自己的来处。这样的人看似“适应良好”，内心却常常疲惫。保留原样也不现实。进入新的社会环境，总要遵守基本规则：尊重他人的边界，遵守公共秩序，学会当地语言。拒绝一切改变，只会加深隔阂。所以我主张三条底线：不伤害他人，不逃避公共责任，不把差异当作优越的理由。在这三条之上，保留多少、改变多少，应当由个人决定，而不是由旁人打分。融合不是消失，而是让两种经验在一个人身上共存。",
+  "modelVi": "Tôi nghiêng về “hòa nhập có giới hạn”, chứ không phải “hòa nhập hoàn toàn” hay “giữ nguyên như cũ”. Cái giá của hòa nhập hoàn toàn quá lớn. Ngôn ngữ có thể học, thói quen có thể đổi, nhưng cách một người phân định đúng sai, trách nhiệm với gia đình thường đến từ những năm tháng đầu đời. Đòi hỏi họ thay đổi tất cả tức là đòi hỏi họ phủ nhận nguồn cội. Người như vậy trông “thích nghi tốt” nhưng trong lòng thường mệt mỏi. Giữ nguyên như cũ cũng không thực tế. Bước vào môi trường xã hội mới, luôn phải tuân theo quy tắc cơ bản: tôn trọng ranh giới của người khác, giữ trật tự công cộng, học ngôn ngữ địa phương. Từ chối mọi thay đổi chỉ làm sâu thêm khoảng cách. Vì thế tôi chủ trương ba giới hạn: không làm hại người khác, không trốn tránh trách nhiệm công cộng, không coi khác biệt là lý do để hơn người. Trên ba điều đó, giữ bao nhiêu, đổi bao nhiêu nên do cá nhân quyết định, chứ không phải để người ngoài chấm điểm. Hòa nhập không phải là biến mất, mà là để hai kinh nghiệm cùng tồn tại trong một con người.",
+  "criteria": [
+   "Lập trường rõ ngay đoạn mở",
+   "Hai lý do có hệ quả cụ thể",
+   "Có nhượng bộ với phía đối lập",
+   "Ba giới hạn được nêu rõ",
+   "Dùng đúng 不是……而是…… hoặc 往往"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "语言不只是工具。一个人用哪种语言说“对不起”，往往决定了他道歉时的重量。学一门语言，也是在学习一套处理关系的方式。",
+   "vi": "Ngôn ngữ không chỉ là công cụ. Một người nói “xin lỗi” bằng ngôn ngữ nào thường quyết định sức nặng trong lời xin lỗi của anh ta. Học một ngôn ngữ cũng là học một cách xử lý các mối quan hệ.",
+   "notes": [
+    "“重量” giữ nghĩa đen “sức nặng”, không đổi thành “mức độ” để giữ ẩn dụ.",
+    "“往往决定” dịch “thường quyết định”, giữ mức độ không tuyệt đối.",
+    "“一套处理关系的方式” dịch “một cách xử lý các mối quan hệ”; 一套 gợi tính hệ thống, có thể thêm “một bộ” nếu cần.",
+    "Không dịch 工具 thành “công cụ” ở nghĩa xúc phạm; ngữ cảnh học thuật nên giữ trung tính."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Định kiến không phải là ác ý; nó thường chỉ là sự lười biếng của trí tưởng tượng. Người ta gán cho cả một nhóm tính cách, vì như thế dễ hơn là tìm hiểu từng người.",
+   "zh": "偏见不是恶意，它往往只是想象力的懒惰。人们把某种性格安在整个群体头上，因为这样比逐个了解要省事。",
+   "notes": [
+    "“sự lười biếng của trí tưởng tượng” dịch 想象力的懒惰, giữ ẩn dụ nhân cách hóa.",
+    "“gán cho cả một nhóm” dịch 把……安在……头上, khẩu ngữ tự nhiên hơn 赋予.",
+    "“dễ hơn” dịch 省事, nhấn khía cạnh tiện lợi thay vì chỉ so sánh mức độ.",
+    "Giữ cấu trúc 不是……只是…… để tương ứng “không phải…… chỉ là……”."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“尊重差异有没有边界？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một tiêu chí cụ thể để xác định giới hạn.",
+  "keywords": [
+   "差异",
+   "边界",
+   "伤害",
+   "公共规则",
+   "尊重"
+  ],
+  "modelZh": "我的立场是：尊重差异有边界，边界就是“不伤害”。首先，没有边界的尊重会变成纵容。以“这是我们的习俗”为理由伤害他人，不能因为文化差异就免责。其次，公共规则是共同生活的最低条件。交通、卫生、教育都有底线，不能以差异为名拒绝遵守。反过来看，如果边界定得太窄，也可能变成强迫同化。比如要求所有人改掉口音、放弃节日，这不是维护规则，而是消灭差异。因此，我提出一个具体标准：涉及人身安全、平等机会和公共秩序的行为，必须遵守共同规则；其余的生活方式、饮食、语言、信仰，应当受到保护。边界不是用来区分“我们”和“他们”，而是用来保护每一个人。",
+  "modelVi": "Lập trường của tôi là: tôn trọng khác biệt có giới hạn, và giới hạn đó là “không làm hại”. Thứ nhất, tôn trọng không có giới hạn sẽ thành dung túng. Lấy lý do “đây là phong tục của chúng tôi” để làm hại người khác thì không thể được miễn trừ vì khác biệt văn hóa. Thứ hai, quy tắc công cộng là điều kiện tối thiểu để cùng sống. Giao thông, vệ sinh, giáo dục đều có giới hạn, không thể nhân danh khác biệt để từ chối tuân thủ. Nhìn ngược lại, nếu giới hạn đặt quá hẹp cũng có thể thành đồng hóa cưỡng bức. Ví dụ đòi mọi người đổi giọng, từ bỏ lễ tết — đó không phải giữ quy tắc mà là xóa khác biệt. Vì thế, tôi đưa ra một tiêu chí cụ thể: hành vi liên quan đến an toàn thân thể, cơ hội bình đẳng và trật tự công cộng phải tuân theo quy tắc chung; các lối sống, ăn uống, ngôn ngữ, tín ngưỡng còn lại nên được bảo vệ. Giới hạn không dùng để phân biệt “chúng ta” và “họ”, mà để bảo vệ từng người.",
+  "criteria": [
+   "Lập trường có tiêu chí rõ",
+   "Hai lý do độc lập",
+   "Phản ví dụ về đồng hóa cưỡng bức",
+   "Tiêu chí phân loại hành vi cụ thể",
+   "Kết luận định nghĩa lại mục đích của giới hạn"
+  ]
+ }
+}

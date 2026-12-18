@@ -208,3 +208,85 @@ git diff --check
 1. 35/45 bài đã biên soạn; Bài 11–45 chưa làm.
 2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json` (đúng phạm vi đợt này).
 3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.
+
+---
+
+# Đợt 3 – Bài 11–15 (bổ sung)
+
+## 18. Thống kê Bài 11–15
+
+| Bài | Chủ đề | Từ | Ngữ pháp | Hội thoại | Nghe | Đọc |
+|---|---|---|---|---|---|---|
+| 11 | 文化认同与跨文化交流 | 125 | 478, 479, 480 | Tọa đàm du học · hoạt động Hoa kiều · tòa soạn | 132 chữ | 318 chữ |
+| 12 | 文化遗产与传统艺术保护 | 125 | 481, 482, 483 | Họp bảo tàng · xưởng thủ công · tọa đàm du lịch | 133 chữ | 333 chữ |
+| 13 | 城市化、交通与城市规划 | 125 | 484, 485, 486 | Điều trần quy hoạch · ga tàu điện · tọa đàm cộng đồng | 134 chữ | 365 chữ |
+| 14 | 职业发展与未来技能 | 124 | 487, 488, 489 | Phỏng vấn tuyển dụng · họp bộ phận · tư vấn nghề nghiệp | 128 chữ | 375 chữ |
+| 15 | 学术综合：阅读、归纳与论证 | 124 | 491, 492, 493 | Hướng dẫn luận văn · họp nhóm nghiên cứu · mô phỏng bảo vệ | 137 chữ | 367 chữ |
+
+- Tổng đợt 3: 623 từ, 15 ngữ pháp, 15 hội thoại, 5 bài nghe, 5 bài đọc, 5 bài viết mẫu, 10 bài dịch, 5 bài nói.
+- Lũy kế: 15 bài, **1.868 từ duy nhất**, **50 cấu trúc ngữ pháp duy nhất**.
+
+## 19. Từ vựng đợt 3
+
+| Bài | Số từ | Từ lõi | Bổ trợ |
+|---|---|---|---|
+| 11 | 125 | 125 | 0 |
+| 12 | 125 | 125 | 0 |
+| 13 | 125 | 125 | 0 |
+| 14 | 124 | 124 | 0 |
+| 15 | 124 | 124 | 0 |
+
+Toàn bộ chọn tay theo trường nghĩa; không trùng ID với Bài 1–10 hay giữa các bài trong đợt. Quota khớp công thức builder (`125` khi `(n-1) % 9 < 4`, còn lại `124`).
+
+## 20. Ngữ pháp đợt 3
+
+| Bài | grammarIds | Nhóm chức năng |
+|---|---|---|
+| 11 | 478, 479, 480 | Giới từ chỉ khởi điểm, đối tượng, căn cứ |
+| 12 | 481, 482, 483 | Liên từ và trợ từ ngữ khí văn viết |
+| 13 | 484, 485, 486 | Mẫu 爱A不A, 半A半B, 不A不B |
+| 14 | 487, 488, 489 | Mẫu 不A而B, 东A西B, 非A非B |
+| 15 | 491, 492, 493 | Mẫu 或A或B, 可A可B, 连A带B |
+
+Không trùng với 35 cấu trúc của Bài 1–10; mỗi cấu trúc xuất hiện đúng một lần, khớp `grammar-allocation.json`.
+
+## 21. Pinyin đợt 3
+
+Kiểm tra tay thêm 10 trường hợp: 解 (jiě), 蒙 (méng), 藏 (cáng), 露 (lòu), 塞 (sāi), 调 (diào), 尽 (jǐn), 冲 (chōng), 率 (lǜ), 卷 (juàn). Tổng số mục kiểm tra tay: 26.
+
+Còn chờ xác minh: trọng âm thuật ngữ đợt 3 (文化认同, 非物质文化遗产, 潮汐车道, 核心竞争力, 文献综述); chưa có bản ghi âm chuẩn.
+
+## 22. Lỗi phát hiện trong đợt 3
+
+| Lỗi | Xử lý |
+|---|---|
+| Bài 11: bài đọc 287 chữ, dưới ngưỡng 300 của validator | Bổ sung một câu kết (318 chữ) và câu dịch tương ứng |
+| Bài 14: phân bổ 125 từ, trong khi builder yêu cầu 124 theo công thức quota | Bỏ 1 từ (更正) khỏi Bài 14; tổng đợt còn 623 |
+| Bài 13: chuỗi tiếng Trung bị ngắt dòng trong JSON | Gộp lại thành một dòng, kiểm tra JSON hợp lệ |
+| Không phát hiện lỗi nội dung ở Bài 1–10 | Không sửa Bài 1–10 |
+
+## 23. Kiểm thử đợt 3
+
+```
+python3 scripts/validate_hsk7_9_lessons.py
+  files: 15  checks: 7098  RESULT: PASS
+  unique vocabulary: 1868  unique grammar: 50
+
+python3 scripts/build_hsk7_9_course.py --partial
+  partial mode: validated 15 lessons, no output written
+
+node --test qa-tests/*.test.cjs
+  tests 264 · pass 262 · fail 2  (2 lỗi cũ: hsk-dictionary.test.cjs, hsk2-course.test.cjs)
+
+git diff --check
+  clean
+```
+
+Hai lỗi cũ vẫn giữ nguyên số lượng và nội dung (cache name `sw.js` không khớp kỳ vọng test), không phát sinh lỗi mới.
+
+## 24. Còn tồn tại
+
+1. 15/45 bài đã biên soạn; Bài 16–45 chưa làm.
+2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json`.
+3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.
+4. Hai test cũ vẫn đỏ, ngoài phạm vi đợt này.

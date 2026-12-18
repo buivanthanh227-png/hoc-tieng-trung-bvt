@@ -1,0 +1,467 @@
+{
+ "n": 13,
+ "phase": 1,
+ "title": "城市为什么越修越堵",
+ "vi": "Vì sao thành phố càng xây càng tắc",
+ "theme": "Đô thị hóa · giao thông · quy hoạch · nhà ở · không gian công cộng",
+ "domains": [
+  "社会",
+  "政策",
+  "经济"
+ ],
+ "keyWords": [
+  "堵塞",
+  "路段",
+  "通车",
+  "地带",
+  "实地",
+  "尺度"
+ ],
+ "grammarIds": [
+  484,
+  485,
+  486
+ ],
+ "vocabularyIds": [
+  5925,
+  5960,
+  5965,
+  6255,
+  6256,
+  6257,
+  6258,
+  6259,
+  6260,
+  6261,
+  6300,
+  6369,
+  6450,
+  6509,
+  6777,
+  6895,
+  6948,
+  7118,
+  7119,
+  7120,
+  7285,
+  7459,
+  7632,
+  7694,
+  7823,
+  7854,
+  7855,
+  7856,
+  7857,
+  7880,
+  7954,
+  8082,
+  8083,
+  8084,
+  8085,
+  8202,
+  8282,
+  8333,
+  8438,
+  8497,
+  8533,
+  8874,
+  9075,
+  9173,
+  9231,
+  9262,
+  9311,
+  9409,
+  9459,
+  9461,
+  9464,
+  9465,
+  9470,
+  9472,
+  9473,
+  9539,
+  9650,
+  9871,
+  10209,
+  10305,
+  10399,
+  10494,
+  10624,
+  10700,
+  10733,
+  10781,
+  10811,
+  10955,
+  10956,
+  5904,
+  6611,
+  6465,
+  7085,
+  7763,
+  5472,
+  5753,
+  5754,
+  6065,
+  6089,
+  6167,
+  6192,
+  6273,
+  6281,
+  6350,
+  6382,
+  6497,
+  6590,
+  6715,
+  6741,
+  6757,
+  6845,
+  6911,
+  6930,
+  7042,
+  7127,
+  7156,
+  7198,
+  7244,
+  7248,
+  7291,
+  7345,
+  7346,
+  7439,
+  7452,
+  7465,
+  7467,
+  7554,
+  7574,
+  7643,
+  7698,
+  7703,
+  7728,
+  7761,
+  7786,
+  7787,
+  7847,
+  7979,
+  8035,
+  8090,
+  8172,
+  8214,
+  8215,
+  8296,
+  8301,
+  8334
+ ],
+ "goals": [
+  "Phân tích quan hệ giữa quy hoạch, mật độ xây dựng và ùn tắc giao thông.",
+  "Đọc hiểu báo cáo có số liệu về thời gian đi lại và phân bố dân cư.",
+  "Phân biệt “mở rộng đường” với “quản lý nhu cầu giao thông”.",
+  "Viết đề xuất cải thiện giao thông cho một quận.",
+  "Thảo luận có phản biện về ưu tiên ngân sách giữa đường mới và giao thông công cộng."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“塞”",
+   "note": "塞 đọc sāi khi nghĩa “nhét, tắc”, đọc sè khi nghĩa “bế tắc” (堵塞 trong văn viết), đọc sài khi chỉ quan ải. Câu dưới đây dùng âm khẩu ngữ sāi.",
+   "zh": "路口一塞，整条路都动不了。",
+   "vi": "Giao lộ tắc một cái là cả con đường không nhúc nhích."
+  },
+  {
+   "term": "多音字“调”",
+   "note": "调 đọc diào khi nghĩa “điều động, điều tra” (调度, 调查), đọc tiáo khi nghĩa “điều chỉnh” (调整, 调节). Câu dưới đây là diào.",
+   "zh": "交通调度要按实时数据来。",
+   "vi": "Điều độ giao thông phải dựa trên dữ liệu thời gian thực."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“通勤时间” ngắt 2+2, trọng âm rơi vào 时间; “潮汐车道” ngắt 2+2, trọng âm rơi vào 车道. Đọc đúng nhịp giúp người nghe phân biệt hai khái niệm.",
+   "zh": "通勤时间和潮汐车道，是这次调查的两个关键词。",
+   "vi": "Thời gian đi làm và làn đường thủy triều là hai từ khóa của khảo sát này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "规划听证会：把路拓宽就能不堵吗",
+   "lines": [
+    [
+     "规划师",
+     "方案是把主干道从四车道拓宽到六车道，预计通行能力提高三成。",
+     "Phương án là mở rộng trục đường chính từ bốn làn lên sáu làn, dự kiến năng lực thông hành tăng ba mươi phần trăm."
+    ],
+    [
+     "居民",
+     "上次拓宽以后，堵了不到两年又堵了。这次凭什么不一样？",
+     "Lần trước mở rộng xong, chưa đầy hai năm lại tắc. Lần này dựa vào đâu mà khác?"
+    ],
+    [
+     "规划师",
+     "这次同时调整路口信号，还会在沿线新增两个公交专用道。",
+     "Lần này đồng thời điều chỉnh đèn tín hiệu giao lộ, và thêm hai làn dành riêng cho xe buýt dọc tuyến."
+    ],
+    [
+     "居民",
+     "公交专用道会不会让私家车更堵？",
+     "Làn xe buýt riêng có làm xe cá nhân tắc hơn không?"
+    ],
+    [
+     "规划师",
+     "短期会。但如果公交准点，一部分人会改坐公交，三到五年后总量会下降。",
+     "Ngắn hạn thì có. Nhưng nếu xe buýt đúng giờ, một phần người sẽ chuyển sang đi xe buýt, ba đến năm năm sau tổng lượng sẽ giảm."
+    ],
+    [
+     "居民",
+     "那这三年我们怎么过？",
+     "Vậy ba năm đó chúng tôi sống thế nào?"
+    ],
+    [
+     "规划师",
+     "这正是方案要补的部分：施工分段，先做公交道，再做拓宽。",
+     "Đây chính là phần phương án còn thiếu: thi công chia đoạn, làm làn xe buýt trước, mở rộng sau."
+    ]
+   ]
+  },
+  {
+   "title": "地铁站：早高峰的十分钟",
+   "lines": [
+    [
+     "乘客",
+     "我每天七点四十到站，排队要十分钟，进站还要五分钟。",
+     "Ngày nào tôi cũng đến ga lúc bảy giờ bốn mươi, xếp hàng mười phút, vào ga thêm năm phút."
+    ],
+    [
+     "站务员",
+     "七点半到八点是最高峰，八点二十以后会好很多。",
+     "Bảy rưỡi đến tám giờ là cao điểm nhất, sau tám giờ hai mươi sẽ đỡ hơn nhiều."
+    ],
+    [
+     "乘客",
+     "公司八点半打卡，我没得选。",
+     "Công ty chấm công lúc tám rưỡi, tôi không có lựa chọn."
+    ],
+    [
+     "站务员",
+     "我们正在和周边几家公司谈错峰上班，哪怕错开二十分钟，站台压力就能小一半。",
+     "Chúng tôi đang bàn với vài công ty quanh đây về việc lệch giờ làm, chỉ cần lệch hai mươi phút là áp lực sân ga giảm một nửa."
+    ],
+    [
+     "乘客",
+     "公司会同意吗？",
+     "Công ty có đồng ý không?"
+    ],
+    [
+     "站务员",
+     "已经有两家同意了，条件是地铁提供团体票折扣。",
+     "Đã có hai nhà đồng ý, điều kiện là tàu điện cấp chiết khấu vé theo đoàn."
+    ],
+    [
+     "乘客",
+     "这比多修一条线快多了。",
+     "Cách này nhanh hơn xây thêm một tuyến nhiều."
+    ]
+   ]
+  },
+  {
+   "title": "社区座谈：停车位和学校，哪个先建",
+   "lines": [
+    [
+     "居民甲",
+     "新小区车位配比太低，晚上车都停到人行道上了。",
+     "Tỉ lệ chỗ đỗ của khu mới quá thấp, buổi tối xe đỗ cả lên vỉa hè."
+    ],
+    [
+     "开发商",
+     "地下再加一层，成本要涨一成，房价也会涨。",
+     "Đào thêm một tầng hầm, chi phí tăng một phần mười, giá nhà cũng tăng."
+    ],
+    [
+     "居民乙",
+     "我们更缺的是小学。孩子每天坐四十分钟车去上学。",
+     "Cái chúng tôi thiếu hơn là trường tiểu học. Ngày nào con cũng đi xe bốn mươi phút đến trường."
+    ],
+    [
+     "规划师",
+     "两块地都有限高，只能选一个先建。",
+     "Hai lô đất đều bị giới hạn chiều cao, chỉ có thể chọn một để xây trước."
+    ],
+    [
+     "居民甲",
+     "那就先建学校。车位可以靠错时共享解决。",
+     "Vậy xây trường trước. Chỗ đỗ có thể giải quyết bằng chia sẻ theo giờ."
+    ],
+    [
+     "开发商",
+     "共享停车需要物业配合，得写进合同。",
+     "Đỗ xe chung cần ban quản lý phối hợp, phải ghi vào hợp đồng."
+    ],
+    [
+     "规划师",
+     "好，学校先建，共享停车作为交付条件。",
+     "Được, trường xây trước, đỗ xe chung là điều kiện bàn giao."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市交通研究院昨天发布报告：过去五年，全市机动车保有量增长四成，而道路面积只增长一成。早高峰平均通勤时间从四十二分钟增加到五十七分钟。报告指出，单纯拓宽道路的效果通常在两年内被新增车流抵消。研究团队建议，把公交专用道、错峰上班和停车收费三项措施组合使用，并连续监测三年。",
+  "vi": "Viện nghiên cứu giao thông thành phố hôm qua công bố báo cáo: năm năm qua, lượng xe cơ giới toàn thành phố tăng bốn mươi phần trăm, trong khi diện tích đường chỉ tăng mười phần trăm. Thời gian đi làm trung bình giờ cao điểm sáng tăng từ bốn mươi hai phút lên năm mươi bảy phút. Báo cáo chỉ ra rằng hiệu quả của việc chỉ mở rộng đường thường bị dòng xe mới bù lại trong vòng hai năm. Nhóm nghiên cứu đề nghị kết hợp ba biện pháp: làn xe buýt riêng, lệch giờ đi làm và thu phí đỗ xe, đồng thời theo dõi liên tục ba năm.",
+  "question": "Báo cáo kết luận gì về việc mở rộng đường?",
+  "options": [
+   "Hiệu quả thường bị dòng xe mới bù lại trong hai năm",
+   "Là biện pháp duy nhất hiệu quả",
+   "Không cần thiết trong mọi trường hợp"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: chỉ mở rộng đường thì hiệu quả thường bị lượng xe mới tăng thêm bù lại trong vòng hai năm."
+ },
+ "reading": {
+  "title": "路修得越宽，车就越多",
+  "zh": "很多城市都有这样的经验：一条路刚拓宽，头几个月确实顺畅，过两年又堵了，而且比原来更堵。这不是管理失误，而是一个被反复验证的规律——诱导需求。道理并不复杂。路变宽，开车的时间成本下降，原本坐公交、骑车甚至不出门的人，开始选择开车。新增的车流很快占满新增的容量，拥堵回到原来的水平，甚至更高。那为什么还要修路？因为有些路确实到了承载极限，不修会瘫痪。问题在于，不能把修路当作唯一手段。更有效的组合通常包括三项：一是让公交更快，专用道、信号优先、准点率，缺一不可；二是让出行更近，把学校、医院、商业分散到社区，减少长距离通勤；三是让开车更贵，拥堵收费或停车收费，把成本放回使用者身上。这三项都有一个共同点：短期不受欢迎。修路可以剪彩，公交专用道却会让一部分司机多等两个红灯。也正因如此，城市规划考验的不是技术，而是能不能承受短期的不满。",
+  "vi": "Nhiều thành phố đều có trải nghiệm này: một con đường vừa mở rộng, mấy tháng đầu quả thật thông thoáng, hai năm sau lại tắc, thậm chí tắc hơn trước. Đây không phải sai sót quản lý, mà là một quy luật đã được kiểm chứng nhiều lần — nhu cầu do cung tạo ra. Lý lẽ không phức tạp. Đường rộng ra, chi phí thời gian lái xe giảm, những người trước đây đi xe buýt, đi xe đạp hoặc không ra khỏi nhà bắt đầu chọn lái xe. Dòng xe mới nhanh chóng lấp đầy năng lực mới, ùn tắc trở về mức cũ, thậm chí cao hơn. Vậy vì sao vẫn phải sửa đường? Vì có những tuyến thực sự đã đến giới hạn chịu tải, không sửa sẽ tê liệt. Vấn đề là không thể coi sửa đường là biện pháp duy nhất. Tổ hợp hiệu quả hơn thường gồm ba việc: một là làm xe buýt nhanh hơn — làn riêng, ưu tiên tín hiệu, tỉ lệ đúng giờ, thiếu một cái đều không được; hai là làm chuyến đi ngắn hơn — phân tán trường học, bệnh viện, thương mại về cộng đồng, giảm đi lại đường dài; ba là làm việc lái xe đắt hơn — thu phí ùn tắc hoặc phí đỗ xe, đưa chi phí về người sử dụng. Cả ba việc đều có điểm chung: ngắn hạn không được ưa. Sửa đường có thể cắt băng khánh thành, làn xe buýt riêng lại khiến một phần tài xế phải đợi thêm hai đèn đỏ. Cũng vì thế, quy hoạch đô thị thử thách không phải kỹ thuật, mà là khả năng chịu đựng sự không hài lòng ngắn hạn."
+ },
+ "recall": [
+  [
+   "tắc nghẽn",
+   "堵塞"
+  ],
+  [
+   "đoạn đường",
+   "路段"
+  ],
+  [
+   "thông xe",
+   "通车"
+  ],
+  [
+   "khu vực, dải đất",
+   "地带"
+  ],
+  [
+   "thực địa, tận nơi",
+   "实地"
+  ]
+ ],
+ "quiz": [
+  [
+   "“Nhu cầu do cung tạo ra” trong bài nghĩa là gì?",
+   [
+    "Đường rộng hơn khiến nhiều người chọn lái xe hơn",
+    "Cung đường luôn thiếu",
+    "Người dân thích đi bộ"
+   ],
+   0,
+   "Bài đọc giải thích: đường rộng làm chi phí thời gian giảm, kéo thêm người lái xe."
+  ],
+  [
+   "Vì sao vẫn cần sửa một số tuyến đường?",
+   [
+    "Có tuyến đã đến giới hạn chịu tải",
+    "Để cắt băng khánh thành",
+    "Để tăng giá nhà"
+   ],
+   0,
+   "Tác giả thừa nhận có tuyến không sửa sẽ tê liệt."
+  ],
+  [
+   "Biện pháp nào KHÔNG thuộc ba việc tác giả nêu?",
+   [
+    "Làm xe buýt nhanh hơn",
+    "Phân tán trường học, bệnh viện",
+    "Cấm hoàn toàn xe cá nhân"
+   ],
+   2,
+   "Ba việc là: xe buýt nhanh, chuyến đi ngắn, lái xe đắt hơn; không có lệnh cấm tuyệt đối."
+  ],
+  [
+   "Ba biện pháp có điểm chung gì?",
+   [
+    "Ngắn hạn không được ưa",
+    "Đều rẻ",
+    "Đều do trung ương quyết"
+   ],
+   0,
+   "Bài đọc nhấn mạnh cả ba đều không được lòng trong ngắn hạn."
+  ],
+  [
+   "Điền từ: 路修得越宽，车就___。",
+   [
+    "越多",
+    "越少",
+    "越慢"
+   ],
+   0,
+   "Tiêu đề bài đọc: đường càng rộng, xe càng nhiều."
+  ]
+ ],
+ "writing": [
+  "城",
+  "市",
+  "道",
+  "路",
+  "通",
+  "勤"
+ ],
+ "writingTask": {
+  "prompt": "某区早晚高峰拥堵严重。请写一份 250–300 字的建议，提出三项措施并说明先后顺序。",
+  "requirements": [
+   "Ba biện pháp có thứ tự rõ ràng",
+   "Có ít nhất một số liệu giả định hợp lý",
+   "Giải thích vì sao thứ tự này quan trọng",
+   "Có cách đo kết quả"
+  ],
+  "outline": [
+   "Nguyên tắc: tiết kiệm thời gian trước, đổi thói quen sau, cuối cùng mới làm công trình",
+   "Bước 1: làn xe buýt + ưu tiên tín hiệu",
+   "Bước 2: lệch giờ làm + chiết khấu vé",
+   "Bước 3: mở rộng có chọn lọc",
+   "Đánh giá: thời gian đi lại, đúng giờ, chiều dài hàng đợi"
+  ],
+  "modelZh": "我建议按“先省时间、再改习惯、最后动工程”的顺序推进。第一步，先把公交变快。这个区有三条主干道，公交平均时速只有十二公里。可以先划两条专用道，配合路口信号优先，把时速提到二十公里。成本低，三个月能见效。第二步，改通勤习惯。与区内二十家大型企业协商错峰上班，八点半、九点、九点半三档。每档给予地铁团体票折扣。这一步不需要施工，但需要谈判。第三步，才动工程。等前两步把需求压下来，再决定哪条路真的需要拓宽。否则新路一开通，车流马上填满。评估办法：连续十二个月记录早高峰平均通勤时间、公交准点率、主要路口排队长度。三项里有两项改善，才算成功。",
+  "modelVi": "Tôi đề nghị triển khai theo thứ tự “tiết kiệm thời gian trước, đổi thói quen sau, cuối cùng mới làm công trình”. Bước một, làm xe buýt nhanh trước. Quận này có ba trục đường chính, tốc độ trung bình của xe buýt chỉ mười hai km/h. Có thể kẻ hai làn riêng, kết hợp ưu tiên tín hiệu ở giao lộ, nâng lên hai mươi km/h. Chi phí thấp, ba tháng có kết quả. Bước hai, đổi thói quen đi lại. Thương lượng với hai mươi doanh nghiệp lớn trong quận để lệch giờ làm, ba khung tám rưỡi, chín giờ, chín rưỡi. Mỗi khung được chiết khấu vé tàu điện theo đoàn. Bước này không cần thi công nhưng cần đàm phán. Bước ba mới động đến công trình. Đợi hai bước đầu kéo nhu cầu xuống rồi mới quyết định tuyến nào thật sự cần mở rộng. Nếu không, đường mới vừa thông là dòng xe lấp đầy ngay. Cách đánh giá: ghi nhận liên tục mười hai tháng thời gian đi làm trung bình giờ cao điểm, tỉ lệ đúng giờ của xe buýt, chiều dài hàng đợi ở các giao lộ chính. Hai trong ba chỉ số cải thiện mới tính là thành công.",
+  "criteria": [
+   "Ba bước có thứ tự và lý do",
+   "Có số liệu cụ thể",
+   "Giải thích được vì sao không làm công trình trước",
+   "Có chỉ số đánh giá",
+   "Dùng đúng 先……再……最后…… hoặc 否则"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "规划最难的，不是画一张漂亮的总图，而是在二十年后，仍有人愿意住在那里。图上的绿地如果没人去，就只是颜色。",
+   "vi": "Điều khó nhất của quy hoạch không phải là vẽ một bản tổng đồ đẹp, mà là hai mươi năm sau vẫn có người muốn sống ở đó. Mảng xanh trên bản đồ nếu không ai đến thì chỉ là màu sắc.",
+   "notes": [
+    "“总图” dịch “tổng đồ”, thuật ngữ quy hoạch; không dịch “bản đồ lớn”.",
+    "“仍有人愿意住在那里” giữ cấu trúc “vẫn có người muốn sống ở đó”, nhấn tính lâu dài.",
+    "“就只是颜色” giữ nghĩa đen, không giải thích thêm, để ẩn dụ tự nói.",
+    "“最难的，不是……而是……” giữ nguyên cấu trúc nhấn mạnh."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một thành phố tốt không phải là thành phố không bao giờ tắc, mà là thành phố cho người ta lựa chọn: đi bộ, đi xe đạp, đi xe buýt hay lái xe, mỗi cách đều có thể chấp nhận được.",
+   "zh": "好的城市不是从不堵车的城市，而是给人选择的城市：走路、骑车、坐公交或者开车，每种方式都还算体面。",
+   "notes": [
+    "“không bao giờ tắc” dịch 从不堵车, tuyệt đối hóa đúng như bản gốc.",
+    "“cho người ta lựa chọn” dịch 给人选择的城市, giữ cấu trúc danh từ hóa.",
+    "“có thể chấp nhận được” dịch 还算体面, sắc thái khẩu ngữ gần với “tạm ổn”.",
+    "Giữ cấu trúc 不是……而是…… cho vế đối lập."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“有限的钱应该先修路还是先改善公交？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện áp dụng.",
+  "keywords": [
+   "公交",
+   "道路",
+   "通勤",
+   "成本",
+   "公平"
+  ],
+  "modelZh": "我的立场是：先改善公交，但保留修路的预算。首先，公交的边际效益更高。同样的钱，用于专用道和信号优先，能让几十万人每天少花二十分钟；用于拓宽一条路，受益的主要是有车的人。其次，公交改善得快。划一条专用道几个月就能用，修一条路要三五年，期间还要忍受施工拥堵。反过来看，如果只投公交、完全不修路，一些已经超负荷的节点会继续恶化，急救、消防也会受影响。因此，我主张“八二开”：八成投公交和慢行系统，两成留给关键节点改造。判断标准很简单：哪个方案能让更多人的通勤时间下降，就先做哪个。",
+  "modelVi": "Lập trường của tôi là: cải thiện xe buýt trước, nhưng vẫn giữ ngân sách cho việc sửa đường. Thứ nhất, hiệu quả biên của xe buýt cao hơn. Cùng một số tiền, dùng cho làn riêng và ưu tiên tín hiệu có thể giúp hàng trăm nghìn người mỗi ngày tiết kiệm hai mươi phút; dùng để mở rộng một con đường thì người hưởng lợi chủ yếu là người có xe. Thứ hai, cải thiện xe buýt nhanh. Kẻ một làn riêng vài tháng là dùng được, làm một con đường mất ba đến năm năm, trong đó còn phải chịu ùn tắc thi công. Nhìn ngược lại, nếu chỉ đầu tư xe buýt mà hoàn toàn không sửa đường, một số nút đã quá tải sẽ tiếp tục xấu đi, cấp cứu và cứu hỏa cũng bị ảnh hưởng. Vì thế, tôi chủ trương “tám–hai”: tám phần cho xe buýt và hệ thống đi bộ, đi xe đạp, hai phần để cải tạo các nút trọng yếu. Tiêu chí đơn giản: phương án nào giúp nhiều người giảm thời gian đi lại hơn thì làm trước.",
+  "criteria": [
+   "Lập trường có tỉ lệ cụ thể",
+   "Hai lý do độc lập",
+   "Phản ví dụ về nút quá tải",
+   "Tiêu chí quyết định rõ",
+   "Dùng đúng 首先/其次/反过来看/因此"
+  ]
+ }
+}
