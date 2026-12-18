@@ -92,7 +92,7 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
 test('Lesson header is compact and part navigation is a two-row grid without horizontal scrolling', () => {
   assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
   assert.ok(script.includes('overflow-wrap:anywhere'));
-  assert.ok(script.includes('Bài 1-'+"'+(i+1)+'"));
+  assert.ok(script.includes("'Bài '+d.n+'-'+(i+1)"));
   assert.ok(!script.includes('overflow-x:auto'));
 });
 
