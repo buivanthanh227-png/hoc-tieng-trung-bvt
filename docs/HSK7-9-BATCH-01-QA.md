@@ -124,3 +124,87 @@ Validator kiểm tra: JSON hợp lệ; đủ 14 phần; đúng 3 hội thoại; 
 4. Chưa kiểm tra giao diện trên trình duyệt/thiết bị thật (chưa có thay đổi UI trong đợt này).
 5. Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ (xem mục 7).
 6. Một số từ bổ trợ ở Bài 1–2 chỉ liên quan gián tiếp đến chủ đề; đã ghi rõ trong `rationale` của `vocabulary-allocation.json`.
+
+---
+
+# Đợt 2 – Bài 6–10 (bổ sung)
+
+## 11. Thống kê Bài 6–10
+
+| Bài | Chủ đề | Từ | Ngữ pháp | Hội thoại | Nghe | Đọc |
+|---|---|---|---|---|---|---|
+| 6 | 数字技术与社会转型 | 124 | 460, 461, 462 | Diễn đàn · phỏng vấn nông thôn · họp doanh nghiệp | 145 chữ | 312 chữ |
+| 7 | 人工智能与技术伦理 | 124 | 464, 465, 466 | Ủy ban đạo đức · kỹ sư–luật sư · lớp học | 155 chữ | 367 chữ |
+| 8 | 生态文明与可持续发展 | 124 | 467, 468, 469 | Họp huyện · phỏng vấn nông dân · bàn tròn doanh nghiệp | 134 chữ | 321 chữ |
+| 9 | 公共健康与生活质量 | 124 | 470, 471, 473 | Phòng khám · họp cộng đồng · đồng nghiệp | 160 chữ | 347 chữ |
+| 10 | 人口变化与家庭结构 | 125 | 475, 476, 477 | Họp gia đình · tọa đàm chính sách · phỏng vấn | 140 chữ | 377 chữ |
+
+- Tổng đợt 2: 621 từ, 15 ngữ pháp, 15 hội thoại, 5 bài nghe, 5 bài đọc, 5 bài viết mẫu, 10 bài dịch, 5 bài nói.
+- Không trùng từ với Bài 1–5; tổng toàn giáo trình hiện có 1.245 từ duy nhất và 35 cấu trúc ngữ pháp duy nhất.
+
+## 12. Từ vựng đợt 2
+
+| Bài | Số từ | Từ lõi | Bổ trợ |
+|---|---|---|---|
+| 6 | 124 | 124 | 0 |
+| 7 | 124 | 124 | 0 |
+| 8 | 124 | 124 | 0 |
+| 9 | 124 | 124 | 0 |
+| 10 | 125 | 125 | 0 |
+
+Toàn bộ từ của đợt 2 được chọn tay theo trường nghĩa của bài (chuyển đổi số; thuật toán và đạo đức; hệ sinh thái và tài nguyên; bệnh tật và y tế cơ sở; dân số và gia đình), không dùng từ bổ trợ theo khớp chuỗi. Nghĩa tiếng Việt giữ nguyên từ checkpoint.
+
+## 13. Ngữ pháp đợt 2
+
+| Bài | grammarIds | Nhóm chức năng |
+|---|---|---|
+| 6 | 460, 461, 462 | Tiền tố/hậu tố và động từ văn viết |
+| 7 | 464, 465, 466 | Đại từ văn viết (彼, 何, 若干) |
+| 8 | 467, 468, 469 | Lượng từ cấp cao và 人次 |
+| 9 | 470, 471, 473 | Phó từ mức độ, phạm vi, tần suất |
+| 10 | 475, 476, 477 | Phó từ phủ định, thái độ và 乃 |
+
+Không trùng với 20 cấu trúc của Bài 1–5; mỗi cấu trúc xuất hiện đúng một lần, khớp `grammar-allocation.json` và nguồn CTI.
+
+## 14. Pinyin đợt 2
+
+Đã kiểm tra tay thêm 10 câu: 数 (shù/shǔ), 转 (zhuǎn/zhuàn), 分 (fēn/fèn), 系 (xì), 干 (gān), 载 (zài), 血 (xiě/xuè), 累 (lèi), 少 (shǎo), 供 (gōng). Chi tiết trong `content/hsk7-9/pinyin-review.json`.
+
+Còn chờ xác minh: trọng âm các thuật ngữ mới (数字鸿沟, 碳达峰, 碳中和, 总和生育率) và tên riêng trong hội thoại; chưa có bản ghi âm chuẩn.
+
+## 15. Kết quả kiểm thử đợt 2
+
+```
+python3 scripts/validate_hsk7_9_lessons.py
+  files: 10  checks: 4731
+  lesson 06: words=124 grammar=3 dialogues=3 reading=312 chars listening=145 chars
+  lesson 07: words=124 grammar=3 dialogues=3 reading=367 chars listening=155 chars
+  lesson 08: words=124 grammar=3 dialogues=3 reading=321 chars listening=134 chars
+  lesson 09: words=124 grammar=3 dialogues=3 reading=347 chars listening=160 chars
+  lesson 10: words=125 grammar=3 dialogues=3 reading=377 chars listening=140 chars
+  unique vocabulary: 1245  unique grammar: 35
+  RESULT: PASS
+
+python3 scripts/build_hsk7_9_course.py --partial
+  partial mode: validated 10 lessons, no output written
+
+node --test qa-tests/*.test.cjs
+  tests 263 · pass 263 · fail 0
+
+git diff --check
+  clean
+```
+
+## 16. Lỗi phát hiện trong đợt 2
+
+| Lỗi | Xử lý |
+|---|---|
+| Validator chỉ khai báo quota cho Bài 1–5 | Bổ sung quota 6–10 |
+| Chưa có Pinyin cho các từ đa âm mới | Thêm 10 mục kiểm tra tay vào `pinyin-review.json` |
+| Không phát hiện lỗi nội dung ở Bài 1–5 | Không sửa Bài 1–5 |
+
+## 17. Còn tồn tại
+
+1. 35/45 bài đã biên soạn; Bài 11–45 chưa làm.
+2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json` (đúng phạm vi đợt này).
+3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.

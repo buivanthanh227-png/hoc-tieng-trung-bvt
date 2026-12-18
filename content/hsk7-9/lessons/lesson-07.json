@@ -1,0 +1,457 @@
+{
+ "n": 7,
+ "phase": 1,
+ "title": "人工智能的边界与责任",
+ "vi": "Ranh giới và trách nhiệm của trí tuệ nhân tạo",
+ "theme": "Thuật toán · thiên lệch · giám sát · trách nhiệm · quyền tự chủ",
+ "domains": [
+  "科技",
+  "伦理",
+  "政策"
+ ],
+ "keyWords": [
+  "伦理",
+  "监管",
+  "偏见",
+  "范畴",
+  "界定",
+  "尊严"
+ ],
+ "grammarIds": [
+  464,
+  465,
+  466
+ ],
+ "vocabularyIds": [
+  8102,
+  6495,
+  7521,
+  7522,
+  7523,
+  5597,
+  7361,
+  7363,
+  7364,
+  7360,
+  7362,
+  7365,
+  8911,
+  8655,
+  10731,
+  10732,
+  6421,
+  6250,
+  8640,
+  10715,
+  10728,
+  10524,
+  10525,
+  10931,
+  9045,
+  7745,
+  9500,
+  9268,
+  5794,
+  10184,
+  9406,
+  9405,
+  7479,
+  7435,
+  7489,
+  7755,
+  6521,
+  6512,
+  9380,
+  10442,
+  9141,
+  7133,
+  9960,
+  9959,
+  9962,
+  9963,
+  9964,
+  9965,
+  8467,
+  8466,
+  8468,
+  8472,
+  8465,
+  8471,
+  10909,
+  10918,
+  10929,
+  10927,
+  10925,
+  10928,
+  10930,
+  10933,
+  10917,
+  10920,
+  10922,
+  10923,
+  10910,
+  10912,
+  10926,
+  10913,
+  10914,
+  10921,
+  10980,
+  10981,
+  10989,
+  11000,
+  10805,
+  10804,
+  10839,
+  10799,
+  10797,
+  10798,
+  10775,
+  10777,
+  10690,
+  6457,
+  9242,
+  8998,
+  7671,
+  5643,
+  6623,
+  9022,
+  6779,
+  6784,
+  6924,
+  6923,
+  6769,
+  6771,
+  6773,
+  6776,
+  6778,
+  6786,
+  6861,
+  6891,
+  9402,
+  9416,
+  6770,
+  7091,
+  8489,
+  8165,
+  8254,
+  6714,
+  6717,
+  6750,
+  7708,
+  10336,
+  7580,
+  10454,
+  10419,
+  10143,
+  7617,
+  8588,
+  8921,
+  9090
+ ],
+ "goals": [
+  "Phân biệt “thiên lệch thuật toán”, “phân biệt đối xử” và “sai số mô hình” bằng định nghĩa rõ ràng.",
+  "Phân tích trách nhiệm của nhà phát triển, đơn vị vận hành và cơ quan quản lý.",
+  "Đọc hiểu một văn bản phân tích về hệ thống chấm điểm tự động bị thiên lệch.",
+  "Viết một bộ nguyên tắc đạo đức ngắn cho việc dùng AI trong tuyển dụng.",
+  "Tranh luận có nhượng bộ về việc để AI ra quyết định thay con người."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“分”",
+   "note": "分 đọc fēn khi nghĩa “chia, phân chia”, đọc fèn khi chỉ phần trong tổng thể (部分, 分量). Trong câu dưới đây, 部分 là fèn, 分开 là fēn.",
+   "zh": "这部分数据要分开处理，不能一概而论。",
+   "vi": "Phần dữ liệu này phải xử lý riêng, không thể đánh đồng tất cả."
+  },
+  {
+   "term": "多音字“系”",
+   "note": "系 đọc xì khi nghĩa “hệ thống, liên hệ”, đọc jì khi nghĩa “buộc, thắt”. 系统 và 体系 đều đọc xì.",
+   "zh": "这个系统与评分体系密切相关。",
+   "vi": "Hệ thống này có liên quan mật thiết đến hệ thống chấm điểm."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“算法透明” nhấn vào 透明; “可解释性” là thuật ngữ bốn âm tiết, cần đọc rõ từng âm và ngắt sau 可解释. Đọc sai trọng âm sẽ làm mờ khái niệm.",
+   "zh": "算法透明和可解释性，是监管讨论的两个起点。",
+   "vi": "Tính minh bạch của thuật toán và khả năng giải thích là hai điểm khởi đầu của thảo luận quản lý."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "伦理委员会：一份被质疑的评分模型",
+   "lines": [
+    [
+     "委员甲",
+     "这家银行用模型给客户打分，结果女性申请人的通过率明显偏低。模型并没有直接使用性别。",
+     "Ngân hàng này dùng mô hình chấm điểm khách hàng, kết quả là tỉ lệ được duyệt của nữ thấp rõ rệt. Mô hình không dùng trực tiếp giới tính."
+    ],
+    [
+     "委员乙",
+     "没有直接使用，不等于没有影响。如果模型依赖“职业”“工作时长”这些与性别高度相关的变量，偏见就绕了个弯进来。",
+     "Không dùng trực tiếp không có nghĩa là không có ảnh hưởng. Nếu mô hình dựa vào các biến như “nghề nghiệp”, “số giờ làm việc” vốn tương quan mạnh với giới tính, thì thiên lệch đi vòng vào."
+    ],
+    [
+     "委员甲",
+     "那是不是把相关变量删掉就行了？",
+     "Vậy chỉ cần xóa các biến liên quan là xong?"
+    ],
+    [
+     "委员乙",
+     "也不见得。删得太多，模型会失去预测能力；删得不彻底，偏见仍在。更稳妥的做法是做分组评估，看不同群体的误差是否接近。",
+     "Cũng chưa chắc. Xóa quá nhiều thì mô hình mất khả năng dự báo; xóa không triệt để thì thiên lệch vẫn còn. Cách ổn hơn là đánh giá theo nhóm, xem sai số giữa các nhóm có gần nhau không."
+    ],
+    [
+     "委员丙",
+     "我还要提醒一句：即使误差接近，也不代表决策公平。公平是价值判断，不能完全交给统计指标。",
+     "Tôi còn nhắc một câu: kể cả sai số gần nhau cũng không có nghĩa quyết định công bằng. Công bằng là phán đoán giá trị, không thể giao hoàn toàn cho chỉ số thống kê."
+    ],
+    [
+     "委员甲",
+     "所以，我们需要的是“可解释的模型”加“可申诉的流程”。",
+     "Vậy cái chúng ta cần là “mô hình giải thích được” cộng với “quy trình khiếu nại được”."
+    ]
+   ]
+  },
+  {
+   "title": "工程师与律师：出错之后谁来负责",
+   "lines": [
+    [
+     "工程师",
+     "模型只是给建议，最终决定是人做的，责任应该在业务部门。",
+     "Mô hình chỉ đưa ra gợi ý, quyết định cuối cùng là do con người, trách nhiệm nên thuộc bộ phận nghiệp vụ."
+    ],
+    [
+     "律师",
+     "话是这么说，但如果业务部门没有能力判断建议是否合理，所谓“人在回路”就只是形式。",
+     "Nói thì nói vậy, nhưng nếu bộ phận nghiệp vụ không đủ năng lực phán đoán gợi ý có hợp lý hay không, thì cái gọi là “con người trong vòng lặp” chỉ là hình thức."
+    ],
+    [
+     "工程师",
+     "我们可以提供置信度，低于阈值时转人工。",
+     "Chúng tôi có thể cung cấp độ tin cậy, dưới ngưỡng thì chuyển sang người xử lý."
+    ],
+    [
+     "律师",
+     "阈值是谁定的？定高了，人工负担过重；定低了，错误照样通过。这个决定本身就是一种责任。",
+     "Ngưỡng do ai đặt? Đặt cao thì gánh nặng cho người; đặt thấp thì sai sót vẫn lọt. Bản thân quyết định này đã là một trách nhiệm."
+    ],
+    [
+     "工程师",
+     "所以要在制度里写清楚：谁定阈值，谁复核，谁签字。",
+     "Vậy phải ghi rõ trong thể chế: ai đặt ngưỡng, ai rà soát lại, ai ký."
+    ],
+    [
+     "律师",
+     "对。技术可以分工，责任不能分摊到没人负责。",
+     "Đúng. Công nghệ có thể phân công, nhưng trách nhiệm không thể chia đến mức không ai chịu."
+    ]
+   ]
+  },
+  {
+   "title": "课堂：数据里的偏见从哪里来",
+   "lines": [
+    [
+     "老师",
+     "假设一个招聘模型只用过去五年的录用记录训练。它学到的是什么？",
+     "Giả sử một mô hình tuyển dụng chỉ dùng hồ sơ trúng tuyển năm năm qua để huấn luyện. Nó học được gì?"
+    ],
+    [
+     "学生",
+     "学到过去的标准。如果过去偏向某一类人，模型就会继续偏向。",
+     "Học được tiêu chuẩn trong quá khứ. Nếu quá khứ thiên về một nhóm người, mô hình sẽ tiếp tục thiên về nhóm đó."
+    ],
+    [
+     "老师",
+     "很好。那么，数据“干净”能解决问题吗？",
+     "Tốt. Vậy dữ liệu “sạch” có giải quyết được vấn đề không?"
+    ],
+    [
+     "学生",
+     "不一定。就算去掉了性别字段，历史结果里的偏见还在。",
+     "Không hẳn. Kể cả bỏ trường giới tính, thiên lệch trong kết quả lịch sử vẫn còn."
+    ],
+    [
+     "老师",
+     "所以，除了改数据，还要改什么？",
+     "Vậy ngoài sửa dữ liệu, còn phải sửa gì?"
+    ],
+    [
+     "学生",
+     "改目标。如果我们只追求“预测准确”，就会复制过去；如果目标是“机会公平”，评估标准就得变。",
+     "Sửa mục tiêu. Nếu chỉ theo đuổi “dự báo chính xác”, sẽ sao chép quá khứ; nếu mục tiêu là “cơ hội công bằng”, tiêu chuẩn đánh giá phải đổi."
+    ],
+    [
+     "老师",
+     "记住这句话：模型不会比它的目标更公平。",
+     "Nhớ câu này: mô hình không thể công bằng hơn mục tiêu của nó."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "一家大型企业去年上线了简历筛选系统。人力资源部门发现，系统对女性应聘者的评分平均低了两分。技术人员检查后确认，模型并没有读取性别字段，但它把“连续工作年限”作为重要指标。问题在于，许多女性因生育中断过工作，年限自然较短。企业随后调整了指标权重，并增加人工复核环节。专家指出，这类问题不会因为删除一个字段就消失。",
+  "vi": "Một doanh nghiệp lớn năm ngoái đưa vào sử dụng hệ thống sàng lọc hồ sơ. Bộ phận nhân sự phát hiện điểm của ứng viên nữ thấp hơn trung bình hai điểm. Sau khi kiểm tra, kỹ thuật xác nhận mô hình không đọc trường giới tính, nhưng lấy “số năm làm việc liên tục” làm chỉ số quan trọng. Vấn đề là nhiều phụ nữ từng gián đoạn công việc vì sinh con nên số năm đương nhiên ngắn hơn. Doanh nghiệp sau đó điều chỉnh trọng số chỉ số và thêm khâu rà soát thủ công. Chuyên gia chỉ ra rằng loại vấn đề này sẽ không biến mất chỉ vì xóa một trường dữ liệu.",
+  "question": "Vì sao hệ thống chấm điểm ứng viên nữ thấp hơn?",
+  "options": [
+   "Mô hình đọc trực tiếp trường giới tính",
+   "Mô hình lấy số năm làm việc liên tục làm chỉ số quan trọng",
+   "Số ứng viên nữ quá ít"
+  ],
+  "answer": 1,
+  "why": "Đoạn nghe nói rõ mô hình không đọc giới tính nhưng dùng “số năm làm việc liên tục”, vốn bất lợi cho người từng gián đoạn vì sinh con."
+ },
+ "reading": {
+  "title": "算法没有恶意，但可能有偏见",
+  "zh": "说算法有偏见，很多人第一反应是反驳：机器不会歧视，它只是计算。这话只说对了一半。算法确实没有恶意，但它会忠实地学习数据里的历史。如果过去的录用、放贷、量刑记录本身带有偏向，模型就会把这种偏向当成规律，并且以更高的效率复制出来。更麻烦的是，偏见常常藏在“合理的指标”里。以“连续工作年限”为例，它看起来与能力有关，实际上也会把因生育、照护家人而中断职业的人排除在外。删除性别字段并不能解决问题，因为相关性绕过了这个字段。那么，怎么办？第一步是分组评估：不只看总体准确率，还要看不同群体的误差。第二步是保留申诉渠道：被拒绝的人有权知道主要理由，并有机会补充材料。第三步是明确责任：模型给出建议，决定由人作出，签字的人必须能够解释为什么。技术可以追求效率，制度必须守住底线。二者缺一，算法就会在无人察觉的地方，把旧的不公平变成新的“客观”。",
+  "vi": "Khi nói thuật toán có thiên lệch, nhiều người phản ứng đầu tiên là phản bác: máy móc không phân biệt đối xử, nó chỉ tính toán. Câu này chỉ đúng một nửa. Thuật toán quả thật không có ác ý, nhưng nó học rất trung thành lịch sử trong dữ liệu. Nếu hồ sơ tuyển dụng, cho vay, tuyên án trong quá khứ vốn mang thiên lệch, mô hình sẽ coi thiên lệch đó là quy luật và sao chép với hiệu suất cao hơn. Rắc rối hơn là thiên lệch thường nằm trong những “chỉ số hợp lý”. Lấy “số năm làm việc liên tục” làm ví dụ, nó trông như liên quan đến năng lực, thực tế lại loại ra những người từng gián đoạn nghề nghiệp vì sinh con hoặc chăm sóc gia đình. Xóa trường giới tính không giải quyết được vấn đề, vì sự tương quan đã đi vòng qua trường đó. Vậy phải làm gì? Bước đầu là đánh giá theo nhóm: không chỉ nhìn độ chính xác tổng thể, mà còn xem sai số giữa các nhóm. Bước hai là giữ kênh khiếu nại: người bị từ chối có quyền biết lý do chính và có cơ hội bổ sung hồ sơ. Bước ba là xác định trách nhiệm: mô hình đưa gợi ý, con người ra quyết định, người ký phải giải thích được vì sao. Công nghệ có thể theo đuổi hiệu suất, thể chế phải giữ vững giới hạn. Thiếu một trong hai, thuật toán sẽ biến bất công cũ thành thứ “khách quan” mới ở nơi không ai nhìn thấy."
+ },
+ "recall": [
+  [
+   "đạo đức, luân lý",
+   "伦理"
+  ],
+  [
+   "giám sát, quản lý",
+   "监管"
+  ],
+  [
+   "thành kiến, thiên lệch",
+   "偏见"
+  ],
+  [
+   "phạm trù",
+   "范畴"
+  ],
+  [
+   "phẩm giá, tôn nghiêm",
+   "尊严"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả đánh giá câu “máy móc không phân biệt đối xử” thế nào?",
+   [
+    "Hoàn toàn đúng",
+    "Chỉ đúng một nửa",
+    "Hoàn toàn sai"
+   ],
+   1,
+   "Bài đọc nói câu này chỉ đúng một nửa: máy không có ác ý nhưng học thiên lệch từ dữ liệu."
+  ],
+  [
+   "Thiên lệch thường ẩn ở đâu?",
+   [
+    "Trong những chỉ số trông có vẻ hợp lý",
+    "Trong phần chú thích mã nguồn",
+    "Trong máy chủ"
+   ],
+   0,
+   "Tác giả nêu ví dụ “số năm làm việc liên tục” — chỉ số trông hợp lý nhưng mang thiên lệch."
+  ],
+  [
+   "Vì sao xóa trường giới tính là chưa đủ?",
+   [
+    "Vì sự tương quan đi vòng qua trường đó",
+    "Vì dữ liệu quá ít",
+    "Vì mô hình quá chậm"
+   ],
+   0,
+   "Bài đọc giải thích: tương quan giữa các biến khiến thiên lệch vẫn tồn tại dù bỏ trường giới tính."
+  ],
+  [
+   "Bước thứ hai mà tác giả đề xuất là gì?",
+   [
+    "Đánh giá theo nhóm",
+    "Giữ kênh khiếu nại",
+    "Xác định trách nhiệm"
+   ],
+   1,
+   "Ba bước lần lượt là: đánh giá theo nhóm, giữ kênh khiếu nại, xác định trách nhiệm."
+  ],
+  [
+   "Điền từ: 模型不会比它的___更公平。",
+   [
+    "目标",
+    "数据",
+    "速度"
+   ],
+   0,
+   "Khẩu hiệu trong hội thoại: mô hình không thể công bằng hơn mục tiêu của nó."
+  ]
+ ],
+ "writing": [
+  "伦",
+  "理",
+  "算",
+  "法",
+  "监",
+  "管"
+ ],
+ "writingTask": {
+  "prompt": "为一家公司起草 5 条使用 AI 招聘的原则（250–300 字），每条一句，最后说明如何检查执行情况。",
+  "requirements": [
+   "Đúng 5 nguyên tắc, mỗi nguyên tắc một câu",
+   "Có ít nhất một nguyên tắc về giám sát của con người",
+   "Có cơ chế kiểm tra thực thi",
+   "Giọng điệu văn bản quy định, không hô hào"
+  ],
+  "outline": [
+   "Nguyên tắc 1: giới hạn mục đích sử dụng",
+   "Nguyên tắc 2: con người rà soát",
+   "Nguyên tắc 3: đánh giá theo nhóm",
+   "Nguyên tắc 4: giải thích và khiếu nại",
+   "Nguyên tắc 5: truy xuất được",
+   "Kiểm tra: kiểm toán nội bộ định kỳ, ba bên ký"
+  ],
+  "modelZh": "一、明确用途：AI 只用于筛选简历，不用于最终录用决定。二、保留人工：每一份被拒绝的简历，至少由一名招聘人员复核。三、分组评估：每季度比较不同性别、年龄、学历群体的通过率，差距超过五个百分点必须说明原因。四、可解释：向候选人提供主要拒绝理由，并保留申诉渠道。五、可追溯：模型版本、训练数据范围、阈值设定人，都要记录在案。这些原则要真正生效，还需要检查机制。建议每半年做一次内部审计，由法务、人力资源和技术三方共同签字，审计结果向员工公布。原则写在墙上没有用，写进流程才有用。",
+  "modelVi": "Một, xác định rõ mục đích: AI chỉ dùng để sàng lọc hồ sơ, không dùng cho quyết định tuyển dụng cuối cùng. Hai, giữ lại con người: mỗi hồ sơ bị từ chối phải có ít nhất một nhân viên tuyển dụng rà soát lại. Ba, đánh giá theo nhóm: mỗi quý so sánh tỉ lệ được duyệt giữa các nhóm giới tính, độ tuổi, trình độ; chênh lệch quá năm điểm phần trăm phải giải trình. Bốn, có thể giải thích: cung cấp cho ứng viên lý do chính bị từ chối và giữ kênh khiếu nại. Năm, truy xuất được: phiên bản mô hình, phạm vi dữ liệu huấn luyện, người đặt ngưỡng đều phải được ghi lại. Để các nguyên tắc này thực sự có hiệu lực, cần cơ chế kiểm tra. Đề nghị mỗi nửa năm kiểm toán nội bộ một lần, do pháp chế, nhân sự và kỹ thuật cùng ký, kết quả công bố cho nhân viên. Nguyên tắc treo trên tường vô ích; chỉ khi đưa vào quy trình mới có tác dụng.",
+  "criteria": [
+   "Đủ 5 nguyên tắc, mỗi nguyên tắc một câu",
+   "Có nguyên tắc về giám sát của con người",
+   "Có cơ chế kiểm tra và người chịu trách nhiệm",
+   "Ngôn ngữ quy định, không cảm tính",
+   "Dùng đúng 可解释/可追溯 hoặc cấu trúc liệt kê"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "把责任交给“系统”，听起来像是解决了问题，实际上只是把问题藏了起来。系统不会出席听证会，也不会向被伤害的人道歉。因此，越是自动化的决定，越需要有人能够站出来说：这个决定是我批准的。",
+   "vi": "Giao trách nhiệm cho “hệ thống” nghe như đã giải quyết vấn đề, thực tế chỉ là che vấn đề đi. Hệ thống không đến dự phiên điều trần, cũng không xin lỗi người bị tổn hại. Vì thế, quyết định càng tự động hóa, càng cần có người dám đứng ra nói: quyết định này do tôi phê duyệt.",
+   "notes": [
+    "“听证会” dịch “phiên điều trần”, không dịch “buổi nghe” vì đây là thủ tục chính thức.",
+    "“把问题藏了起来” giữ ẩn dụ “che vấn đề đi”, không đổi thành “trì hoãn vấn đề”.",
+    "“站出来说” dịch “dám đứng ra nói”, thêm “dám” để giữ sắc thái trách nhiệm cá nhân.",
+    "“越……越……” giữ nguyên cấu trúc tăng tiến trong bản dịch."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Minh bạch không có nghĩa là công bố toàn bộ mã nguồn. Minh bạch là để người bị ảnh hưởng biết được điều gì đã xảy ra với mình và có thể yêu cầu giải thích.",
+   "zh": "透明并不意味着公开全部源代码。透明是指让受到影响的人知道自己遭遇了什么，并且可以要求解释。",
+   "notes": [
+    "“không có nghĩa là” dịch 并不意味着, giữ mức độ phủ định vừa phải, không dùng 不等于 tuyệt đối.",
+    "“mã nguồn” dịch 源代码, thuật ngữ chuẩn; 源码 quá khẩu ngữ trong văn bản này.",
+    "“người bị ảnh hưởng” dịch 受到影响的人, giữ cấu trúc bị động tự nhiên.",
+    "“có thể yêu cầu giải thích” dịch 可以要求解释, không dùng 有权要求 vì sắc thái pháp lý mạnh hơn bản gốc."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“AI 应不应该代替人做最终决定？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện áp dụng.",
+  "keywords": [
+   "最终决定",
+   "责任",
+   "复核",
+   "效率",
+   "申诉"
+  ],
+  "modelZh": "我的立场是：AI 可以参与决定，但不应该做最终决定。首先，最终决定意味着承担后果，而系统无法承担后果。出错时，需要有人解释、道歉、纠正，这些都不是模型能完成的。其次，人对情境的理解仍然不可替代。同样的数据，在不同家庭、不同健康状况下，意义并不相同。反过来看，如果完全依赖人工，也可能出现疲劳、偏见和效率低下的问题。所以关键不是“人还是机器”，而是“怎样组合”。我的条件是：在低风险、可逆、可复核的场景，可以让系统自动处理；在涉及人身、财产和机会的领域，必须保留人工签字和申诉渠道。效率可以交给机器，责任必须留给人。",
+  "modelVi": "Lập trường của tôi là: AI có thể tham gia quyết định, nhưng không nên ra quyết định cuối cùng. Thứ nhất, quyết định cuối cùng nghĩa là phải chịu hậu quả, mà hệ thống không thể chịu hậu quả. Khi sai, cần có người giải thích, xin lỗi, sửa chữa — những việc này mô hình không làm được. Thứ hai, sự hiểu biết của con người về hoàn cảnh vẫn không thể thay thế. Cùng một dữ liệu, trong những gia đình, tình trạng sức khỏe khác nhau, ý nghĩa không giống nhau. Nhìn ngược lại, nếu hoàn toàn dựa vào con người cũng có thể xảy ra mệt mỏi, thiên lệch và kém hiệu quả. Vì thế, mấu chốt không phải “người hay máy”, mà là “kết hợp thế nào”. Điều kiện của tôi là: ở tình huống rủi ro thấp, có thể đảo ngược, có thể rà soát lại, cho phép hệ thống tự xử lý; ở lĩnh vực liên quan đến thân thể, tài sản và cơ hội, phải giữ chữ ký của con người và kênh khiếu nại. Hiệu suất có thể giao cho máy, trách nhiệm phải để lại cho người.",
+  "criteria": [
+   "Lập trường rõ, có phân biệt tham gia và quyết định",
+   "Hai lý do độc lập",
+   "Phản ví dụ về hạn chế của con người",
+   "Điều kiện áp dụng cụ thể theo mức rủi ro",
+   "Kết luận súc tích, có đối lập rõ"
+  ]
+ }
+}

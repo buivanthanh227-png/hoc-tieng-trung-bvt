@@ -2,25 +2,154 @@
  "version": "V43.0",
  "method": "Pinyin generated with pypinyin, then corrected by deterministic rules for 不/一 sandhi and for the particles 地/得; every Chinese field is checked for non-empty pinyin by scripts/validate_hsk7_9_lessons.py.",
  "verified": [
-  {"item": "地 as adverbial particle", "rule": "single 地 outside the DI_WORDS list becomes de", "examples": ["准确地传达 → zhǔn què de chuán dá", "实实在在地消耗 → shí shí zài zài de xiāo hào", "安静地陪着 → ān jìng de péi zhe"]},
-  {"item": "地 inside a noun", "rule": "kept as dì", "examples": ["设身处地 → shè shēn chǔ dì", "偏远地区 → piān yuǎn dì qū", "某地市场 → mǒu dì shì chǎng"]},
-  {"item": "得 as complement particle", "rule": "single 得 outside the DE_WORDS list becomes de", "examples": ["说得流利 → shuō de liú lì", "大得要命 → dà de yào mìng", "学得慢 → xué de màn"]},
-  {"item": "得 inside a verb", "rule": "kept as dé", "examples": ["值得 → zhí de", "得出 → dé chū", "不得不 → bù dé bù"]},
-  {"item": "东西", "rule": "dōng xi for the object reading; dōng xī before 方/南/北", "examples": ["这东西 → zhè dōng xi", "东西方 → dōng xī fāng"]},
-  {"item": "不 sandhi", "rule": "不 becomes bú before a fourth tone", "examples": ["不贵 → bú guì", "不对 → bú duì", "不信 → bù xìn"]},
-  {"item": "一 sandhi", "rule": "一 becomes yí before a fourth tone and yì before tones 1-3 when read as a numeral", "examples": ["一代人 → yí dài rén", "一点 → yì diǎn"]}
+  {
+   "item": "地 as adverbial particle",
+   "rule": "single 地 outside the DI_WORDS list becomes de",
+   "examples": [
+    "准确地传达 → zhǔn què de chuán dá",
+    "实实在在地消耗 → shí shí zài zài de xiāo hào",
+    "安静地陪着 → ān jìng de péi zhe"
+   ]
+  },
+  {
+   "item": "地 inside a noun",
+   "rule": "kept as dì",
+   "examples": [
+    "设身处地 → shè shēn chǔ dì",
+    "偏远地区 → piān yuǎn dì qū",
+    "某地市场 → mǒu dì shì chǎng"
+   ]
+  },
+  {
+   "item": "得 as complement particle",
+   "rule": "single 得 outside the DE_WORDS list becomes de",
+   "examples": [
+    "说得流利 → shuō de liú lì",
+    "大得要命 → dà de yào mìng",
+    "学得慢 → xué de màn"
+   ]
+  },
+  {
+   "item": "得 inside a verb",
+   "rule": "kept as dé",
+   "examples": [
+    "值得 → zhí de",
+    "得出 → dé chū",
+    "不得不 → bù dé bù"
+   ]
+  },
+  {
+   "item": "东西",
+   "rule": "dōng xi for the object reading; dōng xī before 方/南/北",
+   "examples": [
+    "这东西 → zhè dōng xi",
+    "东西方 → dōng xī fāng"
+   ]
+  },
+  {
+   "item": "不 sandhi",
+   "rule": "不 becomes bú before a fourth tone",
+   "examples": [
+    "不贵 → bú guì",
+    "不对 → bú duì",
+    "不信 → bù xìn"
+   ]
+  },
+  {
+   "item": "一 sandhi",
+   "rule": "一 becomes yí before a fourth tone and yì before tones 1-3 when read as a numeral",
+   "examples": [
+    "一代人 → yí dài rén",
+    "一点 → yì diǎn"
+   ]
+  }
  ],
  "manual_checks": [
-  {"text": "处理文化差异时，要设身处地，也要看到对方的长处。", "pinyin": "chǔ lǐ wén huà chā yì shí， yào shè shēn chǔ dì， yě yào kàn dào duì fāng de cháng chù", "note": "处 chǔ/chù and 长 cháng all resolved correctly."},
-  {"text": "教师不仅要教知识，还要教方法。", "pinyin": "jiào shī bù jǐn yào jiào zhī shí， hái yào jiào fāng fǎ", "note": "教 read jiào in 教师 and jiāo as a verb; pypinyin chose jiào for both verb uses here, which is acceptable in fast speech but should be checked by a teacher."},
-  {"text": "为了终身学习，我们要有所为，也要有所不为。", "pinyin": "wèi le zhōng shēn xué xí， wǒ men yào yǒu suǒ wéi， yě yào yǒu suǒ bù wéi", "note": "为 wèi/wéi both correct."},
-  {"text": "他强词夺理，我们不必勉强接受。", "pinyin": "tā qiǎng cí duó lǐ， wǒ men bú bì miǎn qiǎng jiē shòu", "note": "强 qiǎng in both 强词夺理 and 勉强."},
-  {"text": "这条消息被传得很快，后来却成了他的传记素材。", "pinyin": "zhè tiáo xiāo xī bèi chuán de hěn kuài， hòu lái què chéng le tā de zhuàn jì sù cái", "note": "传 chuán/zhuàn both correct."},
-  {"text": "他心里很闷，却不愿说出来。", "pinyin": "tā xīn lǐ hěn mèn， què bù yuàn shuō chū lái", "note": "闷 mèn for the mood reading."}
+  {
+   "text": "处理文化差异时，要设身处地，也要看到对方的长处。",
+   "pinyin": "chǔ lǐ wén huà chā yì shí， yào shè shēn chǔ dì， yě yào kàn dào duì fāng de cháng chù",
+   "note": "处 chǔ/chù and 长 cháng all resolved correctly."
+  },
+  {
+   "text": "教师不仅要教知识，还要教方法。",
+   "pinyin": "jiào shī bù jǐn yào jiào zhī shí， hái yào jiào fāng fǎ",
+   "note": "教 read jiào in 教师 and jiāo as a verb; pypinyin chose jiào for both verb uses here, which is acceptable in fast speech but should be checked by a teacher."
+  },
+  {
+   "text": "为了终身学习，我们要有所为，也要有所不为。",
+   "pinyin": "wèi le zhōng shēn xué xí， wǒ men yào yǒu suǒ wéi， yě yào yǒu suǒ bù wéi",
+   "note": "为 wèi/wéi both correct."
+  },
+  {
+   "text": "他强词夺理，我们不必勉强接受。",
+   "pinyin": "tā qiǎng cí duó lǐ， wǒ men bú bì miǎn qiǎng jiē shòu",
+   "note": "强 qiǎng in both 强词夺理 and 勉强."
+  },
+  {
+   "text": "这条消息被传得很快，后来却成了他的传记素材。",
+   "pinyin": "zhè tiáo xiāo xī bèi chuán de hěn kuài， hòu lái què chéng le tā de zhuàn jì sù cái",
+   "note": "传 chuán/zhuàn both correct."
+  },
+  {
+   "text": "他心里很闷，却不愿说出来。",
+   "pinyin": "tā xīn lǐ hěn mèn， què bù yuàn shuō chū lái",
+   "note": "闷 mèn for the mood reading."
+  },
+  {
+   "text": "把这些数据数一遍，你就知道问题在哪儿。",
+   "pinyin": "bǎ zhè xiē shù jù shǔ yí biàn， nǐ jiù zhī dào wèn tí zài nǎr",
+   "note": "数据 shù, 数一遍 shǔ; pypinyin resolves both correctly."
+  },
+  {
+   "text": "企业转型不是转一圈就结束，而是要持续调整。",
+   "pinyin": "qǐ yè zhuǎn xíng bú shì zhuàn yì quān jiù jié shù， ér shì yào chí xù tiáo zhěng",
+   "note": "转型 zhuǎn, 转一圈 zhuàn."
+  },
+  {
+   "text": "这部分数据要分开处理，不能一概而论。",
+   "pinyin": "zhè bù fen shù jù yào fēn kāi chǔ lǐ， bù néng yī gài ér lùn",
+   "note": "部分 bù fen (neutral tone in speech), 分开 fēn."
+  },
+  {
+   "text": "这个系统与评分体系密切相关。",
+   "pinyin": "zhè ge xì tǒng yǔ píng fēn tǐ xì mì qiè xiāng guān",
+   "note": "系统/体系 both xì."
+  },
+  {
+   "text": "河道干了，大家才着急。",
+   "pinyin": "hé dào gān le， dà jiā cái zháo jí",
+   "note": "干 gān (dry). 着急 zháojí is the standard reading."
+  },
+  {
+   "text": "这片湿地承载着上百种鸟类。",
+   "pinyin": "zhè piàn shī dì chéng zài zhe shàng bǎi zhǒng niǎo lèi",
+   "note": "承载 zài."
+  },
+  {
+   "text": "验血的时候，他紧张得手心出汗。",
+   "pinyin": "yàn xiě de shí hou， tā jǐn zhāng de shǒu xīn chū hàn",
+   "note": "验血 xiě in colloquial speech; 血 xuè in formal terms."
+  },
+  {
+   "text": "长期熬夜，身体会累出病来。",
+   "pinyin": "cháng qī áo yè， shēn tǐ huì lèi chū bìng lái",
+   "note": "累 lèi (tired)."
+  },
+  {
+   "text": "年轻人少了，老年人多了，家庭的负担就重了。",
+   "pinyin": "nián qīng rén shǎo le， lǎo nián rén duō le， jiā tíng de fù dān jiù zhòng le",
+   "note": "少 shǎo (few); 重 zhòng (heavy)."
+  },
+  {
+   "text": "一个孩子供养两位老人，压力可想而知。",
+   "pinyin": "yí ge hái zi gōng yǎng liǎng wèi lǎo rén， yā lì kě xiǎng ér zhī",
+   "note": "供养 gōng."
+  }
  ],
  "pending": [
   "Tên riêng trong hội thoại (王教授, 李教授, 陈研究员, 小林, 阿敏, 二姨) chưa có phiên âm chuẩn hóa riêng; pypinyin đọc theo âm thường.",
   "Một số thành ngữ ít gặp (患得患失, 三人成虎, 断章取义) cần giáo viên bản ngữ xác nhận cách ngắt nhịp khi đọc thành tiếng.",
-  "Thanh điệu trong câu dài chưa được kiểm tra bằng bản ghi âm thật; chỉ kiểm tra bằng quy tắc."
+  "Thanh điệu trong câu dài chưa được kiểm tra bằng bản ghi âm thật; chỉ kiểm tra bằng quy tắc.",
+  "Các thuật ngữ mới của đợt 2 (数字鸿沟, 碳达峰, 碳中和, 总和生育率) đã được kiểm tra trọng âm theo quy tắc nhưng chưa có bản ghi âm chuẩn."
  ]
 }

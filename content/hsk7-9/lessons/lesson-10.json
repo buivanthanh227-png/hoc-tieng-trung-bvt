@@ -1,0 +1,467 @@
+{
+ "n": 10,
+ "phase": 1,
+ "title": "人口结构变化中的家庭",
+ "vi": "Gia đình trong biến đổi cơ cấu dân số",
+ "theme": "Già hóa · tỉ lệ sinh · hôn nhân · chăm sóc thế hệ · di cư",
+ "domains": [
+  "社会",
+  "心理",
+  "政策"
+ ],
+ "keyWords": [
+  "变迁",
+  "高龄",
+  "赡养",
+  "生育",
+  "落户",
+  "世代"
+ ],
+ "grammarIds": [
+  475,
+  476,
+  477
+ ],
+ "vocabularyIds": [
+  5616,
+  8608,
+  5473,
+  5826,
+  8117,
+  9576,
+  7290,
+  10971,
+  9807,
+  7702,
+  10441,
+  10812,
+  8802,
+  8814,
+  8810,
+  8809,
+  8811,
+  8804,
+  8806,
+  8803,
+  8805,
+  8807,
+  8815,
+  8816,
+  8817,
+  8421,
+  9093,
+  5848,
+  9908,
+  7689,
+  7659,
+  8343,
+  6426,
+  5958,
+  6183,
+  9151,
+  7092,
+  7471,
+  6036,
+  7123,
+  10439,
+  10685,
+  8951,
+  8392,
+  8393,
+  8890,
+  6925,
+  7989,
+  6366,
+  5888,
+  7210,
+  10906,
+  10907,
+  6264,
+  7335,
+  7329,
+  7331,
+  7334,
+  7332,
+  7330,
+  7327,
+  7333,
+  6889,
+  9715,
+  8703,
+  6747,
+  7551,
+  7524,
+  6175,
+  6254,
+  6278,
+  9659,
+  8975,
+  8607,
+  8759,
+  8777,
+  8738,
+  8739,
+  10220,
+  10260,
+  10306,
+  10319,
+  10320,
+  10396,
+  10382,
+  9851,
+  10285,
+  10347,
+  9988,
+  9317,
+  9178,
+  9636,
+  9643,
+  9817,
+  10035,
+  10261,
+  10262,
+  10405,
+  10503,
+  10565,
+  10636,
+  10637,
+  10675,
+  10767,
+  10800,
+  10836,
+  10932,
+  10961,
+  10974,
+  5403,
+  5415,
+  5585,
+  5810,
+  5869,
+  5893,
+  5975,
+  5980,
+  5985,
+  5991,
+  6219,
+  6367,
+  6600,
+  6640,
+  6641,
+  6821
+ ],
+ "goals": [
+  "Trình bày các xu hướng dân số chính và hệ quả của chúng đối với cấu trúc gia đình.",
+  "Đọc hiểu dữ liệu về tỉ lệ sinh, già hóa và quy mô hộ gia đình.",
+  "Phân tích quan hệ giữa chính sách, chi phí sinh hoạt và quyết định sinh con.",
+  "Viết bài phân tích tác động của già hóa dân số đến một địa phương.",
+  "Tranh luận về trách nhiệm chăm sóc người già giữa gia đình, nhà nước và thị trường."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“少”",
+   "note": "少 đọc shǎo khi nghĩa “ít”, đọc shào khi nghĩa “trẻ” (少年, 少校). Trong câu dưới đây là shǎo.",
+   "zh": "年轻人少了，老年人多了，家庭的负担就重了。",
+   "vi": "Người trẻ ít đi, người già nhiều lên, gánh nặng của gia đình cũng nặng hơn."
+  },
+  {
+   "term": "多音字“供”",
+   "note": "供 đọc gōng khi nghĩa “cung cấp, nuôi dưỡng” (供养, 供给), đọc gòng khi nghĩa “cúng, khai” (供品, 口供). Câu dưới đây là gōng.",
+   "zh": "一个孩子供养两位老人，压力可想而知。",
+   "vi": "Một người con phụng dưỡng hai người già, áp lực có thể hình dung được."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“老龄化” ngắt 2+1, “总和生育率” là thuật ngữ năm âm tiết, cần ngắt sau 总和 và sau 生育. Đọc sai nhịp sẽ khiến người nghe hiểu thành hai khái niệm khác nhau.",
+   "zh": "老龄化和总和生育率，是这份报告的两个关键词。",
+   "vi": "Già hóa dân số và tổng tỉ suất sinh là hai từ khóa của báo cáo này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "家庭会议：爷爷该住在哪儿",
+   "lines": [
+    [
+     "父亲",
+     "爸年纪大了，一个人在老家，我不放心。要不接到城里来？",
+     "Bố đã lớn tuổi, ở một mình dưới quê, con không yên tâm. Hay là đón lên thành phố?"
+    ],
+    [
+     "母亲",
+     "接来当然好，可我们俩都要上班，白天谁照顾？",
+     "Đón lên thì tốt, nhưng hai vợ chồng đều đi làm, ban ngày ai chăm?"
+    ],
+    [
+     "女儿",
+     "我可以请假一段时间，但不能长期请。",
+     "Con có thể xin nghỉ một thời gian, nhưng không nghỉ dài được."
+    ],
+    [
+     "父亲",
+     "请护工呢？",
+     "Thuê người chăm thì sao?"
+    ],
+    [
+     "母亲",
+     "护工一个月六七千，比我的工资还高。而且爸不一定习惯陌生人。",
+     "Người chăm một tháng sáu bảy nghìn, còn cao hơn lương của mẹ. Hơn nữa bố chưa chắc quen người lạ."
+    ],
+    [
+     "女儿",
+     "那能不能在老家请人，白天去看看，晚上视频？",
+     "Vậy có thể thuê người ở quê, ban ngày đến thăm, buổi tối gọi video không?"
+    ],
+    [
+     "父亲",
+     "这倒是个折中的办法。先试三个月，不行再改。",
+     "Đó là cách dung hòa. Thử ba tháng trước, không ổn thì đổi."
+    ]
+   ]
+  },
+  {
+   "title": "政策座谈：年轻人为什么不愿生",
+   "lines": [
+    [
+     "主持人",
+     "去年本市出生人口又下降了。各位认为主要原因是什么？",
+     "Năm ngoái số sinh của thành phố lại giảm. Các vị cho rằng nguyên nhân chính là gì?"
+    ],
+    [
+     "专家",
+     "不是单一原因。房价、托育、工作时间、女性职业发展，四个因素叠在一起。",
+     "Không phải một nguyên nhân. Giá nhà, giữ trẻ, giờ làm việc, phát triển nghề nghiệp của nữ giới — bốn yếu tố chồng lên nhau."
+    ],
+    [
+     "年轻代表",
+     "还有一点：很多人不是“不愿生”，而是“不敢生”。生了以后谁带？",
+     "Còn một điểm: nhiều người không phải “không muốn sinh”, mà là “không dám sinh”. Sinh xong ai trông?"
+    ],
+    [
+     "专家",
+     "所以补贴只能解决一部分。如果托育机构不足，发钱也换不来时间。",
+     "Vì thế trợ cấp chỉ giải quyết được một phần. Nếu thiếu cơ sở giữ trẻ, phát tiền cũng không mua được thời gian."
+    ],
+    [
+     "官员",
+     "我们正在扩建公办托育点，明年计划增加三千个学位。",
+     "Chúng tôi đang mở rộng điểm giữ trẻ công lập, năm sau dự kiến tăng ba nghìn chỗ."
+    ],
+    [
+     "年轻代表",
+     "那入园时间能不能配合上班？现在很多托育点四点就关门。",
+     "Vậy giờ gửi trẻ có thể phù hợp giờ làm không? Hiện nhiều điểm bốn giờ đã đóng cửa."
+    ],
+    [
+     "官员",
+     "这个建议很具体，我们带回去研究。",
+     "Đề nghị này rất cụ thể, chúng tôi sẽ mang về nghiên cứu."
+    ]
+   ]
+  },
+  {
+   "title": "访谈：三十岁，不结婚可以吗",
+   "lines": [
+    [
+     "记者",
+     "家里催婚吗？",
+     "Gia đình có giục kết hôn không?"
+    ],
+    [
+     "受访者",
+     "催。每次回家都要讨论一次，最后总是不欢而散。",
+     "Có. Lần nào về nhà cũng bàn một lần, cuối cùng thường không vui mà tan."
+    ],
+    [
+     "记者",
+     "你自己怎么想？",
+     "Bản thân bạn nghĩ thế nào?"
+    ],
+    [
+     "受访者",
+     "我不排斥婚姻，但不想为了结婚而结婚。现在的工作不稳定，租房也贵，我不觉得现在是好时机。",
+     "Tôi không bài xích hôn nhân, nhưng không muốn kết hôn chỉ để kết hôn. Công việc hiện không ổn định, thuê nhà cũng đắt, tôi không thấy đây là thời điểm tốt."
+    ],
+    [
+     "记者",
+     "父母理解吗？",
+     "Bố mẹ có hiểu không?"
+    ],
+    [
+     "受访者",
+     "慢慢理解了一些。我把自己的收支算给他们看，他们才发现不是“想不想”的问题。",
+     "Dần dần hiểu được phần nào. Tôi tính thu chi của mình cho họ xem, họ mới nhận ra đây không phải vấn đề “muốn hay không”."
+    ],
+    [
+     "记者",
+     "也就是说，代际之间需要的是算账，不是争吵。",
+     "Nói cách khác, giữa các thế hệ cần tính toán rõ ràng, không phải tranh cãi."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "国家统计局最新数据显示，去年全国出生人口为九百零二万，比上一年减少约五十万。与此同时，六十五岁以上人口占比上升到百分之十五点四。专家分析，出生人口下降与育龄妇女人数减少、初婚年龄推迟有关，不能简单归因于某一项政策。报告建议，把托育服务、住房支持和女性就业保障作为一组政策同时推进。",
+  "vi": "Dữ liệu mới nhất của Cục Thống kê Quốc gia cho thấy năm ngoái số sinh toàn quốc là chín triệu lẻ hai mươi nghìn, giảm khoảng năm trăm nghìn so với năm trước. Đồng thời, tỉ trọng dân số trên sáu mươi lăm tuổi tăng lên mười lăm phẩy bốn phần trăm. Chuyên gia phân tích: số sinh giảm có liên quan đến việc giảm số phụ nữ trong độ tuổi sinh đẻ và độ tuổi kết hôn lần đầu muộn hơn, không thể đơn giản quy cho một chính sách nào. Báo cáo đề nghị đẩy mạnh đồng thời một nhóm chính sách: dịch vụ giữ trẻ, hỗ trợ nhà ở và bảo đảm việc làm cho nữ giới.",
+  "question": "Chuyên gia phân tích nguyên nhân giảm số sinh thế nào?",
+  "options": [
+   "Do một chính sách duy nhất",
+   "Liên quan đến giảm số phụ nữ trong độ tuổi sinh đẻ và kết hôn muộn hơn",
+   "Do số liệu thống kê sai"
+  ],
+  "answer": 1,
+  "why": "Đoạn nghe nêu rõ hai yếu tố: số phụ nữ trong độ tuổi sinh đẻ giảm và độ tuổi kết hôn lần đầu muộn hơn, không quy cho một chính sách."
+ },
+ "reading": {
+  "title": "家庭变小了，关系变远了吗",
+  "zh": "过去几十年，家庭规模持续缩小。三代同堂的大家庭越来越少，一人户和两人户明显增加。有人据此断言：家庭关系正在瓦解。这个判断下得太快。家庭变小，首先改变的是居住方式，而不是感情本身。子女搬到城市，父母留在老家，日常照护确实变难了；但视频通话、快递、线上问诊，也在创造新的联系。问题在于，这些工具能不能替代“在场”。老人半夜不舒服，电话里的安慰代替不了有人送他去医院。其次，家庭变小改变了责任的分担。过去，照护老人由多个子女分担；现在，一个孩子可能要面对两位甚至四位老人。把责任完全压给家庭，既不现实，也不公平。这也是社区养老、长期护理保险等制度出现的背景。因此，真正的问题不是“家庭会不会消失”，而是“家庭、社区和国家如何分工”。家庭提供情感和日常照料，社区提供就近服务，国家提供制度和兜底。三者配合得好，小家庭也能有安全感；配合不好，再大的家庭也会被拖垮。",
+  "vi": "Vài thập kỷ qua, quy mô gia đình tiếp tục thu nhỏ. Đại gia đình ba thế hệ ngày càng ít, hộ một người và hai người tăng rõ rệt. Có người từ đó khẳng định: quan hệ gia đình đang tan rã. Phán đoán này đưa ra quá nhanh. Gia đình nhỏ đi, trước hết thay đổi cách ở, chứ không phải bản thân tình cảm. Con cái chuyển lên thành phố, bố mẹ ở lại quê, việc chăm sóc hằng ngày quả thật khó hơn; nhưng gọi video, chuyển phát nhanh, khám bệnh trực tuyến cũng đang tạo ra những kết nối mới. Vấn đề là liệu các công cụ này có thay thế được “có mặt”. Người già nửa đêm thấy khó chịu, lời an ủi qua điện thoại không thay được việc có người đưa đến bệnh viện. Thứ hai, gia đình nhỏ đi làm thay đổi cách chia sẻ trách nhiệm. Trước đây, chăm sóc người già do nhiều con cùng gánh; nay một người con có thể phải đối diện hai, thậm chí bốn người già. Dồn toàn bộ trách nhiệm cho gia đình vừa không thực tế, vừa không công bằng. Đó cũng là bối cảnh xuất hiện các chế độ như dưỡng lão cộng đồng, bảo hiểm chăm sóc dài hạn. Vì thế, vấn đề thực sự không phải “gia đình có biến mất hay không”, mà là “gia đình, cộng đồng và nhà nước phân công thế nào”. Gia đình cung cấp tình cảm và chăm sóc hằng ngày, cộng đồng cung cấp dịch vụ gần nhà, nhà nước cung cấp thể chế và lưới an toàn. Ba bên phối hợp tốt thì gia đình nhỏ cũng có cảm giác an toàn; phối hợp không tốt thì gia đình lớn đến mấy cũng bị kéo sụp."
+ },
+ "recall": [
+  [
+   "biến thiên, thay đổi",
+   "变迁"
+  ],
+  [
+   "cao tuổi",
+   "高龄"
+  ],
+  [
+   "phụng dưỡng",
+   "赡养"
+  ],
+  [
+   "sinh đẻ",
+   "生育"
+  ],
+  [
+   "định cư, nhập hộ khẩu",
+   "落户"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả đánh giá phán đoán “quan hệ gia đình đang tan rã” thế nào?",
+   [
+    "Đồng ý hoàn toàn",
+    "Cho rằng đưa ra quá nhanh",
+    "Cho là không liên quan"
+   ],
+   1,
+   "Bài đọc nói phán đoán này đưa ra quá nhanh, vì gia đình nhỏ đi trước hết là thay đổi cách ở."
+  ],
+  [
+   "Gia đình nhỏ đi trước hết thay đổi điều gì?",
+   [
+    "Cách ở",
+    "Bản thân tình cảm",
+    "Quan hệ huyết thống"
+   ],
+   0,
+   "Tác giả tách “cách ở” khỏi “tình cảm” để phản biện quan điểm tan rã."
+  ],
+  [
+   "Theo tác giả, công cụ không thể thay thế điều gì?",
+   [
+    "Có mặt",
+    "Tiền bạc",
+    "Chính sách"
+   ],
+   0,
+   "Ví dụ người già nửa đêm khó chịu cho thấy “có mặt” không thể thay bằng cuộc gọi."
+  ],
+  [
+   "Bảo hiểm chăm sóc dài hạn xuất hiện trong bối cảnh nào?",
+   [
+    "Trách nhiệm chăm sóc dồn vào một người con",
+    "Gia đình ngày càng lớn",
+    "Tỉ lệ sinh tăng"
+   ],
+   0,
+   "Bài đọc nêu việc một người con phải đối diện hai đến bốn người già."
+  ],
+  [
+   "Điền từ: 家庭提供情感，社区提供___服务。",
+   [
+    "就近",
+    "远程",
+    "免费"
+   ],
+   0,
+   "Bài đọc nói cộng đồng cung cấp dịch vụ gần nhà (就近服务)."
+  ]
+ ],
+ "writing": [
+  "人",
+  "口",
+  "家",
+  "庭",
+  "老",
+  "龄"
+ ],
+ "writingTask": {
+  "prompt": "某县 65 岁以上人口占比已达 18%。请写一份 250–300 字的分析，说明两项影响和两项应对措施。",
+  "requirements": [
+   "Nêu hai tác động khác nhau (tài chính, nhân lực)",
+   "Có hai biện pháp cụ thể, khả thi",
+   "Có số liệu hoặc ví dụ địa phương",
+   "Kết đoạn nêu giới hạn của chính sách"
+  ],
+  "outline": [
+   "Tác động 1: chi tiêu lương hưu và y tế tăng",
+   "Tác động 2: thiếu nhân lực chăm sóc",
+   "Biện pháp 1: dịch vụ chăm sóc ban ngày tại xã",
+   "Biện pháp 2: đào tạo nhân lực, huy động người già khỏe",
+   "Giới hạn: cần quy hoạch dài hạn"
+  ],
+  "modelZh": "人口老龄化对这个县的影响，首先体现在财政和人力两个方面。一方面，养老金和医疗支出持续上升，而缴费人口增长缓慢；另一方面，年轻劳动力外流，养老护理人员严重不足。某镇卫生院去年招三名护理员，半年只招到一人。应对措施可以从两处入手。第一，把服务下沉。与其在县城建大型养老院，不如在乡镇设日间照料中心，让老人白天有人照看，晚上回家，成本更低，也更符合习惯。第二，把人力盘活。与职业学校合作，定向培养护理员；同时培训低龄老人照顾高龄老人，给予补贴和保险。需要提醒的是，老龄化不是几年就能逆转的趋势，政策应当有十年以上的规划，而不是每年换一个口号。",
+  "modelVi": "Tác động của già hóa dân số đối với huyện này trước hết thể hiện ở hai mặt tài chính và nhân lực. Một mặt, chi cho lương hưu và y tế tiếp tục tăng, trong khi dân số đóng góp tăng chậm; mặt khác, lao động trẻ ra ngoài, nhân viên chăm sóc người già thiếu trầm trọng. Trạm y tế một xã năm ngoái tuyển ba nhân viên chăm sóc, nửa năm chỉ tuyển được một người. Biện pháp ứng phó có thể bắt đầu từ hai điểm. Thứ nhất, đưa dịch vụ xuống cơ sở. Thay vì xây viện dưỡng lão lớn ở huyện, chi bằng đặt trung tâm chăm sóc ban ngày ở xã, để người già ban ngày có người trông, tối về nhà, chi phí thấp hơn và phù hợp thói quen hơn. Thứ hai, khơi thông nhân lực. Hợp tác với trường nghề để đào tạo có định hướng nhân viên chăm sóc; đồng thời tập huấn để người già khỏe chăm sóc người già yếu, có trợ cấp và bảo hiểm. Cần lưu ý: già hóa không phải xu hướng có thể đảo ngược trong vài năm, chính sách nên có quy hoạch mười năm trở lên, chứ không phải năm nào cũng đổi một khẩu hiệu.",
+  "criteria": [
+   "Hai tác động được tách bạch",
+   "Hai biện pháp cụ thể, có đối tượng",
+   "Có ví dụ hoặc số liệu địa phương",
+   "Có giới hạn của chính sách",
+   "Dùng đúng 与其……不如…… hoặc cấu trúc liệt kê"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "养老不只是钱的问题。有钱可以请人，却买不到熟悉的口音、知道老人爱吃什么的邻居。这也是为什么很多老人宁愿留在老家，也不愿搬进条件更好的城市。",
+   "vi": "Dưỡng lão không chỉ là vấn đề tiền bạc. Có tiền có thể thuê người, nhưng không mua được giọng nói quen thuộc, không mua được người hàng xóm biết ông cụ thích ăn gì. Đó cũng là lý do nhiều người già thà ở lại quê cũng không muốn chuyển vào thành phố có điều kiện tốt hơn.",
+   "notes": [
+    "“养老” dịch “dưỡng lão”, giữ sắc thái chăm sóc tuổi già, không dịch “nghỉ hưu”.",
+    "“熟悉的口音” dịch “giọng nói quen thuộc”, nhấn yếu tố thân thuộc văn hóa.",
+    "“宁愿……也不愿……” giữ cấu trúc lựa chọn, tương ứng “thà…… cũng không……”.",
+    "“条件更好的城市” dịch “thành phố có điều kiện tốt hơn”, giữ so sánh hàm ý vật chất."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Sinh con là quyết định của cá nhân, nhưng chi phí của nó lại do xã hội quyết định. Nếu nhà ở, giữ trẻ và giờ làm việc không thay đổi, thì mọi lời kêu gọi đều rất khó có tác dụng.",
+   "zh": "生育是个人决定，但生育的成本却由社会决定。如果住房、托育和工作时间不变，任何呼吁都很难奏效。",
+   "notes": [
+    "“quyết định của cá nhân” dịch 个人决定, đối lập với 社会决定 ở vế sau.",
+    "“giữ trẻ” dịch 托育, thuật ngữ chính sách chuẩn; 看孩子 quá khẩu ngữ.",
+    "“rất khó có tác dụng” dịch 很难奏效, giữ mức độ phủ định vừa phải.",
+    "Giữ cấu trúc 如果……都…… để tương ứng “nếu…… thì mọi…… đều……”."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“老人应该由家庭、社区还是国家来照顾？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một cách phân công cụ thể.",
+  "keywords": [
+   "家庭",
+   "社区",
+   "制度",
+   "护理",
+   "尊严"
+  ],
+  "modelZh": "我的立场是：三方共同承担，但分工要清楚。家庭负责情感和日常决定，社区负责就近服务，国家负责制度和兜底。首先，情感支持无法外包。老人需要的不仅是吃饭和吃药，还有被记得、被尊重的感觉，这只有家人能给。其次，专业照护不能只靠家人。失能老人需要翻身、喂食、康复训练，家属既没有技术，也没有体力。反过来看，如果全部交给国家，财政难以承受，服务也容易变成流水线。因此，我主张一个具体的分工：家庭每周至少探视一次，社区提供日间照料和上门护理，国家为失能等级评估和护理保险付费。三者各做自己擅长的事，老人的尊严才有保障。",
+  "modelVi": "Lập trường của tôi là: ba bên cùng gánh vác, nhưng phân công phải rõ. Gia đình phụ trách tình cảm và quyết định hằng ngày, cộng đồng phụ trách dịch vụ gần nhà, nhà nước phụ trách thể chế và lưới an toàn. Thứ nhất, hỗ trợ tình cảm không thể thuê ngoài. Người già cần không chỉ cơm ăn, thuốc uống, mà còn cảm giác được nhớ đến, được tôn trọng — điều này chỉ gia đình mới cho được. Thứ hai, chăm sóc chuyên môn không thể chỉ dựa vào người nhà. Người mất năng lực cần trở mình, cho ăn, phục hồi chức năng; người nhà vừa không có kỹ thuật, vừa không đủ sức. Nhìn ngược lại, nếu giao hết cho nhà nước, tài chính khó chịu nổi, dịch vụ cũng dễ thành dây chuyền. Vì thế, tôi chủ trương phân công cụ thể: gia đình ít nhất mỗi tuần thăm một lần, cộng đồng cung cấp chăm sóc ban ngày và chăm sóc tại nhà, nhà nước trả tiền cho đánh giá mức độ mất năng lực và bảo hiểm chăm sóc. Ba bên làm việc mình giỏi nhất thì phẩm giá của người già mới được bảo đảm.",
+  "criteria": [
+   "Lập trường phân công ba bên rõ ràng",
+   "Hai lý do độc lập",
+   "Phản ví dụ về giao hết cho nhà nước",
+   "Có phân công cụ thể, đo được",
+   "Dùng đúng 首先/其次/反过来看/因此"
+  ]
+ }
+}

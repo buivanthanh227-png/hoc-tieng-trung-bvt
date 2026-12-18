@@ -1,0 +1,461 @@
+{
+ "n": 6,
+ "phase": 1,
+ "title": "数字化浪潮下的社会转型",
+ "vi": "Chuyển đổi xã hội dưới làn sóng số hóa",
+ "theme": "Chuyển đổi số · hạ tầng dữ liệu · khoảng cách số · quản trị nền tảng",
+ "domains": [
+  "科技",
+  "政策",
+  "经济"
+ ],
+ "keyWords": [
+  "转型",
+  "数据库",
+  "终端",
+  "驱动",
+  "整合",
+  "转化"
+ ],
+ "grammarIds": [
+  460,
+  461,
+  462
+ ],
+ "vocabularyIds": [
+  10845,
+  9189,
+  9190,
+  10763,
+  6631,
+  6282,
+  6280,
+  7428,
+  8742,
+  10478,
+  10479,
+  10785,
+  9188,
+  10719,
+  6825,
+  5808,
+  8413,
+  9658,
+  10705,
+  10736,
+  9857,
+  9982,
+  6458,
+  6530,
+  7950,
+  10252,
+  9248,
+  8235,
+  8924,
+  9252,
+  9253,
+  9251,
+  9635,
+  7348,
+  6313,
+  8315,
+  8564,
+  10076,
+  10135,
+  10245,
+  10334,
+  6983,
+  8764,
+  8765,
+  7110,
+  7195,
+  5943,
+  9683,
+  7098,
+  7190,
+  9884,
+  8846,
+  8258,
+  9237,
+  9060,
+  9058,
+  9059,
+  9062,
+  10657,
+  10660,
+  9166,
+  10843,
+  10848,
+  10849,
+  6272,
+  8381,
+  6346,
+  6347,
+  6348,
+  6338,
+  5676,
+  5677,
+  5641,
+  8412,
+  5923,
+  7185,
+  9007,
+  5717,
+  6800,
+  7815,
+  7860,
+  8847,
+  9967,
+  10424,
+  7023,
+  7976,
+  7978,
+  6805,
+  7890,
+  9751,
+  8495,
+  7547,
+  7548,
+  7266,
+  6184,
+  5588,
+  6666,
+  7883,
+  9620,
+  10325,
+  10323,
+  10328,
+  10329,
+  6857,
+  6854,
+  8637,
+  10919,
+  10915,
+  10994,
+  5414,
+  5417,
+  5422,
+  8609,
+  5896,
+  5988,
+  6008,
+  6152,
+  6782,
+  6783,
+  7019,
+  7021,
+  10603,
+  7044,
+  8341
+ ],
+ "goals": [
+  "Phân biệt “số hóa tài liệu” với “chuyển đổi số” bằng thuật ngữ và ví dụ cụ thể.",
+  "Phân tích tác động của hạ tầng số đến việc làm, kỹ năng và cơ cấu lao động.",
+  "Đọc hiểu báo cáo có số liệu về khoảng cách số giữa thành thị và nông thôn.",
+  "Viết đoạn phân tích nguyên nhân – hệ quả về một quá trình chuyển đổi số.",
+  "Thảo luận chính sách về dữ liệu, quyền riêng tư và trách nhiệm của nền tảng."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“数”",
+   "note": "数 đọc shù khi là danh từ “con số, số liệu”, đọc shǔ khi là động từ “đếm”. Trong câu dưới đây, 数据 là shù, 数一遍 là shǔ.",
+   "zh": "把这些数据数一遍，你就知道问题在哪儿。",
+   "vi": "Đếm lại một lượt những số liệu này, bạn sẽ biết vấn đề nằm ở đâu."
+  },
+  {
+   "term": "多音字“转”",
+   "note": "转 đọc zhuǎn khi nghĩa “chuyển, đổi”, đọc zhuàn khi nghĩa “quay, xoay”. 转型 là zhuǎn, 转一圈 là zhuàn.",
+   "zh": "企业转型不是转一圈就结束，而是要持续调整。",
+   "vi": "Chuyển đổi doanh nghiệp không phải quay một vòng là xong, mà phải điều chỉnh liên tục."
+  },
+  {
+   "term": "术语的重音与停顿",
+   "note": "“基础设施” ngắt 2+2 và trọng âm rơi vào 设施; “数字鸿沟” ngắt 2+2, không đọc liền thành một khối. Đọc sai nhịp sẽ khiến người nghe khó nhận ra thuật ngữ.",
+   "zh": "基础设施决定数字鸿沟的宽度。",
+   "vi": "Hạ tầng quyết định độ rộng của khoảng cách số."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "论坛：数字化不只是把纸变成屏幕",
+   "lines": [
+    [
+     "主持人",
+     "很多地方把“买了电脑、建了网站”就叫数字化。这样理解准确吗？",
+     "Nhiều nơi coi “mua máy tính, dựng trang web” là số hóa. Hiểu như vậy có chính xác không?"
+    ],
+    [
+     "专家甲",
+     "不够准确。所谓数字化，是把业务流程重新设计，让数据在环节之间流动起来，而不只是把纸质文件扫描一遍。",
+     "Chưa chính xác. Cái gọi là số hóa là thiết kế lại quy trình nghiệp vụ để dữ liệu chảy được giữa các khâu, chứ không chỉ quét lại hồ sơ giấy."
+    ],
+    [
+     "专家乙",
+     "我补充一点：如果没有统一的数据标准，系统越多，重复录入就越多，效率反而下降。",
+     "Tôi bổ sung một điểm: nếu không có tiêu chuẩn dữ liệu thống nhất, càng nhiều hệ thống thì càng nhập lại nhiều, hiệu suất lại giảm."
+    ],
+    [
+     "主持人",
+     "那基层单位最缺的是什么？",
+     "Vậy các đơn vị cơ sở thiếu nhất là gì?"
+    ],
+    [
+     "专家甲",
+     "缺的不是设备，而是既懂业务又懂数据的人。设备可以采购，能力只能培养。",
+     "Thiếu không phải thiết bị, mà là người vừa hiểu nghiệp vụ vừa hiểu dữ liệu. Thiết bị mua được, năng lực chỉ có thể bồi dưỡng."
+    ],
+    [
+     "专家乙",
+     "而且考核方式要改。只看“上线了多少系统”，基层就会做表面文章。",
+     "Và cách đánh giá phải đổi. Chỉ nhìn “đã đưa bao nhiêu hệ thống lên” thì cấp cơ sở sẽ làm hình thức."
+    ],
+    [
+     "主持人",
+     "简言之，数字化考的是治理能力，不是采购能力。",
+     "Nói gọn lại, số hóa kiểm tra năng lực quản trị, không phải năng lực mua sắm."
+    ]
+   ]
+  },
+  {
+   "title": "田间采访：一部手机能改变什么",
+   "lines": [
+    [
+     "记者",
+     "听说您现在一半的水果都从网上卖出去，刚开始难吗？",
+     "Nghe nói hiện nay một nửa số trái cây của bác bán qua mạng, lúc đầu có khó không?"
+    ],
+    [
+     "农户",
+     "难。第一年不会拍照片，也不会写介绍，货发出去还被退回来。",
+     "Khó. Năm đầu không biết chụp ảnh, không biết viết giới thiệu, hàng gửi đi còn bị trả lại."
+    ],
+    [
+     "记者",
+     "后来是怎么学会的？",
+     "Sau đó học được bằng cách nào?"
+    ],
+    [
+     "农户",
+     "县里办了培训班，年轻人帮我们看订单。现在我负责选果，他负责客服。",
+     "Huyện mở lớp tập huấn, người trẻ giúp chúng tôi xem đơn. Giờ tôi phụ trách chọn quả, cậu ấy phụ trách chăm sóc khách."
+    ],
+    [
+     "记者",
+     "收入变化大吗？",
+     "Thu nhập thay đổi nhiều không?"
+    ],
+    [
+     "农户",
+     "价格稳定了一些，但也更累了，晚上还要回消息。",
+     "Giá ổn định hơn, nhưng cũng mệt hơn, buổi tối còn phải trả lời tin nhắn."
+    ],
+    [
+     "记者",
+     "这就是数字化的另一面：它把市场带进来，也把工作时间拉长了。",
+     "Đó là mặt khác của số hóa: nó mang thị trường vào, đồng thời kéo dài giờ làm việc."
+    ]
+   ]
+  },
+  {
+   "title": "公司会议：数据能用，但不能乱用",
+   "lines": [
+    [
+     "数据主管",
+     "我们想用老客户的购买记录训练推荐模型，效果会好很多。",
+     "Chúng tôi muốn dùng lịch sử mua hàng của khách cũ để huấn luyện mô hình gợi ý, hiệu quả sẽ tốt hơn nhiều."
+    ],
+    [
+     "法务",
+     "先确认两件事：当初收集时有没有说明用途？用户能不能撤回授权？",
+     "Trước hết xác nhận hai việc: lúc thu thập có nói rõ mục đích chưa? Người dùng có thể rút lại sự đồng ý không?"
+    ],
+    [
+     "数据主管",
+     "用户协议里写了“用于改善服务”，应该算说明了吧？",
+     "Trong thỏa thuận người dùng có ghi “dùng để cải thiện dịch vụ”, thế tính là đã nói rồi chứ?"
+    ],
+    [
+     "法务",
+     "“改善服务”太笼统。训练模型、对外合作、广告推送，风险和收益都不一样。",
+     "“Cải thiện dịch vụ” quá chung chung. Huấn luyện mô hình, hợp tác bên ngoài, đẩy quảng cáo — rủi ro và lợi ích đều khác nhau."
+    ],
+    [
+     "数据主管",
+     "那我们把用途写细，再做一个退出入口。",
+     "Vậy chúng ta ghi mục đích chi tiết, và làm thêm cổng thoát."
+    ],
+    [
+     "法务",
+     "对。合规不是拦住业务，而是让业务走得久一点。",
+     "Đúng. Tuân thủ không phải chặn nghiệp vụ, mà là để nghiệp vụ đi được lâu hơn."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "近日，某省公布了一份农村数字基础设施报告。报告显示，全省行政村已经基本实现宽带覆盖，但真正使用网络销售农产品的农户不到三成。调查发现，主要障碍不是网速，而是缺少培训和维护人员。有的村庄设备装好以后，半年内就因无人维修而停用。报告建议，把“建成”与“用好”分开考核，并把培训经费列入长期预算。",
+  "vi": "Gần đây, một tỉnh công bố báo cáo về hạ tầng số ở nông thôn. Báo cáo cho thấy các xã trong tỉnh cơ bản đã có băng rộng, nhưng số hộ nông dân thực sự dùng mạng để bán nông sản chưa đến ba mươi phần trăm. Điều tra phát hiện trở ngại chính không phải tốc độ mạng, mà là thiếu người đào tạo và bảo trì. Có thôn lắp thiết bị xong, trong vòng nửa năm đã phải ngừng dùng vì không có người sửa. Báo cáo đề nghị tách đánh giá “xây xong” và “dùng tốt”, đồng thời đưa kinh phí đào tạo vào ngân sách dài hạn.",
+  "question": "Theo báo cáo, trở ngại chính của số hóa nông thôn là gì?",
+  "options": [
+   "Tốc độ mạng quá chậm",
+   "Thiếu đào tạo và người bảo trì",
+   "Giá nông sản quá thấp"
+  ],
+  "answer": 1,
+  "why": "Báo cáo nêu rõ trở ngại không phải tốc độ mạng mà là thiếu đào tạo và bảo trì; có thiết bị phải ngừng dùng vì không ai sửa."
+ },
+ "reading": {
+  "title": "数字化不是把纸搬到屏幕上",
+  "zh": "数字化常被理解为“把纸质材料变成电子文件”。这只说对了一半。真正的变化发生在流程：过去一张申请表要经过五个科室，现在可以在一个入口提交，数据在后台流转。表面上看是少跑了几趟，实质上是把权力和责任重新分配到流程的每一个节点。问题也随之而来。数据一旦集中，谁有权查看、谁能修改、保存多久，都必须事先规定。否则，系统越方便，越容易把错误放大。某地曾因一处录入错误，让三百多名居民的补贴延迟发放，直到人工核对才发现。因此，衡量数字化不能只看“上线了多少功能”，还要看三件事：数据是否准确，流程是否可追溯，出错以后能否纠正。前两件靠技术，第三件靠制度。把纸搬到屏幕上只需要一台扫描仪；让数据可信、可用、可纠正，需要的是长期的组织能力。",
+  "vi": "Số hóa thường được hiểu là “biến tài liệu giấy thành tệp điện tử”. Cách hiểu này chỉ đúng một nửa. Thay đổi thực sự diễn ra ở quy trình: trước đây một tờ đơn phải qua năm phòng ban, nay có thể nộp ở một đầu mối, dữ liệu chảy ở phía sau. Nhìn bề ngoài là bớt phải đi lại vài lần, thực chất là phân bổ lại quyền lực và trách nhiệm cho từng mắt xích của quy trình. Vấn đề cũng theo đó mà đến. Khi dữ liệu đã tập trung, ai có quyền xem, ai được sửa, lưu bao lâu đều phải quy định trước. Nếu không, hệ thống càng tiện thì càng dễ khuếch đại sai sót. Có địa phương từng vì một lỗi nhập liệu mà khiến hơn ba trăm cư dân bị chậm trợ cấp, đến khi rà soát thủ công mới phát hiện. Vì thế, đánh giá số hóa không thể chỉ nhìn “đã đưa lên bao nhiêu chức năng”, mà còn phải xem ba việc: dữ liệu có chính xác không, quy trình có truy xuất được không, khi sai có sửa được không. Hai việc đầu dựa vào công nghệ, việc thứ ba dựa vào thể chế. Đưa giấy lên màn hình chỉ cần một máy quét; làm cho dữ liệu đáng tin, dùng được và sửa được lại cần năng lực tổ chức lâu dài."
+ },
+ "recall": [
+  [
+   "chuyển đổi (mô hình)",
+   "转型"
+  ],
+  [
+   "cơ sở dữ liệu",
+   "数据库"
+  ],
+  [
+   "thiết bị đầu cuối",
+   "终端"
+  ],
+  [
+   "thúc đẩy, dẫn dắt",
+   "驱动"
+  ],
+  [
+   "tích hợp",
+   "整合"
+  ]
+ ],
+ "quiz": [
+  [
+   "Theo bài đọc, thực chất của số hóa là gì?",
+   [
+    "Biến tài liệu giấy thành tệp điện tử",
+    "Phân bổ lại quyền lực và trách nhiệm trong quy trình",
+    "Mua thêm nhiều thiết bị"
+   ],
+   1,
+   "Bài đọc nói rõ thay đổi thực sự nằm ở quy trình và phân bổ lại quyền lực, trách nhiệm."
+  ],
+  [
+   "Khi dữ liệu đã tập trung, điều gì phải được quy định trước?",
+   [
+    "Ai được xem, ai được sửa, lưu bao lâu",
+    "Thương hiệu máy chủ",
+    "Độ tuổi nhân viên"
+   ],
+   0,
+   "Đoạn văn nêu ba câu hỏi về quyền xem, quyền sửa và thời hạn lưu dữ liệu."
+  ],
+  [
+   "Ví dụ về trợ cấp bị chậm cho thấy điều gì?",
+   [
+    "Hệ thống càng tiện càng dễ khuếch đại sai sót",
+    "Cư dân không hợp tác",
+    "Mạng quá chậm"
+   ],
+   0,
+   "Bài đọc dùng ví dụ này để chứng minh sai sót nhập liệu bị hệ thống khuếch đại."
+  ],
+  [
+   "Trong ba việc cần kiểm tra, việc nào dựa vào thể chế?",
+   [
+    "Dữ liệu chính xác",
+    "Quy trình truy xuất được",
+    "Khi sai có thể sửa"
+   ],
+   2,
+   "Tác giả nói hai việc đầu dựa vào công nghệ, việc thứ ba dựa vào thể chế."
+  ],
+  [
+   "Điền từ: 基础设施决定数字鸿沟的___。",
+   [
+    "宽度",
+    "高度",
+    "长度"
+   ],
+   0,
+   "“độ rộng” của khoảng cách số dùng 宽度, không dùng 高度 hay 长度."
+  ]
+ ],
+ "writing": [
+  "数",
+  "据",
+  "转",
+  "型",
+  "网",
+  "络"
+ ],
+ "writingTask": {
+  "prompt": "某县准备投入一笔资金推进农村数字化。请写一份 250–300 字的建议，说明资金应优先投向哪里，并给出两条以上理由。",
+  "requirements": [
+   "Nêu rõ ưu tiên đầu tư ngay trong câu đầu",
+   "Có ít nhất hai lý do, một lý do dựa trên số liệu",
+   "Có một đề xuất cụ thể, khả thi",
+   "Kết đoạn thừa nhận một hạn chế của đề xuất"
+  ],
+  "outline": [
+   "Mở: ưu tiên con người thay vì thiết bị",
+   "Lý do 1: thiết bị rẻ dần, năng lực giữ giá trị lâu",
+   "Lý do 2: đào tạo gắn với đơn hàng thật",
+   "Lý do 3: giữ lực lượng bảo trì tại chỗ",
+   "Kết: dành một phần ngân sách cho an toàn dữ liệu"
+  ],
+  "modelZh": "如果只有一笔资金，我建议优先投向“人”，而不是“设备”。理由有三。第一，设备的价格每年都在下降，而人的能力一旦形成，会持续产生价值。某县的调查显示，宽带覆盖率已超过九成，真正会用网络销售的农户却不到三成，说明瓶颈不在硬件。第二，培训必须与业务绑定。与其请人讲三天理论，不如让会卖货的年轻人带着农户做十单，在真实订单里学会拍照、写介绍、处理退货。第三，要留下维护力量。每个乡镇至少培养两名本地技术员，设备出问题时能在三天内上门，否则再好的系统也会闲置。当然，资金也应留出一部分用于数据安全，但这部分可以循序渐进。先把人教会，再谈系统升级，效果会更稳。",
+  "modelVi": "Nếu chỉ có một khoản kinh phí, tôi đề nghị ưu tiên đầu tư vào “con người” chứ không phải “thiết bị”. Có ba lý do. Thứ nhất, giá thiết bị năm nào cũng giảm, còn năng lực của con người một khi hình thành sẽ tiếp tục tạo giá trị. Khảo sát ở một huyện cho thấy tỉ lệ phủ băng rộng đã vượt chín mươi phần trăm, nhưng nông dân thực sự biết bán hàng qua mạng chưa đến ba mươi phần trăm, chứng tỏ nút thắt không nằm ở phần cứng. Thứ hai, đào tạo phải gắn với nghiệp vụ. Thay vì mời người giảng ba ngày lý thuyết, chi bằng để người trẻ biết bán hàng dẫn nông dân làm mười đơn, học chụp ảnh, viết giới thiệu, xử lý trả hàng ngay trong đơn thật. Thứ ba, phải giữ lại lực lượng bảo trì. Mỗi xã ít nhất đào tạo hai kỹ thuật viên địa phương, khi thiết bị hỏng có thể đến trong ba ngày, nếu không hệ thống tốt đến mấy cũng bỏ không. Tất nhiên, kinh phí cũng nên dành một phần cho an toàn dữ liệu, nhưng phần này có thể làm dần. Dạy người trước, rồi mới bàn nâng cấp hệ thống, hiệu quả sẽ vững hơn.",
+  "criteria": [
+   "Ưu tiên đầu tư rõ ràng, có lý do",
+   "Có ít nhất một dẫn chứng số liệu",
+   "Đề xuất cụ thể, không chung chung",
+   "Có nhượng bộ hoặc giới hạn ở phần kết",
+   "Dùng đúng 所谓/简言之 hoặc cấu trúc nhân quả"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "数据只有在流动中才有价值，但流动的前提是信任。信任不是靠一句承诺建立的，而是靠可见的规则：谁收集、为什么收集、保存多久、出了问题找谁。规则越清楚，数据才越敢用。",
+   "vi": "Dữ liệu chỉ có giá trị khi được lưu chuyển, nhưng tiền đề của lưu chuyển là niềm tin. Niềm tin không được xây bằng một lời hứa, mà bằng những quy tắc nhìn thấy được: ai thu thập, thu thập để làm gì, lưu bao lâu, khi có sự cố thì tìm ai. Quy tắc càng rõ, dữ liệu mới càng dám dùng.",
+   "notes": [
+    "“流动” dịch “lưu chuyển” để giữ sắc thái dữ liệu vận động, không dịch “di chuyển” (dùng cho người).",
+    "“可见的规则” dịch “quy tắc nhìn thấy được”, nhấn tính công khai, không dịch “quy tắc rõ ràng” vì mất ý công bố.",
+    "“出了问题找谁” giữ cấu trúc khẩu ngữ “khi có sự cố thì tìm ai”, không nâng thành “cơ chế chịu trách nhiệm”.",
+    "“才越敢用” dịch “mới càng dám dùng”, giữ sắc thái chủ quan của người dùng dữ liệu."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Chuyển đổi số không phải cuộc thi xem ai mua nhiều thiết bị hơn, mà là cuộc thi xem ai dám thay đổi quy trình cũ. Nếu chỉ mang công nghệ mới đắp lên cách làm cũ, kết quả sẽ là nhiều việc hơn chứ không phải ít việc hơn.",
+   "zh": "数字化转型不是比谁买的设备多，而是比谁敢改掉旧流程。如果只是把新技术盖在旧做法上，结果往往是活儿更多，而不是更少。",
+   "notes": [
+    "“cuộc thi” dịch 比……, dùng cấu trúc so sánh để giữ sắc thái cạnh tranh.",
+    "“đắp lên” dịch 盖在……上, giữ ẩn dụ xây đắp thay vì 应用.",
+    "“nhiều việc hơn chứ không phải ít việc hơn” dịch 活儿更多，而不是更少; 活儿 là khẩu ngữ, phù hợp giọng điệu.",
+    "Giữ cặp 不是……而是…… cho vế đầu để tương ứng “không phải…… mà là……”."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“数字化会缩小还是扩大城乡差距？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện để lập trường đúng.",
+  "keywords": [
+   "数字鸿沟",
+   "基础设施",
+   "培训",
+   "就业",
+   "治理"
+  ],
+  "modelZh": "数字化既可能缩小差距，也可能扩大差距，关键看谁先获得能力。首先，基础设施一旦铺开，偏远地区可以跳过一些传统阶段，直接接入全国市场，这是缩小的力量。其次，能力分布从来不是平均的：会使用工具的人收益更快，不会的人被甩得更远，这是扩大的力量。以农村电商为例，同一个县里，有培训的村庄订单增长明显，没有培训的村庄设备闲置。因此，我的结论是有条件的：只有当培训、维护和就业机会同步下沉，数字化才会缩小差距；否则，它只是把差距从“有没有路”变成“会不会用”。",
+  "modelVi": "Số hóa có thể thu hẹp khoảng cách, cũng có thể mở rộng khoảng cách; mấu chốt là ai có được năng lực trước. Thứ nhất, khi hạ tầng được phủ rộng, vùng xa có thể bỏ qua một số giai đoạn truyền thống để tiếp cận thị trường toàn quốc — đó là lực thu hẹp. Thứ hai, năng lực phân bố chưa bao giờ đồng đều: người biết dùng công cụ hưởng lợi nhanh hơn, người không biết bị bỏ lại xa hơn — đó là lực mở rộng. Lấy thương mại điện tử nông thôn làm ví dụ, trong cùng một huyện, thôn có đào tạo tăng đơn rõ rệt, thôn không có đào tạo thì thiết bị bỏ không. Vì thế, kết luận của tôi có điều kiện: chỉ khi đào tạo, bảo trì và cơ hội việc làm cùng đi xuống cơ sở, số hóa mới thu hẹp khoảng cách; nếu không, nó chỉ chuyển khoảng cách từ “có đường hay không” thành “có biết dùng hay không”.",
+  "criteria": [
+   "Lập trường có điều kiện, không cực đoan",
+   "Hai lý do đối lập được trình bày rõ",
+   "Có phản ví dụ cùng huyện",
+   "Kết luận nêu điều kiện cụ thể",
+   "Dùng đúng 首先/其次/因此"
+  ]
+ }
+}
