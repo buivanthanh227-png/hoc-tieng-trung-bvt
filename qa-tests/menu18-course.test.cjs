@@ -62,8 +62,9 @@ test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk1-course-lessons.json'));
-  for (const [level,version] of [[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
-    assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version));
+  for (const [level,version] of [[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
+    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
+    assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
 });
