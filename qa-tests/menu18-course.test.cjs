@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217v'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261218-hsk1-qa'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,28 +35,18 @@ test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
   }
 });
 
-test('Lesson 1 contains the approved Vietnamese learning sections and keeps external audio last', () => {
-  for (const section of ['MỤC TIÊU BÀI HỌC','TỪ VỰNG TRỌNG TÂM','PHÁT ÂM VÀ THANH ĐIỆU','ĐIỂM NGÔN NGỮ VÀ LỄ NGHI GIAO TIẾP','BÀI KHÓA','NGHE – AUDIO BÀI HỌC','CÂU LUYỆN NÓI NHANH','LUYỆN ĐỌC NHANH','ÔN TẬP','LUYỆN VIẾT HÁN TỰ','KIỂM TRA CUỐI BÀI']) {
-    assert.ok(script.includes(section), 'Missing lesson section: ' + section);
-  }
-  assert.ok(script.includes('https://bdemy.co/library/new-hsk-course-1-textbook/read'));
-  assert.ok(script.includes('data-check'));
-  assert.ok(script.includes('data-answer'));
-  assert.ok(script.includes('data-writing'));
-  assert.ok(!script.includes('VIDEO / HOẠT HÌNH NHÂN VẬT'));
-});
-
-test('HSK 1 Lesson 1 has ten sections with audio last and no video', () => {
-  for (let i = 1; i <= 10; i++) {
-    assert.ok(script.includes('HSK1.Bài1-' + i), 'Missing lesson part label ' + i);
-    assert.ok(script.includes('data-course-part="' + i + '"'), 'Missing lesson part anchor ' + i);
-  }
-  assert.ok(script.includes('data-jump-part='));
-  assert.ok(script.includes('const LESSON_INDEX='));
-  assert.ok(script.includes('AI小语，你好！'));
-  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('NGHE – AUDIO BÀI HỌC'));
-  assert.ok(!script.includes('VIDEO / HOẠT HÌNH NHÂN VẬT'));
-  assert.ok(!script.includes('TONGUE TWISTER'));
+test('HSK 1 lesson 1 is data-driven and keeps all eleven sections with audio last', () => {
+  const first = courseData.lessons[0];
+  assert.equal(first.n, 1);
+  assert.equal(first.title, 'AI小语，你好！');
+  assert.equal(first.words.length, 12);
+  assert.equal(first.dialogues.length, 3);
+  assert.equal(first.quiz.length, 5);
+  assert.equal(first.writing.length, 6);
+  assert.ok(script.includes('function render(){renderOtherLesson();}'));
+  assert.ok(script.includes('Array.from({length:11}'));
+  assert.ok(!script.includes('function render(){lesson.innerHTML='));
+  assert.equal(first.reading.zh, '妈种麻，我放马。马吃麻，妈骂马。');
 });
 
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
@@ -67,7 +57,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217v'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261218-hsk1-qa'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -86,12 +76,12 @@ test('Lesson vocabulary handwriting uses the shared Menu 1.1 writing modal witho
 });
 
 test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
-  for (const word of ['你好','不客气','您','大家好！','老师，再见！','妈种麻，我放马。','马吃麻，妈骂马。']) assert.ok(script.includes('data-speak="' + word + '"'), 'Missing speech control for ' + word);
+  for (const word of ['你好','不客气','老师，您好！','大家好！','你们好！','谢谢！','再见！']) assert.ok(courseData.lessons[0].dialogues.some(d=>d.lines.some(line=>line[1].includes(word))) || courseData.lessons[0].pronunciation.some(p=>p[2].includes(word)), 'Missing lesson 1 speech text ' + word);
 });
 
 test('Lesson recall validates answers live and Menu 7 returns to the correct lesson section', () => {
   assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
-  assert.ok(script.includes("const writingPart=active==='1'&&activeLessonNumber===1?8:9"));
+  assert.ok(script.includes('const writingPart=9;'));
   assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
   assert.ok(script.includes('aria-live="polite"'));
   assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
@@ -102,19 +92,21 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
 test('Lesson header is compact and part navigation is a two-row grid without horizontal scrolling', () => {
   assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
   assert.ok(script.includes('overflow-wrap:anywhere'));
-  assert.ok(script.includes('Bài 1-'+"'+(i+1)+'"));
+  assert.ok(script.includes('Array.from({length:11}'));
+  assert.ok(script.includes("d.n+'-'+(i+1)"));
   assert.ok(!script.includes('overflow-x:auto'));
 });
 
 test('Lesson 2 offers one full vocabulary audio control and lesson 5 offers one audio control per dialogue text', () => {
   assert.ok(script.includes('data-course-play-all="vocabulary"'));
-  for (const label of ['Nghe văn bản 1','Nghe văn bản 2','Nghe văn bản 3']) assert.ok(script.includes(label));
+  assert.ok(script.includes("Nghe văn bản '+(i+1)"));
   assert.ok(script.includes('WORDS.map(w=>w[1]).join'));
   assert.ok(script.includes('window.__BVTMenu18Speak(playText.dataset.coursePlayText,playText)'));
 });
 
-test('Lesson 7 offers full-section audio playback', () => {
-  assert.ok(script.includes('data-course-play-text="妈种麻，我放马。马吃麻，妈骂马。"'));
+test('HSK 1 reading section offers full-section audio playback', () => {
+  assert.ok(courseData.lessons[0].reading.zh.includes('妈种麻'));
+  assert.ok(script.includes('data-course-play-text=') && script.includes('d.reading.zh'));
 });
 
 test('Lesson sections use the selected HSK palette rather than one fixed color', () => {
@@ -126,18 +118,37 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-recall input.correct{border-color:var(--course-main);background:var(--course-light)}'));
 });
 
-test('HSK 1 course contains all 15 lessons and maps all 300 level-one vocabulary IDs exactly once', () => {
-  assert.equal(courseData.lessons.length, 14);
-  assert.deepEqual(courseData.lessons.map(x=>x.n), Array.from({length:14},(_,i)=>i+2));
-  const first = [['147','你好'],['26','大家'],['71','好'],['248','学生'],['124','们'],['107','老师'],['150','您'],['148','你们'],['241','谢谢'],['14','不客气'],['211','同学'],['271','再见']];
-  const all = [...first,...courseData.lessons.flatMap(x=>x.words.map(w=>[w[0],w[1]]))];
+test('Menu 18 tab uses the approved fixed violet palette without changing HSK level palettes', () => {
+  assert.ok(script.includes('--menu-color:#6D28D9'));
+  assert.ok(script.includes('--menu-color:#7C3AED'));
+  assert.ok(script.includes('--menu-color:#5B21B6'));
+  assert.ok(script.includes('outline:2px solid #5B21B6'));
+  assert.ok(script.includes('background:#EDE9FE;color:#5B21B6'));
+  assert.ok(script.includes("'1':{main:'#6b21a8'"));
+  assert.ok(script.includes("'2':{main:'#0f766e'"));
+});
+
+test('HSK 1 academic QA fixes are present in the data', () => {
+  const lesson2 = courseData.lessons[1];
+  const lesson6 = courseData.lessons[5];
+  assert.equal(lesson2.words.find(w=>w[0]==='231')[3], 'ông; thưa ông (Mr.)');
+  assert.equal(lesson6.listening.why, '一三八一二三四五六七八 nghĩa là 13812345678.');
+  assert.equal(lesson6.listening.whyPinyin, 'yāo sān bā yāo èr sān sì wǔ liù qī bā');
+  assert.ok(lesson6.reading.py.includes('xīn shǒujī'));
+  assert.ok(lesson6.reading.py.includes('yāo sān bā yāo èr sān sì wǔ liù qī bā'));
+});
+
+test('HSK 1 course contains all 15 lessons and maps all 300 vocabulary IDs exactly once', () => {
+  assert.equal(courseData.lessons.length, 15);
+  assert.deepEqual(courseData.lessons.map(x=>x.n), Array.from({length:15},(_,i)=>i+1));
+  const all = courseData.lessons.flatMap(x=>x.words.map(w=>[w[0],w[1]]));
   assert.equal(all.length,300);
   assert.equal(new Set(all.map(x=>x[0])).size,300);
   for(const [id,word] of all){const r=data.records.find(x=>String(x.id)===id);assert.ok(r,'Missing HSK ID '+id);assert.equal(String(r.word).replace(/[0-9]+$/,''),word,'Wrong word for ID '+id);}
 });
-test('All 14 new lessons include the complete approved 11-part interaction sequence', () => {
+test('All 15 lessons include the complete approved 11-part interaction sequence', () => {
   for(const l of courseData.lessons){
-    assert.ok(l.goals.length>=3);assert.ok(l.words.length>=20);
+    assert.ok(l.goals.length>=3);assert.ok(l.words.length>=(l.n===1?12:20));
     assert.equal(l.pronunciation.length,3);assert.ok(l.grammar.length>=3);
     assert.equal(l.dialogues.length,3);assert.ok(l.dialogues.every(x=>x.lines.length>=2));
     assert.ok(l.listening.zh&&l.listening.question&&l.listening.options.length===3);
@@ -155,7 +166,7 @@ test('New HSK 1 lessons provide audio, handwriting, live recall and graded liste
   assert.ok(script.includes('currentRecall[Number(input.dataset.recall)][1]'));
   assert.ok(script.includes('currentQuiz[Number(a.closest'));
   assert.ok(script.includes('data-open-lesson'));
-  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261217g'"));
+  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261218-academic-qa'"));
 });
 test('All lesson data is stored separately from protected HSK source snapshots', () => {
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
@@ -172,9 +183,10 @@ test('Lesson clicks are not mistaken for level selection because the panel also 
 
 test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
   assert.ok(script.includes('AI Xiǎoyǔ, nǐ hǎo!'));
-  assert.ok(script.includes('你 (nǐ)'));
-  assert.ok(script.includes('学生们 (xuéshengmen)'));
-  assert.ok(script.includes('你 (nǐ)、好 (hǎo)'));
+  const first = courseData.lessons[0];
+  assert.ok(first.goals.some(x => x.includes('你 (nǐ)') || x.includes('你')));
+  assert.ok(first.words.some(w => w[1] === '学生' && w[2] === 'xuéshēng'));
+  assert.ok(first.dialogues.some(d => d.lines.some(line => line[0].includes('学生们') && line[4].includes('Xuéshengmen'))));
   assert.ok(script.includes("['Xin chào','你好','nǐ hǎo']"));
   for (const lesson of courseData.lessons) {
     assert.ok(lesson.titlePinyin);

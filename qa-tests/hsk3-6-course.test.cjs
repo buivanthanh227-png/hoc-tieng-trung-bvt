@@ -35,7 +35,7 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
   assert.match(script, /function loadHskLevel\(level\)/);
   assert.match(script, /if\(!\['1','2','3','4','5','6'\]\.includes\(active\)\)return/);
   assert.match(script, /active==='1'\?await loadLessonData\(\):await loadHskLevel\(active\)/);
-  assert.match(script, /if\(active!=='1'\|\|activeLessonNumber>1\)\{renderOtherLesson\(\);return;/);
+  assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
 
 test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 data', () => {

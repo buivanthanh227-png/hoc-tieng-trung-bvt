@@ -235,7 +235,7 @@ test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
   assert.match(SOURCE, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217f/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
-  assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261217g'/);
+  assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261218-academic-qa'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217e'/);
   for (const [level,version] of [[3,"b"],[4,"f"],[5,"g"],[6,"g"]]) assert.match(SOURCE, new RegExp("'\\./data/hsk"+level+"-course-lessons\\.json\\?v=hsk"+level+"-course-20261217"+version+"'"));
   assert.match(SOURCE, /skipWaiting/);
