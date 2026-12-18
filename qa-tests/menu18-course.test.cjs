@@ -92,13 +92,14 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
 test('Lesson header is compact and part navigation is a two-row grid without horizontal scrolling', () => {
   assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
   assert.ok(script.includes('overflow-wrap:anywhere'));
-  assert.ok(script.includes("'Bài '+d.n+'-'+(i+1)"));
+  assert.ok(script.includes('Array.from({length:11}'));
+  assert.ok(script.includes("d.n+'-'+(i+1)"));
   assert.ok(!script.includes('overflow-x:auto'));
 });
 
 test('Lesson 2 offers one full vocabulary audio control and lesson 5 offers one audio control per dialogue text', () => {
   assert.ok(script.includes('data-course-play-all="vocabulary"'));
-  for (const label of ['Nghe văn bản 1','Nghe văn bản 2','Nghe văn bản 3']) assert.ok(script.includes(label));
+  assert.ok(script.includes("'🔊 Nghe văn bản '+(i+1)"));
   assert.ok(script.includes('WORDS.map(w=>w[1]).join'));
   assert.ok(script.includes('window.__BVTMenu18Speak(playText.dataset.coursePlayText,playText)'));
 });
@@ -185,7 +186,7 @@ test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
   const first = courseData.lessons[0];
   assert.ok(first.goals.some(x => x.includes('你 (nǐ)') || x.includes('你')));
   assert.ok(first.words.some(w => w[1] === '学生' && w[2] === 'xuéshēng'));
-  assert.ok(first.dialogues.some(d => d.lines.some(line => line[1].includes('学生们') && line[2].includes('Xuéshengmen'))));
+  assert.ok(first.dialogues.some(d => d.lines.some(line => line[1].includes('学生们') && line[4].includes('Xuéshengmen'))));
   assert.ok(script.includes("['Xin chào','你好','nǐ hǎo']"));
   for (const lesson of courseData.lessons) {
     assert.ok(lesson.titlePinyin);
