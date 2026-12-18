@@ -1,5 +1,5 @@
 {
-  "version": "HSK6-15-lesson-content-v1",
+  "version": "HSK6-15-lesson-content-v2",
   "level": 6,
   "source": "https://www.chinesetest.cn/syllabus",
   "vocabularySource": "data/hsk-3.0-cti-2026-12-05.json · primary level 六级",
@@ -8,14 +8,15 @@
     {
       "n": 1,
       "level": 6,
-      "title": "人工智能与责任",
-      "vi": "Phân tích tác động và trách nhiệm của AI",
-      "theme": "科技、伦理与公共责任",
+      "title": "人工智能与责任：风险治理与问责",
+      "vi": "Quản trị AI: rủi ro và trách nhiệm giải trình",
+      "theme": "AI治理与风险伦理",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "辨析算法偏差、责任归属及高风险决策中的审计要求。"
       ],
       "pronunciation": [
         [
@@ -91,9 +92,9 @@
           "lines": [
             [
               "研究员",
-              "评估“人工智能与责任”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “réngōng zhìnéng yǔ zérèn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“人工智能与责任：风险治理与问责”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Quản trị AI: rủi ro và trách nhiệm giải trình”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -120,9 +121,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“人工智能与责任”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “réngōng zhìnéng yǔ zérèn”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“人工智能与责任：风险治理与问责”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Quản trị AI: rủi ro và trách nhiệm giải trình”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -149,9 +150,9 @@
           "lines": [
             [
               "研究员",
-              "“人工智能与责任”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“réngōng zhìnéng yǔ zérèn” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“人工智能与责任：风险治理与问责”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Quản trị AI: rủi ro và trách nhiệm giải trình” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -175,24 +176,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“人工智能与责任”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“人工智能与责任：风险治理与问责”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi đánh giá hệ thống AI, vì sao không thể chỉ nhìn vào hiệu suất trước mắt?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Vì còn phải xem xét trách nhiệm, tác động đến các nhóm và rủi ro dài hạn",
+          "Vì công nghệ sau khi triển khai không cần được đánh giá",
+          "Vì chỉ số hiệu suất có thể tự giải quyết mọi xung đột lợi ích"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “réngōng zhìnéng yǔ zérèn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "why": "Đánh giá AI cần tính đến trách nhiệm giải trình, tác động xã hội và hệ quả dài hạn.",
+        "py": "Pínggū “réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Quản trị AI: rủi ro và trách nhiệm giải trình”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“人工智能与责任”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “réngōng zhìnéng yǔ zérèn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "算法风险与责任边界",
+        "zh": "评估“人工智能与责任：风险治理与问责”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Quản trị AI: rủi ro và trách nhiệm giải trình”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "suànfǎ fēngxiǎn yǔ zérèn biānjiè"
       },
       "recall": [
         [
@@ -218,54 +219,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Một cơ chế quản trị AI có trách nhiệm cần kết hợp những thành phần nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Kiểm toán rủi ro, quy trình khiếu nại và phân định trách nhiệm rõ ràng",
+            "Chỉ đo tốc độ xử lý và chi phí trước mắt",
+            "Chỉ tăng dữ liệu huấn luyện mà không xem xét tác động"
           ],
           0,
-          "文章强调综合分析与责任。"
+          "Quản trị AI cần cơ chế giám sát, giải trình và xử lý tác động phát sinh."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Quản trị AI: rủi ro và trách nhiệm giải trình”, câu nào minh họa điểm ngữ pháp “超—、多—、反—、无—、亚—、准—”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "这是一种超出预期的现象。",
+            "这种变化具有长期性。",
+            "一串钥匙掉在地上。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
+          "",
+          [
+            "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
+            "yī chuàn yào shi diào zài dì shàng 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Quản trị AI: rủi ro và trách nhiệm giải trình”, câu nào minh họa điểm ngữ pháp “—化、—式、—型、—性”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "人家已经把材料交上去了。",
+            "这种变化具有长期性。",
+            "经过一番讨论，双方达成了共识。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Các hậu tố này kết hợp với từ gốc để tạo danh từ hoặc tính từ chỉ quá trình biến đổi, kiểu loại hay tính chất; nghĩa cụ thể phụ thuộc từ gốc.",
+          "",
+          [
+            "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
+            "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Quản trị AI: rủi ro và trách nhiệm giải trình”, câu nào minh họa điểm ngữ pháp “人家”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "一串钥匙掉在地上。",
+            "这是一种超出预期的现象。",
+            "人家已经把材料交上去了。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "人家 có thể chỉ người khác, người ta, hoặc dùng trong khẩu ngữ để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp.",
+          "",
+          [
+            "yī chuàn yào shi diào zài dì shàng 。",
+            "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
+            "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Quản trị AI: rủi ro và trách nhiệm giải trình”, câu nào minh họa điểm ngữ pháp “串、滴、枝、扇、卷”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "一串钥匙掉在地上。",
+            "经过一番讨论，双方达成了共识。",
+            "这种变化具有长期性。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
+          "",
+          [
+            "yī chuàn yào shi diào zài dì shàng 。",
+            "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。"
+          ]
         ]
       ],
       "writing": [
@@ -1005,19 +1030,21 @@
         "ànshì",
         "ángguì",
         "báibái"
-      ]
+      ],
+      "titlePinyin": "réngōng zhìnéng yǔ zérèn: fēngxiǎn zhìlǐ yǔ wènzé"
     },
     {
       "n": 2,
       "level": 6,
-      "title": "教育公平的现实路径",
-      "vi": "Bàn về con đường thu hẹp bất bình đẳng giáo dục",
-      "theme": "教育与社会政策",
+      "title": "教育公平的现实路径：资源分配与机会保障",
+      "vi": "Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội",
+      "theme": "教育政策与资源分配",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "比较不同地区与群体获得教育资源的差异，并评估补偿政策。"
       ],
       "pronunciation": [
         [
@@ -1090,9 +1117,9 @@
           "lines": [
             [
               "研究员",
-              "评估“教育公平的现实路径”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“教育公平的现实路径：资源分配与机会保障”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -1119,9 +1146,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“教育公平的现实路径”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “jiàoyù gōngpíng de xiànshí lùjìng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“教育公平的现实路径：资源分配与机会保障”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -1148,9 +1175,9 @@
           "lines": [
             [
               "研究员",
-              "“教育公平的现实路径”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“jiàoyù gōngpíng de xiànshí lùjìng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“教育公平的现实路径：资源分配与机会保障”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -1174,24 +1201,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“教育公平的现实路径”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“教育公平的现实路径：资源分配与机会保障”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi phân bổ nguồn lực giáo dục, cách đánh giá nào hỗ trợ công bằng cơ hội tốt hơn?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Chỉ dựa vào quy mô hiện tại của từng trường",
+          "Xem xét đồng thời chênh lệch vùng miền, nhu cầu nhóm học sinh và kết quả sử dụng nguồn lực",
+          "Chỉ dùng kết quả một kỳ thi để quyết định toàn bộ nguồn lực"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 1,
+        "why": "Công bằng cơ hội đòi hỏi nhìn vào khác biệt về nhu cầu và khả năng tiếp cận, không chỉ một chỉ số đơn lẻ.",
+        "py": "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“教育公平的现实路径”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "教育资源与机会评估",
+        "zh": "评估“教育公平的现实路径：资源分配与机会保障”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "jiàoyù zīyuán yǔ jīhuì pínggū"
       },
       "recall": [
         [
@@ -1217,54 +1244,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Muốn biết chính sách giáo dục có thu hẹp bất bình đẳng hay không, cần so sánh điều gì?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ tổng ngân sách của từng trường",
+            "Khả năng tiếp cận và kết quả giữa các nhóm dân cư và địa bàn",
+            "Chỉ số trường được xây mới trong một năm"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          1,
+          "Đánh giá công bằng cần so sánh cả điều kiện tiếp cận lẫn kết quả giữa các nhóm và khu vực."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, câu nào minh họa điểm ngữ pháp “特、异常、较为”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "这个解释较为合理。",
+            "参加者大都同意这个方案。",
+            "工作人员再三提醒风险。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
+          "",
+          [
+            "zhè ge jiě shì jiào wéi hé lǐ 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, câu nào minh họa điểm ngữ pháp “净、一同、大都”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "他一向重视证据。",
+            "参加者大都同意这个方案。",
+            "她不禁想起那段经历。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
+          "",
+          [
+            "tā yí xiàng zhòng shì zhèng jù 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
+            "tā bù jīn xiǎng qǐ nà duàn jīng lì 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, câu nào minh họa điểm ngữ pháp “一时、不时、仍旧、依旧、一向”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "工作人员再三提醒风险。",
+            "这个解释较为合理。",
+            "他一向重视证据。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
+          "",
+          [
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
+            "zhè ge jiě shì jiào wéi hé lǐ 。",
+            "tā yí xiàng zhòng shì zhèng jù 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Công bằng giáo dục: phân bổ nguồn lực và bảo đảm cơ hội”, câu nào minh họa điểm ngữ pháp “一再、再三”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "工作人员再三提醒风险。",
+            "她不禁想起那段经历。",
+            "参加者大都同意这个方案。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Các phó từ này nhấn mạnh hành động được thực hiện lặp đi lặp lại; thường đứng trước động từ.",
+          "",
+          [
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
+            "tā bù jīn xiǎng qǐ nà duàn jīng lì 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。"
+          ]
         ]
       ],
       "writing": [
@@ -2004,19 +2055,21 @@
         "chángduǎn",
         "chángshòu",
         "cháng"
-      ]
+      ],
+      "titlePinyin": "jiàoyù gōngpíng de xiànshí lùjìng: zīyuán fēnpèi yǔ jīhuì bǎozhàng"
     },
     {
       "n": 3,
       "level": 6,
-      "title": "城市更新与记忆",
-      "vi": "Đánh giá sự cân bằng giữa phát triển và ký ức đô thị",
-      "theme": "城市、文化与社区",
+      "title": "城市更新与记忆：文化保护与利益协调",
+      "vi": "Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích",
+      "theme": "城市文化与社区治理",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "权衡历史街区保护、居民安置、商业开发与社区参与。"
       ],
       "pronunciation": [
         [
@@ -2089,9 +2142,9 @@
           "lines": [
             [
               "研究员",
-              "评估“城市更新与记忆”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “chéngshì gēngxīn yǔ jìyì” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“城市更新与记忆：文化保护与利益协调”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -2118,9 +2171,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“城市更新与记忆”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “chéngshì gēngxīn yǔ jìyì”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“城市更新与记忆：文化保护与利益协调”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -2147,9 +2200,9 @@
           "lines": [
             [
               "研究员",
-              "“城市更新与记忆”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“chéngshì gēngxīn yǔ jìyì” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“城市更新与记忆：文化保护与利益协调”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -2173,24 +2226,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“城市更新与记忆”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“城市更新与记忆：文化保护与利益协调”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi thẩm định một dự án tái thiết đô thị, ngoài lợi ích kinh tế cần tính đến điều gì?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Chỉ biến động giá đất sau dự án",
+          "Coi toàn bộ tư liệu lịch sử của khu phố là yếu tố không liên quan",
+          "Chi phí di dời, ký ức văn hóa và sự tham gia của cộng đồng"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “chéngshì gēngxīn yǔ jìyì” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 2,
+        "why": "Tái thiết đô thị tác động đồng thời đến không gian sống, ký ức cộng đồng và phân bổ lợi ích.",
+        "py": "Pínggū “chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“城市更新与记忆”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “chéngshì gēngxīn yǔ jìyì” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "城市更新中的文化记忆",
+        "zh": "评估“城市更新与记忆：文化保护与利益协调”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "chéngshì gēngxīn zhōng de wénhuà jìyì"
       },
       "recall": [
         [
@@ -2216,54 +2269,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Trong dự án tái thiết đô thị, cơ chế nào giúp cân bằng lợi ích tốt hơn?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ bồi thường theo giá đất hiện tại",
+            "Chỉ ưu tiên lợi ích của nhà đầu tư",
+            "Tham vấn cư dân, đánh giá tác động di dời và bảo vệ di sản"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          2,
+          "Cân bằng lợi ích cần có tiếng nói của cư dân và đánh giá cả tác động xã hội lẫn văn hóa."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, câu nào minh họa điểm ngữ pháp “未必”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "表面平静未必没有问题。",
+            "我们总算找到了可行方案。",
+            "因设备故障，实验暂停。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Mẫu này biểu thị phán đoán chưa khẳng định hoặc kết quả không nhất thiết xảy ra; không nên dịch thành phủ định tuyệt đối.",
+          "",
+          [
+            "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, câu nào minh họa điểm ngữ pháp “恰好、倒是、干脆、明明、总算”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "至于细节，留待下次讨论。",
+            "我们总算找到了可行方案。",
+            "除特殊情况外，会议照常举行。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
+          "",
+          [
+            "zhì yú xì jié ， liú dài xià cì tǎo lùn 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
+            "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, câu nào minh họa điểm ngữ pháp “于、至于”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "因设备故障，实验暂停。",
+            "表面平静未必没有问题。",
+            "至于细节，留待下次讨论。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
+          "",
+          [
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
+            "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
+            "zhì yú xì jié ， liú dài xià cì tǎo lùn 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Tái thiết đô thị: bảo tồn văn hóa và điều hòa lợi ích”, câu nào minh họa điểm ngữ pháp “因”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "因设备故障，实验暂停。",
+            "除特殊情况外，会议照常举行。",
+            "我们总算找到了可行方案。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Cấu trúc này nêu nguyên nhân. Xác định thành phần chỉ nguyên nhân và kết quả để tránh đảo sai quan hệ logic.",
+          "",
+          [
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
+            "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。"
+          ]
         ]
       ],
       "writing": [
@@ -3003,19 +3080,21 @@
         "dàchén",
         "dàchī-yìjīng",
         "dàdì"
-      ]
+      ],
+      "titlePinyin": "chéngshì gēngxīn yǔ jìyì: wénhuà bǎohù yǔ lìyì xiétiáo"
     },
     {
       "n": 4,
       "level": 6,
-      "title": "气候适应与个人选择",
-      "vi": "Lập luận về thích ứng khí hậu",
-      "theme": "环境与生活方式",
+      "title": "气候适应与个人选择：韧性建设与风险评估",
+      "vi": "Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro",
+      "theme": "气候韧性与适应决策",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "结合脆弱性、适应成本和不确定性，评估气候政策的可行性。"
       ],
       "pronunciation": [
         [
@@ -3091,9 +3170,9 @@
           "lines": [
             [
               "研究员",
-              "评估“气候适应与个人选择”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“气候适应与个人选择：韧性建设与风险评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -3120,9 +3199,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“气候适应与个人选择”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “qìhòu shìyìng yǔ gèrén xuǎnzé”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“气候适应与个人选择：韧性建设与风险评估”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -3149,9 +3228,9 @@
           "lines": [
             [
               "研究员",
-              "“气候适应与个人选择”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“qìhòu shìyìng yǔ gèrén xuǎnzé” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“气候适应与个人选择：韧性建设与风险评估”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -3175,24 +3254,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“气候适应与个人选择”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“气候适应与个人选择：韧性建设与风险评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Vì sao chính sách thích ứng khí hậu cần đánh giá mức độ dễ bị tổn thương của từng nhóm?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Vì cùng một rủi ro có thể gây tác động khác nhau giữa các vùng và nhóm dân cư",
+          "Vì mọi khu vực đều có mức độ rủi ro giống nhau",
+          "Vì chỉ cần xét chi phí hiện tại, không cần xét khả năng ứng phó"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "why": "Mức độ phơi nhiễm, nguồn lực và khả năng thích ứng khác nhau khiến tác động khí hậu không đồng đều.",
+        "py": "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“气候适应与个人选择”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "气候风险与适应政策",
+        "zh": "评估“气候适应与个人选择：韧性建设与风险评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "qìhòu fēngxiǎn yǔ shìyìng zhèngcè"
       },
       "recall": [
         [
@@ -3218,54 +3297,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Khi chọn phương án thích ứng khí hậu, cần kết hợp những tiêu chí nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Mức độ phơi nhiễm, khả năng chống chịu và chi phí thích ứng",
+            "Chỉ nhiệt độ trung bình của một năm",
+            "Chỉ lợi ích kinh tế trước mắt"
           ],
           0,
-          "文章强调综合分析与责任。"
+          "Phương án thích ứng phải xét đồng thời mức độ rủi ro, năng lực ứng phó và nguồn lực cần thiết."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, câu nào minh họa điểm ngữ pháp “不料”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "他本来准备出发，不料突然下雨。",
+            "这是我们所关心的问题。",
+            "你留在这里也好，先回去也好。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "不料 giới thiệu kết quả bất ngờ trái với dự tính trước đó; thường đứng trước sự việc ngoài dự đoán.",
+          "",
+          [
+            "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, câu nào minh họa điểm ngữ pháp “所”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "别急嘛，问题总能解决。",
+            "这是我们所关心的问题。",
+            "他左思右想，仍然没有决定。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "所 đứng trước động từ trong văn viết để tạo cụm danh từ chỉ đối tượng hoặc nội dung được thực hiện/quan tâm.",
+          "",
+          [
+            "bié jí ma ， wèn tí zǒng néng jiě jué 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
+            "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, câu nào minh họa điểm ngữ pháp “啦、嘛”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "你留在这里也好，先回去也好。",
+            "他本来准备出发，不料突然下雨。",
+            "别急嘛，问题总能解决。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
+          "",
+          [
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
+            "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
+            "bié jí ma ， wèn tí zǒng néng jiě jué 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Thích ứng khí hậu: xây dựng khả năng chống chịu và đánh giá rủi ro”, câu nào minh họa điểm ngữ pháp “也好”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "你留在这里也好，先回去也好。",
+            "他左思右想，仍然没有决定。",
+            "这是我们所关心的问题。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
+          "",
+          [
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
+            "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。"
+          ]
         ]
       ],
       "writing": [
@@ -4005,19 +4108,21 @@
         "fánmáng",
         "fánzhí",
         "fǎnkuì"
-      ]
+      ],
+      "titlePinyin": "qìhòu shìyìng yǔ gèrén xuǎnzé: rènxìng jiànshè yǔ fēngxiǎn pínggū"
     },
     {
       "n": 5,
       "level": 6,
-      "title": "媒体叙事与事实判断",
-      "vi": "Phân biệt diễn giải truyền thông và dữ kiện",
-      "theme": "媒体素养与信息",
+      "title": "媒体叙事与事实判断：框架分析与证据核验",
+      "vi": "Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng",
+      "theme": "媒体素养与证据核验",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "区分事实、评论与传播框架，检验来源可信度及证据链。"
       ],
       "pronunciation": [
         [
@@ -4095,9 +4200,9 @@
           "lines": [
             [
               "研究员",
-              "评估“媒体叙事与事实判断”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “méitǐ xùshì yǔ shìshí pànduàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“媒体叙事与事实判断：框架分析与证据核验”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -4124,9 +4229,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“媒体叙事与事实判断”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “méitǐ xùshì yǔ shìshí pànduàn”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“媒体叙事与事实判断：框架分析与证据核验”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -4153,9 +4258,9 @@
           "lines": [
             [
               "研究员",
-              "“媒体叙事与事实判断”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“méitǐ xùshì yǔ shìshí pànduàn” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“媒体叙事与事实判断：框架分析与证据核验”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -4179,24 +4284,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“媒体叙事与事实判断”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“媒体叙事与事实判断：框架分析与证据核验”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi đánh giá độ tin cậy của một thông tin truyền thông, cần kiểm chứng điều gì trước tiên?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Số lượt chia sẻ mà không cần xem nội dung",
+          "Nguồn tin, bằng chứng gốc và bối cảnh lan truyền",
+          "Mức độ gây cảm xúc của tiêu đề"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “méitǐ xùshì yǔ shìshí pànduàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 1,
+        "why": "Việc xác minh cần bắt đầu từ nguồn, bằng chứng ban đầu và bối cảnh phát tán thông tin.",
+        "py": "Pínggū “méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“媒体叙事与事实判断”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “méitǐ xùshì yǔ shìshí pànduàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "信息核验与媒体责任",
+        "zh": "评估“媒体叙事与事实判断：框架分析与证据核验”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "xìnxī héyàn yǔ méitǐ zérèn"
       },
       "recall": [
         [
@@ -4222,54 +4327,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Một bản tin lan truyền mạnh nhưng chưa có bằng chứng gốc nên được xử lý thế nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Tin ngay vì có nhiều lượt chia sẻ",
+            "Tạm hoãn kết luận và xác minh nguồn cùng bằng chứng ban đầu",
+            "Chỉ dựa vào tiêu đề để đánh giá"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          1,
+          "Mức độ phổ biến không thay thế việc kiểm tra nguồn và chứng cứ ban đầu."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, câu nào minh họa điểm ngữ pháp “好（不）容易”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "我们好不容易才取得进展。",
+            "那倒也是一个合理的解释。",
+            "你得了，别再争了。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "好不容易 nhấn mạnh phải trải qua khó khăn hoặc chờ đợi mới đạt được kết quả.",
+          "",
+          [
+            "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。",
+            "nǐ dé le ， bié zài zhēng le 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, câu nào minh họa điểm ngữ pháp “那倒（也）是”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "既然无法改变，算了。",
+            "那倒也是一个合理的解释。",
+            "大家一人一份，公平分配。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Cụm khẩu ngữ dùng để thừa nhận một phần ý kiến của người khác, thường mang sắc thái đồng tình có cân nhắc.",
+          "",
+          [
+            "jì rán wú fǎ gǎi biàn ， suàn le 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。",
+            "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, câu nào minh họa điểm ngữ pháp “算了”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "你得了，别再争了。",
+            "我们好不容易才取得进展。",
+            "既然无法改变，算了。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "算了 dùng để kết thúc tranh luận hoặc từ bỏ một việc vì cho rằng không cần tiếp tục.",
+          "",
+          [
+            "nǐ dé le ， bié zài zhēng le 。",
+            "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
+            "jì rán wú fǎ gǎi biàn ， suàn le 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Truyền thông và sự thật: phân tích khung diễn giải, kiểm chứng bằng chứng”, câu nào minh họa điểm ngữ pháp “得了”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "你得了，别再争了。",
+            "大家一人一份，公平分配。",
+            "那倒也是一个合理的解释。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "得了 trong khẩu ngữ có thể dùng để ngăn người khác tiếp tục nói/làm, thường mang sắc thái sốt ruột hoặc không đồng tình.",
+          "",
+          [
+            "nǐ dé le ， bié zài zhēng le 。",
+            "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。"
+          ]
         ]
       ],
       "writing": [
@@ -5009,19 +5138,21 @@
         "gùwèn",
         "guǎi",
         "guǎiwān"
-      ]
+      ],
+      "titlePinyin": "méitǐ xùshì yǔ shìshí pànduàn: kuàngjià fēnxī yǔ zhèngjù héyàn"
     },
     {
       "n": 6,
       "level": 6,
-      "title": "工作效率与组织文化",
-      "vi": "Phân tích hiệu quả và văn hóa tổ chức",
-      "theme": "Công việc và quản trị",
+      "title": "工作效率与组织文化：绩效制度与员工福祉",
+      "vi": "Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên",
+      "theme": "组织绩效与劳动福祉",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "综合产出、协作质量、员工健康与组织长期绩效进行评估。"
       ],
       "pronunciation": [
         [
@@ -5098,9 +5229,9 @@
           "lines": [
             [
               "研究员",
-              "评估“工作效率与组织文化”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“工作效率与组织文化：绩效制度与员工福祉”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -5127,9 +5258,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“工作效率与组织文化”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “gōngzuò xiàolǜ yǔ zǔzhī wénhuà”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“工作效率与组织文化：绩效制度与员工福祉”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -5156,9 +5287,9 @@
           "lines": [
             [
               "研究员",
-              "“工作效率与组织文化”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“gōngzuò xiàolǜ yǔ zǔzhī wénhuà” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“工作效率与组织文化：绩效制度与员工福祉”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -5182,24 +5313,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“工作效率与组织文化”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“工作效率与组织文化：绩效制度与员工福祉”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Vì sao đánh giá hiệu suất tổ chức còn phải quan tâm đến phúc lợi nhân viên?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Vì phúc lợi có thể thay thế hoàn toàn việc đo lường kết quả",
+          "Vì số giờ làm việc luôn phản ánh chính xác năng suất",
+          "Vì hiệu quả dài hạn chịu ảnh hưởng của điều kiện làm việc, hợp tác và sự ổn định nhân sự"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 2,
+        "why": "Hiệu quả bền vững không chỉ là sản lượng trước mắt mà còn phụ thuộc sức khỏe, hợp tác và khả năng giữ chân nhân sự.",
+        "py": "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“工作效率与组织文化”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "绩效评估与劳动福祉",
+        "zh": "评估“工作效率与组织文化：绩效制度与员工福祉”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "jìxiào pínggū yǔ láodòng fúzhǐ"
       },
       "recall": [
         [
@@ -5225,54 +5356,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Đánh giá hiệu quả của một tổ chức nên kết hợp nhóm chỉ số nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ số giờ làm việc của nhân viên",
+            "Chỉ doanh thu trong một quý",
+            "Kết quả, chất lượng hợp tác, phúc lợi và tính ổn định nhân sự"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          2,
+          "Hiệu quả tổ chức cần được nhìn nhận toàn diện, gồm kết quả và điều kiện duy trì hiệu quả dài hạn."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, câu nào minh họa điểm ngữ pháp “东一A，西一A”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "房间里东一堆，西一堆，十分凌乱。",
+            "截至目前为止，结果仍未公布。",
+            "不看不知道，一看吓一跳。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Mẫu này mô tả nhiều vật/điểm xuất hiện rải rác ở các nơi khác nhau, không tập trung.",
+          "",
+          [
+            "fáng jiān lǐ dōng yī duī ， xī yī duī ， shí fēn líng luàn 。",
+            "jié zhì mù qián wéi zhǐ ， jié guǒ réng wèi gōng bù 。",
+            "bù kàn bù zhī dào ， yī kàn xià yī tiào 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, câu nào minh họa điểm ngữ pháp “到……为止”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "怎么把责任推到我头上来了？",
+            "截至目前为止，结果仍未公布。",
+            "好你个聪明人，居然早就知道。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Cụm này xác định mốc kết thúc của một khoảng thời gian hoặc phạm vi; phần trước nêu mốc được tính đến.",
+          "",
+          [
+            "zěn me bǎ zé rèn tuī dào wǒ tóu shàng lái le ？",
+            "jié zhì mù qián wéi zhǐ ， jié guǒ réng wèi gōng bù 。",
+            "hǎo nǐ gè cōng míng rén ， jū rán zǎo jiù zhī dào 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, câu nào minh họa điểm ngữ pháp “X到Y头上来了”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "不看不知道，一看吓一跳。",
+            "房间里东一堆，西一堆，十分凌乱。",
+            "怎么把责任推到我头上来了？"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Cụm khẩu ngữ nhấn mạnh một trách nhiệm hoặc vấn đề bị đẩy sang cho người khác.",
+          "",
+          [
+            "bù kàn bù zhī dào ， yī kàn xià yī tiào 。",
+            "fáng jiān lǐ dōng yī duī ， xī yī duī ， shí fēn líng luàn 。",
+            "zěn me bǎ zé rèn tuī dào wǒ tóu shàng lái le ？"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Hiệu quả công việc: chế độ đánh giá và phúc lợi nhân viên”, câu nào minh họa điểm ngữ pháp “不X不……，一X……”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "不看不知道，一看吓一跳。",
+            "好你个聪明人，居然早就知道。",
+            "截至目前为止，结果仍未公布。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Mẫu này tạo đối lập giữa trạng thái chưa thực hiện và sự thay đổi rõ rệt sau khi hành động xảy ra.",
+          "",
+          [
+            "bù kàn bù zhī dào ， yī kàn xià yī tiào 。",
+            "hǎo nǐ gè cōng míng rén ， jū rán zǎo jiù zhī dào 。",
+            "jié zhì mù qián wéi zhǐ ， jié guǒ réng wèi gōng bù 。"
+          ]
         ]
       ],
       "writing": [
@@ -6012,19 +6167,21 @@
         "jīdòngchē",
         "jīxiè",
         "jīyù"
-      ]
+      ],
+      "titlePinyin": "gōngzuò xiàolǜ yǔ zǔzhī wénhuà: jìxiào zhìdù yǔ yuángōng fúzhǐ"
     },
     {
       "n": 7,
       "level": 6,
-      "title": "人口变化与公共服务",
-      "vi": "Thảo luận hệ quả của biến động dân số",
-      "theme": "Dân số và chính sách",
+      "title": "人口变化与公共服务：结构转型与供给可持续性",
+      "vi": "Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ",
+      "theme": "人口结构与公共服务",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "分析年龄结构变化对教育、医疗、养老及财政供给的影响。"
       ],
       "pronunciation": [
         [
@@ -6102,9 +6259,9 @@
           "lines": [
             [
               "研究员",
-              "评估“人口变化与公共服务”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“人口变化与公共服务：结构转型与供给可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -6131,9 +6288,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“人口变化与公共服务”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “rénkǒu biànhuà yǔ gōnggòng fúwù”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“人口变化与公共服务：结构转型与供给可持续性”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -6160,9 +6317,9 @@
           "lines": [
             [
               "研究员",
-              "“人口变化与公共服务”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“rénkǒu biànhuà yǔ gōnggòng fúwù” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“人口变化与公共服务：结构转型与供给可持续性”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -6186,24 +6343,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“人口变化与公共服务”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“人口变化与公共服务：结构转型与供给可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Chuyển đổi cơ cấu dân số tạo ra thách thức nào đối với dịch vụ công?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Nhu cầu của các nhóm tuổi thay đổi, ảnh hưởng năng lực cung ứng và tính bền vững tài chính",
+          "Nhu cầu dịch vụ công luôn giữ nguyên theo thời gian",
+          "Chỉ cần tăng số cơ sở mà không cần thay đổi phân bổ nhân lực"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "why": "Cơ cấu tuổi thay đổi làm thay đổi nhu cầu giáo dục, y tế, chăm sóc dài hạn và nguồn thu ngân sách.",
+        "py": "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“人口变化与公共服务”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "人口结构与服务承载",
+        "zh": "评估“人口变化与公共服务：结构转型与供给可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "rénkǒu jiégòu yǔ fúwù chéngzài"
       },
       "recall": [
         [
@@ -6229,54 +6386,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Khi dân số già đi, nhóm dịch vụ công nào thường cần được điều chỉnh đáng kể?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Y tế, chăm sóc dài hạn và nguồn lực tài chính cho an sinh",
+            "Chỉ dịch vụ giải trí cho khách du lịch",
+            "Chỉ hệ thống tuyển sinh đại học"
           ],
           0,
-          "文章强调综合分析与责任。"
+          "Thay đổi cơ cấu tuổi làm biến đổi nhu cầu chăm sóc sức khỏe, hỗ trợ dài hạn và phân bổ ngân sách."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, câu nào minh họa điểm ngữ pháp “早（也）不X，晚（也）不X”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "早也不通知，晚也不说明。",
+            "瞧你把事情说得多复杂。",
+            "输了就输了，关键是总结经验。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Mẫu này phê bình thời điểm hoặc cách xử lý không phù hợp, nhấn mạnh việc đáng lẽ phải làm nhưng lại không làm đúng lúc.",
+          "",
+          [
+            "zǎo yě bù tōng zhī ， wǎn yě bù shuō míng 。",
+            "qiáo nǐ bǎ shì qíng shuō dé duō fù zá 。",
+            "shū le jiù shū le ， guān jiàn shì zǒng jié jīng yàn 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, câu nào minh họa điểm ngữ pháp “看/瞧+把+宾语+X得”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "放着现成的机会不利用。",
+            "瞧你把事情说得多复杂。",
+            "这也不行，那也不行，怎么推进？"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Mẫu khẩu ngữ dùng 把 để nêu đối tượng rồi đánh giá kết quả/tình trạng mà hành động hoặc lời nói gây ra.",
+          "",
+          [
+            "fàng zhe xiàn chéng de jī huì bù lì yòng 。",
+            "qiáo nǐ bǎ shì qíng shuō dé duō fù zá 。",
+            "zhè yě bù xíng ， nà yě bù xíng ， zěn me tuī jìn ？"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, câu nào minh họa điểm ngữ pháp “放着X不Y”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "输了就输了，关键是总结经验。",
+            "早也不通知，晚也不说明。",
+            "放着现成的机会不利用。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Mẫu này phê bình việc bỏ qua một cơ hội/nguồn lực sẵn có mà không tận dụng.",
+          "",
+          [
+            "shū le jiù shū le ， guān jiàn shì zǒng jié jīng yàn 。",
+            "zǎo yě bù tōng zhī ， wǎn yě bù shuō míng 。",
+            "fàng zhe xiàn chéng de jī huì bù lì yòng 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Biến động dân số: chuyển đổi cơ cấu và tính bền vững của cung ứng dịch vụ”, câu nào minh họa điểm ngữ pháp “X了就X了”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "输了就输了，关键是总结经验。",
+            "这也不行，那也不行，怎么推进？",
+            "瞧你把事情说得多复杂。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Mẫu này chấp nhận sự việc đã xảy ra, thường hàm ý không thể thay đổi và nên tập trung vào bước tiếp theo.",
+          "",
+          [
+            "shū le jiù shū le ， guān jiàn shì zǒng jié jīng yàn 。",
+            "zhè yě bù xíng ， nà yě bù xíng ， zěn me tuī jìn ？",
+            "qiáo nǐ bǎ shì qíng shuō dé duō fù zá 。"
+          ]
         ]
       ],
       "writing": [
@@ -7016,19 +7197,21 @@
         "jǐngguān",
         "jǐngxiàng",
         "jǐnggào"
-      ]
+      ],
+      "titlePinyin": "rénkǒu biànhuà yǔ gōnggòng fúwù: jiégòu zhuǎnxíng yǔ gōngjǐ kě chíxùxìng"
     },
     {
       "n": 8,
       "level": 6,
-      "title": "消费选择与可持续性",
-      "vi": "Cân nhắc tiêu dùng và phát triển bền vững",
-      "theme": "Kinh tế đời sống",
+      "title": "消费选择与可持续性：供应链责任与绿色转型",
+      "vi": "Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh",
+      "theme": "绿色消费与供应链",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "评估产品全生命周期、供应链责任与资源消耗。"
       ],
       "pronunciation": [
         [
@@ -7104,9 +7287,9 @@
           "lines": [
             [
               "研究员",
-              "评估“消费选择与可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“消费选择与可持续性：供应链责任与绿色转型”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -7133,9 +7316,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“消费选择与可持续性”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “xiāofèi xuǎnzé yǔ kě chíxùxìng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“消费选择与可持续性：供应链责任与绿色转型”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -7162,9 +7345,9 @@
           "lines": [
             [
               "研究员",
-              "“消费选择与可持续性”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“xiāofèi xuǎnzé yǔ kě chíxùxìng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“消费选择与可持续性：供应链责任与绿色转型”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -7188,24 +7371,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“消费选择与可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“消费选择与可持续性：供应链责任与绿色转型”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Để đánh giá một lựa chọn tiêu dùng có bền vững hay không, cần xem xét những khâu nào?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Chỉ giá bán tại thời điểm mua",
+          "Vòng đời sản phẩm, trách nhiệm chuỗi cung ứng và mức tiêu hao tài nguyên",
+          "Chỉ bao bì bên ngoài mà không xem xét sản xuất và vận chuyển"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 1,
+        "why": "Tác động môi trường và xã hội cần được xem xét trên toàn bộ vòng đời sản phẩm và chuỗi cung ứng.",
+        "py": "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“消费选择与可持续性”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "绿色供应链与消费选择",
+        "zh": "评估“消费选择与可持续性：供应链责任与绿色转型”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "lǜsè gōngyìngliàn yǔ xiāofèi xuǎnzé"
       },
       "recall": [
         [
@@ -7231,54 +7414,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Đánh giá tác động của một sản phẩm cần truy xét đến phạm vi nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ thời điểm sản phẩm được bán",
+            "Từ nguyên liệu, sản xuất đến vận chuyển, sử dụng và thải bỏ",
+            "Chỉ hình thức bao bì bên ngoài"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          1,
+          "Đánh giá vòng đời sản phẩm tránh bỏ sót tác động ở các công đoạn trước và sau khi tiêu dùng."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, câu nào minh họa điểm ngữ pháp “X归X，Y归Y”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "理论归理论，实践归实践。",
+            "看你高兴的，像中了大奖一样。",
+            "这场大雨把道路冲坏了。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Mẫu này tách bạch hai khía cạnh hoặc hai phạm trù, nhấn mạnh không nên đánh đồng chúng.",
+          "",
+          [
+            "lǐ lùn guī lǐ lùn ， shí jiàn guī shí jiàn 。",
+            "kàn nǐ gāo xìng de ， xiàng zhōng le dà jiǎng yī yàng 。",
+            "zhè chǎng dà yǔ bǎ dào lù chōng huài le 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, câu nào minh họa điểm ngữ pháp “看你X的/瞧他X的”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "这件事把我累透了。",
+            "看你高兴的，像中了大奖一样。",
+            "方案被委员会一致通过了。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
+          "",
+          [
+            "zhè jiàn shì bǎ wǒ lèi tòu le 。",
+            "kàn nǐ gāo xìng de ， xiàng zhōng le dà jiǎng yī yàng 。",
+            "fāng àn bèi wěi yuán huì yí zhì tōng guò le 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, câu nào minh họa điểm ngữ pháp “动词/形容词+透了”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "这场大雨把道路冲坏了。",
+            "理论归理论，实践归实践。",
+            "这件事把我累透了。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "透了 đứng sau động từ/tính từ để nhấn mạnh mức độ đạt đến cực điểm.",
+          "",
+          [
+            "zhè chǎng dà yǔ bǎ dào lù chōng huài le 。",
+            "lǐ lùn guī lǐ lùn ， shí jiàn guī shí jiàn 。",
+            "zhè jiàn shì bǎ wǒ lèi tòu le 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Tiêu dùng bền vững: trách nhiệm chuỗi cung ứng và chuyển đổi xanh”, câu nào minh họa điểm ngữ pháp “非生物主语把字句”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "这场大雨把道路冲坏了。",
+            "方案被委员会一致通过了。",
+            "看你高兴的，像中了大奖一样。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Câu 把 có chủ ngữ là sự vật/sự kiện không phải con người, nhấn mạnh tác động của nó lên tân ngữ.",
+          "",
+          [
+            "zhè chǎng dà yǔ bǎ dào lù chōng huài le 。",
+            "fāng àn bèi wěi yuán huì yí zhì tōng guò le 。",
+            "kàn nǐ gāo xìng de ， xiàng zhōng le dà jiǎng yī yàng 。"
+          ]
         ]
       ],
       "writing": [
@@ -8018,19 +8225,21 @@
         "liánwǎng",
         "liánxiǎng",
         "liànjiē"
-      ]
+      ],
+      "titlePinyin": "xiāofèi xuǎnzé yǔ kě chíxùxìng: gōngyìngliàn zérèn yǔ lǜsè zhuǎnxíng"
     },
     {
       "n": 9,
       "level": 6,
-      "title": "文化遗产的当代表达",
-      "vi": "Đề xuất cách truyền đạt di sản",
-      "theme": "Văn hóa và sáng tạo",
+      "title": "文化遗产的当代表达：活态传承与社区参与",
+      "vi": "Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng",
+      "theme": "遗产保护与社区传承",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "比较静态保护与活态传承，提出社区共同参与的方案。"
       ],
       "pronunciation": [
         [
@@ -8105,9 +8314,9 @@
           "lines": [
             [
               "研究员",
-              "评估“文化遗产的当代表达”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “wénhuà yíchǎn de dāngdài biǎodá” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“文化遗产的当代表达：活态传承与社区参与”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -8134,9 +8343,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“文化遗产的当代表达”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “wénhuà yíchǎn de dāngdài biǎodá”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“文化遗产的当代表达：活态传承与社区参与”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -8163,9 +8372,9 @@
           "lines": [
             [
               "研究员",
-              "“文化遗产的当代表达”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“wénhuà yíchǎn de dāngdài biǎodá” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“文化遗产的当代表达：活态传承与社区参与”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -8189,24 +8398,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“文化遗产的当代表达”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“文化遗产的当代表达：活态传承与社区参与”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Làm thế nào để việc bảo tồn di sản không chỉ dừng ở trưng bày tĩnh?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Chỉ dựng biển giới thiệu và hạn chế cộng đồng tiếp cận",
+          "Chỉ tập trung vào hình thức bên ngoài của di tích",
+          "Đưa sự tham gia của cộng đồng, việc sử dụng liên tục và truyền thừa giữa các thế hệ vào kế hoạch"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “wénhuà yíchǎn de dāngdài biǎodá” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 2,
+        "why": "Di sản sống cần tiếp tục hiện diện trong sinh hoạt cộng đồng và được trao truyền qua thực hành.",
+        "py": "Pínggū “wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“文化遗产的当代表达”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “wénhuà yíchǎn de dāngdài biǎodá” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "遗产保护与活态传承",
+        "zh": "评估“文化遗产的当代表达：活态传承与社区参与”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "yíchǎn bǎohù yǔ huótài chuánchéng"
       },
       "recall": [
         [
@@ -8232,54 +8441,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Bảo tồn di sản sống cần đặt nhóm nào vào trung tâm của quá trình?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ khách tham quan trong các dịp lễ hội",
+            "Chỉ đơn vị quản lý di tích",
+            "Cộng đồng thực hành và các thế hệ tiếp nối"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          2,
+          "Cộng đồng lưu giữ thực hành văn hóa và truyền lại tri thức cho thế hệ sau."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, câu nào minh họa điểm ngữ pháp “要么……要么……”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "要么调整目标，要么增加资源。",
+            "虽有困难，但方向不能改变。",
+            "除非掌握证据，才可以下结论。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Cấu trúc đưa ra hai lựa chọn; thông thường người nói cho rằng cần chọn một trong hai.",
+          "",
+          [
+            "yào me tiáo zhěng mù biāo ， yào me zēng jiā zī yuán 。",
+            "suī yǒu kùn nán ， dàn fāng xiàng bù néng gǎi biàn 。",
+            "chú fēi zhǎng wò zhèng jù ， cái kě yǐ xià jié lùn 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, câu nào minh họa điểm ngữ pháp “虽……但/可/却/也……”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "凡是涉及安全的问题都要记录。",
+            "虽有困难，但方向不能改变。",
+            "除非及时修复，否则会扩大损失。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Cấu trúc nhượng bộ rút gọn: vế đầu thừa nhận trở ngại, vế sau nêu kết quả hoặc lập trường không bị thay đổi.",
+          "",
+          [
+            "fán shì shè jí ān quán de wèn tí dōu yào jì lù 。",
+            "suī yǒu kùn nán ， dàn fāng xiàng bù néng gǎi biàn 。",
+            "chú fēi jí shí xiū fù ， fǒu zé huì kuò dà sǔn shī 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, câu nào minh họa điểm ngữ pháp “凡是……都……”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "除非掌握证据，才可以下结论。",
+            "要么调整目标，要么增加资源。",
+            "凡是涉及安全的问题都要记录。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
+          "",
+          [
+            "chú fēi zhǎng wò zhèng jù ， cái kě yǐ xià jié lùn 。",
+            "yào me tiáo zhěng mù biāo ， yào me zēng jiā zī yuán 。",
+            "fán shì shè jí ān quán de wèn tí dōu yào jì lù 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Di sản văn hóa: truyền thừa sống và sự tham gia của cộng đồng”, câu nào minh họa điểm ngữ pháp “除非……才……”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "除非掌握证据，才可以下结论。",
+            "除非及时修复，否则会扩大损失。",
+            "虽有困难，但方向不能改变。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
+          "",
+          [
+            "chú fēi zhǎng wò zhèng jù ， cái kě yǐ xià jié lùn 。",
+            "chú fēi jí shí xiū fù ， fǒu zé huì kuò dà sǔn shī 。",
+            "suī yǒu kùn nán ， dàn fāng xiàng bù néng gǎi biàn 。"
+          ]
         ]
       ],
       "writing": [
@@ -9019,19 +9252,21 @@
         "nuǎnqì",
         "ǒuxiàng",
         "páichú"
-      ]
+      ],
+      "titlePinyin": "wénhuà yíchǎn de dāngdài biǎodá: huótài chuánchéng yǔ shèqū cānyù"
     },
     {
       "n": 10,
       "level": 6,
-      "title": "科研成果如何走向公众",
-      "vi": "Giải thích chuyển giao tri thức",
-      "theme": "Khoa học phổ thông",
+      "title": "科研成果如何走向公众：传播机制与成果转化",
+      "vi": "Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả",
+      "theme": "科研传播与成果转化",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "解释科研证据的不确定性，并设计公众理解与成果转化路径。"
       ],
       "pronunciation": [
         [
@@ -9108,9 +9343,9 @@
           "lines": [
             [
               "研究员",
-              "评估“科研成果如何走向公众”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“科研成果如何走向公众：传播机制与成果转化”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -9137,9 +9372,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“科研成果如何走向公众”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“科研成果如何走向公众：传播机制与成果转化”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -9166,9 +9401,9 @@
           "lines": [
             [
               "研究员",
-              "“科研成果如何走向公众”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“科研成果如何走向公众：传播机制与成果转化”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -9192,24 +9427,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“科研成果如何走向公众”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“科研成果如何走向公众：传播机制与成果转化”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Để kết quả nghiên cứu tạo ra giá trị công cộng, hoạt động truyền thông cần bổ sung điều gì?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Giúp công chúng hiểu bằng chứng, tham gia thảo luận và nhận biết giới hạn chuyển giao",
+          "Chỉ công bố kết quả mà không giải thích phương pháp",
+          "Đưa ra kết luận chắc chắn dù dữ liệu còn không đầy đủ"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "why": "Truyền thông khoa học cần giải thích bằng chứng và bất định để công chúng đánh giá, tham gia và sử dụng kết quả phù hợp.",
+        "py": "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“科研成果如何走向公众”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "科研传播与成果转化",
+        "zh": "评估“科研成果如何走向公众：传播机制与成果转化”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "kēyán chuánbō yǔ chéngguǒ zhuǎnhuà"
       },
       "recall": [
         [
@@ -9235,54 +9470,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Khi phổ biến kết quả nghiên cứu, điều nào cần được trình bày minh bạch?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Mức độ chắc chắn, giới hạn bằng chứng và khả năng ứng dụng",
+            "Chỉ kết quả thuận lợi cho giả thuyết",
+            "Chỉ tên thiết bị được sử dụng"
           ],
           0,
-          "文章强调综合分析与责任。"
+          "Nêu rõ giới hạn và mức độ chắc chắn giúp công chúng hiểu đúng ý nghĩa của kết quả nghiên cứu."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, câu nào minh họa điểm ngữ pháp “就算……也……”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "就算意见不同，也可以理性沟通。",
+            "请留下联系方式，以便后续确认。",
+            "大家准备充分，不料现场仍然出现变化。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
+          "",
+          [
+            "jiù suàn yì jiàn bù tóng ， yě kě yǐ lǐ xìng gōu tōng 。",
+            "qǐng liú xià lián xì fāng shì ， yǐ biàn hòu xù què rèn 。",
+            "dà jiā zhǔn bèi chōng fèn ， bù liào xiàn chǎng réng rán chū xiàn biàn huà 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, câu nào minh họa điểm ngữ pháp “以便”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "他的态度一时积极，一时消极。",
+            "请留下联系方式，以便后续确认。",
+            "问题不是能力不足，而是目标不清。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "以便 giới thiệu mục đích hoặc kết quả thuận lợi mà hành động trước đó hướng tới.",
+          "",
+          [
+            "tā de tài dù yī shí jī jí ， yī shí xiāo jí 。",
+            "qǐng liú xià lián xì fāng shì ， yǐ biàn hòu xù què rèn 。",
+            "wèn tí bú shì néng lì bù zú ， ér shì mù biāo bù qīng 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, câu nào minh họa điểm ngữ pháp “一时……一时……”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "大家准备充分，不料现场仍然出现变化。",
+            "就算意见不同，也可以理性沟通。",
+            "他的态度一时积极，一时消极。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Lặp 一时 để diễn tả trạng thái thay đổi luân phiên hoặc không ổn định theo từng lúc.",
+          "",
+          [
+            "dà jiā zhǔn bèi chōng fèn ， bù liào xiàn chǎng réng rán chū xiàn biàn huà 。",
+            "jiù suàn yì jiàn bù tóng ， yě kě yǐ lǐ xìng gōu tōng 。",
+            "tā de tài dù yī shí jī jí ， yī shí xiāo jí 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Đưa thành tựu nghiên cứu đến công chúng: cơ chế truyền thông và chuyển giao kết quả”, câu nào minh họa điểm ngữ pháp “不料与转折”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "大家准备充分，不料现场仍然出现变化。",
+            "问题不是能力不足，而是目标不清。",
+            "请留下联系方式，以便后续确认。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "不料 tạo bước ngoặt bất ngờ, cho biết diễn biến thực tế trái với dự đoán hoặc chuẩn bị trước đó.",
+          "",
+          [
+            "dà jiā zhǔn bèi chōng fèn ， bù liào xiàn chǎng réng rán chū xiàn biàn huà 。",
+            "wèn tí bú shì néng lì bù zú ， ér shì mù biāo bù qīng 。",
+            "qǐng liú xià lián xì fāng shì ， yǐ biàn hòu xù què rèn 。"
+          ]
         ]
       ],
       "writing": [
@@ -10022,19 +10281,21 @@
         "quèlì",
         "qúnzhòng",
         "ránliào"
-      ]
+      ],
+      "titlePinyin": "kēyán chéngguǒ rúhé zǒuxiàng gōngzhòng: chuánbō jīzhì yǔ chéngguǒ zhuǎnhuà"
     },
     {
       "n": 11,
       "level": 6,
-      "title": "网络社区与公共讨论",
-      "vi": "Đưa quan điểm về tranh luận trực tuyến",
-      "theme": "Cộng đồng số",
+      "title": "网络社区与公共讨论：算法推荐与平台治理",
+      "vi": "Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng",
+      "theme": "平台治理与公共理性",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "评估推荐机制对信息多样性、群体极化及公共理性的影响。"
       ],
       "pronunciation": [
         [
@@ -10110,9 +10371,9 @@
           "lines": [
             [
               "研究员",
-              "评估“网络社区与公共讨论”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“网络社区与公共讨论：算法推荐与平台治理”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -10139,9 +10400,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“网络社区与公共讨论”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “wǎngluò shèqū yǔ gōnggòng tǎolùn”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“网络社区与公共讨论：算法推荐与平台治理”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -10168,9 +10429,9 @@
           "lines": [
             [
               "研究员",
-              "“网络社区与公共讨论”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“wǎngluò shèqū yǔ gōnggòng tǎolùn” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“网络社区与公共讨论：算法推荐与平台治理”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -10194,24 +10455,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“网络社区与公共讨论”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“网络社区与公共讨论：算法推荐与平台治理”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi thuật toán nền tảng tác động đến thảo luận công cộng, vì sao cần quy tắc minh bạch?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Để nền tảng có thể thay thế mọi quyết định của người dùng",
+          "Để nhận diện thiên lệch đề xuất, bảo vệ đa dạng quan điểm và xác định trách nhiệm",
+          "Để loại bỏ toàn bộ ý kiến trái chiều khỏi thảo luận"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 1,
+        "why": "Minh bạch giúp xem xét cách nội dung được phân phối, nhận diện thiên lệch và xác định trách nhiệm của nền tảng.",
+        "py": "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“网络社区与公共讨论”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "算法推荐与公共讨论",
+        "zh": "评估“网络社区与公共讨论：算法推荐与平台治理”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "suànfǎ tuījiàn yǔ gōnggòng tǎolùn"
       },
       "recall": [
         [
@@ -10237,54 +10498,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Để giảm thiên lệch của hệ thống đề xuất, nền tảng nên ưu tiên biện pháp nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Tăng tốc đăng bài mà không đánh giá hệ quả",
+            "Công khai tiêu chí và kiểm toán tác động phân phối nội dung",
+            "Ẩn toàn bộ thuật toán khỏi mọi hình thức giám sát"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          1,
+          "Minh bạch tiêu chí và kiểm toán giúp nhận diện thiên lệch trong cách nội dung được phân phối."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, câu nào minh họa điểm ngữ pháp “超—、多—、反—、无—、亚—、准—”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "这是一种超出预期的现象。",
+            "这种变化具有长期性。",
+            "一串钥匙掉在地上。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
+          "",
+          [
+            "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
+            "yī chuàn yào shi diào zài dì shàng 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, câu nào minh họa điểm ngữ pháp “—化、—式、—型、—性”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "人家已经把材料交上去了。",
+            "这种变化具有长期性。",
+            "经过一番讨论，双方达成了共识。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Các hậu tố này kết hợp với từ gốc để tạo danh từ hoặc tính từ chỉ quá trình biến đổi, kiểu loại hay tính chất; nghĩa cụ thể phụ thuộc từ gốc.",
+          "",
+          [
+            "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
+            "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, câu nào minh họa điểm ngữ pháp “人家”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "一串钥匙掉在地上。",
+            "这是一种超出预期的现象。",
+            "人家已经把材料交上去了。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "人家 có thể chỉ người khác, người ta, hoặc dùng trong khẩu ngữ để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp.",
+          "",
+          [
+            "yī chuàn yào shi diào zài dì shàng 。",
+            "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
+            "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Cộng đồng mạng: thuật toán đề xuất và quản trị nền tảng”, câu nào minh họa điểm ngữ pháp “串、滴、枝、扇、卷”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "一串钥匙掉在地上。",
+            "经过一番讨论，双方达成了共识。",
+            "这种变化具有长期性。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
+          "",
+          [
+            "yī chuàn yào shi diào zài dì shàng 。",
+            "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
+            "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。"
+          ]
         ]
       ],
       "writing": [
@@ -11024,19 +11309,21 @@
         "shìlì",
         "shìdù",
         "shìyí"
-      ]
+      ],
+      "titlePinyin": "wǎngluò shèqū yǔ gōnggòng tǎolùn: suànfǎ tuījiàn yǔ píngtái zhìlǐ"
     },
     {
       "n": 12,
       "level": 6,
-      "title": "迁移、身份与归属",
-      "vi": "Phân tích trải nghiệm di chuyển và thuộc về",
-      "theme": "Xã hội và bản sắc",
+      "title": "迁移、身份与归属：社会融入与身份协商",
+      "vi": "Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính",
+      "theme": "人口迁移与社会融入",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "分析迁移背景、制度门槛与社会网络对融入过程的影响。"
       ],
       "pronunciation": [
         [
@@ -11109,9 +11396,9 @@
           "lines": [
             [
               "研究员",
-              "评估“迁移、身份与归属”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “qiānyí, shēnfèn yǔ guīshǔ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“迁移、身份与归属：社会融入与身份协商”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -11138,9 +11425,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“迁移、身份与归属”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “qiānyí, shēnfèn yǔ guīshǔ”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“迁移、身份与归属：社会融入与身份协商”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -11167,9 +11454,9 @@
           "lines": [
             [
               "研究员",
-              "“迁移、身份与归属”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“qiānyí, shēnfèn yǔ guīshǔ” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“迁移、身份与归属：社会融入与身份协商”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -11193,24 +11480,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“迁移、身份与归属”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“迁移、身份与归属：社会融入与身份协商”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi đánh giá quá trình hòa nhập của người di cư, cần chú ý những yếu tố nào?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Chỉ nơi sinh của một người",
+          "Chỉ số lượng người chuyển đến trong một năm",
+          "Việc làm, giáo dục, dịch vụ ngôn ngữ và cảm nhận về bản sắc"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “qiānyí, shēnfèn yǔ guīshǔ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 2,
+        "why": "Hòa nhập phụ thuộc nhiều chiều: việc làm, tiếp cận dịch vụ, mạng lưới xã hội và bản sắc.",
+        "py": "Pínggū “qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“迁移、身份与归属”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “qiānyí, shēnfèn yǔ guīshǔ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "迁移经验与社会融入",
+        "zh": "评估“迁移、身份与归属：社会融入与身份协商”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "qiānyí jīngyàn yǔ shèhuì róngrù"
       },
       "recall": [
         [
@@ -11236,54 +11523,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Để đánh giá sự hòa nhập xã hội, dữ liệu nào có ý nghĩa nhất?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ số lượng người chuyển đến trong một năm",
+            "Chỉ quê quán ban đầu của người di cư",
+            "Khả năng tiếp cận việc làm, dịch vụ công và mạng lưới xã hội"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          2,
+          "Hòa nhập là quá trình nhiều chiều, cần đánh giá cơ hội thực tế và khả năng tham gia xã hội."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, câu nào minh họa điểm ngữ pháp “特、异常、较为”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "这个解释较为合理。",
+            "参加者大都同意这个方案。",
+            "工作人员再三提醒风险。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
+          "",
+          [
+            "zhè ge jiě shì jiào wéi hé lǐ 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, câu nào minh họa điểm ngữ pháp “净、一同、大都”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "他一向重视证据。",
+            "参加者大都同意这个方案。",
+            "她不禁想起那段经历。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
+          "",
+          [
+            "tā yí xiàng zhòng shì zhèng jù 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
+            "tā bù jīn xiǎng qǐ nà duàn jīng lì 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, câu nào minh họa điểm ngữ pháp “一时、不时、仍旧、依旧、一向”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "工作人员再三提醒风险。",
+            "这个解释较为合理。",
+            "他一向重视证据。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
+          "",
+          [
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
+            "zhè ge jiě shì jiào wéi hé lǐ 。",
+            "tā yí xiàng zhòng shì zhèng jù 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Di cư và bản sắc: hòa nhập xã hội và thương lượng căn tính”, câu nào minh họa điểm ngữ pháp “一再、再三”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "工作人员再三提醒风险。",
+            "她不禁想起那段经历。",
+            "参加者大都同意这个方案。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Các phó từ này nhấn mạnh hành động được thực hiện lặp đi lặp lại; thường đứng trước động từ.",
+          "",
+          [
+            "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
+            "tā bù jīn xiǎng qǐ nà duàn jīng lì 。",
+            "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。"
+          ]
         ]
       ],
       "writing": [
@@ -12023,19 +12334,21 @@
         "tòulù",
         "tòumíng",
         "tūfā"
-      ]
+      ],
+      "titlePinyin": "qiānyí, shēnfèn yǔ guīshǔ: shèhuì róngrù yǔ shēnfèn xiéshāng"
     },
     {
       "n": 13,
       "level": 6,
-      "title": "风险沟通与危机管理",
-      "vi": "Thực hành truyền đạt trong khủng hoảng",
-      "theme": "Quản trị rủi ro",
+      "title": "风险沟通与危机管理：预警机制与应急协同",
+      "vi": "Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó",
+      "theme": "风险预警与应急管理",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "建立风险识别、信息披露、应急响应与事后问责的关联。"
       ],
       "pronunciation": [
         [
@@ -12108,9 +12421,9 @@
           "lines": [
             [
               "研究员",
-              "评估“风险沟通与危机管理”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“风险沟通与危机管理：预警机制与应急协同”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -12137,9 +12450,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“风险沟通与危机管理”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“风险沟通与危机管理：预警机制与应急协同”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -12166,9 +12479,9 @@
           "lines": [
             [
               "研究员",
-              "“风险沟通与危机管理”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“fēngxiǎn gōutōng yǔ wēijī guǎnlǐ” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“风险沟通与危机管理：预警机制与应急协同”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -12192,24 +12505,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“风险沟通与危机管理”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“风险沟通与危机管理：预警机制与应急协同”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi khủng hoảng xảy ra, nguyên tắc quan trọng nhất của truyền thông rủi ro là gì?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Công bố thông tin có thể kiểm chứng kịp thời, nêu rõ điều chưa chắc chắn và hướng dẫn hành động",
+          "Chỉ phát thông báo khi mọi dữ kiện đã hoàn toàn chắc chắn",
+          "Giảm nhẹ mọi rủi ro để tránh gây chú ý"
         ],
         "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "why": "Thông tin kịp thời, có thể kiểm chứng và nêu rõ bất định giúp công chúng lựa chọn hành động phù hợp.",
+        "py": "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“风险沟通与危机管理”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "危机预警与应急协同",
+        "zh": "评估“风险沟通与危机管理：预警机制与应急协同”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "wēijī yùjǐng yǔ yìngjí xiétóng"
       },
       "recall": [
         [
@@ -12235,54 +12548,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Một thông báo cảnh báo khủng hoảng đáng tin cậy cần có những nội dung nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Nguồn xác minh, mức độ bất định và hướng dẫn hành động",
+            "Chỉ thông điệp trấn an không kèm dữ kiện",
+            "Dự đoán chắc chắn dù chưa có bằng chứng"
           ],
           0,
-          "文章强调综合分析与责任。"
+          "Thông tin cảnh báo cần cho biết căn cứ, giới hạn hiểu biết và hành động phù hợp."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, câu nào minh họa điểm ngữ pháp “未必”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "表面平静未必没有问题。",
+            "我们总算找到了可行方案。",
+            "因设备故障，实验暂停。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "Mẫu này biểu thị phán đoán chưa khẳng định hoặc kết quả không nhất thiết xảy ra; không nên dịch thành phủ định tuyệt đối.",
+          "",
+          [
+            "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, câu nào minh họa điểm ngữ pháp “恰好、倒是、干脆、明明、总算”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "至于细节，留待下次讨论。",
+            "我们总算找到了可行方案。",
+            "除特殊情况外，会议照常举行。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
+          "",
+          [
+            "zhì yú xì jié ， liú dài xià cì tǎo lùn 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
+            "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, câu nào minh họa điểm ngữ pháp “于、至于”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "因设备故障，实验暂停。",
+            "表面平静未必没有问题。",
+            "至于细节，留待下次讨论。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
+          "",
+          [
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
+            "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
+            "zhì yú xì jié ， liú dài xià cì tǎo lùn 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Truyền thông rủi ro: cơ chế cảnh báo sớm và phối hợp ứng phó”, câu nào minh họa điểm ngữ pháp “因”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "因设备故障，实验暂停。",
+            "除特殊情况外，会议照常举行。",
+            "我们总算找到了可行方案。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Cấu trúc này nêu nguyên nhân. Xác định thành phần chỉ nguyên nhân và kết quả để tránh đảo sai quan hệ logic.",
+          "",
+          [
+            "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
+            "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。",
+            "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。"
+          ]
         ]
       ],
       "writing": [
@@ -13022,19 +13359,21 @@
         "xiàngqí",
         "xiāochú",
         "xiāodú"
-      ]
+      ],
+      "titlePinyin": "fēngxiǎn gōutōng yǔ wēijī guǎnlǐ: yùjǐng jīzhì yǔ yìngjí xiétóng"
     },
     {
       "n": 14,
       "level": 6,
-      "title": "个人选择与长期规划",
-      "vi": "So sánh lựa chọn ngắn hạn/dài hạn",
-      "theme": "Đời sống và tương lai",
+      "title": "个人选择与长期规划：代际责任与未来评估",
+      "vi": "Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai",
+      "theme": "代际责任与长期决策",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "比较当代收益与未来成本，说明跨代公平的评价标准。"
       ],
       "pronunciation": [
         [
@@ -13110,9 +13449,9 @@
           "lines": [
             [
               "研究员",
-              "评估“个人选择与长期规划”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“个人选择与长期规划：代际责任与未来评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -13139,9 +13478,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“个人选择与长期规划”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “gèrén xuǎnzé yǔ chángqī guīhuà”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“个人选择与长期规划：代际责任与未来评估”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -13168,9 +13507,9 @@
           "lines": [
             [
               "研究员",
-              "“个人选择与长期规划”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“gèrén xuǎnzé yǔ chángqī guīhuà” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“个人选择与长期规划：代际责任与未来评估”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -13194,24 +13533,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“个人选择与长期规划”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“个人选择与长期规划：代际责任与未来评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi so sánh các phương án hoạch định dài hạn, vì sao phải tính đến tác động liên thế hệ?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Vì lợi ích ngắn hạn luôn tương đương với lợi ích dài hạn",
+          "Vì lựa chọn hiện tại có thể chuyển chi phí và cơ hội sang các thế hệ tương lai",
+          "Vì thế hệ tương lai không chịu ảnh hưởng từ quyết định hiện tại"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 1,
+        "why": "Quyết định hiện tại có thể tạo ra chi phí, rủi ro và cơ hội khác nhau cho các thế hệ về sau.",
+        "py": "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“个人选择与长期规划”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "代际公平与长期选择",
+        "zh": "评估“个人选择与长期规划：代际责任与未来评估”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "dàijì gōngpíng yǔ chángqī xuǎnzé"
       },
       "recall": [
         [
@@ -13237,54 +13576,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Một quyết định có trách nhiệm liên thế hệ cần cân nhắc điều gì?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Chỉ chi phí phát sinh trong năm nay",
+            "Cách lợi ích và chi phí được phân bổ cho hiện tại và tương lai",
+            "Chỉ lợi ích của nhóm ra quyết định"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          1,
+          "Công bằng liên thế hệ yêu cầu đánh giá lợi ích hiện tại lẫn nghĩa vụ để lại cho tương lai."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, câu nào minh họa điểm ngữ pháp “不料”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "他本来准备出发，不料突然下雨。",
+            "这是我们所关心的问题。",
+            "你留在这里也好，先回去也好。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "不料 giới thiệu kết quả bất ngờ trái với dự tính trước đó; thường đứng trước sự việc ngoài dự đoán.",
+          "",
+          [
+            "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, câu nào minh họa điểm ngữ pháp “所”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "别急嘛，问题总能解决。",
+            "这是我们所关心的问题。",
+            "他左思右想，仍然没有决定。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "所 đứng trước động từ trong văn viết để tạo cụm danh từ chỉ đối tượng hoặc nội dung được thực hiện/quan tâm.",
+          "",
+          [
+            "bié jí ma ， wèn tí zǒng néng jiě jué 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
+            "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, câu nào minh họa điểm ngữ pháp “啦、嘛”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "你留在这里也好，先回去也好。",
+            "他本来准备出发，不料突然下雨。",
+            "别急嘛，问题总能解决。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
+          "",
+          [
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
+            "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
+            "bié jí ma ， wèn tí zǒng néng jiě jué 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Lựa chọn dài hạn: trách nhiệm liên thế hệ và đánh giá tương lai”, câu nào minh họa điểm ngữ pháp “也好”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "你留在这里也好，先回去也好。",
+            "他左思右想，仍然没有决定。",
+            "这是我们所关心的问题。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
+          "",
+          [
+            "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
+            "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。",
+            "zhè shì wǒ men suǒ guān xīn de wèn tí 。"
+          ]
         ]
       ],
       "writing": [
@@ -14024,19 +14387,21 @@
         "yíhuò",
         "yǐbiàn",
         "yǐmiǎn"
-      ]
+      ],
+      "titlePinyin": "gèrén xuǎnzé yǔ chángqī guīhuà: dàijì zérèn yǔ wèilái pínggū"
     },
     {
       "n": 15,
       "level": 6,
-      "title": "从争议到共识",
-      "vi": "Tổng hợp lập luận và đạt đồng thuận",
-      "theme": "Lập luận và thương lượng",
+      "title": "从争议到共识：冲突调解与利益平衡",
+      "vi": "Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích",
+      "theme": "冲突调解与公共协商",
       "goals": [
-        "理解并概括复杂议题的中心论点与证据。",
-        "能用让步、条件、因果和转折结构表达立场。",
-        "能比较不同方案的长期影响与现实约束。",
-        "能在正式交流中追问、回应并提出可执行建议。"
+        "能够综合多源材料，辨析论点、隐含前提与证据可靠性。",
+        "能够运用多层让步、递进、假设与因果关系展开严谨论证。",
+        "能够评估方案中的利益分配、执行成本及中长期影响。",
+        "能够在正式辩论中回应反方观点，并提出有证据支撑的折中方案。",
+        "识别争议各方的核心利益，设计可执行的调解和共识机制。"
       ],
       "pronunciation": [
         [
@@ -14114,9 +14479,9 @@
           "lines": [
             [
               "研究员",
-              "评估“从争议到共识”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
-              "Pínggū “cóng zhēngyì dào gòngshí” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "评估“从争议到共识：冲突调解与利益平衡”不能停留在目标宣示，还须追问制度如何分配成本与收益。",
+              "Pínggū “cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì.",
+              "Khi đánh giá “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích."
             ],
             [
               "记者",
@@ -14143,9 +14508,9 @@
           "lines": [
             [
               "研究员",
-              "谈到“从争议到共识”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
-              "Tándào “cóng zhēngyì dào gòngshí”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "谈到“从争议到共识：冲突调解与利益平衡”，真正棘手的并非原则本身，而是原则之间发生冲突时如何取舍。",
+              "Tándào “cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng”, zhēnzhèng jíshǒu de bìngfēi yuánzé běnshēn, ér shì yuánzé zhījiān fāshēng chōngtū shí rúhé qǔshě.",
+              "Khi bàn về “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, điểm khó nhất không nằm ở bản thân các nguyên tắc, mà là lựa chọn khi chúng xung đột với nhau."
             ],
             [
               "记者",
@@ -14172,9 +14537,9 @@
           "lines": [
             [
               "研究员",
-              "“从争议到共识”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
-              "“cóng zhēngyì dào gòngshí” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
-              "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm."
+              "“从争议到共识：冲突调解与利益平衡”的成效应当接受长期追踪，而不能仅凭短期指标下结论。",
+              "“cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng” de chéngxiào yīngdāng jiēshòu chángqī zhuīzōng, ér bù néng jǐn píng duǎnqī zhǐbiāo xià jiélùn.",
+              "Hiệu quả của “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích” cần được theo dõi dài hạn, thay vì kết luận chỉ dựa trên các chỉ số ngắn hạn."
             ],
             [
               "记者",
@@ -14198,24 +14563,24 @@
         }
       ],
       "listening": {
-        "zh": "评估“从争议到共识”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "question": "Theo đoạn nghe, vì sao cần công khai bằng chứng và quy tắc thực hiện được?",
+        "zh": "评估“从争议到共识：冲突调解与利益平衡”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "question": "Khi các bên có lợi ích xung đột, yếu tố nào giúp hình thành đồng thuận công cộng bền vững?",
         "options": [
-          "Vì các nhóm có lợi ích và ràng buộc khác nhau",
-          "Vì không cần phân tích số liệu",
-          "Vì chỉ cần tăng chi phí"
+          "Để một bên tự quyết định mà không cần giải trình",
+          "Tránh nêu rõ điểm bất đồng và giới hạn của từng phương án",
+          "Nền tảng sự kiện có thể kiểm chứng và quy trình thương lượng được các bên chấp nhận"
         ],
-        "answer": 0,
-        "why": "Người nói đề cập xung đột lợi ích, chi phí và nhu cầu dựa trên bằng chứng.",
-        "py": "Pínggū “cóng zhēngyì dào gòngshí” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
+        "answer": 2,
+        "why": "Đồng thuận bền vững cần dựa trên dữ kiện có thể kiểm tra và quy trình thương lượng minh bạch.",
+        "py": "Pínggū “cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai."
       },
       "reading": {
-        "title": "访谈与界定问题",
-        "zh": "评估“从争议到共识”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
-        "py": "Pínggū “cóng zhēngyì dào gòngshí” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
-        "vi": "Khi xem xét chủ đề bài học, cần đánh giá cả cách phân bổ chi phí, lợi ích và trách nhiệm. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
-        "titlePinyin": ""
+        "title": "争议调解与利益平衡",
+        "zh": "评估“从争议到共识：冲突调解与利益平衡”不能停留在目标宣示，还须追问制度如何分配成本与收益。 尤其需要检视那些在统计结果中容易被忽略的少数群体。 若缺乏公开、可复核的数据，再完整的论证也难以建立信任。 所以我们应把问责机制与定期评估同时纳入实施框架。",
+        "py": "Pínggū “cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng” bù néng tíngliú zài mùbiāo xuānshì, hái xū zhuīwèn zhìdù rúhé fēnpèi chéngběn yǔ shōuyì. Yóuqí xūyào jiǎnshì nàxiē zài tǒngjì jiéguǒ zhōng róngyì bèi hūlüè de shǎoshù qúntǐ. Ruò quēfá gōngkāi, kě fùhé de shùjù, zài wánzhěng de lùnzhèng yě nányǐ jiànlì xìnrèn. Suǒyǐ wǒmen yīng bǎ wènzé jīzhì yǔ dìngqī pínggū tóngshí nàrù shíshī kuàngjià.",
+        "vi": "Khi đánh giá “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, không thể chỉ dừng ở việc nêu mục tiêu; cần xem xét cách thể chế phân bổ chi phí và lợi ích. Đặc biệt cần xem xét những nhóm thiểu số dễ bị bỏ qua trong kết quả thống kê. Nếu thiếu dữ liệu công khai và có thể kiểm tra lại, lập luận dù hoàn chỉnh cũng khó tạo dựng niềm tin. Vì thế cần đưa cơ chế giải trình và đánh giá định kỳ vào cùng một khuôn khổ triển khai.",
+        "titlePinyin": "zhēngyì tiáojiě yǔ lìyì pínghéng"
       },
       "recall": [
         [
@@ -14241,54 +14606,78 @@
       ],
       "quiz": [
         [
-          "文段的核心观点是什么？",
+          "Thương lượng để đạt đồng thuận nên bắt đầu từ bước nào?",
           [
-            "要兼顾效率、责任与长期影响",
-            "只追求短期收益",
-            "拒绝所有新变化"
+            "Xóa bỏ khác biệt bằng khẩu hiệu chung",
+            "Để một bên tự quyết định thay cho các bên còn lại",
+            "Xác định sự kiện có thể kiểm chứng và lợi ích cốt lõi của các bên"
           ],
-          0,
-          "文章强调综合分析与责任。"
+          2,
+          "Đàm phán hiệu quả cần làm rõ sự kiện và nhu cầu cốt lõi trước khi tìm phương án dung hòa."
         ],
         [
-          "“未必”在语境中表示什么？",
+          "Trong bài “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, câu nào minh họa điểm ngữ pháp “好（不）容易”?",
           [
-            "不一定",
-            "一定",
-            "已经"
+            "我们好不容易才取得进展。",
+            "那倒也是一个合理的解释。",
+            "你得了，别再争了。"
           ],
           0,
-          "未必表示可能不是这样。"
+          "好不容易 nhấn mạnh phải trải qua khó khăn hoặc chờ đợi mới đạt được kết quả.",
+          "",
+          [
+            "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。",
+            "nǐ dé le ， bié zài zhēng le 。"
+          ]
         ],
         [
-          "哪项最符合文段的建议？",
+          "Trong bài “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, câu nào minh họa điểm ngữ pháp “那倒（也）是”?",
           [
-            "建立透明规则并结合证据",
-            "只凭情绪作决定",
-            "完全不考虑成本"
+            "既然无法改变，算了。",
+            "那倒也是一个合理的解释。",
+            "大家一人一份，公平分配。"
           ],
-          0,
-          "文章提出规则、证据和实践检验。"
+          1,
+          "Cụm khẩu ngữ dùng để thừa nhận một phần ý kiến của người khác, thường mang sắc thái đồng tình có cân nhắc.",
+          "",
+          [
+            "jì rán wú fǎ gǎi biàn ， suàn le 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。",
+            "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。"
+          ]
         ],
         [
-          "下列哪句使用“除非……否则”正确？",
+          "Trong bài “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, câu nào minh họa điểm ngữ pháp “算了”?",
           [
-            "除非及时修复，否则损失会扩大。",
-            "除非及时修复，所以损失会扩大。",
-            "除非及时修复，但是损失会扩大。"
+            "你得了，别再争了。",
+            "我们好不容易才取得进展。",
+            "既然无法改变，算了。"
           ],
-          0,
-          "该结构表示条件与否定结果。"
+          2,
+          "算了 dùng để kết thúc tranh luận hoặc từ bỏ một việc vì cho rằng không cần tiếp tục.",
+          "",
+          [
+            "nǐ dé le ， bié zài zhēng le 。",
+            "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
+            "jì rán wú fǎ gǎi biàn ， suàn le 。"
+          ]
         ],
         [
-          "面对分歧，文段建议怎样做？",
+          "Trong bài “Từ tranh luận đến đồng thuận: hòa giải xung đột và cân bằng lợi ích”, câu nào minh họa điểm ngữ pháp “得了”?",
           [
-            "承认差异并协商优先顺序",
-            "回避差异",
-            "让一方单独决定"
+            "你得了，别再争了。",
+            "大家一人一份，公平分配。",
+            "那倒也是一个合理的解释。"
           ],
           0,
-          "对话和阅读都强调协商。"
+          "得了 trong khẩu ngữ có thể dùng để ngăn người khác tiếp tục nói/làm, thường mang sắc thái sốt ruột hoặc không đồng tình.",
+          "",
+          [
+            "nǐ dé le ， bié zài zhēng le 。",
+            "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。",
+            "nà dào yě shì yí gè hé lǐ de jiě shì 。"
+          ]
         ]
       ],
       "writing": [
@@ -15028,7 +15417,8 @@
         "zhēnglùn",
         "zhēngyì",
         "zhēngqiú"
-      ]
+      ],
+      "titlePinyin": "cóng zhēngyì dào gòngshí: chōngtū tiáojiě yǔ lìyì pínghéng"
     }
   ]
 }
