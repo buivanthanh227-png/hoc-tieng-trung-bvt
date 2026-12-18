@@ -166,7 +166,7 @@ test('New HSK 1 lessons provide audio, handwriting, live recall and graded liste
   assert.ok(script.includes('currentRecall[Number(input.dataset.recall)][1]'));
   assert.ok(script.includes('currentQuiz[Number(a.closest'));
   assert.ok(script.includes('data-open-lesson'));
-  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261218-academic-qa'"));
+  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261218-remediation-a'"));
 });
 test('All lesson data is stored separately from protected HSK source snapshots', () => {
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
