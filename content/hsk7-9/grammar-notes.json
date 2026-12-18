@@ -1,0 +1,538 @@
+{
+ "460": {
+  "usage": "Dùng 后— trước danh từ chỉ thời kỳ để nói giai đoạn sau một mốc (后奥运时代); 亲— tạo từ chỉ quan hệ gần gũi (亲华, 亲历).",
+  "error": "Không dùng 后— như trạng từ đứng một mình; 后奥运时代 là cụm danh từ, không viết 后了奥运."
+ },
+ "461": {
+  "usage": "Gắn hậu tố vào gốc từ để tạo danh từ trừu tượng: 价值观 (quan niệm giá trị), 赌鬼 (con bạc), 教育界 (giới giáo dục), 显然 (rõ ràng), 文坛 (văn đàn), 人为 (do con người), 学制 (chế độ học).",
+  "error": "Không tự ghép hậu tố với động từ không phù hợp, ví dụ 吃界, 跑坛 đều sai; —然 thường đi với hình dung từ, không đi với danh từ."
+ },
+ "462": {
+  "usage": "Nhóm từ văn viết: 并非 (không phải), 免不了 (không tránh khỏi), 所谓 (cái gọi là), 予以 (dành cho), 有所 (có phần). Đặt trước động từ hoặc tính từ làm vị ngữ.",
+  "error": "Không dùng 并非 như 不: 并非好 là sai, phải là 并不好 hoặc 并非好事. 予以 cần tân ngữ: 予以表扬, không nói 予以他表扬."
+ },
+ "463": {
+  "usage": "我 trong văn viết học thuật có thể chỉ tác giả hoặc nhóm tác giả (我们认为…), mang tính khiêm nhường và khách quan hơn 本人.",
+  "error": "Trong bài luận không nên lặp 我觉得 quá nhiều; dùng 笔者认为/本文认为 để giữ văn phong học thuật."
+ },
+ "464": {
+  "usage": "彼 (kia, đó) và 兹 (nay) là đại từ văn ngôn; 这么着 nghĩa là “làm thế này”. Dùng trong văn bản trang trọng hoặc hồi chỉ.",
+  "error": "Không dùng 彼 thay 那 trong khẩu ngữ hằng ngày; 彼时 là “lúc đó”, không phải “người kia”."
+ },
+ "465": {
+  "usage": "何 (gì, nào) và 怎么着 (thế nào) dùng trong câu hỏi tu từ văn viết: 何乐而不为, 你打算怎么着?",
+  "error": "Không dịch 何 thành “hà” trong mọi ngữ cảnh; 何必 là “việc gì phải”, không phải “sông nào”."
+ },
+ "466": {
+  "usage": "若干 đứng trước danh từ đếm được, nghĩa là “một số, vài” trong văn bản hành chính, khoa học.",
+  "error": "Không dùng 若干 với danh từ không đếm được kiểu 若干水; cũng không thêm 的 bắt buộc: 若干问题 tự nhiên hơn 若干的问题."
+ },
+ "467": {
+  "usage": "Lượng từ cấp cao: 一幢楼 (một tòa nhà), 一枚邮票 (một con tem), 一缕阳光 (một tia nắng), 一丸药 (một viên thuốc), 一则新闻 (một tin), 一宗交易 (một giao dịch).",
+  "error": "Không dùng 个 thay mọi lượng từ này trong văn viết; 一则 chỉ dùng cho tin/bài, không dùng cho người."
+ },
+ "468": {
+  "usage": "通 làm động lượng từ sau động từ, nhấn mạnh hành động diễn ra một lượt trọn vẹn: 说了一通, 骂了一通.",
+  "error": "Không dùng 通 cho hành động ngắn, nhẹ; sắc thái thường là làm nhiều/ồn ào, không dùng 看了一眼一通."
+ },
+ "469": {
+  "usage": "人次 = lượt người, dùng cộng dồn số lượt tham gia: 参观人数达三万人次.",
+  "error": "Không dùng 人次 cho số người thực tế cùng lúc; 三万人 là ba vạn người, 三万人次 là ba vạn lượt."
+ },
+ "470": {
+  "usage": "Phó từ mức độ: 大为/尤为/越发 nhấn mạnh tăng tiến, 略微/稍稍/略 giảm nhẹ, 颇/极度/万分 rất cao. Đặt trước tính từ hoặc động từ tâm lý.",
+  "error": "Không dùng 略微 với mức cực đại; không nói 略微完全; 越发 cần ngữ cảnh so sánh theo thời gian."
+ },
+ "471": {
+  "usage": "Phó từ phạm vi: 皆/均/统统 (đều), 唯独/唯有 (duy chỉ), 无非 (chẳng qua), 一概 (một loạt, thường phủ định).",
+  "error": "Không dùng 一概 trong câu khẳng định tích cực: 一概同意 ít tự nhiên; 唯独 không đi với 都 trong cùng vế."
+ },
+ "472": {
+  "usage": "Phó từ thời gian: 随即 (ngay sau), 届时 (vào lúc đó), 一经 (một khi), 向来/历来 (từ trước đến nay), 暂且 (tạm).",
+  "error": "Không dùng 届时 cho thời điểm đã qua; 一经 cần vế sau nêu kết quả: 一经发现，立即处理."
+ },
+ "473": {
+  "usage": "Phó từ tần suất: 屡次/屡屡 (nhiều lần), 频频 (liên tục), 时时 (luôn), 相继 (lần lượt), 再度 (lần nữa).",
+  "error": "Không dùng 屡次 cho một lần; 时时 khác 时时刻刻, chỉ dùng 时时 hoặc 时时刻刻."
+ },
+ "474": {
+  "usage": "Phó từ cách thức: 趁机 (nhân dịp), 刻意 (cố ý), 擅自 (tự tiện), 毅然 (dứt khoát), 逐一 (lần lượt từng cái), 专程 (đi riêng).",
+  "error": "Không dùng 擅自 cho việc được phép; 逐一 phải có đối tượng số nhiều: 逐一检查, không nói 逐一他."
+ },
+ "475": {
+  "usage": "Phó từ phủ định: 绝不 (tuyệt không), 无须 (không cần), 无从 (không có cách/căn cứ), 勿 (chớ, văn viết).",
+  "error": "Không dùng 勿 trong khẩu ngữ; 无从 phải đi với động từ như 下手/说起: 无从下手."
+ },
+ "476": {
+  "usage": "Nhóm phó từ thái độ: 势必/必将 (tất yếu), 幸亏/幸好 (may mà), 难怪 (thảo nào), 偏偏 (cố tình/trớ trêu), 索性 (thôi thì), 未免 (hơi quá).",
+  "error": "Không dùng 幸亏 ở vế kết quả: 幸亏 đứng ở vế nguyên nhân may mắn; 未免 mang ý phê bình nhẹ."
+ },
+ "477": {
+  "usage": "乃 tương đương 是/就是 trong văn ngôn: 失败乃成功之母. Đặt giữa hai vế danh từ.",
+  "error": "Không dùng 乃 trong hội thoại thường; không nói 我乃学生 trong giao tiếp hằng ngày."
+ },
+ "478": {
+  "usage": "打 + thời gian/địa điểm chỉ khởi điểm: 打明天起, 打这儿往东走. Mang sắc thái khẩu ngữ miền Bắc.",
+  "error": "Không nhầm 打 (giới từ) với 打 (đánh); 打昨天开始 không dùng 了 sau 打."
+ },
+ "479": {
+  "usage": "当着 + người + (面) nghĩa là trước mặt ai; 就 + đối tượng + 而言/来看 nghĩa là xét về.",
+  "error": "Không nói 当着他说 sau lưng; 当着 cần đối tượng cụ thể, không dùng 当着大家们."
+ },
+ "480": {
+  "usage": "Giới từ căn cứ: 本着 (trên tinh thần), 基于 (dựa trên), 鉴于 (xét thấy), 经 (qua), 依 (theo).",
+  "error": "Không dùng 本着 với người: 本着他不 đúng; 鉴于 thường mở đầu câu, không đứng cuối."
+ },
+ "481": {
+  "usage": "鉴于 nêu căn cứ; 况且 bổ sung lý do; 免得 nêu mục đích tránh; 若/倘若 giả định; 以防 phòng ngừa.",
+  "error": "Không dùng 况且 ở đầu câu phản bác; 免得 phải đứng trước vế kết quả: 早点出发，免得迟到."
+ },
+ "482": {
+  "usage": "加之 (thêm vào đó), 乃至 (thậm chí đến), 且 (và, hơn nữa) nối các thành phần tăng tiến trong văn viết.",
+  "error": "Không dùng 加之 như 因为; 乃至 phải theo thứ tự từ nhỏ đến lớn: 从学生乃至教授."
+ },
+ "483": {
+  "usage": "罢了/也罢/矣 là trợ từ ngữ khí văn viết: 罢了 (mà thôi), 也罢 (cũng được), 矣 (rồi, văn ngôn).",
+  "error": "Không dùng 罢了 trong câu khẳng định mạnh; 也罢 cần hai vế A也好/也罢."
+ },
+ "484": {
+  "usage": "爱A不A: 爱来不来 (đến hay không tùy), thể hiện thái độ bất cần của người nói.",
+  "error": "Không dùng với người bề trên trong giao tiếp lịch sự; sắc thái tiêu cực."
+ },
+ "485": {
+  "usage": "半A半B: 半信半疑 (nửa tin nửa ngờ), A và B đối lập hoặc bổ sung.",
+  "error": "Không ghép hai từ đồng nghĩa: 半高半大 sai vì không đối lập."
+ },
+ "486": {
+  "usage": "不A不B: 不冷不热 (không nóng không lạnh), 不慌不忙 (thong thả). Có thể mang ý chê trách.",
+  "error": "Không dùng 不A不B để nói mức trung bình tích cực khi ngữ cảnh cần khen; 不男不女 mang ý miệt thị."
+ },
+ "487": {
+  "usage": "不A而B: 不劳而获 (không làm mà hưởng), 不翼而飞. Diễn tả kết quả trái với điều kiện thông thường.",
+  "error": "Không dùng 不A而B cho hành động tự nguyện bình thường; mẫu này cố định, không tự sáng tạo tùy tiện."
+ },
+ "488": {
+  "usage": "东A西B: 东奔西走, 东张西望, 东拼西凑. Diễn tả hành động rải rác, không tập trung.",
+  "error": "Không dùng với động từ không chỉ hướng/di chuyển; 东吃西吃 không phải cụm cố định."
+ },
+ "489": {
+  "usage": "非A非B: 非驴非马 (chẳng ra ngựa chẳng ra lừa), phủ định cả hai phía.",
+  "error": "Không nhầm với 非…不可 (nhất định phải); hai mẫu khác nghĩa."
+ },
+ "490": {
+  "usage": "忽A忽B: 忽冷忽热, 忽明忽暗. Thay đổi nhanh, liên tục giữa hai trạng thái.",
+  "error": "Không dùng cho thay đổi chậm; A và B phải là tính từ đối lập."
+ },
+ "491": {
+  "usage": "或A或B: 或走或留, nêu hai khả năng thay thế trong văn viết.",
+  "error": "Không dùng 或A或B trong khẩu ngữ thay 要么…要么…; 或 không đứng trước chủ ngữ."
+ },
+ "492": {
+  "usage": "可A可B: 可进可退, 可圈可点. Có thể theo hai cách hoặc đáng để A/B.",
+  "error": "Không dùng 可A可B với động từ chỉ trạng thái cố định; 可圈可点 là cụm cố định mang nghĩa khen."
+ },
+ "493": {
+  "usage": "连A带B: 连说带笑, 连人带车. Có cả A và B cùng lúc.",
+  "error": "Không dùng 连A带B khi A, B không cùng phạm trù; 连哭带笑 mang ý vừa khóc vừa cười, hợp lý."
+ },
+ "494": {
+  "usage": "七A八B: 七嘴八舌, 乱七八糟, 七上八下. Diễn tả hỗn loạn hoặc nhiều ý kiến.",
+  "error": "Không dùng số khác thay 七/八 trong cụm cố định; 七手八脚 nghĩa là luống cuống, không phải “bảy tay tám chân”."
+ },
+ "495": {
+  "usage": "时A时B: 时好时坏, 时快时慢. Xen kẽ, lúc A lúc B.",
+  "error": "Không dùng cho hai trạng thái đồng thời; phải luân phiên."
+ },
+ "496": {
+  "usage": "无A不B: 无微不至, 无孔不入, 无人不知. Khẳng định toàn bộ: không A nào mà không B.",
+  "error": "Không dùng 无A不B khi muốn phủ định; mẫu này mang nghĩa khẳng định mạnh."
+ },
+ "497": {
+  "usage": "无A可B: 无话可说, 无路可走. Không có A để B, nhấn mạnh thiếu điều kiện.",
+  "error": "Không nhầm với 无可B (không thể B): 无可奉告 khác 无话可说."
+ },
+ "498": {
+  "usage": "自A自B: 自言自语, 自力更生, 自给自足. Tự mình làm cả hai mặt.",
+  "error": "Không dùng 自A自B cho hai chủ thể khác nhau; chủ thể phải là một."
+ },
+ "499": {
+  "usage": "不瞒你说 mở đầu lời thật lòng, thường dùng với người thân cận.",
+  "error": "Không dùng trong văn bản trang trọng hoặc với cấp trên mới quen."
+ },
+ "500": {
+  "usage": "不是 dùng để bác lại lời đoán: 不是，你听我说; hoặc chuyển ý: 不是我不想去，是没时间.",
+  "error": "Không dùng 不是 đơn lẻ trong văn viết trang trọng; cần ngữ cảnh hội thoại."
+ },
+ "501": {
+  "usage": "不是我说你 đứng trước lời phê bình trực tiếp, thể hiện quan hệ gần gũi.",
+  "error": "Không dùng với người không thân hoặc cấp trên; dễ bị coi là trịch thượng."
+ },
+ "502": {
+  "usage": "反过来（说） chuyển hướng lập luận sang mặt ngược lại.",
+  "error": "Không dùng khi hai vế không thực sự đối lập; cần quan hệ đảo chiều rõ."
+ },
+ "503": {
+  "usage": "概括来说 mở đầu câu tóm lược tổng thể sau nhiều chi tiết.",
+  "error": "Không dùng ở đầu bài mà chưa có nội dung trước đó; khác 总的来说 ở mức khái quát hơn."
+ },
+ "504": {
+  "usage": "归根到底 nêu nguyên nhân cuối cùng sau khi loại các yếu tố phụ.",
+  "error": "Không dùng như 因为; theo sau là kết luận/nguyên nhân gốc, không phải ví dụ."
+ },
+ "505": {
+  "usage": "话是这么说 thừa nhận điều vừa nêu đúng nhưng nêu hạn chế: 话是这么说，做起来难.",
+  "error": "Không dùng để phủ nhận hoàn toàn; phải có vế sau chuyển ý."
+ },
+ "506": {
+  "usage": "话（又）说回来 quay lại chủ đề hoặc thừa nhận mặt khác.",
+  "error": "Không dùng để mở đầu bài nói; cần nội dung trước để quay lại."
+ },
+ "507": {
+  "usage": "换句话说 diễn đạt lại ý vừa nói theo cách khác, thường đơn giản hơn.",
+  "error": "Không dùng khi ý mới khác hẳn; đây là diễn đạt lại, không phải thêm ý."
+ },
+ "508": {
+  "usage": "简（而）言之 mở đầu bản tóm tắt ngắn.",
+  "error": "Không dùng trong khẩu ngữ thân mật; mang văn phong viết."
+ },
+ "509": {
+  "usage": "可不（是嘛） thể hiện đồng tình: “đúng thế”.",
+  "error": "Không dùng để phản đối; 可不 mang nghĩa khẳng định, không phải phủ định."
+ },
+ "510": {
+  "usage": "老实说 mở đầu ý kiến thẳng thắn, có thể kèm sắc thái thận trọng.",
+  "error": "Không dùng trong văn bản chính thức; phù hợp hội thoại, thư từ thân mật."
+ },
+ "511": {
+  "usage": "（你）还别说 dùng khi bất ngờ thấy điều vừa nói là đúng: 还别说，这办法真管用.",
+  "error": "Không dùng để mở đầu câu chuyện mới; cần lời nói/đề xuất trước đó."
+ },
+ "512": {
+  "usage": "你看你 trách nhẹ trước khi nêu lỗi: 你看你，又迟到了.",
+  "error": "Không dùng với người lạ; sắc thái thân mật, suồng sã."
+ },
+ "513": {
+  "usage": "说到哪儿去了 bác lời hiểu sai: 你说到哪儿去了，我不是那个意思.",
+  "error": "Không dùng trong văn viết; thuần khẩu ngữ."
+ },
+ "514": {
+  "usage": "说真的 nhấn mạnh lời tiếp theo là thật lòng.",
+  "error": "Không dùng lặp lại nhiều lần trong cùng đoạn; làm giảm tính thuyết phục."
+ },
+ "515": {
+  "usage": "退一步说 nêu giả định nhượng bộ thấp nhất để tách luận điểm.",
+  "error": "Không dùng khi không có lập luận trước; phải theo sau một khẳng định."
+ },
+ "516": {
+  "usage": "无论如何 nhấn mạnh kết luận không đổi trong mọi hoàn cảnh.",
+  "error": "Không dùng 无论如何 như 无论…都… cần hai vế; 无论如何 tự đứng làm trạng ngữ."
+ },
+ "517": {
+  "usage": "要（让）我说 nêu ý kiến cá nhân, thường kèm đề nghị.",
+  "error": "Không dùng trong văn bản học thuật; mang tính khẩu ngữ."
+ },
+ "518": {
+  "usage": "这不 dẫn chứng ngay tình huống đang có: 这不，他来了.",
+  "error": "Không dùng ở đầu câu không có ngữ cảnh trực tiếp; thường cuối câu có 吗/吧."
+ },
+ "519": {
+  "usage": "这样一来 nêu kết quả tất yếu từ hành động/tình huống trước.",
+  "error": "Không dùng khi kết quả không trực tiếp do nguyên nhân trước; cần quan hệ nhân quả."
+ },
+ "520": {
+  "usage": "真是的 thể hiện trách nhẹ hoặc bất lực: 真是的，又下雨了.",
+  "error": "Không dùng trong văn bản trang trọng; sắc thái cảm thán khẩu ngữ."
+ },
+ "521": {
+  "usage": "综上所述 mở đầu kết luận tổng hợp, dùng trong báo cáo, luận văn.",
+  "error": "Không dùng khi chưa trình bày đủ các luận điểm; đây là dấu hiệu kết bài."
+ },
+ "522": {
+  "usage": "总的来说 đưa đánh giá chung sau nhiều khía cạnh.",
+  "error": "Không dùng thay 总之 khi cần kết luận dứt khoát; 总的来说 thiên về đánh giá."
+ },
+ "523": {
+  "usage": "总而言之 tổng kết và dẫn kết luận ngắn.",
+  "error": "Không dùng lặp với 总的来说 trong cùng đoạn."
+ },
+ "524": {
+  "usage": "X到这个地步/份上 nhấn mạnh tình huống đã đến mức nghiêm trọng/khó xử.",
+  "error": "Không dùng cho mức độ tích cực nhẹ; sắc thái thường tiêu cực."
+ },
+ "525": {
+  "usage": "X得要命/要死 nhấn mạnh cực độ trong khẩu ngữ: 累得要命.",
+  "error": "Không dùng trong văn viết trang trọng; 要死 mang sắc thái thô."
+ },
+ "526": {
+  "usage": "X都不/没X phủ định cực đoan để nhấn mạnh: 看都不看, 动都没动.",
+  "error": "Không dùng với hành động có kết quả tích cực cần nhấn; mẫu này nhấn sự tuyệt đối không."
+ },
+ "527": {
+  "usage": "X就X个Y: 玩就玩个痛快. Hàm ý đã làm thì làm cho trọn.",
+  "error": "Không dùng cho hành động tiêu cực nghiêm trọng; sắc thái cổ vũ, thoải mái."
+ },
+ "528": {
+  "usage": "X了Y，Y了X: 说了笑，笑了说. Hai hành động xen kẽ lặp lại.",
+  "error": "Không dùng khi hai hành động không lặp lại; mẫu cần tính tuần hoàn."
+ },
+ "529": {
+  "usage": "X也好，Y也罢 dù theo cách nào thì kết luận không đổi.",
+  "error": "Không dùng khi hai khả năng không cùng phạm trù; cần vế kết luận phía sau."
+ },
+ "530": {
+  "usage": "别提（有）多+形容词+了 nhấn mạnh mức độ cực cao: 别提多高兴了.",
+  "error": "Không dùng với tính từ tiêu cực nhẹ; thường diễn tả cảm xúc mạnh."
+ },
+ "531": {
+  "usage": "不亚于…… nghĩa là không kém hơn, tương đương.",
+  "error": "Không dùng 不亚于 để nói hơn hẳn; muốn nói hơn dùng 超过."
+ },
+ "532": {
+  "usage": "不知X是/才好: 不知说什么才好. Không biết nên làm gì cho phải.",
+  "error": "Không dùng khi đã biết rõ cách làm; mẫu này diễn tả bối rối."
+ },
+ "533": {
+  "usage": "动不动就…… chỉ thói quen làm việc gì đó quá thường xuyên, thường mang ý phê bình.",
+  "error": "Không dùng cho hành động tích cực đều đặn; sắc thái thường tiêu cực."
+ },
+ "534": {
+  "usage": "动词+得个…… nêu kết quả cuối cùng ngoài ý muốn: 忙得个不亦乐乎.",
+  "error": "Không dùng cho kết quả chủ động mong muốn; mẫu này thường bị động."
+ },
+ "535": {
+  "usage": "动词+个X: 玩个痛快, 吃个够. Làm thỏa thích.",
+  "error": "Không dùng với động từ không kéo dài được; cần động từ hành động."
+ },
+ "536": {
+  "usage": "该X（就）X，该Y（就）Y phân biệt rõ việc nên làm và nên buông.",
+  "error": "Không dùng khi hai việc không tương phản; cần cặp đối lập rõ."
+ },
+ "537": {
+  "usage": "何至于…… phản vấn, hàm ý không cần đến mức đó: 何至于生这么大气?",
+  "error": "Không dùng để hỏi thông tin; đây là câu phản vấn tu từ."
+ },
+ "538": {
+  "usage": "仅次于X đứng ngay sau X về thứ hạng.",
+  "error": "Không dùng 仅次于 cho vị trí thứ ba trở đi; chỉ dùng cho hạng nhì."
+ },
+ "539": {
+  "usage": "看在X的面子上 vì nể X mà làm việc gì.",
+  "error": "Không dùng với vật/việc; X phải là người hoặc quan hệ."
+ },
+ "540": {
+  "usage": "没什么+动词+头儿: 没什么看头儿. Không có gì đáng để làm.",
+  "error": "Không dùng với động từ không tạo trải nghiệm; cần động từ như 看/吃/听."
+ },
+ "541": {
+  "usage": "没什么好+动词+的: 没什么好担心的. Không có gì đáng để làm.",
+  "error": "Không dùng khi thực sự có lý do lo lắng; mẫu này trấn an."
+ },
+ "542": {
+  "usage": "莫过于…… khẳng định không gì bằng: 最大的幸福莫过于此.",
+  "error": "Không dùng 莫过于 trong câu phủ định; mẫu này khẳng định cực điểm."
+ },
+ "543": {
+  "usage": "你说你一个X，…… trách móc thân mật: 你说你一个大学生，怎么这么粗心.",
+  "error": "Không dùng với người không thân; sắc thái suồng sã."
+ },
+ "544": {
+  "usage": "什么A的B的 bao quát nhiều loại: 什么书啊报的，堆了一桌子.",
+  "error": "Không dùng trong văn viết trang trọng; mang tính khẩu ngữ."
+ },
+ "545": {
+  "usage": "视……而定: 视情况而定. Tùy theo… mà quyết định.",
+  "error": "Không dùng 视…而定 khi đã có kết luận cố định; mẫu này để ngỏ."
+ },
+ "546": {
+  "usage": "谈何…… phủ định văn ngôn: 谈何容易 (đâu dễ).",
+  "error": "Không dùng trong khẩu ngữ; mang văn phong viết."
+ },
+ "547": {
+  "usage": "无非/不过/只是……罢了/而已 hạ thấp mức độ: “chẳng qua chỉ là”.",
+  "error": "Không dùng để ca ngợi; sắc thái làm nhẹ, có thể giảm giá trị."
+ },
+ "548": {
+  "usage": "想X之所想，急X之所急 nghĩ điều X nghĩ, lo điều X lo (phục vụ nhân dân).",
+  "error": "Không dùng cho quan hệ ngang hàng thông thường; mang sắc thái chính trị, trang trọng."
+ },
+ "549": {
+  "usage": "向……致以…… bày tỏ lời chúc/thăm hỏi trang trọng: 向各位致以诚挚的问候.",
+  "error": "Không dùng 致以 với việc cụ thể như 致以吃饭; cần danh từ trừu tượng."
+ },
+ "550": {
+  "usage": "要X有X，要Y有Y khẳng định đầy đủ mọi thứ.",
+  "error": "Không dùng khi thiếu một trong hai; mẫu này khẳng định cả hai đều có."
+ },
+ "551": {
+  "usage": "因……而…… vì… mà…, nối nguyên nhân với kết quả.",
+  "error": "Không dùng 因…而… khi kết quả không trực tiếp; 而 không thay được 所以."
+ },
+ "552": {
+  "usage": "有何X: 有何不可? Có gì… nào? (phản vấn).",
+  "error": "Không dùng trong khẩu ngữ; mang văn phong viết."
+ },
+ "553": {
+  "usage": "有什么+动词+头儿: 有什么好看的? Có gì đáng… nào?",
+  "error": "Không dùng để hỏi thông tin thật; đây là phản vấn, hàm ý không đáng."
+ },
+ "554": {
+  "usage": "（在）……之余 ngoài lúc… ra: 工作之余.",
+  "error": "Không dùng với thời gian không phải hoạt động; X phải là hoạt động chiếm thời gian."
+ },
+ "555": {
+  "usage": "值此……之际，…… nhân dịp…: 值此新春之际.",
+  "error": "Không dùng trong hội thoại thường; dùng trong diễn văn, thư chúc."
+ },
+ "556": {
+  "usage": "A+形容词+于/过+B so sánh văn viết: 健康重于财富.",
+  "error": "Không dùng 于 so sánh với số lượng cụ thể mà không có tính từ; không nói 他高于我一米 (phải dùng 比)."
+ },
+ "557": {
+  "usage": "一来……，二来……，三来…… liệt kê lý do theo thứ tự.",
+  "error": "Không dùng khi chỉ có một lý do; cần ít nhất hai vế."
+ },
+ "558": {
+  "usage": "一则……，二则……，三则…… liệt kê mặt/lý do, văn viết.",
+  "error": "Không trộn 一来 và 一则 trong cùng câu."
+ },
+ "559": {
+  "usage": "所谓……，就是…… định nghĩa: cái gọi là… chính là…",
+  "error": "Không dùng 所谓 để khẳng định chắc chắn khi chưa giải thích; cần vế 就是."
+ },
+ "560": {
+  "usage": "或……，或…… liệt kê khả năng chưa xác định.",
+  "error": "Không dùng cho hai việc cùng xảy ra; mẫu này là lựa chọn."
+ },
+ "561": {
+  "usage": "宁可/宁愿……，也不…… thà… còn hơn không…",
+  "error": "Không dùng 也不 khi vế sau là điều tích cực; cần đối lập lợi hại."
+ },
+ "562": {
+  "usage": "与其……，宁愿/宁可…… thay vì… thà…",
+  "error": "Không dùng 与其 ở vế sau; 与其 luôn mở đầu vế bị loại."
+ },
+ "563": {
+  "usage": "X（倒）是X（了），…… thừa nhận rồi chuyển ngoặt: 好倒是好，就是太贵.",
+  "error": "Không dùng khi không có chuyển ý; cần vế sau 但/就是."
+ },
+ "564": {
+  "usage": "别看……，…… đừng thấy… mà…: 别看他小，力气不小.",
+  "error": "Không dùng để phủ nhận sự thật; mẫu này nhấn tương phản."
+ },
+ "565": {
+  "usage": "虽说……，但/可…… tuy… nhưng…",
+  "error": "Không dùng 虽说 với kết luận đồng chiều; cần chuyển ngoặt."
+ },
+ "566": {
+  "usage": "无论……与否，都…… bất luận… hay không, đều…",
+  "error": "Không dùng 与否 với tính từ không tạo cặp; cần động từ/tính từ có thể phủ định."
+ },
+ "567": {
+  "usage": "凡……（者），均（可）…… phàm là… đều…",
+  "error": "Không dùng trong hội thoại; mang văn phong quy định."
+ },
+ "568": {
+  "usage": "假若/假使……，…… giả sử… thì…",
+  "error": "Không dùng cho điều kiện đã xảy ra; mẫu này giả định."
+ },
+ "569": {
+  "usage": "幸亏/幸好……，不然/否则…… may mà… nếu không…",
+  "error": "Không đặt 幸亏 ở vế kết quả; 幸亏 thuộc vế nguyên nhân may mắn."
+ },
+ "570": {
+  "usage": "纵然/纵使……，也…… dù cho… cũng…",
+  "error": "Không dùng 纵然 trong khẩu ngữ; mạnh và trang trọng hơn 即使."
+ },
+ "571": {
+  "usage": "（因）……，故…… vì… nên… (văn ngôn).",
+  "error": "Không dùng 故 thay 所以 trong hội thoại; 故 mang văn phong cổ."
+ },
+ "572": {
+  "usage": "……，以至（于）…… đến nỗi…",
+  "error": "Không dùng 以至 cho kết quả tích cực nhẹ; mẫu này nhấn mức độ nghiêm trọng."
+ },
+ "573": {
+  "usage": "别说……，都/也…… đừng nói…, ngay cả… cũng…",
+  "error": "Không dùng khi hai vế không tăng tiến; cần quan hệ đệ tiến."
+ },
+ "574": {
+  "usage": "……不说，还…… chưa nói đến…, còn…",
+  "error": "Không dùng khi vế sau không bổ sung; mẫu này cộng thêm."
+ },
+ "575": {
+  "usage": "连……都……，更不用说……了 ngay cả… còn…, huống hồ…",
+  "error": "Không dùng 连 ở vế sau; 连 mở đầu vế nhấn mạnh."
+ },
+ "576": {
+  "usage": "……尚且……，（更）何况…… ngay cả… còn…, huống chi…",
+  "error": "Không dùng 尚且 với chủ ngữ khác nhau giữa hai vế; cần cùng chủ thể so sánh."
+ },
+ "577": {
+  "usage": "……，更不用说……了 nói chi đến…",
+  "error": "Không dùng khi vế trước phủ định; mẫu này thường sau vế khẳng định."
+ },
+ "578": {
+  "usage": "为（了）……起见，…… vì để… mà…",
+  "error": "Không dùng 起见 đứng cuối; 起见 luôn sau cụm mục đích."
+ },
+ "579": {
+  "usage": "……，以…… để… (văn viết).",
+  "error": "Không dùng 以 mục đích khi chủ ngữ hai vế khác nhau; 以 nối mục đích cùng chủ thể."
+ },
+ "580": {
+  "usage": "非得……才…… nhất định phải… mới…",
+  "error": "Không dùng 非得 mà thiếu 才; cần cặp 非得…才…."
+ },
+ "581": {
+  "usage": "任……也…… bất kể… cũng…",
+  "error": "Không dùng 任 như 任何 trong mọi vị trí; 任 + đại từ/từ nghi vấn."
+ },
+ "582": {
+  "usage": "Câu ghép song song nhiều tầng: các vế cùng cấp dùng 既…又…, 一方面…另一方面….",
+  "error": "Không trộn cấp bậc: vế cùng cấp phải cùng cấu trúc, tránh 既…但是…."
+ },
+ "583": {
+  "usage": "Chuyển ngoặt nhiều tầng: 虽然…但…, 然而…, 不过….",
+  "error": "Không dùng quá nhiều 但是 liên tiếp; cần đa dạng liên từ và giữ rõ tầng."
+ },
+ "584": {
+  "usage": "Giả định nhiều tầng: 如果…, 而且…, 再加上….",
+  "error": "Không để điều kiện tầng hai phủ định tầng một mà không có liên từ rõ."
+ },
+ "585": {
+  "usage": "Nhân quả nhiều tầng: 由于…, 因此…, 于是….",
+  "error": "Không dùng 因为…所以… lặp lại ở mọi tầng; tầng sau nên dùng 因此/于是."
+ },
+ "586": {
+  "usage": "Đệ tiến nhiều tầng: 不但…而且…甚至….",
+  "error": "Không đảo thứ tự tăng tiến; vế sau phải mạnh hơn vế trước."
+ },
+ "587": {
+  "usage": "Đoạn văn theo thời gian: dùng 首先/接着/随后/最后, sắp xếp trước-sau.",
+  "error": "Không trộn mốc thời gian; tránh nhảy cóc thời gian mà không có dấu hiệu."
+ },
+ "588": {
+  "usage": "Đoạn văn theo không gian: dùng 从…到…, 由近及远, 东/南/西/北.",
+  "error": "Không đổi điểm nhìn giữa đoạn mà không báo hiệu; gây rối định hướng."
+ },
+ "589": {
+  "usage": "Đoạn văn theo logic: nguyên nhân-kết quả, tổng-phân-tổng, vấn đề-giải pháp.",
+  "error": "Không trộn lẫn trình tự tổng-phân với nguyên nhân-kết quả trong cùng đoạn ngắn."
+ },
+ "590": {
+  "usage": "Mở rộng chủ đề: nêu chủ đề rồi bổ sung ví dụ, số liệu, so sánh.",
+  "error": "Không mở rộng sang chủ đề khác; mỗi đoạn chỉ một chủ đề."
+ },
+ "591": {
+  "usage": "Chuyển chủ đề: dùng 至于/说到/另外 để báo hiệu chuyển.",
+  "error": "Không chuyển đề đột ngột không có dấu hiệu liên kết."
+ },
+ "592": {
+  "usage": "Tỉnh lược hồi chỉ: bỏ chủ ngữ/tân ngữ đã nêu trước.",
+  "error": "Không tỉnh lược khi có hai đối tượng cùng giống, dễ gây hiểu nhầm."
+ },
+ "593": {
+  "usage": "Tỉnh lược tiền chỉ: thành phần suy ra từ vế sau, thường gặp trong văn viết trang trọng.",
+  "error": "Không dùng tỉnh lược này trong câu đơn ngắn khẩu ngữ; dễ tối nghĩa."
+ }
+}
