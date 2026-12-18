@@ -186,7 +186,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217f/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261218-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
@@ -267,12 +267,12 @@ test('HSK 2 reading passages are coherent, lesson-specific and independent from 
     for (const question of lesson.quiz) {
       assert.doesNotMatch(question[0], /Bài học này tập trung|Nghe hội thoại và chọn chủ đề|Hoàn thành việc học bài/);
       assert.ok(question[1].length === 3);
-      const hasHanzi = question[1].map(option => /[\\u3400-\\u9fff]/.test(option));
+      const hasHanzi = question[1].map(option => Array.from(option).some(char => char >= '一' && char <= '龥'));
       assert.ok(hasHanzi.every(Boolean) || hasHanzi.every(value => !value),
         'Quiz options must not mix Hanzi and Vietnamese in lesson ' + lesson.n);
       assert.doesNotMatch(question[1].join(' '), /因为我很但是他|我昨天是学校吗/);
     }
-    assert.ok(lesson.listening.options.every(option => !/[\\u3400-\\u9fff]/.test(option)),
+    assert.ok(lesson.listening.options.every(option => !Array.from(option).some(char => char >= '一' && char <= '龥')),
       'Listening choices must use one language in lesson ' + lesson.n);
   }
   assert.equal(dialogueSet.size, 30);
