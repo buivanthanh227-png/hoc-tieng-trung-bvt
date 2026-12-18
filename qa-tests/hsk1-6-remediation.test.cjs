@@ -72,7 +72,12 @@ test('HSK 4–6 reading and listening text have matching Pinyin and no malformed
       assert.ok(lesson.reading.zh && lesson.reading.py && lesson.reading.vi);
       assert.ok(lesson.listening.zh && lesson.listening.py);
       assert.doesNotMatch(lesson.reading.zh, malformed, 'Malformed reading text in HSK'+level+' lesson '+lesson.n);
-      assert.ok(lesson.dialogues[0].lines.every(line => lesson.reading.zh.includes(line[1])));
+      if (level === 4) {
+        assert.notEqual(lesson.reading.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '));
+        assert.ok((lesson.reading.zh.match(/[。！？]/g) || []).length >= 3);
+      } else {
+        assert.ok(lesson.dialogues[0].lines.every(line => lesson.reading.zh.includes(line[1])));
+      }
     }
   }
 });
@@ -92,11 +97,12 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261218-academic-qa';
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261218-remediation-a';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
-  for (const [level,version] of [[2,'e'],[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
-    const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version;
+  for (const [level,version] of [[2,'remediation-a'],[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
+    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
+    const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
   }

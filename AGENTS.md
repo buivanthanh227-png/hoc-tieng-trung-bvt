@@ -40,7 +40,7 @@ Before inspecting or changing application code, read:
 - Menu 18 is now a course/lesson browser, replacing the older AI BOT/private knowledge-base concept. This decision dated 2026-12-17 supersedes the old sections in `docs/PROJECT_CONTEXT_MENU18.md`.
 - Keep app release **V43.0**; Menu 18 has no independent version.
 - Use deep teal `#0F766E` / `#115E59` / pale `#ECFDF5`; do not recolor the other 17 menus.
-- Preserve all existing menus. Provide HSK 1–6 and HSK 7–9; only HSK 1 – Lesson 01 is implemented now. Other levels must show a clear not-yet-prepared state.
+- Preserve all existing menus. Menu 18 has data-backed HSK 1–6 courses with 15 lessons per level. HSK 7–9 remain outside this implemented course scope; do not describe HSK 2–6 as unprepared.
 - Lesson title `AI小语，你好！` – `Xin chào, AI Tiểu Ngữ!`; map vocabulary to exact IDs in `data/hsk-3.0-cti-2026-12-05.json` and never change that dataset for this feature.
 - Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook/read` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
 - Distinguish audio from the future animation placeholder. Reuse the Menu 7 writing tool.

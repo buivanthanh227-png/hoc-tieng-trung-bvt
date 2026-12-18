@@ -186,8 +186,8 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217f/);
-  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261217e'/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a/);
+  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261218-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
 });
@@ -239,24 +239,50 @@ test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing sec
   }
 });
 
-test('HSK 2 reading translations are lesson-specific and do not contain generated filler', () => {
+test('HSK 2 reading passages are coherent, lesson-specific and independent from dialogue templates', () => {
   const placeholder = /Đọc và hiểu câu theo ngữ cảnh của bài/i;
+  const dialogueSet = new Set();
   for (const lesson of course.lessons) {
-    assert.ok(lesson.reading.vi && !placeholder.test(lesson.reading.vi),
-      'Reading translation is missing or generic in lesson ' + lesson.n);
-    assert.ok(lesson.reading.vi.length >= 35,
-      'Reading translation is unexpectedly short in lesson ' + lesson.n);
-    assert.ok(!lesson.reading.vi.includes('Đọc và hiểu câu theo ngữ cảnh'),
-      'Placeholder leaked into learner-facing reading in lesson ' + lesson.n);
-    const opinionLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('你觉得“'));
-    if (opinionLine) assert.match(opinionLine[3], /^Bạn thấy chủ đề/,
-      'Opinion question translation must match 你觉得 in lesson ' + lesson.n);
-    const topicLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('关于“'));
-    if (topicLine) assert.match(topicLine[3], /^Về chủ đề/,
-      'Topic question translation must match 关于 in lesson ' + lesson.n);
-  }
-});
+    assert.ok(lesson.reading.vi && !placeholder.test(lesson.reading.vi));
+    assert.ok(lesson.reading.vi.length >= 35);
+    assert.ok(lesson.reading.zh && lesson.reading.py);
+    assert.ok((lesson.reading.zh.match(/[。！？]/g) || []).length >= 3,
+      'Reading should contain a connected multi-sentence passage in lesson ' + lesson.n);
+    assert.notEqual(lesson.reading.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
+      'Reading must not reuse the main dialogue in lesson ' + lesson.n);
+    for (const dialogue of lesson.dialogues.slice(1)) {
+      const speakers = dialogue.lines.map(line => line[0]);
+      assert.equal(new Set(speakers).size, 2, 'Extended dialogues must retain two alternating speakers in lesson ' + lesson.n);
+      assert.equal(speakers[0], speakers[2]);
+      assert.equal(speakers[1], speakers[3]);
+      assert.ok(dialogue.lines.every(line => line[4]), 'Speaker Pinyin must be preserved in lesson ' + lesson.n);
 
+      assert.equal(dialogue.lines.length, 4);
+      const transcript = dialogue.lines.map(line => line[1]).join(' ');
+      assert.ok(!dialogueSet.has(transcript), 'Extended dialogue is duplicated in lesson ' + lesson.n);
+      dialogueSet.add(transcript);
+      for (const line of dialogue.lines) {
+        assert.ok(line[1] && line[2] && line[3]);
+        assert.doesNotMatch(line[1], /^关于“|^你觉得“/,
+          'Meta-topic dialogue template remains in lesson ' + lesson.n);
+      }
+    }
+    assert.equal(lesson.grammar.some(grammar => grammar.id === 0), false,
+      'Do not expose fake grammar-bank IDs in lesson ' + lesson.n);
+    assert.equal(lesson.quiz.length, 5);
+    for (const question of lesson.quiz) {
+      assert.doesNotMatch(question[0], /Bài học này tập trung|Nghe hội thoại và chọn chủ đề|Hoàn thành việc học bài/);
+      assert.ok(question[1].length === 3);
+      const hasHanzi = question[1].map(option => Array.from(option).some(char => char >= '一' && char <= '龥'));
+      assert.ok(hasHanzi.every(Boolean) || hasHanzi.every(value => !value),
+        'Quiz options must not mix Hanzi and Vietnamese in lesson ' + lesson.n);
+      assert.doesNotMatch(question[1].join(' '), /因为我很但是他|我昨天是学校吗/);
+    }
+    assert.ok(lesson.listening.options.every(option => !Array.from(option).some(char => char >= '一' && char <= '龥')),
+      'Listening choices must use one language in lesson ' + lesson.n);
+  }
+  assert.equal(dialogueSet.size, 30);
+});
 test('HSK 2 quiz and listening answers are not always in the first option', () => {
   const quizPositions = [0, 0, 0];
   const listeningPositions = [0, 0, 0];
@@ -275,3 +301,14 @@ test('HSK 2 quiz and listening answers are not always in the first option', () =
   assert.ok(listeningPositions.every(count => count >= 4),
     'Listening correct answers must not all use the first option; got ' + listeningPositions.join('/'));
 });
+
+test('HSK 2 quiz answer positions and listening answer positions are balanced', () => {
+  const quizPositions=[0,0,0], listeningPositions=[0,0,0];
+  for (const lesson of course.lessons) {
+    for (const question of lesson.quiz) quizPositions[question[2]]++;
+    listeningPositions[lesson.listening.answer]++;
+  }
+  assert.deepEqual(quizPositions,[25,25,25]);
+  assert.deepEqual(listeningPositions,[5,5,5]);
+});
+

@@ -63,9 +63,51 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 });
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
-  for (const [level,version] of [[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
-    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version));
+  for (const [level,version] of [[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
+    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
+    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-clean-layout-20261217f/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a/);
+});
+
+test('HSK 3 quiz answers are balanced and the repaired content remains linked to CTI', () => {
+  const course=courses[3], positions=[0,0,0];
+  for (const lesson of course.lessons) {
+    for (const q of lesson.quiz) positions[q[2]]++;
+    for (const word of lesson.words) assert.doesNotMatch(word[1], /\d$/, 'Hanzi headword contains a numeric suffix');
+    for (const grammar of lesson.grammar) {
+      const ref=String(grammar.note).match(/CTI\s*#\s*(\d+)/i);
+      assert.ok(ref && Number(ref[1])===grammar.id, 'Grammar ID must match its cited CTI record');
+    }
+  }
+  assert.deepEqual(positions,[30,30,30]);
+  assert.equal(course.lessons[11].quiz[1][1][course.lessons[11].quiz[1][2]],'接');
+  assert.match(course.lessons[6].quiz[2][0],/秋天很凉快/);
+  assert.equal(course.lessons[2].grammar[6].zh,'我们分开三年了。');
+  assert.equal(course.lessons[10].grammar[5].zh,'他迟到让经理很生气。');
+  assert.match(course.lessons[4].listening.py,/dàyī/);
+  assert.equal(course.lessons[4].words.find(word => word[0] === '968')[3], 'lớn lên; trưởng thành');
+  assert.ok(course.lessons[3].dialogues.flatMap(d=>d.lines).some(line=>line[2].includes('chángchang')));
+});
+
+test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and quiz keys are balanced', () => {
+  const course=courses[4], positions=[0,0,0];
+  for (const lesson of course.lessons) {
+    for (const q of lesson.quiz) positions[q[2]]++;
+    assert.ok(lesson.reading.title && lesson.reading.titlePinyin && lesson.reading.zh && lesson.reading.py && lesson.reading.vi);
+    assert.notEqual(lesson.reading.zh,lesson.dialogues[0].lines.map(line=>line[1]).join(' '));
+    assert.ok(lesson.grammar.every(grammar=>grammar.id===undefined || grammar.id!==0),
+      'HSK4 must not expose placeholder grammar ID 0');
+    for (const dialogue of lesson.dialogues) for (const line of dialogue.lines) {
+      assert.ok(line[1] && line[2]);
+      assert.ok(!/^xiǎo lín[, ]/.test(String(line[2]).toLowerCase()),
+        'Dialogue Pinyin must not repeat an unspoken speaker name');
+    }
+  }
+  assert.deepEqual(positions,[25,25,25]);
+  assert.doesNotMatch(course.lessons[0].quiz[0][1][course.lessons[0].quiz[0][2]],/^啊$/);
+  assert.match(course.lessons[0].quiz[1][1].join(' '),/因为时间紧，所以我们先确认重点。/);
+  assert.match(course.lessons[0].quiz[1][1].join(' '),/虽然时间紧，但是我们先确认重点。/);
+  assert.match(course.lessons[0].quiz[1][1].join(' '),/如果时间紧，我们就先确认重点。/);
 });
