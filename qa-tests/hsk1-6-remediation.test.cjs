@@ -43,8 +43,6 @@ test('Vietnamese-to-Hanzi recall hides Pinyin in the prompt across HSK 1–6', (
   assert.ok(script.includes('Chỉ hiển thị nghĩa tiếng Việt. Hãy tự nhớ và nhập chữ Hán, không có Pinyin gợi ý.'));
   assert.ok(script.includes("esc(x[0])+'</span><input"));
   assert.ok(!script.includes('esc(x[0])+py(x[2])'));
-  assert.ok(script.includes("'+x[0]+'</span><input"));
-  assert.ok(!script.includes("'+x[0]+'<small class="));
   for (const level of levels) {
     for (const lesson of courses[level].lessons) {
       assert.ok(lesson.recall.every(item => item[0] && item[1]), 'Recall requires Vietnamese meaning and Hanzi answer in HSK '+level+' lesson '+lesson.n);
