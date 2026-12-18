@@ -3985,9 +3985,9 @@
             ],
             [
               "李文",
-              "我要一些苹果和水果。",
-              "Wǒ yào yìxiē píngguǒ hé shuǐguǒ.",
-              "Tôi muốn một ít táo và trái cây.",
+              "我要一些苹果。",
+              "Wǒ yào yìxiē píngguǒ.",
+              "Tôi muốn một ít táo.",
               "Lǐ Wén",
               ""
             ],
@@ -4438,9 +4438,9 @@
       },
       "reading": {
         "title": "ƯỚC MƠ ĐẠI HỌC",
-        "zh": "我是大学生。我学习汉语，也学习中文。我会说汉语，会写汉字。我想读大学，以后做老师。",
-        "py": "Wǒ shì dàxuéshēng. Wǒ xuéxí Hànyǔ, yě xuéxí Zhōngwén. Wǒ huì shuō Hànyǔ, huì xiě Hànzì. Wǒ xiǎng dú dàxué, yǐhòu zuò lǎoshī.",
-        "vi": "Tôi là sinh viên đại học. Tôi học tiếng Trung, biết nói tiếng Trung và viết chữ Hán. Tôi muốn học đại học, sau này làm giáo viên.",
+        "zh": "我现在读大学。我学习汉语，也学习中文。我会说汉语，会写汉字。以后我想做老师。",
+        "py": "Wǒ xiànzài dú dàxué. Wǒ xuéxí Hànyǔ, yě xuéxí Zhōngwén. Wǒ huì shuō Hànyǔ, huì xiě Hànzì. Yǐhòu wǒ xiǎng zuò lǎoshī.",
+        "vi": "Hiện nay tôi đang học đại học. Tôi học tiếng Trung, biết nói tiếng Trung và viết chữ Hán. Sau này tôi muốn làm giáo viên.",
         "titlePinyin": ""
       },
       "recall": [
@@ -5525,7 +5525,7 @@
     },
     {
       "n": 14,
-      "title": "我看了一个电影",
+      "title": "我看了一部电影",
       "vi": "Tôi đã xem một bộ phim",
       "theme": "Xem phim, hoạt động giải trí và cảm nhận",
       "goals": [
@@ -5537,10 +5537,10 @@
         [
           "电影 diànyǐng",
           "电 thanh 4, 影 thanh 3; đọc rõ âm cuối.",
-          "我看了一个电影。",
-          "Wǒ kàn le yí ge diànyǐng.",
+          "我看了一部电影。",
+          "Wǒ kàn le yí bù diànyǐng.",
           "Tôi đã xem một bộ phim.",
-          "Wǒ kàn le yí ge diànyǐng.",
+          "Wǒ kàn le yí bù diànyǐng.",
           "diàn yǐng",
           ""
         ],
@@ -5570,8 +5570,8 @@
           "id": 25,
           "title": "了 sau động từ",
           "note": "Động từ + 了 diễn tả hành động đã xảy ra; từ thời gian xác định mốc.",
-          "zh": "昨天我看了一个电影。",
-          "py": "Zuótiān wǒ kàn le yí ge diànyǐng.",
+          "zh": "昨天我看了一部电影。",
+          "py": "Zuótiān wǒ kàn le yí bù diànyǐng.",
           "vi": "Hôm qua tôi đã xem một bộ phim.",
           "titlePinyin": "le",
           "notePinyin": "le"
@@ -5623,8 +5623,8 @@
           "lines": [
             [
               "李文",
-              "昨天我看了一个电影。",
-              "Zuótiān wǒ kàn le yí ge diànyǐng.",
+              "昨天我看了一部电影。",
+              "Zuótiān wǒ kàn le yí bù diànyǐng.",
               "Hôm qua tôi đã xem một bộ phim.",
               "Lǐ Wén",
               ""
@@ -5670,7 +5670,7 @@
         }
       ],
       "listening": {
-        "zh": "昨天我看了一个电影，我觉得很好看。",
+        "zh": "昨天我看了一部电影，我觉得很好看。",
         "question": "Người nói cảm thấy bộ phim thế nào?",
         "options": [
           "Không hay",
@@ -5679,7 +5679,7 @@
         ],
         "answer": 1,
         "why": "我觉得很好看 nghĩa là tôi thấy rất hay.",
-        "py": "Zuótiān wǒ kàn le yí ge diànyǐng, wǒ juéde hěn hǎokàn.",
+        "py": "Zuótiān wǒ kàn le yí bù diànyǐng, wǒ juéde hěn hǎokàn.",
         "optionsPinyin": [
           "",
           "",
@@ -5690,16 +5690,16 @@
       },
       "reading": {
         "title": "BUỔI XEM PHIM",
-        "zh": "昨天我和朋友去了电影院。我看了一个电影，朋友听了歌。电影很好看，我们都很高兴。",
-        "py": "Zuótiān wǒ hé péngyou qù le diànyǐngyuàn. Wǒ kàn le yí ge diànyǐng, péngyou tīng le gē. Diànyǐng hěn hǎokàn, wǒmen dōu hěn gāoxìng.",
+        "zh": "昨天我和朋友去了电影院。我看了一部电影，朋友听了歌。电影很好看，我们都很高兴。",
+        "py": "Zuótiān wǒ hé péngyou qù le diànyǐngyuàn. Wǒ kàn le yí bù diànyǐng, péngyou tīng le gē. Diànyǐng hěn hǎokàn, wǒmen dōu hěn gāoxìng.",
         "vi": "Hôm qua tôi và bạn đến rạp chiếu phim. Tôi đã xem một bộ phim, bạn tôi nghe nhạc. Bộ phim rất hay, chúng tôi đều vui.",
         "titlePinyin": ""
       },
       "recall": [
         [
           "Hôm qua tôi đã xem một bộ phim。",
-          "昨天我看了一个电影。",
-          "Zuótiān wǒ kàn le yí ge diànyǐng."
+          "昨天我看了一部电影。",
+          "Zuótiān wǒ kàn le yí bù diànyǐng."
         ],
         [
           "Tôi thấy bộ phim rất hay。",
@@ -5932,7 +5932,7 @@
           "(đại từ) này"
         ]
       ],
-      "titlePinyin": "wǒ kàn le yí ge diànyǐng",
+      "titlePinyin": "wǒ kàn le yí bù diànyǐng",
       "goalsPinyin": [
         "",
         "le",

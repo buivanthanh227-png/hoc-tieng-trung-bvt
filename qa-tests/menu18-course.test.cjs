@@ -248,3 +248,31 @@ test('Menu 18 title replaces the level picker heading and does not show count/st
 test('The HSK 1 and 2 course source note is listed in the global footer, not inside Menu 18', () => {
   assert.ok(html.includes('Giáo trình HSK 1 và HSK 2: tham chiếu New HSK Course 1 và 2 trên Bdemy; phần giải thích tiếng Việt, ví dụ và hoạt động luyện tập được biên soạn cho BVT.'));
 });
+
+
+test('HSK 1 lessons 10, 11 and 14 use natural, internally consistent Chinese', () => {
+  const lesson10 = courseData.lessons[9];
+  assert.equal(lesson10.dialogues[2].lines[1][1], '我要一些苹果。');
+  assert.equal(lesson10.dialogues[2].lines[1][2], 'Wǒ yào yìxiē píngguǒ.');
+  assert.equal(lesson10.dialogues[2].lines[1][3], 'Tôi muốn một ít táo.');
+
+  const lesson11 = courseData.lessons[10];
+  assert.ok(lesson11.reading.zh.includes('我现在读大学。'));
+  assert.ok(lesson11.reading.zh.includes('以后我想做老师。'));
+  assert.ok(!lesson11.reading.zh.includes('我想读大学'));
+  assert.ok(lesson11.reading.py.includes('Wǒ xiànzài dú dàxué'));
+  assert.ok(lesson11.reading.vi.includes('Hiện nay tôi đang học đại học'));
+
+  const lesson14 = courseData.lessons[13];
+  const lesson14Text = JSON.stringify({
+    title: lesson14.title,
+    dialogues: lesson14.dialogues,
+    reading: lesson14.reading,
+    listening: lesson14.listening,
+    grammar: lesson14.grammar,
+    quiz: lesson14.quiz
+  });
+  assert.ok(lesson14Text.includes('一部电影'));
+  assert.ok(!lesson14Text.includes('一个电影'));
+  assert.ok(lesson14Text.includes('yí bù diànyǐng'));
+});
