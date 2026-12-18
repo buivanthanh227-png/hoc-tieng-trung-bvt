@@ -64,7 +64,8 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
   for (const [level,version] of [[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
-    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;\n    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
+    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
+    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
   assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a/);
@@ -74,9 +75,9 @@ test('HSK 3 quiz answers are balanced and the repaired content remains linked to
   const course=courses[3], positions=[0,0,0];
   for (const lesson of course.lessons) {
     for (const q of lesson.quiz) positions[q[2]]++;
-    for (const word of lesson.words) assert.doesNotMatch(word[1], /\\d$/, 'Hanzi headword contains a numeric suffix');
+    for (const word of lesson.words) assert.doesNotMatch(word[1], /\d$/, 'Hanzi headword contains a numeric suffix');
     for (const grammar of lesson.grammar) {
-      const ref=String(grammar.note).match(/CTI\\s*#\\s*(\\d+)/i);
+      const ref=String(grammar.note).match(/CTI\s*#\s*(\d+)/i);
       assert.ok(ref && Number(ref[1])===grammar.id, 'Grammar ID must match its cited CTI record');
     }
   }
