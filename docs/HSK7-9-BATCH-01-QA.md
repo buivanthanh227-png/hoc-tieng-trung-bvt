@@ -290,3 +290,82 @@ Hai lỗi cũ vẫn giữ nguyên số lượng và nội dung (cache name `sw.j
 2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json`.
 3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.
 4. Hai test cũ vẫn đỏ, ngoài phạm vi đợt này.
+
+---
+
+# Đợt 4 – Bài 16–20
+
+## 25. Thống kê Bài 16–20
+
+| Bài | Chủ đề | Từ | Ngữ pháp | Hội thoại | Nghe | Đọc |
+|---|---|---|---|---|---|---|
+| 16 | 市场经济、增长与不平等 | 124 | 494, 495, 496 | Lớp học · xưởng sản xuất · tọa đàm khu dân cư | 131 chữ | 330 chữ |
+| 17 | 国际贸易与全球供应链 | 124 | 497, 498, 499 | Họp công ty xuất nhập khẩu · hải quan · đàm phán nhà cung cấp | 117 chữ | 314 chữ |
+| 18 | 金融体系、银行与数字经济 | 124 | 511, 509, 503 | Quầy ngân hàng · họp quản trị rủi ro · công ty thanh toán | 114 chữ | 319 chữ |
+| 19 | 企业管理、组织与战略 | 125 | 504, 506, 510 | Họp hội đồng quản trị · họp trưởng bộ phận · phỏng vấn nhân sự | 128 chữ | 333 chữ |
+| 20 | 谈判、合作与冲突解决 | 125 | 512, 513, 514 | Đàm phán lao động · đàm phán hợp tác · hòa giải tranh chấp | 129 chữ | 333 chữ |
+
+- Tổng đợt 4: 622 từ, 15 ngữ pháp, 15 hội thoại, 5 bài nghe, 5 bài đọc, 5 bài viết mẫu, 10 bài dịch, 5 bài nói.
+- Lũy kế: 20 bài, **2.490 từ duy nhất**, **65 cấu trúc ngữ pháp duy nhất**.
+
+## 26. Từ vựng đợt 4
+
+| Bài | Số từ | Lõi | Bổ trợ |
+|---|---|---|---|
+| 16 | 124 | 124 | 0 |
+| 17 | 124 | 124 | 0 |
+| 18 | 124 | 124 | 0 |
+| 19 | 125 | 125 | 0 |
+| 20 | 125 | 125 | 0 |
+
+Không trùng ID với Bài 1–15 hoặc giữa các bài trong đợt; quota khớp công thức builder.
+
+## 27. Ngữ pháp đợt 4
+
+| Bài | grammarIds | Nhóm chức năng |
+|---|---|---|
+| 16 | 494, 495, 496 | 七A八B, 时A时B, 无A不B |
+| 17 | 497, 498, 499 | 无A可B, 自A自B, 不瞒你说 |
+| 18 | 511, 509, 503 | 还别说, 可不, 概括来说 |
+| 19 | 504, 506, 510 | 归根到底, 话说回来, 老实说 |
+| 20 | 512, 513, 514 | 你看你, 说到哪儿去了, 说真的 |
+
+## 28. Pinyin đợt 4
+
+Kiểm tra tay thêm 10 trường hợp: 涨 (zhǎng), 降 (jiàng), 行 (háng), 便 (biàn), 卡 (kǎ), 折 (zhé), 长 (zhǎng), 系 (xì), 和 (hé), 得 (de). Tổng số mục kiểm tra tay: 36.
+
+Chờ xác minh: thuật ngữ tài chính (通货膨胀率, 不良率, 压力测试, 集装箱吞吐量, 组织架构) chưa có bản ghi âm chuẩn.
+
+## 29. Lỗi phát hiện trong đợt 4
+
+| Lỗi | Xử lý |
+|---|---|
+| Bài nghe 16–20 dài 81–108 chữ, ngắn hơn chuẩn các đợt trước | Bổ sung một câu kết cho mỗi bài, hiện 114–131 chữ |
+| Bài 17 và 19 thiếu từ so với quota khi chọn lần đầu | Bổ sung từ cùng trường nghĩa, đủ 124/125 |
+| Không phát hiện lỗi nội dung ở Bài 1–15 | Không sửa Bài 1–15 |
+
+## 30. Kiểm thử đợt 4
+
+```
+python3 scripts/validate_hsk7_9_lessons.py
+  files: 20  checks: 9475  RESULT: PASS
+  unique vocabulary: 2490  unique grammar: 65
+
+python3 scripts/build_hsk7_9_course.py --partial
+  partial mode: validated 20 lessons, no output written
+
+node --test qa-tests/*.test.cjs
+  tests 264 · pass 262 · fail 2  (2 lỗi cũ)
+
+git diff --check
+  clean
+```
+
+Hai lỗi cũ (cache name `sw.js`) giữ nguyên, không phát sinh lỗi mới.
+
+## 31. Còn tồn tại
+
+1. 20/45 bài đã biên soạn; Bài 21–45 chưa làm.
+2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json`.
+3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.
+4. Hai test cũ vẫn đỏ, ngoài phạm vi.

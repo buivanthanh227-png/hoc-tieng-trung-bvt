@@ -1,0 +1,466 @@
+{
+ "n": 16,
+ "phase": 2,
+ "title": "增长的红利，谁分到了",
+ "vi": "Cổ tức của tăng trưởng, ai được chia",
+ "theme": "Kinh tế thị trường · tăng trưởng · giá cả · thuế · bất bình đẳng",
+ "domains": [
+  "经济",
+  "社会",
+  "政策"
+ ],
+ "keyWords": [
+  "税收",
+  "内需",
+  "通货膨胀",
+  "补助",
+  "盈利",
+  "贫穷"
+ ],
+ "grammarIds": [
+  494,
+  495,
+  496
+ ],
+ "vocabularyIds": [
+  5448,
+  5531,
+  5609,
+  5692,
+  5694,
+  5706,
+  5761,
+  5762,
+  5833,
+  5910,
+  5994,
+  6127,
+  6157,
+  6247,
+  6267,
+  6304,
+  6334,
+  6414,
+  6432,
+  6668,
+  6669,
+  6670,
+  6671,
+  6721,
+  6764,
+  6792,
+  6802,
+  6803,
+  7071,
+  7250,
+  7260,
+  7275,
+  7555,
+  7556,
+  7557,
+  7558,
+  7602,
+  7715,
+  7735,
+  7848,
+  7943,
+  7958,
+  7959,
+  8241,
+  8271,
+  8337,
+  8446,
+  8486,
+  8487,
+  8499,
+  8630,
+  8681,
+  8760,
+  8763,
+  8848,
+  8959,
+  8972,
+  9034,
+  9047,
+  9094,
+  9095,
+  9118,
+  9120,
+  9122,
+  9124,
+  9127,
+  9224,
+  9225,
+  9312,
+  9375,
+  9378,
+  9429,
+  9468,
+  9507,
+  9572,
+  9575,
+  9577,
+  9583,
+  9645,
+  9716,
+  9752,
+  9755,
+  9811,
+  9894,
+  9895,
+  10206,
+  10342,
+  10344,
+  10409,
+  10447,
+  10508,
+  10521,
+  10527,
+  10528,
+  10529,
+  10530,
+  10531,
+  10543,
+  10544,
+  10570,
+  10640,
+  10644,
+  10646,
+  10650,
+  10672,
+  10678,
+  10679,
+  10680,
+  10681,
+  10703,
+  10740,
+  10809,
+  10896,
+  10901,
+  7627,
+  7474,
+  6612,
+  7201,
+  9101,
+  6939,
+  9653,
+  8335,
+  8338,
+  9582
+ ],
+ "goals": [
+  "Phân biệt “tăng trưởng”, “phân phối” và “bất bình đẳng” bằng định nghĩa và ví dụ.",
+  "Đọc hiểu báo cáo kinh tế có số liệu và nhận diện giả định đằng sau con số.",
+  "Phân tích vì sao tăng trưởng chung chưa chắc cải thiện thu nhập của nhóm yếu thế.",
+  "Viết đoạn phân tích một biểu đồ thu nhập có nêu giới hạn dữ liệu.",
+  "Thảo luận có phản biện về các công cụ tái phân phối: thuế, trợ cấp, đầu tư công."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“涨”",
+   "note": "涨 đọc zhǎng khi nghĩa “tăng lên” (涨价, 上涨), đọc zhàng khi nghĩa “sưng, căng” (头昏脑涨). Câu dưới đây là zhǎng.",
+   "zh": "菜价一涨，最先感到压力的是收入最低的那部分人。",
+   "vi": "Giá rau vừa tăng, người chịu áp lực trước tiên là nhóm thu nhập thấp nhất."
+  },
+  {
+   "term": "多音字“降”",
+   "note": "降 đọc jiàng khi nghĩa “hạ xuống” (降价, 下降), đọc xiáng khi nghĩa “đầu hàng” (投降). Câu dưới đây là jiàng.",
+   "zh": "成本降不下来，利润就只能靠涨价。",
+   "vi": "Chi phí không hạ được thì lợi nhuận chỉ còn cách dựa vào tăng giá."
+  },
+  {
+   "term": "术语的停顿",
+   "note": "“通货膨胀” ngắt 2+2, trọng âm rơi vào 膨胀; “居民收入” ngắt 2+2, trọng âm rơi vào 收入. Đọc liền sẽ khó phân biệt hai khái niệm trong câu.",
+   "zh": "通货膨胀和居民收入，要放在一起看。",
+   "vi": "Lạm phát và thu nhập cư dân phải được xem cùng nhau."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "课堂讨论：增长的数字和口袋里的钱",
+   "lines": [
+    [
+     "学生",
+     "老师，我们城市去年增长百分之六，可我家的收入没怎么变。",
+     "Thưa thầy, năm ngoái thành phố tăng sáu phần trăm, nhưng thu nhập nhà em gần như không đổi."
+    ],
+    [
+     "老师",
+     "增长是总量，收入是分配。总量涨了，不等于每个人都涨。",
+     "Tăng trưởng là tổng lượng, thu nhập là phân phối. Tổng lượng tăng không có nghĩa mỗi người đều tăng."
+    ],
+    [
+     "学生",
+     "那增长到底有什么用？",
+     "Vậy tăng trưởng rốt cuộc có ích gì?"
+    ],
+    [
+     "老师",
+     "它决定了蛋糕能做多大，但切法由税制、工资谈判和公共服务决定。",
+     "Nó quyết định bánh có thể làm to bao nhiêu, nhưng cách chia do thuế, đàm phán tiền lương và dịch vụ công quyết định."
+    ],
+    [
+     "学生",
+     "所以要看的不只是增长率？",
+     "Vậy không chỉ nhìn tỉ lệ tăng trưởng?"
+    ],
+    [
+     "老师",
+     "还要看中位数工资、物价和社保覆盖。三个数字放一起，才知道增长有没有落到人身上。",
+     "Còn phải xem lương trung vị, giá cả và độ phủ an sinh. Ba con số đặt cạnh nhau mới biết tăng trưởng có đến được với người dân không."
+    ],
+    [
+     "学生",
+     "我明白了，增长是必要条件，不是充分条件。",
+     "Em hiểu rồi, tăng trưởng là điều kiện cần, không phải điều kiện đủ."
+    ]
+   ]
+  },
+  {
+   "title": "工厂车间：涨工资的钱从哪里来",
+   "lines": [
+    [
+     "工人代表",
+     "这两年订单多了，为什么工资只涨了一点？",
+     "Hai năm nay đơn hàng nhiều hơn, sao lương chỉ tăng một chút?"
+    ],
+    [
+     "厂长",
+     "订单多了，原料和运费也涨了。利润没有你想的那么多。",
+     "Đơn hàng nhiều, nguyên liệu và cước vận chuyển cũng tăng. Lợi nhuận không nhiều như bạn nghĩ."
+    ],
+    [
+     "工人代表",
+     "那能不能把账摊开讲？",
+     "Vậy có thể mở sổ ra nói không?"
+    ],
+    [
+     "厂长",
+     "可以。下个月起，每季度公布一次成本结构：原料、人工、运费、税费各占多少。",
+     "Được. Từ tháng sau, mỗi quý công bố cơ cấu chi phí: nguyên liệu, nhân công, vận chuyển, thuế phí chiếm bao nhiêu."
+    ],
+    [
+     "工人代表",
+     "公开了，大家心里就有数。",
+     "Công khai rồi thì mọi người biết rõ."
+    ],
+    [
+     "厂长",
+     "但有一点，人工占比提高，就得从设备更新里挪钱。",
+     "Nhưng có một điểm: tăng tỉ trọng nhân công thì phải lấy tiền từ đổi mới thiết bị."
+    ],
+    [
+     "工人代表",
+     "那我们谈一个三年计划，别一年一年磨。",
+     "Vậy ta bàn một kế hoạch ba năm, đừng mài từng năm."
+    ]
+   ]
+  },
+  {
+   "title": "社区座谈：物价涨了，补助怎么发",
+   "lines": [
+    [
+     "居民",
+     "鸡蛋半年涨了三成，补助还是去年的标准。",
+     "Trứng nửa năm tăng ba mươi phần trăm, trợ cấp vẫn theo mức năm ngoái."
+    ],
+    [
+     "街道干部",
+     "补助标准一年调一次，今年确实滞后了。",
+     "Mức trợ cấp điều chỉnh mỗi năm một lần, năm nay quả thật chậm."
+    ],
+    [
+     "居民",
+     "能不能跟着物价自动调？",
+     "Có thể điều chỉnh tự động theo giá cả không?"
+    ],
+    [
+     "街道干部",
+     "技术上可以，按季度公布的价格指数挂钩，但要有预算来源。",
+     "Về kỹ thuật thì được, gắn với chỉ số giá công bố hằng quý, nhưng phải có nguồn ngân sách."
+    ],
+    [
+     "居民",
+     "钱从哪来？",
+     "Tiền từ đâu?"
+    ],
+    [
+     "街道干部",
+     "一部分从区财政，一部分从对高耗能企业的税收里提。",
+     "Một phần từ ngân sách quận, một phần trích từ thuế của doanh nghiệp tiêu hao năng lượng cao."
+    ],
+    [
+     "居民",
+     "只要写进公开文件，我们就认。",
+     "Chỉ cần ghi vào văn bản công khai, chúng tôi đồng ý."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市统计局昨天公布：去年全市居民人均可支配收入增长百分之四点八，但食品价格上涨百分之七点二。收入最低的两成家庭，食品支出占总支出的比例接近四成，比全市平均高十二个百分点。统计部门提醒，平均值不能反映不同家庭的真实感受。统计部门表示，下季度将公布分收入组的详细数据。",
+  "vi": "Cục thống kê thành phố hôm qua công bố: năm ngoái thu nhập khả dụng bình quân đầu người của cư dân toàn thành phố tăng bốn phẩy tám phần trăm, nhưng giá thực phẩm tăng bảy phẩy hai phần trăm. Với hai mươi phần trăm hộ thu nhập thấp nhất, chi cho thực phẩm chiếm gần bốn mươi phần trăm tổng chi, cao hơn mức bình quân thành phố mười hai điểm phần trăm. Cơ quan thống kê lưu ý con số bình quân không phản ánh cảm nhận thật của các hộ khác nhau. Cơ quan thống kê cho biết quý sau sẽ công bố dữ liệu chi tiết theo nhóm thu nhập.",
+  "question": "Cơ quan thống kê lưu ý điều gì?",
+  "options": [
+   "Con số bình quân không phản ánh cảm nhận thật của từng hộ",
+   "Giá thực phẩm đang giảm",
+   "Thu nhập tăng quá nhanh"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: giá trị bình quân không phản ánh trải nghiệm thực tế của các nhóm hộ khác nhau."
+ },
+ "reading": {
+  "title": "增长不是自动的公平",
+  "zh": "经济学教科书常说，经济增长会把所有人的生活水平一起抬高。这句话有前提：新增的收入要通过工资、税收和公共服务，真正流到多数人手里。如果没有这三个渠道，增长可能只体现在少数行业和少数城市。一个港口城市因为出口增长而繁荣，内陆的农业县未必受益；一家企业因为自动化提高利润，被替代的工人未必能立刻找到同等收入的工作。这不意味着增长不重要。没有增长，再分配就变成分一块不再变大的饼，冲突会更激烈。真正的问题不是“要不要增长”，而是“增长之后做什么”。有三种做法被反复验证有效：一是让税制更累进，收入越高、承担越多；二是把公共服务做成普惠，教育和医疗不因家庭收入而分层；三是保持劳动力市场的流动性，让转岗的人有培训、有过渡期。一句话：增长提供资源，制度决定这些资源去哪里。",
+  "vi": "Sách giáo khoa kinh tế thường nói tăng trưởng sẽ nâng mức sống của mọi người cùng lúc. Câu này có tiền đề: thu nhập mới phải chảy đến tay số đông qua tiền lương, thuế và dịch vụ công. Nếu thiếu ba kênh này, tăng trưởng có thể chỉ thể hiện ở vài ngành và vài thành phố. Một thành phố cảng phồn thịnh nhờ xuất khẩu tăng, huyện nông nghiệp nội địa chưa chắc được hưởng lợi; một doanh nghiệp tăng lợi nhuận nhờ tự động hóa, người lao động bị thay thế chưa chắc tìm ngay được việc cùng mức thu nhập. Điều này không có nghĩa tăng trưởng không quan trọng. Không có tăng trưởng, tái phân phối thành việc chia một chiếc bánh không lớn thêm, xung đột sẽ gay gắt hơn. Vấn đề thật không phải “có nên tăng trưởng hay không”, mà là “sau khi tăng trưởng thì làm gì”. Có ba cách được kiểm chứng nhiều lần là hiệu quả: một là làm thuế lũy tiến hơn, thu nhập càng cao chịu càng nhiều; hai là biến dịch vụ công thành phổ quát, giáo dục và y tế không phân tầng theo thu nhập hộ; ba là giữ thị trường lao động linh hoạt, để người chuyển vị trí có đào tạo và giai đoạn chuyển tiếp. Một câu: tăng trưởng cung cấp nguồn lực, thể chế quyết định nguồn lực đó đi đâu."
+ },
+ "recall": [
+  [
+   "thuế (thuế khóa)",
+   "税收"
+  ],
+  [
+   "nhu cầu trong nước",
+   "内需"
+  ],
+  [
+   "lạm phát",
+   "通货膨胀"
+  ],
+  [
+   "trợ cấp",
+   "补助"
+  ],
+  [
+   "có lãi, sinh lời",
+   "盈利"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả nói tăng trưởng nâng mức sống với tiền đề gì?",
+   [
+    "Thu nhập mới chảy đến số đông qua lương, thuế, dịch vụ công",
+    "Tỉ lệ tăng trưởng đủ cao",
+    "Xuất khẩu đủ nhiều"
+   ],
+   0,
+   "Bài đọc nêu ba kênh: tiền lương, thuế và dịch vụ công."
+  ],
+  [
+   "Ví dụ thành phố cảng và huyện nội địa cho thấy điều gì?",
+   [
+    "Tăng trưởng có thể chỉ tập trung ở vài nơi",
+    "Tăng trưởng vô nghĩa",
+    "Nội địa không nên phát triển"
+   ],
+   0,
+   "Tác giả dùng ví dụ để chỉ sự lan tỏa không đồng đều."
+  ],
+  [
+   "Không có tăng trưởng thì tái phân phối thế nào?",
+   [
+    "Xung đột gay gắt hơn",
+    "Dễ hơn",
+    "Không khác gì"
+   ],
+   0,
+   "Bài đọc: chia chiếc bánh không lớn thêm thì xung đột tăng."
+  ],
+  [
+   "Cách nào KHÔNG nằm trong ba biện pháp tác giả nêu?",
+   [
+    "Thuế lũy tiến",
+    "Dịch vụ công phổ quát",
+    "Hạn chế di chuyển lao động"
+   ],
+   2,
+   "Biện pháp thứ ba là giữ thị trường lao động linh hoạt, ngược với hạn chế."
+  ],
+  [
+   "Điền từ: 增长提供资源，制度决定这些资源___。",
+   [
+    "去哪里",
+    "有多少",
+    "多快"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "增",
+  "收",
+  "税",
+  "补",
+  "富",
+  "贫"
+ ],
+ "writingTask": {
+  "prompt": "某市去年低收入组收入增长 2%，高收入组增长 9%，食品价格上涨 7%。请写 250–300 字分析，指出两个风险并提出一项政策建议。",
+  "requirements": [
+   "Nêu rõ hai rủi ro khác nhau",
+   "Có ít nhất một phép so sánh định lượng",
+   "Đề xuất một biện pháp cụ thể, có nguồn lực",
+   "Nêu một hạn chế của dữ liệu đã cho"
+  ],
+  "outline": [
+   "Mở: tóm tắt ba con số",
+   "Rủi ro 1: thu nhập thực tế của nhóm thấp giảm",
+   "Rủi ro 2: khoảng cách mở rộng, kỳ vọng xã hội giảm",
+   "Đề xuất: trợ cấp gắn chỉ số giá, nguồn từ thuế",
+   "Hạn chế: dữ liệu bình quân, thiếu phân bố theo vùng"
+  ],
+  "modelZh": "这组数据传递的信息很清楚：低收入组收入增长 2%，食品价格却上涨 7%，实际购买力下降了约五个百分点；高收入组增长 9%，即使扣除物价因素，仍有小幅增加。第一个风险是基本生活压力上升。食品在低收入家庭支出中占比更高，同样的涨幅，对他们的影响要大得多。第二个风险是差距扩大带来的预期变化。当人们发现自己努力一年，生活却没有改善，对规则的信任会下降。我的建议是：把现金补助与季度食品价格指数挂钩，自动调整，避免一年一调造成的滞后；资金来源可以从高收入组新增税收中划出一部分，专款专用。需要说明的是，这组数据只有组均值，没有给出地区分布和家庭结构，结论只能作为方向性判断，不能替代逐户调查。",
+  "modelVi": "Nhóm dữ liệu này cho thông tin rõ ràng: nhóm thu nhập thấp tăng 2%, giá thực phẩm tăng 7%, sức mua thực tế giảm khoảng năm điểm phần trăm; nhóm thu nhập cao tăng 9%, sau khi trừ yếu tố giá vẫn tăng nhẹ. Rủi ro thứ nhất là áp lực sinh hoạt cơ bản tăng. Thực phẩm chiếm tỉ trọng cao hơn trong chi tiêu của hộ thu nhập thấp, cùng một mức tăng giá gây ảnh hưởng lớn hơn nhiều. Rủi ro thứ hai là kỳ vọng thay đổi khi khoảng cách mở rộng. Khi người ta thấy mình làm việc cả năm mà đời sống không cải thiện, niềm tin vào luật chơi sẽ giảm. Đề xuất của tôi: gắn trợ cấp tiền mặt với chỉ số giá thực phẩm hằng quý, tự động điều chỉnh, tránh độ trễ của việc điều chỉnh mỗi năm một lần; nguồn vốn có thể trích một phần từ thuế tăng thêm của nhóm thu nhập cao, dùng đúng mục đích. Cần nói rõ: dữ liệu này chỉ có giá trị bình quân theo nhóm, không có phân bố theo vùng và cấu trúc hộ, nên kết luận chỉ mang tính định hướng, không thay thế được điều tra từng hộ.",
+  "criteria": [
+   "Hai rủi ro độc lập, không trùng ý",
+   "Có phép trừ lạm phát hoặc so sánh định lượng",
+   "Đề xuất có cơ chế và nguồn lực",
+   "Nêu hạn chế của dữ liệu",
+   "Dùng đúng 与……挂钩 hoặc 需要说明的是"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "价格是信号，也是压力。对有余钱的人来说，涨价只是少买一点；对没有余钱的人来说，涨价意味着必须在几项必需开支之间做选择。",
+   "vi": "Giá cả là tín hiệu, cũng là áp lực. Với người có tiền dư, tăng giá chỉ là mua ít đi một chút; với người không có tiền dư, tăng giá nghĩa là buộc phải chọn giữa vài khoản chi thiết yếu.",
+   "notes": [
+    "“信号” và “压力” giữ hai nghĩa, không gộp thành “tác động”.",
+    "“有余钱” dịch “có tiền dư”, tránh “giàu” vì sai sắc thái.",
+    "“少买一点” dịch “mua ít đi một chút”, giữ mức độ nhẹ.",
+    "“在几项必需开支之间做选择” giữ nghĩa đánh đổi cụ thể, không dịch thành “khó khăn”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Tăng trưởng không tự động tạo ra công bằng, nhưng thiếu tăng trưởng thì công bằng càng khó. Vấn đề là thiết kế thể chế, không phải khẩu hiệu.",
+   "zh": "增长不会自动带来公平，但没有增长，公平更难实现。关键在于制度设计，而不是口号。",
+   "notes": [
+    "“tự động tạo ra” dịch 自动带来, giữ nghĩa cơ chế.",
+    "“càng khó” dịch 更难实现, thêm 实现 cho tự nhiên trong văn viết.",
+    "“thiết kế thể chế” dịch 制度设计, thuật ngữ chuẩn.",
+    "“khẩu hiệu” dịch 口号, giữ sắc thái phê phán nhẹ."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“经济增长与社会公平能否同时实现？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai điều kiện, một phản ví dụ và một chỉ số để đánh giá.",
+  "keywords": [
+   "增长",
+   "公平",
+   "分配",
+   "税制",
+   "公共服务"
+  ],
+  "modelZh": "我的立场是：可以同时推进，但有条件。第一个条件是分配渠道要通。增长带来的收入必须通过工资、税收和公共服务回到多数人手里，否则总量再大也只是数字。第二个条件是政策要有时间表。教育和医疗的改善需要十年，不能等增长“自然溢出”。反过来看，如果为了公平而压制增长，结果往往是两者都失去：投资减少，就业减少，最后连再分配的资源也没有。因此我主张“增长加再分配”的组合，而不是二选一。评价标准我建议用两个指标：一是低收入组实际收入增速是否连续三年高于全市平均，二是基本公共服务覆盖率是否同步提高。两个指标同时改善，才算真正同时实现。",
+  "modelVi": "Lập trường của tôi là: có thể cùng thúc đẩy, nhưng có điều kiện. Điều kiện thứ nhất là các kênh phân phối phải thông. Thu nhập từ tăng trưởng phải quay về tay số đông qua tiền lương, thuế và dịch vụ công, nếu không tổng lượng lớn đến đâu cũng chỉ là con số. Điều kiện thứ hai là chính sách phải có lộ trình thời gian. Cải thiện giáo dục và y tế cần mười năm, không thể đợi tăng trưởng “tự tràn ra”. Nhìn ngược lại, nếu vì công bằng mà kìm hãm tăng trưởng, kết quả thường là mất cả hai: đầu tư giảm, việc làm giảm, cuối cùng đến nguồn lực để tái phân phối cũng không còn. Vì thế tôi chủ trương tổ hợp “tăng trưởng cộng tái phân phối”, không phải chọn một. Tiêu chí đánh giá tôi đề nghị dùng hai chỉ số: một là tốc độ tăng thu nhập thực tế của nhóm thu nhập thấp có cao hơn mức bình quân thành phố ba năm liền không, hai là độ phủ dịch vụ công cơ bản có tăng đồng thời không. Hai chỉ số cùng cải thiện mới tính là thật sự đồng thời đạt được.",
+  "criteria": [
+   "Lập trường không cực đoan",
+   "Hai điều kiện khác nhau về bản chất",
+   "Phản ví dụ về kìm hãm tăng trưởng",
+   "Hai chỉ số đánh giá cụ thể",
+   "Dùng đúng 反过来看 hoặc 不是……而是……"
+  ]
+ }
+}

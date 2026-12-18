@@ -1,0 +1,471 @@
+{
+ "n": 18,
+ "phase": 2,
+ "title": "钱怎么流动，风险怎么堆积",
+ "vi": "Tiền chảy thế nào, rủi ro tích tụ ra sao",
+ "theme": "Ngân hàng · tín dụng · chứng khoán · thanh toán số · quản trị rủi ro",
+ "domains": [
+  "金融",
+  "经济",
+  "科技"
+ ],
+ "keyWords": [
+  "存款",
+  "债券",
+  "赤字",
+  "透支",
+  "红利",
+  "开支"
+ ],
+ "grammarIds": [
+  511,
+  509,
+  503
+ ],
+ "vocabularyIds": [
+  5675,
+  5851,
+  5857,
+  5929,
+  6006,
+  6007,
+  6100,
+  6161,
+  6215,
+  6221,
+  6751,
+  6840,
+  6842,
+  6961,
+  7070,
+  7088,
+  7197,
+  7245,
+  7249,
+  7251,
+  7252,
+  7283,
+  7421,
+  7478,
+  7573,
+  7588,
+  7696,
+  7699,
+  7700,
+  7701,
+  7709,
+  7712,
+  7713,
+  7714,
+  7836,
+  7901,
+  8127,
+  8481,
+  8530,
+  8587,
+  8651,
+  8761,
+  8762,
+  8863,
+  8870,
+  8968,
+  9004,
+  9036,
+  9128,
+  9133,
+  9134,
+  9139,
+  9142,
+  9143,
+  9145,
+  9147,
+  9155,
+  9157,
+  9158,
+  9160,
+  9301,
+  9303,
+  9498,
+  9502,
+  9548,
+  9623,
+  9722,
+  9743,
+  9775,
+  9816,
+  9924,
+  9968,
+  10075,
+  10354,
+  10356,
+  10375,
+  10572,
+  10709,
+  10710,
+  10779,
+  10837,
+  10887,
+  10890,
+  10965,
+  5722,
+  5748,
+  5815,
+  6104,
+  6105,
+  6126,
+  6217,
+  6268,
+  6330,
+  6331,
+  6332,
+  6361,
+  6452,
+  6546,
+  6547,
+  6574,
+  6635,
+  6645,
+  6791,
+  6892,
+  7131,
+  7186,
+  7268,
+  7359,
+  7476,
+  7502,
+  7567,
+  7581,
+  7666,
+  7705,
+  7706,
+  7707,
+  7710,
+  7711,
+  7720,
+  7835,
+  7849,
+  7933,
+  7936,
+  7937
+ ],
+ "goals": [
+  "Giải thích được đường đi của tiền qua ngân hàng, thị trường vốn và ví điện tử.",
+  "Đọc hiểu bài phân tích về nguồn gốc lợi suất và rủi ro tương ứng.",
+  "Phân biệt rủi ro thanh khoản, rủi ro tín dụng và rủi ro lừa đảo số.",
+  "Viết đoạn đánh giá một sản phẩm tài chính có nêu giả định và rủi ro.",
+  "Thảo luận có phản biện về đánh đổi giữa tiện lợi số và bảo vệ dữ liệu cá nhân."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“卡”",
+   "note": "卡 đọc kǎ khi chỉ thẻ, kẹt (刷卡, 卡住), đọc qiǎ khi nghĩa “chặn, kẹp” (卡子). Câu dưới đây là kǎ.",
+   "zh": "这张卡既能刷卡，也能转账。",
+   "vi": "Thẻ này vừa quẹt được, vừa chuyển khoản được."
+  },
+  {
+   "term": "多音字“折”",
+   "note": "折 đọc zhé khi nghĩa “gấp, chiết khấu” (打折, 折扣), đọc shé khi nghĩa “gãy, lỗ vốn”, đọc zhē khi nghĩa “lộn”. Câu dưới đây là zhé.",
+   "zh": "打折的贷款，往往藏着更高的费用。",
+   "vi": "Khoản vay được chiết khấu thường ẩn chứa phí cao hơn."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“利率” ngắt 1+1, đọc rõ hai âm tiết; “杠杆” ngắt 2 âm tiết đều, trọng âm rơi vào 杆. Đọc nhầm 率 thành lǜ ngắn sẽ khó phân biệt với “效率”.",
+   "zh": "利率和杠杆，是这次风控培训的重点。",
+   "vi": "Lãi suất và đòn bẩy là trọng tâm của buổi tập huấn quản trị rủi ro này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "银行网点：收益高的产品，风险在哪里",
+   "lines": [
+    [
+     "客户",
+     "这款产品写着年化收益百分之五，比存款高多了。",
+     "Sản phẩm này ghi lợi suất năm năm phần trăm, cao hơn tiền gửi nhiều."
+    ],
+    [
+     "理财经理",
+     "收益高，说明它承担了更多风险。您先看这一页：资金投向哪里。",
+     "Lợi suất cao nghĩa là nó gánh rủi ro nhiều hơn. Anh xem trang này trước: tiền đầu tư vào đâu."
+    ],
+    [
+     "客户",
+     "写着债券和一部分股票。",
+     "Ghi là trái phiếu và một phần cổ phiếu."
+    ],
+    [
+     "理财经理",
+     "对。债券价格会跌，股票波动更大。百分之五是预期，不是保证。",
+     "Đúng. Giá trái phiếu có thể giảm, cổ phiếu biến động mạnh hơn. Năm phần trăm là dự kiến, không phải bảo đảm."
+    ],
+    [
+     "客户",
+     "那最坏能亏多少？",
+     "Vậy xấu nhất lỗ bao nhiêu?"
+    ],
+    [
+     "理财经理",
+     "历史数据里，同类产品一年最差跌过百分之八。您能不能接受？",
+     "Trong dữ liệu lịch sử, sản phẩm cùng loại có năm giảm tệ nhất tám phần trăm. Anh có chấp nhận được không?"
+    ],
+    [
+     "客户",
+     "如果不能，我就买一半。",
+     "Nếu không được thì tôi mua một nửa."
+    ],
+    [
+     "理财经理",
+     "还别说，一半是个稳妥的开始。",
+     "Nói thật, mua một nửa là khởi đầu ổn đấy."
+    ]
+   ]
+  },
+  {
+   "title": "风控会议：不良率上升了零点三个点",
+   "lines": [
+    [
+     "风控主管",
+     "上季度不良率从一点二升到一点五，主要集中在两年前发放的小额贷款。",
+     "Quý trước tỉ lệ nợ xấu tăng từ một phẩy hai lên một phẩy năm, tập trung ở các khoản vay nhỏ phát hành hai năm trước."
+    ],
+    [
+     "信贷经理",
+     "那批客户当时收入证明比较宽松。",
+     "Nhóm khách đó khi ấy chứng minh thu nhập khá lỏng."
+    ],
+    [
+     "风控主管",
+     "所以现在要补两件事：一是提高审核标准，二是给存量客户做压力测试。",
+     "Nên giờ phải bù hai việc: một là nâng chuẩn thẩm định, hai là làm kiểm tra sức chịu đựng cho khách hiện hữu."
+    ],
+    [
+     "信贷经理",
+     "压力测试怎么做？",
+     "Kiểm tra sức chịu đựng làm thế nào?"
+    ],
+    [
+     "风控主管",
+     "假设收入下降两成、利率上升一个点，看多少客户会逾期。",
+     "Giả định thu nhập giảm hai mươi phần trăm, lãi suất tăng một điểm, xem bao nhiêu khách sẽ quá hạn."
+    ],
+    [
+     "信贷经理",
+     "结果可能不好看。",
+     "Kết quả có thể không đẹp."
+    ],
+    [
+     "风控主管",
+     "概括来说，现在难看，比明年出事好看。",
+     "Tóm lại, xấu bây giờ còn hơn năm sau xảy ra chuyện."
+    ]
+   ]
+  },
+  {
+   "title": "支付公司：方便和安全怎么平衡",
+   "lines": [
+    [
+     "产品经理",
+     "新版本支持一键支付，转化率提高了百分之十五。",
+     "Bản mới hỗ trợ thanh toán một chạm, tỉ lệ chuyển đổi tăng mười lăm phần trăm."
+    ],
+    [
+     "安全负责人",
+     "一键支付意味着免密额度提高，盗刷风险也提高。",
+     "Thanh toán một chạm nghĩa là hạn mức miễn mật khẩu tăng, rủi ro bị quẹt trộm cũng tăng."
+    ],
+    [
+     "产品经理",
+     "可以只对老用户开放。",
+     "Có thể chỉ mở cho người dùng lâu năm."
+    ],
+    [
+     "安全负责人",
+     "老用户被盗的概率低，但一旦发生，金额更大。",
+     "Người dùng lâu năm ít bị trộm hơn, nhưng khi xảy ra thì số tiền lớn hơn."
+    ],
+    [
+     "产品经理",
+     "那设个上限？单笔不超过五百。",
+     "Vậy đặt hạn mức? Mỗi giao dịch không quá năm trăm."
+    ],
+    [
+     "安全负责人",
+     "可以，同时加一条：异常设备登录要二次验证。",
+     "Được, đồng thời thêm một điều: thiết bị lạ đăng nhập phải xác thực hai lớp."
+    ],
+    [
+     "产品经理",
+     "可不，安全和转化本来就不该是对立的。",
+     "Đúng vậy, an toàn và chuyển đổi vốn không nên đối lập."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "央行昨天宣布下调一年期贷款市场报价利率十个基点。分析人士认为，这会降低企业融资成本，但对存款收益也有影响。银行方面表示，短期内不会大幅下调存款利率，以免资金流出。市场人士认为，未来两个季度利率仍有下调空间，但幅度取决于物价走势。",
+  "vi": "Ngân hàng trung ương hôm qua công bố hạ lãi suất báo giá cho vay kỳ hạn một năm mười điểm cơ bản. Giới phân tích cho rằng việc này giảm chi phí huy động vốn của doanh nghiệp, nhưng cũng ảnh hưởng đến lợi tức tiền gửi. Phía ngân hàng cho biết trong ngắn hạn sẽ không hạ mạnh lãi suất tiền gửi, để tránh dòng vốn chảy ra ngoài. Giới thị trường cho rằng hai quý tới lãi suất vẫn còn dư địa hạ, nhưng mức độ phụ thuộc diễn biến giá cả.",
+  "question": "Giới phân tích nhận định việc hạ lãi suất sẽ thế nào?",
+  "options": [
+   "Giảm chi phí vốn của doanh nghiệp, đồng thời ảnh hưởng lợi tức tiền gửi",
+   "Chỉ ảnh hưởng thị trường chứng khoán",
+   "Không có tác động"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu hai tác động: giảm chi phí huy động vốn và ảnh hưởng đến lợi tức tiền gửi."
+ },
+ "reading": {
+  "title": "收益从哪里来",
+  "zh": "金融产品说明书上常有一行小字：预期收益不代表实际收益。这行字的分量，比上面的大号数字更重。收益有三个来源：借出去的钱收利息，承担价格波动的风险，以及流动性差带来的补偿。三者往往同时存在。一个产品如果宣称收益高、期限短、随时可取，就要问：它靠什么赚钱？常见的风险有三类。第一类是信用风险：借钱的人还不上。第二类是市场风险：利率、汇率、价格变动。第三类是操作风险：流程漏洞、内部舞弊、系统故障。数字支付普及后，还多了一类：身份被盗用。风险管理不是消灭风险，而是让承担风险的人知道自己承担了什么。做到这一点，需要三样东西：信息披露要具体，风险评级要可比较，销售环节要留痕。对普通人来说，最实用的判断只有一句：看不懂收益从哪里来的产品，就不要买。",
+  "vi": "Trên bản mô tả sản phẩm tài chính thường có một dòng chữ nhỏ: lợi suất dự kiến không đại diện cho lợi suất thực tế. Sức nặng của dòng chữ này lớn hơn con số to phía trên. Lợi suất có ba nguồn: tiền cho vay thu lãi, chịu rủi ro biến động giá, và phần bù do tính thanh khoản kém. Ba nguồn thường tồn tại cùng lúc. Một sản phẩm nếu quảng cáo lợi suất cao, kỳ hạn ngắn, rút bất cứ lúc nào thì phải hỏi: nó kiếm tiền bằng cách nào? Rủi ro thường gặp có ba loại. Loại thứ nhất là rủi ro tín dụng: người vay không trả được. Loại thứ hai là rủi ro thị trường: lãi suất, tỉ giá, giá cả biến động. Loại thứ ba là rủi ro vận hành: lỗ hổng quy trình, gian lận nội bộ, sự cố hệ thống. Sau khi thanh toán số phổ biến, còn thêm một loại: danh tính bị mạo danh. Quản trị rủi ro không phải tiêu diệt rủi ro, mà là để người gánh rủi ro biết mình đang gánh cái gì. Làm được điều đó cần ba thứ: công bố thông tin phải cụ thể, xếp hạng rủi ro phải so sánh được, khâu bán hàng phải lưu vết. Với người bình thường, phán đoán thực dụng nhất chỉ một câu: sản phẩm mà không hiểu lợi suất từ đâu ra thì đừng mua."
+ },
+ "recall": [
+  [
+   "tiền gửi",
+   "存款"
+  ],
+  [
+   "trái phiếu",
+   "债券"
+  ],
+  [
+   "thâm hụt",
+   "赤字"
+  ],
+  [
+   "chi tiêu vượt số dư, thấu chi",
+   "透支"
+  ],
+  [
+   "lợi tức, cổ tức",
+   "红利"
+  ]
+ ],
+ "quiz": [
+  [
+   "“Lợi suất dự kiến không đại diện lợi suất thực tế” nói lên điều gì?",
+   [
+    "Lợi suất không chắc chắn",
+    "Lợi suất chắc chắn đạt",
+    "Bản mô tả vô dụng"
+   ],
+   0,
+   "Câu này nhắc rằng con số chỉ là dự kiến."
+  ],
+  [
+   "Loại rủi ro nào KHÔNG được tác giả nêu?",
+   [
+    "Rủi ro tín dụng",
+    "Rủi ro thị trường",
+    "Rủi ro thời tiết"
+   ],
+   2,
+   "Ba loại là tín dụng, thị trường, vận hành; thêm rủi ro danh tính."
+  ],
+  [
+   "Thanh toán số phổ biến kéo theo rủi ro gì?",
+   [
+    "Danh tính bị mạo danh",
+    "Lãi suất tăng",
+    "Tỉ giá biến động"
+   ],
+   0,
+   "Bài đọc nêu thêm rủi ro danh tính bị đánh cắp."
+  ],
+  [
+   "Mục tiêu của quản trị rủi ro là gì?",
+   [
+    "Để người gánh rủi ro biết mình gánh gì",
+    "Tiêu diệt mọi rủi ro",
+    "Tăng lợi suất"
+   ],
+   0,
+   "Tác giả định nghĩa rõ: không phải xóa rủi ro mà là minh bạch."
+  ],
+  [
+   "Điền từ: 看不懂收益从哪里来的产品，就___。",
+   [
+    "不要买",
+    "多买",
+    "问朋友"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "存",
+  "款",
+  "债",
+  "券",
+  "风",
+  "险"
+ ],
+ "writingTask": {
+  "prompt": "某产品宣称“年化 5%、随时可取”。请写 250–300 字评估，指出三个必须问清的问题并给出判断。",
+  "requirements": [
+   "Ba câu hỏi khác nhau, có lý do",
+   "Có một câu về nguồn lợi suất",
+   "Có một câu về thanh khoản",
+   "Kết luận có điều kiện, không tuyệt đối"
+  ],
+  "outline": [
+   "Mở: tách khẩu hiệu khỏi cơ chế",
+   "Câu hỏi 1: tiền đầu tư vào đâu",
+   "Câu hỏi 2: rút trước hạn có phí hoặc chờ không",
+   "Câu hỏi 3: ai bảo đảm, bằng văn bản nào",
+   "Kết: mua hay không tùy khả năng chịu lỗ"
+  ],
+  "modelZh": "“年化 5%、随时可取”这句话本身没有问题，问题在于它把三件不同的事压缩成了一句。第一，要问收益从哪里来。如果是债券，就要看债券评级和久期；如果是贷款组合，就要看借款人的质量。没有来源的收益，通常意味着风险被藏起来了。第二，要问“随时可取”的真实含义。是当天到账，还是T加一到三天？提前赎回有没有费用？市场剧烈波动时，赎回是否会被暂停？第三，要问谁在承诺。是银行表内产品，还是代销的第三方产品？承诺写在合同哪一条？口头说明不算数。我的判断是：如果这三个问题都能拿到书面答案，且最坏情况下的亏损在可承受范围内，可以配置一部分；如果只能得到“放心，很稳”这样的回答，就不必再谈。",
+  "modelVi": "Câu “lợi suất năm 5%, rút bất cứ lúc nào” tự nó không sai, vấn đề là nó nén ba việc khác nhau vào một câu. Thứ nhất, phải hỏi lợi suất từ đâu ra. Nếu là trái phiếu thì xem xếp hạng và kỳ hạn; nếu là gói cho vay thì xem chất lượng người vay. Lợi suất không rõ nguồn gốc thường có nghĩa rủi ro bị giấu đi. Thứ hai, phải hỏi “rút bất cứ lúc nào” thực chất là gì. Nhận tiền trong ngày, hay T+1 đến T+3? Rút trước hạn có phí không? Khi thị trường biến động mạnh, việc rút có bị tạm dừng không? Thứ ba, phải hỏi ai cam kết. Là sản phẩm trong bảng cân đối ngân hàng, hay sản phẩm bên thứ ba bán đại lý? Cam kết ghi ở điều khoản nào của hợp đồng? Lời nói miệng không tính. Phán đoán của tôi: nếu cả ba câu đều có câu trả lời bằng văn bản, và mức lỗ trong tình huống xấu nhất nằm trong khả năng chịu đựng, có thể phân bổ một phần; nếu chỉ nhận được câu “yên tâm, rất ổn”, thì không cần bàn tiếp.",
+  "criteria": [
+   "Ba câu hỏi độc lập",
+   "Có câu hỏi về nguồn lợi suất và về thanh khoản",
+   "Có yêu cầu bằng chứng văn bản",
+   "Kết luận có điều kiện",
+   "Dùng đúng 概括来说 hoặc 不是……而是……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "钱本身不会生钱。所谓收益，要么是别人付的利息，要么是别人承担不了的损失转给了你。看清这一点，很多宣传就失去了吸引力。",
+   "vi": "Tiền tự nó không sinh ra tiền. Cái gọi là lợi suất, hoặc là lãi do người khác trả, hoặc là khoản lỗ người khác không gánh nổi được chuyển sang bạn. Nhìn rõ điều này, nhiều lời quảng cáo mất đi sức hấp dẫn.",
+   "notes": [
+    "“钱本身不会生钱” giữ nguyên câu khẳng định ngắn, không thêm giải thích.",
+    "“别人承担不了的损失转给了你” dịch sát cấu trúc “chuyển sang bạn”, giữ sắc thái cảnh báo.",
+    "“所谓” dịch “cái gọi là”, giữ hàm ý hoài nghi.",
+    "“失去了吸引力” dịch “mất đi sức hấp dẫn”, tránh “không còn đúng” vì sai nghĩa."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Tiện lợi không miễn phí. Mỗi lần quẹt thẻ, chúng ta trả bằng tiền, và cũng trả bằng dữ liệu về chính mình.",
+   "zh": "便利不是免费的。每一次刷卡，我们付出的是钱，也是关于自己的数据。",
+   "notes": [
+    "“không miễn phí” dịch 不是免费的, giữ cấu trúc phủ định.",
+    "“quẹt thẻ” dịch 刷卡, động từ chuẩn.",
+    "“cũng trả bằng” dịch 也是……, giữ phép song hành hai vế.",
+    "“dữ liệu về chính mình” dịch 关于自己的数据, rõ nghĩa sở hữu."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“数字支付的便利值得用个人数据交换吗？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai điều kiện, một phản ví dụ và một biện pháp bảo vệ cụ thể.",
+  "keywords": [
+   "便利",
+   "数据",
+   "隐私",
+   "授权",
+   "风险"
+  ],
+  "modelZh": "我的立场是：可以交换，但必须有边界和知情权。第一个条件是授权要具体。为了转账而提供银行卡号，是合理的；为了转账而要求读取通讯录，就不合理。第二个条件是可撤回。用户应当能随时看到谁在用自己的数据、用来做什么，并且能一键关闭。反过来看，如果完全拒绝数据使用，很多服务根本无法运行，反欺诈系统也需要交易数据才能识别异常。所以问题不是“要不要给”，而是“给多少、给多久、给谁”。我建议一个具体措施：把授权分成三档——必要、可选、禁止，默认只开必要项；每次新增授权都要单独弹窗说明用途，而不是藏在长条款里。这样，便利可以保留，风险也可控。",
+  "modelVi": "Lập trường của tôi là: có thể trao đổi, nhưng phải có ranh giới và quyền được biết. Điều kiện thứ nhất là ủy quyền phải cụ thể. Để chuyển khoản mà cung cấp số thẻ ngân hàng là hợp lý; để chuyển khoản mà đòi đọc danh bạ là không hợp lý. Điều kiện thứ hai là có thể thu hồi. Người dùng phải xem được bất cứ lúc nào ai đang dùng dữ liệu của mình, dùng để làm gì, và có thể tắt bằng một nút. Nhìn ngược lại, nếu hoàn toàn từ chối việc dùng dữ liệu, nhiều dịch vụ không thể vận hành, hệ thống chống gian lận cũng cần dữ liệu giao dịch mới nhận ra bất thường. Nên vấn đề không phải “có cho hay không”, mà là “cho bao nhiêu, cho bao lâu, cho ai”. Tôi đề nghị một biện pháp cụ thể: chia ủy quyền thành ba mức — bắt buộc, tùy chọn, cấm, mặc định chỉ mở mức bắt buộc; mỗi lần thêm ủy quyền phải hiện cửa sổ riêng giải thích mục đích, không giấu trong điều khoản dài. Như vậy, tiện lợi vẫn giữ được, rủi ro vẫn kiểm soát được.",
+  "criteria": [
+   "Lập trường có điều kiện",
+   "Hai điều kiện khác nhau",
+   "Phản ví dụ về chống gian lận",
+   "Biện pháp có ba mức cụ thể",
+   "Dùng đúng 不是……而是…… hoặc 反过来看"
+  ]
+ }
+}

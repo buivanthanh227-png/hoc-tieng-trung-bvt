@@ -1,0 +1,471 @@
+{
+ "n": 17,
+ "phase": 2,
+ "title": "一只集装箱的旅程",
+ "vi": "Hành trình của một container",
+ "theme": "Thương mại quốc tế · hải quan · vận tải · đơn hàng · chuỗi cung ứng",
+ "domains": [
+  "经济",
+  "贸易",
+  "物流"
+ ],
+ "keyWords": [
+  "壁垒",
+  "清单",
+  "集装箱",
+  "航运",
+  "外贸",
+  "存货"
+ ],
+ "grammarIds": [
+  497,
+  498,
+  499
+ ],
+ "vocabularyIds": [
+  5590,
+  5668,
+  5769,
+  5901,
+  5972,
+  6003,
+  6097,
+  6098,
+  6102,
+  6164,
+  6165,
+  6315,
+  6316,
+  6317,
+  6325,
+  6680,
+  6706,
+  6973,
+  6993,
+  6996,
+  6997,
+  7231,
+  7287,
+  7697,
+  7764,
+  7824,
+  7825,
+  7875,
+  8322,
+  8348,
+  8614,
+  8710,
+  8857,
+  8919,
+  8920,
+  8922,
+  8923,
+  8995,
+  9074,
+  9325,
+  9480,
+  9561,
+  9855,
+  9917,
+  9918,
+  9919,
+  9920,
+  10288,
+  10446,
+  10476,
+  10576,
+  10577,
+  10578,
+  10579,
+  10580,
+  10587,
+  10649,
+  10826,
+  10859,
+  10967,
+  10968,
+  5854,
+  5905,
+  5966,
+  5978,
+  5984,
+  5987,
+  5993,
+  5995,
+  6180,
+  6496,
+  6941,
+  6970,
+  6971,
+  7196,
+  7956,
+  8708,
+  8714,
+  9581,
+  10281,
+  10346,
+  10519,
+  10751,
+  5508,
+  5519,
+  5720,
+  6099,
+  6265,
+  6584,
+  6816,
+  6875,
+  6935,
+  7055,
+  7540,
+  7734,
+  7949,
+  8030,
+  8330,
+  8558,
+  8987,
+  9031,
+  9187,
+  9277,
+  9512,
+  9552,
+  9556,
+  9574,
+  9578,
+  9579,
+  9580,
+  9608,
+  9712,
+  9745,
+  9843,
+  9991,
+  9993,
+  10283,
+  10562,
+  10815,
+  10858,
+  10990,
+  5976,
+  7053,
+  5998
+ ],
+ "goals": [
+  "Mô tả được chuỗi từ đặt hàng đến giao hàng bằng thuật ngữ thương mại chính xác.",
+  "Đọc hiểu bài phân tích về chi phí ẩn và rủi ro của chuỗi cung ứng.",
+  "Phân tích tác động của thuế quan, cước vận tải và tồn kho đến giá thành.",
+  "Viết đề xuất giảm rủi ro chuỗi cung ứng có thứ tự ưu tiên.",
+  "Thảo luận có phản biện về đánh đổi giữa chi phí thấp và khả năng chống rủi ro."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“行”",
+   "note": "行 đọc háng khi chỉ ngành, dãy (航运, 行业), đọc xíng khi nghĩa “đi, được” (行动, 可行). Câu dưới đây là háng.",
+   "zh": "航运价格一变，整条供应链都要重算。",
+   "vi": "Giá vận tải biển vừa đổi là cả chuỗi cung ứng phải tính lại."
+  },
+  {
+   "term": "多音字“便”",
+   "note": "便 đọc biàn khi nghĩa “tiện”, đọc pián trong 便宜 (rẻ). Câu dưới đây là biàn.",
+   "zh": "订货方便了，库存反而更容易积压。",
+   "vi": "Đặt hàng tiện hơn, tồn kho lại càng dễ bị ứ đọng."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“集装箱” ngắt 3+1, trọng âm rơi vào 箱; “供应链” ngắt 2+1, trọng âm rơi vào 链. Đọc sai nhịp dễ nghe thành “集装/箱” rời rạc.",
+   "zh": "集装箱和供应链，是这次培训的两个主题。",
+   "vi": "Container và chuỗi cung ứng là hai chủ đề của buổi tập huấn này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "外贸公司会议：运费涨了三倍",
+   "lines": [
+    [
+     "经理",
+     "上个月一个柜子的运费还是两千美元，这个月报到六千。",
+     "Tháng trước cước một container còn hai nghìn đô, tháng này báo sáu nghìn."
+    ],
+    [
+     "业务员",
+     "客户不接受涨价，说别家报得低。",
+     "Khách không nhận tăng giá, nói nhà khác báo thấp hơn."
+    ],
+    [
+     "经理",
+     "别家报得低，可能走的是拼箱，时间要多两周。",
+     "Nhà khác báo thấp có thể đi hàng ghép, thời gian thêm hai tuần."
+    ],
+    [
+     "业务员",
+     "那我们要不要也改拼箱？",
+     "Vậy mình có đổi sang hàng ghép không?"
+    ],
+    [
+     "经理",
+     "看货。急单走整柜，慢单走拼箱，合同里写清预计到港时间。",
+     "Tùy hàng. Đơn gấp đi nguyên container, đơn chậm đi hàng ghép, hợp đồng ghi rõ thời gian dự kiến đến cảng."
+    ],
+    [
+     "业务员",
+     "万一还是延误呢？",
+     "Nhỡ vẫn chậm thì sao?"
+    ],
+    [
+     "经理",
+     "所以报价里要含一条：延误超过七天，双方各承担一半仓储费。",
+     "Nên báo giá phải kèm một điều: chậm quá bảy ngày, hai bên mỗi bên chịu một nửa phí lưu kho."
+    ]
+   ]
+  },
+  {
+   "title": "报关大厅：清单上少了一项",
+   "lines": [
+    [
+     "企业代表",
+     "这批货的清单昨天提交了，今天能放行吗？",
+     "Danh sách hàng lô này nộp hôm qua, hôm nay thông quan được không?"
+    ],
+    [
+     "海关人员",
+     "清单里少了一项配件，型号和数量都要补。",
+     "Trong danh sách thiếu một loại phụ tùng, cần bổ sung cả mã và số lượng."
+    ],
+    [
+     "企业代表",
+     "配件是赠品，也要报吗？",
+     "Phụ tùng là hàng tặng kèm, cũng phải khai à?"
+    ],
+    [
+     "海关人员",
+     "要报。赠品影响完税价格，不报反而更麻烦。",
+     "Phải khai. Hàng tặng kèm ảnh hưởng giá tính thuế, không khai lại càng rắc rối."
+    ],
+    [
+     "企业代表",
+     "补交要多久？",
+     "Bổ sung mất bao lâu?"
+    ],
+    [
+     "海关人员",
+     "资料齐全，两个工作日。下次发货前，让供应商把装箱单和发票对一遍。",
+     "Đủ giấy tờ thì hai ngày làm việc. Lần sau trước khi gửi hàng, bảo nhà cung cấp đối chiếu phiếu đóng gói với hóa đơn."
+    ],
+    [
+     "企业代表",
+     "不瞒你说，我们一直是业务员自己填的。",
+     "Nói thật với anh, trước giờ toàn nhân viên kinh doanh tự điền."
+    ],
+    [
+     "海关人员",
+     "那就加一道复核，成本比滞港费低得多。",
+     "Vậy thêm một bước kiểm tra lại, chi phí thấp hơn phí lưu cảng nhiều."
+    ]
+   ]
+  },
+  {
+   "title": "供应商谈判：交期能不能提前",
+   "lines": [
+    [
+     "采购方",
+     "这批零件原定下月十号交货，能不能提前一周？",
+     "Lô linh kiện này dự kiến giao ngày mười tháng sau, có thể sớm một tuần không?"
+    ],
+    [
+     "供应商",
+     "原料还在路上，提前一周没有把握。",
+     "Nguyên liệu còn đang trên đường, sớm một tuần thì không chắc."
+    ],
+    [
+     "采购方",
+     "那分批行不行？先交一半。",
+     "Vậy giao từng đợt được không? Giao trước một nửa."
+    ],
+    [
+     "供应商",
+     "分批可以，但运费要加，包装也要重新算。",
+     "Giao từng đợt được, nhưng cước tăng, đóng gói cũng phải tính lại."
+    ],
+    [
+     "采购方",
+     "加多少？",
+     "Tăng bao nhiêu?"
+    ],
+    [
+     "供应商",
+     "大概百分之八。如果你们能接受两个月内两次提货，我可以自己承担一半。",
+     "Khoảng tám phần trăm. Nếu bên anh nhận hai lần lấy hàng trong hai tháng, tôi chịu một nửa."
+    ],
+    [
+     "采购方",
+     "成交。但第二批的日期要写进合同，不能再改。",
+     "Chốt. Nhưng ngày đợt hai phải ghi vào hợp đồng, không đổi nữa."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "港口集团昨天公布，上季度集装箱吞吐量同比增长百分之十一，但平均滞港时间从两天延长到四天。原因是两艘主干航线的船同时改期，堆场一时周转不开。港口已启用临时堆场，并提醒货主提前预约提货。港口方面表示，下季度将增加两班接驳船，缓解堆场压力。",
+  "vi": "Tập đoàn cảng hôm qua công bố: lượng container thông qua quý trước tăng mười một phần trăm so với cùng kỳ, nhưng thời gian lưu cảng trung bình kéo dài từ hai ngày lên bốn ngày. Nguyên nhân là hai tàu tuyến chính đổi lịch cùng lúc, bãi container nhất thời không xoay kịp. Cảng đã đưa bãi tạm vào sử dụng và nhắc chủ hàng đặt lịch lấy hàng trước. Phía cảng cho biết quý sau sẽ tăng hai chuyến tàu trung chuyển để giảm áp lực bãi.",
+  "question": "Vì sao thời gian lưu cảng kéo dài?",
+  "options": [
+   "Hai tàu tuyến chính đổi lịch cùng lúc, bãi không xoay kịp",
+   "Lượng hàng giảm mạnh",
+   "Thiếu nhân công bốc xếp"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu nguyên nhân trực tiếp: hai tàu đổi lịch cùng lúc khiến bãi container không kịp luân chuyển."
+ },
+ "reading": {
+  "title": "越便宜的运输，越脆弱",
+  "zh": "全球贸易的骨架是集装箱和定期航线。它们的效率来自标准化：一样的箱子、一样的尺寸、一样的单据。标准化让运费降到几十年前无法想象的水平，也让整条链条变得更脆弱。一条主干航线延误三天，可能影响上百家工厂的排产。一家供应商停产，可能让下游整条装配线停摆。这不是管理不善，而是效率与韧性之间的结构性取舍：库存越少，资金占用越轻，抗风险能力也越弱。近几年的做法是把“刚好及时”改成“刚好够用”：关键零件保留两到四周库存，非关键零件继续压低；同一零件保留两家供应商，哪怕第二家贵一点；把运输方式拆开，海运为主，急件走空运或铁路。这些做法都会提高成本，所以需要判断：哪些环节一旦中断，损失远大于多出来的成本？答案往往不在报价单上，而在生产线上。",
+  "vi": "Khung xương của thương mại toàn cầu là container và tuyến vận tải định kỳ. Hiệu quả của chúng đến từ tiêu chuẩn hóa: cùng loại thùng, cùng kích thước, cùng bộ chứng từ. Tiêu chuẩn hóa đưa cước vận tải xuống mức vài chục năm trước không thể tưởng tượng, đồng thời khiến cả chuỗi trở nên mong manh hơn. Một tuyến chính chậm ba ngày có thể ảnh hưởng kế hoạch sản xuất của hàng trăm nhà máy. Một nhà cung cấp ngừng sản xuất có thể làm cả dây chuyền lắp ráp phía sau đình trệ. Đây không phải quản lý kém, mà là đánh đổi cấu trúc giữa hiệu quả và khả năng chống chịu: tồn kho càng ít, vốn chiếm dụng càng nhẹ, khả năng chống rủi ro cũng càng yếu. Cách làm mấy năm gần đây là đổi “vừa đúng lúc” thành “vừa đủ dùng”: linh kiện then chốt giữ tồn kho hai đến bốn tuần, linh kiện không then chốt tiếp tục nén xuống; cùng một linh kiện giữ hai nhà cung cấp, dù nhà thứ hai đắt hơn một chút; tách phương thức vận tải, chủ yếu đường biển, hàng gấp đi hàng không hoặc đường sắt. Những cách này đều làm tăng chi phí, nên cần phán đoán: khâu nào một khi gián đoạn thì tổn thất lớn hơn nhiều so với chi phí tăng thêm? Câu trả lời thường không nằm trên bảng báo giá, mà trên dây chuyền sản xuất."
+ },
+ "recall": [
+  [
+   "rào cản (thương mại)",
+   "壁垒"
+  ],
+  [
+   "bản kê, danh sách",
+   "清单"
+  ],
+  [
+   "container",
+   "集装箱"
+  ],
+  [
+   "vận tải biển/hàng hải",
+   "航运"
+  ],
+  [
+   "ngoại thương",
+   "外贸"
+  ]
+ ],
+ "quiz": [
+  [
+   "Hiệu quả của container và tuyến định kỳ đến từ đâu?",
+   [
+    "Tiêu chuẩn hóa",
+    "Trợ cấp chính phủ",
+    "Giá dầu thấp"
+   ],
+   0,
+   "Bài đọc nêu: cùng thùng, cùng kích thước, cùng chứng từ."
+  ],
+  [
+   "Tác giả nói hiệu quả và khả năng chống chịu có quan hệ gì?",
+   [
+    "Là đánh đổi cấu trúc",
+    "Hoàn toàn tương thích",
+    "Không liên quan"
+   ],
+   0,
+   "Tác giả gọi đó là “đánh đổi cấu trúc”."
+  ],
+  [
+   "Cách làm “vừa đủ dùng” KHÔNG bao gồm điều nào?",
+   [
+    "Linh kiện then chốt giữ tồn kho",
+    "Mọi linh kiện đều tồn kho bằng không",
+    "Giữ hai nhà cung cấp"
+   ],
+   1,
+   "Bài đọc nói chỉ linh kiện then chốt giữ tồn kho, không phải tất cả."
+  ],
+  [
+   "Câu trả lời “khâu nào cần bảo vệ” thường nằm ở đâu?",
+   [
+    "Trên dây chuyền sản xuất",
+    "Trên bảng báo giá",
+    "Trong quảng cáo"
+   ],
+   0,
+   "Câu kết: câu trả lời thường ở trên dây chuyền, không phải bảng giá."
+  ],
+  [
+   "Điền từ: 库存越少，资金占用越轻，抗风险能力也越___。",
+   [
+    "弱",
+    "强",
+    "稳"
+   ],
+   0,
+   "Bài đọc: tồn kho ít đi thì khả năng chống rủi ro yếu đi."
+  ]
+ ],
+ "writing": [
+  "贸",
+  "易",
+  "清",
+  "单",
+  "航",
+  "运"
+ ],
+ "writingTask": {
+  "prompt": "你的公司只有一家海外供应商，运输以海运为主。请写 250–300 字的降低断供风险方案，含三项措施和优先顺序。",
+  "requirements": [
+   "Ba biện pháp, có thứ tự ưu tiên và lý do",
+   "Có ít nhất một biện pháp về nguồn cung thứ hai",
+   "Có ít nhất một biện pháp về tồn kho",
+   "Nêu chi phí tăng thêm và cách kiểm soát"
+  ],
+  "outline": [
+   "Rủi ro hiện tại: một nhà cung cấp, một tuyến vận tải",
+   "Ưu tiên 1: tồn kho an toàn cho linh kiện then chốt",
+   "Ưu tiên 2: nhà cung cấp thứ hai cho 30% sản lượng",
+   "Ưu tiên 3: tuyến vận tải dự phòng cho hàng gấp",
+   "Kiểm soát chi phí: chỉ áp dụng cho khâu không thể thay thế"
+  ],
+  "modelZh": "目前的风险很集中：只有一家供应商，只走一条海运航线，任何一头出问题，生产线都会停。方案分三步，按“先保命、再分散、后优化”的顺序推进。第一步，给关键零件建立四到六周的安全库存。这部分占用资金最多，但关键零件一旦断供，停线一天的损失远高于库存成本。第二步，把百分之三十的订单转给第二家供应商，哪怕单价高百分之五。选择标准不是价格，而是它能否在四周内交货。第三步，为急件准备一条空运或铁路的备用通道，平时不用，但合同要签好，价格提前锁定。为控制成本，这三步只覆盖关键零件，非关键零件继续按最低价采购。每季度复盘一次：哪些零件曾经延误、延误多久、损失多少，用数据决定下一轮调整。",
+  "modelVi": "Rủi ro hiện nay rất tập trung: chỉ một nhà cung cấp, chỉ một tuyến vận tải biển, một đầu có vấn đề là dây chuyền dừng. Phương án chia ba bước, theo thứ tự “giữ được trước, phân tán sau, tối ưu cuối”. Bước một, lập tồn kho an toàn bốn đến sáu tuần cho linh kiện then chốt. Phần này chiếm vốn nhiều nhất, nhưng linh kiện then chốt mà đứt cung thì tổn thất một ngày dừng dây chuyền cao hơn nhiều so với chi phí tồn kho. Bước hai, chuyển ba mươi phần trăm đơn hàng cho nhà cung cấp thứ hai, dù đơn giá cao hơn năm phần trăm. Tiêu chí chọn không phải giá, mà là có giao được trong bốn tuần hay không. Bước ba, chuẩn bị một tuyến dự phòng hàng không hoặc đường sắt cho hàng gấp, bình thường không dùng nhưng phải ký hợp đồng sẵn, khóa giá trước. Để kiểm soát chi phí, ba bước này chỉ áp dụng cho linh kiện then chốt, linh kiện không then chốt tiếp tục mua theo giá thấp nhất. Mỗi quý rà soát một lần: linh kiện nào từng bị chậm, chậm bao lâu, thiệt hại bao nhiêu, dùng dữ liệu để quyết định vòng điều chỉnh tiếp theo.",
+  "criteria": [
+   "Ba bước có thứ tự và lý do",
+   "Có nhà cung cấp thứ hai với tỉ lệ cụ thể",
+   "Có tồn kho an toàn với thời lượng cụ thể",
+   "Có cơ chế kiểm soát chi phí",
+   "Dùng đúng 不是……而是…… hoặc 先……再……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "单据看起来是纸，其实是时间。一张装箱单填错，货就得多在港口待两天，两天的仓储费可能比这批货的利润还高。",
+   "vi": "Chứng từ trông như tờ giấy, thực ra là thời gian. Một phiếu đóng gói điền sai, hàng phải nằm thêm hai ngày ở cảng, phí lưu kho hai ngày có thể cao hơn lợi nhuận của cả lô hàng.",
+   "notes": [
+    "“看起来是纸，其实是时间” giữ nguyên ẩn dụ, không giải thích thêm.",
+    "“装箱单” dịch “phiếu đóng gói”, thuật ngữ chuẩn.",
+    "“可能比……还高” giữ mức độ phỏng đoán, không dịch thành “chắc chắn”.",
+    "“这批货的利润” dịch “lợi nhuận của cả lô hàng”, tránh “hàng hóa” chung chung."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Chi phí thấp nhất thường đi kèm rủi ro cao nhất. Vấn đề không phải là chọn cái nào, mà là biết chỗ nào có thể tiết kiệm và chỗ nào không được phép tiết kiệm.",
+   "zh": "最低的成本往往伴随最高的风险。问题不是选哪一个，而是知道哪里可以省、哪里不能省。",
+   "notes": [
+    "“đi kèm” dịch 伴随, văn viết tự nhiên.",
+    "“không phải là…… mà là……” giữ nguyên cấu trúc.",
+    "“không được phép tiết kiệm” dịch 不能省, gọn và đúng sắc thái quyết định.",
+    "Hai vế “có thể tiết kiệm / không được phép” đối xứng, giữ nhịp 可以省/不能省."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“供应链应该追求最低成本还是最高韧性？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một tiêu chí phân loại.",
+  "keywords": [
+   "成本",
+   "韧性",
+   "库存",
+   "供应商",
+   "风险"
+  ],
+  "modelZh": "我的立场是：不是二选一，而是分层。第一层是关键零件，必须优先韧性。这类零件一旦断供，整条线停摆，损失按天计算，库存和双供应商的成本完全值得。第二层是普通零件，优先成本。市场上供应商多、替代容易，多花的钱换不来多少安全。反过来看，如果全链条都追求最高韧性，库存会占满资金，企业可能在价格上失去竞争力，最后连维持运营都困难。因此，我提出一个分类标准：问两个问题——这个零件断供后，多久能恢复？恢复期间损失多大？恢复慢、损失大的，归入第一层；其余归入第二层。用这两个问题替代“凭感觉重视”，决策会清楚很多。",
+  "modelVi": "Lập trường của tôi là: không chọn một, mà phân tầng. Tầng một là linh kiện then chốt, phải ưu tiên khả năng chống chịu. Loại linh kiện này một khi đứt cung là cả dây chuyền dừng, tổn thất tính theo ngày, chi phí tồn kho và hai nhà cung cấp hoàn toàn đáng. Tầng hai là linh kiện thông thường, ưu tiên chi phí. Trên thị trường nhiều nhà cung cấp, thay thế dễ, tiền bỏ thêm không mua được bao nhiêu an toàn. Nhìn ngược lại, nếu cả chuỗi đều theo đuổi chống chịu tối đa, tồn kho sẽ chiếm hết vốn, doanh nghiệp có thể mất sức cạnh tranh về giá, cuối cùng đến duy trì vận hành cũng khó. Vì thế, tôi đưa ra tiêu chí phân loại: hỏi hai câu — linh kiện này đứt cung thì bao lâu khôi phục được? Trong thời gian đó tổn thất bao nhiêu? Khôi phục chậm, tổn thất lớn thì vào tầng một; còn lại vào tầng hai. Dùng hai câu hỏi này thay cho “cảm tính coi trọng”, quyết định sẽ rõ ràng hơn nhiều.",
+  "criteria": [
+   "Lập trường phân tầng, không cực đoan",
+   "Hai lý do gắn với hai tầng",
+   "Phản ví dụ về chống chịu tối đa toàn chuỗi",
+   "Tiêu chí gồm hai câu hỏi cụ thể",
+   "Dùng đúng 不是……而是…… hoặc 反过来看"
+  ]
+ }
+}

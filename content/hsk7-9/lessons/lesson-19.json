@@ -1,0 +1,467 @@
+{
+ "n": 19,
+ "phase": 2,
+ "title": "战略写在纸上，执行长在人身上",
+ "vi": "Chiến lược viết trên giấy, thực thi nằm ở con người",
+ "theme": "Quản trị doanh nghiệp · tổ chức · chiến lược · nhân sự · kiểm soát nội bộ",
+ "domains": [
+  "管理",
+  "经济",
+  "组织"
+ ],
+ "keyWords": [
+  "董事会",
+  "章程",
+  "审计",
+  "绩效",
+  "授权",
+  "招募"
+ ],
+ "grammarIds": [
+  504,
+  506,
+  510
+ ],
+ "vocabularyIds": [
+  5476,
+  5600,
+  5605,
+  5606,
+  5667,
+  5669,
+  5670,
+  5757,
+  5766,
+  6004,
+  6063,
+  6086,
+  6112,
+  6333,
+  6336,
+  6698,
+  6700,
+  6781,
+  6823,
+  6852,
+  6928,
+  7237,
+  7240,
+  7257,
+  7294,
+  7461,
+  7582,
+  7646,
+  7661,
+  7686,
+  7737,
+  7845,
+  7911,
+  7932,
+  7957,
+  8147,
+  8176,
+  8177,
+  8210,
+  8331,
+  8407,
+  8444,
+  8491,
+  8494,
+  8560,
+  8620,
+  8663,
+  8751,
+  8830,
+  8966,
+  8994,
+  8996,
+  8997,
+  9000,
+  9001,
+  9053,
+  9102,
+  9161,
+  9250,
+  9300,
+  9306,
+  9460,
+  9523,
+  9609,
+  9639,
+  9714,
+  9721,
+  9742,
+  9754,
+  9983,
+  10065,
+  10205,
+  10332,
+  10374,
+  10376,
+  10488,
+  10554,
+  10557,
+  10559,
+  10560,
+  10568,
+  10673,
+  10676,
+  10692,
+  10693,
+  10707,
+  10803,
+  10831,
+  10995,
+  5602,
+  5755,
+  5834,
+  5858,
+  6413,
+  6491,
+  6539,
+  6864,
+  6952,
+  7041,
+  7254,
+  7877,
+  7917,
+  7934,
+  7935,
+  8060,
+  8198,
+  8652,
+  9073,
+  9099,
+  9230,
+  9725,
+  10111,
+  10225,
+  10230,
+  7267,
+  7928,
+  8027,
+  8293,
+  8505,
+  8559,
+  8561,
+  9028,
+  9029,
+  9989,
+  10734
+ ],
+ "goals": [
+  "Phân biệt “chiến lược”, “kế hoạch” và “thực thi” trong doanh nghiệp.",
+  "Đọc hiểu bài phân tích vì sao chiến lược tốt vẫn thất bại khi thực thi.",
+  "Phân tích vai trò của hội đồng quản trị, kiểm toán nội bộ và phân quyền.",
+  "Viết kế hoạch thực thi chiến lược có mốc thời gian và người chịu trách nhiệm.",
+  "Thảo luận có phản biện về đánh đổi giữa kiểm soát và trao quyền."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“长”",
+   "note": "长 đọc zhǎng khi nghĩa “người đứng đầu, lớn lên” (厂长, 成长), đọc cháng khi nghĩa “dài” (长期, 长度). Câu dưới đây là zhǎng.",
+   "zh": "厂长和董事长，职责不能混。",
+   "vi": "Giám đốc nhà máy và chủ tịch hội đồng quản trị không thể lẫn trách nhiệm."
+  },
+  {
+   "term": "多音字“系”",
+   "note": "系 đọc xì khi nghĩa “hệ, buộc” (系统, 关系), đọc jì khi nghĩa “thắt, buộc dây” (系鞋带). Câu dưới đây là xì.",
+   "zh": "组织系统一改，汇报关系也要跟着改。",
+   "vi": "Hệ thống tổ chức vừa đổi, quan hệ báo cáo cũng phải đổi theo."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“组织架构” ngắt 2+2, trọng âm rơi vào 架构; “绩效考核” ngắt 2+2, trọng âm rơi vào 考核. Đọc sai nhịp dễ bị hiểu thành “kiến trúc” và “khảo sát”.",
+   "zh": "组织架构和绩效考核，是这次调整的两条主线。",
+   "vi": "Cơ cấu tổ chức và đánh giá hiệu suất là hai trục chính của lần điều chỉnh này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "董事会：扩张还是守住现金",
+   "lines": [
+    [
+     "董事甲",
+     "行业正在洗牌，现在不扩张，三年后就没有位置了。",
+     "Ngành đang tái cấu trúc, bây giờ không mở rộng thì ba năm nữa hết chỗ."
+    ],
+    [
+     "董事乙",
+     "账上现金只够支撑十四个月，扩张意味着再借一笔。",
+     "Tiền mặt trên sổ chỉ đủ trụ mười bốn tháng, mở rộng nghĩa là vay thêm một khoản."
+    ],
+    [
+     "董事甲",
+     "可以先开两个城市，不铺全国。",
+     "Có thể mở hai thành phố trước, không trải toàn quốc."
+    ],
+    [
+     "董事乙",
+     "那两个城市的管理团队从哪来？",
+     "Vậy đội quản lý hai thành phố đó lấy từ đâu?"
+    ],
+    [
+     "董事甲",
+     "内部抽调，再招一部分。",
+     "Rút từ nội bộ, tuyển thêm một phần."
+    ],
+    [
+     "董事乙",
+     "老实说，我更担心的不是钱，是人。上一个项目就是因为没人接才拖了半年。",
+     "Nói thật, tôi lo con người hơn là tiền. Dự án trước chính vì không có người tiếp nhận nên chậm nửa năm."
+    ],
+    [
+     "董事长",
+     "那就先解决人：定下两个城市负责人，再谈预算。",
+     "Vậy giải quyết người trước: chốt người phụ trách hai thành phố rồi mới bàn ngân sách."
+    ]
+   ]
+  },
+  {
+   "title": "部门经理会：指标为什么定不下来",
+   "lines": [
+    [
+     "总经理",
+     "今年要给客服部定一个新指标：问题一次解决率。",
+     "Năm nay đặt cho bộ phận chăm sóc khách hàng một chỉ tiêu mới: tỉ lệ giải quyết ngay lần đầu."
+    ],
+    [
+     "客服经理",
+     "一次解决率高，可能会让员工少转接、硬撑。",
+     "Tỉ lệ giải quyết ngay cao có thể khiến nhân viên ít chuyển tuyến, cố cầm cự."
+    ],
+    [
+     "总经理",
+     "所以要配一个反向指标：回访满意度。",
+     "Nên phải kèm một chỉ tiêu ngược: mức hài lòng sau gọi lại."
+    ],
+    [
+     "客服经理",
+     "两个指标权重怎么分？",
+     "Hai chỉ tiêu chia trọng số thế nào?"
+    ],
+    [
+     "总经理",
+     "六四开，一次解决率六成，满意度四成。",
+     "Sáu bốn, giải quyết ngay sáu, hài lòng bốn."
+    ],
+    [
+     "客服经理",
+     "那系统要能统计回访，现在还是人工记录。",
+     "Vậy hệ thống phải thống kê được cuộc gọi lại, hiện vẫn ghi tay."
+    ],
+    [
+     "总经理",
+     "归根到底，指标不是用来考核的，是用来指引行为的。系统先改，指标后上。",
+     "Suy cho cùng, chỉ tiêu không phải để chấm điểm mà để định hướng hành vi. Sửa hệ thống trước, đưa chỉ tiêu sau."
+    ]
+   ]
+  },
+  {
+   "title": "人事面谈：招人容易，留人难",
+   "lines": [
+    [
+     "人事经理",
+     "今年招了四十人，走了二十二人，主要是入职半年内离职。",
+     "Năm nay tuyển bốn mươi người, đi hai mươi hai, chủ yếu nghỉ trong nửa năm đầu."
+    ],
+    [
+     "部门主管",
+     "新人前三个月基本在学，第四个月才开始出活。",
+     "Ba tháng đầu người mới chủ yếu học, tháng thứ tư mới bắt đầu ra việc."
+    ],
+    [
+     "人事经理",
+     "离职原因里，“没人带”排第一。",
+     "Trong lý do nghỉ việc, “không có người kèm” đứng đầu."
+    ],
+    [
+     "部门主管",
+     "带人占时间，老员工不愿意。",
+     "Kèm người tốn thời gian, nhân viên cũ không muốn."
+    ],
+    [
+     "人事经理",
+     "那就把带人写进职责，并且计入绩效。",
+     "Vậy ghi việc kèm người vào trách nhiệm và tính vào hiệu suất."
+    ],
+    [
+     "部门主管",
+     "话说回来，光算分也不行，得给带人的人减一点业务量。",
+     "Nói lại thì, chỉ tính điểm cũng không được, phải giảm bớt khối lượng việc cho người kèm."
+    ],
+    [
+     "人事经理",
+     "对，减两成，考核照算。",
+     "Đúng, giảm hai mươi phần trăm, đánh giá vẫn tính."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "某制造企业昨天宣布组织调整：把原来的五个事业部合并为三个，同时新设一个独立的审计部门，直接向董事会汇报。公司表示，调整的目的是缩短决策链条，减少重复投入。人力资源部门预计，调整将涉及约两百个岗位变动。工会方面表示，将要求公司说明岗位变动的具体方案和时间表。",
+  "vi": "Một doanh nghiệp sản xuất hôm qua công bố điều chỉnh tổ chức: gộp năm khối kinh doanh cũ thành ba, đồng thời lập một bộ phận kiểm toán độc lập, báo cáo trực tiếp lên hội đồng quản trị. Công ty cho biết mục đích điều chỉnh là rút ngắn chuỗi quyết định, giảm đầu tư trùng lặp. Bộ phận nhân sự dự kiến việc điều chỉnh liên quan khoảng hai trăm vị trí thay đổi. Phía công đoàn cho biết sẽ yêu cầu công ty giải trình phương án cụ thể và lộ trình thay đổi vị trí.",
+  "question": "Bộ phận mới thành lập báo cáo trực tiếp cho ai?",
+  "options": [
+   "Hội đồng quản trị",
+   "Tổng giám đốc",
+   "Phòng tài chính"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ bộ phận kiểm toán mới báo cáo trực tiếp lên hội đồng quản trị."
+ },
+ "reading": {
+  "title": "战略不是清单",
+  "zh": "很多公司的战略文件写得很漂亮：三年进入前五，五年实现翻倍。问题在于，这些句子无法回答明天早上该做什么。战略要能落地，至少要回答三个问题：第一，我们放弃什么。资源有限，不放弃一部分业务，就没有资源投入新的方向。第二，谁负责。没有名字的目标等于没有目标。第三，怎么知道做对了。要有阶段性指标，而不是只看年终结果。执行失败最常见的原因，不是员工不努力，而是三件事没有对齐：目标、权限和激励。要求一个人对结果负责，却不给他决定预算的权限，结果只能靠协调会推动；考核只看短期数字，却要求长期投入，员工自然选择容易的那条路。话说回来，控制也不能无限加强。审批层级越多，风险越小，速度越慢。真正有效的做法是把决策放在最接近信息的地方，同时用事后审计兜底，而不是用事前审批堵住一切。",
+  "vi": "Tài liệu chiến lược của nhiều công ty viết rất đẹp: ba năm vào top năm, năm năm nhân đôi. Vấn đề là những câu đó không trả lời được sáng mai phải làm gì. Chiến lược muốn đi vào thực tế tối thiểu phải trả lời ba câu: thứ nhất, chúng ta từ bỏ cái gì. Nguồn lực có hạn, không từ bỏ một phần kinh doanh thì không có nguồn lực cho hướng mới. Thứ hai, ai chịu trách nhiệm. Mục tiêu không có tên người tức là không có mục tiêu. Thứ ba, làm sao biết mình làm đúng. Phải có chỉ tiêu theo giai đoạn, không chỉ nhìn kết quả cuối năm. Nguyên nhân phổ biến nhất của thất bại trong thực thi không phải nhân viên không cố gắng, mà là ba thứ chưa khớp: mục tiêu, thẩm quyền và động lực. Yêu cầu một người chịu trách nhiệm kết quả mà không cho quyền quyết ngân sách, kết quả chỉ có thể đẩy bằng họp phối hợp; đánh giá chỉ nhìn con số ngắn hạn mà lại đòi đầu tư dài hạn, nhân viên đương nhiên chọn con đường dễ. Nói lại thì, kiểm soát cũng không thể tăng vô hạn. Càng nhiều tầng phê duyệt, rủi ro càng nhỏ, tốc độ càng chậm. Cách hiệu quả thật sự là đặt quyết định ở nơi gần thông tin nhất, đồng thời dùng kiểm toán sau để chặn đáy, thay vì dùng phê duyệt trước để bịt mọi thứ."
+ },
+ "recall": [
+  [
+   "hội đồng quản trị",
+   "董事会"
+  ],
+  [
+   "điều lệ",
+   "章程"
+  ],
+  [
+   "kiểm toán",
+   "审计"
+  ],
+  [
+   "hiệu suất, thành tích",
+   "绩效"
+  ],
+  [
+   "ủy quyền, cấp quyền",
+   "授权"
+  ]
+ ],
+ "quiz": [
+  [
+   "Vấn đề lớn nhất của tài liệu chiến lược theo tác giả là gì?",
+   [
+    "Không trả lời được sáng mai phải làm gì",
+    "Viết quá ngắn",
+    "Thiếu bản tiếng Anh"
+   ],
+   0,
+   "Tác giả phê bình những câu khẩu hiệu không dẫn được hành động."
+  ],
+  [
+   "Câu hỏi nào KHÔNG thuộc ba câu chiến lược phải trả lời?",
+   [
+    "Từ bỏ cái gì",
+    "Ai chịu trách nhiệm",
+    "Giá cổ phiếu đối thủ"
+   ],
+   2,
+   "Ba câu là: từ bỏ gì, ai chịu trách nhiệm, đo thế nào."
+  ],
+  [
+   "Nguyên nhân phổ biến nhất của thất bại thực thi là gì?",
+   [
+    "Mục tiêu, thẩm quyền, động lực chưa khớp",
+    "Nhân viên không cố gắng",
+    "Thị trường xấu"
+   ],
+   0,
+   "Bài đọc nêu rõ ba yếu tố chưa khớp."
+  ],
+  [
+   "Tác giả chủ trương kiểm soát rủi ro thế nào?",
+   [
+    "Quyết định gần thông tin, kiểm toán sau chặn đáy",
+    "Tăng tầng phê duyệt",
+    "Dừng ủy quyền"
+   ],
+   0,
+   "Câu kết: đặt quyết định gần thông tin và kiểm toán sau."
+  ],
+  [
+   "Điền từ: 没有名字的目标等于___。",
+   [
+    "没有目标",
+    "好目标",
+    "长期目标"
+   ],
+   0,
+   "Bài đọc: mục tiêu không có tên người tức là không có mục tiêu."
+  ]
+ ],
+ "writing": [
+  "战",
+  "略",
+  "绩",
+  "效",
+  "审",
+  "计"
+ ],
+ "writingTask": {
+  "prompt": "请写一份 250–300 字的战略执行计划，包含“放弃什么、谁负责、怎么衡量”三部分。",
+  "requirements": [
+   "Ba phần đúng thứ tự",
+   "Có ít nhất một việc bị cắt bỏ cụ thể",
+   "Có tên vai trò chịu trách nhiệm và thẩm quyền đi kèm",
+   "Có hai chỉ số theo giai đoạn"
+  ],
+  "outline": [
+   "Bối cảnh: ba hướng, nguồn lực chỉ đủ cho hai",
+   "Từ bỏ: dừng một dòng sản phẩm biên lợi nhuận thấp",
+   "Chịu trách nhiệm: giám đốc vận hành, kèm quyền duyệt ngân sách",
+   "Đo lường: quý 2 và quý 4 với hai chỉ số",
+   "Điều chỉnh: họp rà soát 6 tuần một lần"
+  ],
+  "modelZh": "公司现有三个方向：企业服务、消费产品、海外代理。资源只够两个，所以第一步是放弃。我建议停掉海外代理业务，它贡献百分之十二的收入，却占用了三成的管理时间，边际利润最低。停掉之后，腾出的两个人编入企业服务团队。第二步是明确责任。企业服务由运营总监负责，同时给他两项权限：五十万以内的预算可以直接批，团队招聘可以自己定。责任和权限必须一起给，否则出了问题只能开会协调。第三步是衡量。设两个阶段指标：第二季度看新增签约客户数，第四季度看客户续约率。只看签约不看续约，很容易用低价换来一堆留不住的客户。每六周开一次复盘会，只讨论两件事：哪些假设被证明是错的，下一步改什么。归根到底，执行计划不是给上级看的，是给自己用来纠错的。",
+  "modelVi": "Công ty hiện có ba hướng: dịch vụ doanh nghiệp, sản phẩm tiêu dùng, đại lý hải ngoại. Nguồn lực chỉ đủ cho hai, nên bước đầu tiên là từ bỏ. Tôi đề nghị dừng mảng đại lý hải ngoại: mảng này đóng góp mười hai phần trăm doanh thu nhưng chiếm ba mươi phần trăm thời gian quản lý, biên lợi nhuận thấp nhất. Sau khi dừng, hai người được giải phóng chuyển sang nhóm dịch vụ doanh nghiệp. Bước hai là xác định trách nhiệm. Dịch vụ doanh nghiệp do giám đốc vận hành phụ trách, đồng thời trao hai thẩm quyền: ngân sách dưới năm trăm nghìn thì được duyệt trực tiếp, tuyển người trong nhóm thì tự quyết. Trách nhiệm và thẩm quyền phải đi cùng nhau, nếu không có vấn đề chỉ còn cách họp điều phối. Bước ba là đo lường. Đặt hai chỉ tiêu theo giai đoạn: quý hai xem số khách ký mới, quý bốn xem tỉ lệ khách gia hạn. Chỉ nhìn ký mới mà không nhìn gia hạn thì rất dễ dùng giá thấp đổi lấy một đống khách không giữ được. Sáu tuần họp rà soát một lần, chỉ bàn hai việc: giả định nào đã bị chứng minh là sai, bước tiếp theo đổi gì. Suy cho cùng, kế hoạch thực thi không phải để trình cấp trên, mà để tự sửa sai.",
+  "criteria": [
+   "Đủ ba phần, đúng thứ tự",
+   "Việc cắt bỏ có lý do bằng số",
+   "Trách nhiệm đi kèm thẩm quyền",
+   "Hai chỉ số gắn mốc thời gian",
+   "Dùng đúng 归根到底 hoặc 否则"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "会议记录得再详细，也不能代替一个决定。会后没有名字、没有日期、没有数字的“继续推进”，本质上什么也没有发生。",
+   "vi": "Biên bản họp dù chi tiết đến đâu cũng không thay thế được một quyết định. Sau cuộc họp, câu “tiếp tục đẩy mạnh” không có tên người, không có ngày, không có con số, về bản chất là không có gì xảy ra.",
+   "notes": [
+    "“再详细，也不能” giữ cấu trúc nhượng bộ, dịch “dù…… đến đâu cũng không”.",
+    "“继续推进” để trong ngoặc kép, giữ nguyên cụm sáo rỗng.",
+    "“本质上什么也没有发生” giữ nghĩa mạnh, không làm nhẹ thành “không hiệu quả”.",
+    "Ba yếu tố “tên, ngày, con số” giữ đối xứng như bản gốc."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Trao quyền không phải là buông tay. Nó là thỏa thuận rõ ràng: bạn quyết trong phạm vi này, tôi kiểm tra bằng kết quả, và cả hai cùng chịu trách nhiệm khi sai.",
+   "zh": "授权不是放手不管。它是一份清楚的约定：你在这个范围内决定，我用结果来检查，出了问题双方一起承担。",
+   "notes": [
+    "“buông tay” dịch 放手不管, thành ngữ gần nghĩa.",
+    "“thỏa thuận rõ ràng” dịch 一份清楚的约定, giữ tính ràng buộc.",
+    "“kiểm tra bằng kết quả” dịch 用结果来检查, giữ vai trò chủ thể.",
+    "“cùng chịu trách nhiệm” dịch 一起承担, nhấn tính hai chiều."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“管理中应该加强控制还是扩大授权？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một cơ chế cụ thể.",
+  "keywords": [
+   "控制",
+   "授权",
+   "责任",
+   "审计",
+   "效率"
+  ],
+  "modelZh": "我的立场是：以授权为主，控制为辅，两者按风险分层。第一，授权能缩短决策时间。一线员工最了解客户，等三层审批下来，机会往往已经过去。第二，控制的目的应当是发现偏差，而不是防止一切错误。把所有决定都收上来，表面上安全，实际上让组织失去判断力。反过来看，完全放手也会出事：采购、财务、数据这类高风险环节，必须有独立审计和事后追责。因此我提出一个具体机制：按金额和影响面分级。日常支出、客户补偿由一线决定，事后抽查；中等金额由部门负责人决定，季度审计；重大投资由董事会决定，事前评估。每一级都写清权限、流程和责任人。这样，速度和责任可以同时保留。",
+  "modelVi": "Lập trường của tôi là: lấy ủy quyền làm chính, kiểm soát làm phụ, hai bên phân tầng theo rủi ro. Thứ nhất, ủy quyền rút ngắn thời gian quyết định. Nhân viên tuyến đầu hiểu khách nhất, đợi ba tầng phê duyệt xong thì cơ hội thường đã qua. Thứ hai, mục đích của kiểm soát nên là phát hiện sai lệch, không phải ngăn mọi sai sót. Thu hết mọi quyết định lên trên, bề ngoài an toàn, thực tế làm tổ chức mất khả năng phán đoán. Nhìn ngược lại, thả hoàn toàn cũng sẽ xảy ra chuyện: các khâu rủi ro cao như mua sắm, tài chính, dữ liệu phải có kiểm toán độc lập và truy trách nhiệm sau. Vì thế tôi đưa ra cơ chế cụ thể: phân tầng theo số tiền và phạm vi ảnh hưởng. Chi tiêu hằng ngày, bồi thường khách do tuyến đầu quyết, kiểm tra xác suất sau; số tiền trung bình do trưởng bộ phận quyết, kiểm toán theo quý; đầu tư lớn do hội đồng quản trị quyết, đánh giá trước. Mỗi tầng ghi rõ thẩm quyền, quy trình và người chịu trách nhiệm. Như vậy, tốc độ và trách nhiệm có thể cùng tồn tại.",
+  "criteria": [
+   "Lập trường phân tầng",
+   "Hai lý do độc lập",
+   "Phản ví dụ về thả hoàn toàn",
+   "Cơ chế có ba mức theo số tiền",
+   "Dùng đúng 反过来看 hoặc 不是……而是……"
+  ]
+ }
+}

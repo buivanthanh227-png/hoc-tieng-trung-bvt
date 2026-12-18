@@ -1,0 +1,472 @@
+{
+ "n": 20,
+ "phase": 2,
+ "title": "谈判不是把对方说服",
+ "vi": "Đàm phán không phải là thuyết phục đối phương",
+ "theme": "Đàm phán · nhượng bộ · hợp tác · xung đột · hòa giải",
+ "domains": [
+  "管理",
+  "社会",
+  "法律"
+ ],
+ "keyWords": [
+  "妥协",
+  "让步",
+  "共识",
+  "僵局",
+  "筹码",
+  "仲裁"
+ ],
+ "grammarIds": [
+  512,
+  513,
+  514
+ ],
+ "vocabularyIds": [
+  5426,
+  5592,
+  5767,
+  5800,
+  5870,
+  5878,
+  5963,
+  5964,
+  5967,
+  6131,
+  6147,
+  6186,
+  6205,
+  6241,
+  6252,
+  6654,
+  6748,
+  6812,
+  6813,
+  6860,
+  7031,
+  7032,
+  7034,
+  7035,
+  7036,
+  7149,
+  7368,
+  7392,
+  7416,
+  7504,
+  7508,
+  7511,
+  7513,
+  7514,
+  7515,
+  7516,
+  7525,
+  7647,
+  7669,
+  7726,
+  7731,
+  7732,
+  7818,
+  7953,
+  8003,
+  8129,
+  8130,
+  8223,
+  8228,
+  8375,
+  8498,
+  8503,
+  8551,
+  8565,
+  8571,
+  8589,
+  8618,
+  8622,
+  8623,
+  8633,
+  8642,
+  8699,
+  8789,
+  8823,
+  8824,
+  8828,
+  8849,
+  8860,
+  8861,
+  8880,
+  8881,
+  8925,
+  9033,
+  9107,
+  9108,
+  9109,
+  9110,
+  9172,
+  9183,
+  9198,
+  9205,
+  9207,
+  9208,
+  9266,
+  9271,
+  9295,
+  9320,
+  9395,
+  9437,
+  9438,
+  9440,
+  9441,
+  9511,
+  9513,
+  9514,
+  9538,
+  9540,
+  9541,
+  9542,
+  9543,
+  9544,
+  9559,
+  9560,
+  9570,
+  9604,
+  9638,
+  9640,
+  9644,
+  9652,
+  9686,
+  9688,
+  9689,
+  9703,
+  9704,
+  9705,
+  9706,
+  9709,
+  9710,
+  9711,
+  9718,
+  9719,
+  9726,
+  9727,
+  9728,
+  9730
+ ],
+ "goals": [
+  "Phân biệt “lợi ích”, “lập trường” và “phương án” trong đàm phán.",
+  "Đọc hiểu bài phân tích vì sao thắng trên bàn đàm phán có thể thua trong quan hệ dài hạn.",
+  "Phân tích các nguồn lực tạo “thế” và rủi ro của việc dùng hết lợi thế.",
+  "Viết kịch bản đàm phán có BATNA và phương án dự phòng.",
+  "Thảo luận có phản biện về việc có nên nhượng bộ để giữ quan hệ."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“和”",
+   "note": "和 đọc hé khi nghĩa “hòa nhã, hòa thuận” (和气, 和好), đọc hè khi nghĩa “hòa theo, hát hò”, đọc huó khi nghĩa “trộn”, đọc huò khi nghĩa “trộn lẫn”. Câu dưới đây là hé.",
+   "zh": "双方和气收场，比争个输赢重要。",
+   "vi": "Hai bên kết thúc trong hòa khí quan trọng hơn việc tranh hơn thua."
+  },
+  {
+   "term": "多音字“得”",
+   "note": "得 đọc dé khi nghĩa “được” (得到), đọc děi khi nghĩa “phải” (得走), đọc de khi làm trợ từ (说得好). Trong câu dưới đây là trợ từ de.",
+   "zh": "谈得好，不如执行得好。",
+   "vi": "Đàm phán giỏi không bằng thực thi giỏi."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“谈判” hai âm tiết đều, trọng âm rơi vào 判; “妥协” ngắt 1+1, trọng âm rơi vào 协. Đọc nhầm trọng âm dễ nghe thành “phán đoán”.",
+   "zh": "谈判中的妥协，不等于放弃原则。",
+   "vi": "Nhượng bộ trong đàm phán không đồng nghĩa với từ bỏ nguyên tắc."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "劳资谈判：涨薪和裁员，先谈哪个",
+   "lines": [
+    [
+     "工会代表",
+     "我们要求全员涨薪百分之八。",
+     "Chúng tôi yêu cầu tăng lương toàn bộ tám phần trăm."
+    ],
+    [
+     "资方代表",
+     "公司今年利润下降，全员涨薪不现实。",
+     "Năm nay lợi nhuận công ty giảm, tăng lương toàn bộ là không thực tế."
+    ],
+    [
+     "工会代表",
+     "那就先谈最底层。月薪四千以下的，涨幅要高于平均。",
+     "Vậy bàn nhóm thấp nhất trước. Người có lương dưới bốn nghìn, mức tăng phải cao hơn bình quân."
+    ],
+    [
+     "资方代表",
+     "这个可以谈。但你们也要接受一条：明年不裁员，条件是产量不下降。",
+     "Điều này có thể bàn. Nhưng phía các anh cũng phải nhận một điều: năm sau không sa thải, với điều kiện sản lượng không giảm."
+    ],
+    [
+     "工会代表",
+     "产量不下降要靠设备，不是靠人加班。",
+     "Sản lượng không giảm phải dựa vào thiết bị, không phải vào việc người tăng ca."
+    ],
+    [
+     "资方代表",
+     "说到哪儿去了，我不是让你们加班。我的意思是双方共同定一个产量目标。",
+     "Đi đâu rồi, tôi đâu có bảo các anh tăng ca. Ý tôi là hai bên cùng đặt một mục tiêu sản lượng."
+    ],
+    [
+     "工会代表",
+     "那可以，目标写进协议，季度核对一次。",
+     "Vậy được, mục tiêu ghi vào thỏa thuận, mỗi quý đối chiếu một lần."
+    ]
+   ]
+  },
+  {
+   "title": "合作洽谈：利润怎么分",
+   "lines": [
+    [
+     "甲方",
+     "我们出渠道，你们出技术，利润五五分成。",
+     "Chúng tôi có kênh, các anh có công nghệ, chia lợi nhuận năm năm."
+    ],
+    [
+     "乙方",
+     "技术投入前期大，五五分成我们回本太慢。",
+     "Đầu tư công nghệ giai đoạn đầu lớn, chia năm năm thì chúng tôi hoàn vốn quá chậm."
+    ],
+    [
+     "甲方",
+     "那你们想要多少？",
+     "Vậy các anh muốn bao nhiêu?"
+    ],
+    [
+     "乙方",
+     "前两年六四，第三年起五五。",
+     "Hai năm đầu sáu bốn, từ năm thứ ba năm năm."
+    ],
+    [
+     "甲方",
+     "前两年六四可以，但渠道费用要从利润里先扣。",
+     "Sáu bốn hai năm đầu được, nhưng chi phí kênh phải trừ từ lợi nhuận trước."
+    ],
+    [
+     "乙方",
+     "说真的，扣完成本再分，才是公平的算法。",
+     "Nói thật, trừ chi phí rồi mới chia mới là cách tính công bằng."
+    ],
+    [
+     "甲方",
+     "那就这么定：先扣成本，再按比例分，写进合同附件。",
+     "Vậy chốt: trừ chi phí trước, rồi chia theo tỉ lệ, ghi vào phụ lục hợp đồng."
+    ]
+   ]
+  },
+  {
+   "title": "调解现场：两家供应商的欠款纠纷",
+   "lines": [
+    [
+     "调解员",
+     "双方都同意调解，先各自说清楚诉求。",
+     "Hai bên đều đồng ý hòa giải, trước hết mỗi bên nói rõ yêu cầu."
+    ],
+    [
+     "供货方",
+     "货已经交了，尾款拖了五个月。",
+     "Hàng đã giao, khoản cuối chậm năm tháng."
+    ],
+    [
+     "采购方",
+     "有两批货不合格，返工费用我们出了。",
+     "Có hai lô không đạt, chi phí làm lại chúng tôi đã trả."
+    ],
+    [
+     "调解员",
+     "返工费用有单据吗？",
+     "Chi phí làm lại có chứng từ không?"
+    ],
+    [
+     "采购方",
+     "有，但没给对方看过。",
+     "Có, nhưng chưa cho bên kia xem."
+    ],
+    [
+     "调解员",
+     "你看你，早拿出来，何必拖五个月。现在核对单据，合格部分先付，争议部分再谈。",
+     "Anh xem, đưa ra sớm thì đâu phải chậm năm tháng. Giờ đối chiếu chứng từ, phần đạt trả trước, phần tranh chấp bàn sau."
+    ],
+    [
+     "供货方",
+     "可以，但争议部分要定个期限。",
+     "Được, nhưng phần tranh chấp phải định thời hạn."
+    ],
+    [
+     "调解员",
+     "三十天内谈不成，就走仲裁。",
+     "Ba mươi ngày không xong thì chuyển trọng tài."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "本市劳动争议仲裁院公布，去年受理案件三千二百件，其中六成在开庭前通过调解解决。仲裁员介绍，调解成功率最高的环节不是第一次见面，而是双方各自提交证据之后。因为证据一摆出来，很多争执就变成了计算问题。仲裁院提醒，劳动者申请仲裁前，应先保留工资单、合同和沟通记录。",
+  "vi": "Viện trọng tài tranh chấp lao động thành phố công bố: năm ngoái tiếp nhận ba nghìn hai trăm vụ, trong đó sáu mươi phần trăm được giải quyết bằng hòa giải trước khi mở phiên. Trọng tài viên cho biết khâu có tỉ lệ hòa giải thành công cao nhất không phải lần gặp đầu tiên, mà là sau khi hai bên nộp chứng cứ. Vì chứng cứ vừa đưa ra, nhiều tranh cãi biến thành bài tính. Viện trọng tài nhắc người lao động trước khi yêu cầu trọng tài nên giữ phiếu lương, hợp đồng và ghi chép trao đổi.",
+  "question": "Khâu nào có tỉ lệ hòa giải thành công cao nhất?",
+  "options": [
+   "Sau khi hai bên nộp chứng cứ",
+   "Lần gặp đầu tiên",
+   "Ngày mở phiên"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: sau khi chứng cứ được đưa ra, tranh cãi biến thành bài tính nên dễ hòa giải hơn."
+ },
+ "reading": {
+  "title": "谈判的目标不是赢",
+  "zh": "很多人把谈判理解成一场说服：谁的道理更充分，谁就赢。这个理解在一次性交易里也许有用，在长期合作里往往有害。谈判的核心不是立场，而是利益。立场是“我要涨价百分之十”，利益是“我需要覆盖成本上涨，同时保住这个客户”。立场只有一个答案，利益可以有很多种满足方式：延长付款期、增加订单量、共同承担运费。第二件事是替代方案。如果谈不成，你会怎么做？这个答案决定了你的底气。没有替代方案的人，容易在压力下接受任何条件；替代方案太好的人，又容易不愿投入谈判。第三件事是节奏。把所有筹码一次亮出来，短期可能占优，长期会失去信任。真正有效的做法是分批释放信息，每一步都留下继续合作的空间。说真的，最好的谈判结果不是一方全胜，而是双方都觉得自己没有白来，并且愿意下一次还坐在这张桌子前。",
+  "vi": "Nhiều người hiểu đàm phán là một cuộc thuyết phục: ai lý lẽ đầy đủ hơn thì thắng. Cách hiểu này có thể hữu ích trong giao dịch một lần, nhưng trong hợp tác dài hạn thường có hại. Cốt lõi của đàm phán không phải lập trường, mà là lợi ích. Lập trường là “tôi muốn tăng giá mười phần trăm”, lợi ích là “tôi cần bù chi phí tăng, đồng thời giữ được khách này”. Lập trường chỉ có một đáp án, lợi ích có thể được thỏa mãn bằng nhiều cách: kéo dài kỳ thanh toán, tăng lượng đơn, cùng chịu cước vận chuyển. Việc thứ hai là phương án thay thế. Nếu không đàm phán được, bạn sẽ làm gì? Câu trả lời này quyết định thế đứng của bạn. Người không có phương án thay thế dễ chấp nhận mọi điều kiện dưới áp lực; người có phương án thay thế quá tốt lại dễ không muốn đầu tư vào đàm phán. Việc thứ ba là nhịp độ. Tung hết con bài ra một lần, ngắn hạn có thể chiếm ưu thế, dài hạn sẽ mất niềm tin. Cách hiệu quả thật sự là giải phóng thông tin theo từng bước, mỗi bước đều để lại không gian tiếp tục hợp tác. Nói thật, kết quả đàm phán tốt nhất không phải một bên toàn thắng, mà là hai bên đều thấy mình không đến vô ích, và sẵn sàng lần sau vẫn ngồi cùng bàn."
+ },
+ "recall": [
+  [
+   "thỏa hiệp",
+   "妥协"
+  ],
+  [
+   "nhượng bộ",
+   "让步"
+  ],
+  [
+   "đồng thuận",
+   "共识"
+  ],
+  [
+   "bế tắc",
+   "僵局"
+  ],
+  [
+   "trọng tài",
+   "仲裁"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả nói cách hiểu “đàm phán là thuyết phục” trong hợp tác dài hạn thế nào?",
+   [
+    "Thường có hại",
+    "Luôn hiệu quả",
+    "Không ảnh hưởng"
+   ],
+   0,
+   "Bài đọc nói cách hiểu này có hại về dài hạn."
+  ],
+  [
+   "Lập trường và lợi ích khác nhau thế nào?",
+   [
+    "Lập trường một đáp án, lợi ích nhiều cách thỏa mãn",
+    "Lập trường quan trọng hơn",
+    "Hai khái niệm giống nhau"
+   ],
+   0,
+   "Tác giả nêu ba cách thỏa mãn lợi ích khác nhau."
+  ],
+  [
+   "Phương án thay thế quyết định điều gì?",
+   [
+    "Thế đứng của bạn",
+    "Thái độ đối phương",
+    "Độ dài hợp đồng"
+   ],
+   0,
+   "Bài đọc: câu trả lời “không đàm phán được thì sao” quyết định thế đứng."
+  ],
+  [
+   "Tác giả chủ trương dùng con bài thế nào?",
+   [
+    "Giải phóng theo từng bước",
+    "Tung hết một lần",
+    "Không dùng"
+   ],
+   0,
+   "Bài đọc khuyên chia bước và giữ không gian hợp tác."
+  ],
+  [
+   "Điền từ: 最好的谈判结果不是一方全胜，而是双方都觉得___。",
+   [
+    "没有白来",
+    "赢了",
+    "吃亏了"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "谈",
+  "判",
+  "让",
+  "步",
+  "共",
+  "识"
+ ],
+ "writingTask": {
+  "prompt": "请为一次“供应商要求涨价 8%”的谈判写 250–300 字准备稿：目标、底线、替代方案、三个让步顺序。",
+  "requirements": [
+   "Có mục tiêu và ngưỡng không thể vượt",
+   "Có phương án thay thế (BATNA) rõ ràng",
+   "Ba nhượng bộ xếp theo thứ tự, nhượng bộ rẻ trước",
+   "Nêu điều kiện đổi lại cho mỗi nhượng bộ"
+  ],
+  "outline": [
+   "Mục tiêu: giữ mức tăng dưới 4%",
+   "Ngưỡng: không quá 6%, nếu quá thì chuyển phương án B",
+   "BATNA: nhà cung cấp thứ hai, giá cao 7% nhưng giao chậm hai tuần",
+   "Nhượng bộ 1: tăng lượng đơn; 2: rút ngắn kỳ thanh toán; 3: kéo dài hợp đồng",
+   "Điều kiện: mỗi nhượng bộ phải đổi lấy cam kết cụ thể"
+  ],
+  "modelZh": "目标：把涨幅压到百分之四以内。底线：最高接受百分之六，超过就启动替代方案。替代方案是第二家供应商，报价高百分之七，但交货慢两周，所以只有在涨幅超过百分之六时才值得换。三个让步按“便宜的先给”排序。第一，增加订单量，从每月一万件提到一万二千件，换取对方把涨幅降到百分之五。第二，把付款周期从六十天缩短到四十五天，换取涨幅再降一个点。第三，把合同从一年延长到两年，换取对方承诺两年内不再提价。每让一步，都要换回一个可以写进合同的承诺，不接受“以后再说”。谈不成也没关系，替代方案在那儿，底气就在那儿。",
+  "modelVi": "Mục tiêu: đưa mức tăng xuống dưới bốn phần trăm. Ngưỡng: chấp nhận cao nhất sáu phần trăm, vượt thì khởi động phương án thay thế. Phương án thay thế là nhà cung cấp thứ hai, báo giá cao hơn bảy phần trăm nhưng giao chậm hai tuần, nên chỉ đáng đổi khi mức tăng vượt sáu phần trăm. Ba nhượng bộ xếp theo nguyên tắc “cái rẻ đưa trước”. Thứ nhất, tăng lượng đơn từ mười nghìn lên mười hai nghìn mỗi tháng, đổi lấy việc đối phương hạ mức tăng xuống năm phần trăm. Thứ hai, rút kỳ thanh toán từ sáu mươi ngày xuống bốn mươi lăm ngày, đổi lấy giảm thêm một điểm. Thứ ba, kéo hợp đồng từ một năm lên hai năm, đổi lấy cam kết không tăng giá trong hai năm. Mỗi bước nhượng bộ đều phải đổi lấy một cam kết ghi được vào hợp đồng, không chấp nhận “để sau bàn”. Không đàm phán được cũng không sao, phương án thay thế còn đó thì thế đứng còn đó.",
+  "criteria": [
+   "Có mục tiêu và ngưỡng bằng số",
+   "Phương án thay thế có chi phí so sánh",
+   "Ba nhượng bộ xếp theo chi phí tăng dần",
+   "Mỗi nhượng bộ có điều kiện đổi lại",
+   "Dùng đúng 说真的 hoặc 你看你"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "谈判桌上最贵的一句话是“就这样吧”。说出口之前，先问自己：如果今天不谈，我明天会损失什么？答案越清楚，让步越有分寸。",
+   "vi": "Câu đắt nhất trên bàn đàm phán là “thôi cứ thế đi”. Trước khi nói ra, hãy tự hỏi: nếu hôm nay không đàm phán, ngày mai tôi mất gì? Câu trả lời càng rõ, nhượng bộ càng có chừng mực.",
+   "notes": [
+    "“最贵的一句话” giữ nghĩa ẩn dụ về cái giá, không đổi thành “quan trọng nhất”.",
+    "“就这样吧” dịch “thôi cứ thế đi”, giữ sắc thái buông xuôi.",
+    "“让步越有分寸” dịch “nhượng bộ càng có chừng mực”, tránh “càng tốt” vì sai nghĩa.",
+    "Câu hỏi tu từ giữ nguyên dạng hỏi, không chuyển thành câu kể."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một thỏa thuận chỉ bền khi cả hai bên đều có lý do để giữ nó. Nếu một bên ký vì bị ép, thỏa thuận đó sẽ bị phá vỡ ngay khi áp lực biến mất.",
+   "zh": "一份协议只有双方都有理由遵守时才稳固。如果一方是被迫签的，压力一消失，协议就会被撕掉。",
+   "notes": [
+    "“chỉ bền khi” dịch 只有……时才稳固, giữ cấu trúc điều kiện.",
+    "“có lý do để giữ nó” dịch 有理由遵守, động từ chính xác hơn 保持.",
+    "“bị ép” dịch 被迫, giữ bị động.",
+    "“bị phá vỡ” dịch 被撕掉, hình ảnh mạnh, phù hợp khẩu ngữ văn viết."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“为了长期合作，该不该在谈判中让步？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai điều kiện, một phản ví dụ và một nguyên tắc cụ thể.",
+  "keywords": [
+   "让步",
+   "合作",
+   "底线",
+   "信任",
+   "条件"
+  ],
+  "modelZh": "我的立场是：可以让步，但要有条件和交换。第一个条件是不能越过底线。底线之下的让步，换来的不是合作，而是对方对你底线的重新估计。第二个条件是让步必须交换。你降一点价格，我要拿到更长的账期或更稳定的订单量；单方面让步只会让对方认为还可以再要。反过来看，如果一步不让，短期看似强硬，长期可能失去一个愿意共同承担风险的伙伴，尤其是在市场波动的时候。因此我提出一个原则：让步只给“过程”，不给“原则”。付款方式、交付节奏、包装规格，这些是过程，可以谈；产品质量、安全标准、合规要求，这些是原则，不能谈。把这两类分清楚，谈判就不会变成消耗战。",
+  "modelVi": "Lập trường của tôi là: có thể nhượng bộ, nhưng phải có điều kiện và trao đổi. Điều kiện thứ nhất là không vượt ngưỡng. Nhượng bộ dưới ngưỡng đổi lại không phải hợp tác, mà là việc đối phương đánh giá lại ngưỡng của bạn. Điều kiện thứ hai là nhượng bộ phải trao đổi. Bạn giảm chút giá thì tôi phải có kỳ thanh toán dài hơn hoặc lượng đơn ổn định hơn; nhượng bộ một chiều chỉ khiến đối phương nghĩ có thể đòi thêm. Nhìn ngược lại, nếu không nhượng một bước nào, ngắn hạn trông cứng rắn, dài hạn có thể mất một đối tác sẵn sàng cùng chịu rủi ro, nhất là khi thị trường biến động. Vì thế tôi đưa ra một nguyên tắc: nhượng bộ chỉ nhượng “quy trình”, không nhượng “nguyên tắc”. Cách thanh toán, nhịp giao hàng, quy cách đóng gói là quy trình, có thể bàn; chất lượng sản phẩm, tiêu chuẩn an toàn, yêu cầu tuân thủ là nguyên tắc, không thể bàn. Phân rõ hai loại này, đàm phán sẽ không thành cuộc chiến tiêu hao.",
+  "criteria": [
+   "Lập trường có điều kiện",
+   "Hai điều kiện khác nhau",
+   "Phản ví dụ về không nhượng bước nào",
+   "Nguyên tắc phân biệt quy trình và nguyên tắc",
+   "Dùng đúng 反过来看 hoặc 不是……而是……"
+  ]
+ }
+}
