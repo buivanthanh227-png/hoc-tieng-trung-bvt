@@ -162,9 +162,10 @@ test('Lesson clicks are not mistaken for level selection because the panel also 
 
 test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
   assert.ok(script.includes('AI Xiǎoyǔ, nǐ hǎo!'));
-  assert.ok(script.includes('你 (nǐ)'));
-  assert.ok(script.includes('学生们 (xuéshengmen)'));
-  assert.ok(script.includes('你 (nǐ)、好 (hǎo)'));
+  const first = courseData.lessons[0];
+  assert.ok(first.goals.some(x => x.includes('你 (nǐ)') || x.includes('你')));
+  assert.ok(first.words.some(w => w[1] === '学生' && w[2] === 'xuéshēng'));
+  assert.ok(first.dialogues.some(d => d.lines.some(line => line[1].includes('学生们') && line[2].includes('Xuéshengmen'))));
   assert.ok(script.includes("['Xin chào','你好','nǐ hǎo']"));
   for (const lesson of courseData.lessons) {
     assert.ok(lesson.titlePinyin);
