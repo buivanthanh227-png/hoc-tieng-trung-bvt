@@ -117,6 +117,26 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-recall input.correct{border-color:var(--course-main);background:var(--course-light)}'));
 });
 
+test('Menu 18 tab uses the approved fixed violet palette without changing HSK level palettes', () => {
+  assert.ok(script.includes('--menu-color:#6D28D9'));
+  assert.ok(script.includes('--menu-color:#7C3AED'));
+  assert.ok(script.includes('--menu-color:#5B21B6'));
+  assert.ok(script.includes('outline:2px solid #5B21B6'));
+  assert.ok(script.includes('background:#EDE9FE;color:#5B21B6'));
+  assert.ok(script.includes("'1':{main:'#6b21a8'"));
+  assert.ok(script.includes("'2':{main:'#0f766e'"));
+});
+
+test('HSK 1 academic QA fixes are present in the data', () => {
+  const lesson2 = courseData.lessons[1];
+  const lesson6 = courseData.lessons[5];
+  assert.equal(lesson2.words.find(w=>w[0]==='231')[3], 'ông; thưa ông (Mr.)');
+  assert.equal(lesson6.listening.why, '一三八一二三四五六七八 nghĩa là 13812345678.');
+  assert.equal(lesson6.listening.whyPinyin, 'yāo sān bā yāo èr sān sì wǔ liù qī bā');
+  assert.ok(lesson6.reading.py.includes('xīn shǒujī'));
+  assert.ok(lesson6.reading.py.includes('yāo sān bā yāo èr sān sì wǔ liù qī bā'));
+});
+
 test('HSK 1 course contains all 15 lessons and maps all 300 vocabulary IDs exactly once', () => {
   assert.equal(courseData.lessons.length, 15);
   assert.deepEqual(courseData.lessons.map(x=>x.n), Array.from({length:15},(_,i)=>i+1));
