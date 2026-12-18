@@ -1,0 +1,456 @@
+{
+ "version": "V43.0",
+ "totalGrammar": 134,
+ "notice": "Phân bổ theo chủ đề và mục tiêu giao tiếp của từng bài; không chia tuần tự theo ID. Mỗi cấu trúc CTI xuất hiện đúng một lần trong 45 bài.",
+ "allocations": [
+  {
+   "lessonNumber": 1,
+   "grammarIds": [
+    559,
+    507,
+    508,
+    463
+   ],
+   "rationale": "Định nghĩa và diễn đạt lại khái niệm: 所谓…就是 để định nghĩa, 换句话说/简言之 để chuyển ý và tóm lược, 我 trong văn viết học thuật để nêu quan điểm tác giả.",
+   "applicationContext": "Định nghĩa “giao tiếp liên văn hóa” ở phần mở bài; diễn đạt lại luận điểm khi so sánh hai nền văn hóa."
+  },
+  {
+   "lessonNumber": 2,
+   "grammarIds": [
+    502,
+    505,
+    515,
+    521
+   ],
+   "rationale": "Thao tác phản biện: 反过来（说） lật lại lập luận, 话是这么说 nhượng bộ có điều kiện, 退一步说 đặt giả định yếu nhất, 综上所述 kết luận tổng hợp.",
+   "applicationContext": "Phần phản biện bài đọc và bài nói bảo vệ quan điểm."
+  },
+  {
+   "lessonNumber": 3,
+   "grammarIds": [
+    536,
+    533,
+    472,
+    474
+   ],
+   "rationale": "Thói quen và phương pháp học: 该X就X该Y就Y phân định việc nên làm, 动不动就 phê bình thói quen xấu, phó từ thời gian (472) và cách thức (474) mô tả tiến trình học.",
+   "applicationContext": "Mô tả lịch học, thói quen trì hoãn và cách điều chỉnh phương pháp."
+  },
+  {
+   "lessonNumber": 4,
+   "grammarIds": [
+    490,
+    525,
+    530,
+    547
+   ],
+   "rationale": "Phân tích trạng thái tâm lý: 忽A忽B tả cảm xúc thay đổi, X得要命 và 别提多…了 tăng cấp cảm xúc, 无非…罢了 hạ thấp nguyên nhân.",
+   "applicationContext": "Phân tích nhân vật trong hội thoại tư vấn và bài đọc về quan hệ."
+  },
+  {
+   "lessonNumber": 5,
+   "grammarIds": [
+    500,
+    501,
+    526,
+    544
+   ],
+   "rationale": "Đọc tin và đánh giá thông tin: 不是 bác lời quy kết sai, 不是我说你 nêu phê bình có kiểm soát, X都不/没X phủ định cực đoan, 什么A的B的 liệt kê lộn xộn các loại tin.",
+   "applicationContext": "Phản hồi tin sai trên mạng và phân loại nguồn tin ở phần đọc hiểu."
+  },
+  {
+   "lessonNumber": 6,
+   "grammarIds": [
+    460,
+    461,
+    462
+   ],
+   "rationale": "Cấu tạo từ và từ văn viết: tiền tố/hậu tố (460, 461) cùng nhóm động từ văn viết (462) phục vụ đọc văn bản học thuật.",
+   "applicationContext": "Nhận diện từ phái sinh và từ văn viết trong bài đọc học thuật."
+  },
+  {
+   "lessonNumber": 7,
+   "grammarIds": [
+    464,
+    465,
+    466
+   ],
+   "rationale": "Đại từ văn viết 彼/兹/何/若干 dùng trong trích dẫn và văn bản quy phạm.",
+   "applicationContext": "Đọc trích dẫn tài liệu và câu hỏi tu từ trong bài phân tích."
+  },
+  {
+   "lessonNumber": 8,
+   "grammarIds": [
+    467,
+    468,
+    469
+   ],
+   "rationale": "Lượng từ cao cấp (467, 468) và 人次 (469) dùng khi đọc báo cáo số liệu.",
+   "applicationContext": "Đọc bảng số liệu khảo sát và báo cáo thống kê."
+  },
+  {
+   "lessonNumber": 9,
+   "grammarIds": [
+    470,
+    471,
+    473
+   ],
+   "rationale": "Phó từ mức độ (470), phạm vi (471), tần suất (473) để miêu tả dữ liệu và xu hướng.",
+   "applicationContext": "Mô tả mức tăng, phạm vi ảnh hưởng và tần suất trong báo cáo."
+  },
+  {
+   "lessonNumber": 10,
+   "grammarIds": [
+    475,
+    476,
+    477
+   ],
+   "rationale": "Phó từ phủ định (475), thái độ và mức chắc chắn (476), 乃 (477) trong lập luận văn viết.",
+   "applicationContext": "Diễn tả mức độ chắc chắn khi đánh giá giả thuyết."
+  },
+  {
+   "lessonNumber": 11,
+   "grammarIds": [
+    478,
+    479,
+    480
+   ],
+   "rationale": "Giới từ chỉ khởi điểm thời gian (478), đối tượng (479), căn cứ (480) trong văn bản phân tích.",
+   "applicationContext": "Nêu căn cứ và phạm vi khi phân tích hiện tượng."
+  },
+  {
+   "lessonNumber": 12,
+   "grammarIds": [
+    481,
+    482,
+    483
+   ],
+   "rationale": "Liên từ (481, 482) và trợ từ ngữ khí văn viết (483) để nối các vế câu phức.",
+   "applicationContext": "Viết đoạn văn nhiều vế với quan hệ nhân quả và bổ sung."
+  },
+  {
+   "lessonNumber": 13,
+   "grammarIds": [
+    484,
+    485,
+    486
+   ],
+   "rationale": "Mẫu 爱A不A, 半A半B, 不A不B miêu tả thái độ và trạng thái mơ hồ.",
+   "applicationContext": "Miêu tả thái độ nhân vật trước một lựa chọn."
+  },
+  {
+   "lessonNumber": 14,
+   "grammarIds": [
+    487,
+    488,
+    489
+   ],
+   "rationale": "Mẫu 不A而B, 东A西B, 非A非B trong miêu tả hành vi và phê phán.",
+   "applicationContext": "Phê phán hành vi hình thức và thiếu nhất quán."
+  },
+  {
+   "lessonNumber": 15,
+   "grammarIds": [
+    491,
+    492,
+    493
+   ],
+   "rationale": "Mẫu 或A或B, 可A可B, 连A带B liệt kê lựa chọn và bao quát nhiều mặt.",
+   "applicationContext": "Trình bày các phương án trong thảo luận nhóm."
+  },
+  {
+   "lessonNumber": 16,
+   "grammarIds": [
+    494,
+    495,
+    496
+   ],
+   "rationale": "Mẫu 七A八B, 时A时B, 无A不B trong tường thuật và khẳng định toàn bộ.",
+   "applicationContext": "Tường thuật hỗn loạn và khẳng định mức độ phổ biến."
+  },
+  {
+   "lessonNumber": 17,
+   "grammarIds": [
+    497,
+    498,
+    499
+   ],
+   "rationale": "无A可B, 自A自B và 不瞒你说 trong hội thoại kể chuyện.",
+   "applicationContext": "Kể lại trải nghiệm cá nhân trong phần hội thoại."
+  },
+  {
+   "lessonNumber": 18,
+   "grammarIds": [
+    511,
+    509,
+    503
+   ],
+   "rationale": "Đồng tình và khái quát trong thảo luận xã hội: 还别说, 可不, 概括来说.",
+   "applicationContext": "Thảo luận nhóm về một hiện tượng xã hội."
+  },
+  {
+   "lessonNumber": 19,
+   "grammarIds": [
+    504,
+    506,
+    510
+   ],
+   "rationale": "归根到底, 话又说回来, 老实说 để truy nguyên và bày tỏ thẳng thắn.",
+   "applicationContext": "Truy nguyên nguyên nhân gốc của vấn đề."
+  },
+  {
+   "lessonNumber": 20,
+   "grammarIds": [
+    512,
+    513,
+    514
+   ],
+   "rationale": "你看你, 说到哪儿去了, 说真的 trong xử lý hiểu lầm.",
+   "applicationContext": "Hội thoại giải thích hiểu lầm."
+  },
+  {
+   "lessonNumber": 21,
+   "grammarIds": [
+    516,
+    517,
+    518
+   ],
+   "rationale": "无论如何, 要我说, 这不 trong nêu kiến nghị và dẫn chứng.",
+   "applicationContext": "Đề xuất giải pháp và dẫn chứng thực tế."
+  },
+  {
+   "lessonNumber": 22,
+   "grammarIds": [
+    519,
+    520,
+    522
+   ],
+   "rationale": "这样一来, 真是的, 总的来说 trong đánh giá kết quả.",
+   "applicationContext": "Đánh giá kết quả thí điểm."
+  },
+  {
+   "lessonNumber": 23,
+   "grammarIds": [
+    523,
+    524,
+    527
+   ],
+   "rationale": "总而言之, X到这个地步, X就X个Y trong kết luận và nhấn mạnh.",
+   "applicationContext": "Kết luận báo cáo và nhấn mạnh mức độ nghiêm trọng."
+  },
+  {
+   "lessonNumber": 24,
+   "grammarIds": [
+    528,
+    529,
+    531
+   ],
+   "rationale": "X了Y，Y了X, X也好Y也罢, 不亚于 trong so sánh và nhượng bộ.",
+   "applicationContext": "So sánh hai phương án chính sách."
+  },
+  {
+   "lessonNumber": 25,
+   "grammarIds": [
+    532,
+    534,
+    535
+   ],
+   "rationale": "不知X是/才好, 动词+得个, 动词+个X trong tường thuật kết quả.",
+   "applicationContext": "Tường thuật kết quả ngoài dự kiến."
+  },
+  {
+   "lessonNumber": 26,
+   "grammarIds": [
+    537,
+    538,
+    539
+   ],
+   "rationale": "何至于, 仅次于, 看在X的面子上 trong phản vấn và quan hệ.",
+   "applicationContext": "Phản vấn quyết định và nêu thứ hạng."
+  },
+  {
+   "lessonNumber": 27,
+   "grammarIds": [
+    540,
+    541,
+    542
+   ],
+   "rationale": "没什么…头儿, 没什么好…的, 莫过于 trong đánh giá.",
+   "applicationContext": "Đánh giá mức độ hấp dẫn của một hoạt động."
+  },
+  {
+   "lessonNumber": 28,
+   "grammarIds": [
+    543,
+    545,
+    546
+   ],
+   "rationale": "你说你一个X, 视…而定, 谈何 trong trách móc và điều kiện.",
+   "applicationContext": "Nêu điều kiện triển khai và trách móc nhẹ."
+  },
+  {
+   "lessonNumber": 29,
+   "grammarIds": [
+    548,
+    549,
+    550
+   ],
+   "rationale": "想X之所想, 向…致以, 要X有X trong diễn văn trang trọng.",
+   "applicationContext": "Diễn văn khai mạc hội thảo."
+  },
+  {
+   "lessonNumber": 30,
+   "grammarIds": [
+    551,
+    552,
+    553
+   ],
+   "rationale": "因…而, 有何X, 有什么…头儿 trong quan hệ nhân quả và phản vấn.",
+   "applicationContext": "Phân tích hệ quả và phản vấn chính sách."
+  },
+  {
+   "lessonNumber": 31,
+   "grammarIds": [
+    554,
+    555,
+    556
+   ],
+   "rationale": "…之余, 值此…之际, so sánh 于/过 trong thư từ và diễn văn.",
+   "applicationContext": "Thư ngỏ và diễn văn nhân dịp kỷ niệm."
+  },
+  {
+   "lessonNumber": 32,
+   "grammarIds": [
+    560,
+    561,
+    562
+   ],
+   "rationale": "或…或, 宁可…也不, 与其…宁可 trong lựa chọn dứt khoát.",
+   "applicationContext": "Tranh luận về lựa chọn ưu tiên chính sách."
+  },
+  {
+   "lessonNumber": 33,
+   "grammarIds": [
+    563,
+    564,
+    565
+   ],
+   "rationale": "X倒是X了, 别看…, 虽说…但 trong nhượng bộ.",
+   "applicationContext": "Nhượng bộ có điều kiện trong tranh luận."
+  },
+  {
+   "lessonNumber": 34,
+   "grammarIds": [
+    566,
+    567,
+    568
+   ],
+   "rationale": "无论…与否, 凡…均, 假若… trong quy định và giả định.",
+   "applicationContext": "Trích quy định và nêu giả định pháp lý."
+  },
+  {
+   "lessonNumber": 35,
+   "grammarIds": [
+    569,
+    570,
+    571
+   ],
+   "rationale": "幸亏…不然, 纵然…也, 因…故 trong giả định phản thực và văn ngôn.",
+   "applicationContext": "Phân tích tình huống phản thực trong báo cáo."
+  },
+  {
+   "lessonNumber": 36,
+   "grammarIds": [
+    572,
+    573,
+    574
+   ],
+   "rationale": "以至, 别说…都, …不说还 trong đệ tiến.",
+   "applicationContext": "Mô tả hệ quả nghiêm trọng và cộng thêm thiệt hại."
+  },
+  {
+   "lessonNumber": 37,
+   "grammarIds": [
+    575,
+    576,
+    577
+   ],
+   "rationale": "连…都…更不用说, 尚且…何况, 更不用说 trong lập luận tăng cấp.",
+   "applicationContext": "Lập luận tăng cấp khi phản biện."
+  },
+  {
+   "lessonNumber": 38,
+   "grammarIds": [
+    578,
+    579,
+    580
+   ],
+   "rationale": "为…起见, …以…, 非得…才 trong mục đích và điều kiện bắt buộc.",
+   "applicationContext": "Trình bày mục đích và điều kiện triển khai dự án."
+  },
+  {
+   "lessonNumber": 39,
+   "grammarIds": [
+    581,
+    557,
+    558
+   ],
+   "rationale": "任…也, 一来…二来, 一则…二则 trong báo cáo liệt kê lý do.",
+   "applicationContext": "Báo cáo tổng kết với nhiều lý do và mặt tác động."
+  },
+  {
+   "lessonNumber": 40,
+   "grammarIds": [
+    582,
+    583
+   ],
+   "rationale": "Đa tầng song song (582) và chuyển ngoặt (583) trong viết báo cáo.",
+   "applicationContext": "Viết phần tổng hợp nhiều luận điểm song song."
+  },
+  {
+   "lessonNumber": 41,
+   "grammarIds": [
+    584,
+    585
+   ],
+   "rationale": "Đa tầng giả định (584) và nhân quả (585) trong phân tích chính sách.",
+   "applicationContext": "Phân tích kịch bản chính sách nhiều tầng."
+  },
+  {
+   "lessonNumber": 42,
+   "grammarIds": [
+    586,
+    587
+   ],
+   "rationale": "Đa tầng đệ tiến (586) và trật tự thời gian (587) trong tường thuật.",
+   "applicationContext": "Tường thuật quá trình triển khai dự án."
+  },
+  {
+   "lessonNumber": 43,
+   "grammarIds": [
+    588,
+    589
+   ],
+   "rationale": "Trật tự không gian (588) và logic (589) trong mô tả và lập luận.",
+   "applicationContext": "Mô tả hiện trường và lập luận theo trình tự logic."
+  },
+  {
+   "lessonNumber": 44,
+   "grammarIds": [
+    590,
+    591
+   ],
+   "rationale": "Mở rộng chủ đề (590) và chuyển chủ đề (591) trong bài viết dài.",
+   "applicationContext": "Viết bài tổng hợp chuyển ý giữa các phần."
+  },
+  {
+   "lessonNumber": 45,
+   "grammarIds": [
+    592,
+    593
+   ],
+   "rationale": "Tỉnh lược hồi chỉ (592) và tiền chỉ (593) trong văn bản học thuật.",
+   "applicationContext": "Viết kết luận học thuật cô đọng, tránh lặp chủ ngữ."
+  }
+ ]
+}

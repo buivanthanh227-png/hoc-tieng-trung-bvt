@@ -15,6 +15,7 @@ import glob
 import json
 import os
 import re
+import sys
 from collections import Counter, defaultdict
 
 from pypinyin import Style, pinyin
@@ -117,6 +118,15 @@ def classify(gloss):
     return '通用'
 
 
+DI_WORDS = set("""地方 地区 土地 地点 地图 地址 地面 地位 地下 地震 地理 地毯 地形 地道 地产 地基 地步
+场地 余地 遍地 各地 当地 外地 本地 实地 就地 特地 目的地 陆地 田地 盆地 基地 阵地 高地 草地
+湿地 旱地 耕地 荒地 林地 园地 某地 此地 该地 异地 内地 产地 营地 圣地 宝地 大地 天地 地域
+地质 地盘 地皮 地头 地狱 地主 地雷 处地""".split())
+
+DE_WORDS = set("""得到 得出 获得 取得 值得 记得 觉得 晓得 懂得 舍得 难得 使得 显得 免得 懒得
+恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 取得""".split())
+
+
 def build_pinyin(text):
     """Phrase-aware Pinyin; adds 不/一 tone sandhi and tightens punctuation spacing."""
     if not text:
@@ -135,6 +145,17 @@ def build_pinyin(text):
                 flat[index] = 'yí'
             elif following[-1] in 'āēīōūǖ':
                 flat[index] = 'yì'
+    for index, char in enumerate(chars):
+        before = ''.join(chars[max(0, index - 1):index + 1])
+        after = ''.join(chars[index:index + 2])
+        if char == '地' and flat[index] == 'dì' and before not in DI_WORDS and after not in DI_WORDS:
+            flat[index] = 'de'
+        if char == '得' and flat[index] == 'dé' and before not in DE_WORDS and after not in DE_WORDS:
+            flat[index] = 'de'
+        if char == '东' and after == '东西' and ''.join(chars[index:index + 3]) not in ('东西方', '东西南', '东西北'):
+            flat[index] = 'dōng'
+            flat[index + 1] = 'xi'
+
     out = []
     for char, syllable in zip(chars, flat):
         if re.match(r'[，。！？；：、）》”’]', char):
@@ -221,12 +242,14 @@ def main():
     lessons = []
     for path in sorted(glob.glob(os.path.join(CONTENT, 'lessons', 'lesson-*.json'))):
         lessons.append(read_json(path))
-    if len(lessons) != TOTAL_LESSONS:
-        raise SystemExit(f'expected {TOTAL_LESSONS} authored lessons, found {len(lessons)}')
+    full_course = len(lessons) == TOTAL_LESSONS
+    if not full_course and '--partial' not in sys.argv:
+        raise SystemExit(f'expected {TOTAL_LESSONS} authored lessons, found {len(lessons)}; use --partial to validate a batch')
     for index, lesson in enumerate(lessons, 1):
         assert lesson['n'] == index, f'lesson numbering broken at lesson {index}'
     phases = Counter(lesson['phase'] for lesson in lessons)
-    assert phases == Counter({1: 15, 2: 15, 3: 15}), f'phases must be 15/15/15, got {phases}'
+    if full_course:
+        assert phases == Counter({1: 15, 2: 15, 3: 15}), f'phases must be 15/15/15, got {phases}'
 
     weights = char_weights(snapshot['records'])
     for entry in entries.values():
@@ -257,26 +280,43 @@ def main():
     for bucket in buckets.values():
         bucket.sort(key=lambda item: (item['difficulty'], int(item['id'])))
 
+    used = set()
     for lesson, quota in zip(lessons, quotas):
-        chosen = [entries[entry_id] for entry_id, number in assigned.items() if number == lesson['n']]
-        for domain in list(lesson['domains']) + DOMAINS + ['通用']:
-            if len(chosen) >= quota:
-                break
-            bucket = buckets.get(domain, [])
-            while bucket and len(chosen) < quota:
-                chosen.append(bucket.pop(0))
-        if len(chosen) != quota:
-            raise SystemExit(f"Lesson {lesson['n']} cannot be filled: {len(chosen)}/{quota}")
+        explicit = [str(word_id) for word_id in lesson.get('vocabularyIds', [])]
+        if explicit:
+            chosen = []
+            for word_id in explicit:
+                if word_id not in entries:
+                    raise SystemExit(f"Lesson {lesson['n']}: word {word_id} is not in the HSK 7-9 CTI set")
+                if word_id in used:
+                    raise SystemExit(f"Lesson {lesson['n']}: word {word_id} is already used by an earlier lesson")
+                used.add(word_id)
+                chosen.append(entries[word_id])
+            if len(chosen) != quota:
+                raise SystemExit(f"Lesson {lesson['n']} declares {len(chosen)} words, expected {quota}")
+        else:
+            chosen = [entries[entry_id] for entry_id, number in assigned.items() if number == lesson['n']]
+            for domain in list(lesson['domains']) + DOMAINS + ['通用']:
+                if len(chosen) >= quota:
+                    break
+                bucket = buckets.get(domain, [])
+                while bucket and len(chosen) < quota:
+                    chosen.append(bucket.pop(0))
+            if len(chosen) != quota:
+                raise SystemExit(f"Lesson {lesson['n']} cannot be filled: {len(chosen)}/{quota}")
+            used.update(entry['id'] for entry in chosen)
         lesson['_words'] = sorted(chosen, key=lambda item: (item['difficulty'], int(item['id'])))
 
-    used = {entry['id'] for lesson in lessons for entry in lesson['_words']}
-    if len(used) != TOTAL_WORDS:
-        raise SystemExit(f'vocabulary coverage {len(used)}/{TOTAL_WORDS}')
     leftover = [entry for bucket in buckets.values() for entry in bucket]
-    if leftover:
-        raise SystemExit(f'{len(leftover)} vocabulary entries were not assigned to a lesson')
+    if full_course:
+        if len(used) != TOTAL_WORDS:
+            raise SystemExit(f'vocabulary coverage {len(used)}/{TOTAL_WORDS}')
+        if leftover:
+            raise SystemExit(f'{len(leftover)} vocabulary entries were not assigned to a lesson')
 
-    cursor = 0
+    allocation = {item['lessonNumber']: item['grammarIds'] for item in read_json(os.path.join(CONTENT, 'grammar-allocation.json'))['allocations']}
+    grammar_by_id = {item['id']: item for item in grammar}
+    used_grammar = []
     result = {
         'version': 'V43.0',
         'level': '7-9',
@@ -299,9 +339,19 @@ def main():
     }
 
     for index, lesson in enumerate(lessons, 1):
-        take = 3 if index < TOTAL_LESSONS else TOTAL_GRAMMAR - cursor
-        items = grammar[cursor:cursor + take]
-        cursor += take
+        ids = list(lesson.get('grammarIds') or allocation.get(index, []))
+        if allocation.get(index) and list(allocation[index]) != ids:
+            raise SystemExit(f"Lesson {index}: grammarIds differ from grammar-allocation.json")
+        if not ids:
+            raise SystemExit(f"Lesson {index}: no grammar structure assigned")
+        items = []
+        for grammar_id in ids:
+            if grammar_id not in grammar_by_id:
+                raise SystemExit(f"Lesson {index}: grammar #{grammar_id} is not in the HSK 7-9 CTI set")
+            if grammar_id in used_grammar:
+                raise SystemExit(f"Lesson {index}: grammar #{grammar_id} already used by an earlier lesson")
+            used_grammar.append(grammar_id)
+            items.append(grammar_by_id[grammar_id])
         grammar_block = []
         for item in items:
             note = grammar_notes.get(str(item['id']))
@@ -423,13 +473,20 @@ def main():
         record['textVocabularyHits'] = len(focus)
         result['lessons'].append(record)
 
-    assert cursor == TOTAL_GRAMMAR, f'grammar distribution stopped at {cursor}'
+    if full_course and (len(used_grammar) != TOTAL_GRAMMAR or set(used_grammar) != set(grammar_by_id)):
+        raise SystemExit(f'grammar coverage {len(set(used_grammar))}/{TOTAL_GRAMMAR}')
     result['vocabularyStats'] = {
         'total': TOTAL_WORDS,
         'fromCvdict': sum(1 for entry in entries.values() if entry['glossSource'] == 'CVDICT'),
         'authoredByBvt': sum(1 for entry in entries.values() if entry['glossSource'] == 'BVT'),
     }
     result['domains'] = DOMAINS + ['通用']
+
+    if not full_course:
+        print('partial mode: validated', len(result['lessons']), 'lessons, no output written')
+        for item in result['lessons']:
+            print(f"lesson {item['n']:02d}: words={item['wordCount']} grammar={len(item['grammar'])}")
+        return
 
     with open(OUT, 'w', encoding='utf-8') as handle:
         json.dump(result, handle, ensure_ascii=False, indent=1)

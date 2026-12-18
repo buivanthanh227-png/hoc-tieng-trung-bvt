@@ -1,0 +1,462 @@
+{
+ "n": 2,
+ "phase": 1,
+ "title": "论证的力量：怎样让观点站得住",
+ "vi": "Sức mạnh của lập luận: làm sao để quan điểm đứng vững",
+ "theme": "Cấu trúc lập luận · phản biện · ngụy biện · kết luận tổng hợp",
+ "domains": [
+  "辩论",
+  "学术",
+  "表达"
+ ],
+ "keyWords": [
+  "反驳",
+  "严谨",
+  "推论",
+  "归纳",
+  "演绎",
+  "论证"
+ ],
+ "grammarIds": [
+  502,
+  505,
+  515,
+  521
+ ],
+ "vocabularyIds": [
+  10735,
+  6475,
+  9530,
+  9531,
+  10154,
+  5687,
+  5710,
+  6376,
+  6918,
+  7337,
+  7512,
+  8737,
+  9528,
+  9870,
+  5628,
+  5629,
+  5626,
+  5627,
+  5646,
+  5758,
+  5920,
+  6378,
+  6380,
+  6476,
+  6477,
+  6478,
+  6479,
+  6480,
+  6481,
+  6482,
+  6486,
+  6487,
+  6488,
+  6560,
+  6917,
+  6919,
+  6920,
+  6921,
+  6942,
+  7181,
+  7338,
+  7339,
+  7397,
+  7399,
+  7494,
+  7495,
+  7496,
+  7507,
+  7532,
+  7578,
+  7753,
+  7774,
+  7790,
+  8005,
+  8010,
+  8072,
+  8307,
+  8416,
+  8417,
+  8418,
+  8451,
+  8509,
+  8512,
+  10271,
+  10272,
+  10333,
+  10621,
+  10639,
+  10652,
+  10874,
+  10999,
+  8349,
+  8415,
+  8956,
+  6916,
+  6377,
+  10037,
+  10147,
+  10148,
+  10520,
+  10670,
+  10765,
+  10900,
+  5859,
+  6240,
+  6349,
+  6379,
+  6483,
+  6785,
+  6818,
+  7340,
+  7432,
+  7456,
+  7477,
+  7497,
+  7664,
+  8308,
+  8373,
+  8821,
+  8839,
+  8939,
+  8957,
+  8958,
+  8999,
+  9381,
+  9388,
+  9389,
+  9390,
+  9394,
+  9526,
+  9529,
+  9532,
+  9533,
+  9534,
+  9535,
+  9536,
+  9690,
+  9691,
+  9757,
+  9760,
+  9761,
+  9762,
+  9765,
+  9842,
+  6139
+ ],
+ "goals": [
+  "Nhận diện cấu trúc luận điểm – luận cứ – kết luận trong một văn bản nghị luận dài.",
+  "Phản biện bằng 反过来（说） và 退一步说; phân biệt phản biện với phủ định đơn thuần.",
+  "Gọi tên và phân tích ba lỗi lập luận thường gặp: ngụy biện người rơm, vòng tròn luẩn quẩn, khái quát vội vàng.",
+  "Kết luận tổng hợp bằng 综上所述, phân biệt với 总而言之 và 总的来说.",
+  "Trình bày, nhượng bộ và bảo vệ quan điểm trong một cuộc tranh luận có kiểm soát."
+ ],
+ "pronunciation": [
+  {
+   "term": "逻辑重音与对比焦点",
+   "note": "Trong câu phản biện dưới đây, trọng âm rơi vào 读错 chứ không rơi vào 数据; đặt sai trọng âm sẽ biến câu phản biện thành câu phủ nhận dữ liệu.",
+   "zh": "不是数据错了，而是你读错了数据。",
+   "vi": "Không phải dữ liệu sai, mà là bạn đọc sai dữ liệu."
+  },
+  {
+   "term": "多音字“强”",
+   "note": "强 đọc qiáng (mạnh), qiǎng (gắng gượng, miễn cưỡng), jiàng (cứng đầu). Câu dưới đây dùng hai âm liên tiếp nên phải đổi rõ.",
+   "zh": "他强词夺理，我们不必勉强接受。",
+   "vi": "Anh ta cố cãi lấy được, chúng ta không cần miễn cưỡng chấp nhận."
+  },
+  {
+   "term": "成语读音与语义停顿",
+   "note": "自相矛盾 zìxiāng-máodùn và 以偏概全 yǐpiān-gàiquán đều ngắt 2+2; 概 đọc gài, không đọc gǎi. Khi đọc thành ngữ trong lập luận, cần ngắt đúng để người nghe nhận ra cấu trúc.",
+   "zh": "这段论证自相矛盾，而且以偏概全。",
+   "vi": "Đoạn lập luận này tự mâu thuẫn, lại còn khái quát vội vàng từ một phần nhỏ."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "辩论赛：短视频是否让人变浅薄",
+   "lines": [
+    [
+     "正方一辩",
+     "我方认为，短视频让人变浅薄。理由很简单：它把复杂问题压缩成十五秒，剥夺了思考的时间。",
+     "Phía chúng tôi cho rằng video ngắn khiến người ta nông cạn. Lý do rất đơn giản: nó nén vấn đề phức tạp thành mười lăm giây, tước đi thời gian suy nghĩ."
+    ],
+    [
+     "反方一辩",
+     "对方把“形式简短”直接等同于“内容浅薄”，这个推论恐怕站不住脚。工具本身并不决定使用者的深度。",
+     "Đối phương đánh đồng “hình thức ngắn gọn” với “nội dung nông cạn”, suy luận này e rằng không đứng vững. Công cụ tự nó không quyết định độ sâu của người sử dụng."
+    ],
+    [
+     "正方二辩",
+     "可是统计显示，青少年每天刷短视频超过三小时，阅读时间明显下降。",
+     "Nhưng thống kê cho thấy thanh thiếu niên mỗi ngày lướt video ngắn hơn ba giờ, thời gian đọc giảm rõ rệt."
+    ],
+    [
+     "反方二辩",
+     "反过来看，同一批青少年接触信息的范围也扩大了。问题不在短视频，而在时间管理。",
+     "Nhìn ngược lại, phạm vi tiếp cận thông tin của chính nhóm thanh thiếu niên ấy cũng mở rộng. Vấn đề không nằm ở video ngắn, mà ở việc quản lý thời gian."
+    ],
+    [
+     "正方一辩",
+     "退一步说，即使范围扩大，碎片化的信息也难以形成系统知识。",
+     "Nhượng bộ mà nói, kể cả phạm vi có mở rộng, thông tin mảnh vụn cũng khó tạo thành tri thức hệ thống."
+    ],
+    [
+     "反方一辩",
+     "这一点我同意。所以我们主张的是“媒介素养教育”，而不是简单禁止。",
+     "Điểm này tôi đồng ý. Vì thế điều chúng tôi chủ trương là “giáo dục năng lực truyền thông”, chứ không phải cấm đoán đơn giản."
+    ]
+   ]
+  },
+  {
+   "title": "编辑与作者：修补论证的漏洞",
+   "lines": [
+    [
+     "编辑",
+     "你这段论证有个漏洞：你用三个案例得出了“所有企业都如此”的结论。",
+     "Đoạn lập luận này của anh có một lỗ hổng: anh dùng ba ví dụ để đi đến kết luận “mọi doanh nghiệp đều như vậy”."
+    ],
+    [
+     "作者",
+     "我只是想说明一种趋势。",
+     "Tôi chỉ muốn nói rõ một xu hướng."
+    ],
+    [
+     "编辑",
+     "趋势可以谈，但不能用“所有”。反过来，如果你改成“部分企业”，结论会更有说服力。",
+     "Xu hướng thì có thể bàn, nhưng không thể dùng “mọi”. Ngược lại, nếu anh đổi thành “một số doanh nghiệp”, kết luận sẽ có sức thuyết phục hơn."
+    ],
+    [
+     "作者",
+     "那数据部分呢？",
+     "Còn phần số liệu thì sao?"
+    ],
+    [
+     "编辑",
+     "你的百分比加起来超过了百分之百，读者一眼就能看出来。",
+     "Các tỉ lệ phần trăm của anh cộng lại vượt quá một trăm phần trăm, người đọc nhìn là thấy ngay."
+    ],
+    [
+     "作者",
+     "我马上核对。还有别的问题吗？",
+     "Tôi sẽ kiểm tra lại ngay. Còn vấn đề nào khác không?"
+    ],
+    [
+     "编辑",
+     "退一步说，就算数据正确，你也需要解释“为什么”，否则只是描述现象。",
+     "Nhượng bộ mà nói, kể cả số liệu đúng, anh cũng cần giải thích “vì sao”, nếu không thì chỉ là mô tả hiện tượng."
+    ]
+   ]
+  },
+  {
+   "title": "课堂：识别“以偏概全”",
+   "lines": [
+    [
+     "老师",
+     "请大家看这句话：“我认识的三个留学生都很努力，所以留学生都很努力。”问题在哪儿？",
+     "Các em xem câu này: “Ba du học sinh tôi quen đều rất chăm chỉ, vì thế du học sinh đều rất chăm chỉ.” Vấn đề nằm ở đâu?"
+    ],
+    [
+     "学生",
+     "样本太小了，属于以偏概全。",
+     "Mẫu quá nhỏ, thuộc kiểu khái quát vội vàng từ một phần nhỏ."
+    ],
+    [
+     "老师",
+     "很好。那么，怎样修改才严谨？",
+     "Tốt. Vậy sửa thế nào mới chặt chẽ?"
+    ],
+    [
+     "学生",
+     "可以改成“我接触的留学生大多很努力”，并说明样本范围。",
+     "Có thể đổi thành “phần lớn du học sinh tôi tiếp xúc đều rất chăm chỉ”, và nói rõ phạm vi mẫu."
+    ],
+    [
+     "老师",
+     "对。反过来，如果有人说“留学生都不努力”，我们也可以用同样的方法反驳。",
+     "Đúng. Ngược lại, nếu ai đó nói “du học sinh đều không chăm chỉ”, chúng ta cũng có thể phản bác bằng cách tương tự."
+    ],
+    [
+     "学生",
+     "所以，关键不是结论对不对，而是结论有没有足够的证据支撑。",
+     "Vậy nên, mấu chốt không phải kết luận đúng hay không, mà là kết luận có đủ chứng cứ chống đỡ hay không."
+    ],
+    [
+     "老师",
+     "简言之，论证的力量来自证据与结论之间的匹配。",
+     "Nói gọn lại, sức mạnh của lập luận đến từ sự ăn khớp giữa chứng cứ và kết luận."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "昨天，某网站转载了一篇评论，标题很吸引人：《九成年轻人不愿加班》。可是点开一看，所谓“调查”只访问了同一栋写字楼里的三十个人，而且问题本身带有引导性。更值得注意的是，文章把“不愿无偿加班”偷换成了“不愿努力”。这样的论证看似有数据，实际上经不起推敲。读者如果只看标题，很容易被带走。",
+  "vi": "Hôm qua, một trang web đăng lại một bài bình luận với tiêu đề rất hút mắt: “Chín mươi phần trăm người trẻ không muốn tăng ca”. Nhưng mở ra xem thì “khảo sát” đó chỉ phỏng vấn ba mươi người trong cùng một tòa nhà văn phòng, và bản thân câu hỏi đã mang tính dẫn dắt. Đáng chú ý hơn, bài viết đã tráo “không muốn tăng ca không lương” thành “không muốn nỗ lực”. Lập luận như vậy trông như có số liệu, thực tế không chịu nổi sự xem xét. Người đọc nếu chỉ nhìn tiêu đề thì rất dễ bị dẫn dắt.",
+  "question": "Lập luận của bài báo nêu trong đoạn nghe có vấn đề chính là gì?",
+  "options": [
+   "Mẫu quá nhỏ và câu hỏi mang tính dẫn dắt",
+   "Tiêu đề quá dài",
+   "Tác giả không trích dẫn ý kiến chuyên gia"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu hai lỗi: chỉ phỏng vấn 30 người trong cùng một tòa nhà và câu hỏi có tính dẫn dắt, cộng thêm việc tráo đổi khái niệm."
+ },
+ "reading": {
+  "title": "数据不会说话，但人会替它说话",
+  "zh": "在公共讨论中，数据常常被当作“客观”的代名词。然而，数据本身不会说话，替它说话的是人。同一组数字，可以因为统计口径不同而得出相反的结论；同一条曲线，可以从左边读成“稳步上升”，也可以从右边读成“增长乏力”。因此，面对一份报告，第一件要做的事不是记住结论，而是追问：样本是谁？口径是什么？谁出钱做的调查？更隐蔽的问题在于概念的偷换。有的文章把“不愿意无偿加班”写成“不愿意努力”，把“暂时失业”写成“懒惰”。词语一换，责任就从制度转移到了个人。这样的论证往往并不缺少数据，缺少的是数据与结论之间的那一步推理。当然，怀疑不等于否定一切。健康的怀疑要求我们给出替代解释：如果不是这个原因，还可能是什么？只有当我们能同时说出两种解释，并说明为什么选择其中一种，讨论才算真正开始。",
+  "vi": "Trong thảo luận công cộng, số liệu thường được coi là đồng nghĩa với “khách quan”. Nhưng bản thân số liệu không biết nói, người thay nó nói mới là người. Cùng một nhóm con số, có thể vì cách thống kê khác nhau mà đi đến kết luận trái ngược; cùng một đường cong, có thể đọc từ bên trái thành “tăng đều”, cũng có thể đọc từ bên phải thành “tăng trưởng yếu”. Vì thế, trước một bản báo cáo, việc đầu tiên cần làm không phải là ghi nhớ kết luận, mà là truy hỏi: mẫu là ai? Cách thống kê là gì? Ai bỏ tiền ra làm khảo sát? Vấn đề kín đáo hơn nằm ở việc tráo đổi khái niệm. Có bài viết viết “không muốn tăng ca không lương” thành “không muốn nỗ lực”, viết “tạm thời thất nghiệp” thành “lười biếng”. Từ ngữ vừa đổi, trách nhiệm đã chuyển từ thể chế sang cá nhân. Những lập luận như vậy thường không thiếu số liệu, cái thiếu là bước suy luận giữa số liệu và kết luận. Tất nhiên, hoài nghi không đồng nghĩa với phủ định tất cả. Hoài nghi lành mạnh đòi hỏi chúng ta đưa ra cách giải thích thay thế: nếu không phải nguyên nhân này, còn có thể là gì? Chỉ khi chúng ta có thể nói ra hai cách giải thích cùng lúc và chỉ rõ vì sao chọn một trong hai, cuộc thảo luận mới thực sự bắt đầu."
+ },
+ "recall": [
+  [
+   "phản bác",
+   "反驳"
+  ],
+  [
+   "chặt chẽ, nghiêm ngặt",
+   "严谨"
+  ],
+  [
+   "suy luận",
+   "推论"
+  ],
+  [
+   "quy nạp",
+   "归纳"
+  ],
+  [
+   "diễn dịch",
+   "演绎"
+  ]
+ ],
+ "quiz": [
+  [
+   "“反过来看，同一批青少年接触信息的范围也扩大了。” Câu này có chức năng gì trong tranh luận?",
+   [
+    "Nêu chứng cứ từ góc nhìn ngược lại",
+    "Phủ định hoàn toàn đối phương",
+    "Tóm tắt toàn bài"
+   ],
+   0,
+   "反过来（说） dùng để lật lại vấn đề và nêu góc nhìn ngược, không phải phủ định toàn bộ."
+  ],
+  [
+   "“退一步说” gần nhất với chức năng nào?",
+   [
+    "Nhượng bộ rồi tiếp tục phản biện",
+    "Nhấn mạnh kết luận",
+    "Đưa ra ví dụ"
+   ],
+   0,
+   "退一步说 đặt giả định nhượng bộ để lập luận vẫn đứng vững sau đó."
+  ],
+  [
+   "Việc viết “không muốn tăng ca không lương” thành “không muốn nỗ lực” thuộc lỗi gì?",
+   [
+    "Tráo đổi khái niệm",
+    "Sai số liệu",
+    "Mẫu quá lớn"
+   ],
+   0,
+   "Bài đọc gọi đây là 概念的偷换 — tráo khái niệm khiến trách nhiệm chuyển từ thể chế sang cá nhân."
+  ],
+  [
+   "Theo tác giả, khi cầm một bản báo cáo nên làm gì trước tiên?",
+   [
+    "Ghi nhớ kết luận",
+    "Truy hỏi mẫu và cách thống kê",
+    "Tìm ý kiến chuyên gia"
+   ],
+   1,
+   "Tác giả yêu cầu hỏi: mẫu là ai, cách thống kê là gì, ai tài trợ."
+  ],
+  [
+   "Chọn từ phù hợp: 综上所述，问题不在短视频，___在于我们如何使用它。",
+   [
+    "而",
+    "却",
+    "就"
+   ],
+   0,
+   "“不在……而在于……” là cặp đối chiếu cố định, phù hợp để kết luận tổng hợp."
+  ]
+ ],
+ "writing": [
+  "辩",
+  "驳",
+  "证",
+  "严",
+  "谨",
+  "谬"
+ ],
+ "writingTask": {
+  "prompt": "以《年轻人真的不愿吃苦吗》为题，写一段 250–300 字的反驳：先概括对方观点，再指出其论证漏洞，最后给出你的解释。",
+  "requirements": [
+   "Tóm tắt đúng quan điểm đối phương trước khi phản bác",
+   "Chỉ ra ít nhất một lỗi lập luận cụ thể",
+   "Có một phản ví dụ",
+   "Kết đoạn đưa ra cách giải thích thay thế"
+  ],
+  "outline": [
+   "Mở: tóm tắt quan điểm “người trẻ không chịu khổ”",
+   "Thân 1: lỗi tráo khái niệm (tăng ca không lương → không nỗ lực)",
+   "Thân 2: lỗi khái quát vội vàng + phản ví dụ",
+   "Kết: định nghĩa lại “khổ có ý nghĩa”"
+  ],
+  "modelZh": "有人说，年轻人不愿吃苦。这个判断听起来很有力，其实经不起推敲。首先，它把“不愿无偿加班”偷换成了“不愿努力”，概念一变，批评的对象就从制度转向了个人。其次，持这种观点的人往往只举出一两个例子，就以偏概全地概括一代人。反过来想，如果年轻人真的不愿吃苦，那些在偏远地区支教、在实验室通宵做研究的又是谁？当然，我们也要承认，部分年轻人确实更重视生活质量，不愿重复无意义的消耗。但这不是“怕苦”，而是对“苦”有了更清楚的定义：他们愿意为有意义的目标付出，却不愿为形式主义买单。因此，与其指责年轻人，不如先问一句：我们提供的“苦”，值得吗？",
+  "modelVi": "Có người nói rằng người trẻ không muốn chịu khổ. Phán đoán này nghe rất mạnh mẽ, thực tế lại không chịu nổi sự xem xét. Thứ nhất, nó tráo “không muốn tăng ca không lương” thành “không muốn nỗ lực”; khái niệm vừa đổi, đối tượng bị phê bình đã chuyển từ thể chế sang cá nhân. Thứ hai, người giữ quan điểm này thường chỉ nêu một hai ví dụ rồi khái quát vội vàng cho cả một thế hệ. Nghĩ ngược lại, nếu người trẻ thật sự không muốn chịu khổ, thì những người dạy học ở vùng xa, những người thức trắng làm nghiên cứu trong phòng thí nghiệm là ai? Tất nhiên, cũng phải thừa nhận một bộ phận người trẻ coi trọng chất lượng sống hơn, không muốn lặp lại những tiêu hao vô nghĩa. Nhưng đó không phải “sợ khổ”, mà là họ đã định nghĩa rõ hơn về “khổ”: họ sẵn sàng trả giá cho mục tiêu có ý nghĩa, nhưng không muốn trả tiền cho chủ nghĩa hình thức. Vì thế, thay vì trách móc người trẻ, chi bằng hỏi trước một câu: cái “khổ” mà chúng ta đưa ra có đáng không?",
+  "criteria": [
+   "Tóm tắt quan điểm đối phương trung thực, không dựng người rơm",
+   "Chỉ ra lỗi lập luận có tên gọi rõ ràng",
+   "Phản ví dụ phù hợp và đủ mạnh",
+   "Có nhượng bộ để tránh tuyệt đối hóa",
+   "Kết đoạn mở ra hướng giải thích mới"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "论证的目的不是让人哑口无言，而是让问题变得更清楚。一个经得起推敲的结论，往往不是最响亮的那个，而是最能解释反例的那个。因此，真正的辩论高手不怕让步；让步之后仍然站得住的观念，才值得别人认真对待。",
+   "vi": "Mục đích của lập luận không phải là khiến người khác cứng họng, mà là làm cho vấn đề trở nên rõ ràng hơn. Một kết luận chịu được sự xem xét thường không phải là kết luận to nhất, mà là kết luận giải thích được phản ví dụ. Vì thế, người tranh luận thực sự giỏi không sợ nhượng bộ; quan điểm vẫn đứng vững sau khi nhượng bộ mới đáng để người khác coi trọng.",
+   "notes": [
+    "“哑口无言” là thành ngữ “cứng họng không nói được”; dịch “cứng họng” giữ sắc thái khẩu ngữ, tránh “im lặng” trung tính.",
+    "“经得起推敲” dịch “chịu được sự xem xét”; 推敲 gốc là “gõ đi gõ lại” chỉ sự cân nhắc kỹ, không dịch là “gõ cửa”.",
+    "“最响亮的” ở đây là ẩn dụ chỉ kết luận gây tiếng vang; giữ “to nhất” thay vì “lớn tiếng nhất”.",
+    "“站得住” dịch “đứng vững”, giữ ẩn dụ lập luận như một công trình."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Khi đọc một bài bình luận, tôi thường hỏi tác giả đang cố chứng minh điều gì, và bằng chứng nào thực sự chống đỡ cho kết luận ấy. Nếu chỉ có cảm xúc mà không có dữ liệu, bài viết có thể hay nhưng chưa đáng tin.",
+   "zh": "读一篇评论时，我常常先问：作者究竟想证明什么？又有哪些证据真正支撑这个结论？如果只有情绪而没有数据，文章也许好看，却难以让人信服。",
+   "notes": [
+    "“đang cố chứng minh” dịch 究竟想证明, thêm 究竟 để nhấn sự truy vấn.",
+    "“chống đỡ cho kết luận” dịch 支撑这个结论; 支撑 dùng cho lập luận, không dùng 支持 vì 支持 thiên về thái độ.",
+    "“chưa đáng tin” dịch 难以让人信服, giữ mức độ vừa phải thay vì 不可信 quá nặng.",
+    "“hay” dịch 好看: bài viết “đẹp” về hình thức, phù hợp ngữ cảnh bình luận."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“网络争论中，我们该不该要求对方‘拿出证据’？”做一个 2.5 分钟的口头陈述。",
+  "requirement": "Thời lượng 2,5 phút; nêu lập trường, hai lý do, một phản ví dụ và một kết luận có điều kiện.",
+  "keywords": [
+   "证据",
+   "举证责任",
+   "情绪",
+   "共识",
+   "质疑"
+  ],
+  "modelZh": "在网络争论中，要求对方“拿出证据”是必要的，但不能变成一种姿态。首先，证据是讨论的起点，没有证据的指责，只是情绪的转嫁。其次，举证责任应当由提出主张的一方承担，而不是让被指责的人自证清白。不过，我们也要看到另一种情况：有些人把“拿出证据”当成拒绝沟通的挡箭牌，对任何材料都不满意。这样一来，讨论就从求真变成了胜负。因此，我主张一种有条件的质疑：要求证据，同时说明什么样的证据能够说服自己。只有把标准讲清楚，争论才有可能走向共识。",
+  "modelVi": "Trong tranh cãi trên mạng, yêu cầu đối phương “đưa ra bằng chứng” là cần thiết, nhưng không nên biến thành một tư thế. Thứ nhất, bằng chứng là điểm khởi đầu của thảo luận; lời buộc tội không có bằng chứng chỉ là sự chuyển giao cảm xúc. Thứ hai, nghĩa vụ chứng minh nên thuộc về bên đưa ra chủ trương, chứ không phải để người bị buộc tội tự chứng minh mình trong sạch. Tuy vậy, cũng phải thấy một tình huống khác: có người lấy “đưa ra bằng chứng” làm lá chắn để từ chối giao tiếp, và không hài lòng với bất kỳ tài liệu nào. Như vậy, thảo luận đã chuyển từ tìm chân lý sang phân thắng bại. Vì thế, tôi chủ trương một kiểu chất vấn có điều kiện: yêu cầu bằng chứng, đồng thời nói rõ loại bằng chứng nào có thể thuyết phục mình. Chỉ khi tiêu chuẩn được nói rõ, tranh cãi mới có thể đi đến đồng thuận.",
+  "criteria": [
+   "Nêu lập trường trong 20 giây đầu",
+   "Có hai lý do tách bạch",
+   "Có phản ví dụ về việc lạm dụng yêu cầu bằng chứng",
+   "Kết luận có điều kiện, không cực đoan",
+   "Dùng đúng 反过来/退一步说/综上所述"
+  ]
+ }
+}

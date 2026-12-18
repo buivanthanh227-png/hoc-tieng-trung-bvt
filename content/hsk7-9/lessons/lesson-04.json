@@ -1,0 +1,467 @@
+{
+ "n": 4,
+ "phase": 1,
+ "title": "情绪的语法：理解自己，才能理解别人",
+ "vi": "Ngữ pháp của cảm xúc: hiểu mình mới hiểu được người khác",
+ "theme": "Tâm lý học · hành vi · quan hệ · đồng cảm và ranh giới",
+ "domains": [
+  "心理",
+  "情感",
+  "健康"
+ ],
+ "keyWords": [
+  "抑郁",
+  "韧性",
+  "人格",
+  "包容",
+  "思绪",
+  "深思"
+ ],
+ "grammarIds": [
+  490,
+  525,
+  530,
+  547
+ ],
+ "vocabularyIds": [
+  5499,
+  6692,
+  8808,
+  8982,
+  10109,
+  5562,
+  5797,
+  6425,
+  6694,
+  6696,
+  6719,
+  6826,
+  7356,
+  7433,
+  7444,
+  7832,
+  8492,
+  8717,
+  8718,
+  8723,
+  8825,
+  8829,
+  8915,
+  9061,
+  9163,
+  9490,
+  9937,
+  9945,
+  9947,
+  9999,
+  6337,
+  6829,
+  8325,
+  10687,
+  5541,
+  5889,
+  7568,
+  9415,
+  9791,
+  9940,
+  10066,
+  10108,
+  10142,
+  10145,
+  10188,
+  10287,
+  10290,
+  10327,
+  10368,
+  10369,
+  10383,
+  10403,
+  10417,
+  10617,
+  10619,
+  10630,
+  10684,
+  10760,
+  10770,
+  10894,
+  10934,
+  10949,
+  5401,
+  5420,
+  5487,
+  5539,
+  5540,
+  5542,
+  5874,
+  6440,
+  6467,
+  6468,
+  6693,
+  6695,
+  6828,
+  6855,
+  7445,
+  7665,
+  7743,
+  7811,
+  7833,
+  7984,
+  7997,
+  8025,
+  8048,
+  8193,
+  8306,
+  8328,
+  8329,
+  8683,
+  8684,
+  8685,
+  8686,
+  8719,
+  8720,
+  8721,
+  8722,
+  8725,
+  8782,
+  8791,
+  8983,
+  8989,
+  9396,
+  9478,
+  9626,
+  9661,
+  9666,
+  9788,
+  9792,
+  9796,
+  9865,
+  10155,
+  10291,
+  10370,
+  10415,
+  5484,
+  5739,
+  8715,
+  9737,
+  9789,
+  9956,
+  9957,
+  9665,
+  9356,
+  7538
+ ],
+ "goals": [
+  "Mô tả sự biến đổi cảm xúc bằng 忽A忽B và các phó từ mức độ.",
+  "Phân tích nguyên nhân tâm lý bằng 无非……罢了, tránh quy chụp động cơ.",
+  "Đọc hiểu văn bản tâm lý có thuật ngữ và lập luận phản biện.",
+  "Viết một bức thư phản hồi có đồng cảm, có giới hạn và có đề xuất cụ thể.",
+  "Thảo luận về ranh giới cá nhân trong quan hệ gia đình và bạn bè."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“闷”",
+   "note": "闷 đọc mēn khi nói về không khí ngột ngạt hoặc trạng thái bí bách; đọc mèn khi nói về tâm trạng buồn bực. Câu dưới đây dùng âm mèn.",
+   "zh": "他心里很闷，却不愿说出来。",
+   "vi": "Trong lòng anh ấy rất buồn bực, nhưng không muốn nói ra."
+  },
+  {
+   "term": "双重否定的语气",
+   "note": "“不是不关心” là phủ định kép, nghĩa là “có quan tâm”; trọng âm rơi vào 不关心, còn 不是 thì đọc nhẹ. Nếu nhấn sai, câu sẽ thành lời bao biện.",
+   "zh": "我不是不关心，只是不知道怎么关心。",
+   "vi": "Không phải tôi không quan tâm, chỉ là tôi không biết quan tâm thế nào."
+  },
+  {
+   "term": "成语连读与情绪色彩",
+   "note": "患得患失 huàndé-huànshī và 小心翼翼 xiǎoxīn-yìyì thường xuất hiện khi mô tả lo âu; cần đọc liền mạch, không ngắt giữa hai chữ.",
+   "zh": "她在关系里患得患失，连发一条消息都小心翼翼。",
+   "vi": "Cô ấy trong mối quan hệ luôn được mất bất an, đến gửi một tin nhắn cũng dè dặt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "咨询室：先听懂，再建议",
+   "lines": [
+    [
+     "来访者",
+     "我最近忽冷忽热，一会儿特别想见人，一会儿谁都不想理。",
+     "Dạo này tôi lúc nóng lúc lạnh, có lúc rất muốn gặp người, có lúc chẳng muốn tiếp ai."
+    ],
+    [
+     "咨询师",
+     "这种变化本身并不奇怪。你能说说，通常在什么情况下会出现吗？",
+     "Sự thay đổi này tự nó không lạ. Bạn có thể nói thường xuất hiện trong tình huống nào không?"
+    ],
+    [
+     "来访者",
+     "大概是开完会以后。我总觉得别人对我不满意。",
+     "Đại khái là sau khi họp xong. Tôi luôn cảm thấy người khác không hài lòng về mình."
+    ],
+    [
+     "咨询师",
+     "听起来，让你难受的未必是会议，而是会后那段“猜别人心思”的时间。",
+     "Nghe ra, điều khiến bạn khó chịu có lẽ không phải cuộc họp, mà là khoảng thời gian “đoán ý người khác” sau đó."
+    ],
+    [
+     "来访者",
+     "对，我会把一句话翻来覆去想一整晚。",
+     "Đúng, tôi sẽ lật đi lật lại một câu cả đêm."
+    ],
+    [
+     "咨询师",
+     "那我们能不能先做一件小事：把“他可能不满意”写下来，再写下三条证据？",
+     "Vậy chúng ta có thể làm một việc nhỏ trước: viết “có thể anh ấy không hài lòng” ra, rồi viết ba bằng chứng?"
+    ],
+    [
+     "来访者",
+     "恐怕一条也写不出来。",
+     "E là không viết được một cái nào."
+    ],
+    [
+     "咨询师",
+     "这本身就是很重要的信息。",
+     "Bản thân điều đó đã là một thông tin rất quan trọng."
+    ]
+   ]
+  },
+  {
+   "title": "朋友之间：忽冷忽热的那一个",
+   "lines": [
+    [
+     "小林",
+     "他最近对我忽冷忽热，我是不是做错了什么？",
+     "Dạo này cậu ấy lúc nóng lúc lạnh với tôi, có phải tôi làm sai gì không?"
+    ],
+    [
+     "阿敏",
+     "先别急着把原因归到自己身上。他有没有说过最近在忙什么？",
+     "Đừng vội quy nguyên nhân về mình. Cậu ấy có nói dạo này bận gì không?"
+    ],
+    [
+     "小林",
+     "他说项目压力大得要命，可我还是难受。",
+     "Cậu ấy nói áp lực dự án kinh khủng, nhưng tôi vẫn thấy khó chịu."
+    ],
+    [
+     "阿敏",
+     "难受是真的，原因却未必是你。你可以直接问他：最近是不是需要一点空间？",
+     "Khó chịu là thật, nhưng nguyên nhân chưa chắc là bạn. Bạn có thể hỏi thẳng: dạo này có cần chút không gian riêng không?"
+    ],
+    [
+     "小林",
+     "万一他说“是”呢？",
+     "Nhỡ cậu ấy nói “có” thì sao?"
+    ],
+    [
+     "阿敏",
+     "那也不是拒绝你，只是他此刻没有力气照顾别人。",
+     "Thì cũng không phải từ chối bạn, chỉ là lúc này cậu ấy không đủ sức chăm sóc người khác."
+    ]
+   ]
+  },
+  {
+   "title": "家里：期待与边界",
+   "lines": [
+    [
+     "母亲",
+     "我们只是希望你好，你为什么总是不领情？",
+     "Bố mẹ chỉ mong con tốt thôi, sao con cứ không biết nhận?"
+    ],
+    [
+     "女儿",
+     "我知道你们是好意，但你们的好意让我透不过气。",
+     "Con biết bố mẹ có ý tốt, nhưng ý tốt đó khiến con ngộp thở."
+    ],
+    [
+     "母亲",
+     "我们当年条件那么差，也没说过一句苦。",
+     "Ngày xưa bố mẹ điều kiện kém thế, cũng chưa từng kêu một câu khổ."
+    ],
+    [
+     "女儿",
+     "我不是在比较谁更苦，我只是想说，我需要自己决定一些事。",
+     "Con không so ai khổ hơn, con chỉ muốn nói con cần tự quyết một số việc."
+    ],
+    [
+     "母亲",
+     "那你打算怎么决定？",
+     "Vậy con định quyết thế nào?"
+    ],
+    [
+     "女儿",
+     "大事我会跟你们商量，小事请让我自己试。",
+     "Việc lớn con sẽ bàn với bố mẹ, việc nhỏ xin để con tự thử."
+    ],
+    [
+     "母亲",
+     "……好，我们先试着少说两句。",
+     "……Được, bố mẹ thử nói ít hai câu."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "在很多工作里，真正的消耗并不是体力，而是情绪。服务员要一直微笑，客服要承受指责却不能反驳，护士要在安慰别人的同时压住自己的焦虑。这种“情绪劳动”很少被写进岗位说明，却实实在在地消耗人。研究提醒我们：如果组织只考核态度，却不给员工恢复的空间，微笑就会变成一种负担。",
+  "vi": "Trong nhiều công việc, thứ tiêu hao thật sự không phải thể lực mà là cảm xúc. Nhân viên phục vụ phải luôn mỉm cười, nhân viên chăm sóc khách hàng phải chịu chỉ trích mà không được phản bác, y tá phải an ủi người khác trong khi nén lo lắng của chính mình. Thứ “lao động cảm xúc” này hiếm khi được ghi vào bản mô tả công việc, nhưng lại tiêu hao con người một cách thực sự. Nghiên cứu nhắc chúng ta: nếu tổ chức chỉ đánh giá thái độ mà không cho nhân viên không gian hồi phục, nụ cười sẽ biến thành gánh nặng.",
+  "question": "Đoạn nghe chủ yếu bàn về điều gì?",
+  "options": [
+   "Tầm quan trọng của lao động thể lực",
+   "Sự tiêu hao ngầm do lao động cảm xúc",
+   "Lương trong ngành dịch vụ quá thấp"
+  ],
+  "answer": 1,
+  "why": "Đoạn nghe định nghĩa “情绪劳动” và chỉ ra tiêu hao ngầm khi tổ chức không cho nhân viên không gian hồi phục."
+ },
+ "reading": {
+  "title": "共情不是同意",
+  "zh": "我们常把共情误解为“同意对方”。于是，一听到别人抱怨，就急着表态：你说得对，都是他们的错。这样的回应看似温暖，实际上回避了问题。共情的第一步是理解对方的感受，而不是评价感受是否合理。一个人说“我快撑不住了”，他需要的往往不是解决方案，而是有人承认：这件事确实很难。承认难，不等于承认他无能为力；理解情绪，也不等于认同他的判断。第二步是区分“感受”与“事实”。感受没有对错，事实却有真伪。如果朋友说“所有人都讨厌我”，我们可以先说“听起来你最近很孤单”，再一起看看：有没有反例？谁曾经支持过你？第三步是守住边界。共情不是替对方承担全部情绪，更不是随叫随到。真正持久的关系，允许彼此说“我现在没有力气”。这句话听起来冷淡，却是关系能够长久的前提。因此，共情是一种能力，也是一种克制：既能走进对方的世界，也能记得回到自己的位置。",
+  "vi": "Chúng ta thường hiểu nhầm đồng cảm là “đồng ý với đối phương”. Vì thế, vừa nghe ai đó than phiền là vội bày tỏ: anh nói đúng, đều là lỗi của họ. Cách hồi đáp như vậy trông có vẻ ấm áp, thực tế lại né tránh vấn đề. Bước đầu tiên của đồng cảm là hiểu cảm giác của đối phương, chứ không phải đánh giá cảm giác ấy có hợp lý hay không. Một người nói “tôi sắp không trụ nổi”, điều anh ta cần thường không phải giải pháp, mà là có ai đó thừa nhận: việc này quả thật rất khó. Thừa nhận khó không đồng nghĩa thừa nhận anh ta bất lực; hiểu cảm xúc cũng không đồng nghĩa tán đồng phán đoán của anh ta. Bước thứ hai là phân biệt “cảm giác” với “sự thật”. Cảm giác không có đúng sai, sự thật thì có thật giả. Nếu người bạn nói “mọi người đều ghét tôi”, chúng ta có thể nói trước “nghe ra dạo này bạn rất cô đơn”, rồi cùng xem lại: có phản ví dụ nào không? Ai từng ủng hộ bạn? Bước thứ ba là giữ ranh giới. Đồng cảm không phải là gánh chịu toàn bộ cảm xúc thay đối phương, càng không phải có mặt bất cứ khi nào họ gọi. Một mối quan hệ thực sự bền lâu cho phép cả hai nói “hiện giờ tôi không đủ sức”. Câu này nghe có vẻ lạnh nhạt, nhưng lại là tiền đề để quan hệ kéo dài. Vì thế, đồng cảm là một năng lực, đồng thời là một sự tiết chế: vừa có thể bước vào thế giới của đối phương, vừa nhớ quay về vị trí của mình."
+ },
+ "recall": [
+  [
+   "trầm cảm",
+   "抑郁"
+  ],
+  [
+   "sự kiên cường, độ dai",
+   "韧性"
+  ],
+  [
+   "nhân cách",
+   "人格"
+  ],
+  [
+   "bao dung",
+   "包容"
+  ],
+  [
+   "mạch suy nghĩ",
+   "思绪"
+  ]
+ ],
+ "quiz": [
+  [
+   "Bước đầu tiên của đồng cảm là gì?",
+   [
+    "Đánh giá cảm giác có hợp lý không",
+    "Hiểu cảm giác của đối phương",
+    "Đưa ra giải pháp ngay"
+   ],
+   1,
+   "Bài đọc nói rõ bước đầu là hiểu cảm giác, không phải đánh giá hay giải pháp."
+  ],
+  [
+   "“感受没有对错，事实却有真伪” có chức năng gì?",
+   [
+    "Phủ định cảm giác",
+    "Phân biệt cảm giác với sự thật",
+    "Cho rằng sự thật không quan trọng"
+   ],
+   1,
+   "Câu này tách cảm giác (không đúng sai) khỏi sự thật (có thật giả) để tránh lẫn lộn."
+  ],
+  [
+   "Theo tác giả, giữ ranh giới thể hiện ở việc gì?",
+   [
+    "Có mặt bất cứ khi nào",
+    "Cho phép cả hai nói “hiện giờ tôi không đủ sức”",
+    "Gánh toàn bộ cảm xúc thay đối phương"
+   ],
+   1,
+   "Tác giả coi việc được phép nói “không đủ sức” là tiền đề của quan hệ bền lâu."
+  ],
+  [
+   "“他说项目压力大得要命”中“要命” biểu thị gì?",
+   [
+    "Mức độ cực cao",
+    "Nguy hiểm đến tính mạng",
+    "Mức độ nhẹ"
+   ],
+   0,
+   "X得要命 là mẫu khẩu ngữ nhấn mạnh mức độ cực cao, không phải nghĩa đen."
+  ],
+  [
+   "Điền từ: 共情___是同意，___是理解。",
+   [
+    "不……而……",
+    "既……又……",
+    "越……越……"
+   ],
+   0,
+   "Cấu trúc 不是……而是…… dùng để đối chiếu, phù hợp định nghĩa lại khái niệm."
+  ]
+ ],
+ "writing": [
+  "情",
+  "绪",
+  "忍",
+  "耐",
+  "界",
+  "谅"
+ ],
+ "writingTask": {
+  "prompt": "一位朋友给你发消息说“我最近什么都不想做”。请写一封 250–300 字的回信：先回应感受，再提出一个很小的具体建议，最后说明你的界限。",
+  "requirements": [
+   "Mở đầu bằng việc ghi nhận cảm xúc, không phán xét",
+   "Không đưa lời khuyên sáo rỗng",
+   "Có một đề xuất rất nhỏ, khả thi",
+   "Nêu rõ giới hạn của người viết một cách tử tế"
+  ],
+  "outline": [
+   "Mở: cảm ơn vì đã chia sẻ, ghi nhận cảm giác",
+   "Thân: một việc nhỏ cho tối nay",
+   "Thân: khuyên tìm hỗ trợ chuyên môn nếu kéo dài",
+   "Kết: không thúc ép, ở đây khi cần"
+  ],
+  "modelZh": "谢谢你愿意跟我说这些。你说“什么都不想做”，我不急着劝你振作，因为我知道，这句话背后往往是“我已经很累了”。我不会替你下结论，也不会说“想开点就好了”。如果你愿意，我们可以先做一件很小的事：今晚睡前，把明天要做的一件事写下来，只写一件。做到了，就在后面画一个勾。我也想说清楚一件事：我能听你说，但我不是医生。如果这种状态持续两周以上，影响到睡眠和吃饭，我希望你能去找专业的人聊一聊。这不是把你推远，而是我能为你做的最实在的事。你不需要马上好起来。我在这里，不催你。",
+  "modelVi": "Cảm ơn bạn đã chịu nói với tôi những điều này. Bạn nói “chẳng muốn làm gì cả”, tôi không vội khuyên bạn phấn chấn lên, vì tôi biết đằng sau câu nói ấy thường là “tôi đã rất mệt rồi”. Tôi sẽ không kết luận thay bạn, cũng không nói “nghĩ thoáng ra là được”. Nếu bạn muốn, chúng ta có thể làm một việc rất nhỏ trước: tối nay trước khi ngủ, viết ra một việc cần làm ngày mai, chỉ một việc thôi. Làm được thì đánh dấu vào đó. Tôi cũng muốn nói rõ một điều: tôi có thể nghe bạn nói, nhưng tôi không phải bác sĩ. Nếu trạng thái này kéo dài hơn hai tuần, ảnh hưởng đến giấc ngủ và ăn uống, tôi mong bạn tìm người chuyên môn để trò chuyện. Đây không phải đẩy bạn ra xa, mà là việc thiết thực nhất tôi có thể làm cho bạn. Bạn không cần phải khá lên ngay. Tôi ở đây, không thúc bạn.",
+  "criteria": [
+   "Mở đầu ghi nhận cảm xúc, không phán xét",
+   "Không dùng lời khuyên sáo rỗng",
+   "Đề xuất nhỏ và khả thi",
+   "Nêu giới hạn rõ ràng nhưng tử tế",
+   "Giọng điệu nhất quán, không lên lớp"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "边界不是一堵墙，而是一扇有门把手的门。它允许别人靠近，也允许自己关上。没有边界的付出，看起来慷慨，实际上常常带着条件：我为你做了这么多，你也应该这样对我。",
+   "vi": "Ranh giới không phải một bức tường, mà là một cánh cửa có tay nắm. Nó cho phép người khác đến gần, cũng cho phép mình đóng lại. Sự cho đi không có ranh giới trông có vẻ hào phóng, thực tế thường kèm theo điều kiện: tôi đã làm cho bạn nhiều như vậy, bạn cũng nên đối xử với tôi như thế.",
+   "notes": [
+    "“边界” dịch “ranh giới”; không dịch “biên giới” vì đây là ẩn dụ tâm lý.",
+    "“门把手” là chi tiết quan trọng: cửa có thể mở và đóng chủ động, nên giữ “tay nắm” thay vì lược thành “cánh cửa”.",
+    "“带着条件” dịch “kèm theo điều kiện”, giữ sắc thái phê bình nhẹ.",
+    "“你也应该这样对我” giữ “cũng nên” để không biến thành mệnh lệnh."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Lắng nghe không phải là im lặng chờ đến lượt mình nói. Lắng nghe là tạm gác lại phán đoán để hiểu điều người kia đang cố nói.",
+   "zh": "倾听不是沉默着等自己说话，而是暂时放下判断，去理解对方真正想说什么。",
+   "notes": [
+    "“chờ đến lượt mình nói” dịch 等自己说话; 等轮到我说 quá khẩu ngữ trong văn viết.",
+    "“tạm gác lại phán đoán” dịch 暂时放下判断, giữ sắc thái chủ động.",
+    "“đang cố nói” dịch 真正想说, nhấn ý định thật thay vì hành động nói.",
+    "Giữ cấu trúc 不是……而是…… để tương ứng “không phải…… mà là……”."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“安慰一个人，最重要的是什么？”做 2.5 分钟陈述。",
+  "requirement": "2,5 phút; nêu quan điểm, hai lý do, một phản ví dụ và kết luận.",
+  "keywords": [
+   "共情",
+   "建议",
+   "边界",
+   "倾听",
+   "陪伴"
+  ],
+  "modelZh": "安慰一个人，最重要的不是给出答案，而是让对方感到“你被听见了”。首先，人在难受的时候，最缺的往往不是方法，而是承认。一句“这确实很难”，比十条建议更有力量。其次，过早的建议会带来压力：它会暗示对方“你连这个都处理不好”。反过来看，那些让人记很久的安慰，往往只是安静地陪着，偶尔问一句“后来呢”。当然，陪伴也需要边界。我们不能替对方承担全部情绪，也不该承诺自己做不到的事。因此，好的安慰有三个层次：先听懂，再陪着，最后才谈办法。",
+  "modelVi": "An ủi một người, điều quan trọng nhất không phải là đưa ra đáp án, mà là để người đó cảm thấy “mình đã được nghe thấy”. Thứ nhất, khi người ta đang khó chịu, thứ thiếu nhất thường không phải phương pháp, mà là sự thừa nhận. Một câu “việc này quả thật rất khó” có sức mạnh hơn mười lời khuyên. Thứ hai, lời khuyên quá sớm sẽ tạo áp lực: nó ngầm nói với đối phương “đến cái này bạn cũng không xử lý được”. Nhìn ngược lại, những lời an ủi khiến người ta nhớ lâu thường chỉ là ở bên một cách lặng lẽ, thỉnh thoảng hỏi “rồi sau đó thế nào”. Tất nhiên, ở bên cũng cần ranh giới. Chúng ta không thể gánh toàn bộ cảm xúc thay đối phương, cũng không nên hứa điều mình không làm được. Vì thế, an ủi tốt có ba tầng: nghe hiểu trước, ở bên sau, cuối cùng mới bàn cách.",
+  "criteria": [
+   "Nêu quan điểm trong 20 giây đầu",
+   "Có hai lý do rõ ràng",
+   "Có phản ví dụ cụ thể",
+   "Kết luận có cấu trúc ba tầng",
+   "Giọng điệu ấm áp nhưng không sướt mướt"
+  ]
+ }
+}

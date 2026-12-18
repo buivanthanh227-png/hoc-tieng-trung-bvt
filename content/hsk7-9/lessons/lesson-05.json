@@ -1,0 +1,462 @@
+{
+ "n": 5,
+ "phase": 1,
+ "title": "看见标题之后：怎样读懂一条新闻",
+ "vi": "Sau khi nhìn tiêu đề: làm sao đọc hiểu một bản tin",
+ "theme": "Truyền thông đại chúng · năng lực đọc tin · tin giả và kiểm chứng",
+ "domains": [
+  "媒体",
+  "社会",
+  "政策"
+ ],
+ "keyWords": [
+  "舆论",
+  "谣言",
+  "口碑",
+  "传媒",
+  "民意",
+  "误导"
+ ],
+ "grammarIds": [
+  500,
+  501,
+  526,
+  544
+ ],
+ "vocabularyIds": [
+  10179,
+  10407,
+  6023,
+  6026,
+  6446,
+  9768,
+  10057,
+  10609,
+  5468,
+  5818,
+  5820,
+  5864,
+  6027,
+  6276,
+  6532,
+  6772,
+  7300,
+  7996,
+  8162,
+  8195,
+  8504,
+  8853,
+  9610,
+  9611,
+  9614,
+  9969,
+  9970,
+  10243,
+  9078,
+  9866,
+  10850,
+  10060,
+  10282,
+  10394,
+  10418,
+  10426,
+  10428,
+  10443,
+  10459,
+  10470,
+  10499,
+  10533,
+  10597,
+  10615,
+  10616,
+  10618,
+  10620,
+  10645,
+  10711,
+  10743,
+  10745,
+  10758,
+  10759,
+  10802,
+  10841,
+  10899,
+  10911,
+  10952,
+  5533,
+  5554,
+  5622,
+  5632,
+  5636,
+  5637,
+  5638,
+  5752,
+  5475,
+  5601,
+  5603,
+  6207,
+  6283,
+  6568,
+  6569,
+  6674,
+  6726,
+  6727,
+  6729,
+  6739,
+  6962,
+  6966,
+  6975,
+  7087,
+  7388,
+  7394,
+  7650,
+  7718,
+  7719,
+  7784,
+  7795,
+  7870,
+  7975,
+  8053,
+  8279,
+  8354,
+  8508,
+  8510,
+  8511,
+  8927,
+  8965,
+  9085,
+  9098,
+  9433,
+  9434,
+  9435,
+  9436,
+  9463,
+  9466,
+  9494,
+  9495,
+  9496,
+  9646,
+  9647,
+  10041,
+  10211,
+  10411,
+  10453,
+  10455,
+  10661,
+  10664,
+  10774,
+  10776,
+  10796,
+  10387,
+  10451
+ ],
+ "goals": [
+  "Phân tích tiêu đề, nguồn tin và cấu trúc một bản tin để nhận diện giật tít.",
+  "Bác bỏ thông tin sai bằng 不是…… và yêu cầu nêu nguồn cụ thể.",
+  "Nhận diện phủ định cực đoan (X都不/没X) và liệt kê lộn xộn (什么A的B的) trong diễn ngôn mạng.",
+  "Đọc hiểu một bài phân tích truyền thông dài có số liệu và phản biện.",
+  "Viết một bản kiểm chứng tin ngắn và trình bày trước nhóm."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“传”",
+   "note": "传 đọc chuán (truyền, lan truyền) và zhuàn (tiểu sử, truyện ký). Câu dưới đây dùng cả hai âm trong hai vế.",
+   "zh": "这条消息被传得很快，后来却成了他的传记素材。",
+   "vi": "Tin này được truyền đi rất nhanh, về sau lại thành tư liệu cho tiểu sử của ông ấy."
+  },
+  {
+   "term": "数字与信息焦点",
+   "note": "“超过六成” nhấn vào việc vượt mốc, “六成以上” nhấn vào mốc; khi đọc tin, trọng âm sai sẽ làm lệch mức độ. Trong câu dưới đây, trọng âm rơi vào 超过.",
+   "zh": "调查显示，超过六成受访者不信任匿名来源。",
+   "vi": "Khảo sát cho thấy hơn sáu mươi phần trăm người được hỏi không tin nguồn ẩn danh."
+  },
+  {
+   "term": "成语读音与语义",
+   "note": "断章取义 duànzhāng-qǔyì (trích đoạn hiểu sai ý) và 三人成虎 sānrén-chénghǔ (nhiều người nói sai sẽ thành thật) đều ngắt 2+2; không đọc 义 thành yì nhẹ.",
+   "zh": "把一句话断章取义，再经三人成虎式的转发，就足以毁掉一个人的名声。",
+   "vi": "Cắt một câu ra khỏi ngữ cảnh, rồi qua kiểu lan truyền “ba người nói thành cọp”, thế là đủ hủy hoại danh dự một người."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "编辑部：标题该怎么起",
+   "lines": [
+    [
+     "编辑",
+     "这条稿子的标题太平了，阅读量肯定上不去。",
+     "Tiêu đề bài này quá nhạt, lượng đọc chắc chắn không lên."
+    ],
+    [
+     "记者",
+     "可事实就是“部分社区试点”，写成“全城推行”就失实了。",
+     "Nhưng sự thật là “thí điểm ở một số khu”, viết thành “triển khai toàn thành phố” là sai sự thật."
+    ],
+    [
+     "编辑",
+     "我们可以在标题里加个问号，不算断言。",
+     "Chúng ta có thể thêm dấu hỏi vào tiêu đề, không tính là khẳng định."
+    ],
+    [
+     "记者",
+     "读者往往只看标题，不看问号。这不是标题技巧，是误导。",
+     "Người đọc thường chỉ nhìn tiêu đề, không nhìn dấu hỏi. Đây không phải kỹ thuật đặt tiêu đề, mà là gây hiểu sai."
+    ],
+    [
+     "编辑",
+     "那你说怎么办？",
+     "Vậy anh nói xem nên làm gì?"
+    ],
+    [
+     "记者",
+     "把范围写清楚：三个社区、为期半年。数据不好看，但站得住。",
+     "Viết rõ phạm vi: ba khu, thời gian nửa năm. Số liệu không đẹp, nhưng đứng vững."
+    ],
+    [
+     "编辑",
+     "好吧，就按你说的改。",
+     "Được, sửa theo ý anh."
+    ]
+   ]
+  },
+  {
+   "title": "家庭群：一条被转发的消息",
+   "lines": [
+    [
+     "二姨",
+     "快看，这条说某种水果不能吃了，转发一下，救人一命！",
+     "Mau xem, bài này nói một loại trái cây không ăn được nữa, chuyển tiếp đi, cứu một mạng người!"
+    ],
+    [
+     "小周",
+     "二姨，不是我不信您，这条消息的出处是什么？",
+     "Dì ơi, không phải cháu không tin dì, nguồn của tin này là gì ạ?"
+    ],
+    [
+     "二姨",
+     "上面写着“专家提醒”，还有图呢。",
+     "Trên đó ghi “chuyên gia nhắc nhở”, còn có hình nữa."
+    ],
+    [
+     "小周",
+     "哪个专家？哪个机构？图是不是从别的新闻里截的？",
+     "Chuyên gia nào? Cơ quan nào? Hình có phải cắt từ tin khác không?"
+    ],
+    [
+     "二姨",
+     "这我倒没注意。",
+     "Cái đó thì dì không để ý."
+    ],
+    [
+     "小周",
+     "我查了一下，官方已经辟谣了，说这是旧图新用。",
+     "Cháu tra rồi, cơ quan chức năng đã bác tin, nói đây là ảnh cũ dùng lại."
+    ],
+    [
+     "二姨",
+     "那我赶紧在群里说一声。",
+     "Vậy dì mau nói lại trong nhóm."
+    ]
+   ]
+  },
+  {
+   "title": "播客：流量与可信度",
+   "lines": [
+    [
+     "主播",
+     "现在很多平台只看点击量，内容质量反而没人管。",
+     "Hiện nay nhiều nền tảng chỉ nhìn lượt nhấp, chất lượng nội dung lại không ai quản."
+    ],
+    [
+     "嘉宾",
+     "也不能一概而论。流量本身是中性的，问题在于考核指标太单一。",
+     "Cũng không thể khái quát chung chung. Lượt truy cập tự nó trung tính, vấn đề là chỉ tiêu đánh giá quá đơn nhất."
+    ],
+    [
+     "主播",
+     "那读者能做什么？",
+     "Vậy người đọc có thể làm gì?"
+    ],
+    [
+     "嘉宾",
+     "最简单的办法：看它有没有署名、有没有原始链接、有没有承认不确定性。",
+     "Cách đơn giản nhất: xem bài có tên tác giả không, có liên kết gốc không, có thừa nhận điều chưa chắc chắn không."
+    ],
+    [
+     "主播",
+     "说到底，还是媒介素养的问题。",
+     "Suy cho cùng vẫn là vấn đề năng lực truyền thông."
+    ],
+    [
+     "嘉宾",
+     "对。平台负责规则，读者负责判断，两者缺一不可。",
+     "Đúng. Nền tảng chịu trách nhiệm về quy tắc, người đọc chịu trách nhiệm về phán đoán, thiếu một cái đều không được."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "今天上午，一段“某地市场即将关闭”的视频在社交平台流传，两小时内转发过万。视频没有时间、地点，也没有拍摄者信息。当地商务部门下午回应：视频拍于三年前，市场目前正常营业。值得注意的是，最先转发这条视频的账号，此前多次发布类似内容。专家提醒，遇到这类消息，先看来源，再看时间，最后看有没有权威回应。",
+  "vi": "Sáng nay, một video “chợ ở một địa phương sắp đóng cửa” lan truyền trên nền tảng xã hội, trong hai giờ được chia sẻ hơn vạn lần. Video không có thời gian, địa điểm, cũng không có thông tin người quay. Chiều cùng ngày, cơ quan thương vụ địa phương phản hồi: video quay từ ba năm trước, chợ hiện vẫn hoạt động bình thường. Đáng chú ý là tài khoản chia sẻ đầu tiên từng nhiều lần đăng nội dung tương tự. Chuyên gia nhắc nhở: gặp loại tin này, trước hết xem nguồn, sau đó xem thời gian, cuối cùng xem có phản hồi từ cơ quan có thẩm quyền hay không.",
+  "question": "Bản tin này chủ yếu muốn nói điều gì?",
+  "options": [
+   "Nội dung video hoàn toàn đúng sự thật",
+   "Một video cũ bị lan truyền như tin mới, cần kiểm tra nguồn và thời gian",
+   "Khu chợ thực sự sắp đóng cửa"
+  ],
+  "answer": 1,
+  "why": "Bản tin nêu video quay từ ba năm trước nhưng được lan truyền như tin mới; chuyên gia khuyên kiểm tra nguồn, thời gian và phản hồi chính thức."
+ },
+ "reading": {
+  "title": "转发之前，先问三个问题",
+  "zh": "在信息过载的时代，判断一条消息真假，比记住它更重要。有人把核实看成专业人士的事，其实每个转发者都在参与传播，也就都在承担责任。第一个问题：这是谁说的？匿名的“内部人士”、没有署名的“专家提醒”，都不算来源。可靠的来源应当可以被追溯：机构名称、职位、原始文件，至少要有一样。第二个问题：什么时候说的？很多谣言并不完全是编造的，而是把旧事当新闻。一张三年前的图片，配上一句“刚刚发生”，就足以制造恐慌。第三个问题：谁从中受益？这不是要求我们凡事都讲阴谋论，而是提醒自己：标题越刺激，越要慢一点。流量可以变现，情绪也可以被买卖。当然，核实不是万能的。有些问题专业性强，普通人难以判断，这时最诚实的态度是承认“我不知道”，而不是急着站队。一个社会的舆论质量，不只取决于媒体，也取决于每一次转发。转发之前多问三个问题，成本很低，收益却属于所有人。",
+  "vi": "Trong thời đại quá tải thông tin, phán đoán một tin là thật hay giả quan trọng hơn ghi nhớ nó. Có người coi việc kiểm chứng là việc của người chuyên môn; thực ra mỗi người chuyển tiếp đều đang tham gia lan truyền, cũng đều đang gánh trách nhiệm. Câu hỏi thứ nhất: đây là ai nói? “Người trong cuộc” ẩn danh, “chuyên gia nhắc nhở” không ký tên đều không tính là nguồn. Nguồn đáng tin phải truy xuất được: tên cơ quan, chức vụ, văn bản gốc, ít nhất phải có một thứ. Câu hỏi thứ hai: nói khi nào? Nhiều tin đồn không hoàn toàn là bịa đặt, mà là lấy chuyện cũ làm tin mới. Một bức ảnh ba năm trước, kèm một câu “vừa xảy ra”, là đủ tạo ra hoang mang. Câu hỏi thứ ba: ai được lợi từ đó? Đây không phải yêu cầu chúng ta chuyện gì cũng nói theo thuyết âm mưu, mà là tự nhắc mình: tiêu đề càng kích thích, càng phải chậm lại một chút. Lưu lượng có thể quy ra tiền, cảm xúc cũng có thể bị mua bán. Tất nhiên, kiểm chứng không phải vạn năng. Có vấn đề chuyên môn sâu, người bình thường khó phán đoán; khi đó thái độ trung thực nhất là thừa nhận “tôi không biết”, chứ không phải vội chọn phe. Chất lượng dư luận của một xã hội không chỉ phụ thuộc vào truyền thông, mà còn phụ thuộc vào từng lần chuyển tiếp. Trước khi chuyển tiếp, hỏi thêm ba câu, chi phí rất thấp, lợi ích lại thuộc về tất cả mọi người."
+ },
+ "recall": [
+  [
+   "dư luận",
+   "舆论"
+  ],
+  [
+   "tin đồn",
+   "谣言"
+  ],
+  [
+   "uy tín, lời khen của công chúng",
+   "口碑"
+  ],
+  [
+   "truyền thông",
+   "传媒"
+  ],
+  [
+   "ý nguyện của nhân dân",
+   "民意"
+  ]
+ ],
+ "quiz": [
+  [
+   "Theo tác giả, kiểm chứng thông tin là việc của ai?",
+   [
+    "Chỉ người chuyên môn",
+    "Mỗi người chuyển tiếp",
+    "Chỉ nền tảng"
+   ],
+   1,
+   "Bài đọc nói mỗi người chuyển tiếp đều tham gia lan truyền nên đều có trách nhiệm."
+  ],
+  [
+   "“把旧事当新闻” thuộc loại vấn đề nào?",
+   [
+    "Sai lệch thời gian",
+    "Làm giả số liệu",
+    "Nguồn quá đáng tin"
+   ],
+   0,
+   "Đây là lỗi thời gian: ảnh cũ được gắn nhãn “vừa xảy ra”."
+  ],
+  [
+   "Câu hỏi “谁从中受益” nhằm nhắc điều gì?",
+   [
+    "Chuyện gì cũng là âm mưu",
+    "Tiêu đề càng kích thích càng phải chậm lại",
+    "Không nên chuyển tiếp bất cứ gì"
+   ],
+   1,
+   "Tác giả nói rõ không phải thuyết âm mưu, mà là nhắc giữ nhịp chậm trước tiêu đề kích thích."
+  ],
+  [
+   "“官方已经辟谣了”中“辟谣” nghĩa là gì?",
+   [
+    "Lan truyền tin đồn",
+    "Bác bỏ tin đồn",
+    "Tạo ra tin đồn"
+   ],
+   1,
+   "辟谣 = bác bỏ lời đồn, đính chính thông tin sai."
+  ],
+  [
+   "Điền từ: ___我不信您，___这条消息的出处是什么？",
+   [
+    "不是……而是……",
+    "不但……而且……",
+    "虽然……但是……"
+   ],
+   0,
+   "“不是我不信您，而是……” dùng để phủ định nhẹ rồi nêu mục đích thật, phù hợp ngữ cảnh lịch sự."
+  ]
+ ],
+ "writing": [
+  "闻",
+  "谣",
+  "核",
+  "源",
+  "证",
+  "舆"
+ ],
+ "writingTask": {
+  "prompt": "针对“某地市场即将关闭”的视频，写一份 250–300 字的核查说明，包含核查对象、结果、依据和不确定性。",
+  "requirements": [
+   "Nêu rõ đối tượng và kết quả kiểm chứng",
+   "Có ít nhất hai căn cứ độc lập",
+   "Nêu rõ phần chưa thể xác minh",
+   "Có khuyến nghị cho người đọc"
+  ],
+  "outline": [
+   "Đối tượng: video lan truyền về chợ sắp đóng",
+   "Kết quả: video cũ ba năm, chợ vẫn hoạt động",
+   "Căn cứ: phản hồi chính thức, so sánh ảnh, lịch sử tài khoản",
+   "Giới hạn: không rõ động cơ, không có bản đầy đủ",
+   "Khuyến nghị: kiểm tra thời gian và nguồn trước khi chia sẻ"
+  ],
+  "modelZh": "核查对象：一段在社交平台流传的视频，称“某地市场即将关闭”。核查结果：该视频拍摄于三年前，市场目前正常营业。核查依据：一、当地商务部门在官网发布回应，明确市场未接到关闭通知；二、视频中的店铺招牌与三年前的旧照片一致，而与现在的现场照片不符；三、最早发布视频的账号曾多次发布同类内容。需要说明的是，我们无法确认拍摄者的动机，也不掌握视频的完整版本。因此，本核查只针对“时间”和“现状”两点，不对其他说法作出判断。建议：转发前先看发布时间和原始来源；如发现新的证据，欢迎补充。",
+  "modelVi": "Đối tượng kiểm chứng: một video lan truyền trên nền tảng xã hội, nói rằng “chợ ở một địa phương sắp đóng cửa”. Kết quả: video được quay từ ba năm trước, chợ hiện vẫn hoạt động bình thường. Căn cứ: thứ nhất, cơ quan thương vụ địa phương đăng phản hồi trên trang chính thức, khẳng định chợ chưa nhận thông báo đóng cửa; thứ hai, biển hiệu cửa hàng trong video khớp với ảnh cũ ba năm trước và không khớp với ảnh hiện trường hiện nay; thứ ba, tài khoản đăng video sớm nhất từng nhiều lần đăng nội dung tương tự. Cần nói rõ: chúng tôi không xác định được động cơ của người quay, cũng không có bản đầy đủ của video. Vì thế, bản kiểm chứng này chỉ nhắm vào hai điểm “thời gian” và “hiện trạng”, không phán đoán các nội dung khác. Khuyến nghị: trước khi chia sẻ, hãy xem thời điểm đăng và nguồn gốc; nếu có bằng chứng mới, rất hoan nghênh bổ sung.",
+  "criteria": [
+   "Cấu trúc bốn phần rõ ràng",
+   "Có hai căn cứ độc lập trở lên",
+   "Nêu rõ giới hạn của kết luận",
+   "Khuyến nghị khả thi",
+   "Không dùng từ ngữ quy chụp động cơ"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "舆论不是意见的简单相加，而是被反复讲述之后形成的共同印象。谁掌握了讲述的顺序，谁就更容易定义问题。因此，媒体最重要的责任，不是告诉公众想什么，而是告诉公众该注意什么。",
+   "vi": "Dư luận không phải là phép cộng đơn giản của các ý kiến, mà là ấn tượng chung được hình thành sau khi một câu chuyện được kể đi kể lại. Ai nắm được thứ tự kể, người đó dễ định nghĩa vấn đề hơn. Vì thế, trách nhiệm quan trọng nhất của truyền thông không phải là nói cho công chúng biết phải nghĩ gì, mà là nói cho công chúng biết nên chú ý điều gì.",
+   "notes": [
+    "“简单相加” dịch “phép cộng đơn giản”, giữ ẩn dụ số học thay vì “tổng hợp sơ lược”.",
+    "“讲述的顺序” dịch “thứ tự kể”, nhấn khía cạnh sắp đặt thông tin (agenda setting).",
+    "“定义问题” dịch “định nghĩa vấn đề”, không dịch “xác định” vì mất sắc thái quyền lực diễn ngôn.",
+    "“该注意什么” dịch “nên chú ý điều gì”, giữ cấu trúc 该 + động từ."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Trước khi chia sẻ một thông tin, tôi thường kiểm tra xem nó có nguồn gốc rõ ràng không. Nếu không, tôi thà chờ thêm một ngày còn hơn góp phần lan truyền một điều sai.",
+   "zh": "分享一条信息之前，我通常会先看它有没有明确的来源。如果没有，我宁愿多等一天，也不愿帮着传播一件错事。",
+   "notes": [
+    "“thà…… còn hơn……” dùng 宁愿……也不愿……, đúng cặp cấu trúc so sánh lựa chọn.",
+    "“nguồn gốc rõ ràng” dịch 明确的来源; 来源 rõ hơn 出处 trong ngữ cảnh tin tức.",
+    "“góp phần lan truyền” dịch 帮着传播, giữ sắc thái tự trách nhẹ.",
+    "“một điều sai” dịch 一件错事, không dịch 一个错误 vì 错误 thiên về lỗi kỹ thuật."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“媒体应该为读者的情绪负责吗？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một đề xuất cụ thể.",
+  "keywords": [
+   "情绪",
+   "流量",
+   "责任",
+   "标题",
+   "公信力"
+  ],
+  "modelZh": "媒体不必为读者的每一种情绪负责，但必须为“制造情绪的方式”负责。首先，情绪本身不是问题。面对灾难，愤怒和同情是正常的反应，媒体如实报道，反而有助于公众理解。其次，问题出在“设计情绪”：把复杂事件剪成十秒，把标题写成判决书，用恐惧换取点击。这样做短期有效，长期却消耗公信力。反过来看，那些在危机中仍然被信任的媒体，往往不是最快的，而是最愿意说“目前还不清楚”的。因此，我建议平台公开标题的修改记录，让读者看见一条新闻是怎样被“做”出来的。透明不是万能的，但没有透明，责任就无从谈起。",
+  "modelVi": "Truyền thông không cần chịu trách nhiệm cho từng cảm xúc của người đọc, nhưng phải chịu trách nhiệm về “cách tạo ra cảm xúc”. Thứ nhất, cảm xúc tự nó không phải vấn đề. Trước một thảm họa, phẫn nộ và đồng cảm là phản ứng bình thường; truyền thông đưa tin trung thực lại giúp công chúng hiểu rõ hơn. Thứ hai, vấn đề nằm ở việc “thiết kế cảm xúc”: cắt một sự việc phức tạp thành mười giây, viết tiêu đề như bản án, đổi nỗi sợ lấy lượt nhấp. Cách này hiệu quả trước mắt, về lâu dài lại bào mòn uy tín. Nhìn ngược lại, những cơ quan truyền thông vẫn được tin cậy trong khủng hoảng thường không phải nhanh nhất, mà là sẵn sàng nói “hiện vẫn chưa rõ” nhất. Vì thế, tôi đề nghị nền tảng công khai lịch sử chỉnh sửa tiêu đề, để người đọc thấy một bản tin được “làm” ra như thế nào. Minh bạch không phải vạn năng, nhưng không có minh bạch thì không thể nói đến trách nhiệm.",
+  "criteria": [
+   "Lập trường rõ, có phân biệt hai loại trách nhiệm",
+   "Hai lý do độc lập",
+   "Phản ví dụ cụ thể",
+   "Đề xuất khả thi và có giới hạn",
+   "Dùng đúng 反过来/因此"
+  ]
+ }
+}
