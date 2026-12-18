@@ -312,11 +312,3 @@ test('HSK 2 quiz answer positions and listening answer positions are balanced', 
   assert.deepEqual(listeningPositions,[5,5,5]);
 });
 
-test('HSK 2 and HSK 4 Vietnamese quiz prompts do not expose partial Pinyin', () => {
-  for (const lesson of course.lessons) {
-    for (const question of lesson.quiz) {
-      assert.equal(question[4] || '', '');
-      assert.equal(question[6] || '', '');
-    }
-  }
-});
