@@ -251,6 +251,12 @@ test('HSK 2 reading passages are coherent, lesson-specific and independent from 
     assert.notEqual(lesson.reading.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
       'Reading must not reuse the main dialogue in lesson ' + lesson.n);
     for (const dialogue of lesson.dialogues.slice(1)) {
+      const speakers = dialogue.lines.map(line => line[0]);
+      assert.equal(new Set(speakers).size, 2, 'Extended dialogues must retain two alternating speakers in lesson ' + lesson.n);
+      assert.equal(speakers[0], speakers[2]);
+      assert.equal(speakers[1], speakers[3]);
+      assert.ok(dialogue.lines.every(line => line[4]), 'Speaker Pinyin must be preserved in lesson ' + lesson.n);
+
       assert.equal(dialogue.lines.length, 4);
       const transcript = dialogue.lines.map(line => line[1]).join(' ');
       assert.ok(!dialogueSet.has(transcript), 'Extended dialogue is duplicated in lesson ' + lesson.n);
@@ -304,4 +310,13 @@ test('HSK 2 quiz answer positions and listening answer positions are balanced', 
   }
   assert.deepEqual(quizPositions,[25,25,25]);
   assert.deepEqual(listeningPositions,[5,5,5]);
+});
+
+test('HSK 2 and HSK 4 Vietnamese quiz prompts do not expose partial Pinyin', () => {
+  for (const lesson of course.lessons) {
+    for (const question of lesson.quiz) {
+      assert.equal(question[4] || '', '');
+      assert.equal(question[6] || '', '');
+    }
+  }
 });
