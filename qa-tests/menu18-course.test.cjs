@@ -57,7 +57,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261217v'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261218-hsk1-qa'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
