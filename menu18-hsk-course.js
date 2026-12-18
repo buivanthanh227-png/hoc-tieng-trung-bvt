@@ -2,7 +2,7 @@
 const SOURCE='https://bdemy.co/library/new-hsk-course-1-textbook/read';
 const SOURCE2='https://bdemy.co/library/new-hsk-course-2-textbook/read';
 const HSK2_URL='./data/hsk2-course-lessons.json?v=hsk2-course-20261218-remediation-a';
-const HSK_COURSE_CONFIG={'3':{url:'./data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',total:500},'4':{url:'./data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',total:1000},'5':{url:'./data/hsk5-course-lessons.json?v=hsk5-course-20261217g',total:1600},'6':{url:'./data/hsk6-course-lessons.json?v=hsk6-course-20261217g',total:1800}};
+const HSK_COURSE_CONFIG={'3':{url:'./data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',total:500},'4':{url:'./data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',total:1000},'5':{url:'./data/hsk5-course-lessons.json?v=hsk5-course-20261217g',total:1600},'6':{url:'./data/hsk6-course-lessons.json?v=hsk6-course-20261218b',total:1800}};
 const LEVEL_THEMES={
 '1':{main:'#6b21a8',dark:'#581c87',light:'#faf5ff',border:'#e9d5ff',ink:'#581c87'},
 '2':{main:'#0f766e',dark:'#115e59',light:'#ecfdf5',border:'#99f6e4',ink:'#134e4a'},
