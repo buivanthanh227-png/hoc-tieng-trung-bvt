@@ -238,3 +238,21 @@ test('HSK 2 Chinese content has non-empty Pinyin across every learner-facing sec
     }
   }
 });
+
+test('HSK 2 reading translations are lesson-specific and do not contain generated filler', () => {
+  const placeholder = /Đọc và hiểu câu theo ngữ cảnh của bài/i;
+  for (const lesson of course.lessons) {
+    assert.ok(lesson.reading.vi && !placeholder.test(lesson.reading.vi),
+      'Reading translation is missing or generic in lesson ' + lesson.n);
+    assert.ok(lesson.reading.vi.length >= 35,
+      'Reading translation is unexpectedly short in lesson ' + lesson.n);
+    assert.ok(!lesson.reading.vi.includes('Đọc và hiểu câu theo ngữ cảnh'),
+      'Placeholder leaked into learner-facing reading in lesson ' + lesson.n);
+    const opinionLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('你觉得“'));
+    if (opinionLine) assert.match(opinionLine[3], /^Bạn thấy chủ đề/,
+      'Opinion question translation must match 你觉得 in lesson ' + lesson.n);
+    const topicLine = lesson.dialogues.flatMap(d => d.lines).find(line => line[1].startsWith('关于“'));
+    if (topicLine) assert.match(topicLine[3], /^Về chủ đề/,
+      'Topic question translation must match 关于 in lesson ' + lesson.n);
+  }
+});
