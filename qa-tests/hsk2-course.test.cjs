@@ -256,3 +256,22 @@ test('HSK 2 reading translations are lesson-specific and do not contain generate
       'Topic question translation must match 关于 in lesson ' + lesson.n);
   }
 });
+
+test('HSK 2 quiz and listening answers are not always in the first option', () => {
+  const quizPositions = [0, 0, 0];
+  const listeningPositions = [0, 0, 0];
+  for (const lesson of course.lessons) {
+    for (const question of lesson.quiz) quizPositions[question[2]]++;
+    listeningPositions[lesson.listening.answer]++;
+    assert.deepEqual(lesson.listening.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
+      'Listening text must match the main dialogue in lesson ' + lesson.n);
+    assert.deepEqual(lesson.listening.py, lesson.dialogues[0].lines.map(line => line[2]).join(' '),
+      'Listening Pinyin must match the main dialogue in lesson ' + lesson.n);
+    assert.doesNotMatch(lesson.listening.zh, /[。！？][。！？]/,
+      'Listening text contains duplicated punctuation in lesson ' + lesson.n);
+  }
+  assert.ok(quizPositions.every(count => count >= 20),
+    'Quiz correct answers must be distributed across A/B/C; got ' + quizPositions.join('/'));
+  assert.ok(listeningPositions.every(count => count >= 4),
+    'Listening correct answers must not all use the first option; got ' + listeningPositions.join('/'));
+});
