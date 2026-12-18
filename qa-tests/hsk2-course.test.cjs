@@ -173,9 +173,9 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
 });
 
 test('HSK 1 lesson 1 has ten sections, with external audio last and no video or English label', () => {
-  assert.match(script, /Array\.from\(\{length:10\}/);
-  assert.ok(script.includes('HSK1.Bài1-10</span> · NGHE – AUDIO BÀI HỌC'));
-  assert.ok(script.indexOf('KIỂM TRA CUỐI BÀI') < script.indexOf('HSK1.Bài1-10</span> · NGHE – AUDIO BÀI HỌC'));
+  assert.match(script, /Array\.from\(\{length:11\}/);
+  assert.ok(script.includes("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
+  assert.ok(script.indexOf("const quiz=part(10") < script.indexOf("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
   assert.doesNotMatch(script, /VIDEO \/ HOẠT HÌNH|course-animation|TONGUE TWISTER/);
 });
 
