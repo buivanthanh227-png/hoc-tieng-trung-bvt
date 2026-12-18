@@ -15,7 +15,7 @@ test('HSK 1–6 lesson files retain complete lesson structures and vocabulary ma
   for (const level of levels) {
     const course = courses[level];
     if (level !== 1) assert.equal(course.level, level);
-    assert.equal(course.lessons.length, level === 1 ? 14 : 15);
+    assert.equal(course.lessons.length, 15);
     for (const lesson of course.lessons) {
       assert.ok(lesson.words.length > 0);
       assert.equal(lesson.pronunciation.length, 3);
@@ -94,6 +94,9 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261218-academic-qa';
+  assert.ok(script.includes(hsk1Url));
+  assert.ok(sw.includes(hsk1Url));
   for (const [level,version] of [[2,'e'],[3,'b'],[4,'f'],[5,'g'],[6,'g']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-20261217'+version;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
