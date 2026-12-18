@@ -63,12 +63,53 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 });
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
-  for (const [level,version] of [[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
-    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
-    assert.ok(sw.includes('./data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
-    assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
+  const expectedAssets = [
+    './data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',
+    './data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',
+    './data/hsk5-course-lessons.json?v=hsk5-course-20261217g',
+    './data/hsk6-course-lessons.json?v=hsk6-course-20261218b'
+  ];
+  for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
+  for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk6-content-20261218b/);
+});
+
+
+test('HSK 6 titles, objectives, reading headings and assessments are level-specific', () => {
+  const hsk5 = courses[5], hsk6 = courses[6];
+  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v2');
+  assert.equal(hsk6.lessons.length, 15);
+  const unique = key => new Set(hsk6.lessons.map(lesson => key(lesson))).size;
+  assert.equal(unique(lesson => lesson.title), 15, 'HSK 6 lesson titles must be distinct');
+  assert.equal(unique(lesson => lesson.vi), 15, 'HSK 6 Vietnamese titles must be distinct');
+  assert.equal(unique(lesson => lesson.theme), 15, 'HSK 6 themes must be distinct');
+  assert.equal(unique(lesson => JSON.stringify(lesson.goals)), 15, 'HSK 6 objectives must be topic-specific');
+  assert.equal(unique(lesson => lesson.reading.title), 15, 'HSK 6 reading headings must be distinct');
+  assert.equal(unique(lesson => lesson.listening.question), 15, 'HSK 6 listening questions must be distinct');
+  assert.equal(unique(lesson => JSON.stringify(lesson.quiz)), 15, 'HSK 6 quiz banks must be distinct');
+  for (let index = 0; index < 15; index++) {
+    const five = hsk5.lessons[index], six = hsk6.lessons[index];
+    assert.notEqual(six.title, five.title, 'HSK 6 title duplicates HSK 5 lesson '+(index+1));
+    assert.notEqual(six.vi, five.vi, 'HSK 6 Vietnamese title duplicates HSK 5 lesson '+(index+1));
+    assert.notEqual(six.theme, five.theme, 'HSK 6 theme duplicates HSK 5 lesson '+(index+1));
+    assert.notDeepEqual(six.goals, five.goals, 'HSK 6 objectives duplicate HSK 5 lesson '+(index+1));
+    assert.notEqual(six.reading.title, five.reading.title, 'HSK 6 reading heading duplicates HSK 5 lesson '+(index+1));
+    assert.notEqual(six.listening.question, five.listening.question, 'HSK 6 listening question duplicates HSK 5 lesson '+(index+1));
+    assert.notDeepEqual(six.quiz, five.quiz, 'HSK 6 quiz duplicates HSK 5 lesson '+(index+1));
+    assert.equal(six.quiz.length, 5);
+    for (const [questionIndex, question] of six.quiz.entries()) {
+      assert.equal(question[1].length, 3, 'HSK 6 lesson '+(index+1)+' question '+(questionIndex+1)+' needs three options');
+      assert.ok(question[2] >= 0 && question[2] < 3, 'Invalid answer index');
+      if (questionIndex > 0) {
+        assert.equal(question[5].length, 3, 'Grammar question Pinyin options must align');
+        const correct = question[1][question[2]];
+        const grammar = six.grammar.find(item => item.zh === correct);
+        assert.ok(grammar, 'Correct quiz answer must come from this lesson grammar');
+        assert.equal(question[5][question[2]], grammar.py, 'Correct option Pinyin must match its grammar example');
+      }
+    }
+    assert.ok(six.dialogues[0].lines[0][3].includes(six.vi), 'Lead translation must name the correct HSK 6 topic');
   }
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a/);
 });
 
 test('HSK 3 quiz answers are balanced and the repaired content remains linked to CTI', () => {
