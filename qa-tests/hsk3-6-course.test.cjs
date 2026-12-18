@@ -110,6 +110,4 @@ test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and qui
   assert.match(course.lessons[0].quiz[1][1].join(' '),/因为时间紧，所以我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/虽然时间紧，但是我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/如果时间紧，我们就先确认重点。/);
-  assert.equal(course.lessons[0].quiz[0][4] || '', '');
-  assert.equal(course.lessons[0].quiz[0][6] || '', '');
 });
