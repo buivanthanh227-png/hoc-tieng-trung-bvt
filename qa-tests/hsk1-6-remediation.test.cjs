@@ -101,7 +101,8 @@ test('Runtime and Service Worker request the same current lesson-data cache vers
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
   for (const [level,version] of [[2,'remediation-a'],[3,'remediation-a'],[4,'remediation-a'],[5,'g'],[6,'g']]) {
-    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;\n    const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
+    const suffix=version==='remediation-a'?'20261218-remediation-a':'20261217'+version;
+    const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
   }
