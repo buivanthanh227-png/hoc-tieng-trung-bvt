@@ -87,6 +87,7 @@ test('HSK 3 quiz answers are balanced and the repaired content remains linked to
   assert.equal(course.lessons[2].grammar[6].zh,'我们分开三年了。');
   assert.equal(course.lessons[10].grammar[5].zh,'他迟到让经理很生气。');
   assert.match(course.lessons[4].listening.py,/dàyī/);
+  assert.equal(course.lessons[4].words.find(word => word[0] === '968')[3], 'lớn lên; trưởng thành');
   assert.ok(course.lessons[3].dialogues.flatMap(d=>d.lines).some(line=>line[2].includes('chángchang')));
 });
 
@@ -109,4 +110,6 @@ test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and qui
   assert.match(course.lessons[0].quiz[1][1].join(' '),/因为时间紧，所以我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/虽然时间紧，但是我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/如果时间紧，我们就先确认重点。/);
+  assert.equal(course.lessons[0].quiz[0][4] || '', '');
+  assert.equal(course.lessons[0].quiz[0][6] || '', '');
 });
