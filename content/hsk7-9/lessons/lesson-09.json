@@ -312,11 +312,11 @@
   "vi": "Năm ngoái, một thành phố khởi động dự án “quản gia sức khỏe cộng đồng”, cung cấp cho cư dân trên sáu mươi tuổi khám sức khỏe miễn phí mỗi năm một lần và theo dõi mỗi quý một lần. Sau một năm, thống kê cho thấy tỉ lệ kiểm soát tăng huyết áp của người tham gia tăng mười tám điểm phần trăm, số lần cấp cứu giảm khoảng hai mươi phần trăm. Tuy vậy, dự án cũng gặp khó khăn: theo dõi chủ yếu qua điện thoại, người già sống một mình thường không liên lạc được; một số cư dân nhận báo cáo nhưng không đi tái khám, dữ liệu dừng lại trên giấy. Sở y tế cho biết bước tiếp theo sẽ đào tạo tình nguyện viên cộng đồng đến tận nhà hỗ trợ.",
   "question": "Dự án gặp khó khăn chính nào?",
   "options": [
-   "Theo dõi qua điện thoại không liên lạc được người già sống một mình, một số người không tái khám",
    "Chi phí khám quá cao",
-   "Số người tham gia quá ít"
+   "Số người tham gia quá ít",
+   "Theo dõi qua điện thoại không liên lạc được người già sống một mình, một số người không tái khám"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu hai khó khăn: theo dõi qua điện thoại không liên lạc được người sống một mình và một số người nhận báo cáo nhưng không tái khám."
  },
  "reading": {
@@ -360,9 +360,9 @@
   [
    "Coi sức khỏe là năng lực dẫn đến lựa chọn nào?",
    [
-    "Đợi chỉ số bất thường rồi uống thuốc",
+    "Chỉ ngủ bù cuối tuần",
     "Điều chỉnh ăn uống và giờ ngủ trước",
-    "Chỉ ngủ bù cuối tuần"
+    "Đợi chỉ số bất thường rồi uống thuốc"
    ],
    1,
    "Tác giả đề nghị điều chỉnh trước và cố định giờ ngủ thay vì đối phó."
@@ -371,30 +371,30 @@
    "Tác giả đánh giá quan điểm “tự giác quyết định sức khỏe” thế nào?",
    [
     "Hoàn toàn đúng",
-    "Không chính xác và không công bằng",
-    "Không liên quan"
+    "Không liên quan",
+    "Không chính xác và không công bằng"
    ],
-   1,
+   2,
    "Bài đọc nói quy tất cả cho tự giác là không chính xác và không công bằng vì còn môi trường."
   ],
   [
    "Chính sách công nên làm gì?",
    [
-    "Làm cho lựa chọn lành mạnh dễ hơn",
+    "Tăng giá thuốc",
     "Chỉ xây bệnh viện lớn",
-    "Tăng giá thuốc"
+    "Làm cho lựa chọn lành mạnh dễ hơn"
    ],
-   0,
+   2,
    "Tác giả nêu sân vận động, nhãn dinh dưỡng, thuốc thường dùng ở tuyến cơ sở."
   ],
   [
    "Điền từ: 药能缓解症状，___改不了习惯。",
    [
-    "却",
     "并",
-    "就"
+    "就",
+    "却"
    ],
-   0,
+   2,
    "“却” tạo chuyển ngoặt, phù hợp với tương phản “giảm triệu chứng nhưng không đổi thói quen”."
   ]
  ],

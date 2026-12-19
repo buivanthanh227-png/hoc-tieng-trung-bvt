@@ -303,11 +303,11 @@
   "vi": "Viện nghiên cứu giao thông thành phố hôm qua công bố báo cáo: năm năm qua, lượng xe cơ giới toàn thành phố tăng bốn mươi phần trăm, trong khi diện tích đường chỉ tăng mười phần trăm. Thời gian đi làm trung bình giờ cao điểm sáng tăng từ bốn mươi hai phút lên năm mươi bảy phút. Báo cáo chỉ ra rằng hiệu quả của việc chỉ mở rộng đường thường bị dòng xe mới bù lại trong vòng hai năm. Nhóm nghiên cứu đề nghị kết hợp ba biện pháp: làn xe buýt riêng, lệch giờ đi làm và thu phí đỗ xe, đồng thời theo dõi liên tục ba năm.",
   "question": "Báo cáo kết luận gì về việc mở rộng đường?",
   "options": [
-   "Hiệu quả thường bị dòng xe mới bù lại trong hai năm",
    "Là biện pháp duy nhất hiệu quả",
+   "Hiệu quả thường bị dòng xe mới bù lại trong hai năm",
    "Không cần thiết trong mọi trường hợp"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu rõ: chỉ mở rộng đường thì hiệu quả thường bị lượng xe mới tăng thêm bù lại trong vòng hai năm."
  },
  "reading": {
@@ -341,51 +341,51 @@
   [
    "“Nhu cầu do cung tạo ra” trong bài nghĩa là gì?",
    [
+    "Người dân thích đi bộ",
     "Đường rộng hơn khiến nhiều người chọn lái xe hơn",
-    "Cung đường luôn thiếu",
-    "Người dân thích đi bộ"
+    "Cung đường luôn thiếu"
    ],
-   0,
+   1,
    "Bài đọc giải thích: đường rộng làm chi phí thời gian giảm, kéo thêm người lái xe."
   ],
   [
    "Vì sao vẫn cần sửa một số tuyến đường?",
    [
-    "Có tuyến đã đến giới hạn chịu tải",
     "Để cắt băng khánh thành",
+    "Có tuyến đã đến giới hạn chịu tải",
     "Để tăng giá nhà"
    ],
-   0,
+   1,
    "Tác giả thừa nhận có tuyến không sửa sẽ tê liệt."
   ],
   [
    "Biện pháp nào KHÔNG thuộc ba việc tác giả nêu?",
    [
     "Làm xe buýt nhanh hơn",
-    "Phân tán trường học, bệnh viện",
-    "Cấm hoàn toàn xe cá nhân"
+    "Cấm hoàn toàn xe cá nhân",
+    "Phân tán trường học, bệnh viện"
    ],
-   2,
+   1,
    "Ba việc là: xe buýt nhanh, chuyến đi ngắn, lái xe đắt hơn; không có lệnh cấm tuyệt đối."
   ],
   [
    "Ba biện pháp có điểm chung gì?",
    [
-    "Ngắn hạn không được ưa",
     "Đều rẻ",
-    "Đều do trung ương quyết"
+    "Đều do trung ương quyết",
+    "Ngắn hạn không được ưa"
    ],
-   0,
+   2,
    "Bài đọc nhấn mạnh cả ba đều không được lòng trong ngắn hạn."
   ],
   [
    "Điền từ: 路修得越宽，车就___。",
    [
-    "越多",
     "越少",
-    "越慢"
+    "越慢",
+    "越多"
    ],
-   0,
+   2,
    "Tiêu đề bài đọc: đường càng rộng, xe càng nhiều."
   ]
  ],

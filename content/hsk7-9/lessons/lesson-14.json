@@ -302,11 +302,11 @@
   "vi": "Báo cáo do một nền tảng tuyển dụng công bố cho thấy năm qua, ba loại vị trí có nhu cầu tăng nhanh nhất đều liên quan đến xử lý dữ liệu: phân tích dữ liệu, vận hành tự động và huấn luyện chăm sóc khách hàng thông minh. Báo cáo cũng chỉ ra yêu cầu về “giao tiếp” và “viết” của ba vị trí này đang tăng, vì kết quả do hệ thống đưa ra cần người giải thích. Nền tảng khuyến nghị người tìm việc đừng chỉ học công cụ, mà còn phải luyện cách trình bày kết luận cho rõ.",
   "question": "Báo cáo khuyến nghị người tìm việc điều gì?",
   "options": [
-   "Chỉ cần học công cụ",
    "Không chỉ học công cụ mà còn luyện trình bày kết luận",
-   "Chỉ cần luyện giao tiếp"
+   "Chỉ cần luyện giao tiếp",
+   "Chỉ cần học công cụ"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "Đoạn nghe nêu rõ khuyến nghị: đừng chỉ học công cụ, mà còn phải luyện cách nói rõ kết luận."
  },
  "reading": {
@@ -340,31 +340,31 @@
   [
    "Tác giả đánh giá kết luận “kỹ năng mềm không bao giờ lỗi thời” thế nào?",
    [
+    "Hoàn toàn sai",
     "Hoàn toàn đúng",
-    "Chỉ đúng một nửa",
-    "Hoàn toàn sai"
+    "Chỉ đúng một nửa"
    ],
-   1,
+   2,
    "Bài đọc nói kết luận này chỉ đúng một nửa, vì kỹ năng mềm gắn với nội dung cụ thể."
   ],
   [
    "Vì sao bàn kỹ năng mềm tách khỏi chuyên môn dễ thành lời rỗng?",
    [
-    "Mỗi tình huống cần cách giao tiếp khác nhau",
     "Kỹ năng mềm không quan trọng",
+    "Mỗi tình huống cần cách giao tiếp khác nhau",
     "Không thể đo lường"
    ],
-   0,
+   1,
    "Ví dụ bác sĩ và kỹ sư cho thấy “giao tiếp” phụ thuộc ngữ cảnh chuyên môn."
   ],
   [
    "Kỹ năng mềm thường hình thành thế nào?",
    [
+    "Qua đọc sách",
     "Trong quá trình làm việc",
-    "Qua nghe giảng",
-    "Qua đọc sách"
+    "Qua nghe giảng"
    ],
-   0,
+   1,
    "Tác giả nêu viết báo cáo, chủ trì họp — hình thành qua thực làm."
   ],
   [
@@ -381,8 +381,8 @@
    "Điền từ: 软技能是专业能力的___。",
    [
     "放大器",
-    "替代品",
-    "障碍"
+    "障碍",
+    "替代品"
    ],
    0,
    "Kết bài: kỹ năng mềm là bộ khuếch đại của năng lực chuyên môn."

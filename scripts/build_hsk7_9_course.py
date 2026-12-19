@@ -29,6 +29,37 @@ TOTAL_WORDS = 5600
 TOTAL_GRAMMAR = 134
 TOTAL_LESSONS = 45
 
+# HSK 7 words whose CVDICT first sense is a place name, surname, or measure-word
+# annotation. Keyed by CTI word ID; glosses authored for this course.
+HSK7_GLOSS_OVERRIDES = {
+    '9675': 'văn; chữ viết; văn hóa',
+    '10430': 'truyện ngụ ngôn',
+    '6240': 'đề phòng; cảnh giác',
+    '8451': 'phê phán; phê bình',
+    '9939': 'hiểu biết; kinh nghiệm rút ra',
+    '7951': 'lập phương; mét khối',
+    '8723': 'trí tuệ cảm xúc (EQ)',
+    '9945': 'mối lo trong lòng; tâm sự',
+    '9626': 'uy tín',
+    '10616': 'chân lý',
+    '10661': 'chính hãng; hợp pháp',
+    '5533': 'phơi sáng; phơi bày',
+    '5414': 'ổn định; yên ổn',
+    '11000': 'quyết định; làm chủ',
+    '6717': 'cao minh; xuất sắc; giỏi',
+    '6179': 'nước ngọt',
+    '9906': 'khá giả; sung túc',
+    '7404': 'khỏe đẹp; thể hình',
+    '8507': 'đồng bằng',
+    '6297': 'tượng điêu khắc',
+    '8497': 'nhà một tầng; nhà trệt',
+    '8215': 'khuôn mặt; diện mạo',
+    '7787': 'uy tín; lời khen của công chúng',
+    '9483': 'đồng chí',
+    '9482': 'đồng nghiệp; người cùng ngành',
+    '10318': 'động cơ',
+}
+
 
 def read_json(path):
     with open(path, encoding='utf-8') as handle:
@@ -172,6 +203,9 @@ NEUTRAL_WORDS = {
     '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
     '商量': 'shāng liang', '明白': 'míng bai', '东西': 'dōng xi', '朋友': 'péng you',
     '时候': 'shí hou', '知道': 'zhī dao', '认识': 'rèn shi', '喜欢': 'xǐ huan',
+    '觉得': 'jué de', '记得': 'jì de', '懂得': 'dǒng de', '晓得': 'xiǎo de',
+    '舍得': 'shě de', '使得': 'shǐ de', '显得': 'xiǎn de', '免得': 'miǎn de',
+    '懒得': 'lǎn de',
 }
 
 TONE_MARKS = {
@@ -461,7 +495,14 @@ def main():
                 'vi': item['examples'][0]['vi'],
                 'examples': [{'zh': ex['zh'], 'py': ex['pinyin'], 'vi': ex['vi']} for ex in item['examples'][:3]],
             })
+        # HSK 7 (C1, lessons 1-15) carries part of speech; HSK 8-9 (lessons 16-45) keep their existing four-field shape.
         words = [[entry['id'], entry['headword'], entry['pinyin'], entry['vi']] for entry in lesson['_words']]
+        if lesson['n'] <= 15:
+            for word, entry in zip(words, lesson['_words']):
+                word.append(entry.get('pos', ''))
+                override = HSK7_GLOSS_OVERRIDES.get(str(word[0]))
+                if override:
+                    word[3] = override
         word_sources = [{
             'id': entry['id'],
             'type': 'CTI' if entry['glossSource'] in ('BVT', 'CVDICT') else 'SUPPLEMENT',

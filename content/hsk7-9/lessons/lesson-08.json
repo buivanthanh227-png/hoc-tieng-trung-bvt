@@ -13,8 +13,6 @@
   "湿地",
   "耕地",
   "水源",
-  "能耗",
-  "整治",
   "遵循"
  ],
  "grammarIds": [
@@ -302,11 +300,11 @@
   "vi": "Ba năm trước, vùng đất ngập nước này còn là ao cá bị san lấp. Chính quyền địa phương đầu tư hai mươi triệu tệ, tháo dỡ công trình vi phạm, dẫn nước từ thượng nguồn trở lại và mời dân làng làm người tuần tra. Dữ liệu quan trắc cho thấy số loài chim tăng từ hai mươi bảy lên sáu mươi bốn, chất lượng nước từ loại bốn lên loại ba. Tuy vậy, chuyên gia cũng nhắc: phục hồi đất ngập nước không phải công trình một lần, nếu thượng nguồn tiếp tục xả thải, nỗ lực nhiều năm có thể bị phá hủy trong vài tháng.",
   "question": "Chuyên gia nhấn mạnh điều gì?",
   "options": [
-   "Phục hồi cần duy trì lâu dài, nguồn xả thải thượng nguồn có thể phá hủy thành quả",
    "Số loài chim vẫn còn ít",
-   "Kinh phí đầu tư quá thấp"
+   "Kinh phí đầu tư quá thấp",
+   "Phục hồi cần duy trì lâu dài, nguồn xả thải thượng nguồn có thể phá hủy thành quả"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: phục hồi không phải việc một lần, nếu thượng nguồn tiếp tục xả thải thì thành quả có thể mất trong vài tháng."
  },
  "reading": {
@@ -341,40 +339,40 @@
    "Tác giả đánh giá cách nói “bảo vệ môi trường thì phải làm chậm phát triển” thế nào?",
    [
     "Hoàn toàn đúng",
-    "Đặt hai việc đối lập nhau nên không đứng vững",
-    "Quá cấp tiến"
+    "Quá cấp tiến",
+    "Đặt hai việc đối lập nhau nên không đứng vững"
    ],
-   1,
+   2,
    "Bài đọc nói cách nói này đối lập hai việc và không chịu nổi sự xem xét."
   ],
   [
    "Đóng cửa doanh nghiệp xả thải lén có hệ quả ngắn hạn nào?",
    [
-    "Giảm thuế và việc làm",
     "Tăng chất lượng nước ngay lập tức",
+    "Giảm thuế và việc làm",
     "Tăng đầu tư"
    ],
-   0,
+   1,
    "Bài đọc nêu ngắn hạn sẽ giảm thuế và việc làm, đó là chi phí phải cân nhắc."
   ],
   [
    "Vì sao trước đây thấy “xử lý không đáng”?",
    [
+    "Vì cư dân không ủng hộ",
     "Vì chi phí bên ngoài chưa được tính vào chi phí doanh nghiệp",
-    "Vì quan trắc quá đắt",
-    "Vì cư dân không ủng hộ"
+    "Vì quan trắc quá đắt"
    ],
-   0,
+   1,
    "Tác giả giải thích chi phí bên ngoài không được tính nên lợi ích bị đánh giá thấp."
   ],
   [
    "Theo tác giả, mấu chốt của phát triển bền vững là gì?",
    [
-    "Yêu cầu mọi người cao thượng",
     "Thiết kế cơ chế để người gây ô nhiễm trả giá",
-    "Dừng phát triển"
+    "Dừng phát triển",
+    "Yêu cầu mọi người cao thượng"
    ],
-   1,
+   0,
    "Bài đọc nhấn mạnh cơ chế: người gây ô nhiễm trả giá, người bảo vệ được hưởng lợi."
   ],
   [
