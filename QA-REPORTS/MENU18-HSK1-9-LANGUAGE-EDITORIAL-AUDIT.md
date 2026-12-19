@@ -2,8 +2,10 @@
 
 - Ngày: 2026-12-19
 - Nhánh: `audit/menu18-hsk1-9-language-editorial`
+- Pull Request: [#139](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/pull/139)
 - Gốc: `origin/main` @ `39eb474` (Merge HSK 6-9 audit integration, V43.0)
 - Commit dữ liệu và kiểm thử: `b47bc6e6fb74b7f9992ac56f63ed62aee3863085`
+- Commit báo cáo: `f69f964bd376cc0de06a28979084fd99d745938c`
 - Phạm vi: Menu 18 — **GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)**, HSK 1–6 và HSK 7–9 (C1/C2/C3)
 - Phiên bản ứng dụng: giữ nguyên **V43.0**. Menu 18 không có phiên bản riêng.
 - Ngoài phạm vi: không thiết kế lại giao diện, không đổi schema Supabase, không đổi dữ liệu CTI gốc, không triển khai production.
