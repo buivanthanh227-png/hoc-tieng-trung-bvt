@@ -307,9 +307,9 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C1/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C2/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C3/);
-  assert.match(ui.levelBox.innerHTML, /Bài 1–15 · 1\.868 từ/);
-  assert.match(ui.levelBox.innerHTML, /Bài 16–30 · 1\.867 từ/);
-  assert.match(ui.levelBox.innerHTML, /Bài 31–45 · 1\.865 từ/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.868 từ vựng · 50 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.867 từ vựng · 45 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.865 từ vựng · 39 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
 
   for (const [level, start, end] of GROUPS) {
     ui.click({ level });
