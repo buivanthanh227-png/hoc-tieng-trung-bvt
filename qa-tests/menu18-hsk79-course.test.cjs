@@ -97,8 +97,10 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
 
 test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', () => {
   assert.ok(script.includes("function levelLabel(n){const config=HSK_COURSE_CONFIG[n];return config&&config.sourceLevel?'HSK 7–9 · '+config.code:'HSK '+n;}"));
-  assert.ok(script.includes("config&&config.range?'Bài '+config.range[0]+'–'+config.range[1]+' · '+config.total.toLocaleString('vi-VN')+' từ'"));
-  assert.ok(script.includes("config.totalLessons?config.totalLessons+' bài · '+config.total.toLocaleString('vi-VN')+' từ vựng'"));
+  assert.ok(script.includes('function levelMeta(n){'));
+  assert.ok(script.includes("config?config.total.toLocaleString('vi-VN')+' từ vựng':''"));
+  assert.ok(script.includes("stats.reading+' bài đọc'"));
+  assert.ok(script.includes("stats.listening+' bài nghe'"));
   assert.ok(script.includes("const levelTag=config.sourceLevel?'HSK 7–9':'HSK'+n;"));
   assert.ok(script.includes('course-group-note'));
   assert.ok(!script.includes('không phải cấp độ chính thức'), 'the explanatory notice must not be injected into the website UI');
@@ -106,6 +108,19 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
   assert.ok(!script.includes('Giai đoạn '), 'phase headings are replaced by three separate levels');
   assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=rawLevel==='7-9'?'HSK 7–9':'HSK'+level"));
   assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"));
+});
+
+test('C1, C2 and C3 summaries match the grammar and exercises in each 15-lesson range', () => {
+  for (const [level, start, end, grammarCount, code] of [[7, 1, 15, 50, 'C1'], [8, 16, 30, 45, 'C2'], [9, 31, 45, 39, 'C3']]) {
+    const lessons = course.lessons.filter(row => row.n >= start && row.n <= end);
+    assert.equal(lessons.length, 15, code + ' lesson count');
+    assert.equal(lessons.filter(row => row.reading).length, 15, code + ' reading count');
+    assert.equal(lessons.filter(row => row.listening).length, 15, code + ' listening count');
+    assert.equal(lessons.reduce((total, row) => total + row.dialogues.length, 0), 45, code + ' dialogue count');
+    const grammarIds = new Set(lessons.flatMap(row => row.grammar.map(item => item.id)));
+    assert.equal(grammarIds.size, grammarCount, code + ' unique grammar ID count');
+    assert.ok(script.includes("'" + level + "':{grammar:'" + grammarCount + " cấu trúc trong nhóm học',reading:15,listening:15,dialogues:45}"));
+  }
 });
 
 test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', () => {
@@ -140,13 +155,13 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-compact-level-nav-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-compact-level-nav-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-level-content-stats-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-level-content-stats-a'));
   assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-level-nav-hsk3-audit-20261219a'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-level-content-stats-20261219a'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
@@ -292,9 +307,9 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C1/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C2/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C3/);
-  assert.match(ui.levelBox.innerHTML, /Bài 1–15 · 1\.868 từ/);
-  assert.match(ui.levelBox.innerHTML, /Bài 16–30 · 1\.867 từ/);
-  assert.match(ui.levelBox.innerHTML, /Bài 31–45 · 1\.865 từ/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.868 từ vựng · 50 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.867 từ vựng · 45 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.865 từ vựng · 39 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
 
   for (const [level, start, end] of GROUPS) {
     ui.click({ level });
