@@ -1,0 +1,467 @@
+{
+ "n": 35,
+ "phase": 3,
+ "title": "一条街上的五种口音",
+ "vi": "Năm giọng nói trên một con phố",
+ "theme": "Di cư · đa dạng văn hóa · thích nghi · hòa nhập · chính sách hỗ trợ",
+ "domains": [
+  "社会",
+  "文化",
+  "人口"
+ ],
+ "keyWords": [
+  "容忍",
+  "容貌",
+  "阵容",
+  "庸俗",
+  "取而代之",
+  "一举一动"
+ ],
+ "grammarIds": [
+  569,
+  570,
+  571
+ ],
+ "vocabularyIds": [
+  "8841",
+  "8169",
+  "8838",
+  "8843",
+  "10625",
+  "10358",
+  "8749",
+  "9364",
+  "10208",
+  "10219",
+  "8840",
+  "10627",
+  "10633",
+  "7926",
+  "7939",
+  "7962",
+  "7963",
+  "7964",
+  "7965",
+  "7968",
+  "7970",
+  "7971",
+  "7974",
+  "7977",
+  "7982",
+  "7988",
+  "7990",
+  "7993",
+  "7995",
+  "7999",
+  "8004",
+  "8007",
+  "8011",
+  "8012",
+  "8016",
+  "8017",
+  "8020",
+  "8022",
+  "8023",
+  "8026",
+  "8028",
+  "8029",
+  "8033",
+  "8034",
+  "8047",
+  "8066",
+  "8074",
+  "8078",
+  "8079",
+  "8080",
+  "8091",
+  "8097",
+  "8098",
+  "8103",
+  "8104",
+  "8105",
+  "8108",
+  "8109",
+  "8110",
+  "8119",
+  "8120",
+  "8121",
+  "8122",
+  "8123",
+  "8124",
+  "8125",
+  "8128",
+  "8131",
+  "8133",
+  "8135",
+  "8136",
+  "8138",
+  "8140",
+  "8141",
+  "8143",
+  "8145",
+  "8146",
+  "8148",
+  "8152",
+  "8153",
+  "8154",
+  "8155",
+  "8156",
+  "8157",
+  "8158",
+  "8161",
+  "8167",
+  "8168",
+  "8173",
+  "8181",
+  "8183",
+  "8184",
+  "8186",
+  "8188",
+  "8189",
+  "8191",
+  "8192",
+  "8197",
+  "8204",
+  "8205",
+  "8211",
+  "8212",
+  "8226",
+  "8227",
+  "8236",
+  "8237",
+  "8238",
+  "8253",
+  "8256",
+  "8259",
+  "8260",
+  "8261",
+  "8262",
+  "8264",
+  "8268",
+  "8269",
+  "8272",
+  "8274",
+  "8278",
+  "8281",
+  "8286",
+  "8289",
+  "8290",
+  "8295"
+ ],
+ "goals": [
+  "Phân biệt “di cư”, “dịch chuyển”, “thích nghi” và “hòa nhập”.",
+  "Đọc hiểu bài phân tích cả thách thức và lợi ích của xã hội đa dạng.",
+  "Phân tích bốn rào cản: ngôn ngữ, chứng chỉ nghề, nhà ở, định kiến.",
+  "Viết đề xuất chính sách hỗ trợ hòa nhập ở cấp thành phố.",
+  "Thảo luận có phản biện, tránh khái quát hóa về nhóm người."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“少”",
+   "note": "少 đọc shǎo khi nghĩa “ít” (减少, 少数), đọc shào khi nghĩa “trẻ” (少年, 少校). Câu dưới đây là shǎo.",
+   "zh": "新社区里老人不少，会说普通话的志愿者却很少。",
+   "vi": "Trong khu mới không ít người già, nhưng tình nguyện viên nói được tiếng Phổ thông lại rất ít."
+  },
+  {
+   "term": "多音字“强”",
+   "note": "强 đọc qiáng khi nghĩa “mạnh” (强调, 强大), đọc qiǎng khi nghĩa “gắng, ép” (勉强, 强求), đọc jiàng khi nghĩa “cứng đầu”. Câu dưới đây là qiǎng.",
+   "zh": "融入不等于勉强改变自己。",
+   "vi": "Hòa nhập không đồng nghĩa với gắng gượng thay đổi bản thân."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“文化适应” ngắt 2+2, trọng âm rơi vào 适应; “社会融合” ngắt 2+2, trọng âm rơi vào 融合. Đọc sai nhịp dễ nghe thành “văn hóa thích ứng” và “xã hội dung hợp” lẫn nhau.",
+   "zh": "文化适应和社会融合，是两个不同的过程。",
+   "vi": "Thích nghi văn hóa và hòa nhập xã hội là hai quá trình khác nhau."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "楼道会议：声音太大还是墙太薄",
+   "lines": [
+    [
+     "住户甲",
+     "楼上每天很晚还在做饭，味道和声音都影响休息。",
+     "Nhà trên khuya vẫn nấu ăn, mùi và tiếng đều ảnh hưởng nghỉ ngơi."
+    ],
+    [
+     "住户乙",
+     "我们下班晚，回家才做饭。不是故意吵。",
+     "Chúng tôi tan làm muộn, về nhà mới nấu. Không cố ý gây ồn."
+    ],
+    [
+     "物业",
+     "这栋楼隔音本来就差，十点以后的动静确实容易传。",
+     "Tòa nhà này cách âm vốn kém, động tĩnh sau mười giờ dễ truyền."
+    ],
+    [
+     "住户甲",
+     "那能不能定个时间？十点以后尽量安静。",
+     "Vậy có thể định giờ không? Sau mười giờ cố gắng yên tĩnh."
+    ],
+    [
+     "住户乙",
+     "可以，我们改用电饭锅提前做好。",
+     "Được, chúng tôi chuyển sang nồi cơm điện nấu trước."
+    ],
+    [
+     "物业",
+     "我也安排加装门缝条，两边都让一步。",
+     "Tôi cũng cho lắp gioăng cửa, hai bên mỗi bên nhường một bước."
+    ],
+    [
+     "住户甲",
+     "幸亏说开了，不然我还以为他们不在乎。",
+     "May mà nói rõ, không thì tôi còn tưởng họ không quan tâm."
+    ]
+   ]
+  },
+  {
+   "title": "家长会：孩子的口音被笑了",
+   "lines": [
+    [
+     "家长",
+     "孩子在学校因为口音被同学笑，回家不肯说话。",
+     "Con tôi ở trường bị bạn cười vì giọng nói, về nhà không chịu nói."
+    ],
+    [
+     "老师",
+     "这件事我们知道了，已经在班上谈过。",
+     "Việc này chúng tôi đã biết, đã nói chuyện trong lớp."
+    ],
+    [
+     "家长",
+     "谈一次够吗？",
+     "Nói một lần có đủ không?"
+    ],
+    [
+     "老师",
+     "不够。我们准备做三件事：班会讨论、小组合作、请家长来介绍家乡。",
+     "Không đủ. Chúng tôi chuẩn bị làm ba việc: thảo luận lớp, làm việc nhóm, mời phụ huynh giới thiệu quê hương."
+    ],
+    [
+     "家长",
+     "会不会反而让孩子更突出？",
+     "Có khiến con tôi nổi bật hơn không?"
+    ],
+    [
+     "老师",
+     "看怎么组织。若是当作“展示差异”，会突出；若是当作“每个人都有口音”，就不会。",
+     "Tùy cách tổ chức. Nếu coi là “trưng bày khác biệt” thì sẽ nổi bật; nếu coi là “ai cũng có giọng” thì không."
+    ],
+    [
+     "家长",
+     "那我愿意来讲一次。",
+     "Vậy tôi sẵn sàng đến nói một lần."
+    ]
+   ]
+  },
+  {
+   "title": "服务窗口：办证为什么卡住",
+   "lines": [
+    [
+     "办事人",
+     "我在这里住了六年，办居住证还要老家的证明。",
+     "Tôi sống ở đây sáu năm, làm giấy cư trú vẫn cần chứng nhận từ quê."
+    ],
+    [
+     "窗口人员",
+     "系统里查不到你的社保记录，所以要走人工核验。",
+     "Hệ thống không tra được hồ sơ bảo hiểm của anh, nên phải xác minh thủ công."
+    ],
+    [
+     "办事人",
+     "我一直在小公司打工，没交社保。",
+     "Tôi làm ở công ty nhỏ, không đóng bảo hiểm."
+    ],
+    [
+     "窗口人员",
+     "那可以用租房合同、工资流水、邻居证明替代。",
+     "Vậy có thể dùng hợp đồng thuê nhà, sao kê lương, xác nhận của hàng xóm thay thế."
+    ],
+    [
+     "办事人",
+     "这些我都有。",
+     "Những thứ đó tôi đều có."
+    ],
+    [
+     "窗口人员",
+     "材料齐了，五个工作日出证。",
+     "Đủ hồ sơ, năm ngày làm việc có giấy."
+    ],
+    [
+     "办事人",
+     "纵使手续麻烦，能办下来就好。",
+     "Dù thủ tục phiền, làm được là tốt rồi."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市民政局公布，今年将在十个社区试点“新市民服务站”，提供语言培训、就业咨询和法律援助。服务站每周开放六天，居民可就近预约，不需要提供户籍证明。民政局表示，服务站的工作人员中有一半来自新市民群体，便于用多种方言沟通。",
+  "vi": "Sở dân chính thành phố công bố: năm nay sẽ thí điểm “trạm phục vụ cư dân mới” ở mười khu phố, cung cấp đào tạo ngôn ngữ, tư vấn việc làm và trợ giúp pháp lý. Trạm mở sáu ngày mỗi tuần, người dân có thể đặt lịch gần nhà, không cần cung cấp chứng nhận hộ khẩu. Sở dân chính cho biết một nửa nhân viên trạm đến từ nhóm cư dân mới, thuận tiện giao tiếp bằng nhiều phương ngữ.",
+  "question": "Trạm phục vụ cư dân mới cung cấp gì?",
+  "options": [
+   "Đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý",
+   "Cấp nhà ở miễn phí",
+   "Cấp giấy phép lao động"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe liệt kê ba dịch vụ: đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý."
+ },
+ "reading": {
+  "title": "融合不是消失",
+  "zh": "讨论移民和城市融合时，最常见的误解是把“融合”等同于“变得和别人一样”。如果融合意味着放弃母语、饮食和习惯，那它就不是融合，而是消失。更合理的理解是：融合指一个人能够平等地使用公共服务、进入劳动力市场、参与社区事务，同时保留自己的文化背景。按这个标准看，障碍主要有四类。第一是语言。语言不通，连挂号、报警都困难。第二是资格认证。很多人的技能在本国有效，到了新地方却要重新考证。第三是住房。租房市场的信息不对称，让新来者更容易被高价或劣质房源困住。第四是偏见。偏见不一定表现为冲突，更多时候表现为“不带你玩”。这四类障碍，靠个人努力很难全部跨过，需要政策配合：免费语言课、资格互认、租房信息平台、社区活动。所幸，这些措施的成本并不高，收益却很实在：劳动力供给更稳定，社区更有活力，代际之间的隔阂也会减少。",
+  "vi": "Khi bàn về di cư và hòa nhập đô thị, hiểu nhầm phổ biến nhất là coi “hòa nhập” đồng nghĩa với “trở nên giống người khác”. Nếu hòa nhập nghĩa là từ bỏ tiếng mẹ đẻ, ẩm thực và thói quen, thì đó không phải hòa nhập mà là biến mất. Cách hiểu hợp lý hơn là: hòa nhập nghĩa là một người có thể sử dụng dịch vụ công bình đẳng, bước vào thị trường lao động, tham gia việc cộng đồng, đồng thời giữ được nền văn hóa của mình. Theo tiêu chuẩn này, rào cản có bốn loại. Thứ nhất là ngôn ngữ. Không thông ngôn ngữ, đến đăng ký khám hay báo cảnh sát cũng khó. Thứ hai là công nhận trình độ. Nhiều người có kỹ năng có hiệu lực ở nước mình, đến nơi mới lại phải thi lại chứng chỉ. Thứ ba là nhà ở. Thông tin thuê nhà không cân xứng khiến người mới dễ bị kẹt với giá cao hoặc nhà kém chất lượng. Thứ tư là định kiến. Định kiến không nhất thiết biểu hiện thành xung đột, thường chỉ là “không rủ chơi”. Bốn rào cản này khó vượt qua chỉ bằng nỗ lực cá nhân, cần chính sách đồng hành: lớp ngôn ngữ miễn phí, công nhận chứng chỉ lẫn nhau, nền tảng thông tin thuê nhà, hoạt động cộng đồng. May mắn là chi phí các biện pháp này không cao, lợi ích lại thực: nguồn lao động ổn định hơn, cộng đồng có sức sống hơn, khoảng cách giữa các thế hệ cũng giảm."
+ },
+ "recall": [
+  [
+   "khoan dung, chịu đựng",
+   "容忍"
+  ],
+  [
+   "dung mạo, ngoại hình",
+   "容貌"
+  ],
+  [
+   "đội hình, dàn",
+   "阵容"
+  ],
+  [
+   "tầm thường, thô tục",
+   "庸俗"
+  ],
+  [
+   "thay thế",
+   "取而代之"
+  ]
+ ],
+ "quiz": [
+  [
+   "Hiểu nhầm phổ biến nhất về hòa nhập là gì?",
+   [
+    "Đồng nghĩa với trở nên giống người khác",
+    "Là học ngôn ngữ",
+    "Là đổi nghề"
+   ],
+   0,
+   "Bài đọc mở đầu bằng hiểu nhầm này."
+  ],
+  [
+   "Rào cản nào KHÔNG được nêu?",
+   [
+    "Ngôn ngữ",
+    "Công nhận trình độ",
+    "Thời tiết"
+   ],
+   2,
+   "Bốn rào cản là ngôn ngữ, chứng chỉ, nhà ở, định kiến."
+  ],
+  [
+   "Định kiến thường biểu hiện thế nào?",
+   [
+    "Không rủ chơi",
+    "Bạo lực",
+    "Luật pháp"
+   ],
+   0,
+   "Bài đọc nói “không nhất thiết thành xung đột”."
+  ],
+  [
+   "Biện pháp nào được đề xuất?",
+   [
+    "Lớp ngôn ngữ miễn phí, công nhận chứng chỉ",
+    "Hạn chế nhập cư",
+    "Tăng giá thuê"
+   ],
+   0,
+   "Bài đọc liệt kê bốn biện pháp."
+  ],
+  [
+   "Điền từ: 融合不是消失，而是能够平等使用公共服务，同时保留自己的___。",
+   [
+    "文化背景",
+    "户籍",
+    "收入"
+   ],
+   0,
+   "Bài đọc định nghĩa hòa nhập."
+  ]
+ ],
+ "writing": [
+  "融",
+  "合",
+  "迁",
+  "移",
+  "多",
+  "元"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字，为一座城市提出“新市民融入计划”：目标、三项措施、成本、评估指标。",
+  "requirements": [
+   "Mục tiêu có số",
+   "Ba biện pháp ứng với ba rào cản",
+   "Có chi phí và nguồn",
+   "Có chỉ số đánh giá"
+  ],
+  "outline": [
+   "Vấn đề: ngôn ngữ, chứng chỉ, thông tin nhà ở",
+   "Mục tiêu 2 năm",
+   "Biện pháp 1: lớp tiếng miễn phí",
+   "Biện pháp 2: công nhận chứng chỉ",
+   "Biện pháp 3: trạm tư vấn một cửa",
+   "Chỉ số: tỉ lệ tham gia, tỉ lệ có việc"
+  ],
+  "modelZh": "目标：两年内让新市民的语言培训覆盖率达到六成，就业率提高十个百分点。第一，在十个社区开设免费语言课，每周两次，晚间和周末各一班，方便上班族。第二，与行业协会合作，建立技能认证互认清单，先覆盖护理、焊接、烹饪三个工种。第三，设一站式服务站，提供租房信息、法律咨询和子女入学指引。成本方面，语言课由市财政承担，认证互认由行业协会分担，服务站与现有社区中心合用场地。评估指标有三个：培训参与率、认证通过率、稳定就业率。每半年公布一次，接受社区监督。",
+  "modelVi": "Mục tiêu: trong hai năm đưa tỉ lệ bao phủ đào tạo ngôn ngữ cho cư dân mới lên sáu mươi phần trăm, tỉ lệ có việc làm tăng mười điểm phần trăm. Thứ nhất, mở lớp ngôn ngữ miễn phí ở mười khu phố, mỗi tuần hai buổi, một lớp buổi tối và một lớp cuối tuần, thuận cho người đi làm. Thứ hai, phối hợp với hiệp hội ngành nghề, lập danh mục công nhận chứng chỉ lẫn nhau, trước mắt gồm điều dưỡng, hàn, nấu ăn. Thứ ba, lập trạm phục vụ một cửa, cung cấp thông tin thuê nhà, tư vấn pháp lý và hướng dẫn nhập học cho con. Về chi phí, lớp ngôn ngữ do ngân sách thành phố chịu, công nhận chứng chỉ do hiệp hội chia sẻ, trạm dùng chung địa điểm với trung tâm cộng đồng hiện có. Chỉ số đánh giá có ba: tỉ lệ tham gia đào tạo, tỉ lệ đạt chứng chỉ, tỉ lệ việc làm ổn định. Công bố nửa năm một lần, chịu giám sát của cộng đồng.",
+  "criteria": [
+   "Mục tiêu có số",
+   "Ba biện pháp ứng ba rào cản",
+   "Chi phí có nguồn",
+   "Ba chỉ số",
+   "Dùng đúng 幸亏……不然…… hoặc 纵使……也……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "一座城市是否包容，不看它办了几场文化节，而看新来的人能不能顺利挂号、租房、送孩子上学。",
+   "vi": "Một thành phố có bao dung hay không không nhìn vào việc nó tổ chức mấy lễ hội văn hóa, mà nhìn vào việc người mới đến có đăng ký khám, thuê nhà, đưa con đi học thuận lợi hay không.",
+   "notes": [
+    "“不看……而看……” giữ cấu trúc đối lập.",
+    "Ba động từ “挂号、租房、送孩子上学” dịch song song.",
+    "“包容” dịch “bao dung”, không dùng “khoan hồng”.",
+    "Giữ nhịp liệt kê như bản gốc."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Đa dạng không phải là vấn đề cần giải quyết, mà là nguồn lực cần sử dụng.",
+   "zh": "多样性不是需要解决的问题，而是需要利用的资源。",
+   "notes": [
+    "“không phải…… mà là……” giữ cấu trúc.",
+    "“nguồn lực” dịch 资源.",
+    "Hai vế “giải quyết / sử dụng” đối xứng.",
+    "Giữ nhịp ngắn, dứt khoát."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“新市民应该适应本地文化，还是本地社会应该更包容？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "适应",
+   "包容",
+   "语言",
+   "社区",
+   "权利"
+  ],
+  "modelZh": "我的立场是：两方面都要，但主要责任在接收方。第一，个人需要做基本适应，比如学语言、了解规则，这是参与公共生活的前提。第二，接收方的责任更大，因为规则、服务和话语权都在本地社会手里，单靠个人努力无法改变。反过来看，如果把融合全推给新来者，结果往往是他们退回同乡圈，社区反而更分裂。因此我提出一个条件：公共信息必须提供多语言版本，社区活动必须主动邀请新居民参与，学校和企业要设立反歧视的投诉渠道。做到这些，适应才有意义。",
+  "modelVi": "Lập trường của tôi là: cần cả hai phía, nhưng trách nhiệm chính thuộc bên tiếp nhận. Thứ nhất, cá nhân cần thích nghi cơ bản, như học ngôn ngữ, hiểu quy tắc, đây là tiền đề tham gia đời sống công. Thứ hai, trách nhiệm của bên tiếp nhận lớn hơn, vì quy tắc, dịch vụ và tiếng nói đều nằm trong tay xã hội bản địa, nỗ lực cá nhân không thể thay đổi. Nhìn ngược lại, nếu đẩy hết hòa nhập về phía người mới, kết quả thường là họ rút về vòng người đồng hương, cộng đồng càng chia rẽ. Vì thế tôi nêu một điều kiện: thông tin công phải có bản đa ngôn ngữ, hoạt động cộng đồng phải chủ động mời cư dân mới, trường học và doanh nghiệp phải lập kênh khiếu nại về phân biệt đối xử. Làm được vậy, thích nghi mới có nghĩa.",
+  "criteria": [
+   "Lập trường phân chia trách nhiệm",
+   "Hai lý do độc lập",
+   "Phản ví dụ về đẩy hết cho người mới",
+   "Điều kiện ba yếu tố",
+   "Dùng đúng 因……故…… hoặc 纵然……也……"
+  ]
+ }
+}
