@@ -10,7 +10,7 @@
   "科技"
  ],
  "keyWords": [
-  "存款",
+  "存折",
   "债券",
   "赤字",
   "透支",
@@ -58,9 +58,9 @@
   7713,
   7714,
   7836,
-  7901,
+  7071,
   8127,
-  8481,
+  9507,
   8530,
   8587,
   8651,
@@ -82,7 +82,7 @@
   9155,
   9157,
   9158,
-  9160,
+  6336,
   9301,
   9303,
   9498,
@@ -98,7 +98,7 @@
   10075,
   10354,
   10356,
-  10375,
+  7715,
   10572,
   10709,
   10710,
@@ -118,7 +118,7 @@
   6330,
   6331,
   6332,
-  6361,
+  10543,
   6452,
   6546,
   6547,
@@ -182,7 +182,7 @@
     [
      "客户",
      "这款产品写着年化收益百分之五，比存款高多了。",
-     "Sản phẩm này ghi lợi suất năm năm phần trăm, cao hơn tiền gửi nhiều."
+     "Sản phẩm này ghi lợi suất hằng năm là năm phần trăm, cao hơn tiền gửi nhiều."
     ],
     [
      "理财经理",
@@ -207,7 +207,7 @@
     [
      "理财经理",
      "历史数据里，同类产品一年最差跌过百分之八。您能不能接受？",
-     "Trong dữ liệu lịch sử, sản phẩm cùng loại có năm giảm tệ nhất tám phần trăm. Anh có chấp nhận được không?"
+     "Trong dữ liệu lịch sử, có năm sản phẩm cùng loại giảm tệ nhất tới tám phần trăm. Anh có chấp nhận được không?"
     ],
     [
      "客户",
@@ -217,7 +217,7 @@
     [
      "理财经理",
      "还别说，一半是个稳妥的开始。",
-     "Nói thật, mua một nửa là khởi đầu ổn đấy."
+     "Nói không ngờ, mua một nửa là khởi đầu ổn đấy."
     ]
    ]
   },
@@ -321,8 +321,8 @@
  },
  "recall": [
   [
-   "tiền gửi",
-   "存款"
+   "sổ tiết kiệm",
+   "存折"
   ],
   [
    "trái phiếu",
@@ -467,5 +467,8 @@
    "Biện pháp có ba mức cụ thể",
    "Dùng đúng 不是……而是…… hoặc 反过来看"
   ]
+ },
+ "pinyinOverrides": {
+  "部分": "bù fen"
  }
 }

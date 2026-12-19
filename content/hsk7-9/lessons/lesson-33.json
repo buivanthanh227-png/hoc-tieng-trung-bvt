@@ -307,11 +307,11 @@
   "vi": "Ủy ban đạo đức thành phố lấy ý kiến công khai về quy tắc phân bổ nguồn lực bệnh viện. Tranh cãi tập trung ở “tuổi tác có thể làm tiêu chí ưu tiên hay không”. Ủy ban cho biết mọi tiêu chí đều phải công khai, giải thích được, và giữ kênh khiếu nại từng trường hợp, tránh để quy tắc thành ngưỡng lạnh lùng. Thời gian lấy ý kiến là ba mươi ngày, người dân có thể gửi ý kiến qua trang chính thức hoặc điện thoại.",
   "question": "Ủy ban yêu cầu gì với mọi tiêu chí?",
   "options": [
-   "Công khai, giải thích được, có kênh khiếu nại",
    "Chỉ dùng tuổi tác",
-   "Giữ bí mật để tránh tranh cãi"
+   "Giữ bí mật để tránh tranh cãi",
+   "Công khai, giải thích được, có kênh khiếu nại"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ ba yêu cầu: công khai, giải thích được, có kênh khiếu nại."
  },
  "reading": {
@@ -355,21 +355,21 @@
   [
    "Ba câu hỏi hữu ích KHÔNG gồm câu nào?",
    [
+    "Đối phương là người thế nào",
     "Dựa trên nguyên tắc nào",
-    "Dự đoán hậu quả gì",
-    "Đối phương là người thế nào"
+    "Dự đoán hậu quả gì"
    ],
-   2,
+   0,
    "Ba câu là nguyên tắc, hậu quả, điều kiện đổi ý."
   ],
   [
    "Triết học ở đây làm gì?",
    [
-    "Cung cấp cách truy vấn",
     "Đưa đáp án chuẩn",
-    "Kết thúc tranh luận"
+    "Kết thúc tranh luận",
+    "Cung cấp cách truy vấn"
    ],
-   0,
+   2,
    "Bài đọc nêu rõ."
   ],
   [
@@ -385,11 +385,11 @@
   [
    "Điền từ: 有些选择无论怎么做，都要___。",
    [
+    "避免争议",
     "承担代价",
-    "得到奖励",
-    "避免争议"
+    "得到奖励"
    ],
-   0,
+   1,
    "Bài đọc nói “phải trả giá”."
   ]
  ],

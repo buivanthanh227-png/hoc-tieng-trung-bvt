@@ -109,7 +109,7 @@
   6058,
   6059,
   6060,
-  6062,
+  6226,
   6068,
   6069,
   6071,
@@ -238,7 +238,7 @@
     [
      "法律组",
      "我们要看程序：禁摩依据哪一条，是否经过听证，救济渠道是什么。",
-     "Nhóm pháp lý: xem thủ tục: căn cứ điều nào, có qua điều trần không, kênh cứu济 là gì."
+     "Nhóm pháp lý: xem thủ tục: căn cứ điều nào, có qua điều trần không, kênh cứu trợ là gì."
     ],
     [
      "社会组",
@@ -328,7 +328,7 @@
  "reading": {
   "title": "案例不是用来证明你早就想好的结论",
   "zh": "案例分析最常见的失败，是把案例当成例证：先有结论，再挑材料。这样的分析看起来很顺，其实经不起追问。好的案例分析，至少要过三关。第一关是事实关：把“发生了什么”和“应该怎么办”分开。前者只能有证据，后者可以有立场。第二关是角度关：同一件事，从经济、法律、社会、技术四个角度分别看，结论往往不同。把四个结论放在一起，你才会发现，所谓的“最优方案”其实是一组取舍。第三关是反方关：替对方把话说到最强，再回应。如果只能回应一个弱版本的反方，说明你还没有真正理解问题。这三关都不容易，因为它们都要求人先怀疑自己。而人天生喜欢证明自己。所以说，案例分析训练的与其说是写作，不如说是克制：克制自己不要急着赢。有何捷径？没有。有什么速成的方法？也没有。唯一的办法是一次一次地复盘，直到你习惯在结论后面加上那句“如果……就……” 。",
-  "vi": "Thất bại phổ biến nhất của phân tích tình huống là biến tình huống thành dẫn chứng: có kết luận trước, rồi chọn tài liệu sau. Cách phân tích như vậy trông rất trôi chảy, thực ra không chịu được truy vấn. Phân tích tốt tối thiểu phải qua ba cửa. Cửa thứ nhất là cửa sự thật: tách “đã xảy ra gì” khỏi “nên làm gì”. Cái trước chỉ có thể có chứng cứ, cái sau có thể có lập trường. Cửa thứ hai là cửa góc nhìn: cùng một việc, nhìn từ kinh tế, pháp lý, xã hội, kỹ thuật, kết luận thường khác nhau. Đặt bốn kết luận cạnh nhau, bạn mới thấy cái gọi là “phương án tối ưu” thực ra là một nhóm đánh đổi. Cửa thứ ba là cửa phản biện: nói hộ đối phương đến mức mạnh nhất, rồi mới phản hồi. Nếu chỉ phản hồi được một phiên bản yếu của phía đối lập, nghĩa là bạn chưa thực sự hiểu vấn đề. Ba cửa này đều không dễ, vì chúng đều đòi người ta nghi ngờ chính mình. Mà con người vốn thích chứng minh mình đúng. Vì thế, phân tích tình huống rèn luyện, nói cho cùng, không phải viết lách mà là tiết chế: tiết chế việc vội thắng. Có đường tắt nào không? Không. Có cách học nhanh nào không? Cũng không. Cách duy nhất là rà soát hết lần này đến lần khác, cho đến khi bạn quen thêm vào sau kết luận câu “nếu…… thì……”."
+  "vi": "Thất bại phổ biến nhất của phân tích tình huống là biến tình huống thành dẫn chứng: có kết luận trước, rồi chọn tài liệu sau. Cách phân tích như vậy trông rất trôi chảy, thực ra không chịu nổi chất vấn. Phân tích tốt tối thiểu phải qua ba cửa. Cửa thứ nhất là cửa sự thật: tách “đã xảy ra gì” khỏi “nên làm gì”. Cái trước chỉ có thể có chứng cứ, cái sau có thể có lập trường. Cửa thứ hai là cửa góc nhìn: cùng một việc, nhìn từ kinh tế, pháp lý, xã hội, kỹ thuật, kết luận thường khác nhau. Đặt bốn kết luận cạnh nhau, bạn mới thấy cái gọi là “phương án tối ưu” thực ra là một nhóm đánh đổi. Cửa thứ ba là cửa phản biện: nói hộ đối phương đến mức mạnh nhất, rồi mới phản hồi. Nếu chỉ phản hồi được một phiên bản yếu của phía đối lập, nghĩa là bạn chưa thực sự hiểu vấn đề. Ba cửa này đều không dễ, vì chúng đều đòi người ta nghi ngờ chính mình. Mà con người vốn thích chứng minh mình đúng. Vì thế, phân tích tình huống rèn luyện, nói cho cùng, không phải viết lách mà là tiết chế: tiết chế việc vội thắng. Có đường tắt nào không? Không. Có cách học nhanh nào không? Cũng không. Cách duy nhất là rà soát hết lần này đến lần khác, cho đến khi bạn quen thêm vào sau kết luận câu “nếu…… thì……”."
  },
  "recall": [
   [
@@ -428,7 +428,7 @@
    "Kết luận có điều kiện"
   ],
   "modelZh": "经济上，禁摩能减少事故和医疗支出，但通勤成本会转移到低收入群体，替代成本必须量化。法律上，限制使用需有明确依据、经过公开程序，并保留申诉渠道，否则执行会遇到阻力。社会上，受影响最大的是配送员和跨区通勤者，他们组织能力弱，最容易在政策讨论中缺席。技术上，事故数据口径、公交承载能力、执法成本都要核实，否则结论建立在假设上。四个维度放在一起，结论只能是条件式的：如果公交运力在两年内提升三成、配送行业完成车型替换、并对低收入通勤者提供补贴，那么全面禁摩可以推进；否则，应先分区限行，再逐步扩大。",
-  "modelVi": "Về kinh tế, cấm xe máy giảm tai nạn và chi phí y tế, nhưng chi phí đi lại chuyển sang nhóm thu nhập thấp, chi phí thay thế phải được định lượng. Về pháp lý, hạn chế sử dụng cần căn cứ rõ ràng, qua thủ tục công khai, giữ kênh khiếu nại, nếu không thực thi sẽ gặp sức cản. Về xã hội, nhóm bị ảnh hưởng nhất là nhân viên giao hàng và người đi làm liên quận, họ ít năng lực tổ chức, dễ vắng mặt nhất trong thảo luận chính sách. Về kỹ thuật, cách thống kê tai nạn, năng lực chuyên chở của xe buýt, chi phí thực thi đều phải kiểm chứng, nếu không kết luận đứng trên giả định. Bốn chiều đặt cạnh nhau, kết luận chỉ có thể là có điều kiện: nếu trong hai năm năng lực xe buýt tăng ba mươi phần trăm, ngành giao hàng hoàn tất đổi loại xe, và có trợ cấp cho người đi làm thu nhập thấp, thì cấm toàn diện có thể đẩy; nếu không, nên hạn chế theo khu vực trước rồi mở rộng dần.",
+  "modelVi": "Về kinh tế, cấm xe máy giảm tai nạn và chi phí y tế, nhưng chi phí đi lại chuyển sang nhóm thu nhập thấp, chi phí thay thế phải được định lượng. Về pháp lý, hạn chế sử dụng cần căn cứ rõ ràng, qua thủ tục công khai, giữ kênh khiếu nại, nếu không thực thi sẽ gặp sức cản. Về xã hội, nhóm bị ảnh hưởng nhất là nhân viên giao hàng và người đi làm liên quận, họ ít năng lực tổ chức, dễ vắng mặt nhất trong thảo luận chính sách. Về kỹ thuật, cách thống kê tai nạn, năng lực chuyên chở của xe buýt, chi phí thực thi đều phải kiểm chứng, nếu không kết luận đứng trên giả định. Bốn chiều đặt cạnh nhau, kết luận chỉ có thể là có điều kiện: nếu trong hai năm năng lực xe buýt tăng ba mươi phần trăm, ngành giao hàng hoàn tất đổi loại xe, và có trợ cấp cho người đi làm thu nhập thấp, thì cấm toàn diện có thể triển khai; nếu không, nên hạn chế theo khu vực trước rồi mở rộng dần.",
   "criteria": [
    "Đủ bốn chiều",
    "Có đánh đổi định lượng",
@@ -478,5 +478,8 @@
    "Quy trình bốn bước cố định",
    "Dùng đúng 有何X hoặc 因……而……"
   ]
+ },
+ "pinyinOverrides": {
+  "重写": "chóng xiě"
  }
 }

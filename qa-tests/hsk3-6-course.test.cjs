@@ -40,10 +40,20 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
 });
 
 test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 data', () => {
-  const start = script.indexOf('function renderOtherLesson(){');
+    const posStart = script.indexOf('const COURSE_POS_MAP');
+  const posFn = script.indexOf('function coursePosVi(', posStart);
+  const posEnd = script.indexOf('\n', posFn);
+  const nestedHelpers = ['function pyLine(', 'function grammarExamples(', 'function grammarAudioText('].map(marker => {
+    const from = script.indexOf(marker);
+    assert.ok(from >= 0, 'Missing renderer helper ' + marker);
+    return script.slice(from, script.indexOf('\n', from));
+  });
+  assert.ok(posStart >= 0 && posFn > posStart && posEnd > posFn, 'Missing POS helper');
+  const helpers = script.slice(posStart, posEnd) + '\n' + nestedHelpers.join('\n') + '\n';
+const start = script.indexOf('function renderOtherLesson(){');
   const end = script.indexOf('\nfunction render(){', start);
   assert.ok(start >= 0 && end > start, 'Missing shared lesson renderer');
-  const renderer = script.slice(start, end) + '\nrenderOtherLesson();';
+  const renderer = helpers + script.slice(start, end) + '\nrenderOtherLesson();';
   for (const [level, course] of Object.entries(courses)) {
     const target = {innerHTML:''};
     const sandbox = {
@@ -68,11 +78,11 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
     './data/hsk3-course-lessons.json?v=hsk3-course-20261219-audit-fix-a',
     './data/hsk4-course-lessons.json?v=hsk4-course-20261219-audit-remediation-a',
     './data/hsk5-course-lessons.json?v=hsk5-course-20261219-audit-fix-a',
-    './data/hsk6-course-lessons.json?v=hsk6-course-20261219b'
+    './data/hsk6-course-lessons.json?v=hsk6-course-20261219-audit-fix-a'
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-level-content-stats-20261219b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219a/);
 });
 
 

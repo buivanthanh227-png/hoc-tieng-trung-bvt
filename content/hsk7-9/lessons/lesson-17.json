@@ -64,7 +64,7 @@
   9074,
   9325,
   9480,
-  9561,
+  8129,
   9855,
   9917,
   9918,
@@ -75,7 +75,7 @@
   10476,
   10576,
   10577,
-  10578,
+  10374,
   10579,
   10580,
   10587,
@@ -94,7 +94,7 @@
   5995,
   6180,
   6496,
-  6941,
+  9577,
   6970,
   6971,
   7196,
@@ -170,7 +170,7 @@
   },
   {
    "term": "术语的重音",
-   "note": "“集装箱” ngắt 3+1, trọng âm rơi vào 箱; “供应链” ngắt 2+1, trọng âm rơi vào 链. Đọc sai nhịp dễ nghe thành “集装/箱” rời rạc.",
+   "note": "“集装箱” ngắt 2+1, trọng âm rơi vào 箱; “供应链” ngắt 2+1, trọng âm rơi vào 链. Đọc sai nhịp dễ nghe thành “集装/箱” rời rạc.",
    "zh": "集装箱和供应链，是这次培训的两个主题。",
    "vi": "Container và chuỗi cung ứng là hai chủ đề của buổi tập huấn này."
   }
@@ -316,7 +316,7 @@
  },
  "reading": {
   "title": "越便宜的运输，越脆弱",
-  "zh": "全球贸易的骨架是集装箱和定期航线。它们的效率来自标准化：一样的箱子、一样的尺寸、一样的单据。标准化让运费降到几十年前无法想象的水平，也让整条链条变得更脆弱。一条主干航线延误三天，可能影响上百家工厂的排产。一家供应商停产，可能让下游整条装配线停摆。这不是管理不善，而是效率与韧性之间的结构性取舍：库存越少，资金占用越轻，抗风险能力也越弱。近几年的做法是把“刚好及时”改成“刚好够用”：关键零件保留两到四周库存，非关键零件继续压低；同一零件保留两家供应商，哪怕第二家贵一点；把运输方式拆开，海运为主，急件走空运或铁路。这些做法都会提高成本，所以需要判断：哪些环节一旦中断，损失远大于多出来的成本？答案往往不在报价单上，而在生产线上。",
+  "zh": "全球贸易的骨架是集装箱和定期航线。它们的效率来自标准化：一样的箱子、一样的尺寸、一样的单据。标准化让运费降到几十年前无法想象的水平，也让整条链条变得更脆弱。一条主干航线延误三天，可能影响上百家工厂的排产。一家供应商停产，可能让下游整条装配线停摆。这不是管理不善，而是效率与韧性之间的结构性取舍：库存越少，资金占用越轻，抗风险能力也越弱。近几年的做法是把“刚好及时”改成“刚好够用”：关键零件保留两到四周库存，非关键零件继续压低；同一零件保留两家供应商，哪怕第二家贵一点；把运输方式拆开，海运为主，急件走空运或铁路。这些做法全都会提高成本，所以需要判断：哪些环节一旦中断，损失远大于多出来的成本？答案往往不在报价单上，而在生产线上。",
   "vi": "Khung xương của thương mại toàn cầu là container và tuyến vận tải định kỳ. Hiệu quả của chúng đến từ tiêu chuẩn hóa: cùng loại thùng, cùng kích thước, cùng bộ chứng từ. Tiêu chuẩn hóa đưa cước vận tải xuống mức vài chục năm trước không thể tưởng tượng, đồng thời khiến cả chuỗi trở nên mong manh hơn. Một tuyến chính chậm ba ngày có thể ảnh hưởng kế hoạch sản xuất của hàng trăm nhà máy. Một nhà cung cấp ngừng sản xuất có thể làm cả dây chuyền lắp ráp phía sau đình trệ. Đây không phải quản lý kém, mà là đánh đổi cấu trúc giữa hiệu quả và khả năng chống chịu: tồn kho càng ít, vốn chiếm dụng càng nhẹ, khả năng chống rủi ro cũng càng yếu. Cách làm mấy năm gần đây là đổi “vừa đúng lúc” thành “vừa đủ dùng”: linh kiện then chốt giữ tồn kho hai đến bốn tuần, linh kiện không then chốt tiếp tục nén xuống; cùng một linh kiện giữ hai nhà cung cấp, dù nhà thứ hai đắt hơn một chút; tách phương thức vận tải, chủ yếu đường biển, hàng gấp đi hàng không hoặc đường sắt. Những cách này đều làm tăng chi phí, nên cần phán đoán: khâu nào một khi gián đoạn thì tổn thất lớn hơn nhiều so với chi phí tăng thêm? Câu trả lời thường không nằm trên bảng báo giá, mà trên dây chuyền sản xuất."
  },
  "recall": [
@@ -416,7 +416,7 @@
    "Ưu tiên 3: tuyến vận tải dự phòng cho hàng gấp",
    "Kiểm soát chi phí: chỉ áp dụng cho khâu không thể thay thế"
   ],
-  "modelZh": "目前的风险很集中：只有一家供应商，只走一条海运航线，任何一头出问题，生产线都会停。方案分三步，按“先保命、再分散、后优化”的顺序推进。第一步，给关键零件建立四到六周的安全库存。这部分占用资金最多，但关键零件一旦断供，停线一天的损失远高于库存成本。第二步，把百分之三十的订单转给第二家供应商，哪怕单价高百分之五。选择标准不是价格，而是它能否在四周内交货。第三步，为急件准备一条空运或铁路的备用通道，平时不用，但合同要签好，价格提前锁定。为控制成本，这三步只覆盖关键零件，非关键零件继续按最低价采购。每季度复盘一次：哪些零件曾经延误、延误多久、损失多少，用数据决定下一轮调整。",
+  "modelZh": "目前的风险很集中：只有一家供应商，只走一条海运航线，任何一头出问题，生产线全都会停。方案分三步，按“先保命、再分散、后优化”的顺序推进。第一步，给关键零件建立四到六周的安全库存。这部分占用资金最多，但关键零件一旦断供，停线一天的损失远高于库存成本。第二步，把百分之三十的订单转给第二家供应商，哪怕单价高百分之五。选择标准不是价格，而是它能否在四周内交货。第三步，为急件准备一条空运或铁路的备用通道，平时不用，但合同要签好，价格提前锁定。为控制成本，这三步只覆盖关键零件，非关键零件继续按最低价采购。每季度复盘一次：哪些零件曾经延误、延误多久、损失多少，用数据决定下一轮调整。",
   "modelVi": "Rủi ro hiện nay rất tập trung: chỉ một nhà cung cấp, chỉ một tuyến vận tải biển, một đầu có vấn đề là dây chuyền dừng. Phương án chia ba bước, theo thứ tự “giữ được trước, phân tán sau, tối ưu cuối”. Bước một, lập tồn kho an toàn bốn đến sáu tuần cho linh kiện then chốt. Phần này chiếm vốn nhiều nhất, nhưng linh kiện then chốt mà đứt cung thì tổn thất một ngày dừng dây chuyền cao hơn nhiều so với chi phí tồn kho. Bước hai, chuyển ba mươi phần trăm đơn hàng cho nhà cung cấp thứ hai, dù đơn giá cao hơn năm phần trăm. Tiêu chí chọn không phải giá, mà là có giao được trong bốn tuần hay không. Bước ba, chuẩn bị một tuyến dự phòng hàng không hoặc đường sắt cho hàng gấp, bình thường không dùng nhưng phải ký hợp đồng sẵn, khóa giá trước. Để kiểm soát chi phí, ba bước này chỉ áp dụng cho linh kiện then chốt, linh kiện không then chốt tiếp tục mua theo giá thấp nhất. Mỗi quý rà soát một lần: linh kiện nào từng bị chậm, chậm bao lâu, thiệt hại bao nhiêu, dùng dữ liệu để quyết định vòng điều chỉnh tiếp theo.",
   "criteria": [
    "Ba bước có thứ tự và lý do",
@@ -467,5 +467,11 @@
    "Tiêu chí gồm hai câu hỏi cụ thể",
    "Dùng đúng 不是……而是…… hoặc 反过来看"
   ]
+ },
+ "pinyinOverrides": {
+  "重算": "chóng suàn",
+  "麻烦": "má fan",
+  "部分": "bù fen",
+  "困难": "kùn nan"
  }
 }

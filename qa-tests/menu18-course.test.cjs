@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-menu-title-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk6-9-audit-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-menu-title-b';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk6-9-audit-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -111,12 +111,12 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-menu-title-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk6-9-audit-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk1-course-lessons.json'));
-  for (const [level,suffix] of [[3,'20261219-audit-fix-a'],[4,'20261219-audit-remediation-a'],[5,'20261219-audit-fix-a'],[6,'20261219b']]) {
+  for (const [level,suffix] of [[3,'20261219-audit-fix-a'],[4,'20261219-audit-remediation-a'],[5,'20261219-audit-fix-a'],[6,'20261219-audit-fix-a']]) {
     assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }

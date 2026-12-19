@@ -11,11 +11,9 @@
  ],
  "keyWords": [
   "反驳",
-  "严谨",
   "推论",
   "归纳",
-  "演绎",
-  "论证"
+  "演绎"
  ],
  "grammarIds": [
   502,
@@ -317,8 +315,8 @@
    "反驳"
   ],
   [
-   "chặt chẽ, nghiêm ngặt",
-   "严谨"
+   "suy nghĩ kỹ",
+   "推敲"
   ],
   [
    "suy luận",
@@ -348,8 +346,8 @@
    "“退一步说” gần nhất với chức năng nào?",
    [
     "Nhượng bộ rồi tiếp tục phản biện",
-    "Nhấn mạnh kết luận",
-    "Đưa ra ví dụ"
+    "Đưa ra ví dụ",
+    "Nhấn mạnh kết luận"
    ],
    0,
    "退一步说 đặt giả định nhượng bộ để lập luận vẫn đứng vững sau đó."
@@ -358,8 +356,8 @@
    "Việc viết “không muốn tăng ca không lương” thành “không muốn nỗ lực” thuộc lỗi gì?",
    [
     "Tráo đổi khái niệm",
-    "Sai số liệu",
-    "Mẫu quá lớn"
+    "Mẫu quá lớn",
+    "Sai số liệu"
    ],
    0,
    "Bài đọc gọi đây là 概念的偷换 — tráo khái niệm khiến trách nhiệm chuyển từ thể chế sang cá nhân."
@@ -367,9 +365,9 @@
   [
    "Theo tác giả, khi cầm một bản báo cáo nên làm gì trước tiên?",
    [
-    "Ghi nhớ kết luận",
+    "Tìm ý kiến chuyên gia",
     "Truy hỏi mẫu và cách thống kê",
-    "Tìm ý kiến chuyên gia"
+    "Ghi nhớ kết luận"
    ],
    1,
    "Tác giả yêu cầu hỏi: mẫu là ai, cách thống kê là gì, ai tài trợ."
@@ -377,11 +375,11 @@
   [
    "Chọn từ phù hợp: 综上所述，问题不在短视频，___在于我们如何使用它。",
    [
+    "就",
     "而",
-    "却",
-    "就"
+    "却"
    ],
-   0,
+   1,
    "“不在……而在于……” là cặp đối chiếu cố định, phù hợp để kết luận tổng hợp."
   ]
  ],

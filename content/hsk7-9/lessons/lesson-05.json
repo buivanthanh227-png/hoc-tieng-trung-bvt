@@ -12,10 +12,7 @@
  "keyWords": [
   "舆论",
   "谣言",
-  "口碑",
-  "传媒",
-  "民意",
-  "误导"
+  "传媒"
  ],
  "grammarIds": [
   500,
@@ -298,11 +295,11 @@
   "vi": "Sáng nay, một video “chợ ở một địa phương sắp đóng cửa” lan truyền trên nền tảng xã hội, trong hai giờ được chia sẻ hơn vạn lần. Video không có thời gian, địa điểm, cũng không có thông tin người quay. Chiều cùng ngày, cơ quan thương vụ địa phương phản hồi: video quay từ ba năm trước, chợ hiện vẫn hoạt động bình thường. Đáng chú ý là tài khoản chia sẻ đầu tiên từng nhiều lần đăng nội dung tương tự. Chuyên gia nhắc nhở: gặp loại tin này, trước hết xem nguồn, sau đó xem thời gian, cuối cùng xem có phản hồi từ cơ quan có thẩm quyền hay không.",
   "question": "Bản tin này chủ yếu muốn nói điều gì?",
   "options": [
-   "Nội dung video hoàn toàn đúng sự thật",
    "Một video cũ bị lan truyền như tin mới, cần kiểm tra nguồn và thời gian",
-   "Khu chợ thực sự sắp đóng cửa"
+   "Khu chợ thực sự sắp đóng cửa",
+   "Nội dung video hoàn toàn đúng sự thật"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "Bản tin nêu video quay từ ba năm trước nhưng được lan truyền như tin mới; chuyên gia khuyên kiểm tra nguồn, thời gian và phản hồi chính thức."
  },
  "reading": {
@@ -320,8 +317,8 @@
    "谣言"
   ],
   [
-   "uy tín, lời khen của công chúng",
-   "口碑"
+   "bịa đặt; tạo ra",
+   "编造"
   ],
   [
    "truyền thông",
@@ -336,9 +333,9 @@
   [
    "Theo tác giả, kiểm chứng thông tin là việc của ai?",
    [
-    "Chỉ người chuyên môn",
+    "Chỉ nền tảng",
     "Mỗi người chuyển tiếp",
-    "Chỉ nền tảng"
+    "Chỉ người chuyên môn"
    ],
    1,
    "Bài đọc nói mỗi người chuyển tiếp đều tham gia lan truyền nên đều có trách nhiệm."
@@ -346,31 +343,31 @@
   [
    "“把旧事当新闻” thuộc loại vấn đề nào?",
    [
-    "Sai lệch thời gian",
     "Làm giả số liệu",
+    "Sai lệch thời gian",
     "Nguồn quá đáng tin"
    ],
-   0,
+   1,
    "Đây là lỗi thời gian: ảnh cũ được gắn nhãn “vừa xảy ra”."
   ],
   [
    "Câu hỏi “谁从中受益” nhằm nhắc điều gì?",
    [
-    "Chuyện gì cũng là âm mưu",
     "Tiêu đề càng kích thích càng phải chậm lại",
+    "Chuyện gì cũng là âm mưu",
     "Không nên chuyển tiếp bất cứ gì"
    ],
-   1,
+   0,
    "Tác giả nói rõ không phải thuyết âm mưu, mà là nhắc giữ nhịp chậm trước tiêu đề kích thích."
   ],
   [
    "“官方已经辟谣了”中“辟谣” nghĩa là gì?",
    [
-    "Lan truyền tin đồn",
     "Bác bỏ tin đồn",
-    "Tạo ra tin đồn"
+    "Tạo ra tin đồn",
+    "Lan truyền tin đồn"
    ],
-   1,
+   0,
    "辟谣 = bác bỏ lời đồn, đính chính thông tin sai."
   ],
   [

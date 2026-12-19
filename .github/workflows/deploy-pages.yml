@@ -30,10 +30,11 @@ jobs:
           python -m pip install --quiet pypinyin
           python scripts/build_hsk_grammar.py data/hsk-grammar-3.0-cti-2026-12-10.json
           python -c 'import json;d=json.load(open("data/hsk-grammar-3.0-cti-2026-12-10.json"));assert len(d["records"])==593;assert d["records"][0].get("examplesPinyin");print("grammar ok",len(d["records"]))'
+          python -m unittest scripts/test_build_pinyin.py
       - name: Menu 18 HSK course regression
         run: |
           node --check menu18-hsk-course.js
-          node --test qa-tests/menu18-course.test.cjs qa-tests/menu18-group-theme.test.cjs qa-tests/menu18-hsk79-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs qa-tests/hsk5-course-audit.test.cjs
+          node --test qa-tests/menu18-course.test.cjs qa-tests/menu18-group-theme.test.cjs qa-tests/menu18-hsk79-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs qa-tests/hsk5-course-audit.test.cjs qa-tests/hsk6-course-audit.test.cjs qa-tests/menu18-hsk8-audit.test.cjs qa-tests/menu18-hsk9-audit.test.cjs qa-tests/menu18-grammar-examples.test.cjs
       - name: Package site
         run: |
           set -euo pipefail

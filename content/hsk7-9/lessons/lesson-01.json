@@ -12,10 +12,8 @@
  "keyWords": [
   "话语",
   "委婉",
-  "界定",
   "坦率",
-  "意味",
-  "内涵"
+  "意味"
  ],
  "grammarIds": [
   559,
@@ -304,11 +302,11 @@
   "vi": "Nhiều doanh nghiệp cho rằng chỉ cần nhân viên nói ngoại ngữ lưu loát thì hợp tác xuyên quốc gia sẽ không có vấn đề. Sự thật không phải vậy. Một cuộc khảo sát cho thấy hơn sáu mươi phần trăm xung đột trong dự án không bắt nguồn từ năng lực ngôn ngữ, mà từ cách hiểu khác nhau về “trực tiếp” và “uyển chuyển”. Có nền văn hóa coi im lặng là tôn trọng, có nền văn hóa coi im lặng là lạnh nhạt. Vì thế, đào tạo liên văn hóa thực sự hiệu quả không phải là học thuộc thêm vài trăm từ, mà là học cách nhận ra thái độ thật trong những cách diễn đạt mơ hồ.",
   "question": "Cuộc khảo sát được nhắc trong bài có phát hiện chính là gì?",
   "options": [
+   "Im lặng luôn có nghĩa là tôn trọng trong mọi nền văn hóa",
    "Nói ngoại ngữ lưu loát là đủ để tránh xung đột",
-   "Phần lớn xung đột đến từ cách hiểu khác nhau về cách diễn đạt",
-   "Im lặng luôn có nghĩa là tôn trọng trong mọi nền văn hóa"
+   "Phần lớn xung đột đến từ cách hiểu khác nhau về cách diễn đạt"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: hơn 60% xung đột bắt nguồn từ cách hiểu khác nhau về “trực tiếp” và “uyển chuyển”, chứ không phải từ năng lực ngôn ngữ."
  },
  "reading": {
@@ -330,8 +328,8 @@
    "委婉"
   ],
   [
-   "định nghĩa; phân định",
-   "界定"
+   "kết luận cuối cùng",
+   "定论"
   ],
   [
    "thẳng thắn",
@@ -352,41 +350,41 @@
   [
    "Cụm nào phù hợp nhất để “diễn đạt lại ý vừa nói bằng cách khác”?",
    [
+    "这样一来",
     "换句话说",
-    "归根到底",
-    "这样一来"
+    "归根到底"
    ],
-   0,
+   1,
    "换句话说 = nói cách khác, dùng để diễn đạt lại; 归根到底 là truy nguyên; 这样一来 là nêu hệ quả."
   ],
   [
    "Trong bài đọc, câu “我再考虑考虑” được hiểu là gì?",
    [
-    "Thật sự cần thêm thời gian",
     "Một cách từ chối uyển chuyển",
+    "Thật sự cần thêm thời gian",
     "Người nói chưa nghe rõ câu hỏi"
    ],
-   1,
+   0,
    "Tác giả nêu ví dụ này để chỉ sự từ chối uyển chuyển, nếu hiểu mặt chữ sẽ hiểu lầm."
   ],
   [
    "Theo tác giả, khó khăn chính của giao tiếp liên văn hóa là gì?",
    [
     "Vốn từ quá ít",
-    "Cho là đương nhiên khi dùng cách phân loại của mình để hiểu đối phương",
-    "Phát âm sai"
+    "Phát âm sai",
+    "Cho là đương nhiên khi dùng cách phân loại của mình để hiểu đối phương"
    ],
-   1,
+   2,
    "Bài đọc nhấn mạnh “想当然” — lấy cách phân loại của mình lấp vào chỗ trống của đối phương."
   ],
   [
    "Chọn từ phù hợp: 语言影响思维的默认路径，___不封锁其他路径。",
    [
-    "却",
     "并",
+    "却",
     "就"
    ],
-   0,
+   1,
    "“却不封锁” tạo quan hệ chuyển ngoặt nhẹ, phù hợp với lập luận “ảnh hưởng nhưng không quyết định”."
   ]
  ],

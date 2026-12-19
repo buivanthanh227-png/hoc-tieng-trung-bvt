@@ -10,12 +10,10 @@
   "管理"
  ],
  "keyWords": [
-  "进修",
   "师资",
   "学识",
   "学业",
-  "钻研",
-  "教养"
+  "钻研"
  ],
  "grammarIds": [
   536,
@@ -319,11 +317,11 @@
   "vi": "Nhiều người cho rằng học tập cần những khối thời gian lớn. Thực ra, nếu dùng tốt thời gian vụn vặt thì hiệu quả không hề kém. Nghiên cứu cho thấy học phân tán ba lần mỗi ngày, mỗi lần mười lăm phút, dễ nhớ hơn học một lần một tiếng. Nguyên nhân là khoảng nghỉ cho não bộ cơ hội sắp xếp thông tin. Tất nhiên, học từng mảnh cũng có điều kiện: mục tiêu phải rõ, nội dung phải liên quan. Nếu chỉ tiện tay lướt thấy gì học nấy thì thời gian mất đi mà kiến thức không nối thành đường.",
   "question": "Vì sao học phân tán lại hiệu quả hơn?",
   "options": [
-   "Vì não bộ có thời gian sắp xếp thông tin",
    "Vì tổng thời gian học dài hơn",
+   "Vì não bộ có thời gian sắp xếp thông tin",
    "Vì nội dung học dễ hơn"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu rõ nguyên nhân: khoảng nghỉ giúp não bộ có cơ hội sắp xếp thông tin."
  },
  "reading": {
@@ -333,8 +331,8 @@
  },
  "recall": [
   [
-   "tu nghiệp, bồi dưỡng",
-   "进修"
+   "theo học",
+   "求学"
   ],
   [
    "đội ngũ giáo viên",
@@ -357,31 +355,31 @@
   [
    "Theo nhà nghiên cứu, cái gì đang “mất giá”?",
    [
+    "Trường danh tiếng",
     "Bằng cấp",
-    "Quan niệm học một lần là xong",
-    "Trường danh tiếng"
+    "Quan niệm học một lần là xong"
    ],
-   1,
+   2,
    "Ông nói rõ: bằng cấp không mất giá, cái mất giá là quan niệm “học một lần”."
   ],
   [
    "“他动不动就喊累” thể hiện điều gì?",
    [
     "Thỉnh thoảng mới kêu mệt",
-    "Thường xuyên kêu mệt và mang ý phê bình",
-    "Chưa bao giờ kêu mệt"
+    "Chưa bao giờ kêu mệt",
+    "Thường xuyên kêu mệt và mang ý phê bình"
    ],
-   1,
+   2,
    "动不动就 diễn tả thói quen lặp lại thường xuyên, thường kèm sắc thái phê bình."
   ],
   [
    "Giáo viên khuyên phụ huynh làm gì?",
    [
-    "Thêm một lớp nữa",
     "Bớt hai lớp và dành thời gian nhìn lại",
-    "Không can thiệp gì"
+    "Không can thiệp gì",
+    "Thêm một lớp nữa"
    ],
-   1,
+   0,
    "Giáo viên nói “恰恰相反”，đề nghị bớt hai lớp để có thời gian 复盘."
   ],
   [
@@ -397,11 +395,11 @@
   [
    "Điền từ: 该学什么___学什么，该放下就放下。",
    [
-    "就",
     "才",
-    "也"
+    "也",
+    "就"
    ],
-   0,
+   2,
    "Cấu trúc 该X就X cố định, nghĩa là “cần X thì X”."
   ]
  ],

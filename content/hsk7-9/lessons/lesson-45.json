@@ -189,17 +189,17 @@
   "vi": "Phòng đào tạo sau đại học thông báo: đợt bảo vệ luận văn tốt nghiệp năm nay diễn ra từ ngày mười đến mười hai tháng sáu, mỗi người trình bày mười phút, hỏi đáp mười lăm phút. Ba ngày trước khi bảo vệ phải nộp bản cuối và báo cáo kiểm tra trùng lặp. Trọng tâm đánh giá gồm: câu hỏi nghiên cứu có rõ không, phương pháp có phù hợp không, kết luận có vượt phạm vi chứng cứ không.",
   "question": "Mỗi người trình bày và hỏi đáp bao lâu?",
   "options": [
-   "Trình bày mười phút, hỏi đáp mười lăm phút",
    "Trình bày mười lăm phút, hỏi đáp mười phút",
-   "Mỗi phần hai mươi phút"
+   "Mỗi phần hai mươi phút",
+   "Trình bày mười phút, hỏi đáp mười lăm phút"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Thông báo ghi rõ: trình bày mười phút, hỏi đáp mười lăm phút."
  },
  "reading": {
   "title": "最后一课：把项目讲成一个故事",
   "zh": "一个完整的学术项目，包含五件事：问题、方法、证据、结论、局限。很多人只重视结论，忽略了另外四件。其实评审最先看的是问题：这个问题值得研究吗？范围清楚吗？然后是方法：用的工具能不能回答问题？接着是证据：数据够不够、来源可不可靠？最后才是结论：它有没有超出证据能支持的范围？答辩不是背稿，而是接受检验。评委追问，不是为难你，而是在帮你找漏洞。遇到不会的，承认不会，比硬答安全；遇到不同意见，先复述对方的观点，再说明自己的理由。项目结束也不是终点：数据要归档，代码要说明，访谈记录要脱敏保存。学术规范不是束缚，它让后来的人能站在你的结果上继续走。四十五课学到这里，真正的收获不是记住多少术语，而是养成一种习惯：说话有依据，结论有边界，错误敢承认。答辩那天，紧张是正常的。把答辩稿压到三页：问题、方法、结论，每页只讲一件事。评委提问时，先听完，再回答；不会的，承认不足，并说明下一步怎么补。有人会问你的研究边界在哪里，这不是挑刺，而是想知道你的结论能走多远。也有人会问可复制性：换一个样本，结果还成立吗？如果数据、代码、访谈记录都存档了，你就能坦然回答。答辩结束不是终点，把修改意见整理成后续计划，才算真正完成一个项目。",
-  "vi": "Một dự án học thuật hoàn chỉnh gồm năm việc: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế. Nhiều người chỉ coi trọng kết luận, bỏ qua bốn việc còn lại. Thật ra hội đồng xem vấn đề trước tiên: vấn đề này có đáng nghiên cứu không? Phạm vi có rõ không? Rồi đến phương pháp: công cụ dùng có trả lời được câu hỏi không? Tiếp đó là chứng cứ: dữ liệu có đủ, nguồn có đáng tin? Cuối cùng mới là kết luận: nó có vượt phạm vi chứng cứ ủng hộ được không? Bảo vệ không phải đọc thuộc, mà là chịu kiểm nghiệm. Giám khảo hỏi vặn không phải làm khó bạn, mà giúp bạn tìm lỗ hổng. Gặp điều không biết, thừa nhận không biết an toàn hơn trả lời liều; gặp ý kiến khác, nhắc lại quan điểm của đối phương trước, rồi nói lý do của mình. Dự án kết thúc cũng không phải điểm dừng: dữ liệu phải lưu trữ, mã phải có thuyết minh, biên bản phỏng vấn phải khử định danh để lưu giữ. Quy phạm học thuật không phải ràng buộc, nó để người đến sau đứng trên kết quả của bạn mà đi tiếp. Học đến bài bốn mươi lăm, thu hoạch thật sự không phải nhớ bao nhiêu thuật ngữ, mà là hình thành một thói quen: nói có căn cứ, kết luận có biên giới, sai thì dám nhận.Ngày bảo vệ, căng thẳng là chuyện bình thường. Hãy nén bản thuyết trình bảo vệ còn ba trang: vấn đề, phương pháp, kết luận, mỗi trang chỉ nói một việc. Khi giám khảo đặt câu hỏi, nghe hết rồi hãy trả lời; điều không biết thì thừa nhận thiếu sót và nói rõ bước tiếp theo sẽ bổ sung thế nào. Có người sẽ hỏi ranh giới nghiên cứu của bạn ở đâu, đây không phải bắt bẻ, mà là muốn biết kết luận của bạn đi được bao xa. Cũng có người hỏi tính có thể tái lập: đổi một mẫu khác, kết quả còn đúng không? Nếu dữ liệu, mã và biên bản phỏng vấn đều được lưu trữ, bạn có thể trả lời một cách bình thản. Bảo vệ xong chưa phải là điểm kết thúc; chỉ khi tập hợp ý kiến sửa thành kế hoạch tiếp theo mới thực sự hoàn thành một dự án."
+  "vi": "Một dự án học thuật hoàn chỉnh gồm năm việc: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế. Nhiều người chỉ coi trọng kết luận, bỏ qua bốn việc còn lại. Thật ra hội đồng xem vấn đề trước tiên: vấn đề này có đáng nghiên cứu không? Phạm vi có rõ không? Rồi đến phương pháp: công cụ dùng có trả lời được câu hỏi không? Tiếp đó là chứng cứ: dữ liệu có đủ, nguồn có đáng tin? Cuối cùng mới là kết luận: nó có vượt phạm vi chứng cứ ủng hộ được không? Bảo vệ không phải đọc thuộc, mà là chịu kiểm nghiệm. Giám khảo hỏi vặn không phải làm khó bạn, mà giúp bạn tìm lỗ hổng. Gặp điều không biết, thừa nhận không biết an toàn hơn trả lời liều; gặp ý kiến khác, nhắc lại quan điểm của đối phương trước, rồi nói lý do của mình. Dự án kết thúc cũng không phải điểm dừng: dữ liệu phải lưu trữ, mã phải có thuyết minh, biên bản phỏng vấn phải khử định danh để lưu giữ. Quy phạm học thuật không phải ràng buộc, nó để người đến sau đứng trên kết quả của bạn mà đi tiếp. Học đến bài bốn mươi lăm, thu hoạch thật sự không phải nhớ bao nhiêu thuật ngữ, mà là hình thành một thói quen: nói có căn cứ, kết luận có biên giới, sai thì dám nhận. Ngày bảo vệ, căng thẳng là chuyện bình thường. Hãy nén bản thuyết trình bảo vệ còn ba trang: vấn đề, phương pháp, kết luận, mỗi trang chỉ nói một việc. Khi giám khảo đặt câu hỏi, nghe hết rồi hãy trả lời; điều không biết thì thừa nhận thiếu sót và nói rõ bước tiếp theo sẽ bổ sung thế nào. Có người sẽ hỏi ranh giới nghiên cứu của bạn ở đâu, đây không phải bắt bẻ, mà là muốn biết kết luận của bạn đi được bao xa. Cũng có người hỏi tính có thể tái lập: đổi một mẫu khác, kết quả còn đúng không? Nếu dữ liệu, mã và biên bản phỏng vấn đều được lưu trữ, bạn có thể trả lời một cách bình thản. Bảo vệ xong chưa phải là điểm kết thúc; chỉ khi tập hợp ý kiến sửa thành kế hoạch tiếp theo mới thực sự hoàn thành một dự án."
  },
  "recall": [
   [
@@ -237,21 +237,21 @@
   [
    "Hội đồng xem gì trước tiên?",
    [
+    "Số trang",
     "Vấn đề nghiên cứu",
-    "Kết luận",
-    "Số trang"
+    "Kết luận"
    ],
-   0,
+   1,
    "Bài đọc nói rõ: xem vấn đề trước tiên."
   ],
   [
    "Gặp câu không biết nên làm gì?",
    [
-    "Thừa nhận không biết",
     "Trả lời liều",
-    "Im lặng"
+    "Im lặng",
+    "Thừa nhận không biết"
    ],
-   0,
+   2,
    "Bài đọc so sánh hai cách."
   ],
   [
@@ -267,11 +267,11 @@
   [
    "Thu hoạch thật sự của khóa học là gì?",
    [
+    "Thi đỗ",
     "Một thói quen làm việc có căn cứ",
-    "Nhớ nhiều thuật ngữ",
-    "Thi đỗ"
+    "Nhớ nhiều thuật ngữ"
    ],
-   0,
+   1,
    "Câu kết của bài đọc."
   ]
  ],

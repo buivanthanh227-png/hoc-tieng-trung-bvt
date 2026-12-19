@@ -48,7 +48,8 @@
    "term": "多音字“论”",
    "note": "论 đọc lùn trong 论文、论证、结论 (luận văn, lập luận, kết luận); đọc lún trong 《论语》 (Luận ngữ). Câu dưới đây dùng cả hai âm.",
    "zh": "《论语》的“论”读 lún，论文的“论”读 lùn。",
-   "vi": "Chữ “luận” trong Luận ngữ đọc lún, trong luận văn đọc lùn."
+   "vi": "Chữ “luận” trong Luận ngữ đọc lún, trong luận văn đọc lùn.",
+   "pinyin": "《lún yǔ》 de “lún” dú lún，lùn wén de “lùn” dú lùn。"
   },
   {
    "term": "多音字“据”",
@@ -185,17 +186,17 @@
   "vi": "Trong buổi nói chuyện về viết học thuật tối nay, diễn giả chỉ ra ba vấn đề phổ biến nhất trong lập luận của sinh viên: luận cứ không liên quan đến luận điểm, chỉ nêu chứng cứ có lợi, lấy tương quan làm nhân quả. Diễn giả khuyên, viết xong một đoạn lập luận thì hỏi ba câu: luận cứ có ủng hộ luận điểm không? Có phản ví dụ không? Kết luận có vượt quá phạm vi chứng cứ có thể ủng hộ không?",
   "question": "Diễn giả khuyên hỏi mấy câu sau khi viết xong một đoạn lập luận?",
   "options": [
-   "Ba câu",
    "Năm câu",
-   "Một câu"
+   "Một câu",
+   "Ba câu"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Diễn giả nêu ba câu hỏi: luận cứ có ủng hộ luận điểm, có phản ví dụ, kết luận có vượt phạm vi chứng cứ."
  },
  "reading": {
   "title": "论证不是吵架",
   "zh": "论证的目的不是压倒对方，而是让一个判断变得可以检验。所以第一步不是找证据，而是把话说清楚：你到底主张什么？在什么范围内主张？如果主张是“短视频一律有害”，那只需一个反例就能推翻；如果主张是“长时间使用与睡眠不足相关”，讨论才有意义。第二步才是找论据，而且要找最强的那种：能直接支持、来源可靠、可以被别人复核。第三步是自我攻击：主动找出对自己最不利的反例，看看结论还站不站得住。很多人怕这一步，其实这一步才是论证的分水岭。最后要区分三种关系：相关、因果和因果方向。两个变量一起变化，只能说明相关；要说因果，至少需要时间顺序、排除干扰、机制解释。论证的说服力，不来自音量，而来自它经得起追问：每一个前提都能摊开，每一步推理都能重走。论证的第一步，是把论题说清楚。论题太宽，什么都能扯；太窄，又证明不了什么。第二步是分清条件和结论：充分条件保证“有它就行”，必要条件只说“没它不行”，两者不能互换。第三步是检查反驳：如果对方举出一个反例，你的结论就要缩小范围，而不是假装没看见。还要小心相关关系：两个变量一起变，可能是第三个变量在背后起作用，这就是混淆变量。承认局限，不会削弱论证，反而让论证更可信。",
-  "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được.Bước đầu của lập luận là nói rõ luận đề. Luận đề quá rộng thì cái gì cũng kéo vào được; quá hẹp thì lại chẳng chứng minh được gì. Bước hai là phân biệt điều kiện và kết luận: điều kiện đủ bảo đảm “có nó là được”, điều kiện cần chỉ nói “không có nó thì không được”, hai thứ không thể thay thế nhau. Bước ba là kiểm tra phản bác: nếu đối phương nêu một phản ví dụ, kết luận của bạn phải thu hẹp phạm vi, chứ không phải giả vờ không thấy. Còn phải cẩn thận với quan hệ tương quan: hai biến cùng thay đổi có thể do biến thứ ba đứng sau tác động, đó là biến gây nhiễu. Thừa nhận hạn chế không làm lập luận yếu đi, mà còn làm nó đáng tin hơn."
+  "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được. Bước đầu của lập luận là nói rõ luận đề. Luận đề quá rộng thì cái gì cũng kéo vào được; quá hẹp thì lại chẳng chứng minh được gì. Bước hai là phân biệt điều kiện và kết luận: điều kiện đủ bảo đảm “có nó là được”, điều kiện cần chỉ nói “không có nó thì không được”, hai thứ không thể thay thế nhau. Bước ba là kiểm tra phản bác: nếu đối phương nêu một phản ví dụ, kết luận của bạn phải thu hẹp phạm vi, chứ không phải giả vờ không thấy. Còn phải cẩn thận với quan hệ tương quan: hai biến cùng thay đổi có thể do biến thứ ba đứng sau tác động, đó là biến gây nhiễu. Thừa nhận hạn chế không làm lập luận yếu đi, mà còn làm nó đáng tin hơn."
  },
  "recall": [
   [
@@ -233,21 +234,21 @@
   [
    "Vì sao chủ trương “nhất loạt có hại” dễ bị lật?",
    [
+    "Vì quá dài",
     "Chỉ cần một phản ví dụ",
-    "Vì không có số liệu",
-    "Vì quá dài"
+    "Vì không có số liệu"
    ],
-   0,
+   1,
    "Bài đọc nêu đúng lý do này."
   ],
   [
    "“Tự công kích” nghĩa là gì?",
    [
-    "Chủ động tìm phản ví dụ bất lợi cho mình",
     "Chửi mình",
-    "Bỏ kết luận"
+    "Bỏ kết luận",
+    "Chủ động tìm phản ví dụ bất lợi cho mình"
    ],
-   0,
+   2,
    "Bài đọc giải thích ngay sau đó."
   ],
   [
@@ -263,11 +264,11 @@
   [
    "Muốn nói nhân quả cần ít nhất điều gì?",
    [
+    "Giọng nói to",
     "Trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế",
-    "Thật nhiều người đồng ý",
-    "Giọng nói to"
+    "Thật nhiều người đồng ý"
    ],
-   0,
+   1,
    "Bài đọc liệt kê ba yêu cầu."
   ]
  ],

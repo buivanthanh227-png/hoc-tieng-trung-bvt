@@ -91,8 +91,23 @@ def main():
     report.check(bool(files), 'no lesson files found')
     seen_text, seen_words, seen_grammar = {}, set(), set()
     seen_extra_ids, seen_extra_words = set(), set()
+    quiz_answers, listen_answers = [], []
     words_by_word = {row['word'] for row in snapshot['records'] if row['levelName'] == '七-九级'}
     stats = []
+
+    # Pre-scan authored lessons so recall can reference vocabulary from the current or an earlier lesson.
+    lesson_vocab = {}
+    for path in files:
+        try:
+            doc = json.load(open(path, encoding='utf-8'))
+        except json.JSONDecodeError:
+            continue
+        number = doc.get('n')
+        if number is None:
+            continue
+        current = {words[str(item)]['word'] for item in doc.get('vocabularyIds', []) if str(item) in words}
+        current |= {extra['word'] for extra in supplemental.get(str(number), [])}
+        lesson_vocab[number] = current
 
     for path in files:
         name = os.path.basename(path)
@@ -122,12 +137,16 @@ def main():
             report.check(len(options) == 3, f'{name}: quiz[{index}] needs 3 options')
             report.check(isinstance(answer, int) and 0 <= answer < len(options), f'{name}: quiz[{index}] answer out of range')
             report.check(bool(why.strip()), f'{name}: quiz[{index}] missing explanation')
+            if number <= 15:
+                quiz_answers.append(answer)
 
         listening = lesson['listening']
         report.check(len(listening['options']) == 3, f'{name}: listening needs 3 options')
         report.check(0 <= listening['answer'] < len(listening['options']), f'{name}: listening answer out of range')
         report.check(bool(listening['why'].strip()), f'{name}: listening missing explanation')
         report.check(bool(listening['vi'].strip()), f'{name}: listening missing Vietnamese translation')
+        if number <= 15:
+            listen_answers.append(listening['answer'])
 
         for dialogue in lesson['dialogues']:
             for line in dialogue['lines']:
@@ -212,13 +231,34 @@ def main():
                 report.check(bool(extra.get(field)), f'{name}: supplemental {extra.get("id")} missing {field}')
         for keyword in lesson['keyWords']:
             present = keyword in cti_headwords or keyword in {e['word'] for e in extras}
-            if number <= 36:
-                if not present:
-                    report.warn(f'{name}: baseline key word {keyword} is not in the lesson vocabulary')
-            else:
+            if number <= 15:
                 report.check(present, f'{name}: key word {keyword} is not in the lesson vocabulary')
+            elif not present:
+                report.warn(f'{name}: HSK 8-9 key word {keyword} is outside the lesson vocabulary (out of HSK 7 scope)')
+
+        # Recall words must be taught in this lesson or an earlier one; never pull a word from a later lesson.
+        recall_words = [item[1] for item in lesson['recall']]
+        report.check(len(recall_words) == len(set(recall_words)), f'{name}: duplicated recall word')
+        for recall_word in recall_words:
+            if recall_word in lesson_vocab.get(number, set()):
+                continue
+            introduced_earlier = any(recall_word in lesson_vocab.get(earlier, set())
+                                     for earlier in range(1, number))
+            if number <= 15:
+                report.check(introduced_earlier,
+                             f'{name}: recall word {recall_word} is not introduced in this or an earlier lesson')
+            elif not introduced_earlier:
+                report.warn(f'{name}: HSK 8-9 recall word {recall_word} is not introduced in this or an earlier lesson (out of HSK 7 scope)')
 
         stats.append((number, len(vocab) + len(extras), len(ids), len(lesson['dialogues']), len(lesson['reading']['zh']), len(lesson['listening']['zh'])))
+
+    # Answer positions must not reveal a fixed pattern; keep every option slot reasonably used.
+    for label, answers in (('quiz', quiz_answers), ('listening', listen_answers)):
+        if answers:
+            for position in range(3):
+                share = answers.count(position) / len(answers)
+                report.check(0.15 <= share <= 0.60,
+                             f'{label}: answer position {position} is imbalanced ({answers.count(position)}/{len(answers)})')
 
     print(f'files: {len(files)}  checks: {report.checks}')
     for row in stats:

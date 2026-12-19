@@ -44,7 +44,7 @@
   8545,
   8666,
   8755,
-  8772,
+  5548,
   8887,
   8893,
   9083,
@@ -62,7 +62,7 @@
   5580,
   5584,
   5591,
-  5593,
+  5546,
   5594,
   5598,
   5607,
@@ -159,7 +159,7 @@
  "pronunciation": [
   {
    "term": "多音字“露”",
-   "note": "露 đọc lù khi nghĩa “lộ ra, để lộ” trong văn viết (泄露, 暴露), đọc lòu khi nghĩa “lộ” trong khẩu ngữ (露馅儿, 露一手). Câu dưới đây là lù.",
+   "note": "露 thường đọc lòu trong khẩu ngữ (泄露, 露馅儿) và lù trong nhiều từ văn viết (暴露, 揭露). Với 泄露, cách đọc phổ biến là xiè lòu; câu dưới đây đọc xiè lòu.",
    "zh": "数据一旦泄露，补救的成本远高于预防。",
    "vi": "Dữ liệu một khi bị lộ, chi phí khắc phục cao hơn phòng ngừa rất nhiều."
   },
@@ -413,7 +413,7 @@
    "Báo cáo công khai"
   ],
   "modelZh": "第一步，发现后一小时内启动应急小组，隔离受影响系统，保留现场日志。第二步，二十四小时内评估范围：泄露了哪些字段、涉及多少用户、是否包含敏感信息。第三步，四十八小时内完成对外通报，内容包括事实、影响、已采取措施和用户应对建议，同时报告监管部门。第四步，两周内提交复盘报告，写明根因、责任人和改进时间表。全程由法务审核措辞，由客服准备统一答复口径。评估指标有两个：从发现到通报的时长，以及整改项按期完成率。",
-  "modelVi": "Bước một, trong một giờ sau khi phát hiện phải khởi động tổ ứng cứu, cô lập hệ thống bị ảnh hưởng, giữ nguyên nhật ký hiện trường. Bước hai, trong hai mươi bốn giờ đánh giá phạm vi: lộ trường dữ liệu nào, liên quan bao nhiêu người dùng, có thông tin nhạy cảm không. Bước ba, trong bốn mươi tám giờ hoàn thành thông báo ra ngoài, gồm sự thật, ảnh hưởng, biện pháp đã áp dụng và khuyến nghị cho người dùng, đồng thời báo cơ quan quản lý. Bước bốn, trong hai tuần nộp báo cáo rà soát, ghi rõ nguyên nhân gốc, người chịu trách nhiệm và lộ trình cải thiện. Toàn bộ do pháp chế duyệt cách diễn đạt, chăm sóc khách hàng chuẩn bị khẩu hiệu trả lời thống nhất. Chỉ số đánh giá có hai: thời gian từ phát hiện đến thông báo, và tỉ lệ hạng mục khắc phục hoàn thành đúng hạn.",
+  "modelVi": "Bước một, trong một giờ sau khi phát hiện phải khởi động tổ ứng cứu, cô lập hệ thống bị ảnh hưởng, giữ nguyên nhật ký hiện trường. Bước hai, trong hai mươi bốn giờ đánh giá phạm vi: lộ trường dữ liệu nào, liên quan bao nhiêu người dùng, có thông tin nhạy cảm không. Bước ba, trong bốn mươi tám giờ hoàn thành thông báo ra ngoài, gồm sự thật, ảnh hưởng, biện pháp đã áp dụng và khuyến nghị cho người dùng, đồng thời báo cơ quan quản lý. Bước bốn, trong hai tuần nộp báo cáo rà soát, ghi rõ nguyên nhân gốc, người chịu trách nhiệm và lộ trình cải thiện. Toàn bộ do pháp chế duyệt cách diễn đạt, chăm sóc khách hàng chuẩn bị kịch bản trả lời thống nhất. Chỉ số đánh giá có hai: thời gian từ phát hiện đến thông báo, và tỉ lệ hạng mục khắc phục hoàn thành đúng hạn.",
   "criteria": [
    "Bốn bước có mốc thời gian",
    "Có đối tượng thông báo",
@@ -463,5 +463,10 @@
    "Nguyên tắc “một hỏi một đáp”",
    "Dùng đúng 想X之所想 hoặc 要X有X"
   ]
+ },
+ "pinyinOverrides": {
+  "泄露": "xiè lòu",
+  "认定为": "rèn dìng wéi",
+  "含糊": "hán hu"
  }
 }

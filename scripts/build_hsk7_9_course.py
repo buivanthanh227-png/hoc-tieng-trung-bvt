@@ -29,6 +29,37 @@ TOTAL_WORDS = 5600
 TOTAL_GRAMMAR = 134
 TOTAL_LESSONS = 45
 
+# HSK 7 words whose CVDICT first sense is a place name, surname, or measure-word
+# annotation. Keyed by CTI word ID; glosses authored for this course.
+HSK7_GLOSS_OVERRIDES = {
+    '9675': 'văn; chữ viết; văn hóa',
+    '10430': 'truyện ngụ ngôn',
+    '6240': 'đề phòng; cảnh giác',
+    '8451': 'phê phán; phê bình',
+    '9939': 'hiểu biết; kinh nghiệm rút ra',
+    '7951': 'lập phương; mét khối',
+    '8723': 'trí tuệ cảm xúc (EQ)',
+    '9945': 'mối lo trong lòng; tâm sự',
+    '9626': 'uy tín',
+    '10616': 'chân lý',
+    '10661': 'chính hãng; hợp pháp',
+    '5533': 'phơi sáng; phơi bày',
+    '5414': 'ổn định; yên ổn',
+    '11000': 'quyết định; làm chủ',
+    '6717': 'cao minh; xuất sắc; giỏi',
+    '6179': 'nước ngọt',
+    '9906': 'khá giả; sung túc',
+    '7404': 'khỏe đẹp; thể hình',
+    '8507': 'đồng bằng',
+    '6297': 'tượng điêu khắc',
+    '8497': 'nhà một tầng; nhà trệt',
+    '8215': 'khuôn mặt; diện mạo',
+    '7787': 'uy tín; lời khen của công chúng',
+    '9483': 'đồng chí',
+    '9482': 'đồng nghiệp; người cùng ngành',
+    '10318': 'động cơ',
+}
+
 
 def read_json(path):
     with open(path, encoding='utf-8') as handle:
@@ -166,12 +197,26 @@ DI_WORDS = set("""地方 地区 土地 地点 地图 地址 地面 地位 地下
 
 DE_WORDS = set("""得到 得出 获得 取得 值得 记得 觉得 晓得 懂得 舍得 难得 使得 显得 免得 懒得
 恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 不得 舍不得
-巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得""".split())
+巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得 得体""".split())
 
 NEUTRAL_WORDS = {
     '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
     '商量': 'shāng liang', '明白': 'míng bai', '东西': 'dōng xi', '朋友': 'péng you',
     '时候': 'shí hou', '知道': 'zhī dao', '认识': 'rèn shi', '喜欢': 'xǐ huan',
+    '觉得': 'jué de', '记得': 'jì de', '懂得': 'dǒng de', '晓得': 'xiǎo de',
+    '舍得': 'shě de', '使得': 'shǐ de', '显得': 'xiǎn de', '免得': 'miǎn de',
+    '懒得': 'lǎn de',
+}
+
+# pypinyin picks the wrong reading for these phrases; readings follow the CTI word list.
+PHRASE_PINYIN = {
+    '工作坊': 'gōng zuò fāng',
+    '一场': 'yì chǎng',
+    '相关': 'xiāng guān',
+    '给水': 'gěi shuǐ',
+    '框架': 'kuàng jià',
+    '难处': 'nán chù',
+    '得体': 'dé tǐ',
 }
 
 TONE_MARKS = {
@@ -191,7 +236,7 @@ def syllable_tone(syllable):
     return 0
 
 
-def build_pinyin(text):
+def build_pinyin(text, overrides=None):
     """Phrase-aware Pinyin; adds 不/一 tone sandhi, neutral-tone words and tightens punctuation spacing."""
     if not text:
         return ''
@@ -222,6 +267,37 @@ def build_pinyin(text):
         if pair in NEUTRAL_WORDS and pair != '东西':
             parts = NEUTRAL_WORDS[pair].split()
             flat[index], flat[index + 1] = parts[0], parts[1]
+    if overrides and len(flat) == len(chars):
+        for phrase, value in overrides.items():
+            replacement = value.split() if isinstance(value, str) else list(value)
+            if len(replacement) != len(phrase):
+                continue
+            start = 0
+            while True:
+                index = text.find(phrase, start)
+                if index < 0:
+                    break
+                flat[index:index + len(phrase)] = replacement
+                start = index + len(phrase)
+    for phrase, reading in PHRASE_PINYIN.items():
+        start = 0
+        while True:
+            index = text.find(phrase, start)
+            if index < 0:
+                break
+            flat[index:index + len(phrase)] = reading.split()
+            start = index + len(phrase)
+    ascii_run = re.compile(r'[A-Za-z0-9āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+(?:[.,][0-9]+)*%?')
+    index = 0
+    while index < len(chars):
+        match = ascii_run.match(text, index)
+        if match and match.end() > index:
+            end = match.end()
+            flat[index] = ''.join(flat[index:end])
+            flat[index + 1:end] = [''] * (end - index - 1)
+            index = end
+        else:
+            index += 1
 
     out = []
     for char, syllable in zip(chars, flat):
@@ -232,6 +308,7 @@ def build_pinyin(text):
         else:
             out.append(syllable)
     text_out = ' '.join(item for item in out if item != '')
+    text_out = re.sub(r' {2,}', ' ', text_out)
     text_out = re.sub(r'\s+([，。！？；：、）》”’])', r'\1', text_out)
     text_out = re.sub(r'([（《“‘])\s+', r'\1', text_out)
     return text_out.strip()
@@ -279,6 +356,8 @@ def main():
     cvdict = load_cvdict()
     gloss_by_word, gloss_by_id = load_glosses()
     grammar_notes = read_json(os.path.join(CONTENT, 'grammar-notes.json'))
+    grammar_overrides_path = os.path.join(CONTENT, 'grammar-overrides.json')
+    grammar_overrides = read_json(grammar_overrides_path) if os.path.exists(grammar_overrides_path) else {}
     supplemental, supplemental_sources, supplemental_words = load_supplemental()
 
     entries, unresolved = {}, []
@@ -448,31 +527,42 @@ def main():
             note = grammar_notes.get(str(item['id']))
             if not note or not note.get('usage') or not note.get('error'):
                 raise SystemExit(f"Missing BVT grammar note for CTI #{item['id']}")
+            override = grammar_overrides.get(str(item['id']), {})
+            examples = override.get('examples') or item['examples'][:3]
+            first = examples[0]
             grammar_block.append({
                 'id': item['id'],
                 'title': item['grammar'],
                 'category': item['category'],
                 'subcategory': item.get('subcategory', ''),
-                'note': item['grammarVi'],
-                'usage': note['usage'],
-                'error': note['error'],
-                'zh': item['examples'][0]['zh'],
-                'py': item['examples'][0]['pinyin'],
-                'vi': item['examples'][0]['vi'],
-                'examples': [{'zh': ex['zh'], 'py': ex['pinyin'], 'vi': ex['vi']} for ex in item['examples'][:3]],
+                'note': override.get('note', item['grammarVi']),
+                'usage': override.get('usage', note['usage']),
+                'error': override.get('error', note['error']),
+                'zh': first['zh'],
+                'py': first.get('pinyin', first.get('py', '')),
+                'vi': first['vi'],
+                'examples': [{'zh': ex['zh'], 'py': ex.get('pinyin', ex.get('py', '')), 'vi': ex['vi']} for ex in examples],
             })
+        # HSK 7 (C1, lessons 1-15) carries part of speech; HSK 8-9 (lessons 16-45) keep their existing four-field shape.
         words = [[entry['id'], entry['headword'], entry['pinyin'], entry['vi']] for entry in lesson['_words']]
+        if lesson['n'] <= 15:
+            for word, entry in zip(words, lesson['_words']):
+                word.append(entry.get('pos', ''))
+                override = HSK7_GLOSS_OVERRIDES.get(str(word[0]))
+                if override:
+                    word[3] = override
         word_sources = [{
             'id': entry['id'],
             'type': 'CTI' if entry['glossSource'] in ('BVT', 'CVDICT') else 'SUPPLEMENT',
             'ref': entry.get('sourceRef', []),
         } for entry in lesson['_words']]
+        pinyin_for = lambda text: build_pinyin(text, lesson.get('pinyinOverrides'))
         record = {
             'level': '7-9',
             'n': lesson['n'],
             'phase': lesson['phase'],
             'title': lesson['title'],
-            'titlePinyin': build_pinyin(lesson['title']),
+            'titlePinyin': pinyin_for(lesson['title']),
             'vi': lesson['vi'],
             'theme': lesson['theme'],
             'goals': lesson['goals'],
@@ -485,7 +575,7 @@ def main():
             'recall': lesson['recall'],
             'quiz': lesson['quiz'],
             'writing': lesson['writing'],
-            'writingPinyin': [build_pinyin(word) for word in lesson['writing']],
+            'writingPinyin': [pinyin_for(word) for word in lesson['writing']],
             'writingTask': {},
             'translation': {},
             'speaking': {},
@@ -496,17 +586,17 @@ def main():
             'supplementalWordCount': lesson.get('_supplementalCount', 0),
         }
         for item in lesson['pronunciation']:
-            record['pronunciation'].append([item['term'], item['note'], item['zh'], build_pinyin(item['zh']), item['vi'], '', '', ''])
+            record['pronunciation'].append([item['term'], item['note'], item['zh'], item.get('pinyin') or pinyin_for(item['zh']), item['vi'], '', '', ''])
         for dialogue in lesson['dialogues']:
             record['dialogues'].append({
                 'title': dialogue['title'],
-                'titlePinyin': build_pinyin(dialogue['title']),
-                'lines': [[line[0], line[1], build_pinyin(line[1]), line[2], build_pinyin(line[0]), ''] for line in dialogue['lines']],
+                'titlePinyin': pinyin_for(dialogue['title']),
+                'lines': [[line[0], line[1], pinyin_for(line[1]), line[2], pinyin_for(line[0]), ''] for line in dialogue['lines']],
             })
         listening = lesson['listening']
         record['listening'] = {
             'zh': listening['zh'],
-            'py': build_pinyin(listening['zh']),
+            'py': pinyin_for(listening['zh']),
             'vi': listening['vi'],
             'question': listening['question'],
             'questionPinyin': '',
@@ -519,9 +609,9 @@ def main():
         reading = lesson['reading']
         record['reading'] = {
             'title': reading['title'],
-            'titlePinyin': build_pinyin(reading['title']),
+            'titlePinyin': pinyin_for(reading['title']),
             'zh': reading['zh'],
-            'py': build_pinyin(reading['zh']),
+            'py': pinyin_for(reading['zh']),
             'vi': reading['vi'],
             'viPinyin': '',
         }
@@ -531,7 +621,7 @@ def main():
             'requirements': task['requirements'],
             'outline': task['outline'],
             'modelZh': task['modelZh'],
-            'modelPinyin': build_pinyin(task['modelZh']),
+            'modelPinyin': pinyin_for(task['modelZh']),
             'modelVi': task['modelVi'],
             'criteria': task['criteria'],
         }
@@ -539,14 +629,14 @@ def main():
         record['translation'] = {
             'zh2vi': {
                 'zh': translation['zh2vi']['zh'],
-                'pinyin': build_pinyin(translation['zh2vi']['zh']),
+                'pinyin': pinyin_for(translation['zh2vi']['zh']),
                 'vi': translation['zh2vi']['vi'],
                 'notes': translation['zh2vi']['notes'],
             },
             'vi2zh': {
                 'vi': translation['vi2zh']['vi'],
                 'zh': translation['vi2zh']['zh'],
-                'pinyin': build_pinyin(translation['vi2zh']['zh']),
+                'pinyin': pinyin_for(translation['vi2zh']['zh']),
                 'notes': translation['vi2zh']['notes'],
             },
         }
@@ -556,7 +646,7 @@ def main():
             'requirement': speaking['requirement'],
             'keywords': speaking['keywords'],
             'modelZh': speaking['modelZh'],
-            'modelPinyin': build_pinyin(speaking['modelZh']),
+            'modelPinyin': pinyin_for(speaking['modelZh']),
             'modelVi': speaking['modelVi'],
             'criteria': speaking['criteria'],
         }

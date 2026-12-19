@@ -15,6 +15,11 @@ OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "hsk-grammar-3
 CVDICT_PATH = ROOT / "data" / "cvdict-vi-2024-tones-122523.json"
 CSV_URL = "https://raw.githubusercontent.com/ofou/hsk/main/%E8%AF%AD%E6%B3%95.csv"
 
+# Upstream syllabus text corrected against verified usage (see grammar-notes/ID 532).
+GRAMMAR_OVERRIDES = {
+    532: {"grammar": "不知……才好", "grammarPinyin": "bù zhī……cái hǎo"},
+}
+
 LEVEL_MAP = {
     "一级": 1, "二级": 2, "三级": 3, "四级": 4, "五级": 5, "六级": 6,
     "七-九级": "7-9", "七–九级": "7-9", "七到九级": "7-9",
@@ -127,6 +132,7 @@ def main():
             "examplesPinyin": [to_pinyin(x) for x in examples],
             "examplesVi": [gloss(x, dictionary) for x in examples],
         }
+        rec.update(GRAMMAR_OVERRIDES.get(rec["id"], {}))
         records.append(rec)
     if len(records) < 500:
         print(f"ERROR: expected ~593 records, got {len(records)}", file=sys.stderr)

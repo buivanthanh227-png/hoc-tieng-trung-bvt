@@ -301,7 +301,7 @@
     ],
     [
      "居民代表",
-     "同意。空气的事，莫过于大家都能看见。",
+     "同意。空气的事，最重要的莫过于大家都能看见。",
      "Đồng ý. Chuyện không khí, không gì bằng ai cũng nhìn thấy được."
     ]
    ]
@@ -322,7 +322,7 @@
  "reading": {
   "title": "转型的成本由谁承担",
   "zh": "能源转型常被描述成技术问题：换设备、上电网、改工艺。但它首先是分配问题——成本落在谁头上，收益归谁所有。一座煤电厂关停，空气质量改善由全城分享，失业却集中在少数几个社区。如果转型方案只谈排放曲线，不谈这些人怎么办，阻力就会来自最直接受影响的地方。可行的做法通常有三条。第一，把补偿前置：在关停之前完成转岗培训和社保衔接，而不是事后补救。第二，让收益可见：把部分碳收入用于当地供暖改造、公交补贴，让居民感到转型与自己有关。第三，节奏可预期：公布五年、十年的路线图，企业才敢投资，工人才能安排。这三条都不新鲜，难的是执行。因为补偿要花钱，收益要分配，节奏要承诺，而这三件事都比买设备麻烦。说到底，转型不是关掉一个开关，而是重新安排一群人的生活。",
-  "vi": "Chuyển dịch năng lượng thường được mô tả như vấn đề kỹ thuật: đổi thiết bị, lên lưới, cải tiến quy trình. Nhưng trước hết nó là vấn đề phân phối — chi phí rơi vào ai, lợi ích về tay ai. Một nhà máy điện than đóng cửa, chất lượng không khí cải thiện được cả thành phố chia sẻ, nhưng thất nghiệp lại tập trung ở vài cộng đồng. Nếu phương án chuyển dịch chỉ bàn đường cong phát thải, không bàn những người này sống thế nào, sức cản sẽ đến từ nơi bị ảnh hưởng trực tiếp nhất. Cách làm khả thi thường có ba. Thứ nhất, bù đắp trước: hoàn thành đào tạo chuyển nghề và nối an sinh trước khi đóng cửa, không phải cứu chữa sau. Thứ hai, để lợi ích nhìn thấy được: dùng một phần thu nhập carbon cho cải tạo sưởi, trợ giá xe buýt, để người dân thấy chuyển dịch liên quan đến mình. Thứ ba, nhịp độ dự đoán được: công bố lộ trình năm năm, mười năm, doanh nghiệp mới dám đầu tư, công nhân mới sắp xếp được. Ba điều này đều không mới, khó là thực thi. Vì bù đắp phải tốn tiền, lợi ích phải phân chia, nhịp độ phải cam kết, mà ba việc này đều phiền hơn mua thiết bị. Suy cho cùng, chuyển dịch không phải tắt một công tắc, mà là sắp xếp lại cuộc sống của một nhóm người."
+  "vi": "Chuyển dịch năng lượng thường được mô tả như vấn đề kỹ thuật: đổi thiết bị, lên lưới, cải tiến quy trình. Nhưng trước hết nó là vấn đề phân phối — chi phí rơi vào ai, lợi ích về tay ai. Một nhà máy điện than đóng cửa, chất lượng không khí cải thiện được cả thành phố chia sẻ, nhưng thất nghiệp lại tập trung ở vài cộng đồng. Nếu phương án chuyển dịch chỉ bàn đường cong phát thải, không bàn những người này sống thế nào, sức cản sẽ đến từ nơi bị ảnh hưởng trực tiếp nhất. Cách làm khả thi thường có ba. Thứ nhất, bù đắp trước: hoàn thành đào tạo chuyển nghề và nối an sinh trước khi đóng cửa, không phải cứu chữa sau. Thứ hai, để lợi ích nhìn thấy được: dùng một phần nguồn thu carbon cho cải tạo sưởi, trợ giá xe buýt, để người dân thấy chuyển dịch liên quan đến mình. Thứ ba, nhịp độ dự đoán được: công bố lộ trình năm năm, mười năm, doanh nghiệp mới dám đầu tư, công nhân mới sắp xếp được. Ba điều này đều không mới, khó là thực thi. Vì bù đắp phải tốn tiền, lợi ích phải phân chia, nhịp độ phải cam kết, mà ba việc này đều phiền hơn mua thiết bị. Suy cho cùng, chuyển dịch không phải tắt một công tắc, mà là sắp xếp lại cuộc sống của một nhóm người."
  },
  "recall": [
   [
@@ -473,5 +473,9 @@
    "Điều kiện có cơ chế tự động siết",
    "Dùng đúng 没什么……头儿 hoặc 莫过于"
   ]
+ },
+ "pinyinOverrides": {
+  "麻烦": "má fan",
+  "部分": "bù fen"
  }
 }

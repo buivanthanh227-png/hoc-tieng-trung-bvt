@@ -293,10 +293,10 @@
   "question": "Vì sao hệ thống chấm điểm ứng viên nữ thấp hơn?",
   "options": [
    "Mô hình đọc trực tiếp trường giới tính",
-   "Mô hình lấy số năm làm việc liên tục làm chỉ số quan trọng",
-   "Số ứng viên nữ quá ít"
+   "Số ứng viên nữ quá ít",
+   "Mô hình lấy số năm làm việc liên tục làm chỉ số quan trọng"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": "Đoạn nghe nói rõ mô hình không đọc giới tính nhưng dùng “số năm làm việc liên tục”, vốn bất lợi cho người từng gián đoạn vì sinh con."
  },
  "reading": {
@@ -331,38 +331,38 @@
    "Tác giả đánh giá câu “máy móc không phân biệt đối xử” thế nào?",
    [
     "Hoàn toàn đúng",
-    "Chỉ đúng một nửa",
-    "Hoàn toàn sai"
+    "Hoàn toàn sai",
+    "Chỉ đúng một nửa"
    ],
-   1,
+   2,
    "Bài đọc nói câu này chỉ đúng một nửa: máy không có ác ý nhưng học thiên lệch từ dữ liệu."
   ],
   [
    "Thiên lệch thường ẩn ở đâu?",
    [
-    "Trong những chỉ số trông có vẻ hợp lý",
+    "Trong máy chủ",
     "Trong phần chú thích mã nguồn",
-    "Trong máy chủ"
+    "Trong những chỉ số trông có vẻ hợp lý"
    ],
-   0,
+   2,
    "Tác giả nêu ví dụ “số năm làm việc liên tục” — chỉ số trông hợp lý nhưng mang thiên lệch."
   ],
   [
    "Vì sao xóa trường giới tính là chưa đủ?",
    [
+    "Vì mô hình quá chậm",
     "Vì sự tương quan đi vòng qua trường đó",
-    "Vì dữ liệu quá ít",
-    "Vì mô hình quá chậm"
+    "Vì dữ liệu quá ít"
    ],
-   0,
+   1,
    "Bài đọc giải thích: tương quan giữa các biến khiến thiên lệch vẫn tồn tại dù bỏ trường giới tính."
   ],
   [
    "Bước thứ hai mà tác giả đề xuất là gì?",
    [
-    "Đánh giá theo nhóm",
+    "Xác định trách nhiệm",
     "Giữ kênh khiếu nại",
-    "Xác định trách nhiệm"
+    "Đánh giá theo nhóm"
    ],
    1,
    "Ba bước lần lượt là: đánh giá theo nhóm, giữ kênh khiếu nại, xác định trách nhiệm."
@@ -371,8 +371,8 @@
    "Điền từ: 模型不会比它的___更公平。",
    [
     "目标",
-    "数据",
-    "速度"
+    "速度",
+    "数据"
    ],
    0,
    "Khẩu hiệu trong hội thoại: mô hình không thể công bằng hơn mục tiêu của nó."

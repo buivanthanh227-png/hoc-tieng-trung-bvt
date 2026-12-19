@@ -132,8 +132,8 @@
   5537,
   5538,
   5544,
-  5546,
-  5548,
+  5593,
+  8772,
   5549,
   5551,
   5553,
@@ -160,7 +160,7 @@
   {
    "term": "多音字“种”",
    "note": "种 đọc zhǒng khi chỉ giống, loại (种子, 品种), đọc zhòng khi nghĩa “trồng” (种植, 种地). Câu dưới đây là zhǒng.",
-   "zh": "种子一换，产量和口感都会变。",
+   "zh": "种子一换，产量和口感全都会变。",
    "vi": "Đổi giống là năng suất và vị đều đổi."
   },
   {
@@ -207,8 +207,18 @@
     ],
     [
      "技术员",
-     "因为结果要等一周，农户等不了。你说你一个技术员，光讲道理不行，得把报告送到地头。",
-     "Vì kết quả phải đợi một tuần, nông hộ không đợi được. Anh là kỹ thuật viên, chỉ nói lý không được, phải mang báo cáo ra tận ruộng."
+     "因为结果要等一周，农户等不了。",
+     "Vì kết quả phải đợi một tuần, nông hộ không đợi được."
+    ],
+    [
+     "理事长",
+     "你说你一个技术员，光讲道理不行，必须把报告送到地头。",
+     "Anh là kỹ thuật viên, chỉ nói lý không được, phải mang báo cáo ra tận ruộng."
+    ],
+    [
+     "技术员",
+     "好，我下周把报告送到村里。",
+     "Được, tuần sau tôi mang báo cáo xuống xã."
     ],
     [
      "理事长",
@@ -313,7 +323,7 @@
  "reading": {
   "title": "链条上最脆弱的一环",
   "zh": "从田里到餐桌，一碗饭要经过种植、收购、运输、加工、零售五个环节。任何一个环节出问题，最后都可能变成餐桌上的风险。最脆弱的一环，往往不是种植，而是运输和储存。蔬菜在常温下放两天，损耗可以超过三成；冷链断一小时，整批货的保质期就要重算。这也是为什么产地预冷、冷藏车、周转筐这些不起眼的投入，回报率反而最高。第二个脆弱点是小规模分散经营。一户种三亩地，很难承担检测费用，也很难建立追溯记录。合作社的价值就在这里：把分散的农户组织起来，统一采购、统一标准、统一销售。第三个脆弱点是信息。消费者不知道菜从哪里来，农户不知道市场要什么，中间商赚走了大部分差价。要修好这条链，靠的不是一句“加强监管”，而是三件具体的事：冷链补短板、合作社做实、追溯信息可查。谈何容易，但每一步都能算出收益。",
-  "vi": "Từ ruộng đến bàn ăn, một bát cơm phải qua năm khâu: trồng, thu mua, vận chuyển, chế biến, bán lẻ. Bất kỳ khâu nào có vấn đề đều có thể thành rủi ro trên bàn ăn. Khâu mong manh nhất thường không phải trồng, mà là vận chuyển và bảo quản. Rau để hai ngày ở nhiệt độ thường, hao hụt có thể vượt ba mươi phần trăm; chuỗi lạnh đứt một giờ, hạn dùng cả lô phải tính lại. Đó là lý do các khoản đầu tư trông nhỏ như làm lạnh sơ bộ tại nơi sản xuất, xe lạnh, sọt quay vòng lại có tỉ lệ hoàn vốn cao nhất. Điểm mong manh thứ hai là sản xuất nhỏ lẻ phân tán. Một hộ trồng ba mẫu rất khó chịu chi phí kiểm nghiệm, cũng khó lập hồ sơ truy xuất. Giá trị của hợp tác xã nằm ở đây: tổ chức nông hộ phân tán lại, mua chung, tiêu chuẩn chung, bán chung. Điểm mong manh thứ ba là thông tin. Người tiêu dùng không biết rau từ đâu, nông hộ không biết thị trường cần gì, thương lái ăn phần lớn chênh lệch. Muốn sửa chuỗi này, không thể dựa vào một câu “tăng cường giám sát”, mà cần ba việc cụ thể: bù chỗ hổng chuỗi lạnh, làm thật hợp tác xã, thông tin truy xuất tra được. Nói thì dễ, nhưng mỗi bước đều tính ra được lợi ích."
+  "vi": "Từ ruộng đến bàn ăn, một bát cơm phải qua năm khâu: trồng, thu mua, vận chuyển, chế biến, bán lẻ. Bất kỳ khâu nào có vấn đề đều có thể thành rủi ro trên bàn ăn. Khâu mong manh nhất thường không phải trồng, mà là vận chuyển và bảo quản. Rau để hai ngày ở nhiệt độ thường, hao hụt có thể vượt ba mươi phần trăm; chuỗi lạnh đứt một giờ, hạn dùng cả lô phải tính lại. Đó là lý do các khoản đầu tư trông nhỏ như làm lạnh sơ bộ tại nơi sản xuất, xe lạnh, sọt quay vòng lại có tỉ lệ hoàn vốn cao nhất. Điểm mong manh thứ hai là sản xuất nhỏ lẻ phân tán. Một hộ trồng ba mẫu rất khó chịu chi phí kiểm nghiệm, cũng khó lập hồ sơ truy xuất. Giá trị của hợp tác xã nằm ở đây: tổ chức nông hộ phân tán lại, mua chung, tiêu chuẩn chung, bán chung. Điểm mong manh thứ ba là thông tin. Người tiêu dùng không biết rau từ đâu, nông hộ không biết thị trường cần gì, thương lái ăn phần lớn chênh lệch. Muốn sửa chuỗi này, không thể dựa vào một câu “tăng cường giám sát”, mà cần ba việc cụ thể: bù chỗ hổng chuỗi lạnh, làm thật hợp tác xã, thông tin truy xuất tra được. Đâu phải dễ, nhưng mỗi bước đều tính ra được lợi ích."
  },
  "recall": [
   [
@@ -463,5 +473,14 @@
    "Cơ chế có lộ trình hai bước",
    "Dùng đúng 你说你一个X hoặc 视……而定"
   ]
+ },
+ "pinyinOverrides": {
+  "铺开": "pū kāi",
+  "亩地": "mǔ dì",
+  "重算": "chóng suàn",
+  "种一亩地": "zhòng yì mǔ dì",
+  "种三亩地": "zhòng sān mǔ dì",
+  "切小": "qiē xiǎo",
+  "部分": "bù fen"
  }
 }
