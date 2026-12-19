@@ -1,0 +1,610 @@
+{
+  "audit": {
+    "project": "HỌC TIẾNG TRUNG BVT",
+    "release": "V43.0",
+    "menu": "18 — GIÁO TRÌNH HSK 3.0",
+    "scope": "HSK 2",
+    "audit_date": "2026-12-19",
+    "base_commit": "f1b5bff26e0a4d9f715e261901847347a6454651",
+    "live_url": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/",
+    "method": "Đọc dữ liệu nguồn, kiểm tra DOM/runtime bằng Playwright + Chromium, chụp ảnh 4 kích thước, đối chiếu CVDICT/pypinyin, kiểm tra thủ công ngôn ngữ.",
+    "counts": {
+      "lessons": 15,
+      "vocabulary_records": 200,
+      "unique_vocabulary_ids": 200,
+      "unique_headwords": 198,
+      "grammar_structures": 45,
+      "unique_grammar_titles": 43,
+      "dialogues": 45,
+      "dialogue_lines": 165,
+      "pronunciation_items": 45,
+      "listening_items": 15,
+      "reading_passages": 15,
+      "recall_items": 60,
+      "quiz_questions": 75,
+      "writing_entries": 90,
+      "chinese_sentences_excluding_quiz_options": 360,
+      "chinese_strings_including_quiz_options": 405
+    },
+    "severity_counts": {
+      "P0": 0,
+      "P1": 6,
+      "P2": 10,
+      "P3": 15
+    },
+    "base_note": "main advanced 5a86b22 -> f35a261 -> f1b5bff during audit; HSK2 data/renderer unchanged; f1b5bff only aligned test expectations."
+  },
+  "issues": [
+    {
+      "id": "HSK2-001",
+      "category": "Data / Pinyin",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "1-15 (all)",
+      "target": "pronunciation[*] x[5] (45 items)",
+      "title": "Pinyin hiển thị dưới câu tiếng Trung của phần PHÁT ÂM không khớp câu tiếng Trung",
+      "description": "Mỗi mục phát âm có câu tiếng Trung x[2] và pinyin x[5]. Toàn bộ 45/45 mục có x[5] là pinyin của một câu khác (thường là câu chính của bài), không phải pinyin của x[2]. Renderer ưu tiên x[5] nên pinyin đúng x[3] không bao giờ được hiển thị.",
+      "current": "Ví dụ Bài 1: câu “请先读“帮忙”，再把它放进自己的句子里。” hiển thị pinyin “Tā qǐng wǒmen chī le Běijīng kǎoyā.”",
+      "expected": "Pinyin phải khớp câu tiếng Trung: “Qǐng xiān dú “bāngmáng”, zài bǎ tā fàng jìn zìjǐ de jùzi lǐ.” (hoặc hiển thị x[3]).",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-03-lesson1-part3-pronunciation-PINYIN-BUG-1920.png",
+        "QA_HSK2_SCREENSHOTS/hsk2-LIVE-01-part3-pronunciation-pinyin-bug.png"
+      ],
+      "reproduction": "Mở Menu 18 → HSK 2 → Bài 1 → mục 3 PHÁT ÂM VÀ THANH ĐIỆU; so sánh dòng chữ Hán và dòng pinyin ngay dưới.",
+      "suggested_fix": "Sửa dữ liệu: đặt x[5] = x[3] (hoặc bỏ x[5]); tốt hơn, thay x[2] bằng câu ví dụ thật sử dụng từ mục tiêu và đặt pinyin tương ứng. Thêm test so khớp pinyin từng câu.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-002",
+      "category": "Function / Audio",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "1-15 (all)",
+      "target": "pronunciation[*] data-speak + part 11 play-all",
+      "title": "Nút nghe của phần PHÁT ÂM đọc câu hướng dẫn thay vì từ/câu mục tiêu",
+      "description": "data-speak của mỗi mục là x[2] (“请先读…”, “注意…”, “学会…”). Nút 🔊 và “Nghe toàn bộ phần phát âm” đọc các câu hướng dẫn này, không đọc từ trọng tâm hay câu ví dụ. Play-all còn nối bằng “。” gây “。。”.",
+      "current": "Bấm 🔊 cạnh “帮忙” → TTS đọc “请先读“帮忙”，再把它放进自己的句子里。”; play-all đọc 3 câu hướng dẫn nối bằng “。。”.",
+      "expected": "Bấm 🔊 phải đọc “帮忙” và/hoặc một câu ví dụ thật; play-all đọc danh sách từ/câu ví dụ, không đọc hướng dẫn.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-03-lesson1-part3-pronunciation-PINYIN-BUG-1920.png",
+        "QA_HSK2_TEST_LOG.md (stageG)"
+      ],
+      "reproduction": "Mở Bài 1 → mục 3 → bấm 🔊 đầu tiên; quan sát nội dung speechSynthesis (hoặc nghe).",
+      "suggested_fix": "Đổi data-speak sang x[0] hoặc câu ví dụ; tạo trường example_zh/example_pinyin; sửa play-all dùng join(\"。\") trên câu đã có dấu.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-003",
+      "category": "Function / Data",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "2,5,6,7,8,15",
+      "target": "writing[] / writingPinyin[] (7 entries)",
+      "title": "Mục LUYỆN VIẾT chứa hậu tố số của ID kho (别1, 等1, 花1, 打1, 点2, 花2, 过去1) làm nút luyện viết không hoạt động",
+      "description": "7/90 mục writing có hậu tố số. entryForWord(“别1”) trả null nên __BVTMenu18OpenWriting không mở modal; người học bấm không có phản hồi. writingPinyin cũng hiển thị “Bié1”, “Děng1”…",
+      "current": "Bài 2 hiển thị “别1 / Bié1”; bấm không mở bảng luyện nét. Các mục hợp lệ như “打车” mở bình thường.",
+      "expected": "Hiển thị “别 / bié”, “等 / děng”, “花 / huā”, “打 / dǎ”, “点 / diǎn”, “花 / huā”, “过去 / guòqù” và mở bảng luyện nét.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-12-lesson2-part9-writing-DIGIT-BUG-1920.png",
+        "QA_HSK2_SCREENSHOTS/hsk2-LIVE-02-lesson2-writing-digit-bug.png",
+        "QA_HSK2_TEST_LOG.md (stageK: 90 entries, 7 unresolved)"
+      ],
+      "reproduction": "Menu 18 → HSK 2 → Bài 2 → mục 9 → bấm “别1”; không có modal. So sánh với “打车” trong cùng bài.",
+      "suggested_fix": "Bỏ hậu tố số khi sinh writing/writingPinyin (regex \\d+$) hoặc tra cứu bằng base word; thêm test mọi writing word phải entryForWord != null.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-004",
+      "category": "Content / Function",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "1-15 (all)",
+      "target": "recall[*] (60 items)",
+      "title": "Phần ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ không hiển thị nghĩa tiếng Việt, chỉ có nhãn chung; mục 4 là câu meta",
+      "description": "Hướng dẫn nói “Chỉ hiển thị nghĩa tiếng Việt… không có Pinyin gợi ý”, nhưng renderer chỉ hiển thị x[0]. Với mục 1-3, x[0] là nhãn “Câu trọng tâm của bài / Câu luyện tập thứ hai / thứ ba”; với mục 4, x[0] là câu meta “Tôi muốn dùng từ vựng của bài để nói về chủ đề này。”. Không có nghĩa tiếng Việt của câu cần viết, cũng không có pinyin. 60/60 mục bị ảnh hưởng.",
+      "current": "Bài 1 hiển thị “Câu trọng tâm của bài”, “Câu luyện tập thứ hai”, “Câu luyện tập thứ ba”, “Tôi muốn dùng từ vựng của bài để nói về chủ đề này。” và 4 ô “Nhập chữ Hán”.",
+      "expected": "Mỗi mục phải hiển thị nghĩa tiếng Việt của chính câu cần viết (ví dụ “Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh.”) và không hiển thị pinyin/Chinese answer.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-08-lesson1-part8-recall-1920.png",
+        "QA_HSK2_TEST_LOG.md (stageM3)"
+      ],
+      "reproduction": "Menu 18 → HSK 2 → Bài 1 → mục 8; đọc các nhãn bên trái và so với hướng dẫn phía trên.",
+      "suggested_fix": "Bổ sung trường vi (nghĩa tiếng Việt) cho từng recall item và render trường đó; thay mục 4 bằng câu thật; thêm test recall item phải có vi và không chứa nhãn meta.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-005",
+      "category": "Data / Pinyin",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "7,9,10",
+      "target": "reading.py, dialogue pinyin, listening pinyin",
+      "title": "Lỗi thanh điệu / ranh giới từ trong pinyin câu học thuật",
+      "description": "Các lỗi đã xác nhận: (1) Bài 10 hội thoại chính “bié zhāojí” phải “bié zháojí” (着急 zháojí); (2) Bài 10 listening cũng “zhāojí”; (3) Bài 10 reading “jiāo juǎn” phải “jiāo juàn” (交卷 jiāo juàn); (4) Bài 9 reading “měi zhōu dūhuì” phải “měi zhōu dōu huì” (都会 = đều sẽ, không phải đô hội); (5) Bài 7 reading “měi tiānxià wǔ” phải “měi tiān xiàwǔ” (每天下午).",
+      "current": "Xem các chuỗi pinyin hiện tại trong data.",
+      "expected": "zháojí; jiāo juàn; dōu huì; měi tiān xiàwǔ.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Pinyin",
+        "QA_HSK2_TEST_LOG.md (pinyin checks)"
+      ],
+      "reproduction": "Mở Bài 10 hội thoại/reading và Bài 9/7 reading; đọc pinyin các từ 着急, 交卷, 都会, 每天下午.",
+      "suggested_fix": "Sửa trực tiếp các chuỗi pinyin; thêm kiểm tra pinyin theo từ điển CVDICT/pypinyin có so sánh thanh điệu.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-006",
+      "category": "Data / Meaning",
+      "severity": "P1",
+      "status": "CONFIRMED",
+      "lessons": "4,8",
+      "target": "word IDs 351, 347, 357, 358",
+      "title": "Nghĩa tiếng Việt của từ đồng hình 过 và 花 bị gộp chung, gắn sai từ loại",
+      "description": "Bài 4 có 过 (trợ từ, ID 351) gloss “đi qua; từng” — “đi qua” là nghĩa động từ. Bài 8 có 过 (động từ, ID 347) cùng gloss “đi qua; từng” — “từng” là nghĩa trợ từ. Bài 8 có 花 (động từ, ID 357) gloss “tiêu (tiền); hoa” — “hoa” là danh từ; và 花 (danh từ, ID 358) cùng gloss “tiêu (tiền); hoa”.",
+      "current": "Hai nghĩa của hai từ loại khác nhau bị trộn trong cùng một gloss, lặp cho cả hai bản ghi.",
+      "expected": "过 (trợ từ): “từng; đã từng”. 过 (động từ): “đi qua; vượt qua; trải qua”. 花 (động từ): “tiêu (tiền)”. 花 (danh từ): “hoa”.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Nghĩa từ vựng"
+      ],
+      "reproduction": "Mở Bài 4 mục 2 (过) và Bài 8 mục 2 (过, 花); so sánh gloss của các bản ghi.",
+      "suggested_fix": "Tách gloss theo từ loại/ngữ cảnh; đối chiếu cột cixing trong data/hsk-3.0-cti-2026-12-05.json; thêm test gloss không trùng giữa hai ID khác nhau.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-007",
+      "category": "Content / Quiz",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1-15 (all)",
+      "target": "quiz[3] (Q4)",
+      "title": "Câu hỏi Q4 hỏi “Người B trả lời thế nào” nhưng đáp án đúng là câu cuối do người A (hoặc C) nói",
+      "description": "Trong hội thoại chính D1, chuỗi người nói là A-B-A (hoặc A-B-C ở Bài 4). Đáp án đúng của Q4 luôn là câu cuối, tức người A/C, không phải người B. Câu hỏi và giải thích đều ghi “người B”. 15/15 bài bị ảnh hưởng.",
+      "current": "Bài 1: Q4 “Người B trả lời thế nào trong hội thoại chính?”; đáp án đúng “Chị cô đến đón và còn mời chúng em ăn vịt quay Bắc Kinh.” là lời của 小安 (A), không phải 王老师 (B).",
+      "expected": "Câu hỏi phải hỏi đúng người nói của câu cuối (A/C) hoặc đổi thành “Câu cuối trong hội thoại chính là gì?”; giải thích tương ứng.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Quiz",
+        "QA_HSK2_TEST_LOG.md (stageJ: 75/75 click đúng, nhưng ngữ nghĩa câu hỏi sai)"
+      ],
+      "reproduction": "Mở bất kỳ bài HSK 2 → mục 10 → Q4; đối chiếu người nói của câu cuối trong mục 5.",
+      "suggested_fix": "Sinh câu hỏi Q4 theo người nói thực tế của câu cuối, hoặc dùng câu hỏi trung tính; cập nhật q[3].",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-008",
+      "category": "Content / Quiz",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1,3,4,6,7,9,10,12,13,15",
+      "target": "quiz[1] (Q2) q[3]",
+      "title": "Giải thích Q2 luôn nói “Câu đầu tiên” dù đáp án đúng nằm ở vị trí 1 hoặc 2",
+      "description": "Q2 có 3 lựa chọn là 3 câu ví dụ ngữ pháp; đáp án đúng là câu của cấu trúc được hỏi, nằm ở index 0, 1 hoặc 2. Giải thích q[3] luôn là “Câu đầu tiên minh họa cấu trúc…”. 10/15 bài có đáp án không ở vị trí đầu.",
+      "current": "Bài 1 Q2 đáp án index 1 nhưng giải thích “Câu đầu tiên minh họa cấu trúc 了…”.",
+      "expected": "Giải thích phải nêu đúng vị trí (Câu thứ 2/3) hoặc không nêu vị trí (“Câu “她请我们吃了北京烤鸭。” minh họa cấu trúc 了…”).",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-10-lesson1-part10-quiz-1920.png",
+        "QA_HSK2_TEST_LOG.md (stageJ)"
+      ],
+      "reproduction": "Mở Bài 1 → mục 10 → Q2 → chọn đáp án đúng (lựa chọn thứ 2); đọc giải thích.",
+      "suggested_fix": "Sinh q[3] từ chính đáp án đúng, không hardcode “Câu đầu tiên”; hoặc dùng “Câu “…” minh họa…”.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-009",
+      "category": "Content / Dialogue",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1,5,13 (và 14)",
+      "target": "dialogues[1], dialogues[2]",
+      "title": "Vai người nói bị đảo giữa hội thoại chính và hội thoại mở rộng ở Bài 1, 5, 13",
+      "description": "Bài 1: D1 小安 là khách đến Bắc Kinh, 王老师 ở nơi khác; D2/D3 王老师 lại là người đến và cảm ơn 小安 “đến đón chúng tôi”. Bài 5: D1 小安 là khách, 李文 là chủ; D2 小安 nói “bạn lần đầu đến nhà tôi”, D3 李文 nói như bà của mình. Bài 13: D2/D3 老师 hỏi 小安 về website/nhà vệ sinh và 小安 giảng lại cho 老师. Bài 14: D1 李文 nói đón Tết một mình, D2 李文 lại nói về nhà đón Tết.",
+      "current": "Vai và tình huống không nhất quán giữa 3 hội thoại của cùng bài.",
+      "expected": "Vai, quan hệ và tình huống phải nhất quán trong cả 3 hội thoại (hoặc ghi rõ đây là tình huống khác).",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Hội thoại",
+        "QA_HSK2_TEST_LOG.md (dialogue review)"
+      ],
+      "reproduction": "Mở Bài 1/5/13 → mục 5; đọc lần lượt 3 hội thoại và ghi lại ai nói câu gì.",
+      "suggested_fix": "Gán lại người nói theo một kịch bản nhất quán; rà soát toàn bộ 45 hội thoại; thêm test kiểm tra vai theo kịch bản.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-010",
+      "category": "Content / Data",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "words[] vs lesson text",
+      "title": "43/200 từ vựng không xuất hiện trong bất kỳ văn bản tiếng Trung nào của bài",
+      "description": "Đối chiếu 200 từ với title + grammar + dialogues + listening + reading + recall + pronunciation: 43 từ (21,5%) không xuất hiện. Ví dụ Bài 2: 但, 过来, 间, 名, 外国, 万; Bài 5: 酒店, 上来, 下来, 下面, 下去, 走; Bài 6: 地, 肉, 舒服, 忘, 鱼; Bài 15: 高中, 鸟.",
+      "current": "Danh sách từ vựng và nội dung bài không liên kết; một số từ lệch chủ đề.",
+      "expected": "Mỗi từ trọng tâm nên xuất hiện trong hội thoại/bài đọc/ngữ pháp của bài, hoặc được ghi rõ là từ mở rộng.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Độ phủ từ vựng"
+      ],
+      "reproduction": "Chạy script đối chiếu words[i][1] với toàn bộ văn bản của bài; xem danh sách 43 từ.",
+      "suggested_fix": "Tích hợp từ vào hội thoại/bài đọc hoặc phân bổ lại từ theo bài; cần chuyên gia xác minh danh sách từ của giáo trình gốc.",
+      "confidence": "Medium (cần xác minh giáo trình gốc)"
+    },
+    {
+      "id": "HSK2-011",
+      "category": "Content / Dialogue",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "7",
+      "target": "dialogues[0], dialogues[1]",
+      "title": "Hai hội thoại của Bài 7 gần như trùng nhau (độ tương đồng 0,83) và lặp câu",
+      "description": "D1 và D2 Bài 7 đều xoay quanh “bạn thích môn thể thao nào”, “bóng rổ”, “chạy bộ”, “giỏi thật”; câu “你最喜欢什么运动？” xuất hiện 2 lần trong cùng bài. D2 gần như là bản diễn đạt lại D1.",
+      "current": "D1: 3 câu; D2: 4 câu, nội dung lặp.",
+      "expected": "D2 nên là tình huống mở rộng khác (ví dụ bơi/đá bóng) và không lặp câu.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Hội thoại"
+      ],
+      "reproduction": "Mở Bài 7 → mục 5; so sánh VĂN BẢN 1 và VĂN BẢN 2.",
+      "suggested_fix": "Viết lại D2 với tình huống khác; thêm test chống trùng câu trong cùng bài.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-012",
+      "category": "Data / Formatting",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "dialogues[*].lines[3], recall[3][0]",
+      "title": "Bản dịch tiếng Việt dùng dấu câu tiếng Trung (。？！)",
+      "description": "120 dấu câu tiếng Trung trong bản dịch hội thoại mở rộng (8 dấu/bài × 15) và 15 dấu trong nhãn recall mục 4; tổng 135. Ví dụ “Các bạn đến Bắc Kinh rồi thì định đi đâu trước？”.",
+      "current": "Dấu 。 ？ ！ xuất hiện trong câu tiếng Việt.",
+      "expected": "Dùng dấu tiếng Việt: . ? !",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Dấu câu"
+      ],
+      "reproduction": "Mở Bài 1 → mục 5, đọc bản dịch VĂN BẢN 2/3.",
+      "suggested_fix": "Chuẩn hóa dấu câu trong pipeline sinh dữ liệu; thêm test cấm CJK punctuation trong trường vi.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-013",
+      "category": "Translation",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1",
+      "target": "reading.vi",
+      "title": "Dịch sai quan hệ trong bài đọc Bài 1: “Cô của cô Vương” thay vì “Chị gái của cô Vương”",
+      "description": "Câu gốc “王老师的姐姐来车站接我们” = chị gái của cô Vương đến ga đón chúng tôi. Bản dịch viết “Cô của cô Vương” (bà cô của cô Vương) và “Cô ấy” xuyên suốt, làm sai quan hệ nhân vật.",
+      "current": "“Cô của cô Vương đến nhà ga đón chúng tôi. Cô ấy giúp…”",
+      "expected": "“Chị gái của cô Vương đến nhà ga đón chúng tôi. Chị ấy giúp…”",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Bài đọc"
+      ],
+      "reproduction": "Mở Bài 1 → mục 7; so sánh câu đầu tiếng Trung và bản dịch.",
+      "suggested_fix": "Sửa “Cô của cô Vương” → “Chị gái của cô Vương”; “Cô ấy” → “Chị ấy” trong bài đọc này.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-014",
+      "category": "Function / UX",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "recall input validation",
+      "title": "Kiểm tra đáp án ÔN TẬP phân biệt dấu câu: gõ đúng câu nhưng thiếu “。” bị tính sai",
+      "description": "Handler so sánh input.trim() === expected, không bỏ dấu câu. Với 45/45 câu có dấu “。”, người học gõ đúng chữ Hán nhưng không gõ dấu cuối câu bị đánh “wrong”.",
+      "current": "Nhập “她请我们吃了北京烤鸭” → wrong; nhập “她请我们吃了北京烤鸭。” → correct.",
+      "expected": "Bỏ qua khoảng trắng và dấu câu cuối khi so sánh (hoặc chấp nhận cả hai).",
+      "evidence": [
+        "QA_HSK2_TEST_LOG.md (stageM3: idx0-nopunct=wrong, idx0-exact=correct)"
+      ],
+      "reproduction": "Mở Bài 1 → mục 8 → nhập câu không có dấu “。”; quan sát viền đỏ.",
+      "suggested_fix": "Chuẩn hóa cả hai chuỗi bằng cách bỏ khoảng trắng và dấu câu trước khi so sánh; hiển thị gợi ý dấu câu.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-015",
+      "category": "UI / UX",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": ".course-word>button, .course-word>div small, .course-card p",
+      "title": "Nút 🔊/✍️ chỉ 30–32px và pinyin 11px/body 12px trên mobile",
+      "description": "Đo thực tế: nút trong danh sách từ 32×30px (desktop/tablet), 30×30px (390px); pinyin 11px; body 12px; nút điều hướng bài 36–39px. Thấp hơn khuyến nghị 44×44px cho mục tiêu cảm ứng và chữ pinyin 11px khó đọc trên mobile.",
+      "current": "Tap target 30–32px; pinyin 11px.",
+      "expected": "Tap target ≥44px; pinyin ≥13px trên mobile.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-resp-390-part9-writing.png",
+        "QA_HSK2_SCREENSHOTS/hsk2-resp-390-lesson1-top.png",
+        "QA_HSK2_RESPONSIVE_TEST.md"
+      ],
+      "reproduction": "Mở HSK 2 trên viewport 390px; đo kích thước nút và font pinyin.",
+      "suggested_fix": "Tăng kích thước nút và font pinyin trong media query ≤700px; kiểm tra lại 4 kích thước.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-016",
+      "category": "Consistency",
+      "severity": "P2",
+      "status": "CONFIRMED",
+      "lessons": "HSK1 vs HSK2",
+      "target": "pronunciation x[5], writing[]",
+      "title": "HSK 1 và HSK 2 xử lý cùng thành phần nhưng dữ liệu khác nhau",
+      "description": "HSK 1: x[5] thường đúng bằng pinyin của câu ví dụ; writing không có hậu tố số. HSK 2: x[5] sai 45/45; writing có 7 hậu tố số. Cùng một renderer nhưng dữ liệu HSK 2 bị lỗi sinh.",
+      "current": "Hành vi khác nhau không có lý do.",
+      "expected": "Cùng quy tắc dữ liệu và cùng kiểm tra chất lượng cho cả hai cấp.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §So sánh HSK 1"
+      ],
+      "reproduction": "So sánh data/hsk1-course-lessons.json và data/hsk2-course-lessons.json ở pronunciation/writing.",
+      "suggested_fix": "Áp dụng cùng validator cho cả HSK 1 và HSK 2; không sửa dữ liệu HSK 1 trong đợt này.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-017",
+      "category": "Content / Grammar",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "3,13,5,14",
+      "target": "grammar titles",
+      "title": "Trùng tiêu đề cấu trúc ngữ pháp: “……以后 + hành động” (Bài 3, 13) và “在 + địa điểm + động từ” (Bài 5, 14)",
+      "description": "Hai cặp cấu trúc có tiêu đề trùng nhau; nội dung ví dụ khác nhưng tiêu đề không phân biệt.",
+      "current": "4 mục / 2 cặp trùng tiêu đề.",
+      "expected": "Tiêu đề phân biệt hoặc ghi rõ “ôn lại/mở rộng”.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Ngữ pháp"
+      ],
+      "reproduction": "Mở mục 4 của Bài 3/13 và Bài 5/14; so sánh tiêu đề.",
+      "suggested_fix": "Đổi tiêu đề để phân biệt (ví dụ “……以后 + hành động (mở rộng)”) hoặc gộp thành mục ôn tập.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-018",
+      "category": "Data / Formatting",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "goalsPinyin[2]",
+      "title": "goalsPinyin của mục tiêu 3 là chuỗi từ khóa rời (“le qǐng gěi”), hiển thị dưới câu tiếng Việt",
+      "description": "Mục tiêu 3 là câu tiếng Việt có chèn mẫu ngữ pháp; goalsPinyin chỉ là pinyin của các từ khóa nối bằng khoảng trắng, không phải pinyin câu. 15/15 bài.",
+      "current": "Bài 1 hiển thị “le qǐng gěi” dưới “Vận dụng cấu trúc ngữ pháp…”.",
+      "expected": "Không hiển thị pinyin cho câu tiếng Việt, hoặc hiển thị pinyin của đúng mẫu ngữ pháp với nhãn rõ.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-01-lesson1-part1-goals-1920.png"
+      ],
+      "reproduction": "Mở Bài 1 → mục 1; xem dòng pinyin dưới mục tiêu thứ 3.",
+      "suggested_fix": "Bỏ goalsPinyin cho câu tiếng Việt hoặc tách thành trường pinyin của mẫu ngữ pháp.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-019",
+      "category": "Data / Formatting",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "dialogues[1..2] pinyin",
+      "title": "Pinyin hội thoại mở rộng viết thường, khoảng cách không nhất quán; danh từ riêng tách rời",
+      "description": "D1 viết hoa đầu câu và ghép từ (Běijīng, Xī’ān); D2/D3 viết thường và tách (běi jīng, xī ān, tiān ān mén). Ví dụ “běi dà” thay vì “Běidà”.",
+      "current": "Không nhất quán giữa 3 hội thoại.",
+      "expected": "Cùng quy tắc viết hoa/ghép âm tiết cho pinyin.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Pinyin"
+      ],
+      "reproduction": "So sánh pinyin D1 và D2 của Bài 1/2.",
+      "suggested_fix": "Chuẩn hóa pinyin qua một hàm duy nhất; kiểm tra danh từ riêng.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-020",
+      "category": "Data / Formatting",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "14",
+      "target": "dialogues[2] pinyin",
+      "title": "Hiển thị hai cách đọc “shéi/shuí” trong cùng một câu",
+      "description": "Câu “那两个小孩儿是谁？” có pinyin “nà liǎng gè xiǎoháir shì shéi/shuí?”. Cách đọc thay thế có thể gây nhầm; nên chọn một cách chuẩn.",
+      "current": "“shéi/shuí”.",
+      "expected": "Chọn “shéi” (khẩu ngữ) hoặc “shuí” (chuẩn) và dùng nhất quán.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Pinyin"
+      ],
+      "reproduction": "Mở Bài 14 → mục 5 → VĂN BẢN 3.",
+      "suggested_fix": "Chuẩn hóa một cách đọc; ghi chú biến thể nếu cần.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-021",
+      "category": "UI / Layout",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1",
+      "target": ".course-word (不好意思)",
+      "title": "Từ 4 chữ “不好意思” bị xuống 2 dòng trong cột từ vựng 85px/75px",
+      "description": "Cột từ vựng 85px (desktop) và 75px (mobile); “不好意思” ở 22px cần ~88px nên xuống dòng, làm hàng cao gấp đôi. Chỉ 1 từ 4 chữ trong toàn bộ HSK 2.",
+      "current": "“不好意” / “思” trên hai dòng.",
+      "expected": "Từ hiển thị trên một dòng hoặc cột rộng hơn.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-02-lesson1-part2-vocab-1920.png",
+        "QA_HSK2_SCREENSHOTS/hsk2-resp-390-lesson1-top.png"
+      ],
+      "reproduction": "Mở Bài 1 → mục 2; xem từ “不好意思” ở desktop và 390px.",
+      "suggested_fix": "Tăng cột từ hoặc giảm font cho từ dài; kiểm tra overflow.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-022",
+      "category": "Documentation / UI",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "source URL, external audio link",
+      "title": "URL nguồn Bdemy trả HTTP 404 và không có liên kết nguồn/audio ngoài trong bài",
+      "description": "Data ghi source “https://bdemy.co/library/new-hsk-course-2-textbook”; cả URL gốc và “/read” đều trả 404 (kiểm tra 2026-12-19). README nói “liên kết audio ngoài đặt ở phần cuối bài” nhưng DOM không có link bdemy nào; phần 11 chỉ có TTS.",
+      "current": "404; 0 link bdemy trong panel HSK 2.",
+      "expected": "URL nguồn hợp lệ và/hoặc liên kết audio ngoài hiển thị đúng như tài liệu.",
+      "evidence": [
+        "QA_HSK2_TEST_LOG.md (Bdemy fetch 404; stageF bdemy_links=[])"
+      ],
+      "reproduction": "curl -I https://bdemy.co/library/new-hsk-course-2-textbook; mở bài HSK 2 và tìm link nguồn.",
+      "suggested_fix": "Cập nhật URL nguồn còn hiệu lực hoặc bỏ trường source; nếu muốn có audio ngoài, thêm link và ghi rõ.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-023",
+      "category": "Content / Design",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "listening",
+      "title": "Bài nghe dùng lại đúng hội thoại chính; phương án nhiễu cố định",
+      "description": "listening.zh trùng dialogues[0]; đáp án đúng là câu cuối; phương án nhiễu là câu cố định (“Chị cô đến đón rồi về ngay.”). Không có bài nghe độc lập.",
+      "current": "Nghe = đọc lại hội thoại chính.",
+      "expected": "Bài nghe nên là văn bản riêng hoặc ghi rõ là nghe lại hội thoại; nhiễu nên bám nội dung.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Nghe"
+      ],
+      "reproduction": "So sánh listening.zh và dialogues[0] của bất kỳ bài.",
+      "suggested_fix": "Tạo văn bản nghe riêng hoặc đổi nhãn thành “Nghe lại hội thoại chính”; cải thiện nhiễu.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-024",
+      "category": "Consistency / Coverage",
+      "severity": "P3",
+      "status": "NEEDS VERIFICATION",
+      "lessons": "1-15",
+      "target": "grammar vs Menu 1.3 HSK2 bank",
+      "title": "45 cấu trúc ngữ pháp của khóa không liên kết với 78 cấu trúc HSK 2 trong Menu 1.3",
+      "description": "Menu 1.3 có 78 bản ghi HSK 2 (data/menu1-grammar-593-vi.json). Khóa HSK 2 có 45 cấu trúc, tất cả id=None; chỉ 12/45 khớp lỏng với bank. Không có cross-reference.",
+      "current": "45 cấu trúc độc lập, id=None.",
+      "expected": "Có id/sourceLevel để liên kết hoặc ghi rõ đây là bộ chọn 45 điểm.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Ngữ pháp"
+      ],
+      "reproduction": "So sánh grammar[] của khóa với records level=2 trong menu1-grammar-593-vi.json.",
+      "suggested_fix": "Bổ sung id tham chiếu hoặc tài liệu hóa việc chọn 45/78; cần quyết định sản phẩm.",
+      "confidence": "Medium"
+    },
+    {
+      "id": "HSK2-025",
+      "category": "Data / Content",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "2,5,7,8",
+      "target": "pronunciation[*] x[1]",
+      "title": "Mô tả phát âm dùng placeholder “xem nghĩa trong phần từ vựng” cho 4 từ",
+      "description": "Bài 2 (别), Bài 5 (等), Bài 7 (打), Bài 8 (花) có x[1] = “Từ trọng tâm: xem nghĩa trong phần từ vựng…”, không nêu nghĩa thật.",
+      "current": "4/45 mục dùng placeholder.",
+      "expected": "Nêu nghĩa thật của từ như 41 mục còn lại.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Phát âm"
+      ],
+      "reproduction": "Mở mục 3 của Bài 2/5/7/8; đọc dòng “Từ trọng tâm”.",
+      "suggested_fix": "Điền nghĩa từ tương ứng từ words[].",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-026",
+      "category": "Data / Consistency",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "4",
+      "target": "writingPinyin for 过",
+      "title": "writingPinyin của “过” Bài 4 là “Guò” nhưng từ vựng cùng bài là “guo” (trợ từ)",
+      "description": "Bài 4 dạy 过 là trợ từ (guo, thanh nhẹ) nhưng writingPinyin ghi “Guò” (thanh 4). Không nhất quán trong cùng bài.",
+      "current": "writing: Guò; words: guo.",
+      "expected": "guo (thanh nhẹ) hoặc ghi rõ hai cách đọc.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Luyện viết"
+      ],
+      "reproduction": "Mở Bài 4 → mục 9 và mục 2; so sánh pinyin của 过.",
+      "suggested_fix": "Đồng bộ writingPinyin với words[].pinyin.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-027",
+      "category": "Translation",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "4",
+      "target": "grammar[2].vi",
+      "title": "Ví dụ ngữ pháp Bài 4 là câu hỏi nhưng bản dịch tiếng Việt là câu kể",
+      "description": "“绿色比黑色更漂亮吗？” (câu hỏi) dịch “màu xanh còn đẹp hơn màu đen” (câu kể), mất sắc thái nghi vấn.",
+      "current": "Câu kể, không có “phải không/có…không”.",
+      "expected": "“Màu xanh có đẹp hơn màu đen không?” hoặc tương đương.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Ngữ pháp"
+      ],
+      "reproduction": "Mở Bài 4 → mục 4 → cấu trúc 3.",
+      "suggested_fix": "Dịch đúng câu hỏi; thêm kiểm tra dấu ? trong zh ↔ vi.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-028",
+      "category": "UI / Layout",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "1-15",
+      "target": "AI launcher overlay",
+      "title": "Nút “Trợ lý AI đa năng” nổi che nội dung bài học trên mobile",
+      "description": "Launcher cố định góc phải dưới, z-index 2147483000; trên 390px che một phần danh sách từ (ví dụ hàng 旅游/让) và vẫn hiện trên backdrop khi mở modal luyện viết.",
+      "current": "Launcher đè nội dung.",
+      "expected": "Ẩn launcher khi mở modal hoặc tránh vùng nội dung chính.",
+      "evidence": [
+        "QA_HSK2_SCREENSHOTS/hsk2-resp-390-lesson1-top.png",
+        "QA_HSK2_SCREENSHOTS/hsk2-resp-390-writing-modal.png"
+      ],
+      "reproduction": "Mở HSK 2 trên 390px; quan sát góc phải dưới khi cuộn danh sách từ.",
+      "suggested_fix": "Ẩn launcher khi modal mở; thêm padding-bottom cho nội dung hoặc thu nhỏ launcher.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-029",
+      "category": "Content / Dialogue",
+      "severity": "P3",
+      "status": "CONFIRMED",
+      "lessons": "9,14",
+      "target": "dialogues[1..2]",
+      "title": "Mâu thuẫn nhỏ trong tình huống hội thoại Bài 9 và 14",
+      "description": "Bài 9: D1 李文 gọi cà phê, D2 李文 lại gọi trà sữa. Bài 14: D1 李文 nói đón Tết một mình, D2 李文 nói về nhà đón Tết cùng gia đình.",
+      "current": "Tình tiết thay đổi không giải thích.",
+      "expected": "Tình tiết nhất quán hoặc có câu chuyển.",
+      "evidence": [
+        "QA_HSK2_DATA_AUDIT.md §Hội thoại"
+      ],
+      "reproduction": "Đọc D1 và D2 của Bài 9/14.",
+      "suggested_fix": "Sửa một trong hai hội thoại để nhất quán.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-030",
+      "category": "Feature gap",
+      "severity": "P3",
+      "status": "OBSERVATION",
+      "lessons": "1-15",
+      "target": "search/filter",
+      "title": "Không có chức năng tìm kiếm/lọc từ vựng trong HSK 2",
+      "description": "Màn hình HSK 2 chỉ có chọn cấp, danh sách 15 bài và các phần của bài; không có ô tìm kiếm hay lọc từ vựng. Nếu phạm vi yêu cầu có tìm kiếm/lọc thì đây là thiếu chức năng.",
+      "current": "Không có UI tìm kiếm/lọc.",
+      "expected": "Tùy yêu cầu sản phẩm: thêm tìm kiếm theo chữ Hán/pinyin/nghĩa và lọc theo bài.",
+      "evidence": [
+        "QA_HSK2_FUNCTIONAL_TEST.md"
+      ],
+      "reproduction": "Mở Menu 18 → HSK 2; tìm ô search/filter.",
+      "suggested_fix": "Cân nhắc bổ sung sau khi chốt phạm vi; không tự thêm trong đợt audit.",
+      "confidence": "High"
+    },
+    {
+      "id": "HSK2-031",
+      "category": "UX / Loading",
+      "severity": "P3",
+      "status": "OBSERVATION",
+      "lessons": "1-15",
+      "target": "level list loading",
+      "title": "Không có chỉ báo “Đang tải…” khi danh sách bài HSK 2 đang tải",
+      "description": "Khi trì hoãn request 3 giây, #course-lessons rỗng (không có text) ở thời điểm 300ms; người dùng thấy vùng trống. Khi mở bài thì có “Đang tải nội dung…”.",
+      "current": "Vùng danh sách trống trong lúc tải.",
+      "expected": "Hiển thị “Đang tải danh sách bài HSK 2…” và/hoặc skeleton.",
+      "evidence": [
+        "QA_HSK2_TEST_LOG.md (stageE2: loading_state_text=\"\")"
+      ],
+      "reproduction": "Chặn/trì hoãn data/hsk2-course-lessons.json rồi mở HSK 2.",
+      "suggested_fix": "Thêm trạng thái loading vào renderLevelList.",
+      "confidence": "Medium"
+    }
+  ]
+}

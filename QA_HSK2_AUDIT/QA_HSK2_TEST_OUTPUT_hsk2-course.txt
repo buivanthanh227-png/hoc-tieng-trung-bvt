@@ -1,0 +1,21 @@
+# HSK 2 course test output
+# Base: f1b5bff26e0a4d9f715e261901847347a6454651
+# Command: node qa-tests/hsk2-course.test.cjs
+# Exit: 0
+
+✔ HSK 2 lesson runtime parses and uses the New HSK Course 2 source (1.78111ms)
+✔ HSK 2 has all 15 textbook lessons in the approved printed order (0.66406ms)
+✔ All 200 HSK 2 words map one-to-one to official BVT vocabulary IDs 301–500 (1.63644ms)
+✔ Every HSK 2 lesson contains all eleven sections and working-practice data (0.26929ms)
+✔ HSK 1-6 use the exact Menu 1.2 palette and HSK 7-9 groups keep distinct identity colours (0.37197ms)
+✔ HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2 (0.15647ms)
+✔ HSK 2 lesson renderer produces the full 11-part lesson view (2.27353ms)
+✔ Menu 18 pronunciation actions stay inside the course and do not bubble to global navigation (1.02315ms)
+✔ Non-navigation lesson controls do not reveal the HSK lesson list (2.54956ms)
+✔ HSK 1 lesson 1 has ten sections, with external audio last and no video or English label (3.59333ms)
+✔ Data-driven HSK lessons put external audio after the quiz (0.31285ms)
+✔ HSK 2 is packaged and precached for first-load and offline use (0.10219ms)
+✔ HSK 2 Chinese content has non-empty Pinyin across every learner-facing section (0.7179ms)
+✔ HSK 2 reading passages are coherent, lesson-specific and independent from dialogue templates (1.21953ms)
+✔ HSK 2 quiz and listening answers are not always in the first option (0.37753ms)
+✔ HSK 2 quiz answer positions and listening answer positions are balanced (0.1719ms)
