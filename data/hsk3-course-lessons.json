@@ -190,15 +190,15 @@
             ],
             [
               "A",
-              "新郎和新娘是什么时候结婚的？",
-              "Xīnláng hé xīnniáng shì shénme shíhòu jiéhūn de?",
-              "Chú rể và cô dâu kết hôn lúc nào?"
+              "他们是什么时候开始交往的？",
+              "Tāmen shì shénme shíhou kāishǐ jiāowǎng de?",
+              "Họ bắt đầu hẹn hò từ khi nào?"
             ],
             [
               "B",
-              "去年春天，他们是在一起工作的同事。",
-              "Qùnián chūntiān, tāmen shì zài yìqǐ gōngzuò de tóngshì.",
-              "Mùa xuân năm ngoái, họ là đồng nghiệp làm việc cùng nhau."
+              "他们去年春天开始交往的。",
+              "Tāmen qùnián chūntiān kāishǐ jiāowǎng de.",
+              "Họ bắt đầu hẹn hò vào mùa xuân năm ngoái."
             ],
             [
               "A",
@@ -616,7 +616,7 @@
             [
               "B",
               "她个子不高，头发很长，是黑色的。",
-              "Tā gèzi bùgāo, tóufà hěnzhǎng, shì hēisè de.",
+              "Tā gèzi bù gāo, tóufà hěn cháng, shì hēisè de.",
               "Cô ấy không cao lắm, tóc rất dài và màu đen."
             ],
             [
@@ -627,9 +627,9 @@
             ],
             [
               "B",
-              "她很热情，对别人特别好，而且很认真。",
-              "Tā hěn rèqíng, duì biérén tèbié hǎo, érqiě hěn rènzhēn.",
-              "Cô ấy rất nhiệt tình, đối xử với người khác đặc biệt tốt, và lại rất nghiêm túc."
+              "她平时说话不多，不过很喜欢画画和跳舞。",
+              "Tā píngshí shuōhuà bù duō, búguò hěn xǐhuān huàhuà hé tiàowǔ.",
+              "Cô ấy thường ngày nói không nhiều, nhưng rất thích vẽ và nhảy múa."
             ]
           ]
         },
@@ -686,7 +686,7 @@
             [
               "B",
               "我的手机坏了，我很着急。",
-              "Wǒ de shǒujī huài le, wǒ hěnzháojí.",
+              "Wǒ de shǒujī huài le, wǒ hěn zháojí.",
               "Điện thoại của tôi hỏng rồi, tôi rất lo."
             ],
             [
@@ -718,9 +718,9 @@
       },
       "reading": {
         "title": "我的新朋友",
-        "zh": "我的新朋友叫小美，她的眼睛大大的，笑起来特别可爱。她的身高跟我一样，但是比我瘦一点儿。小美很安静，平时说话不多，可是很有兴趣，喜欢画画和跳舞。她做事认真，从来不着急，我们都觉得她很好。",
-        "py": "Wǒ de xīn péngyǒu jiàoxiǎoměi, tā de yǎnjīng dàdà de, xiào qǐlái tèbié kěài. Tā de shēngāo gēn wǒ yíyàng, dànshì bǐ wǒ shòu yìdiǎnr. Xiǎoměi hěn ānjìng, píngshí shuōhuà bù duō, kěshì hěn yǒu xìngqù, xǐhuān huàhuà hé tiàowǔ. Tā zuòshì rènzhēn, cóngláibù zháojí, wǒmen dōu jué dé tā hěn hǎo.",
-        "vi": "Người bạn mới của tôi tên là Tiểu Mỹ, đôi mắt to tròn, cười lên đặc biệt đáng yêu. Chiều cao của cô ấy bằng tôi, nhưng gầy hơn tôi một chút. Tiểu Mỹ rất trầm tính, thường ngày nói không nhiều, nhưng lại rất có hứng thú, thích vẽ và nhảy múa. Cô làm việc nghiêm túc, không bao giờ vội vàng, chúng tôi đều thấy cô ấy rất tốt."
+        "zh": "我的新朋友叫小美，她的眼睛大大的，笑起来特别可爱。她的身高跟我一样，但是比我瘦一点儿。小美很安静，平时说话不多，不过很喜欢画画和跳舞。她做事认真，从来不着急，我们都觉得她很好。",
+        "py": "Wǒ de xīn péngyǒu jiào Xiǎoměi, tā de yǎnjīng dàdà de, xiào qǐlái tèbié kěài. Tā de shēngāo gēn wǒ yíyàng, dànshì bǐ wǒ shòu yìdiǎnr. Xiǎoměi hěn ānjìng, píngshí shuōhuà bù duō, búguò hěn xǐhuān huàhuà hé tiàowǔ. Tā zuòshì rènzhēn, cónglái bù zháojí, wǒmen dōu jué de tā hěn hǎo.",
+        "vi": "Người bạn mới của tôi tên là Tiểu Mỹ, đôi mắt to tròn, cười lên đặc biệt đáng yêu. Chiều cao của cô ấy bằng tôi, nhưng gầy hơn tôi một chút. Tiểu Mỹ rất trầm tính, thường ngày nói không nhiều, nhưng rất thích vẽ và nhảy múa. Cô làm việc nghiêm túc, không bao giờ vội vàng, chúng tôi đều thấy cô ấy rất tốt."
       },
       "recall": [
         [
@@ -1248,7 +1248,7 @@
       "reading": {
         "title": "一个周末",
         "zh": "周六早上我起得很早，先洗了澡，然后去超市买水果。回家以后，我刚把水果放好，朋友就来了。我们一边吃水果，一边聊天儿。不一会儿，我们决定从下个月起每周一起锻炼一次。这个周末过得很愉快。",
-        "py": "Zhōuliù zǎoshàng wǒqǐ dé hěnzǎo, xiānxǐ le zǎo, ránhòu qù chāoshì mǎi shuǐguǒ. Huíjiā yǐhòu, wǒgāng bǎ shuǐguǒ fàng hǎo, péngyǒu jiù lái le. Wǒmen yìbiān chīshuǐguǒ, yìbiān liáotiānr. Bùyíhuìr, wǒmen juédìng cóng xiàgèyuè qǐ měizhōu yìqǐ duànliàn yícì. Zhège zhōumò guò dé hěn yúkuài.",
+        "py": "Zhōuliù zǎoshàng wǒ qǐ de hěn zǎo, xiān xǐ le zǎo, ránhòu qù chāoshì mǎi shuǐguǒ. Huí jiā yǐhòu, wǒ gāng bǎ shuǐguǒ fàng hǎo, péngyou jiù lái le. Wǒmen yìbiān chī shuǐguǒ, yìbiān liáo tiānr. Bù yíhuìr, wǒmen juédìng cóng xià ge yuè qǐ měi zhōu yìqǐ duànliàn yí cì. Zhège zhōumò guò de hěn yúkuài.",
         "vi": "Sáng thứ bảy tôi dậy rất sớm, tắm trước rồi đi siêu thị mua trái cây. Về đến nhà, tôi vừa xếp xong trái cây thì bạn đến. Chúng tôi vừa ăn trái cây vừa trò chuyện. Chẳng bao lâu, chúng tôi quyết định từ tháng sau mỗi tuần cùng tập thể dục một lần. Cuối tuần này trôi qua rất vui vẻ."
       },
       "recall": [
@@ -1641,7 +1641,7 @@
             [
               "B",
               "好，先来两碗面条，再尝尝这个西瓜。",
-              "zài chángchang zhège xīguā",
+              "Hǎo, xiān lái liǎng wǎn miàntiáo, zài chángchang zhège xīguā.",
               "Được, gọi hai bát mì trước, rồi nếm thử quả dưa hấu này."
             ],
             [
@@ -2147,9 +2147,9 @@
       },
       "reading": {
         "title": "我的新衣服",
-        "zh": "上个星期，我去商场买衣服。我看中了一件蓝色的上衣，可是有点儿短。店员帮我找了一条长裙子，我试了一下，大小很合适。最后我一共花了二百五十块，用信用卡付的钱。我很满意这次购物。",
-        "py": "Shànggèxīngqī, wǒ qù shāngchǎng mǎi yìfú. Wǒ kànzhòng le yíjiàn lánsè de shàngyī, kěshì yǒudiǎnr duǎn. Diànyuán bāng wǒ zhǎo le yìtiáo zhǎng qúnzi, wǒshì le yíxià, dàxiǎo hěn héshì. Zuìhòu wǒ yígòng huā le èrbǎiwǔshí kuài, yòng xìnyòngkǎ fù de qián. Wǒ hěn mǎnyì zhècì gòuwù.",
-        "vi": "Tuần trước tôi đến trung tâm thương mại mua quần áo. Tôi để ý một chiếc áo màu xanh nhưng hơi ngắn. Nhân viên tìm giúp tôi một chiếc váy dài, tôi thử và thấy cỡ rất vừa. Cuối cùng tôi tổng cộng tiêu hai trăm năm mươi đồng, trả bằng thẻ tín dụng. Lần mua sắm này tôi rất hài lòng."
+        "zh": "上个星期，我去商场买衣服。我看中了一件蓝色的上衣，可是有点儿短。店员帮我找了一条更合适的裙子，我试了一下，大小很合适。最后我一共花了二百五十块，用信用卡付的钱。我很满意这次购物。",
+        "py": "Shàng ge xīngqī, wǒ qù shāngchǎng mǎi yīfu. Wǒ kànzhòng le yí jiàn lánsè de shàngyī, kěshì yǒudiǎnr duǎn. Diànyuán bāng wǒ zhǎo le yì tiáo gèng héshì de qúnzi, wǒ shì le yíxià, dàxiǎo hěn héshì. Zuìhòu wǒ yígòng huā le èrbǎi wǔshí kuài, yòng xìnyòngkǎ fù de qián. Wǒ hěn mǎnyì zhè cì gòuwù.",
+        "vi": "Tuần trước tôi đến trung tâm thương mại mua quần áo. Tôi để ý một chiếc áo màu xanh nhưng hơi ngắn. Nhân viên tìm giúp tôi một chiếc váy phù hợp hơn, tôi thử và thấy cỡ rất vừa. Cuối cùng tôi tiêu tổng cộng 250 tệ và thanh toán bằng thẻ tín dụng. Tôi rất hài lòng với lần mua sắm này."
       },
       "recall": [
         [
@@ -3049,7 +3049,7 @@
       ],
       "listening": {
         "zh": "这个城市的春天很短，夏天却很长。北方的秋天最漂亮，树叶都变成了黄色。",
-        "py": "Zhège chéngshì de chūntiān hěn duǎn, xiàtiān què hěnzhǎng. Běifāng de qiūtiān zuì piàoliàng, shùyè dōu biànchéng le huángsè.",
+        "py": "Zhège chéngshì de chūntiān hěn duǎn, xiàtiān què hěn cháng. Běifāng de qiūtiān zuì piàoliang, shùyè dōu biànchéng le huángsè.",
         "question": "Mùa nào được nhắc đến là dài?",
         "options": [
           "Mùa xuân",
@@ -3061,9 +3061,9 @@
       },
       "reading": {
         "title": "我家的春天",
-        "zh": "我家住在城市的北边，门前有一片草地。春天到了，草地变得很绿，树上开满了花。早上我常常和爸爸去河边散步，有时候还能看到几只鸟和一头牛。春天的风很舒服，我真喜欢这个季节。",
-        "py": "Wǒ jiāzhù zài chéngshì de běibiān, ménqián yǒu yípiàn cǎo dì. Chūntiān dào le, cǎo dì biàn dé hěn lǜ, shùshàng kāimǎn le huā. Zǎoshàng wǒ chángcháng hé bàbà qù hébiān sànbù, yǒushíhòu hái néng kàndào jǐzhī niǎo hé yìtóu niú. Chūntiān de fēng hěn shūfú, wǒ zhēn xǐhuān zhège jìjié.",
-        "vi": "Nhà tôi ở phía bắc thành phố, trước cửa có một bãi cỏ. Mùa xuân đến, bãi cỏ xanh mướt, trên cây nở đầy hoa. Buổi sáng tôi thường đi dạo bên sông với bố, có khi còn thấy vài con chim và một con bò. Gió mùa xuân rất dễ chịu, tôi thật thích mùa này."
+        "zh": "我家住在城市的北边，门前有一片草地。春天到了，草地变得很绿，小树也慢慢长高了。树上开满了花。早上我常常和爸爸去河边散步，有时候还能看到几只鸟和一头牛。春天的风很舒服，我真喜欢这个季节。",
+        "py": "Wǒ jiā zhù zài chéngshì de běibiān, ménqián yǒu yí piàn cǎodì. Chūntiān dào le, cǎodì biàn de hěn lǜ, xiǎo shù yě mànmàn zhǎng gāo le. Shù shàng kāi mǎn le huā. Zǎoshang wǒ chángcháng hé bàba qù hébiān sànbù, yǒushíhou hái néng kàndào jǐ zhī niǎo hé yì tóu niú. Chūntiān de fēng hěn shūfu, wǒ zhēn xǐhuān zhège jìjié.",
+        "vi": "Nhà tôi ở phía bắc thành phố, trước cửa có một bãi cỏ. Mùa xuân đến, bãi cỏ xanh mướt, những cây non cũng dần cao lên. Trên cây nở đầy hoa. Buổi sáng tôi thường đi dạo bên sông với bố, có khi còn thấy vài con chim và một con bò. Gió mùa xuân rất dễ chịu, tôi thật thích mùa này."
       },
       "recall": [
         [
@@ -3967,7 +3967,7 @@
             [
               "A",
               "你要注意安全，别着急。",
-              "Nǐ yào zhùyìānquán, biézháojí.",
+              "Nǐ yào zhùyì ānquán, bié zháojí.",
               "Bạn phải chú ý an toàn, đừng vội."
             ],
             [
@@ -4022,9 +4022,9 @@
       },
       "reading": {
         "title": "注意健康",
-        "zh": "昨天我的朋友小王受到了一次小伤，他的手被门碰了一下。医生检查以后说没有大问题，但是让他最近不要做重活。小王以后很小心，每天都锻炼身体，也注意饮食。他说，身体健康才是最重要的。",
-        "py": "Zuótiān wǒ de péngyǒu Xiǎowáng shòudào le yícì xiǎoshāng, tā de shǒu bèi mén pèng le yíxià. Yìshēng jiǎnchá yǐhòu shuō méiyǒu dà wèntí, dànshì ràng tā zuìjìn búyào zuò zhònghuó. Xiǎowáng yǐhòu hěn xiǎoxīn, měitiān dōu duànliànshēntǐ, yě zhùyì yǐnshí. Tā shuō, shēntǐjiànkāng cái shì zuì zhòngyào de.",
-        "vi": "Hôm qua người bạn Tiểu Vương của tôi bị một vết thương nhỏ, tay anh bị cánh cửa đập vào. Bác sĩ khám xong nói không có vấn đề lớn, nhưng bảo dạo này anh đừng làm việc nặng. Từ đó Tiểu Vương rất cẩn thận, mỗi ngày đều tập thể dục và chú ý ăn uống. Anh nói sức khỏe mới là điều quan trọng nhất."
+        "zh": "昨天我的朋友小王受了一点儿小伤，手被门碰了一下。医生检查以后说没有大问题，但是让他最近不要做重活。小王以后很小心，每天都锻炼身体，也注意饮食。他说，身体健康才是最重要的。",
+        "py": "Zuótiān wǒ de péngyou Xiǎo Wáng shòu le yìdiǎnr xiǎo shāng, shǒu bèi mén pèng le yíxià. Yìshēng jiǎnchá yǐhòu shuō méiyǒu dà wèntí, dànshì ràng tā zuìjìn búyào zuò zhònghuó. Xiǎo Wáng yǐhòu hěn xiǎoxīn, měitiān dōu duànliàn shēntǐ, yě zhùyì yǐnshí. Tā shuō, shēntǐ jiànkāng cái shì zuì zhòngyào de.",
+        "vi": "Hôm qua bạn Tiểu Vương của tôi bị thương nhẹ, tay anh ấy bị cánh cửa va vào. Bác sĩ khám xong nói không có vấn đề lớn, nhưng dặn dạo này anh ấy đừng làm việc nặng. Từ đó Tiểu Vương rất cẩn thận, mỗi ngày đều tập thể dục và chú ý ăn uống. Anh ấy nói sức khỏe mới là điều quan trọng nhất."
       },
       "recall": [
         [
@@ -4797,7 +4797,7 @@
           "title": "Động từ làm chủ ngữ",
           "note": "CTI #202 (句子成分/主语): Động từ hoặc cụm động từ có thể làm chủ ngữ: 工作很重要 (làm việc rất quan trọng).",
           "zh": "开会需要很长时间。",
-          "py": "Kāihuì xūyào hěn zhǎngshíjiān.",
+          "py": "Kāihuì xūyào hěn cháng shíjiān.",
           "vi": "Việc họp cần rất nhiều thời gian."
         },
         {
@@ -5379,8 +5379,8 @@
             [
               "B",
               "别着急，你回想一下，最后在哪儿用过。",
-              "Biézháojí, nǐ huíxiǎng yíxià, zuìhòu zài nǎr yòngguò.",
-              "Đừng vội, bạn nhớ lại xem lần cuối dùng nó ở đâu."
+              "Bié zháojí, nǐ huíxiǎng yíxià, zuìhòu zài nǎr yòngguò.",
+              "Đừng vội, bạn nhớ lại xem lần cuối đã dùng nó ở đâu."
             ],
             [
               "A",
@@ -5895,9 +5895,9 @@
             ],
             [
               "B",
-              "我的兴趣很广，一会儿唱歌，一会儿画画。",
-              "Wǒ de xìngqù hěnguǎng, yíhuìr chànggē, yíhuìr huàhuà.",
-              "Sở thích của mình rất nhiều, lúc thì hát, lúc thì vẽ tranh."
+              "我的爱好很多，一会儿唱歌，一会儿画画。",
+              "Wǒ de àihào hěn duō, yíhuìr chànggē, yíhuìr huàhuà.",
+              "Mình có nhiều sở thích, lúc thì hát, lúc thì vẽ tranh."
             ]
           ]
         },
@@ -6485,7 +6485,7 @@
       "reading": {
         "title": "文化之旅",
         "zh": "在我看来，了解一个国家最好的方法就是学习它的文化。中国的节日很多，春节是最重要的节日。根据历史记载，春节已经有很长的历史了。对外国人来说，过春节能感受到中国人的热情。为了更好地理解中国，我决定每个月都去一次博物馆。",
-        "py": "Zàiwǒkànlái, liǎojiě yígè guójiā zuìhǎo de fāngfǎ jiùshì xuéxí tā de wénhuà. Zhōngguó de jiérì hěnduō, chūnjié shì zuì zhòngyào de jiérì. Gēnjù lìshǐ jìzǎi, chūnjié yǐjīng yǒu hěnzhǎng de lìshǐ le. Duì wàiguórén láishuō, guò chūnjié néng gǎnshòu dào zhōngguó rén de rèqíng. Wèi le gènghǎo dì lǐjiě zhōngguó, wǒ juédìng měigè yuè dōu qù yícì bówùguǎn.",
+        "py": "Zàiwǒkànlái, liǎojiě yígè guójiā zuìhǎo de fāngfǎ jiùshì xuéxí tā de wénhuà. Zhōngguó de jiérì hěnduō, chūnjié shì zuì zhòngyào de jiérì. Gēnjù lìshǐ jìzǎi, chūnjié yǐjīng yǒu hěn cháng de lìshǐ le. Duì wàiguórén láishuō, guò chūnjié néng gǎnshòu dào zhōngguó rén de rèqíng. Wèi le gènghǎo dì lǐjiě zhōngguó, wǒ juédìng měigè yuè dōu qù yícì bówùguǎn.",
         "vi": "Theo mình, cách tốt nhất để hiểu một quốc gia là tìm hiểu văn hóa của nơi đó. Trung Quốc có rất nhiều ngày lễ, trong đó Tết Nguyên Đán là quan trọng nhất. Theo ghi chép lịch sử, Tết đã có từ rất lâu. Đối với người nước ngoài, được đón Tết có thể cảm nhận được sự nhiệt tình của người Trung Quốc. Để hiểu Trung Quốc tốt hơn, mình quyết định mỗi tháng đều đến bảo tàng một lần."
       },
       "recall": [
@@ -6962,9 +6962,9 @@
             ],
             [
               "B",
-              "不一定，只要下雨，我们就在家看书。",
-              "Bù yídìng, zhǐyào xiàyǔ, wǒmen jiù zàijiā kànshū.",
-              "Chưa chắc, chỉ cần trời mưa là mình sẽ ở nhà đọc sách."
+              "不一定，如果下雨，我们就在家看书。",
+              "Bù yídìng, rúguǒ xiàyǔ, wǒmen jiù zàijiā kànshū.",
+              "Chưa chắc. Nếu trời mưa thì chúng ta sẽ ở nhà đọc sách."
             ],
             [
               "A",

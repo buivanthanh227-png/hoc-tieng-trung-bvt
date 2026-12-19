@@ -54,8 +54,8 @@ test('Menu 18 keeps a compact vertical selector and opens a separate lesson-list
   assert.ok(script.includes('@media(max-width:700px){#course-levels{grid-template-columns:1fr;gap:8px}'));
   assert.ok(script.includes('#course-levels button>b{font-size:13px}'));
   assert.ok(script.includes('#course-levels small{font-size:11px;line-height:1.25}'));
-  assert.ok(script.includes('min-height:42px;padding:6px 10px'));
-  assert.ok(script.includes('@media(max-width:700px){#course-levels{grid-template-columns:1fr;gap:5px}'));
+  assert.ok(script.includes('min-height:48px;padding:8px 12px'));
+  assert.ok(script.includes('@media(max-width:700px){#course-levels{grid-template-columns:1fr;gap:8px}'));
   assert.ok(script.includes('function renderLevelLessonList(title,rows)'));
   assert.ok(script.includes('data-back-levels'));
   assert.ok(script.includes('levelBox.hidden=true;list.hidden=false;'));
@@ -100,7 +100,7 @@ test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk1-course-lessons.json'));
-  for (const [level,suffix] of [[3,'20261218-remediation-a'],[4,'20261218-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
+  for (const [level,suffix] of [[3,'20261219-audit-fix-a'],[4,'20261218-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
     assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
