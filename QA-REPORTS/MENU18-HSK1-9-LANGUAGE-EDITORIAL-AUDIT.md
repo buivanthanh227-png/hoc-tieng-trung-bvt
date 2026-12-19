@@ -145,7 +145,7 @@ Các ID trên nằm trong dữ liệu hiển thị dùng chung với Menu 1.3. �
 - 3 bài C2 mẫu (16, 22, 30): bài đọc, bản dịch, quiz và bài nghe mạch lạc; đáp án đúng khớp nội dung.
 - 884 mục từ chuyên đề HSK 7–9: đều có Pinyin, từ loại, nghĩa tiếng Việt, lĩnh vực và mã nguồn; không có chữ Hán hoặc metadata từ điển trong gloss.
 - Quét Pinyin theo từng chữ trên toàn bộ dữ liệu khóa học: 0 sai lệch ở các chuỗi có số âm tiết bằng số chữ Hán (sau khi đã sửa các trường hợp đa âm tự nêu trên).
-- Ngân hàng ngữ pháp: 1.861 ví dụ khớp chữ/Pinyin; 14 cờ còn lại chủ yếu do dấu lược `……`, tách âm tiết hoặc tên riêng, không phải lỗi nghĩa.
+- Ngân hàng ngữ pháp: kiểm tra nhanh 1.868 ví dụ; 369 chuỗi có số âm tiết bằng số chữ Hán đều khớp, không phát hiện mismatch mới. Đợt kiểm toán trước ghi nhận 1.861 chuỗi aligned/14 cờ; các cờ còn lại chủ yếu do dấu lược `……`, tách âm tiết hoặc tên riêng, không phải lỗi nghĩa.
 - JSON của tất cả file đã sửa parse thành công; `node --check menu18-hsk-course.js` thành công; `git diff --check` sạch.
 - Validator HSK 7–9: `RESULT: PASS` (còn 2 warning metadata ở bài 31).
 - Toàn bộ bộ QA: **387 pass / 0 fail**.
