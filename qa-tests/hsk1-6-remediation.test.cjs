@@ -179,7 +179,7 @@ test('HSK 1 writing characters belong to the lesson vocabulary and Pinyin is low
 
 test('HSK 1 Pinyin spellings are consistent and slash alternatives do not leak into lesson content', () => {
   const serialized = JSON.stringify(courses[1]);
-  assert.doesNotMatch(serialized, /shéi\\/shuí/);
+  assert.doesNotMatch(serialized, /shéi\/shuí/);
   assert.doesNotMatch(serialized, /nǚ’ér/);
   assert.doesNotMatch(serialized, /xuéshēng/);
   assert.doesNotMatch(serialized, /nàbiān|zhèbiān|wàibiān|nàlǐ|zhèlǐ/);

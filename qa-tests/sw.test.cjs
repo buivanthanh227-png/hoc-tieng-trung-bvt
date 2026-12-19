@@ -251,8 +251,8 @@ test('Service Worker cache namespace and lazy assets include HSK and the AI tuto
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
-  assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261219a/);
-  assert.match(SOURCE, /ai-chat-v17-20261219a/);
+  assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261219b/);
+  assert.match(SOURCE, /ai-chat-v17-20261219b/);
   assert.match(SOURCE, /assets\/bvt-ai-chat-widget-logo-transparent\.webp/);
   assert.doesNotMatch(SOURCE, /assets\/ai-assistant-logo\.jpg/, 'do not precache the retired asset omitted from the Pages package');
 });
@@ -262,14 +262,14 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
   const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo-transparent.webp');
   assert.match(widget, /class="launcher-logo" src="/);
   assert.match(widget, /alt="Trợ lý AI đa năng"/);
-  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261219a'/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261219b'/);
   assert.ok(widget.includes('.head-title{font-size:25px!important'));
   assert.ok(widget.includes('.avatar{width:54px!important;height:54px!important'));
   assert.ok(widget.includes('.avatar svg{width:48px!important;height:48px!important'));
   assert.ok(fs.existsSync(logoPath));
   assert.ok(fs.statSync(logoPath).size < 500_000);
   assert.ok(widget.includes('width:min(230px,calc(100vw - 28px))!important'));
-  assert.ok(widget.includes('width:min(200px,calc(100vw - 24px))!important'));
+  assert.ok(widget.includes('width:min(150px,calc(100vw - 24px))!important'));
   assert.match(widget, /aspect-ratio:3472\/1296/);
   assert.ok(widget.includes('position:fixed!important'));
   assert.ok(widget.includes('height:auto!important'));
@@ -280,6 +280,6 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
 
 test('AI tutor is declared directly by HTML and no longer injected by the Service Worker', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261219a" defer><\/script>/);
+  assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261219b" defer><\/script>/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|aiWidgetTag|bvt-ai-chat-widget-runtime/);
 });

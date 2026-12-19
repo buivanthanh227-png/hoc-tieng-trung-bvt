@@ -4067,7 +4067,7 @@ function bvtSpeakQueue(parts,button=null,onFinished=null){
  const token=++speechPlaybackToken;
  try{
   // Cancel only an active queue. Do not require voices to have loaded before speaking.
-  if(synth.speaking||synth.pending)synth.cancel();
+  synth.cancel();
   if(typeof synth.resume==='function')synth.resume();
  }catch(_){}
  let index=0,firstUtterance=null,finished=false;
@@ -10540,7 +10540,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261211l" defer></script>
-<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219a" defer></script>
+<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219b" defer></script>
 
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 <script id="bvt-hsk-mobile-placeholder-runtime">

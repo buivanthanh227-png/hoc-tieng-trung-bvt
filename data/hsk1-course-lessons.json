@@ -421,7 +421,7 @@
       "theme": "Giới thiệu tên và làm quen",
       "goals": [
         "Giới thiệu tên bằng 我叫…",
-        "Hỏi và trả lời tên người khác bằng 什么,谁.",
+        "Hỏi và trả lời tên người khác bằng 什么、谁.",
         "Dùng 是 để xác nhận thông tin cơ bản."
       ],
       "pronunciation": [
@@ -459,7 +459,7 @@
       "grammar": [
         {
           "id": 48,
-          "title": "Từ nghi vấn 什么,谁",
+          "title": "Từ nghi vấn 什么、谁",
           "note": "Từ nghi vấn đứng đúng vị trí thông tin cần hỏi; không thêm 吗.",
           "zh": "你叫什么名字？他是谁？",
           "py": "Nǐ jiào shénme míngzi? Tā shì shéi?",
@@ -1336,7 +1336,7 @@
         {
           "id": 24,
           "title": "的 – quan hệ sở hữu",
-          "note": "的 nối người sở hữu với danh từ: 我的家人,你的哥哥.",
+          "note": "的 nối người sở hữu với danh từ: 我的家人、你的哥哥.",
           "zh": "这是我的妈妈。",
           "py": "Zhè shì wǒ de māma.",
           "vi": "Đây là mẹ của tôi.",
@@ -1355,7 +1355,7 @@
         },
         {
           "id": 12,
-          "title": "Lượng từ 个,口",
+          "title": "Lượng từ 个、口",
           "note": "个 là lượng từ phổ biến; 口 thường đếm thành viên trong gia đình.",
           "zh": "一个哥哥，四口人。",
           "py": "Yí ge gēge, sì kǒu rén.",
@@ -1447,7 +1447,7 @@
         ],
         "answer": 2,
         "why": "四口人 nghĩa là bốn người trong gia đình.",
-        "py": "Wǒ jiā yǒu sì kǒu rén: bàba,māma,gēge hé wǒ.",
+        "py": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.",
         "optionsPinyin": [
           "",
           "",
@@ -1459,7 +1459,7 @@
       "reading": {
         "title": "GIA ĐÌNH CỦA TÔI",
         "zh": "我家有四口人。爸爸、妈妈、哥哥和我。哥哥今年二十岁，我今年十八岁。",
-        "py": "Wǒ jiā yǒu sì kǒu rén. Bàba,māma,gēge hé wǒ. Gēge jīnnián èr shí suì, wǒ jīnnián shí bā suì.",
+        "py": "Wǒ jiā yǒu sì kǒu rén. Bàba, māma, gēge hé wǒ. Gēge jīnnián èr shí suì, wǒ jīnnián shí bā suì.",
         "vi": "Gia đình tôi có bốn người: bố, mẹ, anh trai và tôi. Anh trai năm nay 20 tuổi, tôi năm nay 18 tuổi.",
         "titlePinyin": ""
       },
@@ -1776,7 +1776,7 @@
         },
         {
           "id": 15,
-          "title": "很,非常,太 – mức độ",
+          "title": "很、非常、太 – mức độ",
           "note": "Phó từ mức độ đứng trước tính từ.",
           "zh": "今天我很高兴。",
           "py": "Jīntiān wǒ hěn gāoxìng.",
@@ -2570,8 +2570,8 @@
     },
     {
       "n": 7,
-      "title": "我晚上六点半下班",
-      "vi": "Tôi tan làm lúc sáu giờ rưỡi tối",
+      "title": "小安晚上六点半下班",
+      "vi": "Tiểu An tan làm lúc sáu giờ rưỡi tối",
       "theme": "Giờ giấc, lịch làm việc và các mốc trong ngày",
       "goals": [
         "Nói giờ đúng và giờ rưỡi.",
@@ -2615,26 +2615,26 @@
           "id": 14,
           "title": "Nói thời gian và giờ",
           "note": "Giờ dùng 点, phút dùng 分; 半 nghĩa là 30 phút.",
-          "zh": "我晚上六点半下班。",
-          "py": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
-          "vi": "Tôi tan làm lúc 6 giờ rưỡi tối.",
+          "zh": "小安晚上六点半下班。",
+          "py": "Xiǎo Ān wǎnshang liù diǎn bàn xiàbān.",
+          "vi": "Tiểu An tan làm lúc sáu giờ rưỡi tối.",
           "notePinyin": "diǎn fēn bàn"
         },
         {
           "id": 40,
           "title": "Từ chỉ thời gian làm trạng ngữ",
           "note": "Cụm chỉ thời gian thường đứng trước động từ.",
-          "zh": "我明天上午上班。",
-          "py": "Wǒ míngtiān shàngwǔ shàngbān.",
-          "vi": "Sáng mai tôi đi làm."
+          "zh": "小安明天上午上班。",
+          "py": "Xiǎo Ān míngtiān shàngwǔ shàngbān.",
+          "vi": "Sáng mai Tiểu An đi làm."
         },
         {
           "id": 21,
           "title": "在 + địa điểm",
           "note": "在 + nơi chốn có thể đứng trước động từ để nêu nơi diễn ra hành động.",
-          "zh": "我在公司工作。",
-          "py": "Wǒ zài gōngsī gōngzuò.",
-          "vi": "Tôi làm việc ở công ty.",
+          "zh": "小安在公司工作。",
+          "py": "Xiǎo Ān zài gōngsī gōngzuò.",
+          "vi": "Tiểu An làm việc ở công ty.",
           "titlePinyin": "zài",
           "notePinyin": "zài"
         }
@@ -2644,19 +2644,19 @@
           "title": "HỎI GIỜ TAN LÀM",
           "lines": [
             [
-              "小安",
-              "你几点下班？",
-              "Nǐ jǐ diǎn xiàbān?",
-              "Bạn tan làm lúc mấy giờ?",
-              "Xiǎo Ān",
+              "李文",
+              "小安几点下班？",
+              "Xiǎo Ān jǐ diǎn xiàbān?",
+              "Tiểu An tan làm lúc mấy giờ?",
+              "Lǐ Wén",
               ""
             ],
             [
-              "李文",
+              "小安",
               "我晚上六点半下班。",
               "Wǒ wǎnshang liù diǎn bàn xiàbān.",
-              "Tôi tan làm lúc 6 giờ rưỡi tối.",
-              "Lǐ Wén",
+              "Tôi tan làm lúc sáu giờ rưỡi tối.",
+              "Xiǎo Ān",
               ""
             ]
           ]
@@ -2665,27 +2665,27 @@
           "title": "LỊCH LÀM VIỆC",
           "lines": [
             [
-              "李文",
+              "小安",
               "我早上八点上班。",
               "Wǒ zǎoshang bā diǎn shàngbān.",
-              "Tôi đi làm lúc 8 giờ sáng.",
-              "Lǐ Wén",
-              ""
-            ],
-            [
-              "小安",
-              "你在公司工作吗？",
-              "Nǐ zài gōngsī gōngzuò ma?",
-              "Bạn làm việc ở công ty phải không?",
+              "Tôi đi làm lúc tám giờ sáng.",
               "Xiǎo Ān",
               ""
             ],
             [
               "李文",
+              "你在公司工作吗？",
+              "Nǐ zài gōngsī gōngzuò ma?",
+              "Bạn làm việc ở công ty phải không?",
+              "Lǐ Wén",
+              ""
+            ],
+            [
+              "小安",
               "对，我在公司工作。",
               "Duì, wǒ zài gōngsī gōngzuò.",
               "Đúng, tôi làm việc ở công ty.",
-              "Lǐ Wén",
+              "Xiǎo Ān",
               ""
             ]
           ]
@@ -2694,27 +2694,27 @@
           "title": "HẸN SAU GIỜ LÀM",
           "lines": [
             [
-              "小安",
+              "李文",
               "你晚上有时间吗？",
               "Nǐ wǎnshang yǒu shíjiān ma?",
               "Tối nay bạn có thời gian không?",
-              "Xiǎo Ān",
+              "Lǐ Wén",
               ""
             ],
             [
-              "李文",
+              "小安",
               "有。七点以后可以。",
               "Yǒu. Qī diǎn yǐhòu kěyǐ.",
-              "Có. Sau 7 giờ thì được.",
-              "Lǐ Wén",
+              "Có. Sau bảy giờ thì được.",
+              "Xiǎo Ān",
               ""
             ]
           ]
         }
       ],
       "listening": {
-        "zh": "我早上八点上班，晚上六点半下班。",
-        "question": "Người nói tan làm lúc mấy giờ?",
+        "zh": "小安早上八点上班，晚上六点半下班。",
+        "question": "Tiểu An tan làm lúc mấy giờ?",
         "options": [
           "6 giờ",
           "6 giờ rưỡi",
@@ -2722,7 +2722,7 @@
         ],
         "answer": 1,
         "why": "晚上六点半 là 6 giờ 30 phút tối.",
-        "py": "Wǒ zǎoshang bā diǎn shàngbān, wǎnshang liù diǎn bàn xiàbān.",
+        "py": "Xiǎo Ān zǎoshang bā diǎn shàngbān, wǎnshang liù diǎn bàn xiàbān.",
         "optionsPinyin": [
           "",
           "",
@@ -2733,31 +2733,31 @@
       },
       "reading": {
         "title": "MỘT NGÀY ĐI LÀM",
-        "zh": "我在公司工作。早上八点上班，中午十二点吃午饭。晚上六点半下班，七点回家。",
-        "py": "Wǒ zài gōngsī gōngzuò. Zǎoshang bā diǎn shàngbān, zhōngwǔ shí èr diǎn chī wǔfàn. Wǎnshang liù diǎn bàn xiàbān, qī diǎn huí jiā.",
-        "vi": "Tôi làm việc ở công ty. Đi làm lúc 8 giờ sáng, ăn trưa lúc 12 giờ, tan làm lúc 6 giờ rưỡi tối và về nhà lúc 7 giờ.",
+        "zh": "小安在公司工作。她早上八点上班，中午十二点吃午饭。晚上六点半下班，七点回家.",
+        "py": "Xiǎo Ān zài gōngsī gōngzuò. Tā zǎoshang bā diǎn shàngbān, zhōngwǔ shí èr diǎn chī wǔfàn. Wǎnshang liù diǎn bàn xiàbān, qī diǎn huí jiā.",
+        "vi": "Tiểu An làm việc ở công ty. Cô ấy đi làm lúc tám giờ sáng, ăn trưa lúc mười hai giờ, tan làm lúc sáu giờ rưỡi tối và về nhà lúc bảy giờ.",
         "titlePinyin": ""
       },
       "recall": [
         [
-          "Tôi tan làm lúc 6 giờ rưỡi tối.",
-          "我晚上六点半下班。",
-          "Wǒ wǎnshang liù diǎn bàn xiàbān."
+          "Tiểu An tan làm lúc sáu giờ rưỡi tối.",
+          "小安晚上六点半下班。",
+          "Xiǎo Ān wǎnshang liù diǎn bàn xiàbān."
         ],
         [
-          "Tôi đi làm lúc 8 giờ sáng.",
-          "我早上八点上班。",
-          "Wǒ zǎoshang bā diǎn shàngbān."
+          "Tiểu An đi làm lúc tám giờ sáng.",
+          "小安早上八点上班。",
+          "Xiǎo Ān zǎoshang bā diǎn shàngbān."
         ],
         [
-          "Bạn mấy giờ về nhà?",
-          "你几点回家？",
-          "Nǐ jǐ diǎn huí jiā?"
+          "Tiểu An mấy giờ về nhà?",
+          "小安几点回家？",
+          "Xiǎo Ān jǐ diǎn huí jiā."
         ],
         [
-          "Tôi làm việc ở công ty.",
-          "我在公司工作。",
-          "Wǒ zài gōngsī gōngzuò."
+          "Tiểu An làm việc ở công ty.",
+          "小安在公司工作。",
+          "Xiǎo Ān zài gōngsī gōngzuò."
         ]
       ],
       "quiz": [
@@ -2779,21 +2779,21 @@
           "bàn"
         ],
         [
-          "“Tôi đi làm lúc 8 giờ sáng” là câu nào?",
+          "“Tiểu An đi làm lúc 8 giờ sáng” là câu nào?",
           [
-            "我八点早上班。",
-            "我早上八点上班。",
-            "我上班八点早上。"
+            "小安早上八点上班。",
+            "小安早上八点下班。",
+            "小安晚上八点上班。"
           ],
-          1,
-          "Từ chỉ thời gian thường đứng trước động từ.",
+          0,
+          "小安 + 早上八点 + 上班.",
           "",
           [
-            "wǒ bā diǎn zǎoshang bān",
-            "wǒ zǎoshang bā diǎn shàngbān",
-            "wǒ shàngbān bā diǎn zǎoshang"
+            "Xiǎo Ān zǎoshang bā diǎn shàngbān",
+            "Xiǎo Ān zǎoshang bā diǎn xiàbān",
+            "Xiǎo Ān wǎnshang bā diǎn shàngbān"
           ],
-          ""
+          "shàngbān"
         ],
         [
           "下班 nghĩa là gì?",
@@ -2813,21 +2813,21 @@
           "xiàbān"
         ],
         [
-          "在公司工作 nghĩa là gì?",
+          "小安在公司工作 nghĩa là gì?",
           [
-            "làm việc ở công ty",
-            "học ở công ty",
-            "đến công ty"
+            "Tiểu An làm việc ở công ty",
+            "Tiểu An học ở công ty",
+            "Tiểu An đến công ty"
           ],
           0,
           "在 + địa điểm + động từ.",
-          "zài gōngsī gōngzuò",
+          "Xiǎo Ān zài gōngsī gōngzuò",
           [
             "",
             "",
             ""
           ],
-          "zài"
+          "zài gōngsī gōngzuò"
         ],
         [
           "Từ nào chỉ phút?",
@@ -2981,7 +2981,7 @@
           "mở; lái (xe)"
         ]
       ],
-      "titlePinyin": "wǒ wǎnshang liù diǎn bàn xiàbān",
+      "titlePinyin": "Xiǎo Ān wǎnshang liù diǎn bàn xiàbān",
       "goalsPinyin": [
         "",
         "",
@@ -3849,7 +3849,7 @@
       "theme": "Mua sắm, trái cây và hỏi giá",
       "goals": [
         "Hỏi giá và nhận xét giá cả.",
-        "Dùng 这儿,那儿 để chỉ nơi chốn.",
+        "Dùng 这儿、那儿 để chỉ nơi chốn.",
         "Dùng lượng từ và nói muốn mua hàng."
       ],
       "pronunciation": [
@@ -3904,7 +3904,7 @@
         },
         {
           "id": 15,
-          "title": "真,很,太 – mức độ",
+          "title": "真、很、太 – mức độ",
           "note": "真 thể hiện cảm nhận; 太…了 nhấn mạnh mức độ cao.",
           "zh": "这儿的苹果真便宜！",
           "py": "Zhèr de píngguǒ zhēn piányi!",
@@ -4288,7 +4288,7 @@
       "goals": [
         "Nói mình học ở đâu và học gì.",
         "Phân biệt 会 và 能 ở mức cơ bản.",
-        "Dùng 想,要 để nói mong muốn."
+        "Dùng 想、要 để nói mong muốn."
       ],
       "pronunciation": [
         [
@@ -5157,7 +5157,7 @@
         {
           "id": 13,
           "title": "杯 – lượng từ cho đồ uống",
-          "note": "杯 dùng để đếm đồ uống theo cốc/ly: 一杯茶,一杯水.",
+          "note": "杯 dùng để đếm đồ uống theo cốc/ly: 一杯茶、一杯水.",
           "zh": "请给我一杯茶。",
           "py": "Qǐng gěi wǒ yì bēi chá.",
           "vi": "Làm ơn cho tôi một cốc trà.",
@@ -5375,7 +5375,7 @@
             "nói tuổi"
           ],
           1,
-          "可以…吗 hỏi khả năng hoặc xin phép.",
+          "可以…吗 hỏi khả năng hoặc xin phép; đây là câu ôn tập cấu trúc đã học ở Bài 11.",
           "kěyǐ ma",
           [
             "",
@@ -5592,7 +5592,7 @@
         {
           "id": 43,
           "title": "Tính từ làm vị ngữ",
-          "note": "Dùng 很,真 để miêu tả cảm nhận; không thêm 是 trước tính từ.",
+          "note": "Dùng 很、真 để miêu tả cảm nhận; không thêm 是 trước tính từ.",
           "zh": "这个电影很好看。",
           "py": "Zhège diànyǐng hěn hǎokàn.",
           "vi": "Bộ phim này rất hay.",
@@ -5956,7 +5956,7 @@
       "goals": [
         "Nói về phương tiện di chuyển.",
         "Hỏi địa điểm và thời gian gặp nhau.",
-        "Dùng 来,去,到 để nói hướng di chuyển và 再 để hẹn lại."
+        "Dùng 来、去、到 để nói hướng di chuyển và 再 để hẹn lại."
       ],
       "pronunciation": [
         [
