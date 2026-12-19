@@ -187,8 +187,8 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-c3-palette-20261219a/);
-  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261218-remediation-a'/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk2-remediation-20261219a/);
+  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261219-qa-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
 });
@@ -290,10 +290,10 @@ test('HSK 2 quiz and listening answers are not always in the first option', () =
   for (const lesson of course.lessons) {
     for (const question of lesson.quiz) quizPositions[question[2]]++;
     listeningPositions[lesson.listening.answer]++;
-    assert.deepEqual(lesson.listening.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
-      'Listening text must match the main dialogue in lesson ' + lesson.n);
-    assert.deepEqual(lesson.listening.py, lesson.dialogues[0].lines.map(line => line[2]).join(' '),
-      'Listening Pinyin must match the main dialogue in lesson ' + lesson.n);
+    assert.notEqual(lesson.listening.zh, lesson.dialogues[0].lines.map(line => line[1]).join(' '),
+      'Listening must be a distinct passage, not a copy of the main dialogue, in lesson ' + lesson.n);
+    assert.ok(lesson.listening.py && lesson.listening.py.length > 20,
+      'Listening Pinyin must be present in lesson ' + lesson.n);
     assert.doesNotMatch(lesson.listening.zh, /[。！？][。！？]/,
       'Listening text contains duplicated punctuation in lesson ' + lesson.n);
   }
@@ -313,3 +313,50 @@ test('HSK 2 quiz answer positions and listening answer positions are balanced', 
   assert.deepEqual(listeningPositions,[5,5,5]);
 });
 
+
+test('HSK 2 QA remediation regressions: pinyin, recall, writing, gloss, coverage and source status', () => {
+  const cjk = /[\u3400-\u9fff]/;
+  const viPunct = /[。？！，；：、]/;
+  const listeningTexts = new Set();
+  for (const lesson of course.lessons) {
+    for (const item of lesson.pronunciation) {
+      assert.equal(item[5], item[3], 'Pronunciation pinyin must match the displayed Chinese sentence in lesson ' + lesson.n);
+      assert.ok(item[5], 'Pronunciation pinyin must be present in lesson ' + lesson.n);
+      assert.doesNotMatch(item[1], /xem nghĩa trong phần từ vựng/, 'Placeholder pronunciation description remains in lesson ' + lesson.n);
+    }
+    for (const item of lesson.recall) {
+      assert.ok(item[0] && !cjk.test(item[0]), 'Recall label must be Vietnamese in lesson ' + lesson.n);
+      assert.ok(!viPunct.test(item[0]), 'Recall Vietnamese must not use Chinese punctuation in lesson ' + lesson.n);
+    }
+    assert.ok(!/^Tôi muốn dùng từ vựng/.test(lesson.recall[3][0]), 'Recall item 4 must not be a meta prompt in lesson ' + lesson.n);
+    for (const word of lesson.writing) assert.doesNotMatch(word, /\d/, 'Writing entry must not contain an ID suffix in lesson ' + lesson.n);
+    for (const py of lesson.writingPinyin) assert.doesNotMatch(py, /\d/, 'Writing pinyin must not contain an ID suffix in lesson ' + lesson.n);
+    assert.deepEqual(lesson.goalsPinyin, ['', '', ''], 'Goals are Vietnamese and must not show keyword pinyin in lesson ' + lesson.n);
+    for (const grammar of lesson.grammar) { assert.ok(Array.isArray(grammar.sourceIds), 'Grammar must expose sourceIds in lesson ' + lesson.n); assert.equal(grammar.sourceLevel, 2, 'Grammar must declare sourceLevel 2 in lesson ' + lesson.n); }
+    const text = [lesson.title, ...lesson.grammar.map(g => g.zh), ...lesson.dialogues.flatMap(d => d.lines.map(l => l[1])), lesson.listening.zh, lesson.reading.zh, ...lesson.recall.map(r => r[1]), ...lesson.pronunciation.map(x => x[2])].join(' ');
+    for (const word of lesson.words) assert.ok(text.includes(word[1]), 'Lesson word not used in Chinese text: ' + word[1] + ' (lesson ' + lesson.n + ')');
+    assert.notEqual(lesson.listening.zh, lesson.dialogues[0].lines.map(l => l[1]).join(' '), 'Listening must be distinct from the main dialogue in lesson ' + lesson.n);
+    assert.ok(!listeningTexts.has(lesson.listening.zh), 'Listening passage duplicated in lesson ' + lesson.n);
+    listeningTexts.add(lesson.listening.zh);
+    for (const question of lesson.quiz) {
+      assert.doesNotMatch(question[3], /^Câu đầu tiên minh họa/, 'Q2 explanation must not hardcode the first option in lesson ' + lesson.n);
+      if (question[0].startsWith('Câu cuối')) assert.ok(question[3].includes('câu cuối'), 'Q4 explanation must refer to the last line in lesson ' + lesson.n);
+    }
+  }
+  const byId = id => course.lessons.flatMap(l => l.words).find(w => w[0] === id);
+  assert.match(byId('351')[3], /từng/i);
+  assert.match(byId('347')[3], /đi qua/i);
+  assert.match(byId('357')[3], /tiêu/i);
+  assert.match(byId('358')[3], /hoa/i);
+  assert.match(course.sourceStatus, /404/);
+  assert.match(script, /isHsk2\?x\[0\]:x\[2\]/);
+  assert.match(script, /normRecall/);
+  assert.match(script, /HSK2_QA_STYLE/);
+  assert.match(script, /Đang tải danh sách bài HSK 2/);
+  assert.match(script, /Nguồn tham chiếu Bdemy/);
+  assert.match(script, /course-search-input/);
+  assert.match(script, /course-search-results/);
+  const widget = read('bvt-ai-chat-widget.js');
+  assert.ok(widget.includes("host.id = 'bvt-ai-tutor-host'"));
+  assert.ok(widget.includes(':host(.hsk2-lesson-open)'));
+});

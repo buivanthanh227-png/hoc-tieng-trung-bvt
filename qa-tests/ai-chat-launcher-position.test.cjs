@@ -50,6 +50,6 @@ test('AI chat behaviour and public API are untouched by the repositioning', () =
 });
 
 test('index.html loads the refreshed chat widget and Menu 18 runtime', () => {
-  assert.ok(html.includes('<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219b" defer></script>'));
-  assert.ok(html.includes('<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261219-c3-palette-a" defer></script>'));
+  assert.ok(html.includes('<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219c" defer></script>'));
+  assert.ok(html.includes('<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk2-remediation-a" defer></script>'));
 });
