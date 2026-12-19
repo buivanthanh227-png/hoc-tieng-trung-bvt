@@ -33,7 +33,8 @@ test('HSK 3–6 each has 15 lessons and the complete unique vocabulary set', () 
 test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lessons', () => {
   assert.match(script, /const HSK_COURSE_CONFIG=\{'3':\{url:'\.\/data\/hsk3-course-lessons\.json/);
   assert.match(script, /function loadHskLevel\(level\)/);
-  assert.match(script, /if\(!\['1','2','3','4','5','6'\]\.includes\(active\)\)return/);
+  assert.match(script, /if\(!LEVELS\.includes\(active\)\)return/);
+  assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7-9']"));
   assert.match(script, /active==='1'\?await loadLessonData\(\):await loadHskLevel\(active\)/);
   assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
