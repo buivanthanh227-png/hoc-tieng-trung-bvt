@@ -1,7 +1,7 @@
 {
  "version": "V43.0",
  "notice": "Các bản ghi CTI 7–9 không được dùng trong giáo trình 45 bài. Không xóa khỏi data/hsk-3.0-cti-2026-12-05.json.",
- "count": 802,
+ "count": 827,
  "records": [
   {
    "id": "5545",
@@ -4814,6 +4814,156 @@
    "word": "硬朗",
    "pinyin": "yìnglang",
    "reason": "Không phù hợp chủ đề bài 42; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9717",
+   "word": "无精打采",
+   "pinyin": "wújīng-dǎcǎi",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10229",
+   "word": "一声不吭",
+   "pinyin": "yìshēng-bùkēng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10054",
+   "word": "絮叨",
+   "pinyin": "xùdao",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9980",
+   "word": "猩猩",
+   "pinyin": "xīngxing",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9831",
+   "word": "纤维",
+   "pinyin": "xiānwéi",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9488",
+   "word": "捅",
+   "pinyin": "tǒng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9201",
+   "word": "率",
+   "pinyin": "shuài",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9153",
+   "word": "受惊",
+   "pinyin": "shòujīng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8872",
+   "word": "撒谎",
+   "pinyin": "sāhuǎng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8178",
+   "word": "闷",
+   "pinyin": "mèn",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6354",
+   "word": "抖",
+   "pinyin": "dǒu",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10461",
+   "word": "曰",
+   "pinyin": "yuē",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9245",
+   "word": "丝",
+   "pinyin": "sī",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8898",
+   "word": "纱",
+   "pinyin": "shā",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8092",
+   "word": "缕",
+   "pinyin": "lǚ",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7528",
+   "word": "筋",
+   "pinyin": "jīn",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10360",
+   "word": "永久",
+   "pinyin": "yǒngjiǔ",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10391",
+   "word": "有朝一日",
+   "pinyin": "yǒuzhāo-yírì",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10397",
+   "word": "淤泥",
+   "pinyin": "yūní",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10548",
+   "word": "瞻仰",
+   "pinyin": "zhānyǎng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10584",
+   "word": "朝夕相处",
+   "pinyin": "zhāoxī-xiāngchǔ",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10590",
+   "word": "照常",
+   "pinyin": "zhàocháng",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10592",
+   "word": "照料",
+   "pinyin": "zhàoliào",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10604",
+   "word": "折磨",
+   "pinyin": "zhémó",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10613",
+   "word": "珍稀",
+   "pinyin": "zhēnxī",
+   "reason": "Không phù hợp chủ đề bài 43; giữ nguyên trong dữ liệu CTI gốc."
   }
  ]
 }
