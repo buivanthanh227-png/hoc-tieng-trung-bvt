@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-footer-compact-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk2-remediation-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -57,7 +57,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-footer-compact-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk2-remediation-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -178,7 +178,7 @@ test('All lesson data is stored separately from protected HSK source snapshots',
 
 
 test('Lesson clicks are not mistaken for level selection because the panel also carries data-level for its theme', () => {
-  assert.ok(script.includes("const l=target.closest('#course-levels [data-level]');if(l){choose(l.dataset.level);return;}"));
+  assert.ok(script.includes("const l=target.closest('#course-levels [data-level]');if(l){choose(l.dataset.level);syncAiLauncher();return;}"));
   assert.ok(!script.includes("const l=target.closest('[data-level]');if(l){choose(l.dataset.level);return;}"));
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
   assert.ok(script.includes("const rawTarget=e.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||typeof target.closest!=='function')return;"));
