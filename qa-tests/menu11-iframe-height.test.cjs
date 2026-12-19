@@ -45,16 +45,16 @@ test('Menu 11 parent iframe accepts short measured heights without an artificial
 });
 
 test('Menu 11 uses compact mode cards and reduced workspace sizing for common viewports', () => {
-  const styleOf = source => source.match(/<style>([\\s\\S]*?)<\\/style>/)?.[1] || '';
+  const styleOf = source => source.match(/<style>([\s\S]*?)<\/style>/)?.[1] || '';
   const embeddedStyle = styleOf(embedded);
-  const standaloneStyle = styleOf(standalone).replace(/\\r\\n/g, '\\n');
+  const standaloneStyle = styleOf(standalone).replace(/\r\n/g, '\n');
   assert.ok(embeddedStyle, 'embedded Menu 11 stylesheet exists');
   assert.equal(embeddedStyle, standaloneStyle, 'embedded and standalone Menu 11 layouts stay synchronized');
 
-  assert.match(embeddedStyle, /Menu 11: compact controls to keep the mode selector and active workspace in view/);
-  assert.match(embeddedStyle, /\\.mode-btn, \\.mode-btn:nth-child\\(n\\+5\\) \\{ min-height: 86px/);
-  assert.match(embeddedStyle, /@media \\(max-width: 1050px\\)[\\s\\S]*?grid-template-columns: repeat\\(4, minmax\\(0, 1fr\\)\\)/);
-  assert.match(embeddedStyle, /@media \\(max-width: 620px\\)[\\s\\S]*?grid-template-columns: repeat\\(3, minmax\\(0, 1fr\\)\\)/);
-  assert.match(embeddedStyle, /@media \\(max-height: 740px\\) and \\(max-width: 620px\\)/);
-  assert.match(embeddedStyle, /\\.display-card \\{ min-height: 118px/);
+  const compactStyle = embeddedStyle.slice(embeddedStyle.indexOf('Menu 11: compact controls'));
+  assert.match(compactStyle, /\.mode-btn, \.mode-btn:nth-child\(n\+5\) \{ min-height: 86px/);
+  assert.match(compactStyle, /@media \(max-width: 1050px\)[\s\S]*?grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/);
+  assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?grid-template-columns: repeat\(3, minmax\(0, 1fr\)\)/);
+  assert.match(compactStyle, /@media \(max-height: 740px\) and \(max-width: 620px\)/);
+  assert.match(compactStyle, /\.display-card \{ min-height: 118px/);
 });
