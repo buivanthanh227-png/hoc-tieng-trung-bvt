@@ -12,7 +12,7 @@ const html = read('index.html');
 const GROUP_PALETTE = {
   '7': { code: 'C1', main: '#3730a3', dark: '#312e81', light: '#eef2ff', border: '#c7d2fe', ink: '#312e81' },
   '8': { code: 'C2', main: '#c2410c', dark: '#9a3412', light: '#fff7ed', border: '#fed7aa', ink: '#7c2d12' },
-  '9': { code: 'C3', main: '#0f766e', dark: '#115e59', light: '#ecfdf5', border: '#99f6e4', ink: '#134e4a' },
+  '9': { code: 'C3', main: '#334155', dark: '#1e293b', light: '#f1f5f9', border: '#cbd5e1', ink: '#1e293b' },
 };
 
 const luminance = hex => {
@@ -98,6 +98,7 @@ test('HSK 1-6 keep the Menu 1.2 palette and Menu 1.2 stays indigo for 7-9', () =
   }
   assert.equal(dictColors['七-九级'], '#3730a3', 'Menu 1.2 keeps one indigo for the whole 7-9 band');
   assert.equal(GROUP_PALETTE['7'].main, dictColors['七-九级'], 'C1 keeps the Menu 1.2 indigo');
+  assert.notEqual(GROUP_PALETTE['9'].main, dictColors['二级'], 'C3 must not reuse the HSK 2 teal');
 });
 
 test('Group labels stay in C1/C2/C3 while one BVT pedagogical note is placed in the global footer', () => {

@@ -12,7 +12,7 @@ const LEVEL_THEMES={
 '6':{main:'#854d0e',dark:'#78350f',light:'#fffbeb',border:'#fde68a',ink:'#78350f'},
 '7':{main:'#3730a3',dark:'#312e81',light:'#eef2ff',border:'#c7d2fe',ink:'#312e81'},
 '8':{main:'#c2410c',dark:'#9a3412',light:'#fff7ed',border:'#fed7aa',ink:'#7c2d12'},
-'9':{main:'#0f766e',dark:'#115e59',light:'#ecfdf5',border:'#99f6e4',ink:'#134e4a'}
+'9':{main:'#334155',dark:'#1e293b',light:'#f1f5f9',border:'#cbd5e1',ink:'#1e293b'}
 };
 const LEVEL_THEME_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#panel-hsk-course[data-level="'+level+'"]{--course-main:'+t.main+';--course-dark:'+t.dark+';--course-light:'+t.light+';--course-border:'+t.border+';--course-ink:'+t.ink+';--red:'+t.main+';--red2:'+t.dark+'}').join('')
 +'#panel-hsk-course[data-level] .hsk-course>header{border-color:var(--course-border);background:linear-gradient(135deg,var(--course-light),#fff)}'
