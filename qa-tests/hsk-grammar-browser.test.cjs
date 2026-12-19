@@ -63,7 +63,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211l'));
-  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211f'"))
+  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219a'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('res.ok'));
@@ -166,7 +166,7 @@ test('Service worker caches the public grammar assets with the updated revision'
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211l'));
   assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
-  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261211f'));
+  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219a'));
 });
 
 test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {
@@ -327,4 +327,20 @@ test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note ng
   const workflow = fs.readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8');
   assert.ok(workflow.includes('python scripts/build_hsk_grammar.py data/hsk-grammar-3.0-cti-2026-12-10.json'));
   assert.ok(workflow.includes('assert len(d["records"])==593'));
+});
+
+test('Grammar pattern 532 stays corrected in every shipped source', () => {
+  const viData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-vi.json'), 'utf8'));
+  const record = viData.records.find(r => r.id === 532);
+  assert.equal(record.grammar, '不知……才好');
+  assert.equal(record.grammarPinyin, 'bù zhī……cái hǎo');
+  const notes = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/hsk7-9/grammar-notes.json'), 'utf8'));
+  const note = notes['532'];
+  assert.ok(note && JSON.stringify(note).includes('不知……才好'), 'grammar-notes must keep the corrected pattern');
+  const tsv = fs.readFileSync(path.join(ROOT, 'content/hsk7-9/grammar-notes.tsv'), 'utf8');
+  assert.ok(tsv.includes('不知……才好') && !tsv.includes('不知X是/才好'));
+  const allocation = fs.readFileSync(path.join(ROOT, 'content/hsk7-9/grammar-allocation.json'), 'utf8');
+  assert.ok(allocation.includes('不知……才好') && !allocation.includes('不知X是/才好'));
+  const builder = fs.readFileSync(path.join(ROOT, 'scripts/build_hsk_grammar.py'), 'utf8');
+  assert.ok(builder.includes('532: {"grammar": "不知……才好"'), 'deploy-time grammar build must apply the corrected pattern');
 });
