@@ -46,8 +46,9 @@ test('Menu 11 parent iframe accepts short measured heights without an artificial
 
 test('Menu 11 uses compact mode cards and reduced workspace sizing for common viewports', () => {
   const styleOf = source => source.match(/<style>([\s\S]*?)<\/style>/)?.[1] || '';
-  const embeddedStyle = styleOf(embedded);
-  const standaloneStyle = styleOf(standalone).replace(/\r\n/g, '\n');
+  const normalizeStyle = source => styleOf(source).replace(/\r\n/g, '\n').replace(/\n{2,}/g, '\n\n').trim();
+  const embeddedStyle = normalizeStyle(embedded);
+  const standaloneStyle = normalizeStyle(standalone);
   assert.ok(embeddedStyle, 'embedded Menu 11 stylesheet exists');
   assert.equal(embeddedStyle, standaloneStyle, 'embedded and standalone Menu 11 layouts stay synchronized');
 
