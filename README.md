@@ -40,7 +40,7 @@
 | **15. Dịch giọng nói đa ngôn ngữ** | Nhận diện lời nói và hỗ trợ dịch đa ngôn ngữ. |
 | **16. Luyện nghe Pinyin** | Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu. |
 | **17. Thử thách nhớ mặt chữ Hán** | Luyện nhận diện và ghi nhớ chữ Hán. |
-| **18. GIÁO TRÌNH HSK 3.0** | Chọn cấp học HSK 1–6 hoặc nhóm học HSK 7–9; mở bài học, nghe ví dụ và luyện tập theo từng phần. |
+| **18. GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)** | Chọn cấp học HSK 1–6 hoặc nhóm học HSK 7–9; mở bài học, nghe ví dụ và luyện tập theo từng phần. |
 
 ### Menu 1 — Từ điển, từ vựng và ngữ pháp
 
