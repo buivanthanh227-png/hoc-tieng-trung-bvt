@@ -302,11 +302,11 @@
   "vi": "Sở dân chính thành phố công bố: năm nay sẽ thí điểm “trạm phục vụ cư dân mới” ở mười khu phố, cung cấp đào tạo ngôn ngữ, tư vấn việc làm và trợ giúp pháp lý. Trạm mở sáu ngày mỗi tuần, người dân có thể đặt lịch gần nhà, không cần cung cấp chứng nhận hộ khẩu. Sở dân chính cho biết một nửa nhân viên trạm đến từ nhóm cư dân mới, thuận tiện giao tiếp bằng nhiều phương ngữ.",
   "question": "Trạm phục vụ cư dân mới cung cấp gì?",
   "options": [
+   "Cấp giấy phép lao động",
    "Đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý",
-   "Cấp nhà ở miễn phí",
-   "Cấp giấy phép lao động"
+   "Cấp nhà ở miễn phí"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe liệt kê ba dịch vụ: đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý."
  },
  "reading": {
@@ -340,11 +340,11 @@
   [
    "Hiểu nhầm phổ biến nhất về hòa nhập là gì?",
    [
-    "Đồng nghĩa với trở nên giống người khác",
     "Là học ngôn ngữ",
-    "Là đổi nghề"
+    "Là đổi nghề",
+    "Đồng nghĩa với trở nên giống người khác"
    ],
-   0,
+   2,
    "Bài đọc mở đầu bằng hiểu nhầm này."
   ],
   [
@@ -360,21 +360,21 @@
   [
    "Định kiến thường biểu hiện thế nào?",
    [
+    "Luật pháp",
     "Không rủ chơi",
-    "Bạo lực",
-    "Luật pháp"
+    "Bạo lực"
    ],
-   0,
+   1,
    "Bài đọc nói “không nhất thiết thành xung đột”."
   ],
   [
    "Biện pháp nào được đề xuất?",
    [
-    "Lớp ngôn ngữ miễn phí, công nhận chứng chỉ",
     "Hạn chế nhập cư",
-    "Tăng giá thuê"
+    "Tăng giá thuê",
+    "Lớp ngôn ngữ miễn phí, công nhận chứng chỉ"
    ],
-   0,
+   2,
    "Bài đọc liệt kê bốn biện pháp."
   ],
   [

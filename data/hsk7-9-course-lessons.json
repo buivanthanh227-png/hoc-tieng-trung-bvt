@@ -12727,7 +12727,7 @@
      "Kiểm tra: kiểm toán nội bộ định kỳ, ba bên ký"
     ],
     "modelZh": "一、明确用途：AI 只用于筛选简历，不用于最终录用决定。二、保留人工：每一份被拒绝的简历，至少由一名招聘人员复核。三、分组评估：每季度比较不同性别、年龄、学历群体的通过率，差距超过五个百分点必须说明原因。四、可解释：向候选人提供主要拒绝理由，并保留申诉渠道。五、可追溯：模型版本、训练数据范围、阈值设定人，都要记录在案。这些原则要真正生效，还需要检查机制。建议每半年做一次内部审计，由法务、人力资源和技术三方共同签字，审计结果向员工公布。原则写在墙上没有用，写进流程才有用。",
-    "modelPinyin": "yī、 míng què yòng tú： A I   zhǐ yòng yú shāi xuǎn jiǎn lì， bú yòng yú zuì zhōng lù yòng jué dìng。 èr、 bǎo liú rén gōng： měi yí fèn bèi jù jué de jiǎn lì， zhì shǎo yóu yì míng zhāo pìn rén yuán fù hé。 sān、 fēn zǔ píng gū： měi jì dù bǐ jiào bù tóng xìng bié、 nián líng、 xué lì qún tǐ de tōng guò lǜ， chā jù chāo guò wǔ gè bǎi fēn diǎn bì xū shuō míng yuán yīn。 sì、 kě jiě shì： xiàng hòu xuǎn rén tí gōng zhǔ yào jù jué lǐ yóu， bìng bǎo liú shēn sù qú dào。 wǔ、 kě zhuī sù： mó xíng bǎn běn、 xùn liàn shù jù fàn wéi、 yù zhí shè dìng rén， dōu yào jì lù zài àn。 zhè xiē yuán zé yào zhēn zhèng shēng xiào， hái xū yào jiǎn chá jī zhì。 jiàn yì měi bàn nián zuò yí cì nèi bù shěn jì， yóu fǎ wù、 rén lì zī yuán hé jì shù sān fāng gòng tóng qiān zì， shěn jì jié guǒ xiàng yuán gōng gōng bù。 yuán zé xiě zài qiáng shàng méi yǒu yòng， xiě jìn liú chéng cái yǒu yòng。",
+    "modelPinyin": "yī、 míng què yòng tú： AI zhǐ yòng yú shāi xuǎn jiǎn lì， bú yòng yú zuì zhōng lù yòng jué dìng。 èr、 bǎo liú rén gōng： měi yí fèn bèi jù jué de jiǎn lì， zhì shǎo yóu yì míng zhāo pìn rén yuán fù hé。 sān、 fēn zǔ píng gū： měi jì dù bǐ jiào bù tóng xìng bié、 nián líng、 xué lì qún tǐ de tōng guò lǜ， chā jù chāo guò wǔ gè bǎi fēn diǎn bì xū shuō míng yuán yīn。 sì、 kě jiě shì： xiàng hòu xuǎn rén tí gōng zhǔ yào jù jué lǐ yóu， bìng bǎo liú shēn sù qú dào。 wǔ、 kě zhuī sù： mó xíng bǎn běn、 xùn liàn shù jù fàn wéi、 yù zhí shè dìng rén， dōu yào jì lù zài àn。 zhè xiē yuán zé yào zhēn zhèng shēng xiào， hái xū yào jiǎn chá jī zhì。 jiàn yì měi bàn nián zuò yí cì nèi bù shěn jì， yóu fǎ wù、 rén lì zī yuán hé jì shù sān fāng gòng tóng qiān zì， shěn jì jié guǒ xiàng yuán gōng gōng bù。 yuán zé xiě zài qiáng shàng méi yǒu yòng， xiě jìn liú chéng cái yǒu yòng。",
     "modelVi": "Một, xác định rõ mục đích: AI chỉ dùng để sàng lọc hồ sơ, không dùng cho quyết định tuyển dụng cuối cùng. Hai, giữ lại con người: mỗi hồ sơ bị từ chối phải có ít nhất một nhân viên tuyển dụng rà soát lại. Ba, đánh giá theo nhóm: mỗi quý so sánh tỉ lệ được duyệt giữa các nhóm giới tính, độ tuổi, trình độ; chênh lệch quá năm điểm phần trăm phải giải trình. Bốn, có thể giải thích: cung cấp cho ứng viên lý do chính bị từ chối và giữ kênh khiếu nại. Năm, truy xuất được: phiên bản mô hình, phạm vi dữ liệu huấn luyện, người đặt ngưỡng đều phải được ghi lại. Để các nguyên tắc này thực sự có hiệu lực, cần cơ chế kiểm tra. Đề nghị mỗi nửa năm kiểm toán nội bộ một lần, do pháp chế, nhân sự và kỹ thuật cùng ký, kết quả công bố cho nhân viên. Nguyên tắc treo trên tường vô ích; chỉ khi đưa vào quy trình mới có tác dụng.",
     "criteria": [
      "Đủ 5 nguyên tắc, mỗi nguyên tắc một câu",
@@ -12772,7 +12772,7 @@
      "申诉"
     ],
     "modelZh": "我的立场是：AI 可以参与决定，但不应该做最终决定。首先，最终决定意味着承担后果，而系统无法承担后果。出错时，需要有人解释、道歉、纠正，这些都不是模型能完成的。其次，人对情境的理解仍然不可替代。同样的数据，在不同家庭、不同健康状况下，意义并不相同。反过来看，如果完全依赖人工，也可能出现疲劳、偏见和效率低下的问题。所以关键不是“人还是机器”，而是“怎样组合”。我的条件是：在低风险、可逆、可复核的场景，可以让系统自动处理；在涉及人身、财产和机会的领域，必须保留人工签字和申诉渠道。效率可以交给机器，责任必须留给人。",
-    "modelPinyin": "wǒ de lì chǎng shì： A I   kě yǐ cān yù jué dìng， dàn bù yīng gāi zuò zuì zhōng jué dìng。 shǒu xiān， zuì zhōng jué dìng yì wèi zhe chéng dān hòu guǒ， ér xì tǒng wú fǎ chéng dān hòu guǒ。 chū cuò shí， xū yào yǒu rén jiě shì、 dào qiàn、 jiū zhèng， zhè xiē dōu bú shì mó xíng néng wán chéng de。 qí cì， rén duì qíng jìng de lǐ jiě réng rán bù kě tì dài。 tóng yàng de shù jù， zài bù tóng jiā tíng、 bù tóng jiàn kāng zhuàng kuàng xià， yì yì bìng bù xiāng tóng。 fǎn guò lái kàn， rú guǒ wán quán yī lài rén gōng， yě kě néng chū xiàn pí láo、 piān jiàn hé xiào lǜ dī xià de wèn tí。 suǒ yǐ guān jiàn bú shì “rén hái shì jī qì”， ér shì “zěn yàng zǔ hé”。 wǒ de tiáo jiàn shì： zài dī fēng xiǎn、 kě nì、 kě fù hé de chǎng jǐng， kě yǐ ràng xì tǒng zì dòng chǔ lǐ； zài shè jí rén shēn、 cái chǎn hé jī huì de lǐng yù， bì xū bǎo liú rén gōng qiān zì hé shēn sù qú dào。 xiào lǜ kě yǐ jiāo gěi jī qì， zé rèn bì xū liú gěi rén。",
+    "modelPinyin": "wǒ de lì chǎng shì： AI kě yǐ cān yù jué dìng， dàn bù yīng gāi zuò zuì zhōng jué dìng。 shǒu xiān， zuì zhōng jué dìng yì wèi zhe chéng dān hòu guǒ， ér xì tǒng wú fǎ chéng dān hòu guǒ。 chū cuò shí， xū yào yǒu rén jiě shì、 dào qiàn、 jiū zhèng， zhè xiē dōu bú shì mó xíng néng wán chéng de。 qí cì， rén duì qíng jìng de lǐ jiě réng rán bù kě tì dài。 tóng yàng de shù jù， zài bù tóng jiā tíng、 bù tóng jiàn kāng zhuàng kuàng xià， yì yì bìng bù xiāng tóng。 fǎn guò lái kàn， rú guǒ wán quán yī lài rén gōng， yě kě néng chū xiàn pí láo、 piān jiàn hé xiào lǜ dī xià de wèn tí。 suǒ yǐ guān jiàn bú shì “rén hái shì jī qì”， ér shì “zěn yàng zǔ hé”。 wǒ de tiáo jiàn shì： zài dī fēng xiǎn、 kě nì、 kě fù hé de chǎng jǐng， kě yǐ ràng xì tǒng zì dòng chǔ lǐ； zài shè jí rén shēn、 cái chǎn hé jī huì de lǐng yù， bì xū bǎo liú rén gōng qiān zì hé shēn sù qú dào。 xiào lǜ kě yǐ jiāo gěi jī qì， zé rèn bì xū liú gěi rén。",
     "modelVi": "Lập trường của tôi là: AI có thể tham gia quyết định, nhưng không nên ra quyết định cuối cùng. Thứ nhất, quyết định cuối cùng nghĩa là phải chịu hậu quả, mà hệ thống không thể chịu hậu quả. Khi sai, cần có người giải thích, xin lỗi, sửa chữa — những việc này mô hình không làm được. Thứ hai, sự hiểu biết của con người về hoàn cảnh vẫn không thể thay thế. Cùng một dữ liệu, trong những gia đình, tình trạng sức khỏe khác nhau, ý nghĩa không giống nhau. Nhìn ngược lại, nếu hoàn toàn dựa vào con người cũng có thể xảy ra mệt mỏi, thiên lệch và kém hiệu quả. Vì thế, mấu chốt không phải “người hay máy”, mà là “kết hợp thế nào”. Điều kiện của tôi là: ở tình huống rủi ro thấp, có thể đảo ngược, có thể rà soát lại, cho phép hệ thống tự xử lý; ở lĩnh vực liên quan đến thân thể, tài sản và cơ hội, phải giữ chữ ký của con người và kênh khiếu nại. Hiệu suất có thể giao cho máy, trách nhiệm phải để lại cho người.",
     "criteria": [
      "Lập trường rõ, có phân biệt tham gia và quyết định",
@@ -20696,7 +20696,7 @@
    ],
    "listening": {
     "zh": "上周末，本市举办了第十届社区文化节。来自十二个国家的居民在同一个广场上摆摊，做家乡菜、教手工、表演节目。主办方说，最初只想办一场“展示”，后来改成“一起做”：摊位由不同国家的居民合办，节目单也由他们自己排。一位参与者说，最受欢迎的环节不是表演，而是“互相问问题”。",
-    "py": "shàng zhōu mò， běn shì jǔ bàn le dì shí jiè shè qū wén huà jié。 lái zì shí èr gè guó jiā de jū mín zài tóng yí gè guǎng chǎng shàng bǎi tān， zuò jiā xiāng cài、 jiào shǒu gōng、 biǎo yǎn jié mù。 zhǔ bàn fāng shuō， zuì chū zhǐ xiǎng bàn yì cháng “zhǎn shì”， hòu lái gǎi chéng “yì qǐ zuò”： tān wèi yóu bù tóng guó jiā de jū mín hé bàn， jié mù dān yě yóu tā men zì jǐ pái。 yí wèi cān yù zhě shuō， zuì shòu huān yíng de huán jié bú shì biǎo yǎn， ér shì “hù xiāng wèn wèn tí”。",
+    "py": "shàng zhōu mò， běn shì jǔ bàn le dì shí jiè shè qū wén huà jié。 lái zì shí èr gè guó jiā de jū mín zài tóng yí gè guǎng chǎng shàng bǎi tān， zuò jiā xiāng cài、 jiào shǒu gōng、 biǎo yǎn jié mù。 zhǔ bàn fāng shuō， zuì chū zhǐ xiǎng bàn yì chǎng “zhǎn shì”， hòu lái gǎi chéng “yì qǐ zuò”： tān wèi yóu bù tóng guó jiā de jū mín hé bàn， jié mù dān yě yóu tā men zì jǐ pái。 yí wèi cān yù zhě shuō， zuì shòu huān yíng de huán jié bú shì biǎo yǎn， ér shì “hù xiāng wèn wèn tí”。",
     "vi": "Cuối tuần trước, thành phố tổ chức lễ hội văn hóa cộng đồng lần thứ mười. Cư dân đến từ mười hai quốc gia bày quầy trên cùng một quảng trường, nấu món quê, dạy làm thủ công, biểu diễn tiết mục. Ban tổ chức cho biết ban đầu chỉ định làm một buổi “trưng bày”, sau đó đổi thành “cùng làm”: quầy do cư dân các nước cùng mở, danh mục tiết mục cũng do họ tự sắp xếp. Một người tham gia nói rằng phần được yêu thích nhất không phải biểu diễn, mà là “hỏi nhau những câu hỏi”.",
     "question": "Thay đổi lớn nhất của lễ hội là gì?",
     "questionPinyin": "",
@@ -20718,7 +20718,7 @@
     "title": "认同不是一道选择题",
     "titlePinyin": "rèn tóng bú shì yí dào xuǎn zé tí",
     "zh": "谈到文化认同，人们常把它想成一道选择题：要么保留传统，要么融入新环境。这个框架看起来清楚，实际上忽略了大多数人的真实经验。认同更像是一张不断修改的地图。一个人从家乡到城市，从国内到国外，会不断标记新的路线，也会保留旧的坐标。语言、饮食、节日、待人方式，有的被强化，有的被淡化，但它们很少被彻底删除。这种“混合”并不意味着没有原则。有些底线是清楚的：不伤害他人，不否认自己的来处，不把差异当作优劣。在这三条之上，具体怎么生活，可以有很不同的答案。真正让人不安的，往往不是差异本身，而是被要求“只能选一个”。当社会允许一个人同时带着几种经验生活，认同就不再是负担，而是一种能力。这种能力不是天生的，它需要安全的环境、稳定的关系和足够的时间。",
-    "py": "tán dào wén huà rèn tóng， rén men cháng bǎ tā xiǎng chéng yí dào xuǎn zé tí： yào me bǎo liú chuán tǒng， yào me róng rù xīn huán jìng。 zhè ge kuāng jià kàn qǐ lái qīng chu， shí jì shàng hū lüè le dà duō shù rén de zhēn shí jīng yàn。 rèn tóng gèng xiàng shì yì zhāng bú duàn xiū gǎi de dì tú。 yí gè rén cóng jiā xiāng dào chéng shì， cóng guó nèi dào guó wài， huì bú duàn biāo jì xīn de lù xiàn， yě huì bǎo liú jiù de zuò biāo。 yǔ yán、 yǐn shí、 jié rì、 dài rén fāng shì， yǒu de bèi qiáng huà， yǒu de bèi dàn huà， dàn tā men hěn shǎo bèi chè dǐ shān chú。 zhè zhǒng “hùn hé” bìng bú yì wèi zhe méi yǒu yuán zé。 yǒu xiē dǐ xiàn shì qīng chu de： bù shāng hài tā rén， bù fǒu rèn zì jǐ de lái chù， bù bǎ chā yì dàng zuò yōu liè。 zài zhè sān tiáo zhī shàng， jù tǐ zěn me shēng huó， kě yǐ yǒu hěn bù tóng de dá àn。 zhēn zhèng ràng rén bù ān de， wǎng wǎng bú shì chā yì běn shēn， ér shì bèi yāo qiú “zhǐ néng xuǎn yí gè”。 dāng shè huì yǔn xǔ yí gè rén tóng shí dài zhe jǐ zhǒng jīng yàn shēng huó， rèn tóng jiù bú zài shì fù dān， ér shì yì zhǒng néng lì。 zhè zhǒng néng lì bú shì tiān shēng de， tā xū yào ān quán de huán jìng、 wěn dìng de guān xì hé zú gòu de shí jiān。",
+    "py": "tán dào wén huà rèn tóng， rén men cháng bǎ tā xiǎng chéng yí dào xuǎn zé tí： yào me bǎo liú chuán tǒng， yào me róng rù xīn huán jìng。 zhè ge kuàng jià kàn qǐ lái qīng chu， shí jì shàng hū lüè le dà duō shù rén de zhēn shí jīng yàn。 rèn tóng gèng xiàng shì yì zhāng bú duàn xiū gǎi de dì tú。 yí gè rén cóng jiā xiāng dào chéng shì， cóng guó nèi dào guó wài， huì bú duàn biāo jì xīn de lù xiàn， yě huì bǎo liú jiù de zuò biāo。 yǔ yán、 yǐn shí、 jié rì、 dài rén fāng shì， yǒu de bèi qiáng huà， yǒu de bèi dàn huà， dàn tā men hěn shǎo bèi chè dǐ shān chú。 zhè zhǒng “hùn hé” bìng bú yì wèi zhe méi yǒu yuán zé。 yǒu xiē dǐ xiàn shì qīng chu de： bù shāng hài tā rén， bù fǒu rèn zì jǐ de lái chù， bù bǎ chā yì dàng zuò yōu liè。 zài zhè sān tiáo zhī shàng， jù tǐ zěn me shēng huó， kě yǐ yǒu hěn bù tóng de dá àn。 zhēn zhèng ràng rén bù ān de， wǎng wǎng bú shì chā yì běn shēn， ér shì bèi yāo qiú “zhǐ néng xuǎn yí gè”。 dāng shè huì yǔn xǔ yí gè rén tóng shí dài zhe jǐ zhǒng jīng yàn shēng huó， rèn tóng jiù bú zài shì fù dān， ér shì yì zhǒng néng lì。 zhè zhǒng néng lì bú shì tiān shēng de， tā xū yào ān quán de huán jìng、 wěn dìng de guān xì hé zú gòu de shí jiān。",
     "vi": "Khi nói về bản sắc văn hóa, người ta thường hình dung nó như một câu hỏi trắc nghiệm: hoặc giữ truyền thống, hoặc hòa nhập môi trường mới. Cách đặt vấn đề này trông rõ ràng, thực tế bỏ qua trải nghiệm thật của phần lớn người. Bản sắc giống hơn một tấm bản đồ liên tục được sửa. Một người đi từ quê ra thành phố, từ trong nước ra nước ngoài, sẽ liên tục đánh dấu tuyến mới, đồng thời giữ lại tọa độ cũ. Ngôn ngữ, ăn uống, lễ tết, cách đối xử, có cái được củng cố, có cái phai nhạt, nhưng hiếm khi bị xóa hoàn toàn. Sự “pha trộn” này không có nghĩa là không có nguyên tắc. Có những giới hạn rõ ràng: không làm hại người khác, không phủ nhận nguồn cội, không coi khác biệt là hơn kém. Trên ba điều đó, sống cụ thể thế nào có thể có những câu trả lời rất khác nhau. Điều thực sự khiến người ta bất an thường không phải khác biệt, mà là bị yêu cầu “chỉ được chọn một”. Khi xã hội cho phép một người sống với vài kinh nghiệm cùng lúc, bản sắc không còn là gánh nặng mà là một năng lực. Năng lực này không phải bẩm sinh; nó cần một môi trường an toàn, những mối quan hệ ổn định và đủ thời gian.",
     "viPinyin": ""
    },
@@ -22886,7 +22886,7 @@
     "vi2zh": {
      "vi": "Du lịch có thể nuôi sống di sản, nhưng cũng có thể biến nó thành một màn trình diễn. Ranh giới nằm ở chỗ: người địa phương có còn quyền quyết định cách di sản của mình được kể hay không.",
      "zh": "旅游可以养活遗产，也可能把它变成一场表演。分界线在于：当地人是否还有权决定自己的遗产怎样被讲述。",
-     "pinyin": "lǚ yóu kě yǐ yǎng huó yí chǎn， yě kě néng bǎ tā biàn chéng yì cháng biǎo yǎn。 fēn jiè xiàn zài yú： dāng dì rén shì fǒu hái yǒu quán jué dìng zì jǐ de yí chǎn zěn yàng bèi jiǎng shù。",
+     "pinyin": "lǚ yóu kě yǐ yǎng huó yí chǎn， yě kě néng bǎ tā biàn chéng yì chǎng biǎo yǎn。 fēn jiè xiàn zài yú： dāng dì rén shì fǒu hái yǒu quán jué dìng zì jǐ de yí chǎn zěn yàng bèi jiǎng shù。",
      "notes": [
       "“nuôi sống” dịch 养活, giữ nghĩa kinh tế cụ thể.",
       "“màn trình diễn” dịch 一场表演, giữ sắc thái phê phán nhẹ.",
@@ -26923,7 +26923,7 @@
     "vi2zh": {
      "vi": "Chuyển nghề không phải là bắt đầu lại từ số không. Kinh nghiệm cũ không mất đi; nó chỉ cần được đặt vào một khung mới để phát huy.",
      "zh": "转行不是从零开始。旧经验并没有消失，只是需要放进一个新的框架里才能发挥作用。",
-     "pinyin": "zhuǎn háng bú shì cóng líng kāi shǐ。 jiù jīng yàn bìng méi yǒu xiāo shī， zhǐ shì xū yào fàng jìn yí gè xīn de kuāng jià lǐ cái néng fā huī zuò yòng。",
+     "pinyin": "zhuǎn háng bú shì cóng líng kāi shǐ。 jiù jīng yàn bìng méi yǒu xiāo shī， zhǐ shì xū yào fàng jìn yí gè xīn de kuàng jià lǐ cái néng fā huī zuò yòng。",
      "notes": [
       "“từ số không” dịch 从零开始, thành ngữ tương đương.",
       "“không mất đi” dịch 并没有消失, thêm 并 để nhấn phủ định.",
@@ -28934,7 +28934,7 @@
     "vi2zh": {
      "vi": "Dữ liệu không tự nói. Cùng một con số, đặt trong khung nào thì mang nghĩa đó; vì thế, người nghiên cứu phải nói rõ mình đã chọn khung nào và vì sao.",
      "zh": "数据不会自己说话。同一个数字，放进哪个框架，就带上哪种含义；因此，研究者必须说明自己选了哪个框架、为什么。",
-     "pinyin": "shù jù bú huì zì jǐ shuō huà。 tóng yí gè shù zì， fàng jìn nǎ ge kuāng jià， jiù dài shàng nǎ zhǒng hán yì； yīn cǐ， yán jiū zhě bì xū shuō míng zì jǐ xuǎn le nǎ ge kuāng jià、 wèi shén me。",
+     "pinyin": "shù jù bú huì zì jǐ shuō huà。 tóng yí gè shù zì， fàng jìn nǎ ge kuàng jià， jiù dài shàng nǎ zhǒng hán yì； yīn cǐ， yán jiū zhě bì xū shuō míng zì jǐ xuǎn le nǎ ge kuàng jià、 wèi shén me。",
      "notes": [
       "“không tự nói” dịch 不会自己说话, giữ ẩn dụ nhân cách hóa.",
       "“đặt trong khung nào thì mang nghĩa đó” dịch 放进哪个框架，就带上哪种含义, giữ cấu trúc điều kiện.",
@@ -30918,7 +30918,7 @@
      "Hạn chế: dữ liệu bình quân, thiếu phân bố theo vùng"
     ],
     "modelZh": "这组数据传递的信息很清楚：低收入组收入增长 2%，食品价格却上涨 7%，实际购买力下降了约五个百分点；高收入组增长 9%，即使扣除物价因素，仍有小幅增加。第一个风险是基本生活压力上升。食品在低收入家庭支出中占比更高，同样的涨幅，对他们的影响要大得多。第二个风险是差距扩大带来的预期变化。当人们发现自己努力一年，生活却没有改善，对规则的信任会下降。我的建议是：把现金补助与季度食品价格指数挂钩，自动调整，避免一年一调造成的滞后；资金来源可以从高收入组新增税收中划出一部分，专款专用。需要说明的是，这组数据只有组均值，没有给出地区分布和家庭结构，结论只能作为方向性判断，不能替代逐户调查。",
-    "modelPinyin": "zhè zǔ shù jù chuán dì de xìn xī hěn qīng chu： dī shōu rù zǔ shōu rù zēng zhǎng   2 %， shí pǐn jià gé què shàng zhǎng   7 %， shí jì gòu mǎi lì xià jiàng le yuē wǔ gè bǎi fēn diǎn； gāo shōu rù zǔ zēng zhǎng   9 %， jí shǐ kòu chú wù jià yīn sù， réng yǒu xiǎo fú zēng jiā。 dì yí gè fēng xiǎn shì jī běn shēng huó yā lì shàng shēng。 shí pǐn zài dī shōu rù jiā tíng zhī chū zhōng zhàn bǐ gèng gāo， tóng yàng de zhǎng fú， duì tā men de yǐng xiǎng yào dà de duō。 dì èr gè fēng xiǎn shì chā jù kuò dà dài lái de yù qī biàn huà。 dāng rén men fā xiàn zì jǐ nǔ lì yì nián， shēng huó què méi yǒu gǎi shàn， duì guī zé de xìn rèn huì xià jiàng。 wǒ de jiàn yì shì： bǎ xiàn jīn bǔ zhù yǔ jì dù shí pǐn jià gé zhǐ shù guà gōu， zì dòng tiáo zhěng， bì miǎn yì nián yì tiáo zào chéng de zhì hòu； zī jīn lái yuán kě yǐ cóng gāo shōu rù zǔ xīn zēng shuì shōu zhōng huà chū yí bù fen， zhuān kuǎn zhuān yòng。 xū yào shuō míng de shì， zhè zǔ shù jù zhǐ yǒu zǔ jūn zhí， méi yǒu gěi chū dì qū fēn bù hé jiā tíng jié gòu， jié lùn zhǐ néng zuò wéi fāng xiàng xìng pàn duàn， bù néng tì dài zhú hù diào chá。",
+    "modelPinyin": "zhè zǔ shù jù chuán dì de xìn xī hěn qīng chu： dī shōu rù zǔ shōu rù zēng zhǎng 2 %， shí pǐn jià gé què shàng zhǎng 7 %， shí jì gòu mǎi lì xià jiàng le yuē wǔ gè bǎi fēn diǎn； gāo shōu rù zǔ zēng zhǎng 9 %， jí shǐ kòu chú wù jià yīn sù， réng yǒu xiǎo fú zēng jiā。 dì yí gè fēng xiǎn shì jī běn shēng huó yā lì shàng shēng。 shí pǐn zài dī shōu rù jiā tíng zhī chū zhōng zhàn bǐ gèng gāo， tóng yàng de zhǎng fú， duì tā men de yǐng xiǎng yào dà de duō。 dì èr gè fēng xiǎn shì chā jù kuò dà dài lái de yù qī biàn huà。 dāng rén men fā xiàn zì jǐ nǔ lì yì nián， shēng huó què méi yǒu gǎi shàn， duì guī zé de xìn rèn huì xià jiàng。 wǒ de jiàn yì shì： bǎ xiàn jīn bǔ zhù yǔ jì dù shí pǐn jià gé zhǐ shù guà gōu， zì dòng tiáo zhěng， bì miǎn yì nián yì tiáo zào chéng de zhì hòu； zī jīn lái yuán kě yǐ cóng gāo shōu rù zǔ xīn zēng shuì shōu zhōng huà chū yí bù fen， zhuān kuǎn zhuān yòng。 xū yào shuō míng de shì， zhè zǔ shù jù zhǐ yǒu zǔ jūn zhí， méi yǒu gěi chū dì qū fēn bù hé jiā tíng jié gòu， jié lùn zhǐ néng zuò wéi fāng xiàng xìng pàn duàn， bù néng tì dài zhú hù diào chá。",
     "modelVi": "Nhóm dữ liệu này cho thông tin rõ ràng: nhóm thu nhập thấp tăng 2%, giá thực phẩm tăng 7%, sức mua thực tế giảm khoảng năm điểm phần trăm; nhóm thu nhập cao tăng 9%, sau khi trừ yếu tố giá vẫn tăng nhẹ. Rủi ro thứ nhất là áp lực sinh hoạt cơ bản tăng. Thực phẩm chiếm tỉ trọng cao hơn trong chi tiêu của hộ thu nhập thấp, cùng một mức tăng giá gây ảnh hưởng lớn hơn nhiều. Rủi ro thứ hai là kỳ vọng thay đổi khi khoảng cách mở rộng. Khi người ta thấy mình làm việc cả năm mà đời sống không cải thiện, niềm tin vào luật chơi sẽ giảm. Đề xuất của tôi: gắn trợ cấp tiền mặt với chỉ số giá thực phẩm hằng quý, tự động điều chỉnh, tránh độ trễ của việc điều chỉnh mỗi năm một lần; nguồn vốn có thể trích một phần từ thuế tăng thêm của nhóm thu nhập cao, dùng đúng mục đích. Cần nói rõ: dữ liệu này chỉ có giá trị bình quân theo nhóm, không có phân bố theo vùng và cấu trúc hộ, nên kết luận chỉ mang tính định hướng, không thay thế được điều tra từng hộ.",
     "criteria": [
      "Hai rủi ro độc lập, không trùng ý",
@@ -34707,7 +34707,7 @@
      "Kết: mua hay không tùy khả năng chịu lỗ"
     ],
     "modelZh": "“年化 5%、随时可取”这句话本身没有问题，问题在于它把三件不同的事压缩成了一句。第一，要问收益从哪里来。如果是债券，就要看债券评级和久期；如果是贷款组合，就要看借款人的质量。没有来源的收益，通常意味着风险被藏起来了。第二，要问“随时可取”的真实含义。是当天到账，还是T加一到三天？提前赎回有没有费用？市场剧烈波动时，赎回是否会被暂停？第三，要问谁在承诺。是银行表内产品，还是代销的第三方产品？承诺写在合同哪一条？口头说明不算数。我的判断是：如果这三个问题都能拿到书面答案，且最坏情况下的亏损在可承受范围内，可以配置一部分；如果只能得到“放心，很稳”这样的回答，就不必再谈。",
-    "modelPinyin": "“nián huà   5 %、 suí shí kě qǔ” zhè jù huà běn shēn méi yǒu wèn tí， wèn tí zài yú tā bǎ sān jiàn bù tóng de shì yā suō chéng le yí jù。 dì yī， yào wèn shōu yì cóng nǎ lǐ lái。 rú guǒ shì zhài quàn， jiù yào kàn zhài quàn píng jí hé jiǔ qī； rú guǒ shì dài kuǎn zǔ hé， jiù yào kàn jiè kuǎn rén de zhì liàng。 méi yǒu lái yuán de shōu yì， tōng cháng yì wèi zhe fēng xiǎn bèi cáng qǐ lái le。 dì èr， yào wèn “suí shí kě qǔ” de zhēn shí hán yì。 shì dàng tiān dào zhàng， hái shì T jiā yí dào sān tiān？ tí qián shú huí yǒu méi yǒu fèi yòng？ shì chǎng jù liè bō dòng shí， shú huí shì fǒu huì bèi zàn tíng？ dì sān， yào wèn shuí zài chéng nuò。 shì yín háng biǎo nèi chǎn pǐn， hái shì dài xiāo de dì sān fāng chǎn pǐn？ chéng nuò xiě zài hé tong nǎ yì tiáo？ kǒu tóu shuō míng bú suàn shù。 wǒ de pàn duàn shì： rú guǒ zhè sān gè wèn tí dōu néng ná dào shū miàn dá àn， qiě zuì huài qíng kuàng xià de kuī sǔn zài kě chéng shòu fàn wéi nèi， kě yǐ pèi zhì yí bù fen； rú guǒ zhǐ néng dé dào “fàng xīn， hěn wěn” zhè yàng de huí dá， jiù bú bì zài tán。",
+    "modelPinyin": "“nián huà 5 %、 suí shí kě qǔ” zhè jù huà běn shēn méi yǒu wèn tí， wèn tí zài yú tā bǎ sān jiàn bù tóng de shì yā suō chéng le yí jù。 dì yī， yào wèn shōu yì cóng nǎ lǐ lái。 rú guǒ shì zhài quàn， jiù yào kàn zhài quàn píng jí hé jiǔ qī； rú guǒ shì dài kuǎn zǔ hé， jiù yào kàn jiè kuǎn rén de zhì liàng。 méi yǒu lái yuán de shōu yì， tōng cháng yì wèi zhe fēng xiǎn bèi cáng qǐ lái le。 dì èr， yào wèn “suí shí kě qǔ” de zhēn shí hán yì。 shì dàng tiān dào zhàng， hái shì T jiā yí dào sān tiān？ tí qián shú huí yǒu méi yǒu fèi yòng？ shì chǎng jù liè bō dòng shí， shú huí shì fǒu huì bèi zàn tíng？ dì sān， yào wèn shuí zài chéng nuò。 shì yín háng biǎo nèi chǎn pǐn， hái shì dài xiāo de dì sān fāng chǎn pǐn？ chéng nuò xiě zài hé tong nǎ yì tiáo？ kǒu tóu shuō míng bú suàn shù。 wǒ de pàn duàn shì： rú guǒ zhè sān gè wèn tí dōu néng ná dào shū miàn dá àn， qiě zuì huài qíng kuàng xià de kuī sǔn zài kě chéng shòu fàn wéi nèi， kě yǐ pèi zhì yí bù fen； rú guǒ zhǐ néng dé dào “fàng xīn， hěn wěn” zhè yàng de huí dá， jiù bú bì zài tán。",
     "modelVi": "Câu “lợi suất năm 5%, rút bất cứ lúc nào” tự nó không sai, vấn đề là nó nén ba việc khác nhau vào một câu. Thứ nhất, phải hỏi lợi suất từ đâu ra. Nếu là trái phiếu thì xem xếp hạng và kỳ hạn; nếu là gói cho vay thì xem chất lượng người vay. Lợi suất không rõ nguồn gốc thường có nghĩa rủi ro bị giấu đi. Thứ hai, phải hỏi “rút bất cứ lúc nào” thực chất là gì. Nhận tiền trong ngày, hay T+1 đến T+3? Rút trước hạn có phí không? Khi thị trường biến động mạnh, việc rút có bị tạm dừng không? Thứ ba, phải hỏi ai cam kết. Là sản phẩm trong bảng cân đối ngân hàng, hay sản phẩm bên thứ ba bán đại lý? Cam kết ghi ở điều khoản nào của hợp đồng? Lời nói miệng không tính. Phán đoán của tôi: nếu cả ba câu đều có câu trả lời bằng văn bản, và mức lỗ trong tình huống xấu nhất nằm trong khả năng chịu đựng, có thể phân bổ một phần; nếu chỉ nhận được câu “yên tâm, rất ổn”, thì không cần bàn tiếp.",
     "criteria": [
      "Ba câu hỏi độc lập",
@@ -38383,7 +38383,7 @@
     "title": "谈判的目标不是赢",
     "titlePinyin": "tán pàn de mù biāo bú shì yíng",
     "zh": "很多人把谈判理解成一场说服：谁的道理更充分，谁就赢。这个理解在一次性交易里也许有用，在长期合作里往往有害。谈判的核心不是立场，而是利益。立场是“我要涨价百分之十”，利益是“我需要覆盖成本上涨，同时保住这个客户”。立场只有一个答案，利益可以有很多种满足方式：延长付款期、增加订单量、共同承担运费。第二件事是替代方案。如果谈不成，你会怎么做？这个答案决定了你的底气。没有替代方案的人，容易在压力下接受任何条件；替代方案太好的人，又容易不愿投入谈判。第三件事是节奏。把所有筹码一次亮出来，短期可能占优，长期会失去信任。真正有效的做法是分批释放信息，每一步都留下继续合作的空间。说真的，最好的谈判结果不是一方全胜，而是双方都觉得自己没有白来，并且愿意下一次还坐在这张桌子前。",
-    "py": "hěn duō rén bǎ tán pàn lǐ jiě chéng yì cháng shuō fú： shéi de dào lǐ gèng chōng fèn， shuí jiù yíng。 zhè ge lǐ jiě zài yí cì xìng jiāo yì lǐ yě xǔ yǒu yòng， zài cháng qī hé zuò lǐ wǎng wǎng yǒu hài。 tán pàn de hé xīn bú shì lì chǎng， ér shì lì yì。 lì chǎng shì “wǒ yào zhǎng jià bǎi fēn zhī shí”， lì yì shì “wǒ xū yào fù gài chéng běn shàng zhǎng， tóng shí bǎo zhù zhè ge kè hù”。 lì chǎng zhǐ yǒu yí gè dá àn， lì yì kě yǐ yǒu hěn duō zhǒng mǎn zú fāng shì： yán cháng fù kuǎn qī、 zēng jiā dìng dān liàng、 gòng tóng chéng dān yùn fèi。 dì èr jiàn shì shì tì dài fāng àn。 rú guǒ tán bù chéng， nǐ huì zěn me zuò？ zhè ge dá àn jué dìng le nǐ de dǐ qì。 méi yǒu tì dài fāng àn de rén， róng yì zài yā lì xià jiē shòu rèn hé tiáo jiàn； tì dài fāng àn tài hǎo de rén， yòu róng yì bú yuàn tóu rù tán pàn。 dì sān jiàn shì shì jié zòu。 bǎ suǒ yǒu chóu mǎ yí cì liàng chū lái， duǎn qī kě néng zhàn yōu， cháng qī huì shī qù xìn rèn。 zhēn zhèng yǒu xiào de zuò fǎ shì fēn pī shì fàng xìn xī， měi yí bù dōu liú xià jì xù hé zuò de kōng jiān。 shuō zhēn de， zuì hǎo de tán pàn jié guǒ bú shì yì fāng quán shèng， ér shì shuāng fāng dōu jué de zì jǐ méi yǒu bái lái， bìng qiě yuàn yì xià yí cì hái zuò zài zhè zhāng zhuō zi qián。",
+    "py": "hěn duō rén bǎ tán pàn lǐ jiě chéng yì chǎng shuō fú： shéi de dào lǐ gèng chōng fèn， shuí jiù yíng。 zhè ge lǐ jiě zài yí cì xìng jiāo yì lǐ yě xǔ yǒu yòng， zài cháng qī hé zuò lǐ wǎng wǎng yǒu hài。 tán pàn de hé xīn bú shì lì chǎng， ér shì lì yì。 lì chǎng shì “wǒ yào zhǎng jià bǎi fēn zhī shí”， lì yì shì “wǒ xū yào fù gài chéng běn shàng zhǎng， tóng shí bǎo zhù zhè ge kè hù”。 lì chǎng zhǐ yǒu yí gè dá àn， lì yì kě yǐ yǒu hěn duō zhǒng mǎn zú fāng shì： yán cháng fù kuǎn qī、 zēng jiā dìng dān liàng、 gòng tóng chéng dān yùn fèi。 dì èr jiàn shì shì tì dài fāng àn。 rú guǒ tán bù chéng， nǐ huì zěn me zuò？ zhè ge dá àn jué dìng le nǐ de dǐ qì。 méi yǒu tì dài fāng àn de rén， róng yì zài yā lì xià jiē shòu rèn hé tiáo jiàn； tì dài fāng àn tài hǎo de rén， yòu róng yì bú yuàn tóu rù tán pàn。 dì sān jiàn shì shì jié zòu。 bǎ suǒ yǒu chóu mǎ yí cì liàng chū lái， duǎn qī kě néng zhàn yōu， cháng qī huì shī qù xìn rèn。 zhēn zhèng yǒu xiào de zuò fǎ shì fēn pī shì fàng xìn xī， měi yí bù dōu liú xià jì xù hé zuò de kōng jiān。 shuō zhēn de， zuì hǎo de tán pàn jié guǒ bú shì yì fāng quán shèng， ér shì shuāng fāng dōu jué de zì jǐ méi yǒu bái lái， bìng qiě yuàn yì xià yí cì hái zuò zài zhè zhāng zhuō zi qián。",
     "vi": "Nhiều người hiểu đàm phán là một cuộc thuyết phục: ai lý lẽ đầy đủ hơn thì thắng. Cách hiểu này có thể hữu ích trong giao dịch một lần, nhưng trong hợp tác dài hạn thường có hại. Cốt lõi của đàm phán không phải lập trường, mà là lợi ích. Lập trường là “tôi muốn tăng giá mười phần trăm”, lợi ích là “tôi cần bù chi phí tăng, đồng thời giữ được khách này”. Lập trường chỉ có một đáp án, lợi ích có thể được thỏa mãn bằng nhiều cách: kéo dài kỳ thanh toán, tăng lượng đơn, cùng chịu cước vận chuyển. Việc thứ hai là phương án thay thế. Nếu không đàm phán được, bạn sẽ làm gì? Câu trả lời này quyết định thế đứng của bạn. Người không có phương án thay thế dễ chấp nhận mọi điều kiện dưới áp lực; người có phương án thay thế quá tốt lại dễ không muốn đầu tư vào đàm phán. Việc thứ ba là nhịp độ. Tung hết con bài ra một lần, ngắn hạn có thể chiếm ưu thế, dài hạn sẽ mất niềm tin. Cách hiệu quả thật sự là giải phóng thông tin theo từng bước, mỗi bước đều để lại không gian tiếp tục hợp tác. Nói thật, kết quả đàm phán tốt nhất không phải một bên toàn thắng, mà là hai bên đều thấy mình không đến vô ích, và sẵn sàng lần sau vẫn ngồi cùng bàn.",
     "viPinyin": ""
    },
@@ -46126,7 +46126,7 @@
      "Kết: tin khi có mẫu, thang đo và dữ liệu gốc"
     ],
     "modelZh": "“满意度提升 300%”听起来很惊人，但至少要问五个问题。第一，样本是多少、怎么选的？如果只调查了二十个老客户，结论不能推及全部用户。第二，原来的基数是多少？从 1 分提到 4 分是提升 300%，从 60 分提到 80 分只有 33%，两者意义完全不同。第三，用什么量表测量？“满意”是五分制还是百分制，问题怎么问的？第四，有没有对照组？同期未使用新功能的用户满意度如何？第五，统计区间是多久？一个月的数据和一年的数据不能混着说。这五个问题都能给出书面答案，并且附上原始数据，这个数字才值得引用。否则，它只是一个好看的说法。",
-    "modelPinyin": "“mǎn yì dù tí shēng   3 0 0 %” tīng qǐ lái hěn jīng rén， dàn zhì shǎo yào wèn wǔ gè wèn tí。 dì yī， yàng běn shì duō shǎo、 zěn me xuǎn de？ rú guǒ zhǐ diào chá le èr shí gè lǎo kè hù， jié lùn bù néng tuī jí quán bù yòng hù。 dì èr， yuán lái de jī shù shì duō shǎo？ cóng   1   fēn tí dào   4   fēn shì tí shēng   3 0 0 %， cóng   6 0   fēn tí dào   8 0   fēn zhǐ yǒu   3 3 %， liǎng zhě yì yì wán quán bù tóng。 dì sān， yòng shén me liàng biǎo cè liáng？ “mǎn yì” shì wǔ fēn zhì hái shì bǎi fēn zhì， wèn tí zěn me wèn de？ dì sì， yǒu méi yǒu duì zhào zǔ？ tóng qī wèi shǐ yòng xīn gōng néng de yòng hù mǎn yì dù rú hé？ dì wǔ， tǒng jì qū jiān shì duō jiǔ？ yí gè yuè de shù jù hé yì nián de shù jù bù néng hùn zhe shuō。 zhè wǔ gè wèn tí dōu néng gěi chū shū miàn dá àn， bìng qiě fù shàng yuán shǐ shù jù， zhè ge shù zì cái zhí de yǐn yòng。 fǒu zé， tā zhǐ shì yí gè hǎo kàn de shuō fǎ。",
+    "modelPinyin": "“mǎn yì dù tí shēng 3 0 0 %” tīng qǐ lái hěn jīng rén， dàn zhì shǎo yào wèn wǔ gè wèn tí。 dì yī， yàng běn shì duō shǎo、 zěn me xuǎn de？ rú guǒ zhǐ diào chá le èr shí gè lǎo kè hù， jié lùn bù néng tuī jí quán bù yòng hù。 dì èr， yuán lái de jī shù shì duō shǎo？ cóng 1 fēn tí dào 4 fēn shì tí shēng 3 0 0 %， cóng 6 0 fēn tí dào 8 0 fēn zhǐ yǒu 3 3 %， liǎng zhě yì yì wán quán bù tóng。 dì sān， yòng shén me liàng biǎo cè liáng？ “mǎn yì” shì wǔ fēn zhì hái shì bǎi fēn zhì， wèn tí zěn me wèn de？ dì sì， yǒu méi yǒu duì zhào zǔ？ tóng qī wèi shǐ yòng xīn gōng néng de yòng hù mǎn yì dù rú hé？ dì wǔ， tǒng jì qū jiān shì duō jiǔ？ yí gè yuè de shù jù hé yì nián de shù jù bù néng hùn zhe shuō。 zhè wǔ gè wèn tí dōu néng gěi chū shū miàn dá àn， bìng qiě fù shàng yuán shǐ shù jù， zhè ge shù zì cái zhí de yǐn yòng。 fǒu zé， tā zhǐ shì yí gè hǎo kàn de shuō fǎ。",
     "modelVi": "“Mức hài lòng tăng 300%” nghe rất ấn tượng, nhưng tối thiểu phải hỏi năm câu. Thứ nhất, mẫu bao nhiêu, chọn thế nào? Nếu chỉ khảo sát hai mươi khách quen, kết luận không thể suy ra toàn bộ người dùng. Thứ hai, mức nền ban đầu là bao nhiêu? Từ 1 điểm lên 4 điểm là tăng 300%, từ 60 điểm lên 80 điểm chỉ 33%, ý nghĩa hoàn toàn khác. Thứ ba, đo bằng thang nào? “Hài lòng” là thang năm bậc hay thang trăm điểm, câu hỏi đặt thế nào? Thứ tư, có nhóm đối chứng không? Người dùng không dùng tính năng mới cùng kỳ có mức hài lòng ra sao? Thứ năm, khoảng thời gian thống kê là bao lâu? Số liệu một tháng và một năm không thể nói lẫn. Năm câu này đều có câu trả lời bằng văn bản, kèm dữ liệu gốc, thì con số mới đáng trích dẫn. Nếu không, nó chỉ là một cách nói đẹp.",
     "criteria": [
      "Năm câu hỏi độc lập",
@@ -53741,7 +53741,7 @@
     "vi2zh": {
      "vi": "Người nông dân không sợ lao động vất vả, chỉ sợ công sức một năm bị một trận mưa phá hỏng.",
      "zh": "农民不怕辛苦，只怕一年的辛苦被一场雨毁掉。",
-     "pinyin": "nóng mín bú pà xīn kǔ， zhǐ pà yì nián de xīn kǔ bèi yì cháng yǔ huǐ diào。",
+     "pinyin": "nóng mín bú pà xīn kǔ， zhǐ pà yì nián de xīn kǔ bèi yì chǎng yǔ huǐ diào。",
      "notes": [
       "“không sợ…… chỉ sợ……” giữ cấu trúc tương phản.",
       "“công sức một năm” dịch 一年的辛苦.",
@@ -57545,7 +57545,7 @@
    "translation": {
     "zh2vi": {
      "zh": "辩论的目的不是让对方闭嘴，而是让问题变得更清楚。如果一场辩论结束后，双方都只会重复开场的三句话，那这场辩论就白办了。",
-     "pinyin": "biàn lùn de mù dì bú shì ràng duì fāng bì zuǐ， ér shì ràng wèn tí biàn de gèng qīng chu。 rú guǒ yì cháng biàn lùn jié shù hòu， shuāng fāng dōu zhǐ huì chóng fù kāi chǎng de sān jù huà， nà zhè chǎng biàn lùn jiù bái bàn le。",
+     "pinyin": "biàn lùn de mù dì bú shì ràng duì fāng bì zuǐ， ér shì ràng wèn tí biàn de gèng qīng chu。 rú guǒ yì chǎng biàn lùn jié shù hòu， shuāng fāng dōu zhǐ huì chóng fù kāi chǎng de sān jù huà， nà zhè chǎng biàn lùn jiù bái bàn le。",
      "vi": "Mục đích của tranh biện không phải làm đối phương im miệng, mà là làm vấn đề rõ hơn. Nếu sau một cuộc tranh biện, hai bên chỉ biết lặp lại ba câu mở đầu, thì cuộc tranh biện đó tổ chức vô ích.",
      "notes": [
       "“不是……而是……” giữ cấu trúc đối lập.",
@@ -59037,22 +59037,22 @@
      "title": "（在）……之余",
      "category": "固定格式",
      "subcategory": "",
-     "note": "（在）……之余 nghĩa là “ngoài lúc… ra”, chỉ thời gian rảnh không làm việc chính. 之余 là “ngoài ra”. Ví dụ: 在工作之余发表作品 (ngoài giờ làm việc phát biểu tác phẩm), 在捧腹大笑之余回味 (ngoài việc cười lăn cười bò còn hồi vị).",
+     "note": "（在）……之余 nghĩa là “ngoài lúc… ra”, chỉ thời gian rảnh không làm việc chính. 之余 là “ngoài ra”. Ví dụ: 在工作之余发表作品 (ngoài giờ làm việc đăng tác phẩm), 在捧腹大笑之余回味 (ngoài việc cười lăn cười bò còn ngẫm lại).",
      "usage": "（在）……之余 ngoài lúc… ra: 工作之余.",
      "error": "Không dùng với thời gian không phải hoạt động; X phải là hoạt động chiếm thời gian.",
      "zh": "他职位提升后，工作日益繁忙，只能在工作之余发表一些作品。",
      "py": "Tā zhíwèi tíshēng hòu, gōngzuò rìyì fánmáng, zhǐnéng zài gōngzuò zhī yú fābiǎo yìxiē zuòpǐn.",
-     "vi": "Sau khi anh ta được đề bạt chức vụ, công việc ngày càng bận rộn, chỉ có thể ngoài giờ làm việc mới phát biểu một số tác phẩm.",
+     "vi": "Sau khi anh ta được đề bạt chức vụ, công việc ngày càng bận rộn, chỉ có thể tranh thủ ngoài giờ làm việc để đăng một số tác phẩm.",
      "examples": [
       {
        "zh": "他职位提升后，工作日益繁忙，只能在工作之余发表一些作品。",
        "py": "Tā zhíwèi tíshēng hòu, gōngzuò rìyì fánmáng, zhǐnéng zài gōngzuò zhī yú fābiǎo yìxiē zuòpǐn.",
-       "vi": "Sau khi anh ta được đề bạt chức vụ, công việc ngày càng bận rộn, chỉ có thể ngoài giờ làm việc mới phát biểu một số tác phẩm."
+       "vi": "Sau khi anh ta được đề bạt chức vụ, công việc ngày càng bận rộn, chỉ có thể tranh thủ ngoài giờ làm việc để đăng một số tác phẩm."
       },
       {
        "zh": "这本书收录了很多幽默、滑稽的故事，不过倘若能在捧腹大笑之余回味一番，便可发现这些故事背后也蕴含着深刻的哲理。",
        "py": "Zhè běn shū shōulù le hěn duō yōumò, huájī de gùshi, búguò tǎngruò néng zài pěngfù dàxiào zhī yú huíwèi yì fān, biàn kě fāxiàn zhèxiē gùshi bèihòu yě yùn hán zhe shēnkè de zhélǐ.",
-       "vi": "Cuốn sách này thu thập rất nhiều câu chuyện hài hước khôi hài, tuy nhiên nếu có thể ngoài lúc cười lăn cười bò ra còn hồi vị một phen, liền có thể phát hiện sau lưng những câu chuyện này cũng bao hàm triết lý sâu sắc."
+       "vi": "Cuốn sách này thu thập rất nhiều câu chuyện hài hước, tuy nhiên nếu có thể ngoài lúc cười lăn cười bò ra còn ngẫm lại một phen, liền có thể phát hiện sau lưng những câu chuyện này cũng bao hàm triết lý sâu sắc."
       }
      ]
     },
@@ -59090,12 +59090,12 @@
      "error": "Không dùng 于 so sánh với số lượng cụ thể mà không có tính từ; không nói 他高于我一米 (phải dùng 比).",
      "zh": "新型钛合金门窗不仅美观大方，而且在使用寿命方面也远远优于铁窗和铝合金门窗。",
      "py": "Xīnxíng tài héjīn ménchuāng bùjǐn měiguān dàfāng, érqiě zài shǐyòng shòumìng fāngmiàn yě yuǎnyuǎn yōuyú tiě chuāng hé lǚ héjīn ménchuāng.",
-     "vi": "Cửa sổ hợp kim titan kiểu mới không những đẹp đẽ hào phóng, mà về phương diện tuổi thọ sử dụng cũng vượt xa cửa sổ sắt và cửa sổ hợp kim nhôm.",
+     "vi": "Cửa sổ hợp kim titan kiểu mới không những đẹp và trang nhã, mà về phương diện tuổi thọ sử dụng cũng vượt xa cửa sổ sắt và cửa sổ hợp kim nhôm.",
      "examples": [
       {
        "zh": "新型钛合金门窗不仅美观大方，而且在使用寿命方面也远远优于铁窗和铝合金门窗。",
        "py": "Xīnxíng tài héjīn ménchuāng bùjǐn měiguān dàfāng, érqiě zài shǐyòng shòumìng fāngmiàn yě yuǎnyuǎn yōuyú tiě chuāng hé lǚ héjīn ménchuāng.",
-       "vi": "Cửa sổ hợp kim titan kiểu mới không những đẹp đẽ hào phóng, mà về phương diện tuổi thọ sử dụng cũng vượt xa cửa sổ sắt và cửa sổ hợp kim nhôm."
+       "vi": "Cửa sổ hợp kim titan kiểu mới không những đẹp và trang nhã, mà về phương diện tuổi thọ sử dụng cũng vượt xa cửa sổ sắt và cửa sổ hợp kim nhôm."
       },
       {
        "zh": "对她这种锦衣玉食的富家小姐而言，面子往往胜于一切。",
@@ -59105,7 +59105,7 @@
       {
        "zh": "我可不相信这世界上还有厨艺高过您的人。",
        "py": "Wǒ kě bù xiāngxìn zhè shìjiè shàng hái yǒu chúyì gāo guò nín de rén.",
-       "vi": "Tôi tuyệt đối không tin trên thế giới này còn có người đầu bếp nấu ăn cao hơn ông."
+       "vi": "Tôi tuyệt đối không tin trên thế giới này còn có người đầu bếp tay nghề nấu ăn còn giỏi hơn ông ấy."
       }
      ]
     }
@@ -59344,21 +59344,21 @@
     [
      "Người mới đọc truyện thường chú ý điều gì?",
      [
+      "Bản in",
       "Đã xảy ra chuyện gì",
-      "Nhịp điệu câu",
-      "Bản in"
+      "Nhịp điệu câu"
      ],
-     0,
+     1,
      "Bài đọc mở đầu bằng điều này."
     ],
     [
      "Khoảng trống trong truyện là gì?",
      [
-      "Lời mời người đọc lấp",
       "Thiếu sót của tác giả",
-      "Lỗi in ấn"
+      "Lỗi in ấn",
+      "Lời mời người đọc lấp"
      ],
-     0,
+     2,
      "Bài đọc nói rõ: không phải thiếu sót mà là lời mời."
     ],
     [
@@ -59374,21 +59374,21 @@
     [
      "Vì sao đọc ở hai độ tuổi khác nhau?",
      [
+      "Vì trí nhớ giảm",
       "Không phải đọc sai mà là sự sống của văn học",
-      "Vì bản dịch khác",
-      "Vì trí nhớ giảm"
+      "Vì bản dịch khác"
      ],
-     0,
+     1,
      "Bài đọc giải thích."
     ],
     [
      "Điền từ: 是哪一处细节让你___了看法。",
      [
-      "改变",
       "坚持",
-      "忘记"
+      "忘记",
+      "改变"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -59586,7 +59586,7 @@
      "10991",
      "作料",
      "zuòliao",
-     "gia vị; đồ nêm nếm; cách nói khẩu ngữ [zuo2 liao5]; cách nói ở Đài Loan [zuo2 liao4]"
+     "gia vị, đồ nêm nếm"
     ],
     [
      "6428",
@@ -59700,7 +59700,7 @@
      "6529",
      "非得",
      "fēiděi",
-     "(theo sau bởi một cụm động từ, sau đó – tùy chọn – 不可, hoặc 不行 v.v.) phải"
+     "nhất định phải (thường đi với phủ định ở cuối câu)"
     ],
     [
      "6526",
@@ -59784,7 +59784,7 @@
      "6223",
      "得罪",
      "dézuì",
-     "phạm tội; vi phạm pháp luật; xin lỗi! (trang trọng); xem thêm 得罪[de2 zui5]"
+     "xúc phạm, làm phật lòng; mất lòng"
     ],
     [
      "6408",
@@ -60928,12 +60928,12 @@
      "usage": "或……，或…… liệt kê khả năng chưa xác định.",
      "error": "Không dùng cho hai việc cùng xảy ra; mẫu này là lựa chọn.",
      "zh": "这一辈子，或饱经挫折，或一帆风顺。受挫折的，心性会得到磨炼，总是处于顺境的，往往思想单纯。",
-     "py": "Zhè yíbèizi, huò bǎojīng cuòzhé, huò yìfán fēngshùn. Shòu cuòzhé de, xīnxìng huì dédào móliàn, zǒngshì chǔyú shùn jìng de, wǎngwǎng sīxiǎng dānchún.",
+     "py": "Zhè yíbèizi, huò bǎojīng cuòzhé, huò yīfān fēngshùn. Shòu cuòzhé de, xīnxìng huì dédào móliàn, zǒngshì chǔyú shùn jìng de, wǎngwǎng sīxiǎng dānchún.",
      "vi": "Cuộc đời này, hoặc trải qua trắc trở, hoặc thuận buồm xuôi gió. Người chịu trắc trở, tâm tính sẽ được rèn luyện, luôn ở trong thuận cảnh, thường thường tư tưởng đơn thuần.",
      "examples": [
       {
        "zh": "这一辈子，或饱经挫折，或一帆风顺。受挫折的，心性会得到磨炼，总是处于顺境的，往往思想单纯。",
-       "py": "Zhè yíbèizi, huò bǎojīng cuòzhé, huò yìfán fēngshùn. Shòu cuòzhé de, xīnxìng huì dédào móliàn, zǒngshì chǔyú shùn jìng de, wǎngwǎng sīxiǎng dānchún.",
+       "py": "Zhè yíbèizi, huò bǎojīng cuòzhé, huò yīfān fēngshùn. Shòu cuòzhé de, xīnxìng huì dédào móliàn, zǒngshì chǔyú shùn jìng de, wǎngwǎng sīxiǎng dānchún.",
        "vi": "Cuộc đời này, hoặc trải qua trắc trở, hoặc thuận buồm xuôi gió. Người chịu trắc trở, tâm tính sẽ được rèn luyện, luôn ở trong thuận cảnh, thường thường tư tưởng đơn thuần."
       },
       {
@@ -60953,12 +60953,12 @@
      "error": "Không dùng 也不 khi vế sau là điều tích cực; cần đối lập lợi hại.",
      "zh": "今年上半年，门店营业额有二百五十万元之多，但利润仅一万多元，公司经理说：“我们宁可利润少一些，也不能忘掉服务消费者的宗旨。”",
      "py": "Jīnnián shàngbànnián, méndiàn yíngyè'é yǒu èrbǎi wǔshí wàn yuán zhī duō, dàn lìrùn jǐn yí wàn duō yuán, gōngsī jīnglǐ shuō: “Wǒmen nìng kě lìrùn shǎo yìxiē, yě bùnéng wàngdiào fúwù xiāofèizhě de zōngzhǐ.”",
-     "vi": "Nửa đầu năm nay, doanh thu cửa hàng có tới 2,5 triệu tệ, nhưng lợi nhuận chỉ hơn một vạn tệ, quản lý công ty nói: “Chúng tôi thà lợi nhuận ít đi một chút, cũng không thể quên tông chỉ phục vụ người tiêu dùng.”",
+     "vi": "Nửa đầu năm nay, doanh thu cửa hàng có tới 2,5 triệu tệ, nhưng lợi nhuận chỉ hơn một vạn tệ, quản lý công ty nói: “Chúng tôi thà lợi nhuận ít đi một chút, cũng không thể quên tôn chỉ phục vụ người tiêu dùng.”",
      "examples": [
       {
        "zh": "今年上半年，门店营业额有二百五十万元之多，但利润仅一万多元，公司经理说：“我们宁可利润少一些，也不能忘掉服务消费者的宗旨。”",
        "py": "Jīnnián shàngbànnián, méndiàn yíngyè'é yǒu èrbǎi wǔshí wàn yuán zhī duō, dàn lìrùn jǐn yí wàn duō yuán, gōngsī jīnglǐ shuō: “Wǒmen nìng kě lìrùn shǎo yìxiē, yě bùnéng wàngdiào fúwù xiāofèizhě de zōngzhǐ.”",
-       "vi": "Nửa đầu năm nay, doanh thu cửa hàng có tới 2,5 triệu tệ, nhưng lợi nhuận chỉ hơn một vạn tệ, quản lý công ty nói: “Chúng tôi thà lợi nhuận ít đi một chút, cũng không thể quên tông chỉ phục vụ người tiêu dùng.”"
+       "vi": "Nửa đầu năm nay, doanh thu cửa hàng có tới 2,5 triệu tệ, nhưng lợi nhuận chỉ hơn một vạn tệ, quản lý công ty nói: “Chúng tôi thà lợi nhuận ít đi một chút, cũng không thể quên tôn chỉ phục vụ người tiêu dùng.”"
       },
       {
        "zh": "这批有志于交响乐艺术的音乐家始终以发展中国高水平的交响乐为己任。他们宁愿生活艰苦些，也不愿放弃自己热爱的事业。",
@@ -60986,8 +60986,8 @@
       },
       {
        "zh": "与其跟这些毫无责任心的人一组，我宁可一个人做这个小组作业。",
-       "py": "Yǔqí gēn zhèxiē háo wú zérénxīn de rén yì zǔ, wǒ nìngkě yí gèrén zuò zhège xiǎozǔ zuòyè.",
-       "vi": "So với cùng những người hoàn toàn không có trách nhiệm tâm này một tổ, tôi thà một mình làm bài tập theo tổ này."
+       "py": "Yǔqí gēn zhèxiē háo wú zérènxīn de rén yì zǔ, wǒ nìngkě yí gèrén zuò zhège xiǎozǔ zuòyè.",
+       "vi": "So với việc lập nhóm với những người hoàn toàn không có tinh thần trách nhiệm, tôi thà một mình làm bài tập nhóm này."
       }
      ]
     }
@@ -61032,7 +61032,7 @@
       [
        "编剧",
        "次要镜头里有一场是人物关系的伏笔，删了后面会突兀。",
-       "cì yào jìng tóu lǐ yǒu yì cháng shì rén wù guān xì de fú bǐ， shān le hòu miàn huì tū wù。",
+       "cì yào jìng tóu lǐ yǒu yì chǎng shì rén wù guān xì de fú bǐ， shān le hòu miàn huì tū wù。",
        "Trong cảnh phụ có một cảnh là phục bút quan hệ nhân vật, cắt đi phần sau sẽ gượng.",
        "biān jù",
        ""
@@ -61187,16 +61187,16 @@
     "question": "Sở điện ảnh sẽ làm gì để hỗ trợ phim nghệ thuật?",
     "questionPinyin": "",
     "options": [
+     "Tăng giá vé",
      "Thí điểm trợ cấp rạp nghệ thuật theo suất chiếu",
-     "Cấm phim thương mại",
-     "Tăng giá vé"
+     "Cấm phim thương mại"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe nêu rõ: thí điểm trợ cấp rạp nghệ thuật, hỗ trợ theo số suất chiếu.",
     "whyPinyin": ""
    },
@@ -61234,11 +61234,11 @@
     [
      "Hai bộ tiêu chuẩn đánh giá phim là gì?",
      [
-      "Doanh thu và giá trị để lại",
       "Màu sắc và âm thanh",
-      "Dài và ngắn"
+      "Dài và ngắn",
+      "Doanh thu và giá trị để lại"
      ],
-     0,
+     2,
      "Bài đọc mở đầu bằng hai tiêu chuẩn."
     ],
     [
@@ -61254,21 +61254,21 @@
     [
      "Hệ quả của việc chỉ có một thước đo là gì?",
      [
+      "Chi phí giảm",
       "Đề tài giống nhau, nhịp nhanh, khán giả mệt",
-      "Phim hay hơn",
-      "Chi phí giảm"
+      "Phim hay hơn"
      ],
-     0,
+     1,
      "Bài đọc liệt kê ba hệ quả."
     ],
     [
      "Bài đọc đề xuất gì?",
      [
-      "Ba kênh với tiêu chuẩn riêng",
       "Bỏ giải thưởng",
-      "Tăng giá vé"
+      "Tăng giá vé",
+      "Ba kênh với tiêu chuẩn riêng"
      ],
-     0,
+     2,
      "Bài đọc nêu ba kênh."
     ],
     [
@@ -61697,7 +61697,7 @@
      "7046",
      "核桃",
      "hétao",
-     "quả óc chó; LT:個|个[ge4],棵[ke1]"
+     "quả óc chó"
     ],
     [
      "7056",
@@ -61787,7 +61787,7 @@
      "6888",
      "棺材",
      "guāncai",
-     "quan tài; LT:具[ju4],口[kou3]"
+     "quan tài"
     ],
     [
      "7903",
@@ -62105,7 +62105,7 @@
      "7017",
      "禾苗",
      "hémiáo",
-     "cây mạ (lúa hoặc ngũ cốc khác); LT:棵[ke1]"
+     "cây mạ, cây lúa non"
     ],
     [
      "7066",
@@ -62859,17 +62859,17 @@
      "error": "Không dùng 虽说 với kết luận đồng chiều; cần chuyển ngoặt.",
      "zh": "虽说我的身体不好，但我并不会放弃一直以来的理想。",
      "py": "Suīshuō wǒ de shēntǐ bù hǎo, dàn wǒ bìng bú huì fàngqì yìzhí yǐlái de lǐxiǎng.",
-     "vi": "Tuy cơ thể tôi không tốt, nhưng tôi tuyệt sẽ không từ bỏ lý tưởng từ trước đến nay.",
+     "vi": "Tuy cơ thể tôi không tốt, nhưng tôi nhất định sẽ không từ bỏ lý tưởng từ trước đến nay.",
      "examples": [
       {
        "zh": "虽说我的身体不好，但我并不会放弃一直以来的理想。",
        "py": "Suīshuō wǒ de shēntǐ bù hǎo, dàn wǒ bìng bú huì fàngqì yìzhí yǐlái de lǐxiǎng.",
-       "vi": "Tuy cơ thể tôi không tốt, nhưng tôi tuyệt sẽ không từ bỏ lý tưởng từ trước đến nay."
+       "vi": "Tuy cơ thể tôi không tốt, nhưng tôi nhất định sẽ không từ bỏ lý tưởng từ trước đến nay."
       },
       {
        "zh": "虽说这位著名画家的一幅画就可赚上百万，可仍然架不住儿子这样挥霍。",
        "py": "Suīshuō zhè wèi zhùmíng huàjiā de yì fú huà jiù kě zhuàn shàng bǎi wàn, kě réngrán jià bù zhù érzi zhèyàng huīhuò.",
-       "vi": "Tuy một bức tranh của vị họa gia nổi tiếng này liền có thể kiếm được trên trăm vạn, nhưng vẫn ngăn không được con trai như vậy phung phí."
+       "vi": "Tuy một bức tranh của vị họa gia nổi tiếng này liền có thể kiếm được trên một triệu, nhưng vẫn không ngăn được con trai phung phí như vậy."
       }
      ]
     }
@@ -63077,16 +63077,16 @@
     "question": "Ủy ban yêu cầu gì với mọi tiêu chí?",
     "questionPinyin": "",
     "options": [
-     "Công khai, giải thích được, có kênh khiếu nại",
      "Chỉ dùng tuổi tác",
-     "Giữ bí mật để tránh tranh cãi"
+     "Giữ bí mật để tránh tranh cãi",
+     "Công khai, giải thích được, có kênh khiếu nại"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ ba yêu cầu: công khai, giải thích được, có kênh khiếu nại.",
     "whyPinyin": ""
    },
@@ -63134,21 +63134,21 @@
     [
      "Ba câu hỏi hữu ích KHÔNG gồm câu nào?",
      [
+      "Đối phương là người thế nào",
       "Dựa trên nguyên tắc nào",
-      "Dự đoán hậu quả gì",
-      "Đối phương là người thế nào"
+      "Dự đoán hậu quả gì"
      ],
-     2,
+     0,
      "Ba câu là nguyên tắc, hậu quả, điều kiện đổi ý."
     ],
     [
      "Triết học ở đây làm gì?",
      [
-      "Cung cấp cách truy vấn",
       "Đưa đáp án chuẩn",
-      "Kết thúc tranh luận"
+      "Kết thúc tranh luận",
+      "Cung cấp cách truy vấn"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ."
     ],
     [
@@ -63164,11 +63164,11 @@
     [
      "Điền từ: 有些选择无论怎么做，都要___。",
      [
+      "避免争议",
       "承担代价",
-      "得到奖励",
-      "避免争议"
+      "得到奖励"
      ],
-     0,
+     1,
      "Bài đọc nói “phải trả giá”."
     ]
    ],
@@ -63282,7 +63282,7 @@
      "7263",
      "吉他",
      "jítā",
-     "đàn guitar (từ mượn); LT:把[ba3]"
+     "đàn guitar"
     ],
     [
      "7216",
@@ -63342,7 +63342,7 @@
      "7227",
      "火腿",
      "huǒtuǐ",
-     "giăm bông; LT:個|个[ge4]"
+     "giăm bông"
     ],
     [
      "7226",
@@ -63390,7 +63390,7 @@
      "7411",
      "江山",
      "jiāngshān",
-     "Giang Sơn, thành phố cấp huyện ở Khúc Châu 衢州[Qu2 zhou1], Chiết Giang"
+     "non sông, đất nước; sông núi"
     ],
     [
      "7385",
@@ -63612,7 +63612,7 @@
      "7221",
      "火箭",
      "huǒjiàn",
-     "tên lửa; LT:枚[mei2]"
+     "tên lửa"
     ],
     [
      "7225",
@@ -63624,7 +63624,7 @@
      "7113",
      "花瓣",
      "huābàn",
-     "cánh hoa; LT:片[pian4]"
+     "cánh hoa"
     ],
     [
      "7114",
@@ -63768,7 +63768,7 @@
      "7126",
      "滑稽",
      "huájī",
-     "hài hước; vui nhộn; gây cười (cách đọc cũ [gu3 ji1]); huaji, một hình thức biểu diễn hài kịch phổ biến ở Thượng Hải, Giang Tô và Chiết Giang"
+     "hài hước, khôi hài"
     ],
     [
      "7369",
@@ -63828,7 +63828,7 @@
      "7222",
      "火炬",
      "huǒjù",
-     "đuốc (đang cháy); LT:把[ba3]"
+     "ngọn đuốc"
     ],
     [
      "7228",
@@ -63888,7 +63888,7 @@
      "7292",
      "脊梁",
      "jǐliáng",
-     "xương sống; cột sống; tiếng Đài Loan đọc là [ji3 liang5]"
+     "xương sống; trụ cột"
     ],
     [
      "7351",
@@ -64748,17 +64748,17 @@
      "error": "Không dùng cho điều kiện đã xảy ra; mẫu này giả định.",
      "zh": "假若你不愿待在家里，你可以到湖边散散步，或在公园喝喝茶、下下棋。",
      "py": "Jiǎruò nǐ bú yuàn dài zài jiā lǐ, nǐ kěyǐ dào hú biān sàn sàn bù, huò zài gōngyuán hē hē chá, xià xià qí.",
-     "vi": "Giả sử anh không muốn ở nhà, anh có thể đến bên hồ tản bộ, hoặc ở công viên uống uống trà, đánh đánh cờ.",
+     "vi": "Giả sử anh không muốn ở nhà, anh có thể đến bên hồ tản bộ, hoặc ở công viên uống trà, đánh cờ.",
      "examples": [
       {
        "zh": "假若你不愿待在家里，你可以到湖边散散步，或在公园喝喝茶、下下棋。",
        "py": "Jiǎruò nǐ bú yuàn dài zài jiā lǐ, nǐ kěyǐ dào hú biān sàn sàn bù, huò zài gōngyuán hē hē chá, xià xià qí.",
-       "vi": "Giả sử anh không muốn ở nhà, anh có thể đến bên hồ tản bộ, hoặc ở công viên uống uống trà, đánh đánh cờ."
+       "vi": "Giả sử anh không muốn ở nhà, anh có thể đến bên hồ tản bộ, hoặc ở công viên uống trà, đánh cờ."
       },
       {
        "zh": "我从来都不会后悔之前的决定，假使一切再从头来，结果也还是一样的。",
        "py": "Wǒ cónglái dōu bú huì hòuhuǐ zhīqián de juédìng, jiǎshǐ yíqiè zài cóngtóu lái, jiéguǒ yě hái shì yíyàng de.",
-       "vi": "Tôi trước nay sẽ không hối hận quyết định trước kia, giả sử mọi thứ trở lại từ đầu, kết quả cũng vẫn giống nhau."
+       "vi": "Tôi trước nay không hối hận về quyết định trước kia, giả sử mọi thứ trở lại từ đầu, kết quả cũng vẫn giống nhau."
       }
      ]
     }
@@ -64865,7 +64865,7 @@
       [
        "学者乙",
        "双边可以补位，但不能替代。凡涉及跨境公共品者，均需多边框架。",
-       "shuāng biān kě yǐ bǔ wèi， dàn bù néng tì dài。 fán shè jí kuà jìng gōng gòng pǐn zhě， jūn xū duō biān kuāng jià。",
+       "shuāng biān kě yǐ bǔ wèi， dàn bù néng tì dài。 fán shè jí kuà jìng gōng gòng pǐn zhě， jūn xū duō biān kuàng jià。",
        "Song phương bổ khuyết được, nhưng không thay thế. Việc liên quan hàng hóa công xuyên biên giới đều cần khung đa phương.",
        "xué zhě yǐ",
        ""
@@ -65013,21 +65013,21 @@
     [
      "Điều gì khiến hiệp định bền lâu?",
      [
+      "Lễ ký long trọng",
       "Hai bên tính rõ mình được gì",
-      "Quan hệ cá nhân tốt",
-      "Lễ ký long trọng"
+      "Quan hệ cá nhân tốt"
      ],
-     0,
+     1,
      "Bài đọc mở đầu bằng luận điểm này."
     ],
     [
      "Lợi ích khác nhau dẫn đến điều gì?",
      [
-      "Hợp tác phải cụ thể",
       "Không thể hợp tác",
-      "Phải nhượng bộ hoàn toàn"
+      "Phải nhượng bộ hoàn toàn",
+      "Hợp tác phải cụ thể"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ."
     ],
     [
@@ -65043,21 +65043,21 @@
     [
      "Vì sao phải ghi rõ thủ tục rút lui?",
      [
+      "Để giảm chi phí",
       "Để việc rút dự đoán được",
-      "Để khuyến khích rút",
-      "Để giảm chi phí"
+      "Để khuyến khích rút"
      ],
-     0,
+     1,
      "Bài đọc giải thích."
     ],
     [
      "Điền từ: 把共同利益做成一张双方都能___的账单。",
      [
-      "核对",
       "宣传",
-      "隐藏"
+      "隐藏",
+      "核对"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -65483,7 +65483,7 @@
      "7584",
      "精神",
      "jīngshén",
-     "tinh thần; tâm trí; ý thức; suy nghĩ; tâm lý; tinh hoa; cốt lõi; LT:個|个[ge4]"
+     "tinh thần; tâm trí; sinh lực"
     ],
     [
      "7754",
@@ -65879,7 +65879,7 @@
      "7864",
      "喇叭",
      "lǎba",
-     "còi (xe hơi, v.v.); loa; dụng cụ hơi bằng đồng; kèn trumpet; kèn suona 鎖吶|锁呐[suo3 na4]"
+     "loa; kèn"
     ],
     [
      "7867",
@@ -66614,12 +66614,12 @@
      "error": "Không dùng 纵然 trong khẩu ngữ; mạnh và trang trọng hơn 即使.",
      "zh": "纵然无人为他加油喝彩，他最终也还是夺取了本站比赛的冠军。",
      "py": "Zòngrán wú rén wèi tā jiāyóu hē cǎi, tā zuìzhōng yě háishi duó qǔ le běn zhàn bǐsài de guànjūn.",
-     "vi": "Dù không có ai cổ vũ cho anh ta, anh ta cuối cùng vẫn giành được quán quân của trận thi đấu này.",
+     "vi": "Dù không có ai cổ vũ cho anh ta, anh ta cuối cùng vẫn giành được chức vô địch chặng thi đấu này.",
      "examples": [
       {
        "zh": "纵然无人为他加油喝彩，他最终也还是夺取了本站比赛的冠军。",
        "py": "Zòngrán wú rén wèi tā jiāyóu hē cǎi, tā zuìzhōng yě háishi duó qǔ le běn zhàn bǐsài de guànjūn.",
-       "vi": "Dù không có ai cổ vũ cho anh ta, anh ta cuối cùng vẫn giành được quán quân của trận thi đấu này."
+       "vi": "Dù không có ai cổ vũ cho anh ta, anh ta cuối cùng vẫn giành được chức vô địch chặng thi đấu này."
       },
       {
        "zh": "纵使出于好心，你也要注意沟通的方式，说话不要那么直接。",
@@ -66647,8 +66647,8 @@
       },
       {
        "zh": "肺肉瘤样癌是一种罕见的肺癌，因其症状、体征缺乏特异性，常需术后活检才能确诊，故明确诊断较难。",
-       "py": "Fèi ròuliú yàng ái shì yì zhǒng hǎnjiàn de fèi ái, yīn qí zhèngzhuàng, tǐzhēng quēfá tèyìxìng, cháng xū shùhòu huójiǎn cái néng quèzhěn, gù míngquè zhěduàn jiào nán.",
-       "vi": "Ung thư phổi dạng sarcôm là một loại ung thư phổi hiếm gặp, vì triệu chứng và dấu hiệu thiếu đặc hiệu, thường cần sinh thiết sau phẫu thuật mới có thể chẩn đoán xác định, cho nên chẩn đoán rõ ràng tương đối khó."
+       "py": "Fèi ròuliú yàng ái shì yì zhǒng hǎnjiàn de fèi ái, yīn qí zhèngzhuàng, tǐzhēng quēfá tèyìxìng, cháng xū shùhòu huójiǎn cái néng quèzhěn, gù míngquè zhěnduàn jiào nán.",
+       "vi": "Ung thư phổi dạng sarcoma là một loại ung thư phổi hiếm gặp, vì triệu chứng và dấu hiệu thiếu đặc hiệu, thường cần sinh thiết sau phẫu thuật mới có thể chẩn đoán xác định, cho nên chẩn đoán xác định tương đối khó."
       }
      ]
     }
@@ -66848,16 +66848,16 @@
     "question": "Trạm phục vụ cư dân mới cung cấp gì?",
     "questionPinyin": "",
     "options": [
+     "Cấp giấy phép lao động",
      "Đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý",
-     "Cấp nhà ở miễn phí",
-     "Cấp giấy phép lao động"
+     "Cấp nhà ở miễn phí"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe liệt kê ba dịch vụ: đào tạo ngôn ngữ, tư vấn việc làm, trợ giúp pháp lý.",
     "whyPinyin": ""
    },
@@ -66895,11 +66895,11 @@
     [
      "Hiểu nhầm phổ biến nhất về hòa nhập là gì?",
      [
-      "Đồng nghĩa với trở nên giống người khác",
       "Là học ngôn ngữ",
-      "Là đổi nghề"
+      "Là đổi nghề",
+      "Đồng nghĩa với trở nên giống người khác"
      ],
-     0,
+     2,
      "Bài đọc mở đầu bằng hiểu nhầm này."
     ],
     [
@@ -66915,21 +66915,21 @@
     [
      "Định kiến thường biểu hiện thế nào?",
      [
+      "Luật pháp",
       "Không rủ chơi",
-      "Bạo lực",
-      "Luật pháp"
+      "Bạo lực"
      ],
-     0,
+     1,
      "Bài đọc nói “không nhất thiết thành xung đột”."
     ],
     [
      "Biện pháp nào được đề xuất?",
      [
-      "Lớp ngôn ngữ miễn phí, công nhận chứng chỉ",
       "Hạn chế nhập cư",
-      "Tăng giá thuê"
+      "Tăng giá thuê",
+      "Lớp ngôn ngữ miễn phí, công nhận chứng chỉ"
      ],
-     0,
+     2,
      "Bài đọc liệt kê bốn biện pháp."
     ],
     [
@@ -67162,7 +67162,7 @@
      "8256",
      "摩擦",
      "mócā",
-     "ma sát; cọ xát; chà xát; nghĩa bóng: không hòa hợp; xung đột; cũng viết là 磨擦"
+     "ma sát; xích mích"
     ],
     [
      "7926",
@@ -67408,7 +67408,7 @@
      "8278",
      "墨水",
      "mòshuǐ",
-     "mực; LT:瓶[ping2]"
+     "mực (dùng để viết)"
     ],
     [
      "8227",
@@ -67774,7 +67774,7 @@
      "8286",
      "牡丹",
      "mǔdan",
-     "Quận Mẫu Đơn của thành phố Hà Trạch 菏澤市|菏泽市[He2 ze2 Shi4], Sơn Đông; xã Mẫu Đơn ở huyện Bình Đông 屏東縣|屏东县[Ping2 dong1 Xian4], Đài Loan"
+     "hoa mẫu đơn"
     ]
    ],
    "wordSources": [
@@ -68468,22 +68468,22 @@
      "title": "……，以至（于）……",
      "category": "句子的类型",
      "subcategory": "简单复句",
-     "note": "……，以至（于）…… nghĩa là “đến nỗi…”, nhấn mạnh mức độ nghiêm trọng của kết quả. 以至于 thường viết liền. Ví dụ: 价格被炒到百万以上 (giá bị đẩy đến trên trăm vạn). Khác 因果 thông thường ở chỗ nhấn mạnh hậu quả đạt tới mức không ngờ.",
+     "note": "……，以至（于）…… nghĩa là “đến nỗi…”, nhấn mạnh mức độ nghiêm trọng của kết quả. 以至于 thường viết liền. Ví dụ: 价格被炒到百万以上 (giá bị đẩy đến trên một triệu). Khác 因果 thông thường ở chỗ nhấn mạnh hậu quả đạt tới mức không ngờ.",
      "usage": "……，以至（于）…… đến nỗi…",
      "error": "Không dùng 以至 cho kết quả tích cực nhẹ; mẫu này nhấn mức độ nghiêm trọng.",
      "zh": "自从这种靶向药物问世之后，它的治疗癌症的功能被推崇到了极点，以至它在黑市上的价格被炒到了百万以上。",
-     "py": "Zì cóng zhèzhǒng bǎxiàng yàowù wènshì zhīhòu, tā de zhìliáo ái zhèng de gōngnéng bèi tuīchóng dào le jíduǎn, yǐ zhì tā zài hēi shì shàng de jiàgé bèi chǎodào le bǎi wàn yǐshàng.",
-     "vi": "Từ khi loại thuốc nhắm mục tiêu này ra đời, chức năng trị liệu ung thư của nó được tôn sùng đến cực điểm, đến nỗi giá của nó trên thị trường đen bị đẩy đến trên trăm vạn.",
+     "py": "Zì cóng zhèzhǒng bǎxiàng yàowù wènshì zhīhòu, tā de zhìliáo ái zhèng de gōngnéng bèi tuīchóng dào le jídiǎn, yǐ zhì tā zài hēi shì shàng de jiàgé bèi chǎodào le bǎi wàn yǐshàng.",
+     "vi": "Từ khi loại thuốc nhắm mục tiêu này ra đời, công dụng chữa ung thư của nó được tôn sùng đến cực điểm, đến nỗi giá của nó trên thị trường đen bị đẩy đến trên một triệu.",
      "examples": [
       {
        "zh": "自从这种靶向药物问世之后，它的治疗癌症的功能被推崇到了极点，以至它在黑市上的价格被炒到了百万以上。",
-       "py": "Zì cóng zhèzhǒng bǎxiàng yàowù wènshì zhīhòu, tā de zhìliáo ái zhèng de gōngnéng bèi tuīchóng dào le jíduǎn, yǐ zhì tā zài hēi shì shàng de jiàgé bèi chǎodào le bǎi wàn yǐshàng.",
-       "vi": "Từ khi loại thuốc nhắm mục tiêu này ra đời, chức năng trị liệu ung thư của nó được tôn sùng đến cực điểm, đến nỗi giá của nó trên thị trường đen bị đẩy đến trên trăm vạn."
+       "py": "Zì cóng zhèzhǒng bǎxiàng yàowù wènshì zhīhòu, tā de zhìliáo ái zhèng de gōngnéng bèi tuīchóng dào le jídiǎn, yǐ zhì tā zài hēi shì shàng de jiàgé bèi chǎodào le bǎi wàn yǐshàng.",
+       "vi": "Từ khi loại thuốc nhắm mục tiêu này ra đời, công dụng chữa ung thư của nó được tôn sùng đến cực điểm, đến nỗi giá của nó trên thị trường đen bị đẩy đến trên một triệu."
       },
       {
        "zh": "当下的素质教育实践呈现出明显的形式化特征，以至于一些学校将活动课的数量作为衡量素质教育实施的指标，反而加重了学生负担。",
-       "py": "Dāngxià de sùzhì jiàoyù shíjiàn chéngxiàn chū míngxiǎn de xíngshì huà tèzhēng, yǐ zhì yú yìxiē xuéxiào jiāng huódòng kè de shùliàng zuòwéi héngliàng sùzhì jiàoyù shíshī de zhǐbiāo, fǎn ér jiāzhòng le xuéshēng fùdān.",
-       "vi": "Thực tiễn giáo dục tố chất hiện nay thể hiện rõ đặc trưng hình thức hóa, đến nỗi một số trường lấy số lượng tiết hoạt động làm chỉ tiêu cân đo việc thực thi giáo dục tố chất, ngược lại làm tăng gánh nặng học sinh."
+       "py": "Dāngxià de sùzhì jiàoyù shíjiàn chéngxiàn chū míngxiǎn de xíngshì huà tèzhēng, yǐ zhì yú yìxiē xuéxiào jiāng huódòng kè de shùliàng zuòwéi héngliáng sùzhì jiàoyù shíshī de zhǐbiāo, fǎn ér jiāzhòng le xuéshēng fùdān.",
+       "vi": "Thực tiễn giáo dục tố chất hiện nay thể hiện rõ đặc trưng hình thức hóa, đến nỗi một số trường lấy số lượng tiết hoạt động làm thước đo việc thực thi giáo dục tố chất, ngược lại làm tăng gánh nặng học sinh."
       }
      ]
     },
@@ -68507,7 +68507,7 @@
       {
        "zh": "他现在没有收入来源，别说10万，就是一万块现在也拿不出。",
        "py": "Tā xiànzài méiyǒu shōurù lái yuán, bié shuō shí wàn, jiùshì yí wàn kuài xiànzài yě ná bù chū.",
-       "vi": "Anh ta giờ không có nguồn thu nhập, đừng nói 10 vạn, ngay cả một vạn khối giờ cũng lấy không ra được."
+       "vi": "Anh ta giờ không có nguồn thu nhập, đừng nói 10 vạn, ngay cả một vạn tệ giờ cũng lấy không ra được."
       }
      ]
     },
@@ -68530,7 +68530,7 @@
       },
       {
        "zh": "消费者最怕的就是上当受骗，买到假冒伪劣商品，钱花了不说，还弄了一肚子气。",
-       "py": "Xiāofèizhě zuì pà de jiùshì shàngdāng shòupiàn, mǎidào jiǎmào wěiliè shāngpǐn, qián huā le bù shuō, hái nòng le yí dùzi qì.",
+       "py": "Xiāofèizhě zuì pà de jiùshì shàngdàng shòupiàn, mǎidào jiǎmào wěiliè shāngpǐn, qián huā le bù shuō, hái nòng le yí dùzi qì.",
        "vi": "Người tiêu dùng sợ nhất chính là bị lừa, mua phải hàng giả hàng nhái, tiền bỏ ra chưa nói, còn rước một bụng tức."
       }
      ]
@@ -68731,16 +68731,16 @@
     "question": "Sở y tế nhấn mạnh điều gì?",
     "questionPinyin": "",
     "options": [
-     "Thẩm định là chốt chặn bảo vệ người tham gia",
      "Thẩm định chỉ là thủ tục",
-     "Nên bỏ thẩm định"
+     "Nên bỏ thẩm định",
+     "Thẩm định là chốt chặn bảo vệ người tham gia"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ: thẩm định không phải làm cho đủ thủ tục, mà là chốt chặn cuối bảo vệ người tham gia.",
     "whyPinyin": ""
    },
@@ -68788,21 +68788,21 @@
     [
      "Câu hỏi đạo đức về chỉnh sửa gen KHÔNG gồm?",
      [
+      "Chi phí máy móc bao nhiêu",
       "Sửa sai thì sao",
-      "Đời sau có đồng ý không",
-      "Chi phí máy móc bao nhiêu"
+      "Đời sau có đồng ý không"
      ],
-     2,
+     0,
      "Bài đọc nêu các câu hỏi về đồng ý và công bằng."
     ],
     [
      "Thủ tục bảo đảm điều gì?",
      [
-      "Sai sót được phát hiện và sửa",
       "Kết quả luôn đúng",
-      "Không cần giám sát"
+      "Không cần giám sát",
+      "Sai sót được phát hiện và sửa"
      ],
-     0,
+     2,
      "Bài đọc phân biệt hai điều này."
     ],
     [
@@ -68818,11 +68818,11 @@
     [
      "Điền từ: 医学伦理的核心不是阻止进步，而是让进步变得___。",
      [
+      "更便宜",
       "可以负责",
-      "更快",
-      "更便宜"
+      "更快"
      ],
-     0,
+     1,
      "Câu kết của bài đọc."
     ]
    ],
@@ -68858,7 +68858,7 @@
      "Giám sát: ủy ban độc lập"
     ],
     "modelZh": "本研究旨在评估 AI 辅助影像诊断的准确性。风险有两类：一是模型误判可能导致延误，因此所有结果仅作参考，最终诊断由医生作出；二是影像数据存在泄露风险，我们采取去标识化处理，服务器加密存储，仅研究组成员可访问。知情同意方面，参与者将收到书面说明，包括目的、流程、风险和退出方式，签署后方可入组；任何阶段都可无条件退出，已收集数据按其要求删除。研究方案经医院伦理委员会审查，每半年提交一次进展报告。所有研究数据在论文发表五年后统一销毁，销毁记录留存备查。",
-    "modelPinyin": "běn yán jiū zhǐ zài píng gū   A I   fǔ zhù yǐng xiàng zhěn duàn de zhǔn què xìng。 fēng xiǎn yǒu liǎng lèi： yí shì mó xíng wù pàn kě néng dǎo zhì yán wù， yīn cǐ suǒ yǒu jié guǒ jǐn zuò cān kǎo， zuì zhōng zhěn duàn yóu yī shēng zuò chū； èr shì yǐng xiàng shù jù cún zài xiè lòu fēng xiǎn， wǒ men cǎi qǔ qù biāo shí huà chǔ lǐ， fú wù qì jiā mì cún chǔ， jǐn yán jiū zǔ chéng yuán kě fǎng wèn。 zhī qíng tóng yì fāng miàn， cān yù zhě jiāng shōu dào shū miàn shuō míng， bāo kuò mù dì、 liú chéng、 fēng xiǎn hé tuì chū fāng shì， qiān shǔ hòu fāng kě rù zǔ； rèn hé jiē duàn dōu kě wú tiáo jiàn tuì chū， yǐ shōu jí shù jù àn qí yāo qiú shān chú。 yán jiū fāng àn jīng yī yuàn lún lǐ wěi yuán huì shěn chá， měi bàn nián tí jiāo yí cì jìn zhǎn bào gào。 suǒ yǒu yán jiū shù jù zài lùn wén fā biǎo wǔ nián hòu tǒng yì xiāo huǐ， xiāo huǐ jì lù liú cún bèi chá。",
+    "modelPinyin": "běn yán jiū zhǐ zài píng gū AI fǔ zhù yǐng xiàng zhěn duàn de zhǔn què xìng。 fēng xiǎn yǒu liǎng lèi： yí shì mó xíng wù pàn kě néng dǎo zhì yán wù， yīn cǐ suǒ yǒu jié guǒ jǐn zuò cān kǎo， zuì zhōng zhěn duàn yóu yī shēng zuò chū； èr shì yǐng xiàng shù jù cún zài xiè lòu fēng xiǎn， wǒ men cǎi qǔ qù biāo shí huà chǔ lǐ， fú wù qì jiā mì cún chǔ， jǐn yán jiū zǔ chéng yuán kě fǎng wèn。 zhī qíng tóng yì fāng miàn， cān yù zhě jiāng shōu dào shū miàn shuō míng， bāo kuò mù dì、 liú chéng、 fēng xiǎn hé tuì chū fāng shì， qiān shǔ hòu fāng kě rù zǔ； rèn hé jiē duàn dōu kě wú tiáo jiàn tuì chū， yǐ shōu jí shù jù àn qí yāo qiú shān chú。 yán jiū fāng àn jīng yī yuàn lún lǐ wěi yuán huì shěn chá， měi bàn nián tí jiāo yí cì jìn zhǎn bào gào。 suǒ yǒu yán jiū shù jù zài lùn wén fā biǎo wǔ nián hòu tǒng yì xiāo huǐ， xiāo huǐ jì lù liú cún bèi chá。",
     "modelVi": "Nghiên cứu này nhằm đánh giá độ chính xác của AI hỗ trợ chẩn đoán hình ảnh. Rủi ro có hai loại: một là mô hình đánh giá sai có thể gây chậm trễ, nên mọi kết quả chỉ để tham khảo, chẩn đoán cuối cùng do bác sĩ đưa ra; hai là dữ liệu hình ảnh có nguy cơ rò rỉ, chúng tôi xử lý ẩn danh, lưu trữ mã hóa trên máy chủ, chỉ thành viên nhóm nghiên cứu được truy cập. Về đồng ý có hiểu biết, người tham gia nhận bản giải thích bằng văn bản gồm mục đích, quy trình, rủi ro và cách rút lui, ký xong mới vào nhóm; bất kỳ giai đoạn nào cũng có thể rút vô điều kiện, dữ liệu đã thu sẽ xóa theo yêu cầu. Đề cương được hội đồng đạo đức bệnh viện thẩm định, nửa năm nộp báo cáo tiến độ một lần. Toàn bộ dữ liệu nghiên cứu được tiêu hủy thống nhất sau năm năm công bố, hồ sơ tiêu hủy lưu để tra cứu.",
     "criteria": [
      "Có mục đích rõ",
@@ -68942,7 +68942,7 @@
      "10825",
      "蛀牙",
      "zhùyá",
-     "sâu răng; lỗ sâu răng; LT:顆|颗[ke1],個|个[ge4]"
+     "sâu răng"
     ],
     [
      "8794",
@@ -69032,7 +69032,7 @@
      "5768",
      "采",
      "cǎi",
-     "màu sắc; nước da; diện mạo; biến thể của 彩[cai3]; biến thể của 採|采[cai3]"
+     "hái, ngắt; khai thác"
     ],
     [
      "10474",
@@ -69320,7 +69320,7 @@
      "5405",
      "癌",
      "ái",
-     "ung thư; bệnh ung thư; cũng đọc là [yan2]"
+     "ung thư"
     ],
     [
      "5429",
@@ -69404,7 +69404,7 @@
      "5543",
      "碑",
      "bēi",
-     "bia tưởng niệm; bia đá dựng đứng; biển đá; LT:塊|块[kuai4],面[mian4]"
+     "bia đá, bia tưởng niệm"
     ],
     [
      "5570",
@@ -69422,7 +69422,7 @@
      "5610",
      "扁",
      "biǎn",
-     "phẳng; (thông tục) đánh ai đó; biến thể cũ của 匾[bian3]"
+     "dẹt, phẳng"
     ],
     [
      "5648",
@@ -69434,7 +69434,7 @@
      "5663",
      "丙",
      "bǐng",
-     "thứ ba trong mười Thiên Can 十天干[shi2 tian1 gan1]; thứ ba theo thứ tự; chữ \"C\" hoặc số La Mã \"III\" trong danh sách \"A, B, C\", hoặc \"I, II, III\" v.v.; hướng la bàn cổ của Trung Quốc: 165°; propyl"
+     "vị trí thứ ba (Thiên Can); thứ ba"
     ],
     [
      "5781",
@@ -69500,7 +69500,7 @@
      "5907",
      "秤",
      "chèng",
-     "biến thể của 稱|称[cheng1], cân"
+     "cân (dụng cụ đo khối lượng)"
     ],
     [
      "5956",
@@ -69530,7 +69530,7 @@
      "6014",
      "揣",
      "chuāi",
-     "bỏ vào (túi, quần áo); Phiên âm Đài Loan [chuai3]"
+     "cho vào (túi, áo); ước đoán"
     ],
     [
      "6017",
@@ -70394,7 +70394,7 @@
       },
       {
        "zh": "高海拔地区土壤贫瘠、气候恶劣，野草生长尚且困难，更何况发展大规模农业？",
-       "py": "Gāo hǎibá dìqū tǔrǎng pínjǐ, qìhòu èliè, yěcǎo shēngzhǎng shàngqiě kùnnán, gèng hékuàng fāzhǎn dàguīmó nóngyè?",
+       "py": "Gāo hǎibá dìqū tǔrǎng pínjí, qìhòu èliè, yěcǎo shēngzhǎng shàngqiě kùnnán, gèng hékuàng fāzhǎn dàguīmó nóngyè?",
        "vi": "Vùng cao đất đai cằn cỗi, khí hậu khắc nghiệt, cỏ dại sinh trưởng còn khó khăn, huống hồ phát triển nông nghiệp quy mô lớn?"
       }
      ]
@@ -70427,7 +70427,7 @@
    "dialogues": [
     {
      "title": "规划局会议：加高海堤，还是给水让路",
-     "titlePinyin": "guī huà jú huì yì： jiā gāo hǎi dī， hái shì jǐ shuǐ ràng lù",
+     "titlePinyin": "guī huà jú huì yì： jiā gāo hǎi dī， hái shì gěi shuǐ ràng lù",
      "lines": [
       [
        "规划师",
@@ -70637,7 +70637,7 @@
     "titlePinyin": "shì yìng bú shì rèn shū",
     "zh": "谈气候变化，人们先想到减排：少烧煤、多用可再生能源、提高能效。这当然重要，但减排管的是未来，而已经发生的变化必须面对。沿海城市要防海水倒灌，农业要换耐旱品种，城市要重排排水系统——这些叫适应。有人把适应理解成认输，好像一修海堤就等于放弃减排。其实两者是一件事的两面：减排决定风险有多大，适应决定我们扛不扛得住。更值得警惕的是“帮倒忙的适应”：为了防涝把河道全部硬化，结果洪水更快地冲向下游；为了保水源大量抽取地下水，反而加速地面沉降。适应不是修得越多越好，而是要先算清楚风险落在谁身上。低收入社区往往住在低洼处，预警再及时，没有车、没有假，也走不了。所以真正的适应方案，必须把最脆弱的人放在第一行，而不是最后一页。说到底，气候问题既是科学问题，也是分配问题。温室效应不分国界，碳排放却有账本；谁排得多、谁付得多，谈判桌上争的就是这本账。森林和湿地能吸收一部分碳，这叫碳汇，但碳汇不是无限的。补贴可以引导企业转向清洁能源，监管可以防止有人把成本转嫁给公众；而公众参与，能让政策不至于只在文件里生效。",
     "py": "tán qì hòu biàn huà， rén men xiān xiǎng dào jiǎn pái： shǎo shāo méi、 duō yòng kě zài shēng néng yuán、 tí gāo néng xiào。 zhè dāng rán zhòng yào， dàn jiǎn pái guǎn de shì wèi lái， ér yǐ jīng fā shēng de biàn huà bì xū miàn duì。 yán hǎi chéng shì yào fáng hǎi shuǐ dào guàn， nóng yè yào huàn nài hàn pǐn zhǒng， chéng shì yào zhòng pái pái shuǐ xì tǒng — — zhè xiē jiào shì yìng。 yǒu rén bǎ shì yìng lǐ jiě chéng rèn shū， hǎo xiàng yì xiū hǎi dī jiù děng yú fàng qì jiǎn pái。 qí shí liǎng zhě shì yí jiàn shì de liǎng miàn： jiǎn pái jué dìng fēng xiǎn yǒu duō dà， shì yìng jué dìng wǒ men káng bù káng de zhù。 gèng zhí de jǐng tì de shì “bāng dào máng de shì yìng”： wèi le fáng lào bǎ hé dào quán bù yìng huà， jié guǒ hóng shuǐ gèng kuài de chōng xiàng xià yóu； wèi le bǎo shuǐ yuán dà liàng chōu qǔ dì xià shuǐ， fǎn ér jiā sù dì miàn chén jiàng。 shì yìng bú shì xiū de yuè duō yuè hǎo， ér shì yào xiān suàn qīng chu fēng xiǎn luò zài shuí shēn shàng。 dī shōu rù shè qū wǎng wǎng zhù zài dī wā chù， yù jǐng zài jí shí， méi yǒu chē、 méi yǒu jiǎ， yě zǒu bù liǎo。 suǒ yǐ zhēn zhèng de shì yìng fāng àn， bì xū bǎ zuì cuì ruò de rén fàng zài dì yì xíng， ér bú shì zuì hòu yí yè。 shuō dào dǐ， qì hòu wèn tí jì shì kē xué wèn tí， yě shì fēn pèi wèn tí。 wēn shì xiào yìng bù fēn guó jiè， tàn pái fàng què yǒu zhàng běn； shuí pái de duō、 shuí fù de duō， tán pàn zhuō shàng zhēng de jiù shì zhè běn zhàng。 sēn lín hé shī dì néng xī shōu yí bù fèn tàn， zhè jiào tàn huì， dàn tàn huì bú shì wú xiàn de。 bǔ tiē kě yǐ yǐn dǎo qǐ yè zhuǎn xiàng qīng jié néng yuán， jiān guǎn kě yǐ fáng zhǐ yǒu rén bǎ chéng běn zhuǎn jià gěi gōng zhòng； ér gōng zhòng cān yù， néng ràng zhèng cè bú zhì yú zhǐ zài wén jiàn lǐ shēng xiào。",
-    "vi": "Nói về biến đổi khí hậu, người ta nghĩ trước đến giảm phát thải: đốt ít than, dùng nhiều năng lượng tái tạo, nâng cao hiệu suất. Điều này dĩ nhiên quan trọng, nhưng giảm phát thải quản lý tương lai, còn những thay đổi đã xảy ra thì phải đối mặt. Thành phố ven biển phải chống nước biển tràn, nông nghiệp phải đổi giống chịu hạn, đô thị phải làm lại hệ thống thoát nước — đó gọi là thích ứng. Có người hiểu thích ứng là bỏ cuộc, như thể hễ xây đê là từ bỏ giảm phát thải. Thật ra hai việc là hai mặt của một vấn đề: giảm phát thải quyết định rủi ro lớn đến đâu, thích ứng quyết định ta có chịu nổi hay không. Đáng cảnh giác hơn là “thích ứng giúp ngược”: để chống ngập mà cứng hóa toàn bộ sông ngòi, kết quả lũ lao xuống hạ lưu nhanh hơn; để giữ nguồn nước mà hút nước ngầm ồ ạt, lại càng làm đất lún nhanh. Thích ứng không phải xây càng nhiều càng tốt, mà trước hết phải tính rõ rủi ro rơi vào ai. Cộng đồng thu nhập thấp thường sống ở nơi trũng, cảnh báo có kịp thời mà không có xe, không có ngày nghỉ thì cũng không đi được. Vì vậy phương án thích ứng thật sự phải đặt người dễ bị tổn thương nhất ở dòng đầu tiên, chứ không phải trang cuối cùng.Rốt cuộc, vấn đề khí hậu vừa là vấn đề khoa học, vừa là vấn đề phân phối. Hiệu ứng nhà kính không phân biệt biên giới, nhưng phát thải carbon thì có sổ sách; ai thải nhiều, ai trả nhiều, trên bàn đàm phán tranh nhau chính là cuốn sổ ấy. Rừng và đất ngập nước hấp thụ được một phần carbon, gọi là bể hấp thụ carbon, nhưng bể hấp thụ không phải vô hạn. Trợ cấp có thể dẫn dắt doanh nghiệp chuyển sang năng lượng sạch, giám sát có thể ngăn việc chuyển chi phí sang công chúng; còn sự tham gia của công chúng giúp chính sách không chỉ có hiệu lực trên giấy.",
+    "vi": "Nói về biến đổi khí hậu, người ta nghĩ trước đến giảm phát thải: đốt ít than, dùng nhiều năng lượng tái tạo, nâng cao hiệu suất. Điều này dĩ nhiên quan trọng, nhưng giảm phát thải quản lý tương lai, còn những thay đổi đã xảy ra thì phải đối mặt. Thành phố ven biển phải chống nước biển tràn, nông nghiệp phải đổi giống chịu hạn, đô thị phải làm lại hệ thống thoát nước — đó gọi là thích ứng. Có người hiểu thích ứng là bỏ cuộc, như thể hễ xây đê là từ bỏ giảm phát thải. Thật ra hai việc là hai mặt của một vấn đề: giảm phát thải quyết định rủi ro lớn đến đâu, thích ứng quyết định ta có chịu nổi hay không. Đáng cảnh giác hơn là “thích ứng giúp ngược”: để chống ngập mà cứng hóa toàn bộ sông ngòi, kết quả lũ lao xuống hạ lưu nhanh hơn; để giữ nguồn nước mà hút nước ngầm ồ ạt, lại càng làm đất lún nhanh. Thích ứng không phải xây càng nhiều càng tốt, mà trước hết phải tính rõ rủi ro rơi vào ai. Cộng đồng thu nhập thấp thường sống ở nơi trũng, cảnh báo có kịp thời mà không có xe, không có ngày nghỉ thì cũng không đi được. Vì vậy phương án thích ứng thật sự phải đặt người dễ bị tổn thương nhất ở dòng đầu tiên, chứ không phải trang cuối cùng. Rốt cuộc, vấn đề khí hậu vừa là vấn đề khoa học, vừa là vấn đề phân phối. Hiệu ứng nhà kính không phân biệt biên giới, nhưng phát thải carbon thì có sổ sách; ai thải nhiều, ai trả nhiều, trên bàn đàm phán tranh nhau chính là cuốn sổ ấy. Rừng và đất ngập nước hấp thụ được một phần carbon, gọi là bể hấp thụ carbon, nhưng bể hấp thụ không phải vô hạn. Trợ cấp có thể dẫn dắt doanh nghiệp chuyển sang năng lượng sạch, giám sát có thể ngăn việc chuyển chi phí sang công chúng; còn sự tham gia của công chúng giúp chính sách không chỉ có hiệu lực trên giấy.",
     "viPinyin": ""
    },
    "recall": [
@@ -70666,21 +70666,21 @@
     [
      "Bài đọc phân biệt hai việc gì?",
      [
+      "Dự báo và cứu hộ",
       "Giảm phát thải và thích ứng",
-      "Trồng rừng và đốt than",
-      "Dự báo và cứu hộ"
+      "Trồng rừng và đốt than"
      ],
-     0,
+     1,
      "Bài đọc mở đầu bằng giảm phát thải rồi chuyển sang thích ứng."
     ],
     [
      "“帮倒忙的适应” trong bài là gì?",
      [
-      "Biện pháp thích ứng gây hại thêm",
       "Cách gọi khác của giảm phát thải",
-      "Hình thức tuyên truyền"
+      "Hình thức tuyên truyền",
+      "Biện pháp thích ứng gây hại thêm"
      ],
-     0,
+     2,
      "Bài nêu ví dụ cứng hóa toàn bộ sông ngòi và hút nước ngầm."
     ],
     [
@@ -70696,21 +70696,21 @@
     [
      "Điền từ: 减排决定风险有多大，适应决定我们___。",
      [
+      "说不说得出",
       "扛不扛得住",
-      "赚不赚钱",
-      "说不说得出"
+      "赚不赚钱"
      ],
-     0,
+     1,
      "Đây là câu đối lập trung tâm của bài."
     ],
     [
      "Theo bài, thích ứng tốt trước hết phải làm gì?",
      [
-      "Tính rõ rủi ro rơi vào ai",
       "Xây càng nhiều càng tốt",
-      "Chờ dữ liệu hoàn hảo"
+      "Chờ dữ liệu hoàn hảo",
+      "Tính rõ rủi ro rơi vào ai"
      ],
-     0,
+     2,
      "Bài đọc nhấn mạnh thứ tự ưu tiên."
     ]
    ],
@@ -70949,7 +70949,7 @@
     [
      "X37-69",
      "生物质能",
-     "shēngzhìnéng",
+     "shēngwùzhìnéng",
      "năng lượng sinh khối"
     ],
     [
@@ -71496,7 +71496,7 @@
      "8422",
      "螃蟹",
      "pángxiè",
-     "cua; LT:隻|只[zhi1]"
+     "con cua"
     ],
     [
      "8732",
@@ -72435,12 +72435,12 @@
      "error": "Không dùng 起见 đứng cuối; 起见 luôn sau cụm mục đích.",
      "zh": "超强台风将在浦东登陆，为安全起见，长三角地区部分列车会临时停运。",
      "py": "Chāoqiáng táifēng jiāng zài Pǔdōng dēnglù, wèi ānquán qǐjiàn, Chángsān jiǎo dìqū bùfèn lièchē huì línshí tíngyùn.",
-     "vi": "Siêu cường bão sắp đổ bộ tại Phố Đông, vì an toàn, khu vực tam giác Trường Giang một số chuyến tàu sẽ tạm thời ngừng chạy.",
+     "vi": "Siêu bão sắp đổ bộ tại Phố Đông, vì an toàn, một số chuyến tàu ở khu vực châu thổ Trường Giang sẽ tạm thời ngừng chạy.",
      "examples": [
       {
        "zh": "超强台风将在浦东登陆，为安全起见，长三角地区部分列车会临时停运。",
        "py": "Chāoqiáng táifēng jiāng zài Pǔdōng dēnglù, wèi ānquán qǐjiàn, Chángsān jiǎo dìqū bùfèn lièchē huì línshí tíngyùn.",
-       "vi": "Siêu cường bão sắp đổ bộ tại Phố Đông, vì an toàn, khu vực tam giác Trường Giang một số chuyến tàu sẽ tạm thời ngừng chạy."
+       "vi": "Siêu bão sắp đổ bộ tại Phố Đông, vì an toàn, một số chuyến tàu ở khu vực châu thổ Trường Giang sẽ tạm thời ngừng chạy."
       },
       {
        "zh": "医生说他手术恢复得很好，但为了保险起见，还是需要留院观察一段时间。",
@@ -72454,17 +72454,17 @@
      "title": "……，以……",
      "category": "句子的类型",
      "subcategory": "简单复句",
-     "note": "……，以…… là câu mục đích văn viết: “để…”. 以 nối mục đích hoặc kết quả mong muốn sau kế hoạch, hành động. Ví dụ: 实施计划，以实现速度接轨 (thực thi kế hoạch để thực hiện nối quỹ tốc độ), 加强合作，以帮助发展中国家 (tăng cường hợp tác để giúp đỡ các nước đang phát triển). Khác 为了 ở chỗ 以 đặt cuối.",
+     "note": "……，以…… là câu mục đích văn viết: “để…”. 以 nối mục đích hoặc kết quả mong muốn sau kế hoạch, hành động. Ví dụ: 实施计划，以实现速度接轨 (thực thi kế hoạch để bắt kịp tốc độ), 加强合作，以帮助发展中国家 (tăng cường hợp tác để giúp đỡ các nước đang phát triển). Khác 为了 ở chỗ 以 đặt cuối.",
      "usage": "……，以…… để… (văn viết).",
      "error": "Không dùng 以 mục đích khi chủ ngữ hai vế khác nhau; 以 nối mục đích cùng chủ thể.",
      "zh": "在广泛听取各方意见之后，工信部决定实施宽带提速计划，以实现上网速度与国际平均水平接轨。",
      "py": "Zài guǎngfàn tīngqǔ gèfāng yìjiàn zhīhòu, Gōngxìnbù juédìng shíshī kuāndài tí sù jìhuà, yǐ shíxiàn shàngwǎng sùdù yǔ guójì píngjūn shuǐpíng jiēguǐ.",
-     "vi": "Sau khi lắng nghe rộng rãi ý kiến các bên, Bộ Công nghiệp và Công nghệ thông tin quyết định thực thi kế hoạch tăng tốc băng rộng, để thực hiện tốc độ lên mạng nối quỹ mức bình quân quốc tế.",
+     "vi": "Sau khi lắng nghe rộng rãi ý kiến các bên, Bộ Công nghiệp và Công nghệ thông tin quyết định thực thi kế hoạch tăng tốc băng rộng, để tốc độ mạng bắt kịp mức trung bình quốc tế.",
      "examples": [
       {
        "zh": "在广泛听取各方意见之后，工信部决定实施宽带提速计划，以实现上网速度与国际平均水平接轨。",
        "py": "Zài guǎngfàn tīngqǔ gèfāng yìjiàn zhīhòu, Gōngxìnbù juédìng shíshī kuāndài tí sù jìhuà, yǐ shíxiàn shàngwǎng sùdù yǔ guójì píngjūn shuǐpíng jiēguǐ.",
-       "vi": "Sau khi lắng nghe rộng rãi ý kiến các bên, Bộ Công nghiệp và Công nghệ thông tin quyết định thực thi kế hoạch tăng tốc băng rộng, để thực hiện tốc độ lên mạng nối quỹ mức bình quân quốc tế."
+       "vi": "Sau khi lắng nghe rộng rãi ý kiến các bên, Bộ Công nghiệp và Công nghệ thông tin quyết định thực thi kế hoạch tăng tốc băng rộng, để tốc độ mạng bắt kịp mức trung bình quốc tế."
       },
       {
        "zh": "世界卫生组织呼吁成员国加强合作，完善监督机制，保证有充裕的资金，以帮助广大发展中国家。",
@@ -72693,16 +72693,16 @@
     "question": "Mục đích chính của việc giới hạn lượng khách là gì?",
     "questionPinyin": "",
     "options": [
+     "Để đóng cửa khu thắng cảnh",
      "Để trải nghiệm du khách và đời sống làng đều duy trì được",
-     "Để giảm doanh thu",
-     "Để đóng cửa khu thắng cảnh"
+     "Để giảm doanh thu"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Bản tin nêu rõ: giới hạn không phải để kiếm ít tiền hơn, mà để trải nghiệm du khách và đời sống làng đều duy trì được.",
     "whyPinyin": ""
    },
@@ -72711,7 +72711,7 @@
     "titlePinyin": "bèi kàn jiàn de cūn zhuāng",
     "zh": "旅游让一个默默无闻的村庄被看见，也让它第一次有了议价的机会。过去年轻人外出打工，老屋空着、手艺断着；如今游客来了，民宿、餐饮、讲解都有了收入。但被看见的代价同样明显：为了接待团队，节庆被压缩成半小时的表演；为了拍照方便，老墙被刷成了统一的颜色。文化一旦只按游客的期待来呈现，就会慢慢失去自己生长的能力。真正的文化理解，不是拍完照就走，而是愿意花时间问一句“为什么”。游客并不是敌人，问题在于村庄有没有能力决定自己被怎样看见。对村庄来说，可持续的关键不在游客多少，而在收入是否留在本地、决定权是否回到村民手里。为保护村落生活起见，限流、分成、培训讲解员，这些看起来不浪漫的措施，恰恰是文化得以继续活着的前提。也要看到，旅游不是文化理解的唯一途径，更不是自动生效的途径。一个地方如果只剩表演给外人看的“传统文化”，本地人自己反而不再参与，文化遗产就成了空壳。所以评估一个项目时，除了看客流量和门票收入，还要看它有没有越过旅游承载力、有没有把收益分给社区、有没有让年轻人愿意学手艺。",
     "py": "lǚ yóu ràng yí gè mò mò wú wén de cūn zhuāng bèi kàn jiàn， yě ràng tā dì yí cì yǒu le yì jià de jī huì。 guò qù nián qīng rén wài chū dǎ gōng， lǎo wū kōng zhe、 shǒu yì duàn zhe； rú jīn yóu kè lái le， mín sù、 cān yǐn、 jiǎng jiě dōu yǒu le shōu rù。 dàn bèi kàn jiàn de dài jià tóng yàng míng xiǎn： wèi le jiē dài tuán duì， jié qìng bèi yā suō chéng bàn xiǎo shí de biǎo yǎn； wèi le pāi zhào fāng biàn， lǎo qiáng bèi shuā chéng le tǒng yī de yán sè。 wén huà yí dàn zhǐ àn yóu kè de qī dài lái chéng xiàn， jiù huì màn màn shī qù zì jǐ shēng zhǎng de néng lì。 zhēn zhèng de wén huà lǐ jiě， bú shì pāi wán zhào jiù zǒu， ér shì yuàn yì huā shí jiān wèn yí jù “wèi shén me”。 yóu kè bìng bú shì dí rén， wèn tí zài yú cūn zhuāng yǒu méi yǒu néng lì jué dìng zì jǐ bèi zěn yàng kàn jiàn。 duì cūn zhuāng lái shuō， kě chí xù de guān jiàn bú zài yóu kè duō shǎo， ér zài shōu rù shì fǒu liú zài běn dì、 jué dìng quán shì fǒu huí dào cūn mín shǒu lǐ。 wèi bǎo hù cūn luò shēng huó qǐ jiàn， xiàn liú、 fēn chéng、 péi xùn jiǎng jiě yuán， zhè xiē kàn qǐ lái bú làng màn de cuò shī， qià qià shì wén huà dé yǐ jì xù huó zhe de qián tí。 yě yào kàn dào， lǚ yóu bú shì wén huà lǐ jiě de wéi yì tú jìng， gèng bú shì zì dòng shēng xiào de tú jìng。 yí gè dì fang rú guǒ zhǐ shèng biǎo yǎn gěi wài rén kàn de “chuán tǒng wén huà”， běn dì rén zì jǐ fǎn ér bú zài cān yù， wén huà yí chǎn jiù chéng le kōng ké。 suǒ yǐ píng gū yí gè xiàng mù shí， chú le kàn kè liú liàng hé mén piào shōu rù， hái yào kàn tā yǒu méi yǒu yuè guò lǚ yóu chéng zài lì、 yǒu méi yǒu bǎ shōu yì fēn gěi shè qū、 yǒu méi yǒu ràng nián qīng rén yuàn yì xué shǒu yì。",
-    "vi": "Du lịch khiến một ngôi làng vô danh được nhìn thấy, và lần đầu tiên nó có cơ hội mặc cả. Trước đây người trẻ ra ngoài làm thuê, nhà cổ bỏ trống, nghề thủ công đứt đoạn; nay khách đến, homestay, ăn uống, thuyết minh đều có thu nhập. Nhưng cái giá của việc được nhìn thấy cũng rõ ràng: để tiếp đoàn, lễ hội bị nén thành buổi biểu diễn nửa giờ; để chụp ảnh thuận tiện, tường cũ bị sơn đồng một màu. Văn hóa một khi chỉ được trình hiện theo kỳ vọng của du khách sẽ dần mất khả năng tự sinh trưởng. Hiểu biết văn hóa thật sự không phải chụp ảnh xong là đi, mà là sẵn lòng dành thời gian hỏi một câu “vì sao”. Du khách không phải kẻ thù, vấn đề là ngôi làng có đủ năng lực quyết định mình được nhìn thấy thế nào hay không. Với ngôi làng, then chốt của bền vững không ở chỗ khách đông hay ít, mà ở chỗ thu nhập có ở lại địa phương không, quyền quyết định có về tay dân làng không. Để bảo vệ đời sống của làng, giới hạn khách, chia phần, đào tạo thuyết minh viên — những biện pháp trông không lãng mạn ấy lại chính là tiền đề để văn hóa tiếp tục sống.Cũng phải thấy rằng du lịch không phải con đường duy nhất dẫn tới hiểu biết văn hóa, càng không phải con đường tự động có hiệu quả. Nếu một nơi chỉ còn “văn hóa truyền thống” biểu diễn cho người ngoài xem, người bản địa lại không còn tham gia, di sản văn hóa sẽ thành cái vỏ rỗng. Nên khi đánh giá một dự án, ngoài lượng khách và doanh thu vé, còn phải xem nó có vượt sức chịu tải du lịch, có chia lợi ích cho cộng đồng, có khiến người trẻ muốn học nghề hay không.",
+    "vi": "Du lịch khiến một ngôi làng vô danh được nhìn thấy, và lần đầu tiên nó có cơ hội mặc cả. Trước đây người trẻ ra ngoài làm thuê, nhà cổ bỏ trống, nghề thủ công đứt đoạn; nay khách đến, homestay, ăn uống, thuyết minh đều có thu nhập. Nhưng cái giá của việc được nhìn thấy cũng rõ ràng: để tiếp đoàn, lễ hội bị nén thành buổi biểu diễn nửa giờ; để chụp ảnh thuận tiện, tường cũ bị sơn đồng một màu. Văn hóa một khi chỉ được trình hiện theo kỳ vọng của du khách sẽ dần mất khả năng tự sinh trưởng. Hiểu biết văn hóa thật sự không phải chụp ảnh xong là đi, mà là sẵn lòng dành thời gian hỏi một câu “vì sao”. Du khách không phải kẻ thù, vấn đề là ngôi làng có đủ năng lực quyết định mình được nhìn thấy thế nào hay không. Với ngôi làng, then chốt của bền vững không ở chỗ khách đông hay ít, mà ở chỗ thu nhập có ở lại địa phương không, quyền quyết định có về tay dân làng không. Để bảo vệ đời sống của làng, giới hạn khách, chia phần, đào tạo thuyết minh viên — những biện pháp trông không lãng mạn ấy lại chính là tiền đề để văn hóa tiếp tục sống. Cũng phải thấy rằng du lịch không phải con đường duy nhất dẫn tới hiểu biết văn hóa, càng không phải con đường tự động có hiệu quả. Nếu một nơi chỉ còn “văn hóa truyền thống” biểu diễn cho người ngoài xem, người bản địa lại không còn tham gia, di sản văn hóa sẽ thành cái vỏ rỗng. Nên khi đánh giá một dự án, ngoài lượng khách và doanh thu vé, còn phải xem nó có vượt sức chịu tải du lịch, có chia lợi ích cho cộng đồng, có khiến người trẻ muốn học nghề hay không.",
     "viPinyin": ""
    },
    "recall": [
@@ -72740,11 +72740,11 @@
     [
      "Du lịch mang lại cơ hội gì cho làng?",
      [
-      "Có thu nhập và tiếng nói mặc cả",
       "Không cần bảo tồn nữa",
-      "Thay đổi toàn bộ phong tục"
+      "Thay đổi toàn bộ phong tục",
+      "Có thu nhập và tiếng nói mặc cả"
      ],
-     0,
+     2,
      "Bài đọc nêu cơ hội có thu nhập và “议价”."
     ],
     [
@@ -72760,21 +72760,21 @@
     [
      "Theo bài, hiểu biết văn hóa thật sự là gì?",
      [
+      "Mua nhiều quà",
       "Sẵn lòng hỏi “vì sao”",
-      "Chụp thật nhiều ảnh",
-      "Mua nhiều quà"
+      "Chụp thật nhiều ảnh"
      ],
-     0,
+     1,
      "Bài đọc đối lập “chụp xong là đi” với việc hỏi."
     ],
     [
      "Điền từ: 可持续的关键不在游客多少，而在收入是否留在___。",
      [
-      "本地",
       "国外",
-      "城市"
+      "城市",
+      "本地"
      ],
-     0,
+     2,
      "Câu nêu tiêu chí bền vững."
     ],
     [
@@ -73036,7 +73036,7 @@
      "8454",
      "皮革",
      "pígé",
-     "da; LT:張|张[zhang1]"
+     "da thuộc"
     ],
     [
      "X38-45",
@@ -73276,7 +73276,7 @@
      "9617",
      "旺季",
      "wàngjì",
-     "mùa bận rộn; giai đoạn cao điểm; xem thêm 淡季[dan4 ji4]"
+     "mùa cao điểm, mùa bận rộn"
     ],
     [
      "X38-64",
@@ -74534,7 +74534,7 @@
       {
        "zh": "他对王经理有相当的敬意，一来因为是自己的顶头上司，二来因为经理对于相关业务确实是烂熟于心，三来因为经理虽沉默寡言但又善于处理人际关系。",
        "py": "Tā duì Wáng jīnglǐ yǒu xiāngdāng de jìngyì, yì lái yīnwèi shì zìjǐ de dǐngtóu shàngsi, èr lái yīnwèi jīnglǐ duìyú xiāngguān yèwù quèshí shì lànshú yú xīn, sān lái yīnwèi jīnglǐ suī chénmò guǎyán dàn yòu shànyú chǔlǐ rénjì guānxì.",
-       "vi": "Anh ta đối với quản lý Vương có kính ý tương đương, một là vì là cấp trên trực tiếp của mình, hai là vì quản lý đối với nghiệp vụ liên quan quả thực là thuộc làu đến tận trong lòng, ba là vì quản lý tuy trầm mặc ít nói nhưng lại giỏi xử lý quan hệ con người."
+       "vi": "Anh ta đối với quản lý Vương khá kính trọng, một là vì là cấp trên trực tiếp của mình, hai là vì quản lý đối với nghiệp vụ liên quan quả thực là nắm rất rõ, ba là vì quản lý tuy trầm mặc ít nói nhưng lại giỏi xử lý quan hệ con người."
       }
      ]
     },
@@ -74548,12 +74548,12 @@
      "error": "Không trộn 一来 và 一则 trong cùng câu.",
      "zh": "这种药品一则价格高昂，二则产量较少，三则副作用明显，因此难以推广。",
      "py": "Zhèzhǒng yàopǐn yì zé jiàgé gāoáng, èr zé chǎnliàng jiào shǎo, sān zé fùzuòyòng míngxiǎn, yīncǐ nányǐ tuīguǎng.",
-     "vi": "Loại thuốc này một là giá đắt đỏ, hai là sản lượng tương đối ít, ba là tác dụng phụ rõ ràng, vì vậy khó có thể mở rộng quảng bá.",
+     "vi": "Loại thuốc này một là giá đắt đỏ, hai là sản lượng tương đối ít, ba là tác dụng phụ rõ ràng, vì vậy khó phổ biến rộng rãi.",
      "examples": [
       {
        "zh": "这种药品一则价格高昂，二则产量较少，三则副作用明显，因此难以推广。",
        "py": "Zhèzhǒng yàopǐn yì zé jiàgé gāoáng, èr zé chǎnliàng jiào shǎo, sān zé fùzuòyòng míngxiǎn, yīncǐ nányǐ tuīguǎng.",
-       "vi": "Loại thuốc này một là giá đắt đỏ, hai là sản lượng tương đối ít, ba là tác dụng phụ rõ ràng, vì vậy khó có thể mở rộng quảng bá."
+       "vi": "Loại thuốc này một là giá đắt đỏ, hai là sản lượng tương đối ít, ba là tác dụng phụ rõ ràng, vì vậy khó phổ biến rộng rãi."
       },
       {
        "zh": "排练时需要的演员比实际演出的时候要多一些，一则考察演员的表现，不合适的话就换掉；二则可以相互提出意见，完善表演；三则不上场的演员也可以做一些剧务工作。",
@@ -74758,16 +74758,16 @@
     "question": "Gần bốn phần mười vụ tranh chấp hợp đồng liên quan đến nguyên nhân chính nào?",
     "questionPinyin": "",
     "options": [
-     "Điều khoản quy định không rõ",
      "Không có hợp đồng",
-     "Tòa án quá tải"
+     "Tòa án quá tải",
+     "Điều khoản quy định không rõ"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Bản tin nêu rõ: gần bốn phần mười vụ việc liên quan đến điều khoản quy định không rõ.",
     "whyPinyin": ""
    },
@@ -74776,7 +74776,7 @@
     "titlePinyin": "hé tong bú shì yì zhāng zhǐ",
     "zh": "很多人以为，合同签了字就万事大吉；真出了事才发现，关键条款写得含糊，等于没写。合同的价值不在厚，而在清楚：谁做什么、什么时候做、做不到怎么办。这三点写明白，纠纷就少一半。契约精神也不只是“守约”，还包括签约前的诚实说明。一方明知对方误解却不澄清，即使字面上没违约，也很难说符合诚信原则。当然，合同不是万能的。语言有边界，现实会变化，所以法律才设置不可抗力、情势变更等制度，给僵硬的条款留出调整空间。任谁也不能把合同当成推卸责任的工具，反过来，也不能因为一次意外就否定全部约定。读合同的正确姿势，是先看义务，再看例外，最后看救济：出了问题是赔钱、补做，还是解约。把这三层看清，才算真正读懂了合同，也才谈得上契约精神。读懂一份合同，先看三件事：谁和谁签、签的是什么、什么时候履行。条款越具体，争议越少；但如果只写“按约定履行”，等于什么都没写。履行地点决定运费和风险，付款方式决定现金流，违约金决定违约的代价。真出了纠纷，先协商，再调解，最后才是诉讼或仲裁。打官司不是比谁声音大，而是比谁能举证。所以合同、发票、聊天记录、送货单，都别随手删。",
     "py": "hěn duō rén yǐ wéi， hé tong qiān le zì jiù wàn shì dà jí； zhēn chū liǎo shì cái fā xiàn， guān jiàn tiáo kuǎn xiě de hán hú， děng yú méi xiě。 hé tong de jià zhí bú zài hòu， ér zài qīng chu： shuí zuò shén me、 shén me shí hou zuò、 zuò bú dào zěn me bàn。 zhè sān diǎn xiě míng bai， jiū fēn jiù shǎo yí bàn。 qì yuē jīng shén yě bù zhǐ shì “shǒu yuē”， hái bāo kuò qiān yuē qián de chéng shí shuō míng。 yì fāng míng zhī duì fāng wù jiě què bù chéng qīng， jí shǐ zì miàn shàng méi wéi yuē， yě hěn nán shuō fú hé chéng xìn yuán zé。 dāng rán， hé tong bú shì wàn néng de。 yǔ yán yǒu biān jiè， xiàn shí huì biàn huà， suǒ yǐ fǎ lǜ cái shè zhì bù kě kàng lì、 qíng shì biàn gēng děng zhì dù， gěi jiāng yìng de tiáo kuǎn liú chū tiáo zhěng kōng jiān。 rèn shuí yě bù néng bǎ hé tong dàng chéng tuī xiè zé rèn de gōng jù， fǎn guò lái， yě bù néng yīn wèi yí cì yì wài jiù fǒu dìng quán bù yuē dìng。 dú hé tong de zhèng què zī shì， shì xiān kàn yì wù， zài kàn lì wài， zuì hòu kàn jiù jì： chū le wèn tí shì péi qián、 bǔ zuò， hái shì jiě yuē。 bǎ zhè sān céng kàn qīng， cái suàn zhēn zhèng dú dǒng le hé tong， yě cái tán de shàng qì yuē jīng shén。 dú dǒng yí fèn hé tong， xiān kàn sān jiàn shì： shuí hé shuí qiān、 qiān de shì shén me、 shén me shí hou lǚ xíng。 tiáo kuǎn yuè jù tǐ， zhēng yì yuè shǎo； dàn rú guǒ zhǐ xiě “àn yuē dìng lǚ xíng”， děng yú shén me dōu méi xiě。 lǚ xíng dì diǎn jué dìng yùn fèi hé fēng xiǎn， fù kuǎn fāng shì jué dìng xiàn jīn liú， wéi yuē jīn jué dìng wéi yuē de dài jià。 zhēn chū le jiū fēn， xiān xié shāng， zài tiáo jiě， zuì hòu cái shì sù sòng huò zhòng cái。 dǎ guān sī bú shì bǐ shuí shēng yīn dà， ér shì bǐ shuí néng jǔ zhèng。 suǒ yǐ hé tong、 fā piào、 liáo tiān jì lù、 sòng huò dān， dōu bié suí shǒu shān。",
-    "vi": "Nhiều người tưởng hợp đồng ký xong là xong mọi việc; đến khi thật sự xảy ra chuyện mới thấy điều khoản then chốt viết mơ hồ thì coi như không viết. Giá trị của hợp đồng không ở chỗ dày, mà ở chỗ rõ: ai làm gì, khi nào làm, không làm được thì sao. Ba điểm này viết rõ, tranh chấp giảm một nửa. Tinh thần hợp đồng cũng không chỉ là “giữ đúng lời hứa”, mà còn gồm việc giải thích trung thực trước khi ký. Một bên biết rõ bên kia hiểu nhầm mà không làm rõ, dù trên mặt chữ không vi phạm, cũng khó nói là phù hợp nguyên tắc thiện chí. Dĩ nhiên hợp đồng không vạn năng. Ngôn ngữ có biên giới, thực tế sẽ thay đổi, nên pháp luật mới đặt ra chế định bất khả kháng, thay đổi hoàn cảnh để chừa khoảng điều chỉnh cho điều khoản cứng nhắc. Bất kể ai cũng không thể coi hợp đồng là công cụ đẩy trách nhiệm, ngược lại, cũng không thể vì một lần bất ngờ mà phủ định toàn bộ thỏa thuận. Tư thế đúng khi đọc hợp đồng là xem nghĩa vụ trước, rồi xem ngoại lệ, cuối cùng xem cứu trợ: có chuyện thì đền tiền, làm bù, hay chấm dứt. Nhìn rõ ba lớp này mới thật sự hiểu hợp đồng, cũng mới nói được đến tinh thần hợp đồng.Đọc hiểu một hợp đồng, trước hết xem ba việc: ai ký với ai, ký cái gì, khi nào thực hiện. Điều khoản càng cụ thể, tranh chấp càng ít; nhưng nếu chỉ ghi “thực hiện theo thỏa thuận” thì bằng như không viết gì. Địa điểm thực hiện quyết định chi phí vận chuyển và rủi ro, phương thức thanh toán quyết định dòng tiền, tiền phạt vi phạm quyết định cái giá của việc vi phạm. Khi thật sự có tranh chấp, trước hết thương lượng, rồi hòa giải, cuối cùng mới là tố tụng hoặc trọng tài. Kiện nhau không phải so ai nói to hơn, mà so ai đưa được chứng cứ. Nên hợp đồng, hóa đơn, lịch sử trò chuyện, phiếu giao hàng, đều đừng xóa tùy tiện.",
+    "vi": "Nhiều người tưởng hợp đồng ký xong là xong mọi việc; đến khi thật sự xảy ra chuyện mới thấy điều khoản then chốt viết mơ hồ thì coi như không viết. Giá trị của hợp đồng không ở chỗ dày, mà ở chỗ rõ: ai làm gì, khi nào làm, không làm được thì sao. Ba điểm này viết rõ, tranh chấp giảm một nửa. Tinh thần hợp đồng cũng không chỉ là “giữ đúng lời hứa”, mà còn gồm việc giải thích trung thực trước khi ký. Một bên biết rõ bên kia hiểu nhầm mà không làm rõ, dù trên mặt chữ không vi phạm, cũng khó nói là phù hợp nguyên tắc thiện chí. Dĩ nhiên hợp đồng không vạn năng. Ngôn ngữ có biên giới, thực tế sẽ thay đổi, nên pháp luật mới đặt ra chế định bất khả kháng, thay đổi hoàn cảnh để chừa khoảng điều chỉnh cho điều khoản cứng nhắc. Bất kể ai cũng không thể coi hợp đồng là công cụ đẩy trách nhiệm, ngược lại, cũng không thể vì một lần bất ngờ mà phủ định toàn bộ thỏa thuận. Tư thế đúng khi đọc hợp đồng là xem nghĩa vụ trước, rồi xem ngoại lệ, cuối cùng xem cứu trợ: có chuyện thì đền tiền, làm bù, hay chấm dứt. Nhìn rõ ba lớp này mới thật sự hiểu hợp đồng, cũng mới nói được đến tinh thần hợp đồng. Đọc hiểu một hợp đồng, trước hết xem ba việc: ai ký với ai, ký cái gì, khi nào thực hiện. Điều khoản càng cụ thể, tranh chấp càng ít; nhưng nếu chỉ ghi “thực hiện theo thỏa thuận” thì bằng như không viết gì. Địa điểm thực hiện quyết định chi phí vận chuyển và rủi ro, phương thức thanh toán quyết định dòng tiền, tiền phạt vi phạm quyết định cái giá của việc vi phạm. Khi thật sự có tranh chấp, trước hết thương lượng, rồi hòa giải, cuối cùng mới là tố tụng hoặc trọng tài. Kiện nhau không phải so ai nói to hơn, mà so ai đưa được chứng cứ. Nên hợp đồng, hóa đơn, lịch sử trò chuyện, phiếu giao hàng, đều đừng xóa tùy tiện.",
     "viPinyin": ""
    },
    "recall": [
@@ -74815,21 +74815,21 @@
     [
      "Ba điểm cần viết rõ là gì?",
      [
+      "Tên, tuổi, địa chỉ",
       "Ai làm gì, khi nào, không làm được thì sao",
-      "Giá, màu, kích thước",
-      "Tên, tuổi, địa chỉ"
+      "Giá, màu, kích thước"
      ],
-     0,
+     1,
      "Bài đọc liệt kê đúng ba điểm này."
     ],
     [
      "Vì sao pháp luật có chế định bất khả kháng?",
      [
-      "Vì ngôn ngữ có biên giới và thực tế thay đổi",
       "Vì muốn kéo dài vụ kiện",
-      "Vì bên yếu luôn đúng"
+      "Vì bên yếu luôn đúng",
+      "Vì ngôn ngữ có biên giới và thực tế thay đổi"
      ],
-     0,
+     2,
      "Bài đọc giải thích ngay sau câu “合同不是万能的”."
     ],
     [
@@ -74845,11 +74845,11 @@
     [
      "Bài đọc KHÔNG khẳng định điều nào?",
      [
+      "Cần xem cả ngoại lệ",
       "Ký hợp đồng là xong mọi việc",
-      "Cần giải thích trung thực trước khi ký",
-      "Cần xem cả ngoại lệ"
+      "Cần giải thích trung thực trước khi ký"
      ],
-     0,
+     1,
      "Bài đọc phản bác chính quan niệm này."
     ]
    ],
@@ -76603,7 +76603,7 @@
      "title": "多重转折复句",
      "category": "句子的类型",
      "subcategory": "多重复句",
-     "note": "多重转折复句 gồm nhiều lớp chuyển ngoặt lồng nhau (ví dụ 虽然…但…). Ví dụ 1: tuy nhiệt độ thấp đẩy chậm đưa ra thị trường, nhưng sản lượng tăng. Ví dụ 2 chồng ba lớp: tuy nhớ rõ là nhẫn kim cương, dù cô ta phủ nhận nói chỉ là nhẫn vàng, và ảnh cũng chứng minh, nhưng tôi vẫn không muốn thừa nhận mình nhớ nhầm.",
+     "note": "多重转折复句 gồm nhiều lớp chuyển ngoặt lồng nhau (ví dụ 虽然…但…). Ví dụ 1: tuy vì nhiệt độ thấp nên dưa hấu ra thị trường muộn hơn, nhưng sản lượng tăng. Ví dụ 2 chồng ba lớp: tuy nhớ rõ là nhẫn kim cương, dù cô ta phủ nhận nói chỉ là nhẫn vàng, và ảnh cũng chứng minh, nhưng tôi vẫn không muốn thừa nhận mình nhớ nhầm.",
      "usage": "Chuyển ngoặt nhiều tầng: 虽然…但…, 然而…, 不过….",
      "error": "Không dùng quá nhiều 但是 liên tiếp; cần đa dạng liên từ và giữ rõ tầng.",
      "zh": "今年虽然因为气温低，西瓜上市的时间推迟了，但总产量同比增长了近二成。",
@@ -76835,8 +76835,8 @@
     "title": "翻译是第二次写作",
     "titlePinyin": "fān yì shì dì èr cì xiě zuò",
     "zh": "有人把翻译想成换词：把中文词换成外文词，一一对应，就算完成。真做起来才知道，语言不是标签，词与词之间很少完全等值。一个“缘”字，包含机遇、关系、命运，任何单一译法都只取一角。于是译者要判断：这里该直译保留陌生感，还是意译让读者顺畅？该把原文拉向读者（归化），还是把读者推向原文（异化）？两种选择都有代价。归化读起来舒服，却可能抹平文化差异；异化保留了异质感，却可能让读者停在门外。好的译者在两者之间来回移动，而不是死守一端。更麻烦的是语气：同一句“随你”，可以是宽容，也可以是不耐烦，译文若只译字面，就把态度丢了。所以翻译不是转换语言，而是重建语境。译者既要对作者负责，也要对读者负责；这两份责任常常冲突，而翻译的艺术，就长在冲突的缝隙里。翻译的难处，常常不在句子，而在词。同一个词，在源语里是中性，到了目标语可能变成贬义；同一个成语，直译过去读者看不懂，意译过来又丢了形象。这时候要先确定语境义，再决定保留什么、舍弃什么。术语要统一：同一个概念，全书只能有一种译法。误译和漏译，多数不是因为外语不好，而是因为没读懂上下文。",
-    "py": "yǒu rén bǎ fān yì xiǎng chéng huàn cí： bǎ zhōng wén cí huàn chéng wài wén cí， yì yí duì yìng， jiù suàn wán chéng。 zhēn zuò qǐ lái cái zhī dao， yǔ yán bú shì biāo qiān， cí yǔ cí zhī jiān hěn shǎo wán quán děng zhí。 yí gè “yuán” zì， bāo hán jī yù、 guān xì、 mìng yùn， rèn hé dān yí yì fǎ dōu zhǐ qǔ yì jiǎo。 yú shì yì zhě yào pàn duàn： zhè lǐ gāi zhí yì bǎo liú mò shēng gǎn， hái shì yì yì ràng dú zhě shùn chàng？ gāi bǎ yuán wén lā xiàng dú zhě （guī huà）， hái shì bǎ dú zhě tuī xiàng yuán wén （yì huà）？ liǎng zhǒng xuǎn zé dōu yǒu dài jià。 guī huà dú qǐ lái shū fú， què kě néng mǒ píng wén huà chā yì； yì huà bǎo liú le yì zhì gǎn， què kě néng ràng dú zhě tíng zài mén wài。 hǎo de yì zhě zài liǎng zhě zhī jiān lái huí yí dòng， ér bú shì sǐ shǒu yì duān。 gèng má fán de shì yǔ qì： tóng yí jù “suí nǐ”， kě yǐ shì kuān róng， yě kě yǐ shì bú nài fán， yì wén ruò zhǐ yì zì miàn， jiù bǎ tài dù diū le。 suǒ yǐ fān yì bú shì zhuǎn huàn yǔ yán， ér shì chóng jiàn yǔ jìng。 yì zhě jì yào duì zuò zhě fù zé， yě yào duì dú zhě fù zé； zhè liǎng fèn zé rèn cháng cháng chōng tū， ér fān yì de yì shù， jiù zhǎng zài chōng tū de fèng xì lǐ。 fān yì de nán chǔ， cháng cháng bú zài jù zi， ér zài cí。 tóng yí gè cí， zài yuán yǔ lǐ shì zhōng xìng， dào le mù biāo yǔ kě néng biàn chéng biǎn yì； tóng yí gè chéng yǔ， zhí yì guò qù dú zhě kàn bù dǒng， yì yì guò lái yòu diū le xíng xiàng。 zhè shí hou yào xiān què dìng yǔ jìng yì， zài jué dìng bǎo liú shén me、 shě qì shén me。 shù yǔ yào tǒng yī： tóng yí gè gài niàn， quán shū zhǐ néng yǒu yì zhǒng yì fǎ。 wù yì hé lòu yì， duō shù bú shì yīn wèi wài yǔ bù hǎo， ér shì yīn wèi méi dú dǒng shàng xià wén。",
-    "vi": "Có người nghĩ dịch là đổi từ: đổi từ tiếng Trung sang từ tiếng nước ngoài, đối chiếu một một là xong. Làm thật mới biết, ngôn ngữ không phải nhãn dán, giữa các từ hiếm khi hoàn toàn tương đương. Một chữ “duyên” gồm cơ hội, quan hệ, vận mệnh, mọi cách dịch đơn lẻ chỉ lấy một góc. Vì thế dịch giả phải phán đoán: chỗ này nên dịch thẳng để giữ sự lạ, hay dịch thoát ý để người đọc trôi chảy? Nên kéo nguyên văn về phía người đọc (quy hóa), hay đẩy người đọc về phía nguyên văn (dị hóa)? Cả hai lựa chọn đều có giá. Quy hóa đọc dễ chịu, nhưng có thể san phẳng khác biệt văn hóa; dị hóa giữ được cảm giác lạ, nhưng có thể khiến người đọc đứng ngoài cửa. Dịch giả giỏi di chuyển qua lại giữa hai bên, chứ không cố thủ một đầu. Rắc rối hơn là ngữ khí: cùng một câu “tùy anh”, có thể là bao dung, cũng có thể là sốt ruột, bản dịch nếu chỉ dịch mặt chữ thì đánh mất thái độ. Vì vậy dịch không phải chuyển đổi ngôn ngữ, mà là tái dựng ngữ cảnh. Dịch giả vừa phải chịu trách nhiệm với tác giả, vừa phải chịu trách nhiệm với người đọc; hai trách nhiệm này thường xung đột, và nghệ thuật dịch nằm ngay trong khe hở của xung đột ấy.Chỗ khó của dịch thuật thường không nằm ở câu, mà ở từ. Cùng một từ, trong ngôn ngữ nguồn là trung tính, sang ngôn ngữ đích có thể thành nghĩa chê; cùng một thành ngữ, dịch thẳng thì người đọc không hiểu, dịch ý thì lại mất hình ảnh. Lúc đó phải xác định nghĩa trong ngữ cảnh trước, rồi quyết định giữ gì, bỏ gì. Thuật ngữ phải thống nhất: cùng một khái niệm, cả cuốn sách chỉ được có một cách dịch. Dịch sai và dịch sót phần nhiều không phải vì ngoại ngữ kém, mà vì chưa hiểu rõ ngữ cảnh.",
+    "py": "yǒu rén bǎ fān yì xiǎng chéng huàn cí： bǎ zhōng wén cí huàn chéng wài wén cí， yì yí duì yìng， jiù suàn wán chéng。 zhēn zuò qǐ lái cái zhī dao， yǔ yán bú shì biāo qiān， cí yǔ cí zhī jiān hěn shǎo wán quán děng zhí。 yí gè “yuán” zì， bāo hán jī yù、 guān xì、 mìng yùn， rèn hé dān yí yì fǎ dōu zhǐ qǔ yì jiǎo。 yú shì yì zhě yào pàn duàn： zhè lǐ gāi zhí yì bǎo liú mò shēng gǎn， hái shì yì yì ràng dú zhě shùn chàng？ gāi bǎ yuán wén lā xiàng dú zhě （guī huà）， hái shì bǎ dú zhě tuī xiàng yuán wén （yì huà）？ liǎng zhǒng xuǎn zé dōu yǒu dài jià。 guī huà dú qǐ lái shū fú， què kě néng mǒ píng wén huà chā yì； yì huà bǎo liú le yì zhì gǎn， què kě néng ràng dú zhě tíng zài mén wài。 hǎo de yì zhě zài liǎng zhě zhī jiān lái huí yí dòng， ér bú shì sǐ shǒu yì duān。 gèng má fán de shì yǔ qì： tóng yí jù “suí nǐ”， kě yǐ shì kuān róng， yě kě yǐ shì bú nài fán， yì wén ruò zhǐ yì zì miàn， jiù bǎ tài dù diū le。 suǒ yǐ fān yì bú shì zhuǎn huàn yǔ yán， ér shì chóng jiàn yǔ jìng。 yì zhě jì yào duì zuò zhě fù zé， yě yào duì dú zhě fù zé； zhè liǎng fèn zé rèn cháng cháng chōng tū， ér fān yì de yì shù， jiù zhǎng zài chōng tū de fèng xì lǐ。 fān yì de nán chù， cháng cháng bú zài jù zi， ér zài cí。 tóng yí gè cí， zài yuán yǔ lǐ shì zhōng xìng， dào le mù biāo yǔ kě néng biàn chéng biǎn yì； tóng yí gè chéng yǔ， zhí yì guò qù dú zhě kàn bù dǒng， yì yì guò lái yòu diū le xíng xiàng。 zhè shí hou yào xiān què dìng yǔ jìng yì， zài jué dìng bǎo liú shén me、 shě qì shén me。 shù yǔ yào tǒng yī： tóng yí gè gài niàn， quán shū zhǐ néng yǒu yì zhǒng yì fǎ。 wù yì hé lòu yì， duō shù bú shì yīn wèi wài yǔ bù hǎo， ér shì yīn wèi méi dú dǒng shàng xià wén。",
+    "vi": "Có người nghĩ dịch là đổi từ: đổi từ tiếng Trung sang từ tiếng nước ngoài, đối chiếu một một là xong. Làm thật mới biết, ngôn ngữ không phải nhãn dán, giữa các từ hiếm khi hoàn toàn tương đương. Một chữ “duyên” gồm cơ hội, quan hệ, vận mệnh, mọi cách dịch đơn lẻ chỉ lấy một góc. Vì thế dịch giả phải phán đoán: chỗ này nên dịch thẳng để giữ sự lạ, hay dịch thoát ý để người đọc trôi chảy? Nên kéo nguyên văn về phía người đọc (quy hóa), hay đẩy người đọc về phía nguyên văn (dị hóa)? Cả hai lựa chọn đều có giá. Quy hóa đọc dễ chịu, nhưng có thể san phẳng khác biệt văn hóa; dị hóa giữ được cảm giác lạ, nhưng có thể khiến người đọc đứng ngoài cửa. Dịch giả giỏi di chuyển qua lại giữa hai bên, chứ không cố thủ một đầu. Rắc rối hơn là ngữ khí: cùng một câu “tùy anh”, có thể là bao dung, cũng có thể là sốt ruột, bản dịch nếu chỉ dịch mặt chữ thì đánh mất thái độ. Vì vậy dịch không phải chuyển đổi ngôn ngữ, mà là tái dựng ngữ cảnh. Dịch giả vừa phải chịu trách nhiệm với tác giả, vừa phải chịu trách nhiệm với người đọc; hai trách nhiệm này thường xung đột, và nghệ thuật dịch nằm ngay trong khe hở của xung đột ấy. Chỗ khó của dịch thuật thường không nằm ở câu, mà ở từ. Cùng một từ, trong ngôn ngữ nguồn là trung tính, sang ngôn ngữ đích có thể thành nghĩa chê; cùng một thành ngữ, dịch thẳng thì người đọc không hiểu, dịch ý thì lại mất hình ảnh. Lúc đó phải xác định nghĩa trong ngữ cảnh trước, rồi quyết định giữ gì, bỏ gì. Thuật ngữ phải thống nhất: cùng một khái niệm, cả cuốn sách chỉ được có một cách dịch. Dịch sai và dịch sót phần nhiều không phải vì ngoại ngữ kém, mà vì chưa hiểu rõ ngữ cảnh.",
     "viPinyin": ""
    },
    "recall": [
@@ -76865,21 +76865,21 @@
     [
      "Theo bài, vì sao dịch không thể đổi từ một một?",
      [
+      "Vì người đọc lười",
       "Vì từ giữa hai ngôn ngữ hiếm khi hoàn toàn tương đương",
-      "Vì từ điển không đủ",
-      "Vì người đọc lười"
+      "Vì từ điển không đủ"
      ],
-     0,
+     1,
      "Bài đọc nêu rõ ngay đoạn đầu."
     ],
     [
      "Ví dụ “缘” cho thấy điều gì?",
      [
-      "Một từ có thể gồm nhiều tầng nghĩa",
       "Tiếng Trung khó hơn",
-      "Không nên dịch"
+      "Không nên dịch",
+      "Một từ có thể gồm nhiều tầng nghĩa"
      ],
-     0,
+     2,
      "Bài đọc phân tích các tầng nghĩa của “duyên”."
     ],
     [
@@ -76895,21 +76895,21 @@
     [
      "Điền từ: 翻译不是转换语言，而是重建___。",
      [
+      "词汇",
       "语境",
-      "语法",
-      "词汇"
+      "语法"
      ],
-     0,
+     1,
      "Đây là câu kết luận của bài."
     ],
     [
      "Theo bài, nghệ thuật dịch nằm ở đâu?",
      [
-      "Trong khe hở giữa hai trách nhiệm",
       "Trong từ điển lớn",
-      "Trong việc dịch thật nhanh"
+      "Trong việc dịch thật nhanh",
+      "Trong khe hở giữa hai trách nhiệm"
      ],
-     0,
+     2,
      "Câu cuối của bài đọc."
     ]
    ],
@@ -77310,7 +77310,7 @@
     [
      "X40-85",
      "平行文本",
-     "píngxíng wéntǐ",
+     "píngxíng wénběn",
      "văn bản song song"
     ],
     [
@@ -77587,7 +77587,7 @@
      "9642",
      "唯",
      "wéi",
-     "chỉ; một mình; -ism (trong tiếng Trung, một tiền tố, thường kết hợp với hậu tố như 主義|主义[zhu3 yi4] hoặc 論|论[lun4], ví dụ 唯理論|唯理论[wei2 li3 lun4], chủ nghĩa duy lý)"
+     "chỉ, duy nhất"
     ],
     [
      "8411",
@@ -77677,7 +77677,7 @@
      "9333",
      "泰斗",
      "tàidǒu",
-     "(viết tắt của 泰山北斗[Tai4 Shan1 Bei3 dou3]) nhân vật kiệt xuất; cây đại thụ; người được tôn kính"
+     "bậc thầy, người lỗi lạc"
     ],
     [
      "X40-60",
@@ -77749,7 +77749,7 @@
      "10984",
      "琢磨",
      "zuómo",
-     "suy ngẫm; ngẫm nghĩ; suy nghĩ thấu đáo; phát âm ở Đài Loan [zhuo2 mo2]"
+     "suy ngẫm, cân nhắc"
     ]
    ],
    "wordSources": [
@@ -78676,7 +78676,7 @@
       },
       {
        "zh": "他非常热衷于人体研究，因为在研究中不但可以获得新知识，而且还能对自己的身体状况有更深入的了解。",
-       "py": "Tā fēicháng rèzhōng yú réntǐ yánjiū, yīnwèi zài yánjiū zhōng bùdàn kěyǐ huòdé xīn zhīshì, érqiě hái néng duì zìjǐ de shēntǐ zhuàngkuàng yǒu gèng shēnrù de liǎojiě.",
+       "py": "Tā fēicháng rèzhōng yú réntǐ yánjiū, yīnwèi zài yánjiū zhōng bùdàn kěyǐ huòdé xīn zhīshi, érqiě hái néng duì zìjǐ de shēntǐ zhuàngkuàng yǒu gèng shēnrù de liǎojiě.",
        "vi": "Anh ta vô cùng say mê nghiên cứu cơ thể người, vì trong nghiên cứu không những có thể đạt được kiến thức mới, hơn nữa còn có thể về tình trạng cơ thể của bản thân có hiểu biết sâu hơn."
       }
      ]
@@ -78877,16 +78877,16 @@
     "question": "Nghiên cứu sinh nên ghi lại gì khi dùng cơ sở dữ liệu?",
     "questionPinyin": "",
     "options": [
+     "Không cần ghi gì",
      "Từ khóa tra cứu, ngày tra cứu và tên cơ sở dữ liệu",
-     "Chỉ ghi tên tác giả",
-     "Không cần ghi gì"
+     "Chỉ ghi tên tác giả"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Thư viện nêu rõ ba thứ cần ghi: từ khóa, ngày tra cứu và tên cơ sở dữ liệu.",
     "whyPinyin": ""
    },
@@ -78895,7 +78895,7 @@
     "titlePinyin": "cóng yì duī zī liào dào yí fèn bào gào",
     "zh": "做研究的人常有一种错觉：资料越多，报告越好写。实际情况往往相反。资料堆在桌上，没有分类，没有核实，写的时候只会更乱。整理的第一步不是抄，而是问：这条资料回答哪个问题？回答不了问题的资料，再精彩也要放下。第二步是分层：一手资料（访谈、原始数据、档案）和二手资料（论文、报道、综述）的可信度不同，用法也不同。第三步是核实：同一件事，至少找两个独立来源；如果两个来源其实抄自同一篇报道，那只能算一个。假设你只有三个月、一个人、没有经费，那么题目就必须缩到能完成的范围；而且方法要写清楚，让别人能重复。因果也要小心：两个数字一起上升，不等于一个导致另一个。报告的价值，不在于堆了多少材料，而在于每一步都能被追问，也都能回答。研究方法不是装饰。抽样方式决定样本能不能代表总体；样本量太小，结论就容易被偶然性推翻。信度问的是“重复测一次，结果稳不稳”，效度问的是“测的到底是不是想测的东西”。数据分析也一样：相关分析能告诉你两个变量一起变，回归分析才尝试解释它们怎么变。方法写不清楚，读者就无法判断结论能不能信。",
     "py": "zuò yán jiū de rén cháng yǒu yì zhǒng cuò jué： zī liào yuè duō， bào gào yuè hǎo xiě。 shí jì qíng kuàng wǎng wǎng xiāng fǎn。 zī liào duī zài zhuō shàng， méi yǒu fēn lèi， méi yǒu hé shí， xiě de shí hou zhǐ huì gèng luàn。 zhěng lǐ de dì yí bù bú shì chāo， ér shì wèn： zhè tiáo zī liào huí dá nǎ ge wèn tí？ huí dá bù liǎo wèn tí de zī liào， zài jīng cǎi yě yào fàng xià。 dì èr bù shì fēn céng： yì shǒu zī liào （fǎng tán、 yuán shǐ shù jù、 dàng àn） hé èr shǒu zī liào （lùn wén、 bào dào、 zōng shù） de kě xìn dù bù tóng， yòng fǎ yě bù tóng。 dì sān bù shì hé shí： tóng yí jiàn shì， zhì shǎo zhǎo liǎng gè dú lì lái yuán； rú guǒ liǎng gè lái yuán qí shí chāo zì tóng yì piān bào dào， nà zhǐ néng suàn yí gè。 jiǎ shè nǐ zhǐ yǒu sān gè yuè、 yí gè rén、 méi yǒu jīng fèi， nà me tí mù jiù bì xū suō dào néng wán chéng de fàn wéi； ér qiě fāng fǎ yào xiě qīng chu， ràng bié rén néng chóng fù。 yīn guǒ yě yào xiǎo xīn： liǎng gè shù zì yì qǐ shàng shēng， bù děng yú yí gè dǎo zhì lìng yí gè。 bào gào de jià zhí， bú zài yú duī le duō shǎo cái liào， ér zài yú měi yí bù dōu néng bèi zhuī wèn， yě dōu néng huí dá。 yán jiū fāng fǎ bú shì zhuāng shì。 chōu yàng fāng shì jué dìng yàng běn néng bù néng dài biǎo zǒng tǐ； yàng běn liàng tài xiǎo， jié lùn jiù róng yì bèi ǒu rán xìng tuī fān。 xìn dù wèn de shì “chóng fù cè yí cì， jié guǒ wěn bù wěn”， xiào dù wèn de shì “cè de dào dǐ shì bú shì xiǎng cè de dōng xi”。 shù jù fēn xī yě yí yàng： xiāng guān fēn xī néng gào sù nǐ liǎng gè biàn liàng yì qǐ biàn， huí guī fēn xī cái cháng shì jiě shì tā men zěn me biàn。 fāng fǎ xiě bù qīng chu， dú zhě jiù wú fǎ pàn duàn jié lùn néng bù néng xìn。",
-    "vi": "Người làm nghiên cứu thường có ảo giác: tư liệu càng nhiều, báo cáo càng dễ viết. Thực tế thường ngược lại. Tư liệu chất đống trên bàn, không phân loại, không kiểm chứng, lúc viết chỉ càng rối. Bước đầu của sắp xếp không phải chép, mà là hỏi: tư liệu này trả lời câu hỏi nào? Tư liệu không trả lời được câu hỏi, dù hay đến đâu cũng phải gác lại. Bước thứ hai là phân tầng: tư liệu sơ cấp (phỏng vấn, dữ liệu gốc, hồ sơ lưu trữ) và tư liệu thứ cấp (luận văn, bài báo, tổng quan) có độ tin cậy khác nhau, cách dùng cũng khác. Bước thứ ba là kiểm chứng: cùng một việc, tìm ít nhất hai nguồn độc lập; nếu hai nguồn thực ra chép từ cùng một bài báo thì chỉ tính là một. Giả sử bạn chỉ có ba tháng, một người, không có kinh phí, thì đề tài phải thu hẹp đến mức làm xong được; và phương pháp phải viết rõ để người khác lặp lại được. Nhân quả cũng phải cẩn thận: hai con số cùng tăng không có nghĩa một cái gây ra cái kia. Giá trị của báo cáo không ở chỗ chất bao nhiêu tài liệu, mà ở chỗ từng bước đều có thể bị hỏi vặn và đều có thể trả lời.Phương pháp nghiên cứu không phải đồ trang trí. Cách lấy mẫu quyết định mẫu có đại diện cho tổng thể hay không; cỡ mẫu quá nhỏ thì kết luận dễ bị tính ngẫu nhiên lật ngược. Độ tin cậy hỏi “đo lại một lần nữa, kết quả có ổn định không”, độ hiệu lực hỏi “có đúng là đang đo thứ mình muốn đo không”. Phân tích dữ liệu cũng vậy: phân tích tương quan cho biết hai biến cùng thay đổi, phân tích hồi quy mới thử giải thích chúng thay đổi thế nào. Phương pháp viết không rõ, người đọc không thể đánh giá kết luận có đáng tin hay không.",
+    "vi": "Người làm nghiên cứu thường có ảo giác: tư liệu càng nhiều, báo cáo càng dễ viết. Thực tế thường ngược lại. Tư liệu chất đống trên bàn, không phân loại, không kiểm chứng, lúc viết chỉ càng rối. Bước đầu của sắp xếp không phải chép, mà là hỏi: tư liệu này trả lời câu hỏi nào? Tư liệu không trả lời được câu hỏi, dù hay đến đâu cũng phải gác lại. Bước thứ hai là phân tầng: tư liệu sơ cấp (phỏng vấn, dữ liệu gốc, hồ sơ lưu trữ) và tư liệu thứ cấp (luận văn, bài báo, tổng quan) có độ tin cậy khác nhau, cách dùng cũng khác. Bước thứ ba là kiểm chứng: cùng một việc, tìm ít nhất hai nguồn độc lập; nếu hai nguồn thực ra chép từ cùng một bài báo thì chỉ tính là một. Giả sử bạn chỉ có ba tháng, một người, không có kinh phí, thì đề tài phải thu hẹp đến mức làm xong được; và phương pháp phải viết rõ để người khác lặp lại được. Nhân quả cũng phải cẩn thận: hai con số cùng tăng không có nghĩa một cái gây ra cái kia. Giá trị của báo cáo không ở chỗ chất bao nhiêu tài liệu, mà ở chỗ từng bước đều có thể bị hỏi vặn và đều có thể trả lời. Phương pháp nghiên cứu không phải đồ trang trí. Cách lấy mẫu quyết định mẫu có đại diện cho tổng thể hay không; cỡ mẫu quá nhỏ thì kết luận dễ bị tính ngẫu nhiên lật ngược. Độ tin cậy hỏi “đo lại một lần nữa, kết quả có ổn định không”, độ hiệu lực hỏi “có đúng là đang đo thứ mình muốn đo không”. Phân tích dữ liệu cũng vậy: phân tích tương quan cho biết hai biến cùng thay đổi, phân tích hồi quy mới thử giải thích chúng thay đổi thế nào. Phương pháp viết không rõ, người đọc không thể đánh giá kết luận có đáng tin hay không.",
     "viPinyin": ""
    },
    "recall": [
@@ -78924,11 +78924,11 @@
     [
      "Bài đọc phản bác quan niệm nào?",
      [
-      "Tư liệu càng nhiều càng dễ viết",
       "Cần kiểm chứng dữ liệu",
-      "Cần ghi nguồn"
+      "Cần ghi nguồn",
+      "Tư liệu càng nhiều càng dễ viết"
      ],
-     0,
+     2,
      "Bài đọc mở đầu bằng quan niệm này rồi phản bác."
     ],
     [
@@ -78944,21 +78944,21 @@
     [
      "Hai nguồn cùng chép từ một bài báo thì tính là mấy nguồn?",
      [
+      "Ba",
       "Một",
-      "Hai",
-      "Ba"
+      "Hai"
      ],
-     0,
+     1,
      "Bài đọc nêu rõ chỉ tính một."
     ],
     [
      "Điền từ: 两个数字一起上升，不等于一个___另一个。",
      [
-      "导致",
       "超过",
-      "代替"
+      "代替",
+      "导致"
      ],
-     0,
+     2,
      "Câu cảnh báo về nhân quả trong bài."
     ],
     [
@@ -79665,7 +79665,7 @@
     [
      "X41-39",
      "归档",
-     "guīdǎng",
+     "guīdàng",
      "lưu trữ hồ sơ"
     ],
     [
@@ -80699,7 +80699,7 @@
      "多音字“论”",
      "论 đọc lùn trong 论文、论证、结论 (luận văn, lập luận, kết luận); đọc lún trong 《论语》 (Luận ngữ). Câu dưới đây dùng cả hai âm.",
      "《论语》的“论”读 lún，论文的“论”读 lùn。",
-     "《lún yǔ》 de “lùn” dú   l ú n， lùn wén de “lùn” dú   l ù n。",
+     "《lún yǔ》 de “lún” dú lún，lùn wén de “lùn” dú lùn。",
      "Chữ “luận” trong Luận ngữ đọc lún, trong luận văn đọc lùn.",
      "",
      "",
@@ -80756,7 +80756,7 @@
      "title": "时间顺序",
      "category": "语段（句群）",
      "subcategory": "",
-     "note": "时间顺序 chỉ đoạn văn sắp xếp theo trình tự thời gian: trước-sau, tuần tự các bước. Ví dụ 1 là quy trình làm đậu phụ da gói thịt (ngâm đậu phụ da, cắt miếng, trộn thịt, thêm nấm đông cô trộn đều). Ví dụ 2 kể quá trình điều chỉnh xí nghiệp (điều tra, gộp xí nghiệp, dừng xí nghiệp, điều chỉnh qua rồi chuyển lỗ thành lãi).",
+     "note": "时间顺序 chỉ đoạn văn sắp xếp theo trình tự thời gian: trước-sau, tuần tự các bước. Ví dụ 1 là quy trình làm đậu phụ da gói thịt (ngâm đậu phụ da, cắt miếng, trộn thịt, thêm nấm đông cô trộn đều). Ví dụ 2 kể quá trình điều chỉnh xí nghiệp (điều tra, gộp xí nghiệp, dừng xí nghiệp, sau điều chỉnh, chuyển lỗ thành lãi).",
      "usage": "Đoạn văn theo thời gian: dùng 首先/接着/随后/最后, sắp xếp trước-sau.",
      "error": "Không trộn mốc thời gian; tránh nhảy cóc thời gian mà không có dấu hiệu.",
      "zh": "豆腐皮包肉的制作程序如下：取豆腐皮一袋用温水泡软，切成两个饺子皮大小的方块备用。将肉末用姜末、葱花、盐、味精、鸡蛋和好，再将几只冬菇泡软、切碎，放入肉末中拌匀。",
@@ -80963,16 +80963,16 @@
     "question": "Diễn giả khuyên hỏi mấy câu sau khi viết xong một đoạn lập luận?",
     "questionPinyin": "",
     "options": [
-     "Ba câu",
      "Năm câu",
-     "Một câu"
+     "Một câu",
+     "Ba câu"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Diễn giả nêu ba câu hỏi: luận cứ có ủng hộ luận điểm, có phản ví dụ, kết luận có vượt phạm vi chứng cứ.",
     "whyPinyin": ""
    },
@@ -80981,7 +80981,7 @@
     "titlePinyin": "lùn zhèng bú shì chǎo jià",
     "zh": "论证的目的不是压倒对方，而是让一个判断变得可以检验。所以第一步不是找证据，而是把话说清楚：你到底主张什么？在什么范围内主张？如果主张是“短视频一律有害”，那只需一个反例就能推翻；如果主张是“长时间使用与睡眠不足相关”，讨论才有意义。第二步才是找论据，而且要找最强的那种：能直接支持、来源可靠、可以被别人复核。第三步是自我攻击：主动找出对自己最不利的反例，看看结论还站不站得住。很多人怕这一步，其实这一步才是论证的分水岭。最后要区分三种关系：相关、因果和因果方向。两个变量一起变化，只能说明相关；要说因果，至少需要时间顺序、排除干扰、机制解释。论证的说服力，不来自音量，而来自它经得起追问：每一个前提都能摊开，每一步推理都能重走。论证的第一步，是把论题说清楚。论题太宽，什么都能扯；太窄，又证明不了什么。第二步是分清条件和结论：充分条件保证“有它就行”，必要条件只说“没它不行”，两者不能互换。第三步是检查反驳：如果对方举出一个反例，你的结论就要缩小范围，而不是假装没看见。还要小心相关关系：两个变量一起变，可能是第三个变量在背后起作用，这就是混淆变量。承认局限，不会削弱论证，反而让论证更可信。",
     "py": "lùn zhèng de mù dì bú shì yā dǎo duì fāng， ér shì ràng yí gè pàn duàn biàn de kě yǐ jiǎn yàn。 suǒ yǐ dì yí bù bú shì zhǎo zhèng jù， ér shì bǎ huà shuō qīng chu： nǐ dào dǐ zhǔ zhāng shén me？ zài shén me fàn wéi nèi zhǔ zhāng？ rú guǒ zhǔ zhāng shì “duǎn shì pín yí lǜ yǒu hài”， nà zhǐ xū yí gè fǎn lì jiù néng tuī fān； rú guǒ zhǔ zhāng shì “zhǎng shí jiān shǐ yòng yǔ shuì mián bù zú xiāng guān”， tǎo lùn cái yǒu yì yì。 dì èr bù cái shì zhǎo lùn jù， ér qiě yào zhǎo zuì qiáng de nà zhǒng： néng zhí jiē zhī chí、 lái yuán kě kào、 kě yǐ bèi bié rén fù hé。 dì sān bù shì zì wǒ gōng jī： zhǔ dòng zhǎo chū duì zì jǐ zuì bú lì de fǎn lì， kàn kàn jié lùn hái zhàn bú zhàn de zhù。 hěn duō rén pà zhè yí bù， qí shí zhè yí bù cái shì lùn zhèng de fēn shuǐ lǐng。 zuì hòu yào qū fēn sān zhǒng guān xì： xiāng guān、 yīn guǒ hé yīn guǒ fāng xiàng。 liǎng gè biàn liàng yì qǐ biàn huà， zhǐ néng shuō míng xiāng guān； yào shuō yīn guǒ， zhì shǎo xū yào shí jiān shùn xù、 pái chú gān rǎo、 jī zhì jiě shì。 lùn zhèng de shuō fú lì， bù lái zì yīn liàng， ér lái zì tā jīng de qǐ zhuī wèn： měi yí gè qián tí dōu néng tān kāi， měi yí bù tuī lǐ dōu néng zhòng zǒu。 lùn zhèng de dì yí bù， shì bǎ lùn tí shuō qīng chu。 lùn tí tài kuān， shén me dōu néng chě； tài zhǎi， yòu zhèng míng bù liǎo shén me。 dì èr bù shì fēn qīng tiáo jiàn hé jié lùn： chōng fèn tiáo jiàn bǎo zhèng “yǒu tā jiù xíng”， bì yào tiáo jiàn zhǐ shuō “méi tā bù xíng”， liǎng zhě bù néng hù huàn。 dì sān bù shì jiǎn chá fǎn bó： rú guǒ duì fāng jǔ chū yí gè fǎn lì， nǐ de jié lùn jiù yào suō xiǎo fàn wéi， ér bú shì jiǎ zhuāng méi kàn jiàn。 hái yào xiǎo xīn xiāng guān guān xì： liǎng gè biàn liàng yì qǐ biàn， kě néng shì dì sān gè biàn liàng zài bèi hòu qǐ zuò yòng， zhè jiù shì hùn xiáo biàn liàng。 chéng rèn jú xiàn， bú huì xuē ruò lùn zhèng， fǎn ér ràng lùn zhèng gèng kě xìn。",
-    "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được.Bước đầu của lập luận là nói rõ luận đề. Luận đề quá rộng thì cái gì cũng kéo vào được; quá hẹp thì lại chẳng chứng minh được gì. Bước hai là phân biệt điều kiện và kết luận: điều kiện đủ bảo đảm “có nó là được”, điều kiện cần chỉ nói “không có nó thì không được”, hai thứ không thể thay thế nhau. Bước ba là kiểm tra phản bác: nếu đối phương nêu một phản ví dụ, kết luận của bạn phải thu hẹp phạm vi, chứ không phải giả vờ không thấy. Còn phải cẩn thận với quan hệ tương quan: hai biến cùng thay đổi có thể do biến thứ ba đứng sau tác động, đó là biến gây nhiễu. Thừa nhận hạn chế không làm lập luận yếu đi, mà còn làm nó đáng tin hơn.",
+    "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được. Bước đầu của lập luận là nói rõ luận đề. Luận đề quá rộng thì cái gì cũng kéo vào được; quá hẹp thì lại chẳng chứng minh được gì. Bước hai là phân biệt điều kiện và kết luận: điều kiện đủ bảo đảm “có nó là được”, điều kiện cần chỉ nói “không có nó thì không được”, hai thứ không thể thay thế nhau. Bước ba là kiểm tra phản bác: nếu đối phương nêu một phản ví dụ, kết luận của bạn phải thu hẹp phạm vi, chứ không phải giả vờ không thấy. Còn phải cẩn thận với quan hệ tương quan: hai biến cùng thay đổi có thể do biến thứ ba đứng sau tác động, đó là biến gây nhiễu. Thừa nhận hạn chế không làm lập luận yếu đi, mà còn làm nó đáng tin hơn.",
     "viPinyin": ""
    },
    "recall": [
@@ -81020,21 +81020,21 @@
     [
      "Vì sao chủ trương “nhất loạt có hại” dễ bị lật?",
      [
+      "Vì quá dài",
       "Chỉ cần một phản ví dụ",
-      "Vì không có số liệu",
-      "Vì quá dài"
+      "Vì không có số liệu"
      ],
-     0,
+     1,
      "Bài đọc nêu đúng lý do này."
     ],
     [
      "“Tự công kích” nghĩa là gì?",
      [
-      "Chủ động tìm phản ví dụ bất lợi cho mình",
       "Chửi mình",
-      "Bỏ kết luận"
+      "Bỏ kết luận",
+      "Chủ động tìm phản ví dụ bất lợi cho mình"
      ],
-     0,
+     2,
      "Bài đọc giải thích ngay sau đó."
     ],
     [
@@ -81050,11 +81050,11 @@
     [
      "Muốn nói nhân quả cần ít nhất điều gì?",
      [
+      "Giọng nói to",
       "Trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế",
-      "Thật nhiều người đồng ý",
-      "Giọng nói to"
+      "Thật nhiều người đồng ý"
      ],
-     0,
+     1,
      "Bài đọc liệt kê ba yêu cầu."
     ]
    ],
@@ -82781,7 +82781,7 @@
      "多音字“着”",
      "着 đọc zhe (âm nhẹ) trong 接着、看着 (tiếp theo, nhìn); đọc zháo trong 着急 (sốt ruột); đọc zhuó trong 着装、着手 (trang phục, bắt tay). Câu dưới đây dùng cả ba âm.",
      "接着讲下一个问题，别着急，着装也要得体。",
-     "jiē zhe jiǎng xià yí gè wèn tí， bié zháo jí， zhuó zhuāng yě yào de tǐ。",
+     "jiē zhe jiǎng xià yí gè wèn tí， bié zháo jí， zhuó zhuāng yě yào dé tǐ。",
      "Tiếp tục trình bày vấn đề tiếp theo, đừng sốt ruột, trang phục cũng phải phù hợp.",
      "",
      "",
@@ -82814,7 +82814,7 @@
      "title": "空间顺序",
      "category": "语段（句群）",
      "subcategory": "",
-     "note": "空间顺序 chỉ đoạn văn sắp xếp theo vị trí không gian (trái-phải, đông-tây, trước-sau): 左边大坝…右岸电厂…, 向东望去1号馆…其南北分别为…绕过三馆背后是4、5号馆…须 dùng 方位词 (左边/右边/南北/背后/东西走向) dẫn hướng nhìn.",
+     "note": "空间顺序 chỉ đoạn văn sắp xếp theo vị trí không gian (trái-phải, đông-tây, trước-sau): 左边大坝…右岸电厂…, 向东望去1号馆…其南北分别为…绕过三馆背后是4、5号馆…cần dùng 方位词 (左边/右边/南北/背后/东西走向) dẫn hướng nhìn.",
      "usage": "Đoạn văn theo không gian: dùng 从…到…, 由近及远, 东/南/西/北.",
      "error": "Không đổi điểm nhìn giữa đoạn mà không báo hiệu; gây rối định hướng.",
      "zh": "20年前的长江中堡岛已不复存在。现在，在它的左边，大坝已矗立在波涛之中，左岸厂房坝、电厂、泄洪坝等已相继建成。在它的右边，三期工程的主体项目——右岸电厂正夜以继日地工作着。",
@@ -82842,18 +82842,18 @@
      "usage": "Đoạn văn theo logic: nguyên nhân-kết quả, tổng-phân-tổng, vấn đề-giải pháp.",
      "error": "Không trộn lẫn trình tự tổng-phân với nguyên nhân-kết quả trong cùng đoạn ngắn.",
      "zh": "全球变暖是自然因素和人为因素共同作用的结果。一方面，近年来超强的厄尔尼诺现象显著升高了海水温度，使得大洋上空温度偏高。另一方面，人类活动，如大规模的工业排放和森林采伐，是更主要的原因。",
-     "py": "Quánqiú biànnuǎn shì zìrán yīnsù hé rénwéi yīnsù gòngtóng zuòyòng de jiéguǒ. Yì fāngmiàn, jìnnián chāojiáng de È'ěrnìnuò xiànxiàng xiǎnzhù shēnggāole hǎishuǐ wēndù, shǐdé dàyáng shàngkōng wēndù piān gāo. Lìng yì fāngmiàn, rénlèi huódòng, rú dàguīmó de gōngyè páifàng hé sēnlín cǎifá, shì gèng zhǔyào de yuányīn.",
-     "vi": "Toàn cầu ấm lên là kết quả của tác dụng chung nhân tố tự nhiên và nhân tố nhân vi. Một mặt, những năm gần đây hiện tượng El Niño siêu cường rõ rệt nâng cao nhiệt độ nước biển, khiến nhiệt độ trên không đại dương lệch cao. Mặt khác, hoạt động của con người, ví như thải công nghiệp quy mô lớn và chặt rừng, là nguyên nhân chủ yếu hơn.",
+     "py": "Quánqiú biànnuǎn shì zìrán yīnsù hé rénwéi yīnsù gòngtóng zuòyòng de jiéguǒ. Yì fāngmiàn, jìnniánlái chāojiáng de È'ěrnìnuò xiànxiàng xiǎnzhù shēnggāole hǎishuǐ wēndù, shǐdé dàyáng shàngkōng wēndù piān gāo. Lìng yì fāngmiàn, rénlèi huódòng, rú dàguīmó de gōngyè páifàng hé sēnlín cǎifá, shì gèng zhǔyào de yuányīn.",
+     "vi": "Toàn cầu ấm lên là kết quả của tác dụng chung nhân tố tự nhiên và nhân tố con người. Một mặt, những năm gần đây hiện tượng El Niño siêu cường rõ rệt nâng cao nhiệt độ nước biển, khiến nhiệt độ không khí trên đại dương cao hơn. Mặt khác, hoạt động của con người, ví như thải công nghiệp quy mô lớn và chặt rừng, là nguyên nhân chủ yếu hơn.",
      "examples": [
       {
        "zh": "全球变暖是自然因素和人为因素共同作用的结果。一方面，近年来超强的厄尔尼诺现象显著升高了海水温度，使得大洋上空温度偏高。另一方面，人类活动，如大规模的工业排放和森林采伐，是更主要的原因。",
-       "py": "Quánqiú biànnuǎn shì zìrán yīnsù hé rénwéi yīnsù gòngtóng zuòyòng de jiéguǒ. Yì fāngmiàn, jìnnián chāojiáng de È'ěrnìnuò xiànxiàng xiǎnzhù shēnggāole hǎishuǐ wēndù, shǐdé dàyáng shàngkōng wēndù piān gāo. Lìng yì fāngmiàn, rénlèi huódòng, rú dàguīmó de gōngyè páifàng hé sēnlín cǎifá, shì gèng zhǔyào de yuányīn.",
-       "vi": "Toàn cầu ấm lên là kết quả của tác dụng chung nhân tố tự nhiên và nhân tố nhân vi. Một mặt, những năm gần đây hiện tượng El Niño siêu cường rõ rệt nâng cao nhiệt độ nước biển, khiến nhiệt độ trên không đại dương lệch cao. Mặt khác, hoạt động của con người, ví như thải công nghiệp quy mô lớn và chặt rừng, là nguyên nhân chủ yếu hơn."
+       "py": "Quánqiú biànnuǎn shì zìrán yīnsù hé rénwéi yīnsù gòngtóng zuòyòng de jiéguǒ. Yì fāngmiàn, jìnniánlái chāojiáng de È'ěrnìnuò xiànxiàng xiǎnzhù shēnggāole hǎishuǐ wēndù, shǐdé dàyáng shàngkōng wēndù piān gāo. Lìng yì fāngmiàn, rénlèi huódòng, rú dàguīmó de gōngyè páifàng hé sēnlín cǎifá, shì gèng zhǔyào de yuányīn.",
+       "vi": "Toàn cầu ấm lên là kết quả của tác dụng chung nhân tố tự nhiên và nhân tố con người. Một mặt, những năm gần đây hiện tượng El Niño siêu cường rõ rệt nâng cao nhiệt độ nước biển, khiến nhiệt độ không khí trên đại dương cao hơn. Mặt khác, hoạt động của con người, ví như thải công nghiệp quy mô lớn và chặt rừng, là nguyên nhân chủ yếu hơn."
       },
       {
        "zh": "该体制的优点是灾害响应速度快，处理突发情况效率高；缺点是不利于整合地方力量，也不利于平日村民自救意识的提高。",
-       "py": "Gāi tǐzhì de yōudiǎn shì zāihài xiǎngyìng sùdù kuài, chǔlǐ tūfā qíngkuàng xiàolǜ gāo; quēdiǎn shì bù lìyú zhěnghé dìfāng lìliàng, yě bù lìyú píngrì cūnmín zìjiù yìshì de tígāo.",
-       "vi": "Ưu điểm của thể chế này là tốc độ phản ứng thảm họa nhanh, hiệu suất xử lý tình huống đột phát cao; nhược điểm là không có lợi cho tích hợp lực lượng địa phương, cũng không có lợi cho việc nâng cao ý thức tự cứu thường ngày của dân thôn."
+       "py": "Gāi tǐzhì de yōudiǎn shì zāihài xiǎngyìng sùdù kuài, chǔlǐ tūfā qíngkuàng xiàolǜ gāo; quēdiǎn shì bù lìyú zhěnghé dìfāng lìliàng, yě bù lìyú píngrì cūnmín zìjiù yìshí de tígāo.",
+       "vi": "Ưu điểm của thể chế này là tốc độ phản ứng thảm họa nhanh, hiệu suất xử lý tình huống đột xuất cao; nhược điểm là không có lợi cho tích hợp lực lượng địa phương, cũng không có lợi cho việc nâng cao ý thức tự cứu thường ngày của dân thôn."
       }
      ]
     }
@@ -83048,7 +83048,7 @@
    ],
    "listening": {
     "zh": "本周五下午两点，图书馆报告厅将举办表达工作坊。内容包括：三分钟开场设计、图表讲解、现场问答应对。工作坊限三十人，需提前报名。参加者请准备一段两分钟的发言，现场将互相点评。",
-    "py": "běn zhōu wǔ xià wǔ liǎng diǎn， tú shū guǎn bào gào tīng jiāng jǔ bàn biǎo dá gōng zuō fang。 nèi róng bāo kuò： sān fēn zhōng kāi chǎng shè jì、 tú biǎo jiǎng jiě、 xiàn chǎng wèn dá yìng duì。 gōng zuō fang xiàn sān shí rén， xū tí qián bào míng。 cān jiā zhě qǐng zhǔn bèi yí duàn liǎng fēn zhōng de fā yán， xiàn chǎng jiāng hù xiāng diǎn píng。",
+    "py": "běn zhōu wǔ xià wǔ liǎng diǎn， tú shū guǎn bào gào tīng jiāng jǔ bàn biǎo dá gōng zuò fāng。 nèi róng bāo kuò： sān fēn zhōng kāi chǎng shè jì、 tú biǎo jiǎng jiě、 xiàn chǎng wèn dá yìng duì。 gōng zuò fāng xiàn sān shí rén， xū tí qián bào míng。 cān jiā zhě qǐng zhǔn bèi yí duàn liǎng fēn zhōng de fā yán， xiàn chǎng jiāng hù xiāng diǎn píng。",
     "vi": "Hai giờ chiều thứ Sáu tuần này, hội trường thư viện sẽ tổ chức xưởng thực hành diễn đạt. Nội dung gồm: thiết kế phần mở đầu ba phút, thuyết minh biểu đồ, ứng phó hỏi đáp tại chỗ. Xưởng giới hạn ba mươi người, cần đăng ký trước. Người tham gia chuẩn bị một đoạn phát biểu hai phút, tại chỗ sẽ nhận xét lẫn nhau.",
     "question": "Người tham gia xưởng cần chuẩn bị gì?",
     "questionPinyin": "",
@@ -83070,8 +83070,8 @@
     "title": "讲清楚，比讲得多重要",
     "titlePinyin": "jiǎng qīng chu， bǐ jiǎng de duō zhòng yào",
     "zh": "很多人以为，专业表达就是把知道的都说出来。结果幻灯片塞满文字，听众记住了零。真正有效的表达，先做减法：一场二十分钟的汇报，只留一个中心结论，三条支撑理由。结构上，可以用空间顺序——从整体到局部，从外部到内部；也可以用逻辑顺序——问题、原因、方案、风险。两种顺序不能混着用，否则听众会迷路。开场三十秒决定听众要不要听下去，所以先说结论，再说“我为什么这样判断”。中间每换一个部分，用一句话过渡：“说完背景，我们看数据。”这句话看似多余，其实是给听众一个落脚点。问答环节最忌防御。遇到不知道的，直接说“这一点我还没查清楚，会后补给您”，比编一个答案安全得多。表达的目标不是显得聪明，而是让对方做出判断，并且知道下一步该做什么。一份好的演示文稿，不是把讲稿搬上屏幕。导语要短，三句话之内让人知道你要解决什么问题；主体部分要有铺垫，先给背景，再给数据图表，最后落到结论；收尾要回到开头的问题，形成首尾照应。幻灯片上少写字，多留白，一张图只说一件事。真正的考验在问答：有人追问，先听完，再复述问题；遇到冷场，就主动点名或抛出一个具体问题；遇到不会的，承认没查清楚，比用套话糊过去安全。突发情况也要提前想好：投影坏了，就发纸质提纲；扩音器没声，就走到前排去讲。",
-    "py": "hěn duō rén yǐ wéi， zhuān yè biǎo dá jiù shì bǎ zhī dao de dōu shuō chū lái。 jié guǒ huàn dēng piàn sāi mǎn wén zì， tīng zhòng jì zhù le líng。 zhēn zhèng yǒu xiào de biǎo dá， xiān zuò jiǎn fǎ： yì cháng èr shí fēn zhōng de huì bào， zhǐ liú yí gè zhōng xīn jié lùn， sān tiáo zhī chēng lǐ yóu。 jié gòu shàng， kě yǐ yòng kōng jiān shùn xù — — cóng zhěng tǐ dào jú bù， cóng wài bù dào nèi bù； yě kě yǐ yòng luó jí shùn xù — — wèn tí、 yuán yīn、 fāng àn、 fēng xiǎn。 liǎng zhǒng shùn xù bù néng hùn zhe yòng， fǒu zé tīng zhòng huì mí lù。 kāi chǎng sān shí miǎo jué dìng tīng zhòng yào bú yào tīng xià qù， suǒ yǐ xiān shuō jié lùn， zài shuō “wǒ wèi shén me zhè yàng pàn duàn”。 zhōng jiān měi huàn yí gè bù fèn， yòng yí jù huà guò dù： “shuō wán bèi jǐng， wǒ men kàn shù jù。” zhè jù huà kàn shì duō yú， qí shí shì gěi tīng zhòng yí gè luò jiǎo diǎn。 wèn dá huán jié zuì jì fáng yù。 yù dào bù zhī dao de， zhí jiē shuō “zhè yì diǎn wǒ hái méi chá qīng chu， huì hòu bǔ jǐ nín”， bǐ biān yí gè dá àn ān quán de duō。 biǎo dá de mù biāo bú shì xiǎn de cōng míng， ér shì ràng duì fāng zuò chū pàn duàn， bìng qiě zhī dao xià yí bù gāi zuò shén me。 yí fèn hǎo de yǎn shì wén gǎo， bú shì bǎ jiǎng gǎo bān shàng píng mù。 dǎo yǔ yào duǎn， sān jù huà zhī nèi ràng rén zhī dao nǐ yào jiě jué shén me wèn tí； zhǔ tǐ bù fèn yào yǒu pū diàn， xiān gěi bèi jǐng， zài gěi shù jù tú biǎo， zuì hòu luò dào jié lùn； shōu wěi yào huí dào kāi tóu de wèn tí， xíng chéng shǒu wěi zhào yìng。 huàn dēng piàn shàng shǎo xiě zì， duō liú bái， yì zhāng tú zhǐ shuō yí jiàn shì。 zhēn zhèng de kǎo yàn zài wèn dá： yǒu rén zhuī wèn， xiān tīng wán， zài fù shù wèn tí； yù dào lěng chǎng， jiù zhǔ dòng diǎn míng huò pāo chū yí gè jù tǐ wèn tí； yù dào bú huì de， chéng rèn méi chá qīng chu， bǐ yòng tào huà hú guò qù ān quán。 tū fā qíng kuàng yě yào tí qián xiǎng hǎo： tóu yǐng huài le， jiù fā zhǐ zhì tí gāng； kuò yīn qì méi shēng， jiù zǒu dào qián pái qù jiǎng。",
-    "vi": "Nhiều người tưởng diễn đạt chuyên nghiệp là nói ra hết những gì mình biết. Kết quả là slide nhồi đầy chữ, người nghe nhớ được con số không. Diễn đạt thật sự hiệu quả phải làm phép trừ trước: một buổi báo cáo hai mươi phút chỉ giữ một kết luận trung tâm, ba lý do chống đỡ. Về cấu trúc, có thể dùng trình tự không gian — từ tổng thể đến cục bộ, từ ngoài vào trong; cũng có thể dùng trình tự logic — vấn đề, nguyên nhân, phương án, rủi ro. Hai trình tự không được trộn lẫn, nếu không người nghe sẽ lạc. Ba mươi giây mở đầu quyết định người nghe có nghe tiếp hay không, nên nói kết luận trước, rồi nói “vì sao tôi đánh giá như vậy”. Giữa bài, mỗi lần chuyển phần, dùng một câu chuyển ý: “Nói xong bối cảnh, chúng ta xem dữ liệu.” Câu này trông thừa, thật ra là điểm tựa cho người nghe. Phần hỏi đáp kỵ nhất là phòng thủ. Gặp điều chưa biết, nói thẳng “điểm này tôi chưa tra rõ, sau buổi sẽ bổ sung cho anh”, an toàn hơn nhiều so với bịa một câu trả lời. Mục tiêu của diễn đạt không phải tỏ ra thông minh, mà để đối phương đưa ra phán đoán và biết bước tiếp theo phải làm gì.Một bài trình chiếu tốt không phải là bê nguyên bài nói lên màn hình. Lời dẫn nhập phải ngắn, trong ba câu cho người ta biết bạn sẽ giải quyết vấn đề gì; phần thân bài phải có dẫn dắt, đưa bối cảnh trước, rồi biểu đồ dữ liệu, cuối cùng mới đến kết luận; phần kết phải quay lại câu hỏi mở đầu, tạo sự hô ứng đầu cuối. Trên trang chiếu viết ít chữ, để nhiều khoảng trắng, một hình chỉ nói một việc. Thử thách thật sự nằm ở phần hỏi đáp: có người hỏi vặn, hãy nghe hết rồi nhắc lại câu hỏi; gặp không khí lặng đi, chủ động gọi tên hoặc nêu một câu hỏi cụ thể; gặp điều không biết, thừa nhận chưa kiểm tra rõ an toàn hơn dùng lời sáo rỗng để lấp liếm. Tình huống đột xuất cũng phải tính trước: máy chiếu hỏng thì phát dàn ý giấy; loa mất tiếng thì bước xuống hàng ghế đầu mà nói.",
+    "py": "hěn duō rén yǐ wéi， zhuān yè biǎo dá jiù shì bǎ zhī dao de dōu shuō chū lái。 jié guǒ huàn dēng piàn sāi mǎn wén zì， tīng zhòng jì zhù le líng。 zhēn zhèng yǒu xiào de biǎo dá， xiān zuò jiǎn fǎ： yì chǎng èr shí fēn zhōng de huì bào， zhǐ liú yí gè zhōng xīn jié lùn， sān tiáo zhī chēng lǐ yóu。 jié gòu shàng， kě yǐ yòng kōng jiān shùn xù — — cóng zhěng tǐ dào jú bù， cóng wài bù dào nèi bù； yě kě yǐ yòng luó jí shùn xù — — wèn tí、 yuán yīn、 fāng àn、 fēng xiǎn。 liǎng zhǒng shùn xù bù néng hùn zhe yòng， fǒu zé tīng zhòng huì mí lù。 kāi chǎng sān shí miǎo jué dìng tīng zhòng yào bú yào tīng xià qù， suǒ yǐ xiān shuō jié lùn， zài shuō “wǒ wèi shén me zhè yàng pàn duàn”。 zhōng jiān měi huàn yí gè bù fèn， yòng yí jù huà guò dù： “shuō wán bèi jǐng， wǒ men kàn shù jù。” zhè jù huà kàn shì duō yú， qí shí shì gěi tīng zhòng yí gè luò jiǎo diǎn。 wèn dá huán jié zuì jì fáng yù。 yù dào bù zhī dao de， zhí jiē shuō “zhè yì diǎn wǒ hái méi chá qīng chu， huì hòu bǔ jǐ nín”， bǐ biān yí gè dá àn ān quán de duō。 biǎo dá de mù biāo bú shì xiǎn de cōng míng， ér shì ràng duì fāng zuò chū pàn duàn， bìng qiě zhī dao xià yí bù gāi zuò shén me。 yí fèn hǎo de yǎn shì wén gǎo， bú shì bǎ jiǎng gǎo bān shàng píng mù。 dǎo yǔ yào duǎn， sān jù huà zhī nèi ràng rén zhī dao nǐ yào jiě jué shén me wèn tí； zhǔ tǐ bù fèn yào yǒu pū diàn， xiān gěi bèi jǐng， zài gěi shù jù tú biǎo， zuì hòu luò dào jié lùn； shōu wěi yào huí dào kāi tóu de wèn tí， xíng chéng shǒu wěi zhào yìng。 huàn dēng piàn shàng shǎo xiě zì， duō liú bái， yì zhāng tú zhǐ shuō yí jiàn shì。 zhēn zhèng de kǎo yàn zài wèn dá： yǒu rén zhuī wèn， xiān tīng wán， zài fù shù wèn tí； yù dào lěng chǎng， jiù zhǔ dòng diǎn míng huò pāo chū yí gè jù tǐ wèn tí； yù dào bú huì de， chéng rèn méi chá qīng chu， bǐ yòng tào huà hú guò qù ān quán。 tū fā qíng kuàng yě yào tí qián xiǎng hǎo： tóu yǐng huài le， jiù fā zhǐ zhì tí gāng； kuò yīn qì méi shēng， jiù zǒu dào qián pái qù jiǎng。",
+    "vi": "Nhiều người tưởng diễn đạt chuyên nghiệp là nói ra hết những gì mình biết. Kết quả là slide nhồi đầy chữ, người nghe nhớ được con số không. Diễn đạt thật sự hiệu quả phải làm phép trừ trước: một buổi báo cáo hai mươi phút chỉ giữ một kết luận trung tâm, ba lý do chống đỡ. Về cấu trúc, có thể dùng trình tự không gian — từ tổng thể đến cục bộ, từ ngoài vào trong; cũng có thể dùng trình tự logic — vấn đề, nguyên nhân, phương án, rủi ro. Hai trình tự không được trộn lẫn, nếu không người nghe sẽ lạc. Ba mươi giây mở đầu quyết định người nghe có nghe tiếp hay không, nên nói kết luận trước, rồi nói “vì sao tôi đánh giá như vậy”. Giữa bài, mỗi lần chuyển phần, dùng một câu chuyển ý: “Nói xong bối cảnh, chúng ta xem dữ liệu.” Câu này trông thừa, thật ra là điểm tựa cho người nghe. Phần hỏi đáp kỵ nhất là phòng thủ. Gặp điều chưa biết, nói thẳng “điểm này tôi chưa tra rõ, sau buổi sẽ bổ sung cho anh”, an toàn hơn nhiều so với bịa một câu trả lời. Mục tiêu của diễn đạt không phải tỏ ra thông minh, mà để đối phương đưa ra phán đoán và biết bước tiếp theo phải làm gì. Một bài trình chiếu tốt không phải là bê nguyên bài nói lên màn hình. Lời dẫn nhập phải ngắn, trong ba câu cho người ta biết bạn sẽ giải quyết vấn đề gì; phần thân bài phải có dẫn dắt, đưa bối cảnh trước, rồi biểu đồ dữ liệu, cuối cùng mới đến kết luận; phần kết phải quay lại câu hỏi mở đầu, tạo sự hô ứng đầu cuối. Trên trang chiếu viết ít chữ, để nhiều khoảng trắng, một hình chỉ nói một việc. Thử thách thật sự nằm ở phần hỏi đáp: có người hỏi vặn, hãy nghe hết rồi nhắc lại câu hỏi; gặp không khí lặng đi, chủ động gọi tên hoặc nêu một câu hỏi cụ thể; gặp điều không biết, thừa nhận chưa kiểm tra rõ an toàn hơn dùng lời sáo rỗng để lấp liếm. Tình huống đột xuất cũng phải tính trước: máy chiếu hỏng thì phát dàn ý giấy; loa mất tiếng thì bước xuống hàng ghế đầu mà nói.",
     "viPinyin": ""
    },
    "recall": [
@@ -83081,7 +83081,7 @@
     ],
     [
      "lời mở đầu",
-     "开场白"
+     "开篇"
     ],
     [
      "câu chuyển ý",
@@ -83093,28 +83093,28 @@
     ],
     [
      "hỏi đáp tại chỗ",
-     "现场问答"
+     "现场提问"
     ]
    ],
    "quiz": [
     [
      "Bài đọc khuyên làm gì trước khi thiết kế bài nói?",
      [
+      "Viết thật nhiều slide",
       "Làm phép trừ, giữ một kết luận và ba lý do",
-      "Thu thập thêm dữ liệu",
-      "Viết thật nhiều slide"
+      "Thu thập thêm dữ liệu"
      ],
-     0,
+     1,
      "Bài đọc nói rõ: hiệu quả phải làm phép trừ trước."
     ],
     [
      "Vì sao không nên trộn hai trình tự?",
      [
-      "Người nghe sẽ lạc",
       "Vì mất thời gian",
-      "Vì slide khó làm"
+      "Vì slide khó làm",
+      "Người nghe sẽ lạc"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ hậu quả này."
     ],
     [
@@ -83130,21 +83130,21 @@
     [
      "Điền từ: 遇到不知道的，直接说“这一点我还没查清楚”，比___一个答案安全。",
      [
+      "忘",
       "编",
-      "抄",
-      "忘"
+      "抄"
      ],
-     0,
+     1,
      "Câu so sánh trong bài."
     ],
     [
      "Mục tiêu của diễn đạt là gì?",
      [
-      "Để đối phương đưa ra phán đoán",
       "Để tỏ ra thông minh",
-      "Để nói hết mọi thứ"
+      "Để nói hết mọi thứ",
+      "Để đối phương đưa ra phán đoán"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -83960,7 +83960,7 @@
      "7162",
      "慌",
      "huāng",
-     "hoảng loạn; mất bình tĩnh; (thông tục) (sau 得[de2]) không chịu nổi; kinh khủng"
+     "hoảng loạn, mất bình tĩnh; (khẩu ngữ) vô cùng, hết sức"
     ],
     [
      "10404",
@@ -84906,7 +84906,7 @@
       },
       {
        "zh": "人工智能i是新一轮科技革命和产业变革的重要驱动力量，Øi是研究、开发用于模拟、延伸和扩展人的智能的理论、方法、技术及应用系统的一门新的技术科学。",
-       "py": "Réngōng zhìnéng shì xīn yí lún kējì gémìng hé chǎnyè biàngé de zhòngyào qūdòng lìliàng, shì yánjiū, kāifā yòngyú mònǐ, yánshén hé kuòzhǎn rén de zhìnéng de lǐlùn, fāngfǎ, jìshù jí yìngyòng xìtǒng de yì mén xīn de jìshù kēxué.",
+       "py": "Réngōng zhìnéng shì xīn yí lún kējì gémìng hé chǎnyè biàngé de zhòngyào qūdòng lìliàng, shì yánjiū, kāifā yòngyú mónǐ, yánshēn hé kuòzhǎn rén de zhìnéng de lǐlùn, fāngfǎ, jìshù jí yìngyòng xìtǒng de yì mén xīn de jìshù kēxué.",
        "vi": "Trí tuệ nhân tạo là động lực quan trọng của một vòng cách mạng khoa học kỹ thuật và biến đổi ngành công nghiệp mới. Đây là một lĩnh vực khoa học kỹ thuật mới nghiên cứu và phát triển các lý thuyết, phương pháp, công nghệ cùng hệ thống ứng dụng nhằm mô phỏng, mở rộng và kéo dài trí tuệ con người."
       }
      ]
@@ -84952,7 +84952,7 @@
       [
        "发言人甲",
        "人事问题确实相关。",
-       "rén shì wèn tí què shí xiàng guān。",
+       "rén shì wèn tí què shí xiāng guān。",
        "Vấn đề nhân sự đúng là có liên quan.",
        "fā yán rén jiǎ",
        ""
@@ -85131,16 +85131,16 @@
     "question": "Tám phần mười người tham dự cho rằng điều gì nâng cao chất lượng thảo luận hơn?",
     "questionPinyin": "",
     "options": [
+     "Thời gian họp dài hơn",
      "Ranh giới chủ đề rõ ràng",
-     "Số người phát biểu nhiều hơn",
-     "Thời gian họp dài hơn"
+     "Số người phát biểu nhiều hơn"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Khảo sát nêu rõ: ranh giới chủ đề rõ ràng nâng cao chất lượng hơn số người phát biểu.",
     "whyPinyin": ""
    },
@@ -85149,7 +85149,7 @@
     "titlePinyin": "tán pàn bú shì fēn dàn gāo",
     "zh": "很多人把谈判想成分蛋糕：你多一块，我就少一块。这种思路在一次性买卖里也许管用，在长期合作里却很危险。因为谈判桌上摆着两样东西：立场和利益。立场是“我要降价五个点”，利益是“我要控制成本、保证供应”。立场往往对立，利益却可能兼容。比如，买方要低价，卖方要稳定订单，两者可以交换：用更长的合同换更低的价格。所以好的谈判者先问“为什么”，再问“要什么”。另一个常见错误是把让步当成善意。没有条件的让步，只会让对方提高期待；有条件的让步，才能换来对等的东西。至于谈不下去的时候，转换话题不是逃避，而是换一个更容易达成一致的入口，比如先谈交付，再谈价格。真正解决问题的谈判，不是谁赢，而是双方都能向自己的人交代。谈判卡住的时候，最忌讳的是硬顶。僵局往往不是立场问题，而是节奏问题：双方都在等对方先动。这时可以请中间人调停，或者把争议拆成小块，先谈最容易的一条。筹码不是威胁，而是对方需要的东西；你手里的筹码越多，越不必大声。如果气氛已经坏了，就设一个冷却期，各自回去请示，再约复谈。谈成之后，别急着庆祝，把口头共识写成联合声明或备忘录，写清谁在什么时候做什么。没有写下来的共识，等于没有共识。",
     "py": "hěn duō rén bǎ tán pàn xiǎng chéng fèn dàn gāo： nǐ duō yí kuài， wǒ jiù shǎo yí kuài。 zhè zhǒng sī lù zài yí cì xìng mǎi mài lǐ yě xǔ guǎn yòng， zài cháng qī hé zuò lǐ què hěn wēi xiǎn。 yīn wèi tán pàn zhuō shàng bǎi zhe liǎng yàng dōng xi： lì chǎng hé lì yì。 lì chǎng shì “wǒ yào jiàng jià wǔ gè diǎn”， lì yì shì “wǒ yào kòng zhì chéng běn、 bǎo zhèng gōng yìng”。 lì chǎng wǎng wǎng duì lì， lì yì què kě néng jiān róng。 bǐ rú， mǎi fāng yào dī jià， mài fāng yào wěn dìng dìng dān， liǎng zhě kě yǐ jiāo huàn： yòng gèng zhǎng de hé tong huàn gèng dī de jià gé。 suǒ yǐ hǎo de tán pàn zhě xiān wèn “wèi shén me”， zài wèn “yào shén me”。 lìng yí gè cháng jiàn cuò wù shì bǎ ràng bù dàng chéng shàn yì。 méi yǒu tiáo jiàn de ràng bù， zhǐ huì ràng duì fāng tí gāo qī dài； yǒu tiáo jiàn de ràng bù， cái néng huàn lái duì děng de dōng xi。 zhì yú tán bú xià qù de shí hou， zhuǎn huàn huà tí bú shì táo bì， ér shì huàn yí gè gèng róng yì dá chéng yí zhì de rù kǒu， bǐ rú xiān tán jiāo fù， zài tán jià gé。 zhēn zhèng jiě jué wèn tí de tán pàn， bú shì shuí yíng， ér shì shuāng fāng dōu néng xiàng zì jǐ de rén jiāo dài。 tán pàn kǎ zhù de shí hou， zuì jì huì de shì yìng dǐng。 jiāng jú wǎng wǎng bú shì lì chǎng wèn tí， ér shì jié zòu wèn tí： shuāng fāng dōu zài děng duì fāng xiān dòng。 zhè shí kě yǐ qǐng zhōng jiān rén tiáo tíng， huò zhě bǎ zhēng yì chāi chéng xiǎo kuài， xiān tán zuì róng yì de yì tiáo。 chóu mǎ bú shì wēi xié， ér shì duì fāng xū yào de dōng xi； nǐ shǒu lǐ de chóu mǎ yuè duō， yuè bú bì dà shēng。 rú guǒ qì fēn yǐ jīng huài le， jiù shè yí gè lěng què qī， gè zì huí qù qǐng shì， zài yuē fù tán。 tán chéng zhī hòu， bié jí zhe qìng zhù， bǎ kǒu tóu gòng shí xiě chéng lián hé shēng míng huò bèi wàng lù， xiě qīng shuí zài shén me shí hou zuò shén me。 méi yǒu xiě xià lái de gòng shí， děng yú méi yǒu gòng shí。",
-    "vi": "Nhiều người nghĩ đàm phán là chia bánh: bạn thêm một miếng thì tôi bớt một miếng. Cách nghĩ này có thể hiệu quả trong mua bán một lần, nhưng rất nguy hiểm trong hợp tác lâu dài. Vì trên bàn đàm phán có hai thứ: lập trường và lợi ích. Lập trường là “tôi muốn giảm năm điểm phần trăm”, lợi ích là “tôi muốn kiểm soát chi phí, bảo đảm nguồn cung”. Lập trường thường đối lập, lợi ích lại có thể tương thích. Ví dụ, bên mua muốn giá thấp, bên bán muốn đơn hàng ổn định, hai bên có thể trao đổi: dùng hợp đồng dài hơn đổi giá thấp hơn. Nên người đàm phán giỏi hỏi “vì sao” trước, rồi hỏi “muốn gì”. Một sai lầm phổ biến khác là coi nhượng bộ là thiện chí. Nhượng bộ không có điều kiện chỉ làm đối phương nâng kỳ vọng; nhượng bộ có điều kiện mới đổi được thứ tương xứng. Khi không nói tiếp được, chuyển chủ đề không phải trốn tránh, mà là đổi sang một cửa vào dễ đồng thuận hơn, ví dụ bàn giao hàng trước, rồi bàn giá. Đàm phán giải quyết vấn đề thật sự không phải ai thắng, mà là cả hai bên đều có thể trả lời người của mình.Khi đàm phán kẹt, điều tối kỵ là cứng đầu. Bế tắc thường không phải vấn đề lập trường, mà là vấn đề nhịp độ: hai bên đều chờ đối phương động trước. Lúc đó có thể mời người trung gian dàn xếp, hoặc chia tranh chấp thành từng mảnh nhỏ, bàn điều dễ nhất trước. Con bài không phải lời đe dọa, mà là thứ đối phương cần; bạn càng có nhiều con bài, càng không cần nói to. Nếu bầu không khí đã xấu, hãy đặt một giai đoạn tạm lắng, mỗi bên về xin ý kiến rồi hẹn đàm phán lại. Khi đạt được thỏa thuận, đừng vội ăn mừng, hãy viết đồng thuận miệng thành tuyên bố chung hoặc bản ghi nhớ, ghi rõ ai làm gì vào lúc nào. Đồng thuận không viết ra thì coi như không có.",
+    "vi": "Nhiều người nghĩ đàm phán là chia bánh: bạn thêm một miếng thì tôi bớt một miếng. Cách nghĩ này có thể hiệu quả trong mua bán một lần, nhưng rất nguy hiểm trong hợp tác lâu dài. Vì trên bàn đàm phán có hai thứ: lập trường và lợi ích. Lập trường là “tôi muốn giảm năm điểm phần trăm”, lợi ích là “tôi muốn kiểm soát chi phí, bảo đảm nguồn cung”. Lập trường thường đối lập, lợi ích lại có thể tương thích. Ví dụ, bên mua muốn giá thấp, bên bán muốn đơn hàng ổn định, hai bên có thể trao đổi: dùng hợp đồng dài hơn đổi giá thấp hơn. Nên người đàm phán giỏi hỏi “vì sao” trước, rồi hỏi “muốn gì”. Một sai lầm phổ biến khác là coi nhượng bộ là thiện chí. Nhượng bộ không có điều kiện chỉ làm đối phương nâng kỳ vọng; nhượng bộ có điều kiện mới đổi được thứ tương xứng. Khi không nói tiếp được, chuyển chủ đề không phải trốn tránh, mà là đổi sang một cửa vào dễ đồng thuận hơn, ví dụ bàn giao hàng trước, rồi bàn giá. Đàm phán giải quyết vấn đề thật sự không phải ai thắng, mà là cả hai bên đều có thể trả lời người của mình. Khi đàm phán kẹt, điều tối kỵ là cứng đầu. Bế tắc thường không phải vấn đề lập trường, mà là vấn đề nhịp độ: hai bên đều chờ đối phương động trước. Lúc đó có thể mời người trung gian dàn xếp, hoặc chia tranh chấp thành từng mảnh nhỏ, bàn điều dễ nhất trước. Con bài không phải lời đe dọa, mà là thứ đối phương cần; bạn càng có nhiều con bài, càng không cần nói to. Nếu bầu không khí đã xấu, hãy đặt một giai đoạn tạm lắng, mỗi bên về xin ý kiến rồi hẹn đàm phán lại. Khi đạt được thỏa thuận, đừng vội ăn mừng, hãy viết đồng thuận miệng thành tuyên bố chung hoặc bản ghi nhớ, ghi rõ ai làm gì vào lúc nào. Đồng thuận không viết ra thì coi như không có.",
     "viPinyin": ""
    },
    "recall": [
@@ -85178,11 +85178,11 @@
     [
      "Vì sao tư duy “chia bánh” nguy hiểm?",
      [
-      "Vì hợp tác lâu dài không phải trò chơi một lần",
       "Vì bánh không ngon",
-      "Vì không có luật"
+      "Vì không có luật",
+      "Vì hợp tác lâu dài không phải trò chơi một lần"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ ngay đoạn đầu."
     ],
     [
@@ -85198,21 +85198,21 @@
     [
      "Nhượng bộ không điều kiện dẫn đến đâu?",
      [
+      "Kết thúc nhanh",
       "Đối phương nâng kỳ vọng",
-      "Đối phương biết ơn",
-      "Kết thúc nhanh"
+      "Đối phương biết ơn"
      ],
-     0,
+     1,
      "Bài đọc nói rõ."
     ],
     [
      "Điền từ: 好的谈判者先问“为什么”，再问“___”。",
      [
-      "要什么",
       "谁对",
-      "多少钱"
+      "多少钱",
+      "要什么"
      ],
-     0,
+     2,
      "Câu nêu cách hỏi của người đàm phán giỏi."
     ],
     [
@@ -86969,7 +86969,7 @@
      "title": "承前省略",
      "category": "语段（句群）",
      "subcategory": "",
-     "note": "承前省略 chỉ省略 từ đã nói ở trước theo ngữ cảnh (chủ ngữ, động từ lặp lại được lược bỏ). Nguồn dùng 【】 đánh dấu vị trí省略. Ví dụ: 我奶奶虽然没有文化，【】做事却干脆，【】听了这话便找出存折，【】抱着我便走出家门去银行 (bà tôi tuy không có văn hóa, (bà) làm việc lại dứt khoát, (bà) nghe lời này liền tìm ra sổ tiết kiệm, (bà) ôm tôi liền thẳng bước ra khỏi nhà đến ngân hàng). Các 【】 trong Pinyin bỏ qua không đọc.",
+     "note": "承前省略 chỉ省略 từ đã nói ở trước theo ngữ cảnh (chủ ngữ, động từ lặp lại được lược bỏ). Nguồn dùng 【】 đánh dấu vị trí lược bỏ. Ví dụ: 我奶奶虽然没有文化，【】做事却干脆，【】听了这话便找出存折，【】抱着我便走出家门去银行 (bà tôi tuy không có văn hóa, (bà) làm việc lại dứt khoát, (bà) nghe lời này liền tìm ra sổ tiết kiệm, (bà) ôm tôi liền thẳng bước ra khỏi nhà đến ngân hàng). Các 【】 trong Pinyin bỏ qua không đọc.",
      "usage": "Tỉnh lược hồi chỉ: bỏ chủ ngữ/tân ngữ đã nêu trước.",
      "error": "Không tỉnh lược khi có hai đối tượng cùng giống, dễ gây hiểu nhầm.",
      "zh": "我奶奶虽然没有文化，【】做事却十分干脆，【】听了这话便找出存折，【】抱着我便径直走出家门去银行取钱。",
@@ -86983,8 +86983,8 @@
       },
       {
        "zh": "中国政府秉承“以人为本”的精神，【】根据被援助国要求和国际社会的呼吁，【】及时提供了救灾物资、救援队和医疗队，【】尽力提供现汇资金援助，【】积极参与了国际合作的重大紧急救援任务。",
-       "py": "Zhōngguó zhèngfǔ bǐngchéng “yǐ rén wéi běn” de jīngshén, gēnjù bèi yuánzhù guó yāoqiú hé guójì shèhuì de hūyù, jíshí tígōng jiùzāi wùzī, jiùyuán duì hé yīliáo duì, jìnlì tígōng xiàn huì zījīn yuánzhù, jíjì cān yù le guójì hézuò de zhòngdà jǐnjí jiùyuán rènwù.",
-       "vi": "Chính phủ Trung Quốc kế thừa tinh thần lấy con người làm trung tâm; căn cứ yêu cầu của quốc gia được viện trợ và lời kêu gọi của cộng đồng quốc tế, Chính phủ kịp thời cung cấp vật tư cứu trợ, đội cứu viện và đội y tế, cố gắng cung cấp viện trợ bằng ngoại tệ, đồng thời tích cực tham gia các nhiệm vụ cứu trợ khẩn cấp quy mô lớn trong hợp tác quốc tế."
+       "py": "Zhōngguó zhèngfǔ bǐngchéng “yǐ rén wéi běn” de jīngshén, gēnjù bèi yuánzhù guó yāoqiú hé guójì shèhuì de hūyù, jíshí tígōng jiùzāi wùzī, jiùyuán duì hé yīliáo duì, jìnlì tígōng xiàn huì zījīn yuánzhù, jījí cān yù le guójì hézuò de zhòngdà jǐnjí jiùyuán rènwù.",
+       "vi": "Chính phủ Trung Quốc giữ vững tinh thần lấy con người làm trung tâm; căn cứ yêu cầu của quốc gia được viện trợ và lời kêu gọi của cộng đồng quốc tế, Chính phủ kịp thời cung cấp vật tư cứu trợ, đội cứu viện và đội y tế, cố gắng cung cấp viện trợ bằng ngoại tệ, đồng thời tích cực tham gia các nhiệm vụ cứu trợ khẩn cấp quy mô lớn trong hợp tác quốc tế."
       }
      ]
     },
@@ -86993,7 +86993,7 @@
      "title": "蒙后省略",
      "category": "语段（句群）",
      "subcategory": "",
-     "note": "蒙后省略 chỉ省略 thành phần phải suy ra từ câu/phần nói sau (thường là chủ ngữ của mệnh đề đầu được lược vì đã xuất hiện ở sau). Nguồn dùng 【】 đánh dấu vị trí省略. Ví dụ: 虽然【】没有得到为国家献身的机会，但也一直做好准备 (tuy (anh ta) không được cơ hội hiến thân vì nước, nhưng cũng vẫn luôn chuẩn bị tốt). Các 【】 trong Pinyin bỏ qua không đọc; chủ ngữ省略 thường là汪昌绪/王和平 ởvế sau.",
+     "note": "蒙后省略 chỉ省略 thành phần phải suy ra từ câu/phần nói sau (thường là chủ ngữ của mệnh đề đầu được lược vì đã xuất hiện ở sau). Nguồn dùng 【】 đánh dấu vị trí lược bỏ. Ví dụ: 虽然【】没有得到为国家献身的机会，但也一直做好准备 (tuy (anh ta) không được cơ hội hiến thân vì nước, nhưng cũng vẫn luôn chuẩn bị tốt). Các 【】 trong Pinyin bỏ qua không đọc; chủ ngữ bị lược thường là 汪昌绪/王和平 ở vế sau.",
      "usage": "Tỉnh lược tiền chỉ: thành phần suy ra từ vế sau, thường gặp trong văn viết trang trọng.",
      "error": "Không dùng tỉnh lược này trong câu đơn ngắn khẩu ngữ; dễ tối nghĩa.",
      "zh": "虽然【】没有得到为国家献身的机会，但也一直做好了准备；如果到了那一天，汪昌绪绝对丝毫不会犹豫。",
@@ -87208,16 +87208,16 @@
     "question": "Mỗi người trình bày và hỏi đáp bao lâu?",
     "questionPinyin": "",
     "options": [
-     "Trình bày mười phút, hỏi đáp mười lăm phút",
      "Trình bày mười lăm phút, hỏi đáp mười phút",
-     "Mỗi phần hai mươi phút"
+     "Mỗi phần hai mươi phút",
+     "Trình bày mười phút, hỏi đáp mười lăm phút"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Thông báo ghi rõ: trình bày mười phút, hỏi đáp mười lăm phút.",
     "whyPinyin": ""
    },
@@ -87226,7 +87226,7 @@
     "titlePinyin": "zuì hòu yí kè： bǎ xiàng mù jiǎng chéng yí gè gù shì",
     "zh": "一个完整的学术项目，包含五件事：问题、方法、证据、结论、局限。很多人只重视结论，忽略了另外四件。其实评审最先看的是问题：这个问题值得研究吗？范围清楚吗？然后是方法：用的工具能不能回答问题？接着是证据：数据够不够、来源可不可靠？最后才是结论：它有没有超出证据能支持的范围？答辩不是背稿，而是接受检验。评委追问，不是为难你，而是在帮你找漏洞。遇到不会的，承认不会，比硬答安全；遇到不同意见，先复述对方的观点，再说明自己的理由。项目结束也不是终点：数据要归档，代码要说明，访谈记录要脱敏保存。学术规范不是束缚，它让后来的人能站在你的结果上继续走。四十五课学到这里，真正的收获不是记住多少术语，而是养成一种习惯：说话有依据，结论有边界，错误敢承认。答辩那天，紧张是正常的。把答辩稿压到三页：问题、方法、结论，每页只讲一件事。评委提问时，先听完，再回答；不会的，承认不足，并说明下一步怎么补。有人会问你的研究边界在哪里，这不是挑刺，而是想知道你的结论能走多远。也有人会问可复制性：换一个样本，结果还成立吗？如果数据、代码、访谈记录都存档了，你就能坦然回答。答辩结束不是终点，把修改意见整理成后续计划，才算真正完成一个项目。",
     "py": "yí gè wán zhěng de xué shù xiàng mù， bāo hán wǔ jiàn shì： wèn tí、 fāng fǎ、 zhèng jù、 jié lùn、 jú xiàn。 hěn duō rén zhǐ zhòng shì jié lùn， hū lüè le lìng wài sì jiàn。 qí shí píng shěn zuì xiān kàn de shì wèn tí： zhè ge wèn tí zhí de yán jiū ma？ fàn wéi qīng chu ma？ rán hòu shì fāng fǎ： yòng de gōng jù néng bù néng huí dá wèn tí？ jiē zhe shì zhèng jù： shù jù gòu bú gòu、 lái yuán kě bù kě kào？ zuì hòu cái shì jié lùn： tā yǒu méi yǒu chāo chū zhèng jù néng zhī chí de fàn wéi？ dá biàn bú shì bèi gǎo， ér shì jiē shòu jiǎn yàn。 píng wěi zhuī wèn， bú shì wéi nán nǐ， ér shì zài bāng nǐ zhǎo lòu dòng。 yù dào bú huì de， chéng rèn bú huì， bǐ yìng dá ān quán； yù dào bù tóng yì jiàn， xiān fù shù duì fāng de guān diǎn， zài shuō míng zì jǐ de lǐ yóu。 xiàng mù jié shù yě bú shì zhōng diǎn： shù jù yào guī dàng， dài mǎ yào shuō míng， fǎng tán jì lù yào tuō mǐn bǎo cún。 xué shù guī fàn bú shì shù fù， tā ràng hòu lái de rén néng zhàn zài nǐ de jié guǒ shàng jì xù zǒu。 sì shí wǔ kè xué dào zhè lǐ， zhēn zhèng de shōu huò bú shì jì zhù duō shǎo shù yǔ， ér shì yǎng chéng yì zhǒng xí guàn： shuō huà yǒu yī jù， jié lùn yǒu biān jiè， cuò wù gǎn chéng rèn。 dá biàn nà tiān， jǐn zhāng shì zhèng cháng de。 bǎ dá biàn gǎo yā dào sān yè： wèn tí、 fāng fǎ、 jié lùn， měi yè zhǐ jiǎng yí jiàn shì。 píng wěi tí wèn shí， xiān tīng wán， zài huí dá； bú huì de， chéng rèn bù zú， bìng shuō míng xià yí bù zěn me bǔ。 yǒu rén huì wèn nǐ de yán jiū biān jiè zài nǎ lǐ， zhè bú shì tiāo cì， ér shì xiǎng zhī dao nǐ de jié lùn néng zǒu duō yuǎn。 yě yǒu rén huì wèn kě fù zhì xìng： huàn yí gè yàng běn， jié guǒ hái chéng lì ma？ rú guǒ shù jù、 dài mǎ、 fǎng tán jì lù dōu cún dàng le， nǐ jiù néng tǎn rán huí dá。 dá biàn jié shù bú shì zhōng diǎn， bǎ xiū gǎi yì jiàn zhěng lǐ chéng hòu xù jì huà， cái suàn zhēn zhèng wán chéng yí gè xiàng mù。",
-    "vi": "Một dự án học thuật hoàn chỉnh gồm năm việc: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế. Nhiều người chỉ coi trọng kết luận, bỏ qua bốn việc còn lại. Thật ra hội đồng xem vấn đề trước tiên: vấn đề này có đáng nghiên cứu không? Phạm vi có rõ không? Rồi đến phương pháp: công cụ dùng có trả lời được câu hỏi không? Tiếp đó là chứng cứ: dữ liệu có đủ, nguồn có đáng tin? Cuối cùng mới là kết luận: nó có vượt phạm vi chứng cứ ủng hộ được không? Bảo vệ không phải đọc thuộc, mà là chịu kiểm nghiệm. Giám khảo hỏi vặn không phải làm khó bạn, mà giúp bạn tìm lỗ hổng. Gặp điều không biết, thừa nhận không biết an toàn hơn trả lời liều; gặp ý kiến khác, nhắc lại quan điểm của đối phương trước, rồi nói lý do của mình. Dự án kết thúc cũng không phải điểm dừng: dữ liệu phải lưu trữ, mã phải có thuyết minh, biên bản phỏng vấn phải khử định danh để lưu giữ. Quy phạm học thuật không phải ràng buộc, nó để người đến sau đứng trên kết quả của bạn mà đi tiếp. Học đến bài bốn mươi lăm, thu hoạch thật sự không phải nhớ bao nhiêu thuật ngữ, mà là hình thành một thói quen: nói có căn cứ, kết luận có biên giới, sai thì dám nhận.Ngày bảo vệ, căng thẳng là chuyện bình thường. Hãy nén bản thuyết trình bảo vệ còn ba trang: vấn đề, phương pháp, kết luận, mỗi trang chỉ nói một việc. Khi giám khảo đặt câu hỏi, nghe hết rồi hãy trả lời; điều không biết thì thừa nhận thiếu sót và nói rõ bước tiếp theo sẽ bổ sung thế nào. Có người sẽ hỏi ranh giới nghiên cứu của bạn ở đâu, đây không phải bắt bẻ, mà là muốn biết kết luận của bạn đi được bao xa. Cũng có người hỏi tính có thể tái lập: đổi một mẫu khác, kết quả còn đúng không? Nếu dữ liệu, mã và biên bản phỏng vấn đều được lưu trữ, bạn có thể trả lời một cách bình thản. Bảo vệ xong chưa phải là điểm kết thúc; chỉ khi tập hợp ý kiến sửa thành kế hoạch tiếp theo mới thực sự hoàn thành một dự án.",
+    "vi": "Một dự án học thuật hoàn chỉnh gồm năm việc: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế. Nhiều người chỉ coi trọng kết luận, bỏ qua bốn việc còn lại. Thật ra hội đồng xem vấn đề trước tiên: vấn đề này có đáng nghiên cứu không? Phạm vi có rõ không? Rồi đến phương pháp: công cụ dùng có trả lời được câu hỏi không? Tiếp đó là chứng cứ: dữ liệu có đủ, nguồn có đáng tin? Cuối cùng mới là kết luận: nó có vượt phạm vi chứng cứ ủng hộ được không? Bảo vệ không phải đọc thuộc, mà là chịu kiểm nghiệm. Giám khảo hỏi vặn không phải làm khó bạn, mà giúp bạn tìm lỗ hổng. Gặp điều không biết, thừa nhận không biết an toàn hơn trả lời liều; gặp ý kiến khác, nhắc lại quan điểm của đối phương trước, rồi nói lý do của mình. Dự án kết thúc cũng không phải điểm dừng: dữ liệu phải lưu trữ, mã phải có thuyết minh, biên bản phỏng vấn phải khử định danh để lưu giữ. Quy phạm học thuật không phải ràng buộc, nó để người đến sau đứng trên kết quả của bạn mà đi tiếp. Học đến bài bốn mươi lăm, thu hoạch thật sự không phải nhớ bao nhiêu thuật ngữ, mà là hình thành một thói quen: nói có căn cứ, kết luận có biên giới, sai thì dám nhận. Ngày bảo vệ, căng thẳng là chuyện bình thường. Hãy nén bản thuyết trình bảo vệ còn ba trang: vấn đề, phương pháp, kết luận, mỗi trang chỉ nói một việc. Khi giám khảo đặt câu hỏi, nghe hết rồi hãy trả lời; điều không biết thì thừa nhận thiếu sót và nói rõ bước tiếp theo sẽ bổ sung thế nào. Có người sẽ hỏi ranh giới nghiên cứu của bạn ở đâu, đây không phải bắt bẻ, mà là muốn biết kết luận của bạn đi được bao xa. Cũng có người hỏi tính có thể tái lập: đổi một mẫu khác, kết quả còn đúng không? Nếu dữ liệu, mã và biên bản phỏng vấn đều được lưu trữ, bạn có thể trả lời một cách bình thản. Bảo vệ xong chưa phải là điểm kết thúc; chỉ khi tập hợp ý kiến sửa thành kế hoạch tiếp theo mới thực sự hoàn thành một dự án.",
     "viPinyin": ""
    },
    "recall": [
@@ -87265,21 +87265,21 @@
     [
      "Hội đồng xem gì trước tiên?",
      [
+      "Số trang",
       "Vấn đề nghiên cứu",
-      "Kết luận",
-      "Số trang"
+      "Kết luận"
      ],
-     0,
+     1,
      "Bài đọc nói rõ: xem vấn đề trước tiên."
     ],
     [
      "Gặp câu không biết nên làm gì?",
      [
-      "Thừa nhận không biết",
       "Trả lời liều",
-      "Im lặng"
+      "Im lặng",
+      "Thừa nhận không biết"
      ],
-     0,
+     2,
      "Bài đọc so sánh hai cách."
     ],
     [
@@ -87295,11 +87295,11 @@
     [
      "Thu hoạch thật sự của khóa học là gì?",
      [
+      "Thi đỗ",
       "Một thói quen làm việc có căn cứ",
-      "Nhớ nhiều thuật ngữ",
-      "Thi đỗ"
+      "Nhớ nhiều thuật ngữ"
      ],
-     0,
+     1,
      "Câu kết của bài đọc."
     ]
    ],
@@ -87678,7 +87678,7 @@
     [
      "X45-96",
      "毕业答辩",
-     "bìyè dábùn",
+     "bìyè dábiàn",
      "bảo vệ tốt nghiệp"
     ],
     [
@@ -87696,7 +87696,7 @@
     [
      "X45-104",
      "答辩记录",
-     "dábùn jìlù",
+     "dábiàn jìlù",
      "biên bản bảo vệ"
     ],
     [
@@ -87846,7 +87846,7 @@
     [
      "X45-87",
      "答辩稿",
-     "dábùn gǎo",
+     "dábiàn gǎo",
      "bản thuyết trình bảo vệ"
     ],
     [
@@ -89003,8 +89003,8 @@
  ],
  "vocabularyStats": {
   "total": 5600,
-  "fromCvdict": 2219,
-  "authoredByBvt": 3381,
+  "fromCvdict": 2185,
+  "authoredByBvt": 3415,
   "ctiAssigned": 4716,
   "supplemental": 884,
   "supplementalSources": {

@@ -302,11 +302,11 @@
   "vi": "Sở điện ảnh thành phố công bố: năm ngoái doanh thu phòng vé thành phố tăng bảy phần trăm, nhưng tỉ lệ suất chiếu trung bình của phim nghệ thuật nội địa chưa đầy ba phần trăm. Sở cho biết sẽ thí điểm trợ cấp rạp nghệ thuật, hỗ trợ theo số suất chiếu, và khuyến khích nền tảng mở chuyên mục phim kinh điển. Sở cũng cho biết đơn xin trợ cấp tiếp nhận nửa năm một lần, kết quả xét duyệt sẽ công khai.",
   "question": "Sở điện ảnh sẽ làm gì để hỗ trợ phim nghệ thuật?",
   "options": [
+   "Tăng giá vé",
    "Thí điểm trợ cấp rạp nghệ thuật theo suất chiếu",
-   "Cấm phim thương mại",
-   "Tăng giá vé"
+   "Cấm phim thương mại"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu rõ: thí điểm trợ cấp rạp nghệ thuật, hỗ trợ theo số suất chiếu."
  },
  "reading": {
@@ -340,11 +340,11 @@
   [
    "Hai bộ tiêu chuẩn đánh giá phim là gì?",
    [
-    "Doanh thu và giá trị để lại",
     "Màu sắc và âm thanh",
-    "Dài và ngắn"
+    "Dài và ngắn",
+    "Doanh thu và giá trị để lại"
    ],
-   0,
+   2,
    "Bài đọc mở đầu bằng hai tiêu chuẩn."
   ],
   [
@@ -360,21 +360,21 @@
   [
    "Hệ quả của việc chỉ có một thước đo là gì?",
    [
+    "Chi phí giảm",
     "Đề tài giống nhau, nhịp nhanh, khán giả mệt",
-    "Phim hay hơn",
-    "Chi phí giảm"
+    "Phim hay hơn"
    ],
-   0,
+   1,
    "Bài đọc liệt kê ba hệ quả."
   ],
   [
    "Bài đọc đề xuất gì?",
    [
-    "Ba kênh với tiêu chuẩn riêng",
     "Bỏ giải thưởng",
-    "Tăng giá vé"
+    "Tăng giá vé",
+    "Ba kênh với tiêu chuẩn riêng"
    ],
-   0,
+   2,
    "Bài đọc nêu ba kênh."
   ],
   [
