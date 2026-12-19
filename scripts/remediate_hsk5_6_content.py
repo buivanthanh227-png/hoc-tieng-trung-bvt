@@ -259,6 +259,10 @@ def main():
                 answer=i%3
                 options=rotated(correct,["只追求单一数字的改善，不必公开资料。","把问题完全交给个人处理，不需要制度协调。"],answer)
 
+            # The reading section includes the lesson interview excerpt, keeping its dialogue and reading source aligned.
+            excerpt=lesson["dialogues"][0]["lines"]
+            reading_zh += " 访谈摘录：" + " ".join(line[1] for line in excerpt)
+            reading_vi += " Phần trích phỏng vấn: " + " ".join(line[3] for line in excerpt)
             lesson["reading"]={"title":reading_title,"zh":reading_zh,"py":py(reading_zh),"vi":reading_vi,"titlePinyin":py(reading_title)}
             first=lesson["dialogues"][0]["lines"]
             listen_zh=" ".join(f"{x[0]}：{x[1]}" for x in first)
@@ -280,6 +284,9 @@ def main():
       "menu18-hsk-course-20261218-hsk6-content-b":"menu18-hsk-course-20261219-hsk5-6-content-a",
       "bvt-cache-20261218-hsk6-content-b":"bvt-cache-20261219-hsk5-6-content-a",
       "hoc-trung-app-shell-v43-0-menu18-hsk6-content-20261218b":"hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219a",
+      "20261217g":"20261219a",
+      "20261218b":"20261219a",
+      "hoc-trung-app-shell-v43-0-menu18-qa-remediation-20261218a":"hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219a",
     }
     paths=[ROOT/"menu18-hsk-course.js",ROOT/"index.html",ROOT/"sw.js",*sorted((ROOT/"qa-tests").glob("*.cjs"))]
     for f in paths:
