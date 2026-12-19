@@ -1,0 +1,111 @@
+{
+  "testedAt": "2026-12-19T14:20:51.577Z",
+  "base": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/",
+  "viewports": [
+    {
+      "viewport": {
+        "name": "mobile-390x844",
+        "width": 390,
+        "height": 844
+      },
+      "build": {
+        "git_sha": "56a00ecbc7ac27e3d61c819bd7a275a174f15a2d",
+        "version": "V43.0"
+      },
+      "attributionCount": 0,
+      "textHasChenWang": false,
+      "textHasPinyinLa": false,
+      "chartRows": 23,
+      "toneButtons": 4,
+      "cells": 393,
+      "tone3Pressed": "true",
+      "ba3": "bǎ",
+      "audioStatus": 206,
+      "audioUrl": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3",
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "audioResponses": [
+        {
+          "status": 206,
+          "url": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "tablet-768x1024",
+        "width": 768,
+        "height": 1024
+      },
+      "build": {
+        "git_sha": "56a00ecbc7ac27e3d61c819bd7a275a174f15a2d",
+        "version": "V43.0"
+      },
+      "attributionCount": 0,
+      "textHasChenWang": false,
+      "textHasPinyinLa": false,
+      "chartRows": 23,
+      "toneButtons": 4,
+      "cells": 393,
+      "tone3Pressed": "true",
+      "ba3": "bǎ",
+      "audioStatus": 206,
+      "audioUrl": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3",
+      "overflow": {
+        "scrollWidth": 768,
+        "innerWidth": 768
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "audioResponses": [
+        {
+          "status": 206,
+          "url": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "desktop-1366x768",
+        "width": 1366,
+        "height": 768
+      },
+      "build": {
+        "git_sha": "56a00ecbc7ac27e3d61c819bd7a275a174f15a2d",
+        "version": "V43.0"
+      },
+      "attributionCount": 0,
+      "textHasChenWang": false,
+      "textHasPinyinLa": false,
+      "chartRows": 23,
+      "toneButtons": 4,
+      "cells": 393,
+      "tone3Pressed": "true",
+      "ba3": "bǎ",
+      "audioStatus": 206,
+      "audioUrl": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3",
+      "overflow": {
+        "scrollWidth": 1366,
+        "innerWidth": 1366
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "audioResponses": [
+        {
+          "status": 206,
+          "url": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3"
+        }
+      ]
+    }
+  ]
+}
