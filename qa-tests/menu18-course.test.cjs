@@ -299,7 +299,7 @@ test('Every HSK lesson view offers direct navigation to the next lesson', () => 
 });
 
 test('Menu 18 title replaces the level picker heading and does not show count/status notes under levels', () => {
-  assert.ok(script.includes('<h3>18. GIÁO TRÌNH HSK 3.0</h3>'));
+  assert.ok(script.includes('<h3>18. GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)</h3>'));
   assert.ok(!script.includes('CHỌN CẤP ĐỘ'));
   assert.ok(!script.includes('id="course-status"'));
   assert.doesNotMatch(script, /status\.textContent/);
