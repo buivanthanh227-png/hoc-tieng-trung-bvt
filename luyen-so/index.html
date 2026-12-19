@@ -240,6 +240,132 @@
       .stats-labels { grid-template-columns: 1fr; }
       .stat-card { min-height: 54px; }
     }
+
+
+    /* V43.0 Menu 11: compact controls to keep the mode selector and active workspace in view. */
+    body { padding: max(8px, env(safe-area-inset-top)) 14px max(10px, env(safe-area-inset-bottom)); }
+    .app { gap: 11px; }
+    .app-header { min-height: 78px; padding: 6px 190px 8px; }
+    .title-row { gap: 12px; }
+    .brand-logo { width: 60px; height: 60px; flex-basis: 60px; font-size: 36px; }
+    h1 { font-size: clamp(1.65rem, 3.1vw, 2.25rem); }
+    .credit { top: 12px; right: 8px; font-size: .48rem; }
+    .mode-menu { gap: 10px 12px; }
+    .mode-btn, .mode-btn:nth-child(n+5) { min-height: 86px; gap: 7px; padding: 10px 9px 8px; border-radius: 14px; }
+    .mode-btn .mode-number { left: 10px; top: 9px; width: 38px; height: 38px; font-size: 1.35rem; }
+    .mode-btn .mode-icon { font-size: 2rem; }
+    .mode-btn .mode-label { font-size: clamp(.82rem, 1.1vw, .98rem); line-height: 1.15; }
+    .workspace-header { min-height: 68px; gap: 14px; padding: 10px 22px; }
+    .workspace-mark { width: 52px; height: 52px; flex-basis: 52px; font-size: 2rem; }
+    .workspace-header h2 { font-size: clamp(1.2rem, 1.8vw, 1.65rem); }
+    .workspace-body { padding: 14px; gap: 12px; }
+    .workspace-toolbar { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 12px; }
+    #settingsCluster.hidden + .action-cluster { grid-column: 1 / -1; }
+    .settings-cluster { gap: 10px; padding: 10px; }
+    .range-box, .settings-row { gap: 7px; }
+    .range-inputs input, .settings-row input { min-height: 46px; padding: 8px 10px; font-size: 1rem; }
+    .controls { gap: 9px; }
+    .btn { min-height: 48px; flex: 1 1 125px; padding: 9px 11px; font-size: .9rem; }
+    .field-group { min-width: 140px; flex: 1 1 170px; gap: 6px; }
+    .field-input { min-height: 46px; padding: 9px 11px; font-size: 1rem; }
+    .quiz-input-group { min-width: 190px; flex: 1 1 250px; }
+    .quiz-input-group input { min-height: 48px; font-size: 1.05rem; }
+    .display-card { min-height: 144px; padding: 16px 14px; }
+    .num-display { font-size: clamp(2.3rem, 5vw, 3.6rem); }
+    .zh-display { margin-top: 6px; font-size: clamp(1.2rem, 2.4vw, 1.7rem); }
+    .pinyin-display { margin-top: 4px; font-size: .98rem; }
+    .stats-labels { gap: 9px; }
+    .stat-card { min-height: 62px; gap: 8px; padding: 8px 10px; }
+    .stat-icon { width: 34px; height: 34px; flex-basis: 34px; font-size: 1rem; }
+
+    @media (max-width: 1050px) {
+      body { padding-left: 12px; padding-right: 12px; }
+      .app { gap: 9px; }
+      .app-header { min-height: 72px; padding: 6px 12px 8px; }
+      .brand-logo { width: 52px; height: 52px; flex-basis: 52px; font-size: 32px; }
+      h1 { font-size: clamp(1.45rem, 2.8vw, 2rem); }
+      .credit { top: 9px; right: 8px; font-size: .44rem; }
+      .mode-menu { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+      .mode-btn, .mode-btn:nth-child(n+5) { grid-column: span 1; min-height: 78px; gap: 6px; padding: 9px 7px 7px; border-radius: 12px; }
+      .mode-btn .mode-number { left: 7px; top: 7px; width: 32px; height: 32px; font-size: 1.12rem; }
+      .mode-btn .mode-icon { font-size: 1.75rem; }
+      .mode-btn .mode-label { font-size: .84rem; }
+      .workspace-header { min-height: 62px; gap: 12px; padding: 8px 16px; }
+      .workspace-mark { width: 46px; height: 46px; flex-basis: 46px; font-size: 1.8rem; }
+      .workspace-body { padding: 12px; gap: 10px; }
+      .workspace-toolbar { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 10px; }
+      .display-card { min-height: 132px; padding: 14px 12px; }
+    }
+
+    @media (max-width: 620px) {
+      body { padding: max(6px, env(safe-area-inset-top)) 8px max(8px, env(safe-area-inset-bottom)); }
+      .app { gap: 8px; }
+      .app-header { min-height: 62px; padding: 4px 2px; flex-direction: column; gap: 0; }
+      .title-row { gap: 7px; }
+      .brand-logo { width: 42px; height: 42px; flex-basis: 42px; font-size: 26px; }
+      h1 { font-size: clamp(1.12rem, 5.4vw, 1.48rem); }
+      .credit { position: static; align-self: flex-end; margin-top: 0; font-size: .4rem; line-height: 1.1; }
+      .mode-menu { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+      .mode-btn, .mode-btn:nth-child(n+5) { grid-column: span 1; min-height: 68px; gap: 3px; padding: 8px 4px 6px; border-radius: 11px; }
+      .mode-btn .mode-number { left: 6px; top: 6px; width: 25px; height: 25px; font-size: .84rem; }
+      .mode-btn .mode-icon { font-size: 1.4rem; line-height: 1; }
+      .mode-btn .mode-label { font-size: .7rem; line-height: 1.08; }
+      .workspace { border-radius: 14px; }
+      .workspace-header { min-height: 54px; gap: 10px; padding: 8px 10px; }
+      .workspace-mark { width: 38px; height: 38px; flex-basis: 38px; font-size: 1.45rem; }
+      .workspace-header h2 { font-size: 1.05rem; }
+      .workspace-body { padding: 9px; gap: 8px; }
+      .workspace-toolbar { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .settings-cluster { gap: 7px; padding: 8px; }
+      .range-box, .settings-row { gap: 5px; }
+      .range-box label, .settings-row label, .field-label { font-size: .78rem; }
+      .range-inputs input, .settings-row input { min-height: 42px; padding: 7px; font-size: .92rem; }
+      .controls { gap: 7px; }
+      .btn { min-height: 43px; flex: 1 1 120px; padding: 8px; font-size: .82rem; }
+      .field-group { min-width: 0; flex: 1 1 145px; gap: 5px; }
+      .field-input { min-height: 43px; padding: 8px 9px; font-size: .95rem; }
+      .quiz-input-group { min-width: 0; flex: 1 1 145px; gap: 6px; }
+      .quiz-input-group input { min-height: 43px; padding: 8px; font-size: .95rem; }
+      .score { font-size: .82rem; }
+      .display-card { min-height: 118px; padding: 11px 8px; }
+      .num-display { font-size: clamp(2.1rem, 10vw, 2.75rem); }
+      .zh-display { margin-top: 5px; font-size: 1.22rem; }
+      .pinyin-display { font-size: .88rem; }
+      .feedback { margin-top: 5px; font-size: .85rem; }
+      .stats-labels { gap: 5px; }
+      .stat-card { min-height: 54px; gap: 5px; padding: 6px 5px; }
+      .stat-icon { width: 27px; height: 27px; flex-basis: 27px; font-size: .82rem; }
+      .stat-card small { font-size: .62rem; }
+      .stat-card strong { font-size: .9rem; }
+      .progress-meta { margin: 8px 1px 5px; font-size: .7rem; }
+      .progress-track { height: 7px; }
+    }
+
+    @media (max-width: 370px) {
+      .mode-menu { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+      .mode-btn, .mode-btn:nth-child(n+5) { min-height: 68px; padding: 8px 3px 6px; }
+      .mode-btn .mode-number { width: 23px; height: 23px; font-size: .78rem; }
+      .mode-btn .mode-icon { font-size: 1.25rem; }
+      .mode-btn .mode-label { font-size: .64rem; }
+      .settings-cluster { grid-template-columns: minmax(0, 1.35fr) minmax(76px, .7fr); gap: 5px; }
+      .range-inputs { gap: 3px; }
+      .range-inputs input { min-width: 0; font-size: .86rem; }
+    }
+
+    @media (max-height: 740px) and (max-width: 620px) {
+      body { padding-top: 5px; padding-bottom: 6px; }
+      .app { gap: 6px; }
+      .app-header { min-height: 55px; }
+      .brand-logo { width: 38px; height: 38px; flex-basis: 38px; font-size: 23px; }
+      h1 { font-size: clamp(1.05rem, 5vw, 1.35rem); }
+      .mode-menu { gap: 4px; }
+      .mode-btn, .mode-btn:nth-child(n+5) { min-height: 59px; padding: 6px 3px 5px; }
+      .workspace-header { min-height: 48px; }
+      .workspace-mark { width: 34px; height: 34px; flex-basis: 34px; font-size: 1.25rem; }
+      .workspace-body { padding: 7px; gap: 7px; }
+      .display-card { min-height: 102px; padding: 9px 7px; }
+    }
+
   </style>
 </head>
 <body>
