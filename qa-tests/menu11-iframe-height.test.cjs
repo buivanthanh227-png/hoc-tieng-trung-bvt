@@ -51,7 +51,7 @@ test('Menu 11 uses compact mode cards and reduced workspace sizing for common vi
   assert.ok(embeddedStyle, 'embedded Menu 11 stylesheet exists');
   assert.equal(embeddedStyle, standaloneStyle, 'embedded and standalone Menu 11 layouts stay synchronized');
 
-  const compactStyle = embeddedStyle.slice(embeddedStyle.indexOf('Menu 11: compact controls'));
+  const compactStyle = embeddedStyle.slice(embeddedStyle.indexOf('Menu 11: tighter sizing'));
   assert.match(compactStyle, /\.mode-btn, \.mode-btn:nth-child\(n\+5\) \{ min-height: 74px/);
   assert.match(compactStyle, /@media \(max-width: 1050px\)[\s\S]*?min-height: 66px/);
   assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?min-height: 58px/);
