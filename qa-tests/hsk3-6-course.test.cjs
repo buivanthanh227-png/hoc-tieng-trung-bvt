@@ -65,14 +65,14 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
   const expectedAssets = [
-    './data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',
+    './data/hsk3-course-lessons.json?v=hsk3-course-20261219-audit-fix-a',
     './data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',
     './data/hsk5-course-lessons.json?v=hsk5-course-20261219b',
     './data/hsk6-course-lessons.json?v=hsk6-course-20261219b'
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-compact-level-nav-20261219a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-compact-level-nav-hsk3-audit-20261219a/);
 });
 
 
@@ -131,6 +131,67 @@ test('HSK 3 quiz answers are balanced and the repaired content remains linked to
   assert.match(course.lessons[4].listening.py,/dàyī/);
   assert.equal(course.lessons[4].words.find(word => word[0] === '968')[3], 'lớn lên; trưởng thành');
   assert.ok(course.lessons[3].dialogues.flatMap(d=>d.lines).some(line=>line[2].includes('chángchang')));
+});
+
+
+test('HSK 3 has full source-aligned coverage for all 500 vocabulary IDs', () => {
+  const course = courses[3];
+  const dictionary = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
+  const byId = new Map(dictionary.records.map(item => [String(item.id), item]));
+  const words = course.lessons.flatMap(lesson => lesson.words);
+  assert.equal(words.length, 500);
+  assert.equal(new Set(words.map(word => String(word[0]))).size, 500);
+  for (const word of words) {
+    const source = byId.get(String(word[0]));
+    assert.ok(source, 'Missing HSK dictionary ID ' + word[0]);
+    assert.equal(word[1], String(source.word).replace(/\d+$/, ''), 'Hanzi mismatch for ID ' + word[0]);
+    assert.equal(word[2], source.pinyin, 'Pinyin mismatch for ID ' + word[0]);
+    assert.match(source.levelName, /^三级/, 'Vocabulary ID ' + word[0] + ' is not primarily HSK 3');
+  }
+});
+
+test('HSK 3 has 96 unique grammar entries linked to the canonical Menu 1.3 bank', () => {
+  const course = courses[3];
+  const canonical = JSON.parse(read('data/menu1-grammar-593-vi.json'));
+  const byId = new Map(canonical.records.map(item => [item.id, item]));
+  const items = course.lessons.flatMap(lesson => lesson.grammar);
+  assert.equal(items.length, 96);
+  assert.equal(new Set(items.map(item => item.id)).size, 96);
+  for (const item of items) {
+    const source = byId.get(item.id);
+    assert.ok(source, 'Missing canonical grammar ID ' + item.id);
+    assert.equal(source.level, 3, 'Grammar ID ' + item.id + ' must be HSK 3');
+    assert.match(item.note, new RegExp('CTI\\s*#\\s*' + item.id + '\\b'));
+  }
+});
+
+test('HSK 3 repairs keep dialogue, reading and listening Pinyin usable and consistent', () => {
+  const course = courses[3];
+  for (const lesson of course.lessons) {
+    for (const dialogue of lesson.dialogues) {
+      for (const line of dialogue.lines) {
+        assert.ok(line[1] && line[2] && line[3]);
+        assert.match(line[2], /^[A-ZÀ-Ỹ]/, 'Dialogue Pinyin must start with an uppercase initial: ' + line[1]);
+      }
+    }
+    for (const section of ['reading', 'listening']) {
+      assert.ok(lesson[section].zh && lesson[section].py && lesson[section].vi);
+    }
+  }
+  assert.equal(course.lessons[0].dialogues[2].lines[2][1], '他们是什么时候开始交往的？');
+  assert.equal(course.lessons[0].dialogues[2].lines[3][1], '他们去年春天开始交往的。');
+  assert.equal(course.lessons[1].dialogues[0].lines[1][2], 'Tā gèzi bù gāo, tóufà hěn cháng, shì hēisè de.');
+  assert.match(course.lessons[1].reading.zh, /不过很喜欢画画和跳舞/);
+  assert.match(course.lessons[1].reading.py, /cónglái bù zháojí/);
+  assert.match(course.lessons[2].reading.py, /wǒ qǐ de hěn zǎo/);
+  assert.match(course.lessons[3].dialogues[1].lines[1][2], /^Hǎo,/);
+  assert.match(course.lessons[4].reading.zh, /更合适的裙子/);
+  assert.match(course.lessons[6].reading.zh, /小树也慢慢长高了/);
+  assert.match(course.lessons[6].reading.py, /zhǎng gāo/);
+  assert.match(course.lessons[6].listening.py, /xiàtiān què hěn cháng/);
+  assert.match(course.lessons[10].grammar.find(item => item.id === 202).py, /hěn cháng shíjiān/);
+  assert.match(course.lessons[13].reading.py, /hěn cháng de lìshǐ/);
+  assert.match(course.lessons[14].dialogues[0].lines[1][1], /如果下雨/);
 });
 
 test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and quiz keys are balanced', () => {
