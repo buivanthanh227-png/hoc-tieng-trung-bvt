@@ -15,7 +15,7 @@ const course = JSON.parse(read('data/hsk2-course-lessons.json'));
 test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.doesNotThrow(() => new vm.Script(script));
   assert.equal(course.level, 2);
-  assert.match(course.source, /bdemy\.co\/library\/new-hsk-course-2-textbook/);
+  assert.ok(course.sourceStatus, 'Source status remains metadata, not learner-facing UI');
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
   assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
@@ -353,9 +353,8 @@ test('HSK 2 QA remediation regressions: pinyin, recall, writing, gloss, coverage
   assert.match(script, /normRecall/);
   assert.match(script, /HSK2_QA_STYLE/);
   assert.match(script, /Đang tải danh sách bài HSK 2/);
-  assert.match(script, /Nguồn tham chiếu Bdemy/);
-  assert.match(script, /course-search-input/);
-  assert.match(script, /course-search-results/);
+  assert.doesNotMatch(script, /Nguồn tham chiếu Bdemy|course-search-input|course-search-results|course-search/);
+  assert.match(script, /list\.innerHTML=d\.lessons\.map\(x=>/);
   const widget = read('bvt-ai-chat-widget.js');
   assert.ok(widget.includes("host.id = 'bvt-ai-tutor-host'"));
   assert.ok(widget.includes(':host(.hsk2-lesson-open)'));
