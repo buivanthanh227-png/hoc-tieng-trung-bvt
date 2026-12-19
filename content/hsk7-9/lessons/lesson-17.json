@@ -307,11 +307,11 @@
   "vi": "Tập đoàn cảng hôm qua công bố: lượng container thông qua quý trước tăng mười một phần trăm so với cùng kỳ, nhưng thời gian lưu cảng trung bình kéo dài từ hai ngày lên bốn ngày. Nguyên nhân là hai tàu tuyến chính đổi lịch cùng lúc, bãi container nhất thời không xoay kịp. Cảng đã đưa bãi tạm vào sử dụng và nhắc chủ hàng đặt lịch lấy hàng trước. Phía cảng cho biết quý sau sẽ tăng hai chuyến tàu trung chuyển để giảm áp lực bãi.",
   "question": "Vì sao thời gian lưu cảng kéo dài?",
   "options": [
-   "Hai tàu tuyến chính đổi lịch cùng lúc, bãi không xoay kịp",
    "Lượng hàng giảm mạnh",
+   "Hai tàu tuyến chính đổi lịch cùng lúc, bãi không xoay kịp",
    "Thiếu nhân công bốc xếp"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu nguyên nhân trực tiếp: hai tàu đổi lịch cùng lúc khiến bãi container không kịp luân chuyển."
  },
  "reading": {
@@ -345,11 +345,11 @@
   [
    "Hiệu quả của container và tuyến định kỳ đến từ đâu?",
    [
-    "Tiêu chuẩn hóa",
     "Trợ cấp chính phủ",
-    "Giá dầu thấp"
+    "Giá dầu thấp",
+    "Tiêu chuẩn hóa"
    ],
-   0,
+   2,
    "Bài đọc nêu: cùng thùng, cùng kích thước, cùng chứng từ."
   ],
   [
@@ -375,11 +375,11 @@
   [
    "Câu trả lời “khâu nào cần bảo vệ” thường nằm ở đâu?",
    [
-    "Trên dây chuyền sản xuất",
     "Trên bảng báo giá",
-    "Trong quảng cáo"
+    "Trong quảng cáo",
+    "Trên dây chuyền sản xuất"
    ],
-   0,
+   2,
    "Câu kết: câu trả lời thường ở trên dây chuyền, không phải bảng giá."
   ],
   [

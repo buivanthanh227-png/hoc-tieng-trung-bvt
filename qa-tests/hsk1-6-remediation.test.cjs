@@ -99,10 +99,10 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-gemini-remediation-a';
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
-  for (const [level,suffix] of [[2,'20261219-qa-remediation-a'],[3,'20261219-audit-fix-a'],[4,'20261219-audit-remediation-a'],[5,'20261219-audit-fix-a'],[6,'20261219-audit-fix-a']]) {
+  for (const [level,suffix] of [[2,'20261219-editorial-a'],[3,'20261219-editorial-a'],[4,'20261219-editorial-a'],[5,'20261219-editorial-a'],[6,'20261219-editorial-a']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
@@ -224,7 +224,7 @@ test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and 
   assert.ok(html.includes('aria-modal="true"'));
   assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
   assert.ok(html.includes('Noto Sans SC'));
-  assert.ok(sw.includes('hsk1-course-20261219-gemini-remediation-a'));
+  assert.ok(sw.includes('hsk1-course-20261219-editorial-a'));
 });
 
 

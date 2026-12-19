@@ -313,11 +313,11 @@
   "vi": "Tòa án nhân dân trung cấp thành phố hôm qua công bố sách trắng: năm ngoái tiếp nhận bốn mươi mốt nghìn vụ án dân sự, trong đó hòa giải kết thúc chiếm bốn mươi phần trăm. Tòa nhắc trước khi khởi kiện nên cố định chứng cứ, gồm hợp đồng, lịch sử chuyển khoản và ghi chép trao đổi; các vụ chỉ có thỏa thuận miệng thì khả năng thắng kiện thấp hơn rõ rệt. Tòa cũng nhắc thỏa thuận hòa giải sau khi ký có hiệu lực pháp lý, bên nào không thực hiện đều có thể bị yêu cầu cưỡng chế thi hành.",
   "question": "Tòa nhắc trước khi khởi kiện nên làm gì?",
   "options": [
-   "Cố định chứng cứ",
    "Tìm báo chí",
-   "Trả tiền trước"
+   "Trả tiền trước",
+   "Cố định chứng cứ"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: cần cố định hợp đồng, chuyển khoản và ghi chép trao đổi trước khi khởi kiện."
  },
  "reading": {
@@ -351,21 +351,21 @@
   [
    "Tác giả nói thực hiện quyền cần gì?",
    [
-    "Chi phí: thời gian, tiền, chứng cứ",
     "Chỉ cần điều luật",
+    "Chi phí: thời gian, tiền, chứng cứ",
     "Chỉ cần luật sư"
    ],
-   0,
+   1,
    "Bài đọc liệt kê bốn loại chi phí, gồm cả sức chịu đựng tâm lý."
   ],
   [
    "Trợ giúp pháp lý có tác dụng gì?",
    [
-    "Giảm chi phí thực hiện quyền",
     "Thay đổi nội dung quyền",
-    "Thay thế tòa án"
+    "Thay thế tòa án",
+    "Giảm chi phí thực hiện quyền"
    ],
-   0,
+   2,
    "Bài đọc nói rõ: không đổi nội dung, chỉ giảm chi phí."
   ],
   [
@@ -381,21 +381,21 @@
   [
    "Mục tiêu của thiết chế tốt là gì?",
    [
-    "Quyền chính đáng đủ dễ, yêu cầu không chính đáng đủ khó",
     "Mọi vụ đều hòa giải",
+    "Quyền chính đáng đủ dễ, yêu cầu không chính đáng đủ khó",
     "Bỏ tố tụng"
    ],
-   0,
+   1,
    "Câu kết nêu rõ tiêu chí cân bằng."
   ],
   [
    "Điền từ: 权利写在法律里，不等于___。",
    [
-    "自动实现",
     "不存在",
-    "无效"
+    "无效",
+    "自动实现"
    ],
-   0,
+   2,
    "Câu mở đầu của bài đọc."
   ]
  ],

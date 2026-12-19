@@ -303,11 +303,11 @@
   "vi": "Phòng quản lý mạng thành phố thông báo: một nền tảng do không kịp vá lỗ hổng dẫn đến rò rỉ thông tin người dùng, bị phạt và yêu cầu khắc phục trong thời hạn. Thông báo nhắc người dùng: đổi mật khẩu sớm, bật xác thực hai yếu tố, không dùng cùng một mật khẩu ở nhiều trang. Cơ quan quản lý mạng đồng thời yêu cầu nền tảng nộp báo cáo khắc phục trong mười lăm ngày làm việc và công khai tiến độ.",
   "question": "Thông báo nhắc người dùng làm gì?",
   "options": [
-   "Đổi mật khẩu và bật xác thực hai yếu tố",
    "Xóa tài khoản ngay",
+   "Đổi mật khẩu và bật xác thực hai yếu tố",
    "Chuyển sang nền tảng khác"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe liệt kê ba việc: đổi mật khẩu, bật xác thực hai yếu tố, không dùng lại mật khẩu."
  },
  "reading": {
@@ -341,11 +341,11 @@
   [
    "Cái giá lớn nhất của rò rỉ dữ liệu là gì?",
    [
-    "Mất niềm tin",
     "Tiền phạt",
-    "Chi phí quảng cáo"
+    "Chi phí quảng cáo",
+    "Mất niềm tin"
    ],
-   0,
+   2,
    "Bài đọc nói “không nằm ở tiền phạt”."
   ],
   [
@@ -361,21 +361,21 @@
   [
    "Nhật ký phải đáp ứng yêu cầu gì?",
    [
-    "Lưu vết và không bị xóa tùy tiện",
     "Chỉ lưu 1 ngày",
+    "Lưu vết và không bị xóa tùy tiện",
     "Chỉ admin xem"
    ],
-   0,
+   1,
    "Bài đọc nhấn mạnh tính không thể xóa tùy tiện."
   ],
   [
    "Vì sao rủi ro dài hạn khó thấy?",
    [
-    "Vài năm sau mới bị dùng để lừa đảo",
     "Không có hậu quả",
-    "Chỉ ảnh hưởng công ty"
+    "Chỉ ảnh hưởng công ty",
+    "Vài năm sau mới bị dùng để lừa đảo"
    ],
-   0,
+   2,
    "Bài đọc nêu ví dụ số căn cước."
   ],
   [

@@ -102,9 +102,9 @@ test('HSK 1-6 keep the Menu 1.2 palette and Menu 1.2 stays indigo for 7-9', () =
 });
 
 test('Group labels stay in C1/C2/C3 without explanatory copy in the global footer', () => {
-  assert.ok(script.includes("'7':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-audit-fix-a',total:1868,totalLessons:15,range:[1,15],code:'C1',sourceLevel:'7-9'}"));
-  assert.ok(script.includes("'8':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-audit-fix-a',total:1867,totalLessons:15,range:[16,30],code:'C2',sourceLevel:'7-9'}"));
-  assert.ok(script.includes("'9':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-audit-fix-a',total:1865,totalLessons:15,range:[31,45],code:'C3',sourceLevel:'7-9'}"));
+  assert.ok(script.includes("'7':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a',total:1868,totalLessons:15,range:[1,15],code:'C1',sourceLevel:'7-9'}"));
+  assert.ok(script.includes("'8':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a',total:1867,totalLessons:15,range:[16,30],code:'C2',sourceLevel:'7-9'}"));
+  assert.ok(script.includes("'9':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a',total:1865,totalLessons:15,range:[31,45],code:'C3',sourceLevel:'7-9'}"));
   assert.ok(script.includes("'HSK 7–9 · '+config.code"), 'group labels keep the HSK 7–9 prefix');
   assert.ok(!script.includes('hsk79Notice'));
   assert.ok(!script.includes('bvt-hsk79-pedagogical-note'));

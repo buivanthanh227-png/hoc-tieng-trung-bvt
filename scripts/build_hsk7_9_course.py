@@ -60,6 +60,79 @@ HSK7_GLOSS_OVERRIDES = {
     '10318': 'động cơ',
 }
 
+# HSK 8-9 words whose CVDICT first sense is a place name, an archaic sense or a
+# measure-word annotation. Keyed by CTI word ID; glosses authored for this course.
+HSK8_GLOSS_OVERRIDES = {
+    '10297': 'ý nghĩa; hàm ý; có nghĩa là',
+    '8802': 'lượt người',
+    '9526': 'đề cao; coi trọng',
+    '9990': 'tỉnh ngộ; nhận ra',
+    '9614': 'chuyện đã qua; quá khứ',
+    '7120': 'đáng giá; có lợi',
+    '9355': 'tìm hiểu; nghiên cứu',
+    '7718': 'đăng (trên báo hoặc tạp chí)',
+    '10679': 'séc (ngân hàng)',
+    '6336': 'hiểu chuyện; biết điều; hiểu lẽ',
+    '7737': 'cân nhắc; xem xét',
+    '8830': 'lịch trình; lịch làm việc',
+    '10332': 'con dấu; ấn',
+    '8994': 'thẩm tra; xem xét',
+    '8824': 'nhiệm kỳ',
+    '5426': 'vụ án; vụ việc',
+    '8861': 'bắt đầu từ; bắt tay vào',
+    '8823': 'bổ nhiệm',
+    '7953': 'lập công',
+    '8498': 'hòa bình; yên ổn; ôn hòa',
+    '8881': 'rải rác; rơi vãi',
+    '6454': 'pháp nhân',
+    '7180': 'né tránh; tránh né',
+    '6887': 'vụ kiện; kiện tụng',
+    '9697': 'vu khống; bôi nhọ',
+    '7789': 'nói lắp; nói cà lăm',
+    '6429': 'cái tát',
+    '5452': 'hống hách; độc đoán; bá đạo',
+    '6128': 'cùng lắm thì; chuyện lớn',
+    '9123': 'tỷ suất người xem',
+    '6144': 'ngỗng trời',
+    '9985': 'hành tinh',
+    '8713': 'trong lành; tươi mát; mới mẻ',
+    '9978': 'hệ sao; thiên hà',
+    '9830': 'bẩm sinh; thiên bẩm',
+    '8709': 'trong trẻo; giòn; vui tai',
+    '10379': 'sơn; sơn dầu',
+    '6359': 'hạt đậu; đỗ',
+    '9111': 'quả hồng',
+    '5501': 'băng bó',
+    '6242': 'sáo trúc',
+    '6643': 'cái rìu',
+    '9167': 'cái lược',
+    '9350': 'chăn; mền',
+    '10823': 'cột',
+    '6534': 'xà phòng',
+    '5435': 'bát quái; tin đồn; chuyện phiếm',
+    '5855': 'đĩa nhạc; album',
+    '5772': 'tham khảo; yết kiến',
+    '7271': 'là đủ; chỉ cần... là được; có thể ngay',
+    '5866': 'kéo; xé; mua (vải, sợi); tán gẫu; buôn chuyện',
+    '5729': 'không tính; không được coi là',
+    '5659': 'mưa đá',
+    '5686': 'thím; bác gái (vợ anh trai của cha)',
+    '5685': 'bác trai (anh trai của cha)',
+    '5607': 'pháo',
+    '6178': 'mùa thấp điểm; mùa ế ẩm',
+    '9331': 'thái bình; yên ổn',
+    '8470': 'hẻo lánh; xa xôi',
+    '5438': 'bàn tay; cái tát',
+    '6132': 'phố lớn ngõ nhỏ; khắp nơi',
+    '6133': 'làm quá lên; chuyện bé xé ra to',
+    '6115': 'ngắt lời; đổi chủ đề',
+    '9328': 'bào thai; lốp xe',
+    '8646': 'khoang; giọng; điệu',
+    '9589': 'đùa giỡn; chơi đùa; lợi dụng',
+    '10886': 'tùy tình hình; chiếu cố hoàn cảnh',
+    '9243': 'chuyện thường ngày; quá quen thuộc',
+}
+
 
 def read_json(path):
     with open(path, encoding='utf-8') as handle:
@@ -190,14 +263,68 @@ def classify(gloss):
     return '通用'
 
 
-DI_WORDS = set("""地方 地区 土地 地点 地图 地址 地面 地位 地下 地震 地理 地毯 地形 地道 地产 地基 地步
-场地 余地 遍地 各地 当地 外地 本地 实地 就地 特地 目的地 陆地 田地 盆地 基地 阵地 高地 草地
-湿地 旱地 耕地 荒地 林地 园地 某地 此地 该地 异地 内地 产地 营地 圣地 宝地 大地 天地 地域
-地质 地盘 地皮 地头 地狱 地主 地雷 处地""".split())
-
 DE_WORDS = set("""得到 得出 获得 取得 值得 记得 觉得 晓得 懂得 舍得 难得 使得 显得 免得 懒得
 恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 不得 舍不得
 巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得 得体""".split())
+
+# Adverbial 地 is read de; noun 地 (land, place) stays dì. The previous
+# character-only test converted noun 地 to de in phrases such as 这片地,
+# 地铁 and 地价, so match the preceding modifier instead.
+DE_HEADS = set("""准确 实实在在 忙不迭 翻来覆去 出色 神秘 不好意思 心平气和 不停 针对性 勇敢 合理
+清楚 认真 谦虚 由衷 真心 忠实 连说带笑 静悄悄 七拐八绕 更快 平等 夜以继日 一次一次 慢慢 稳定
+系统 不断 逐渐 紧紧 深深 远远 高高 好好 早早 快快 匆匆 纷纷 偷偷 暗暗 缓缓 徐徐 亲自
+独自 特意 故意 专门 互相 相互 共同 同样 相反 一般 具体 相对 绝对 完全 彻底 充分 有效
+成功 顺利 安全 健康 正常 自然 自觉 主动 被动 积极 消极 仔细 小心 大声 小声 高兴 愉快
+满意 失望 惊讶 愤怒 激动 紧张 安静 平静 冷静 热情 亲切 温柔 严厉 耐心 细心 粗心 努力
+刻苦 勤奋 懒散 迅速 缓慢 匆忙 悠闲 轻松 艰难 困难 容易 简单 复杂 明确 模糊 精确 详细
+简要 概括 抽象 形象 生动 深刻 浅显 通俗 专业 科学 合法 正式 公开 秘密 私下 单独 分别
+各自 以偏概全""".split())
+
+DE_SINGLE = set("忽猛蓦倏霍腾唰")
+
+DE_REDUP = set("""慢慢 轻轻 悄悄 静静 默默 渐渐 紧紧 深深 远远 高高 好好 早早 快快 匆匆 纷纷
+偷偷 暗暗 缓缓 徐徐 一一 步步 层层 件件 样样 种种 处处 人人 天天 年年 月月 日日 时时
+刻刻 声声 字字 句句 条条 片片 朵朵 颗颗 粒粒 滴滴 点点 丝丝 缕缕 阵阵 场场 次次 回回
+遍遍 趟趟 番番 通通 统统""".split())
+
+
+def is_adverbial_de(text, index):
+    head = text[max(0, index - 5):index]
+    if not head:
+        return False
+    if head[-1] == '然' or head[-1] in DE_SINGLE:
+        return True
+    if len(head) >= 2 and head[-2:] in DE_REDUP:
+        return True
+    return any(head.endswith(item) for item in DE_HEADS)
+
+
+# These words contain 一 as a fixed morpheme read yī, not a numeral that takes
+# tone sandhi before the following syllable (第一, 同一, 统一, 唯一, 单一, 一般).
+YI_FIXED_PREV = set('第同统唯单逐纯归合均专一')
+YI_FIXED_NEXT = set('一般斑')
+# 同/统/单 also end common words, so only treat the following 一 as fixed when
+# the two-character sequence is not a cross-word boundary (合同一经, 共同一致,
+# 传统一脉, 菜单一张).
+TONG_WORD_PREFIX = set('合共相不赞认会偕雷如连随陪大等异')
+TONGYI_WORD_PREFIX = set('传系正法道血体笼')
+DAN_WORD_PREFIX = set('菜账名清单订买床被传简孤单')
+
+
+def is_fixed_yi(chars, index):
+    previous = chars[index - 1] if index else ''
+    following = chars[index + 1] if index + 1 < len(chars) else ''
+    before_previous = chars[index - 2] if index >= 2 else ''
+    if following in YI_FIXED_NEXT:
+        return True
+    if previous == '同':
+        return before_previous not in TONG_WORD_PREFIX
+    if previous == '统':
+        return before_previous not in TONGYI_WORD_PREFIX
+    if previous == '单':
+        return before_previous not in DAN_WORD_PREFIX
+    return previous in YI_FIXED_PREV
+
 
 NEUTRAL_WORDS = {
     '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
@@ -212,6 +339,7 @@ NEUTRAL_WORDS = {
 PHRASE_PINYIN = {
     '工作坊': 'gōng zuò fāng',
     '一场': 'yì chǎng',
+    '一幢': 'yí zhuàng',
     '相关': 'xiāng guān',
     '给水': 'gěi shuǐ',
     '框架': 'kuàng jià',
@@ -250,12 +378,14 @@ def build_pinyin(text, overrides=None):
         tone = syllable_tone(following)
         if char == '不' and tone == 4:
             flat[index] = 'bú'
-        if char == '一' and flat[index] == 'yī' and tone:
+        if char == '一' and is_fixed_yi(chars, index):
+            flat[index] = 'yī'
+        elif char == '一' and flat[index] == 'yī' and tone:
             flat[index] = 'yí' if tone == 4 else 'yì'
     for index, char in enumerate(chars):
         before = ''.join(chars[max(0, index - 1):index + 1])
         after = ''.join(chars[index:index + 2])
-        if char == '地' and flat[index] == 'dì' and before not in DI_WORDS and after not in DI_WORDS:
+        if char == '地' and flat[index] == 'dì' and is_adverbial_de(text, index):
             flat[index] = 'de'
         if char == '得' and flat[index] == 'dé' and before not in DE_WORDS and after not in DE_WORDS:
             flat[index] = 'de'
@@ -545,12 +675,12 @@ def main():
             })
         # HSK 7 (C1, lessons 1-15) carries part of speech; HSK 8-9 (lessons 16-45) keep their existing four-field shape.
         words = [[entry['id'], entry['headword'], entry['pinyin'], entry['vi']] for entry in lesson['_words']]
-        if lesson['n'] <= 15:
-            for word, entry in zip(words, lesson['_words']):
+        for word, entry in zip(words, lesson['_words']):
+            if lesson['n'] <= 15:
                 word.append(entry.get('pos', ''))
-                override = HSK7_GLOSS_OVERRIDES.get(str(word[0]))
-                if override:
-                    word[3] = override
+            override = HSK7_GLOSS_OVERRIDES.get(str(word[0])) or HSK8_GLOSS_OVERRIDES.get(str(word[0]))
+            if override:
+                word[3] = override
         word_sources = [{
             'id': entry['id'],
             'type': 'CTI' if entry['glossSource'] in ('BVT', 'CVDICT') else 'SUPPLEMENT',

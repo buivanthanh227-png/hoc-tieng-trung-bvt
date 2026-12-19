@@ -61,9 +61,9 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211l'));
-  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219a'"))
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b'));
+  assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
   assert.ok(browserJs.includes('res.ok'));
@@ -164,9 +164,23 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261211l'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261211l'));
-  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219a'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b'));
+  assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a'));
+});
+
+test('Menu 1.3 cache revision and service worker namespace cannot fall back to stale values', () => {
+  const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+  const stale = [
+    'hsk-grammar-593-20261211l',
+    'hsk-grammar-3.0-20261211l',
+    'hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219a'
+  ];
+  for (const value of stale) {
+    assert.ok(!indexHtml.includes(value), `index.html must not reference stale cache value ${value}`);
+    assert.ok(!sw.includes(value), `sw.js must not reference stale cache value ${value}`);
+  }
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b'"));
 });
 
 test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {

@@ -361,21 +361,21 @@
   [
    "Vì sao đầu tư chuỗi lạnh có tỉ lệ hoàn vốn cao?",
    [
-    "Giảm hao hụt đáng kể",
     "Vì được trợ cấp",
+    "Giảm hao hụt đáng kể",
     "Vì giá rau cao"
    ],
-   0,
+   1,
    "Bài đọc nêu con số hao hụt và lợi ích."
   ],
   [
    "Giá trị của hợp tác xã là gì?",
    [
-    "Tổ chức hộ phân tán, mua/tiêu chuẩn/bán chung",
     "Tăng diện tích",
-    "Giảm thuế"
+    "Giảm thuế",
+    "Tổ chức hộ phân tán, mua/tiêu chuẩn/bán chung"
    ],
-   0,
+   2,
    "Bài đọc liệt kê ba việc “chung”."
   ],
   [
@@ -391,11 +391,11 @@
   [
    "Điền từ: 冷链断一小时，整批货的保质期就要___。",
    [
-    "重算",
     "延长",
+    "重算",
     "不变"
    ],
-   0,
+   1,
    "Bài đọc dùng “重算”."
   ]
  ],
