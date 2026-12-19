@@ -29,7 +29,9 @@ test('HSK 7-9 aggregate keeps 45 lessons, 5600 word slots and 134 grammar IDs', 
   assert.equal(words.length, 5600);
   const ids = words.map(w => String(w[0]));
   assert.equal(new Set(ids).size, 5600, 'every vocabulary slot must be unique');
-  assert.ok(words.every(w => w.length === 4 && w[0] && w[1] && w[2] && w[3]));
+  assert.ok(words.every(w => w.length >= 4 && w[0] && w[1] && w[2] && w[3]));
+  assert.ok(words.every(w => w.length === 4 || typeof w[4] === 'string'), 'HSK 7-9 words carry a POS field when available');
+  assert.ok(words.some(w => w.length === 5 && w[4]), 'HSK 7-9 vocabulary exposes part of speech');
 
   const grammarIds = course.lessons.flatMap(l => l.grammar.map(g => g.id));
   assert.equal(grammarIds.length, 134);
@@ -385,4 +387,82 @@ test('HSK 1 keeps 15 lessons and its own level label after the HSK 7-9 split', a
   ui.click({ lesson: 15 });
   await ui.settle(() => ui.lesson.innerHTML.includes('HSK1.Bài15'), 'HSK 1 lesson 15');
   assert.ok(!ui.lesson.innerHTML.includes('HSK 7–9'));
+});
+
+test('HSK 7 vocabulary exposes part of speech and balanced answer positions', () => {
+  const hsk7 = course.lessons.filter(l => l.n <= 15);
+  const hsk89 = course.lessons.filter(l => l.n > 15);
+  const words = hsk7.flatMap(l => l.words);
+  assert.ok(words.filter(w => w[4]).length > 1200, 'most HSK 7 words carry a part of speech');
+  assert.ok(hsk89.every(l => l.words.every(w => w.length === 4)), 'HSK 8-9 word shape stays unchanged');
+  const quizAnswers = hsk7.flatMap(l => l.quiz.map(q => q[2]));
+  const listenAnswers = hsk7.map(l => l.listening.answer);
+  for (const [label, answers] of [['quiz', quizAnswers], ['listening', listenAnswers]]) {
+    const total = answers.length;
+    for (let pos = 0; pos < 3; pos++) {
+      const share = answers.filter(a => a === pos).length / total;
+      assert.ok(share >= 0.15 && share <= 0.60, label + ' answer position ' + pos + ' is balanced (' + share + ')');
+    }
+  }
+});
+
+test('HSK 7 recall only uses vocabulary taught in the same or an earlier lesson', () => {
+  const hsk7 = course.lessons.filter(l => l.n <= 15);
+  const vocabByLesson = new Map();
+  for (const lesson of course.lessons) vocabByLesson.set(lesson.n, new Set(lesson.words.map(w => w[1])));
+  for (const lesson of hsk7) {
+    const own = vocabByLesson.get(lesson.n);
+    const earlier = new Set();
+    for (let n = 1; n < lesson.n; n++) for (const word of vocabByLesson.get(n)) earlier.add(word);
+    for (const [, zh] of lesson.recall) {
+      assert.ok(own.has(zh) || earlier.has(zh), 'lesson ' + lesson.n + ' recall word ' + zh + ' must be taught already');
+    }
+  }
+});
+
+test('HSK 7-9 grammar examples keep corrected 得/地 readings', () => {
+  const grammar = new Map(course.lessons.flatMap(l => l.grammar.map(g => [g.id, g])));
+  const expect = (id, index, token) => {
+    assert.ok(grammar.get(id).examples[index].py.includes(token), 'grammar ' + id + ' example ' + index + ' expects ' + token);
+  };
+  expect(505, 0, 'dōu děi gàn');
+  expect(525, 0, 'xǐ huan de yào mìng');
+  expect(525, 1, 'lěng de yào sǐ');
+  expect(462, 0, 'bābudé');
+  expect(526, 0, 'ér zi');
+  expect(533, 0, 'nòng de');
+  expect(521, 0, 'fā zhǎn de hǎo');
+});
+
+test('HSK 7-9 word cards render part of speech and keep HSK 1-6 untouched', () => {
+  assert.ok(script.includes('coursePosVi(w[4])'));
+  assert.ok(script.includes('COURSE_POS_MAP'));
+  assert.ok(script.includes("'- Từ loại: '"));
+});
+
+test('HSK 7 glosses are free of dictionary artifacts and use the study sense', () => {
+  const hsk7 = course.lessons.filter(l => l.n <= 15);
+  const artifact = /\[[^\]]*\]|Lượng từ|\bLT:|\bCL:|biến thể của|viết tắt của|Châu tự trị|cách phát âm Đài Loan|thành ngữ hiện tại/;
+  for (const lesson of hsk7) {
+    for (const word of lesson.words) {
+      assert.ok(!artifact.test(word[3]), 'artifact in ' + word[1] + ': ' + word[3]);
+    }
+  }
+  const gloss = new Map(hsk7.flatMap(l => l.words.map(w => [w[1], w[3]])));
+  assert.ok(gloss.get('文').includes('văn'));
+  assert.ok(gloss.get('威信').includes('uy tín'));
+  assert.ok(gloss.get('淡水').includes('nước ngọt'));
+  assert.ok(gloss.get('平房').includes('nhà'));
+  assert.ok(gloss.get('同仁').includes('đồng nghiệp'));
+  assert.equal(gloss.get('同志'), 'đồng chí');
+});
+
+test('HSK 7 neutral-tone 得 words render with de', () => {
+  const pinyinText = course.lessons
+    .filter(l => l.n <= 15)
+    .flatMap(l => l.dialogues.flatMap(d => d.lines.map(x => x[2])))
+    .join(' ');
+  assert.ok(pinyinText.includes('jué de'), '觉得 uses neutral de');
+  assert.ok(!pinyinText.includes('jué dé'), '觉得 must not use dé');
+  assert.ok(!pinyinText.includes('jì dé'), '记得 must not use dé');
 });

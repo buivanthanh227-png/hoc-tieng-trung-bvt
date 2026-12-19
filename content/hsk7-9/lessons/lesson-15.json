@@ -13,9 +13,7 @@
   "抽样",
   "样本",
   "探究",
-  "阐释",
-  "诠释",
-  "摘要"
+  "阐释"
  ],
  "grammarIds": [
   491,
@@ -302,11 +300,11 @@
   "vi": "Một nhóm nghiên cứu của trường đại học công bố khảo sát về giấc ngủ sinh viên. Bảng hỏi phát qua nền tảng của trường, thu về một nghìn hai trăm mẫu hợp lệ. Kết quả cho thấy giờ đi ngủ trung bình là 0 giờ 47 phút, muộn hơn năm năm trước ba mươi tám phút. Nhà nghiên cứu lưu ý mẫu chủ yếu do tự nguyện điền nên có thể có sai lệch; ngoài ra, giờ đi ngủ tự khai thường muộn hơn thực tế. Nhóm dự định bước tiếp theo dùng dữ liệu vòng đeo tay để đối chiếu.",
   "question": "Nhà nghiên cứu lưu ý điều gì?",
   "options": [
-   "Mẫu tự nguyện có thể sai lệch, giờ tự khai không chính xác",
    "Cỡ mẫu quá lớn",
+   "Mẫu tự nguyện có thể sai lệch, giờ tự khai không chính xác",
    "Khảo sát không cần thiết"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu hai lưu ý: mẫu tự nguyện điền có thể có sai lệch và giờ tự khai thường muộn hơn thực tế."
  },
  "reading": {
@@ -332,19 +330,19 @@
    "阐释"
   ],
   [
-   "diễn giải, cắt nghĩa",
-   "诠释"
+   "đối chiếu",
+   "对照"
   ]
  ],
  "quiz": [
   [
    "Lỗi phổ biến của người mới viết luận văn là gì?",
    [
-    "Đọc một đống tài liệu trước rồi mới nghĩ luận điểm",
     "Chọn đề tài quá nhỏ",
-    "Không đọc tài liệu"
+    "Không đọc tài liệu",
+    "Đọc một đống tài liệu trước rồi mới nghĩ luận điểm"
    ],
-   0,
+   2,
    "Bài đọc mở đầu bằng lỗi “đọc trước, nghĩ sau”."
   ],
   [
@@ -361,30 +359,30 @@
    "Có câu hỏi rồi thì xử lý tài liệu thế nào?",
    [
     "Đọc kỹ tất cả",
-    "Sàng lọc theo mức liên quan",
-    "Chỉ đọc tóm tắt"
+    "Chỉ đọc tóm tắt",
+    "Sàng lọc theo mức liên quan"
    ],
-   1,
+   2,
    "Bài đọc nêu: liên quan trực tiếp thì đọc kỹ, còn lại chỉ ghi kết luận."
   ],
   [
    "Chỗ xung đột giữa các nghiên cứu có ý nghĩa gì?",
    [
-    "Thường là cửa vào của nghiên cứu",
+    "Có thể bỏ qua",
     "Chứng tỏ tài liệu kém",
-    "Có thể bỏ qua"
+    "Thường là cửa vào của nghiên cứu"
    ],
-   0,
+   2,
    "Tác giả nói xung đột là nơi đặt câu hỏi nghiên cứu."
   ],
   [
    "Điền từ: 材料是为问题___的。",
    [
+    "积累",
     "服务",
-    "装饰",
-    "积累"
+    "装饰"
    ],
-   0,
+   1,
    "Câu kết: tư liệu phục vụ câu hỏi."
   ]
  ],
