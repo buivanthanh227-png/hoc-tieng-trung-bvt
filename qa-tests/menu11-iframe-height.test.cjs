@@ -51,10 +51,20 @@ test('Menu 11 uses compact mode cards and reduced workspace sizing for common vi
   assert.ok(embeddedStyle, 'embedded Menu 11 stylesheet exists');
   assert.equal(embeddedStyle, standaloneStyle, 'embedded and standalone Menu 11 layouts stay synchronized');
 
-  const compactStyle = embeddedStyle.slice(embeddedStyle.indexOf('Menu 11: compact controls'));
-  assert.match(compactStyle, /\.mode-btn, \.mode-btn:nth-child\(n\+5\) \{ min-height: 86px/);
+  const compactStyle = embeddedStyle.slice(embeddedStyle.indexOf('Menu 11: tighter sizing'));
+  assert.match(compactStyle, /\.mode-btn, \.mode-btn:nth-child\(n\+5\) \{ min-height: 74px/);
+  assert.match(compactStyle, /@media \(max-width: 1050px\)[\s\S]*?min-height: 66px/);
+  assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?min-height: 58px/);
   assert.match(compactStyle, /@media \(max-width: 1050px\)[\s\S]*?grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/);
   assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?grid-template-columns: repeat\(3, minmax\(0, 1fr\)\)/);
   assert.match(compactStyle, /@media \(max-height: 740px\) and \(max-width: 620px\)/);
-  assert.match(compactStyle, /\.display-card \{ min-height: 118px/);
+  assert.match(compactStyle, /\.display-card \{ min-height: 128px/);
+  assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?\.display-card \{ min-height: 100px/);
+  assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?\.app-header \{ min-height: 50px;[^}]*flex-direction: row/);
+});
+
+
+test('Menu 11 no longer displays the author-credit line in the top-right header', () => {
+  assert.doesNotMatch(embedded, /class="credit"|CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH/);
+  assert.doesNotMatch(standalone, /class="credit"|CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH/);
 });
