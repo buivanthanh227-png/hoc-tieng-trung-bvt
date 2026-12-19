@@ -302,11 +302,11 @@
   "vi": "Sở y tế thành phố công bố: các bệnh viện hạng ba toàn thành phố đã lập chế độ thẩm định đạo đức nghiên cứu lâm sàng, năm ngoái thẩm định một nghìn hai trăm đề tài, trong đó mười bảy đề tài bị yêu cầu khắc phục vì đồng ý có hiểu biết không chuẩn. Sở nhấn mạnh thẩm định không phải làm cho đủ thủ tục, mà là chốt chặn cuối bảo vệ người tham gia. Các đề tài bị yêu cầu khắc phục năm ngoái, năm nay đã hoàn tất rà soát lại.",
   "question": "Sở y tế nhấn mạnh điều gì?",
   "options": [
-   "Thẩm định là chốt chặn bảo vệ người tham gia",
    "Thẩm định chỉ là thủ tục",
-   "Nên bỏ thẩm định"
+   "Nên bỏ thẩm định",
+   "Thẩm định là chốt chặn bảo vệ người tham gia"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: thẩm định không phải làm cho đủ thủ tục, mà là chốt chặn cuối bảo vệ người tham gia."
  },
  "reading": {
@@ -350,21 +350,21 @@
   [
    "Câu hỏi đạo đức về chỉnh sửa gen KHÔNG gồm?",
    [
+    "Chi phí máy móc bao nhiêu",
     "Sửa sai thì sao",
-    "Đời sau có đồng ý không",
-    "Chi phí máy móc bao nhiêu"
+    "Đời sau có đồng ý không"
    ],
-   2,
+   0,
    "Bài đọc nêu các câu hỏi về đồng ý và công bằng."
   ],
   [
    "Thủ tục bảo đảm điều gì?",
    [
-    "Sai sót được phát hiện và sửa",
     "Kết quả luôn đúng",
-    "Không cần giám sát"
+    "Không cần giám sát",
+    "Sai sót được phát hiện và sửa"
    ],
-   0,
+   2,
    "Bài đọc phân biệt hai điều này."
   ],
   [
@@ -380,11 +380,11 @@
   [
    "Điền từ: 医学伦理的核心不是阻止进步，而是让进步变得___。",
    [
+    "更便宜",
     "可以负责",
-    "更快",
-    "更便宜"
+    "更快"
    ],
-   0,
+   1,
    "Câu kết của bài đọc."
   ]
  ],

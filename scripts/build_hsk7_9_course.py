@@ -166,12 +166,23 @@ DI_WORDS = set("""地方 地区 土地 地点 地图 地址 地面 地位 地下
 
 DE_WORDS = set("""得到 得出 获得 取得 值得 记得 觉得 晓得 懂得 舍得 难得 使得 显得 免得 懒得
 恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 不得 舍不得
-巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得""".split())
+巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得 得体""".split())
 
 NEUTRAL_WORDS = {
     '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
     '商量': 'shāng liang', '明白': 'míng bai', '东西': 'dōng xi', '朋友': 'péng you',
     '时候': 'shí hou', '知道': 'zhī dao', '认识': 'rèn shi', '喜欢': 'xǐ huan',
+}
+
+# pypinyin picks the wrong reading for these phrases; readings follow the CTI word list.
+PHRASE_PINYIN = {
+    '工作坊': 'gōng zuò fāng',
+    '一场': 'yì chǎng',
+    '相关': 'xiāng guān',
+    '给水': 'gěi shuǐ',
+    '框架': 'kuàng jià',
+    '难处': 'nán chù',
+    '得体': 'dé tǐ',
 }
 
 TONE_MARKS = {
@@ -222,6 +233,27 @@ def build_pinyin(text):
         if pair in NEUTRAL_WORDS and pair != '东西':
             parts = NEUTRAL_WORDS[pair].split()
             flat[index], flat[index + 1] = parts[0], parts[1]
+    for phrase, reading in PHRASE_PINYIN.items():
+        start = 0
+        while True:
+            index = text.find(phrase, start)
+            if index < 0:
+                break
+            flat[index:index + len(phrase)] = reading.split()
+            start = index + len(phrase)
+    latin = re.compile(r'[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]')
+    index = 0
+    while index < len(chars):
+        if latin.match(chars[index]):
+            end = index
+            while end < len(chars) and latin.match(chars[end]):
+                end += 1
+            if end - index > 1:
+                flat[index] = ''.join(flat[index:end])
+                flat[index + 1:end] = [''] * (end - index - 1)
+            index = end
+        else:
+            index += 1
 
     out = []
     for char, syllable in zip(chars, flat):
@@ -232,6 +264,7 @@ def build_pinyin(text):
         else:
             out.append(syllable)
     text_out = ' '.join(item for item in out if item != '')
+    text_out = re.sub(r' {2,}', ' ', text_out)
     text_out = re.sub(r'\s+([，。！？；：、）》”’])', r'\1', text_out)
     text_out = re.sub(r'([（《“‘])\s+', r'\1', text_out)
     return text_out.strip()
@@ -496,7 +529,7 @@ def main():
             'supplementalWordCount': lesson.get('_supplementalCount', 0),
         }
         for item in lesson['pronunciation']:
-            record['pronunciation'].append([item['term'], item['note'], item['zh'], build_pinyin(item['zh']), item['vi'], '', '', ''])
+            record['pronunciation'].append([item['term'], item['note'], item['zh'], item.get('pinyin') or build_pinyin(item['zh']), item['vi'], '', '', ''])
         for dialogue in lesson['dialogues']:
             record['dialogues'].append({
                 'title': dialogue['title'],
