@@ -191,7 +191,7 @@ def syllable_tone(syllable):
     return 0
 
 
-def build_pinyin(text):
+def build_pinyin(text, overrides=None):
     """Phrase-aware Pinyin; adds 不/一 tone sandhi, neutral-tone words and tightens punctuation spacing."""
     if not text:
         return ''
@@ -222,6 +222,18 @@ def build_pinyin(text):
         if pair in NEUTRAL_WORDS and pair != '东西':
             parts = NEUTRAL_WORDS[pair].split()
             flat[index], flat[index + 1] = parts[0], parts[1]
+    if overrides and len(flat) == len(chars):
+        for phrase, value in overrides.items():
+            replacement = value.split() if isinstance(value, str) else list(value)
+            if len(replacement) != len(phrase):
+                continue
+            start = 0
+            while True:
+                index = text.find(phrase, start)
+                if index < 0:
+                    break
+                flat[index:index + len(phrase)] = replacement
+                start = index + len(phrase)
 
     out = []
     for char, syllable in zip(chars, flat):
@@ -472,12 +484,13 @@ def main():
             'type': 'CTI' if entry['glossSource'] in ('BVT', 'CVDICT') else 'SUPPLEMENT',
             'ref': entry.get('sourceRef', []),
         } for entry in lesson['_words']]
+        pinyin_for = lambda text: build_pinyin(text, lesson.get('pinyinOverrides'))
         record = {
             'level': '7-9',
             'n': lesson['n'],
             'phase': lesson['phase'],
             'title': lesson['title'],
-            'titlePinyin': build_pinyin(lesson['title']),
+            'titlePinyin': pinyin_for(lesson['title']),
             'vi': lesson['vi'],
             'theme': lesson['theme'],
             'goals': lesson['goals'],
@@ -490,7 +503,7 @@ def main():
             'recall': lesson['recall'],
             'quiz': lesson['quiz'],
             'writing': lesson['writing'],
-            'writingPinyin': [build_pinyin(word) for word in lesson['writing']],
+            'writingPinyin': [pinyin_for(word) for word in lesson['writing']],
             'writingTask': {},
             'translation': {},
             'speaking': {},
@@ -501,17 +514,17 @@ def main():
             'supplementalWordCount': lesson.get('_supplementalCount', 0),
         }
         for item in lesson['pronunciation']:
-            record['pronunciation'].append([item['term'], item['note'], item['zh'], build_pinyin(item['zh']), item['vi'], '', '', ''])
+            record['pronunciation'].append([item['term'], item['note'], item['zh'], pinyin_for(item['zh']), item['vi'], '', '', ''])
         for dialogue in lesson['dialogues']:
             record['dialogues'].append({
                 'title': dialogue['title'],
-                'titlePinyin': build_pinyin(dialogue['title']),
-                'lines': [[line[0], line[1], build_pinyin(line[1]), line[2], build_pinyin(line[0]), ''] for line in dialogue['lines']],
+                'titlePinyin': pinyin_for(dialogue['title']),
+                'lines': [[line[0], line[1], pinyin_for(line[1]), line[2], pinyin_for(line[0]), ''] for line in dialogue['lines']],
             })
         listening = lesson['listening']
         record['listening'] = {
             'zh': listening['zh'],
-            'py': build_pinyin(listening['zh']),
+            'py': pinyin_for(listening['zh']),
             'vi': listening['vi'],
             'question': listening['question'],
             'questionPinyin': '',
@@ -524,9 +537,9 @@ def main():
         reading = lesson['reading']
         record['reading'] = {
             'title': reading['title'],
-            'titlePinyin': build_pinyin(reading['title']),
+            'titlePinyin': pinyin_for(reading['title']),
             'zh': reading['zh'],
-            'py': build_pinyin(reading['zh']),
+            'py': pinyin_for(reading['zh']),
             'vi': reading['vi'],
             'viPinyin': '',
         }
@@ -536,7 +549,7 @@ def main():
             'requirements': task['requirements'],
             'outline': task['outline'],
             'modelZh': task['modelZh'],
-            'modelPinyin': build_pinyin(task['modelZh']),
+            'modelPinyin': pinyin_for(task['modelZh']),
             'modelVi': task['modelVi'],
             'criteria': task['criteria'],
         }
@@ -544,14 +557,14 @@ def main():
         record['translation'] = {
             'zh2vi': {
                 'zh': translation['zh2vi']['zh'],
-                'pinyin': build_pinyin(translation['zh2vi']['zh']),
+                'pinyin': pinyin_for(translation['zh2vi']['zh']),
                 'vi': translation['zh2vi']['vi'],
                 'notes': translation['zh2vi']['notes'],
             },
             'vi2zh': {
                 'vi': translation['vi2zh']['vi'],
                 'zh': translation['vi2zh']['zh'],
-                'pinyin': build_pinyin(translation['vi2zh']['zh']),
+                'pinyin': pinyin_for(translation['vi2zh']['zh']),
                 'notes': translation['vi2zh']['notes'],
             },
         }
@@ -561,7 +574,7 @@ def main():
             'requirement': speaking['requirement'],
             'keywords': speaking['keywords'],
             'modelZh': speaking['modelZh'],
-            'modelPinyin': build_pinyin(speaking['modelZh']),
+            'modelPinyin': pinyin_for(speaking['modelZh']),
             'modelVi': speaking['modelVi'],
             'criteria': speaking['criteria'],
         }

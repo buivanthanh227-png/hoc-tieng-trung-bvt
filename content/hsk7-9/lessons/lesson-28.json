@@ -160,7 +160,7 @@
   {
    "term": "多音字“种”",
    "note": "种 đọc zhǒng khi chỉ giống, loại (种子, 品种), đọc zhòng khi nghĩa “trồng” (种植, 种地). Câu dưới đây là zhǒng.",
-   "zh": "种子一换，产量和口感都会变。",
+   "zh": "种子一换，产量和口感全都会变。",
    "vi": "Đổi giống là năng suất và vị đều đổi."
   },
   {
@@ -473,5 +473,14 @@
    "Cơ chế có lộ trình hai bước",
    "Dùng đúng 你说你一个X hoặc 视……而定"
   ]
+ },
+ "pinyinOverrides": {
+  "铺开": "pū kāi",
+  "亩地": "mǔ dì",
+  "重算": "chóng suàn",
+  "种一亩地": "zhòng yì mǔ dì",
+  "种三亩地": "zhòng sān mǔ dì",
+  "切小": "qiē xiǎo",
+  "部分": "bù fen"
  }
 }

@@ -159,7 +159,7 @@
  "pronunciation": [
   {
    "term": "多音字“露”",
-   "note": "露 đọc lù khi nghĩa “lộ ra, để lộ” trong văn viết (泄露, 暴露), đọc lòu khi nghĩa “lộ” trong khẩu ngữ (露馅儿, 露一手). Câu dưới đây là lù.",
+   "note": "露 thường đọc lòu trong khẩu ngữ (泄露, 露馅儿) và lù trong nhiều từ văn viết (暴露, 揭露). Với 泄露, cách đọc phổ biến là xiè lòu; câu dưới đây đọc xiè lòu.",
    "zh": "数据一旦泄露，补救的成本远高于预防。",
    "vi": "Dữ liệu một khi bị lộ, chi phí khắc phục cao hơn phòng ngừa rất nhiều."
   },
@@ -463,5 +463,10 @@
    "Nguyên tắc “một hỏi một đáp”",
    "Dùng đúng 想X之所想 hoặc 要X有X"
   ]
+ },
+ "pinyinOverrides": {
+  "泄露": "xiè lòu",
+  "认定为": "rèn dìng wéi",
+  "含糊": "hán hu"
  }
 }

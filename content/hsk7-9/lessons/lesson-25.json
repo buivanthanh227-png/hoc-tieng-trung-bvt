@@ -319,7 +319,7 @@
  },
  "reading": {
   "title": "可重复，才可信",
-  "zh": "科学结论的力量，不来自某个权威说了算，而来自别人能不能重复。一个结果只有被独立重复，才算进入公共知识。重复并不容易。实验条件、试剂批次、操作习惯，任何一项不同都可能改变结果。因此，规范的论文会写清方法，公开数据，说明局限。写不清楚，别人就无法判断失败是方法问题，还是结论本身有问题。近年来，心理学、医学等领域出现了“重复危机”：大量经典研究在大样本重复中效果变小，甚至消失。原因复杂，包括样本太小、选择性报告、发表偏倚。这些问题不一定是造假，但都会让文献整体偏乐观。应对办法正在形成：预注册研究设计，公开原始数据与分析代码，期刊设立重复性栏目，评价体系不再只看发表数量。说到底，科学的诚实不是“我从不犯错”，而是“我留下让别人检查的路径”。",
+  "zh": "科学结论的力量，不来自某个权威说了算，而来自别人能不能重复。一个结果只有被独立重复，才算进入公共知识。重复并不容易。实验条件、试剂批次、操作习惯，任何一项不同都可能改变结果。因此，规范的论文会写清方法，公开数据，说明局限。写不清楚，别人就无法判断失败是方法问题，还是结论本身有问题。近年来，心理学、医学等领域出现了“重复危机”：大量经典研究在大样本重复中效果变小，甚至消失。原因复杂，包括样本太小、选择性报告、发表偏倚。这些问题不一定是造假，但全都会让文献整体偏乐观。应对办法正在形成：预注册研究设计，公开原始数据与分析代码，期刊设立重复性栏目，评价体系不再只看发表数量。说到底，科学的诚实不是“我从不犯错”，而是“我留下让别人检查的路径”。",
   "vi": "Sức mạnh của kết luận khoa học không đến từ việc một người có thẩm quyền nói là đúng, mà từ việc người khác có lặp lại được hay không. Một kết quả chỉ được coi là vào tri thức công cộng khi được lặp lại độc lập. Lặp lại không dễ. Điều kiện thí nghiệm, lô thuốc thử, thói quen thao tác, bất kỳ khác biệt nào cũng có thể thay đổi kết quả. Vì thế, bài báo chuẩn mực phải viết rõ phương pháp, công khai dữ liệu, nêu hạn chế. Viết không rõ, người khác không thể phán đoán thất bại là do phương pháp hay do chính kết luận có vấn đề. Những năm gần đây, các lĩnh vực tâm lý học, y học xuất hiện “khủng hoảng tái lập”: nhiều nghiên cứu kinh điển khi lặp lại với mẫu lớn thì hiệu ứng nhỏ đi, thậm chí biến mất. Nguyên nhân phức tạp, gồm mẫu quá nhỏ, báo cáo có chọn lọc, thiên lệch công bố. Những vấn đề này không nhất thiết là gian lận, nhưng đều khiến toàn bộ tài liệu lạc quan hơn thực tế. Cách ứng phó đang hình thành: đăng ký trước thiết kế nghiên cứu, công khai dữ liệu gốc và mã phân tích, tạp chí lập chuyên mục tái lập, hệ thống đánh giá không chỉ nhìn số lượng công bố. Suy cho cùng, sự trung thực của khoa học không phải “tôi không bao giờ sai”, mà là “tôi để lại con đường cho người khác kiểm tra”."
  },
  "recall": [
@@ -470,5 +470,8 @@
    "Điều kiện gồm ba yếu tố cụ thể",
    "Dùng đúng 反过来看 hoặc 说到底"
   ]
+ },
+ "pinyinOverrides": {
+  "知识": "zhī shi"
  }
 }
