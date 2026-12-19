@@ -76,7 +76,7 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
     assert.ok(script.includes(entry), 'missing HSK 7-9 group config ' + level);
   }
   assert.ok(!script.includes("'7-9':{url:"), 'the single 45-lesson HSK 7-9 entry must be gone');
-  for (const [level, total, suffix] of [[3, 500, '20261218-remediation-a'], [4, 1000, '20261218-remediation-a'], [5, 1600, '20261219b'], [6, 1800, '20261219b']]) {
+  for (const [level, total, suffix] of [[3, 500, '20261219-audit-fix-a'], [4, 1000, '20261218-remediation-a'], [5, 1600, '20261219b'], [6, 1800, '20261219b']]) {
     assert.ok(script.includes("'" + level + "':{url:'./data/hsk" + level + "-course-lessons.json?v=hsk" + level + "-course-" + suffix + "',total:" + total + '}'));
   }
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
@@ -141,7 +141,7 @@ test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-level-nav-20261219a'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-level-nav-hsk3-audit-20261219a'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
