@@ -71,7 +71,14 @@ def main():
              21: 125, 22: 125, 23: 124, 24: 124, 25: 124,
              26: 124, 27: 124, 28: 125, 29: 125, 30: 125, 31: 125,
              32: 124, 33: 124, 34: 124, 35: 124,
-             36: 124}
+             36: 124, 37: 125, 38: 125, 39: 125, 40: 125,
+             41: 124, 42: 124, 43: 124, 44: 124, 45: 124}
+
+    supplemental_data = json.load(open(os.path.join(CONTENT, 'extra-vocabulary.json'), encoding='utf-8'))
+    supplemental_sources = supplemental_data['sources']
+    supplemental = {number: items for number, items in supplemental_data['lessons'].items()}
+    vocab_allocation = {item['lessonNumber']: item['vocabularyIds']
+                        for item in json.load(open(os.path.join(CONTENT, 'vocabulary-allocation.json'), encoding='utf-8'))['allocations']}
 
     snapshot = json.load(open(os.path.join(DATA, 'hsk-3.0-cti-2026-12-05.json'), encoding='utf-8'))
     words = {row['id']: row for row in snapshot['records'] if row['levelName'] == '七-九级'}
@@ -83,6 +90,8 @@ def main():
     files = sorted(glob.glob(os.path.join(CONTENT, 'lessons', 'lesson-*.json')))
     report.check(bool(files), 'no lesson files found')
     seen_text, seen_words, seen_grammar = {}, set(), set()
+    seen_extra_ids, seen_extra_words = set(), set()
+    words_by_word = {row['word'] for row in snapshot['records'] if row['levelName'] == '七-九级'}
     stats = []
 
     for path in files:
@@ -169,22 +178,52 @@ def main():
             report.check(grammar_id not in seen_grammar, f'{name}: grammar #{grammar_id} reused')
             seen_grammar.add(grammar_id)
 
-        # vocabulary
-        vocab = list(lesson['vocabularyIds'])
-        report.check(len(vocab) == quota.get(number), f'{name}: vocabulary {len(vocab)} != quota {quota.get(number)}')
+        # vocabulary: CTI allocation + sourced supplemental terms
+        vocab = [str(word_id) for word_id in lesson['vocabularyIds']]
+        extras = supplemental.get(str(number), [])
+        expected = quota.get(number)
+        report.check(len(vocab) + len(extras) == expected,
+                     f'{name}: {len(vocab)} CTI + {len(extras)} supplemental != quota {expected}')
+        report.check(vocab == [str(item) for item in vocab_allocation.get(number, [])],
+                     f'{name}: vocabularyIds differ from vocabulary-allocation.json')
         report.check(len(vocab) == len(set(vocab)), f'{name}: duplicated vocabulary ids')
         for word_id in vocab:
             key = str(word_id)
             report.check(key in words, f'{name}: word {word_id} not in CTI 7-9 set')
             report.check(key not in seen_words, f'{name}: word {word_id} reused across lessons')
             seen_words.add(key)
+        cti_headwords = {words[key]['word'] for key in vocab if key in words}
+        for extra in extras:
+            report.check(bool(extra.get('id')), f'{name}: supplemental entry without id')
+            report.check(extra['id'] not in seen_extra_ids, f'{name}: supplemental id {extra.get("id")} reused')
+            seen_extra_ids.add(extra['id'])
+            report.check(extra.get('word') not in cti_headwords,
+                         f'{name}: supplemental {extra.get("word")} duplicates a CTI word in the same lesson')
+            report.check(extra.get('word') not in seen_extra_words,
+                         f'{name}: supplemental {extra.get("word")} reused across lessons')
+            seen_extra_words.add(extra.get('word'))
+            report.check(extra.get('word') not in words_by_word,
+                         f'{name}: supplemental {extra.get("word")} is already a CTI 7-9 word')
+            report.check(bool(extra.get('source')), f'{name}: supplemental {extra.get("id")} has no source')
+            for code in extra.get('source') or []:
+                report.check(code in supplemental_sources,
+                             f'{name}: supplemental {extra.get("id")} cites unknown source {code}')
+            for field in ('word', 'pinyin', 'pos', 'vi', 'domain'):
+                report.check(bool(extra.get(field)), f'{name}: supplemental {extra.get("id")} missing {field}')
+        for keyword in lesson['keyWords']:
+            present = keyword in cti_headwords or keyword in {e['word'] for e in extras}
+            if number <= 36:
+                if not present:
+                    report.warn(f'{name}: baseline key word {keyword} is not in the lesson vocabulary')
+            else:
+                report.check(present, f'{name}: key word {keyword} is not in the lesson vocabulary')
 
-        stats.append((number, len(vocab), len(ids), len(lesson['dialogues']), len(lesson['reading']['zh']), len(lesson['listening']['zh'])))
+        stats.append((number, len(vocab) + len(extras), len(ids), len(lesson['dialogues']), len(lesson['reading']['zh']), len(lesson['listening']['zh'])))
 
     print(f'files: {len(files)}  checks: {report.checks}')
     for row in stats:
         print('lesson %02d: words=%d grammar=%d dialogues=%d reading=%d chars listening=%d chars' % row)
-    print(f'unique vocabulary: {len(seen_words)}  unique grammar: {len(seen_grammar)}')
+    print(f'unique vocabulary: CTI {len(seen_words)} + supplemental {len(seen_extra_words)}  unique grammar: {len(seen_grammar)}')
     if report.warnings:
         print('warnings:')
         for item in report.warnings:

@@ -1,0 +1,3367 @@
+{
+ "version": "V43.0",
+ "notice": "Các bản ghi CTI 7–9 không được dùng trong giáo trình 45 bài. Không xóa khỏi data/hsk-3.0-cti-2026-12-05.json.",
+ "count": 560,
+ "records": [
+  {
+   "id": "5545",
+   "word": "备",
+   "pinyin": "bèi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6231",
+   "word": "瞪",
+   "pinyin": "dèng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6284",
+   "word": "垫",
+   "pinyin": "diàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6292",
+   "word": "叼",
+   "pinyin": "diāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6303",
+   "word": "爹",
+   "pinyin": "diē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6306",
+   "word": "叠",
+   "pinyin": "dié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6307",
+   "word": "碟",
+   "pinyin": "dié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6308",
+   "word": "丁",
+   "pinyin": "dīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6310",
+   "word": "盯",
+   "pinyin": "dīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6318",
+   "word": "钉",
+   "pinyin": "dìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6355",
+   "word": "陡",
+   "pinyin": "dǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6364",
+   "word": "独",
+   "pinyin": "dú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6397",
+   "word": "兑",
+   "pinyin": "duì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6402",
+   "word": "炖",
+   "pinyin": "dùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6412",
+   "word": "鹅",
+   "pinyin": "é",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6527",
+   "word": "非",
+   "pinyin": "fēi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6536",
+   "word": "废",
+   "pinyin": "fèi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6564",
+   "word": "坟",
+   "pinyin": "fén",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6576",
+   "word": "粪",
+   "pinyin": "fèn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6609",
+   "word": "疯",
+   "pinyin": "fēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6616",
+   "word": "缝",
+   "pinyin": "féng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6622",
+   "word": "佛",
+   "pinyin": "fó",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6626",
+   "word": "敷",
+   "pinyin": "fū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6652",
+   "word": "附",
+   "pinyin": "fù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6672",
+   "word": "腹",
+   "pinyin": "fù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6682",
+   "word": "概",
+   "pinyin": "gài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6704",
+   "word": "缸",
+   "pinyin": "gāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6705",
+   "word": "港",
+   "pinyin": "gǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6759",
+   "word": "耕",
+   "pinyin": "gēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6768",
+   "word": "弓",
+   "pinyin": "gōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6799",
+   "word": "供",
+   "pinyin": "gōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6810",
+   "word": "拱",
+   "pinyin": "gǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6817",
+   "word": "勾",
+   "pinyin": "gōu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6820",
+   "word": "钩",
+   "pinyin": "gōu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6858",
+   "word": "雇",
+   "pinyin": "gù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6869",
+   "word": "乖",
+   "pinyin": "guāi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6896",
+   "word": "惯",
+   "pinyin": "guàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6899",
+   "word": "灌",
+   "pinyin": "guàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6922",
+   "word": "龟",
+   "pinyin": "guī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "6982",
+   "word": "函",
+   "pinyin": "hán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7015",
+   "word": "呵",
+   "pinyin": "hē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7024",
+   "word": "何",
+   "pinyin": "hé",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7057",
+   "word": "哼",
+   "pinyin": "hēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7060",
+   "word": "横",
+   "pinyin": "hèng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7065",
+   "word": "烘",
+   "pinyin": "hōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7093",
+   "word": "呼",
+   "pinyin": "hū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7108",
+   "word": "糊",
+   "pinyin": "hú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7111",
+   "word": "护",
+   "pinyin": "hù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7148",
+   "word": "缓",
+   "pinyin": "huǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7175",
+   "word": "晃",
+   "pinyin": "huàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7192",
+   "word": "毁",
+   "pinyin": "huǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7207",
+   "word": "昏",
+   "pinyin": "hūn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7293",
+   "word": "计",
+   "pinyin": "jì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7309",
+   "word": "继",
+   "pinyin": "jì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7319",
+   "word": "暨",
+   "pinyin": "jì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7343",
+   "word": "驾",
+   "pinyin": "jià",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7370",
+   "word": "煎",
+   "pinyin": "jiān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7372",
+   "word": "拣",
+   "pinyin": "jiǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7403",
+   "word": "贱",
+   "pinyin": "jiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7407",
+   "word": "溅",
+   "pinyin": "jiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7413",
+   "word": "姜",
+   "pinyin": "jiāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7422",
+   "word": "桨",
+   "pinyin": "jiǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7443",
+   "word": "焦",
+   "pinyin": "jiāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7447",
+   "word": "嚼",
+   "pinyin": "jiáo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7450",
+   "word": "绞",
+   "pinyin": "jiǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7453",
+   "word": "搅",
+   "pinyin": "jiǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7455",
+   "word": "缴",
+   "pinyin": "jiǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7480",
+   "word": "揭",
+   "pinyin": "jiē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7499",
+   "word": "截",
+   "pinyin": "jié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7520",
+   "word": "界",
+   "pinyin": "jiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7530",
+   "word": "尽",
+   "pinyin": "jǐn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7623",
+   "word": "揪",
+   "pinyin": "jiū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7668",
+   "word": "圈",
+   "pinyin": "juān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7670",
+   "word": "圈",
+   "pinyin": "juàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7677",
+   "word": "绝",
+   "pinyin": "jué",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7683",
+   "word": "倔",
+   "pinyin": "juè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7741",
+   "word": "磕",
+   "pinyin": "kē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7742",
+   "word": "壳",
+   "pinyin": "ké",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7767",
+   "word": "啃",
+   "pinyin": "kěn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7777",
+   "word": "孔",
+   "pinyin": "kǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7785",
+   "word": "抠",
+   "pinyin": "kōu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7821",
+   "word": "挎",
+   "pinyin": "kuà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7822",
+   "word": "跨",
+   "pinyin": "kuà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7838",
+   "word": "狂",
+   "pinyin": "kuáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7843",
+   "word": "矿",
+   "pinyin": "kuàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7846",
+   "word": "框",
+   "pinyin": "kuàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7850",
+   "word": "捆",
+   "pinyin": "kǔn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7853",
+   "word": "扩",
+   "pinyin": "kuò",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7866",
+   "word": "蜡",
+   "pinyin": "là",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7879",
+   "word": "揽",
+   "pinyin": "lǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7887",
+   "word": "捞",
+   "pinyin": "lāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7906",
+   "word": "勒",
+   "pinyin": "lēi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7983",
+   "word": "炼",
+   "pinyin": "liàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "7985",
+   "word": "良",
+   "pinyin": "liáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8019",
+   "word": "临",
+   "pinyin": "lín",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8024",
+   "word": "灵",
+   "pinyin": "líng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8069",
+   "word": "聋",
+   "pinyin": "lóng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8075",
+   "word": "搂",
+   "pinyin": "lǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8081",
+   "word": "鹿",
+   "pinyin": "lù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8089",
+   "word": "屡",
+   "pinyin": "lǚ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8101",
+   "word": "抡",
+   "pinyin": "lūn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8111",
+   "word": "裸",
+   "pinyin": "luǒ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8139",
+   "word": "瞒",
+   "pinyin": "mán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8160",
+   "word": "枚",
+   "pinyin": "méi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8174",
+   "word": "闷",
+   "pinyin": "mēn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8182",
+   "word": "蒙",
+   "pinyin": "méng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8185",
+   "word": "猛",
+   "pinyin": "měng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8196",
+   "word": "谜",
+   "pinyin": "mí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8218",
+   "word": "苗",
+   "pinyin": "miáo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8224",
+   "word": "庙",
+   "pinyin": "miào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8250",
+   "word": "鸣",
+   "pinyin": "míng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8255",
+   "word": "膜",
+   "pinyin": "mó",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8267",
+   "word": "抹",
+   "pinyin": "mǒ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8277",
+   "word": "墨",
+   "pinyin": "mò",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8302",
+   "word": "幕",
+   "pinyin": "mù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8310",
+   "word": "乃",
+   "pinyin": "nǎi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8317",
+   "word": "南瓜",
+   "pinyin": "nánguā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8320",
+   "word": "难得一见",
+   "pinyin": "nándé yí jiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8321",
+   "word": "难怪",
+   "pinyin": "nánguài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8327",
+   "word": "挠",
+   "pinyin": "náo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8344",
+   "word": "泥泞",
+   "pinyin": "nínìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8345",
+   "word": "泥潭",
+   "pinyin": "nítán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8347",
+   "word": "拟",
+   "pinyin": "nǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8353",
+   "word": "溺水",
+   "pinyin": "nìshuǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8362",
+   "word": "撵",
+   "pinyin": "niǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8365",
+   "word": "娘",
+   "pinyin": "niáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8368",
+   "word": "尿",
+   "pinyin": "niào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8370",
+   "word": "宁静",
+   "pinyin": "níngjìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8371",
+   "word": "拧",
+   "pinyin": "níng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8376",
+   "word": "拧",
+   "pinyin": "nǐng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8378",
+   "word": "宁愿",
+   "pinyin": "nìngyuàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8383",
+   "word": "纽扣",
+   "pinyin": "niǔkòu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8387",
+   "word": "浓缩",
+   "pinyin": "nóngsuō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8388",
+   "word": "浓郁",
+   "pinyin": "nóngyù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8391",
+   "word": "奴隶",
+   "pinyin": "núlì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8396",
+   "word": "挪",
+   "pinyin": "nuó",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8399",
+   "word": "呕吐",
+   "pinyin": "ǒutù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8402",
+   "word": "拍卖",
+   "pinyin": "pāimài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8419",
+   "word": "盼",
+   "pinyin": "pàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8423",
+   "word": "胖乎乎",
+   "pinyin": "pànghūhū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8425",
+   "word": "刨",
+   "pinyin": "páo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8426",
+   "word": "跑龙套",
+   "pinyin": "pǎo lóngtào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8428",
+   "word": "炮",
+   "pinyin": "pào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8434",
+   "word": "配偶",
+   "pinyin": "pèi’ǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8437",
+   "word": "喷泉",
+   "pinyin": "pēnquán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8442",
+   "word": "棚",
+   "pinyin": "péng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8455",
+   "word": "疲惫",
+   "pinyin": "píbèi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8456",
+   "word": "疲倦",
+   "pinyin": "píjuàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8461",
+   "word": "僻静",
+   "pinyin": "pìjìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8479",
+   "word": "飘浮",
+   "pinyin": "piāofú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8480",
+   "word": "飘扬",
+   "pinyin": "piāoyáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8484",
+   "word": "拼接",
+   "pinyin": "pīnjiē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8488",
+   "word": "频频",
+   "pinyin": "pínpín",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8515",
+   "word": "瓶颈",
+   "pinyin": "píngjǐng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8518",
+   "word": "颇",
+   "pinyin": "pō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8534",
+   "word": "菩萨",
+   "pinyin": "púsà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8540",
+   "word": "凄凉",
+   "pinyin": "qīliáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8542",
+   "word": "欺负",
+   "pinyin": "qīfu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8544",
+   "word": "漆",
+   "pinyin": "qī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8552",
+   "word": "祈祷",
+   "pinyin": "qídǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8553",
+   "word": "崎岖",
+   "pinyin": "qíqū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8555",
+   "word": "旗帜",
+   "pinyin": "qízhì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8557",
+   "word": "乞求",
+   "pinyin": "qǐqiú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8575",
+   "word": "气管",
+   "pinyin": "qìguǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8606",
+   "word": "迁",
+   "pinyin": "qiān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8612",
+   "word": "牵涉",
+   "pinyin": "qiānshè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8615",
+   "word": "谦逊",
+   "pinyin": "qiānxùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8627",
+   "word": "前线",
+   "pinyin": "qiánxiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8629",
+   "word": "虔诚",
+   "pinyin": "qiánchéng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8634",
+   "word": "潜水",
+   "pinyin": "qiánshuǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8638",
+   "word": "潜在",
+   "pinyin": "qiánzài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8644",
+   "word": "呛",
+   "pinyin": "qiāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8645",
+   "word": "枪毙",
+   "pinyin": "qiāngbì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8649",
+   "word": "强劲",
+   "pinyin": "qiángjìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8658",
+   "word": "抢眼",
+   "pinyin": "qiǎngyǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8659",
+   "word": "呛",
+   "pinyin": "qiàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8664",
+   "word": "翘",
+   "pinyin": "qiào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8665",
+   "word": "撬",
+   "pinyin": "qiào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8668",
+   "word": "切割",
+   "pinyin": "qiēgē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8669",
+   "word": "切换",
+   "pinyin": "qiēhuàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8670",
+   "word": "且",
+   "pinyin": "qiě",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8671",
+   "word": "切记",
+   "pinyin": "qièjì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8677",
+   "word": "钦佩",
+   "pinyin": "qīnpèi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8689",
+   "word": "亲眼",
+   "pinyin": "qīnyǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8695",
+   "word": "青睐",
+   "pinyin": "qīnglài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8698",
+   "word": "轻蔑",
+   "pinyin": "qīngmiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8704",
+   "word": "倾诉",
+   "pinyin": "qīngsù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8706",
+   "word": "倾斜",
+   "pinyin": "qīngxié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8726",
+   "word": "请柬",
+   "pinyin": "qǐngjiǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8727",
+   "word": "请示",
+   "pinyin": "qǐngshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8728",
+   "word": "请帖",
+   "pinyin": "qǐngtiě",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8730",
+   "word": "庆贺",
+   "pinyin": "qìnghè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8731",
+   "word": "庆幸",
+   "pinyin": "qìngxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8743",
+   "word": "驱逐",
+   "pinyin": "qūzhú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8756",
+   "word": "去处",
+   "pinyin": "qùchù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8771",
+   "word": "拳",
+   "pinyin": "quán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8774",
+   "word": "劝告",
+   "pinyin": "quàngào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8780",
+   "word": "瘸",
+   "pinyin": "qué",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8788",
+   "word": "嚷",
+   "pinyin": "rǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8790",
+   "word": "饶",
+   "pinyin": "ráo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8792",
+   "word": "扰乱",
+   "pinyin": "rǎoluàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8795",
+   "word": "惹",
+   "pinyin": "rě",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8796",
+   "word": "热潮",
+   "pinyin": "rècháo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8797",
+   "word": "热带",
+   "pinyin": "rèdài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8799",
+   "word": "热腾腾",
+   "pinyin": "rèténgténg",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8801",
+   "word": "热衷",
+   "pinyin": "rèzhōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8822",
+   "word": "任",
+   "pinyin": "rèn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8835",
+   "word": "荣幸",
+   "pinyin": "róngxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8836",
+   "word": "荣耀",
+   "pinyin": "róngyào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8845",
+   "word": "融",
+   "pinyin": "róng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8850",
+   "word": "揉",
+   "pinyin": "róu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8865",
+   "word": "润",
+   "pinyin": "rùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8868",
+   "word": "若是",
+   "pinyin": "ruòshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8871",
+   "word": "撒",
+   "pinyin": "sā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8873",
+   "word": "赛",
+   "pinyin": "sài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8875",
+   "word": "赛季",
+   "pinyin": "sàijì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8876",
+   "word": "赛跑",
+   "pinyin": "sàipǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8885",
+   "word": "骚乱",
+   "pinyin": "sāoluàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8886",
+   "word": "骚扰",
+   "pinyin": "sāorǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8888",
+   "word": "扫墓",
+   "pinyin": "sǎomù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8889",
+   "word": "扫兴",
+   "pinyin": "sǎoxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8891",
+   "word": "扫帚",
+   "pinyin": "sàozhou",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8894",
+   "word": "杀害",
+   "pinyin": "shāhài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8895",
+   "word": "杀手",
+   "pinyin": "shāshǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8896",
+   "word": "沙龙",
+   "pinyin": "shālóng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8900",
+   "word": "筛",
+   "pinyin": "shāi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8916",
+   "word": "伤痕",
+   "pinyin": "shānghén",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8940",
+   "word": "上瘾",
+   "pinyin": "shàngyǐn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8943",
+   "word": "尚",
+   "pinyin": "shàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8947",
+   "word": "烧毁",
+   "pinyin": "shāohuǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8948",
+   "word": "稍后",
+   "pinyin": "shāohòu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8969",
+   "word": "伸缩",
+   "pinyin": "shēnsuō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8973",
+   "word": "身躯",
+   "pinyin": "shēnqū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8977",
+   "word": "绅士",
+   "pinyin": "shēnshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "8990",
+   "word": "神圣",
+   "pinyin": "shénshèng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9003",
+   "word": "渗",
+   "pinyin": "shèn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9032",
+   "word": "胜负",
+   "pinyin": "shèngfù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9037",
+   "word": "盛开",
+   "pinyin": "shèngkāi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9046",
+   "word": "失礼",
+   "pinyin": "shīlǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9091",
+   "word": "世故",
+   "pinyin": "shìgù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9115",
+   "word": "逝世",
+   "pinyin": "shìshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9132",
+   "word": "手枪",
+   "pinyin": "shǒuqiāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9136",
+   "word": "手掌",
+   "pinyin": "shǒuzhǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9146",
+   "word": "首饰",
+   "pinyin": "shǒushì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9154",
+   "word": "受苦",
+   "pinyin": "shòukǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9156",
+   "word": "受骗",
+   "pinyin": "shòupiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9168",
+   "word": "舒畅",
+   "pinyin": "shūchàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9177",
+   "word": "赎",
+   "pinyin": "shú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9182",
+   "word": "束缚",
+   "pinyin": "shùfù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9186",
+   "word": "树荫",
+   "pinyin": "shùyīn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9192",
+   "word": "耍",
+   "pinyin": "shuǎ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9200",
+   "word": "甩",
+   "pinyin": "shuǎi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9202",
+   "word": "拴",
+   "pinyin": "shuān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9209",
+   "word": "霜",
+   "pinyin": "shuāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9214",
+   "word": "水晶",
+   "pinyin": "shuǐjīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9216",
+   "word": "水龙头",
+   "pinyin": "shuǐlóngtóu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9228",
+   "word": "顺畅",
+   "pinyin": "shùnchàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9236",
+   "word": "顺延",
+   "pinyin": "shùnyán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9246",
+   "word": "丝绸",
+   "pinyin": "sīchóu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9247",
+   "word": "丝毫",
+   "pinyin": "sīháo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9258",
+   "word": "撕",
+   "pinyin": "sī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9274",
+   "word": "松懈",
+   "pinyin": "sōngxiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9275",
+   "word": "怂恿",
+   "pinyin": "sǒngyǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9276",
+   "word": "耸",
+   "pinyin": "sǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9278",
+   "word": "送别",
+   "pinyin": "sòngbié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9282",
+   "word": "搜寻",
+   "pinyin": "sōuxún",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9283",
+   "word": "苏醒",
+   "pinyin": "sūxǐng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9299",
+   "word": "蒜",
+   "pinyin": "suàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9307",
+   "word": "随即",
+   "pinyin": "suíjí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9313",
+   "word": "缩",
+   "pinyin": "suō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9324",
+   "word": "琐碎",
+   "pinyin": "suǒsuì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9326",
+   "word": "塌",
+   "pinyin": "tā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9334",
+   "word": "贪",
+   "pinyin": "tān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9336",
+   "word": "贪婪",
+   "pinyin": "tānlán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9339",
+   "word": "瘫",
+   "pinyin": "tān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9340",
+   "word": "瘫痪",
+   "pinyin": "tānhuàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9341",
+   "word": "坛",
+   "pinyin": "tán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9353",
+   "word": "探",
+   "pinyin": "tàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9363",
+   "word": "淌",
+   "pinyin": "tǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9372",
+   "word": "淘",
+   "pinyin": "táo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9374",
+   "word": "讨好",
+   "pinyin": "tǎohǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9382",
+   "word": "疼爱",
+   "pinyin": "téngài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9383",
+   "word": "腾",
+   "pinyin": "téng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9384",
+   "word": "藤蔓",
+   "pinyin": "téngwàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9404",
+   "word": "剃",
+   "pinyin": "tì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9431",
+   "word": "舔",
+   "pinyin": "tiǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9446",
+   "word": "挑衅",
+   "pinyin": "tiǎoxìn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9450",
+   "word": "跳伞",
+   "pinyin": "tiàosǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9451",
+   "word": "跳跃",
+   "pinyin": "tiàoyuè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9454",
+   "word": "铁",
+   "pinyin": "tiě",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9462",
+   "word": "挺拔",
+   "pinyin": "tǐngbá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9467",
+   "word": "通红",
+   "pinyin": "tōnghóng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9469",
+   "word": "通缉",
+   "pinyin": "tōngjī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9489",
+   "word": "筒",
+   "pinyin": "tǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9508",
+   "word": "凸",
+   "pinyin": "tū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9510",
+   "word": "秃",
+   "pinyin": "tū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9518",
+   "word": "徒劳",
+   "pinyin": "túláo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9519",
+   "word": "涂",
+   "pinyin": "tú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9520",
+   "word": "屠杀",
+   "pinyin": "túshā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9546",
+   "word": "臀",
+   "pinyin": "tún",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9554",
+   "word": "脱落",
+   "pinyin": "tuōluò",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9557",
+   "word": "驮",
+   "pinyin": "tuó",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9558",
+   "word": "妥",
+   "pinyin": "tuǒ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9562",
+   "word": "椭圆",
+   "pinyin": "tuǒyuán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9563",
+   "word": "拓宽",
+   "pinyin": "tuòkuān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9565",
+   "word": "唾弃",
+   "pinyin": "tuòqì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9568",
+   "word": "挖苦",
+   "pinyin": "wāku",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9569",
+   "word": "瓦",
+   "pinyin": "wǎ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9584",
+   "word": "丸",
+   "pinyin": "wán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9587",
+   "word": "完毕",
+   "pinyin": "wánbì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9592",
+   "word": "顽固",
+   "pinyin": "wángù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9593",
+   "word": "顽皮",
+   "pinyin": "wánpí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9616",
+   "word": "旺",
+   "pinyin": "wàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9625",
+   "word": "威望",
+   "pinyin": "wēiwàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9631",
+   "word": "微妙",
+   "pinyin": "wēimiào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9664",
+   "word": "蔚蓝",
+   "pinyin": "wèilán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9668",
+   "word": "温带",
+   "pinyin": "wēndài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9673",
+   "word": "温馨",
+   "pinyin": "wēnxīn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9682",
+   "word": "吻",
+   "pinyin": "wěn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9684",
+   "word": "紊乱",
+   "pinyin": "wěnluàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9685",
+   "word": "稳",
+   "pinyin": "wěn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9692",
+   "word": "窝",
+   "pinyin": "wō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9693",
+   "word": "卧",
+   "pinyin": "wò",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9694",
+   "word": "卧铺",
+   "pinyin": "wòpù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9695",
+   "word": "乌云",
+   "pinyin": "wūyún",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9698",
+   "word": "呜咽",
+   "pinyin": "wūyè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9700",
+   "word": "屋檐",
+   "pinyin": "wūyán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9707",
+   "word": "无敌",
+   "pinyin": "wúdí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9720",
+   "word": "无赖",
+   "pinyin": "wúlài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9733",
+   "word": "无线",
+   "pinyin": "wúxiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9734",
+   "word": "无形",
+   "pinyin": "wúxíng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9735",
+   "word": "无须",
+   "pinyin": "wúxū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9744",
+   "word": "武侠",
+   "pinyin": "wǔxiá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9747",
+   "word": "捂",
+   "pinyin": "wǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9748",
+   "word": "舞",
+   "pinyin": "wǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9749",
+   "word": "勿",
+   "pinyin": "wù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9767",
+   "word": "牺牲",
+   "pinyin": "xīshēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9770",
+   "word": "稀",
+   "pinyin": "xī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9771",
+   "word": "稀罕",
+   "pinyin": "xīhan",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9772",
+   "word": "稀奇",
+   "pinyin": "xīqí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9776",
+   "word": "锡纸",
+   "pinyin": "xīzhǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9777",
+   "word": "溪",
+   "pinyin": "xī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9780",
+   "word": "熄灭",
+   "pinyin": "xīmiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9781",
+   "word": "膝盖",
+   "pinyin": "xīgài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9783",
+   "word": "席",
+   "pinyin": "xí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9786",
+   "word": "洗涤",
+   "pinyin": "xǐdí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9799",
+   "word": "虾",
+   "pinyin": "xiā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9805",
+   "word": "狭窄",
+   "pinyin": "xiázhǎi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9813",
+   "word": "下级",
+   "pinyin": "xiàjí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9823",
+   "word": "下坠",
+   "pinyin": "xiàzhuì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9824",
+   "word": "吓唬",
+   "pinyin": "xiàhu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9827",
+   "word": "仙女",
+   "pinyin": "xiānnǚ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9832",
+   "word": "掀",
+   "pinyin": "xiān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9834",
+   "word": "鲜活",
+   "pinyin": "xiānhuó",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9841",
+   "word": "嫌弃",
+   "pinyin": "xiánqì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9853",
+   "word": "现任",
+   "pinyin": "xiànrèn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9862",
+   "word": "献",
+   "pinyin": "xiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9867",
+   "word": "相继",
+   "pinyin": "xiāngjì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9868",
+   "word": "相近",
+   "pinyin": "xiāngjìn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9869",
+   "word": "相识",
+   "pinyin": "xiāngshí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9876",
+   "word": "镶",
+   "pinyin": "xiāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9877",
+   "word": "镶嵌",
+   "pinyin": "xiāngqiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9878",
+   "word": "详尽",
+   "pinyin": "xiángjìn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9880",
+   "word": "享",
+   "pinyin": "xiǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9888",
+   "word": "巷",
+   "pinyin": "xiàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9889",
+   "word": "相貌",
+   "pinyin": "xiàngmào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9891",
+   "word": "橡胶",
+   "pinyin": "xiàngjiāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9892",
+   "word": "削",
+   "pinyin": "xiāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9893",
+   "word": "消",
+   "pinyin": "xiāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9898",
+   "word": "销",
+   "pinyin": "xiāo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9899",
+   "word": "销毁",
+   "pinyin": "xiāohuǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9926",
+   "word": "泄",
+   "pinyin": "xiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9931",
+   "word": "泻",
+   "pinyin": "xiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9932",
+   "word": "卸",
+   "pinyin": "xiè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9935",
+   "word": "谢绝",
+   "pinyin": "xièjué",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9958",
+   "word": "欣欣向荣",
+   "pinyin": "xīnxīn-xiàngróng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9973",
+   "word": "兴隆",
+   "pinyin": "xīnglóng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9974",
+   "word": "兴盛",
+   "pinyin": "xīngshèng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9975",
+   "word": "兴旺",
+   "pinyin": "xīngwàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9981",
+   "word": "腥",
+   "pinyin": "xīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9994",
+   "word": "幸好",
+   "pinyin": "xìnghǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "9995",
+   "word": "幸亏",
+   "pinyin": "xìngkuī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10000",
+   "word": "姓氏",
+   "pinyin": "xìngshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10005",
+   "word": "凶猛",
+   "pinyin": "xiōngměng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10006",
+   "word": "凶手",
+   "pinyin": "xiōngshǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10007",
+   "word": "汹涌",
+   "pinyin": "xiōngyǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10008",
+   "word": "胸怀",
+   "pinyin": "xiōnghuái",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10009",
+   "word": "胸膛",
+   "pinyin": "xiōngtáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10012",
+   "word": "雄伟",
+   "pinyin": "xióngwěi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10022",
+   "word": "羞耻",
+   "pinyin": "xiūchǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10023",
+   "word": "羞愧",
+   "pinyin": "xiūkuì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10024",
+   "word": "秀丽",
+   "pinyin": "xiùlì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10028",
+   "word": "绣",
+   "pinyin": "xiù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10029",
+   "word": "锈",
+   "pinyin": "xiù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10032",
+   "word": "须",
+   "pinyin": "xū",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10043",
+   "word": "许",
+   "pinyin": "xǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10052",
+   "word": "续",
+   "pinyin": "xù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10055",
+   "word": "宣称",
+   "pinyin": "xuānchēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10061",
+   "word": "宣扬",
+   "pinyin": "xuānyáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10062",
+   "word": "喧哗",
+   "pinyin": "xuānhuá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10063",
+   "word": "喧闹",
+   "pinyin": "xuānnào",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10064",
+   "word": "玄",
+   "pinyin": "xuán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10067",
+   "word": "悬挂",
+   "pinyin": "xuánguà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10072",
+   "word": "旋涡",
+   "pinyin": "xuánwō",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10091",
+   "word": "勋章",
+   "pinyin": "xūnzhāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10092",
+   "word": "熏",
+   "pinyin": "xūn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10094",
+   "word": "旬",
+   "pinyin": "xún",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10095",
+   "word": "寻",
+   "pinyin": "xún",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10096",
+   "word": "寻常",
+   "pinyin": "xúncháng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10097",
+   "word": "寻觅",
+   "pinyin": "xúnmì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10103",
+   "word": "迅猛",
+   "pinyin": "xùnměng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10104",
+   "word": "驯",
+   "pinyin": "xùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10107",
+   "word": "压倒",
+   "pinyin": "yādǎo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10110",
+   "word": "压榨",
+   "pinyin": "yāzhà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10112",
+   "word": "压轴",
+   "pinyin": "yāzhòu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10115",
+   "word": "芽",
+   "pinyin": "yá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10116",
+   "word": "哑",
+   "pinyin": "yǎ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10118",
+   "word": "咽喉",
+   "pinyin": "yānhóu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10119",
+   "word": "烟囱",
+   "pinyin": "yāncōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10120",
+   "word": "烟花",
+   "pinyin": "yānhuā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10122",
+   "word": "延",
+   "pinyin": "yán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10123",
+   "word": "延缓",
+   "pinyin": "yánhuǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10134",
+   "word": "沿线",
+   "pinyin": "yánxiàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10136",
+   "word": "阎王",
+   "pinyin": "Yánwang",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10139",
+   "word": "掩盖",
+   "pinyin": "yǎngài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10141",
+   "word": "掩饰",
+   "pinyin": "yǎnshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10146",
+   "word": "眼下",
+   "pinyin": "yǎnxià",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10158",
+   "word": "咽",
+   "pinyin": "yàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10159",
+   "word": "艳丽",
+   "pinyin": "yànlì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10160",
+   "word": "验",
+   "pinyin": "yàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10164",
+   "word": "扬",
+   "pinyin": "yáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10165",
+   "word": "阳历",
+   "pinyin": "yánglì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10166",
+   "word": "阳性",
+   "pinyin": "yángxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10178",
+   "word": "窑",
+   "pinyin": "yáo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10180",
+   "word": "摇摆",
+   "pinyin": "yáobǎi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10181",
+   "word": "摇晃",
+   "pinyin": "yáohuàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10193",
+   "word": "耀眼",
+   "pinyin": "yàoyǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10196",
+   "word": "野蛮",
+   "pinyin": "yěmán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10200",
+   "word": "夜班",
+   "pinyin": "yèbān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10212",
+   "word": "一干二净",
+   "pinyin": "yìgān-èrjìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10221",
+   "word": "一连",
+   "pinyin": "yìlián",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10222",
+   "word": "一连串",
+   "pinyin": "yìliánchuàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10227",
+   "word": "一齐",
+   "pinyin": "yìqí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10232",
+   "word": "一丝不苟",
+   "pinyin": "yìsī-bùgǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10237",
+   "word": "一无所有",
+   "pinyin": "yìwúsuǒyǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10248",
+   "word": "衣裳",
+   "pinyin": "yīshang",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10267",
+   "word": "遗体",
+   "pinyin": "yítǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10274",
+   "word": "以至于",
+   "pinyin": "yǐzhìyú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10277",
+   "word": "倚",
+   "pinyin": "yǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10280",
+   "word": "议",
+   "pinyin": "yì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10284",
+   "word": "亦",
+   "pinyin": "yì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10307",
+   "word": "阴暗",
+   "pinyin": "yīn’àn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10308",
+   "word": "阴历",
+   "pinyin": "yīnlì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10309",
+   "word": "阴谋",
+   "pinyin": "yīnmóu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10310",
+   "word": "阴性",
+   "pinyin": "yīnxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10314",
+   "word": "银幕",
+   "pinyin": "yínmù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10331",
+   "word": "瘾",
+   "pinyin": "yǐn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10335",
+   "word": "英俊",
+   "pinyin": "yīngjùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10337",
+   "word": "英勇",
+   "pinyin": "yīngyǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10349",
+   "word": "应",
+   "pinyin": "yìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10359",
+   "word": "永恒",
+   "pinyin": "yǒnghéng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10362",
+   "word": "涌",
+   "pinyin": "yǒng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10371",
+   "word": "悠闲",
+   "pinyin": "yōuxián",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10372",
+   "word": "尤为",
+   "pinyin": "yóuwéi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10389",
+   "word": "有幸",
+   "pinyin": "yǒuxìng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10393",
+   "word": "诱饵",
+   "pinyin": "yòu’ěr",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10398",
+   "word": "余",
+   "pinyin": "yú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10413",
+   "word": "宇宙",
+   "pinyin": "yǔzhòu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10414",
+   "word": "玉",
+   "pinyin": "yù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10432",
+   "word": "愈",
+   "pinyin": "yù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10436",
+   "word": "冤",
+   "pinyin": "yuān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10466",
+   "word": "岳母",
+   "pinyin": "yuèmǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10469",
+   "word": "悦耳",
+   "pinyin": "yuè’ěr",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10484",
+   "word": "蕴含",
+   "pinyin": "yùnhán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10485",
+   "word": "熨",
+   "pinyin": "yùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10489",
+   "word": "砸",
+   "pinyin": "zá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10500",
+   "word": "攒",
+   "pinyin": "zǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10501",
+   "word": "暂",
+   "pinyin": "zàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10502",
+   "word": "暂且",
+   "pinyin": "zànqiě",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10504",
+   "word": "赞美",
+   "pinyin": "zànměi",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10510",
+   "word": "葬礼",
+   "pinyin": "zànglǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10511",
+   "word": "遭殃",
+   "pinyin": "zāoyāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10513",
+   "word": "糟蹋",
+   "pinyin": "zāotà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10514",
+   "word": "凿",
+   "pinyin": "záo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10523",
+   "word": "则2",
+   "pinyin": "zé",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10532",
+   "word": "扎根",
+   "pinyin": "zhāgēn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10535",
+   "word": "闸",
+   "pinyin": "zhá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10536",
+   "word": "眨眼",
+   "pinyin": "zhǎyǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10538",
+   "word": "炸弹",
+   "pinyin": "zhàdàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10542",
+   "word": "债",
+   "pinyin": "zhài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10546",
+   "word": "沾",
+   "pinyin": "zhān",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10549",
+   "word": "斩",
+   "pinyin": "zhǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10551",
+   "word": "盏",
+   "pinyin": "zhǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10558",
+   "word": "战士",
+   "pinyin": "zhànshì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10561",
+   "word": "战友",
+   "pinyin": "zhànyǒu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10564",
+   "word": "蘸",
+   "pinyin": "zhàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10567",
+   "word": "张扬",
+   "pinyin": "zhāngyáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10569",
+   "word": "长相",
+   "pinyin": "zhǎngxiàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10573",
+   "word": "帐篷",
+   "pinyin": "zhàngpeng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10585",
+   "word": "着迷",
+   "pinyin": "zháomí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10586",
+   "word": "沼泽",
+   "pinyin": "zhǎozé",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10589",
+   "word": "照办",
+   "pinyin": "zhàobàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10599",
+   "word": "遮",
+   "pinyin": "zhē",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10600",
+   "word": "遮挡",
+   "pinyin": "zhēdǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10601",
+   "word": "遮盖",
+   "pinyin": "zhēgài",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10602",
+   "word": "折叠",
+   "pinyin": "zhédié",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10610",
+   "word": "侦探",
+   "pinyin": "zhēntàn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10626",
+   "word": "阵营",
+   "pinyin": "zhènyíng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10629",
+   "word": "振兴",
+   "pinyin": "zhènxīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10631",
+   "word": "震",
+   "pinyin": "zhèn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10632",
+   "word": "震荡",
+   "pinyin": "zhèndàng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10635",
+   "word": "震惊",
+   "pinyin": "zhènjīng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10651",
+   "word": "挣扎",
+   "pinyin": "zhēngzhá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10655",
+   "word": "拯救",
+   "pinyin": "zhěngjiù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10656",
+   "word": "整顿",
+   "pinyin": "zhěngdùn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10682",
+   "word": "芝麻",
+   "pinyin": "zhīma",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10689",
+   "word": "织",
+   "pinyin": "zhī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10694",
+   "word": "直达",
+   "pinyin": "zhídá",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10721",
+   "word": "指纹",
+   "pinyin": "zhǐwén",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10747",
+   "word": "滞后",
+   "pinyin": "zhìhòu",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10748",
+   "word": "滞留",
+   "pinyin": "zhìliú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10749",
+   "word": "置",
+   "pinyin": "zhì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10762",
+   "word": "忠贞",
+   "pinyin": "zhōngzhēn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10764",
+   "word": "终极",
+   "pinyin": "zhōngjí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10769",
+   "word": "钟",
+   "pinyin": "zhōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10782",
+   "word": "周岁",
+   "pinyin": "zhōusuì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10786",
+   "word": "昼夜",
+   "pinyin": "zhòuyè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10790",
+   "word": "朱红",
+   "pinyin": "zhūhóng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10806",
+   "word": "拄",
+   "pinyin": "zhǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10813",
+   "word": "贮藏",
+   "pinyin": "zhùcáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10814",
+   "word": "注",
+   "pinyin": "zhù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10820",
+   "word": "驻",
+   "pinyin": "zhù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10821",
+   "word": "驻扎",
+   "pinyin": "zhùzhā",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10822",
+   "word": "驻足",
+   "pinyin": "zhùzú",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10824",
+   "word": "著称",
+   "pinyin": "zhùchēng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10827",
+   "word": "筑",
+   "pinyin": "zhù",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10855",
+   "word": "庄园",
+   "pinyin": "zhuāngyuán",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10857",
+   "word": "桩",
+   "pinyin": "zhuāng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10861",
+   "word": "壮大",
+   "pinyin": "zhuàngdà",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10865",
+   "word": "状元",
+   "pinyin": "zhuàngyuan",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10872",
+   "word": "追随",
+   "pinyin": "zhuīsuí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10876",
+   "word": "追踪",
+   "pinyin": "zhuīzōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10877",
+   "word": "坠",
+   "pinyin": "zhuì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10878",
+   "word": "坠落",
+   "pinyin": "zhuìluò",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10882",
+   "word": "捉迷藏",
+   "pinyin": "zhuōmícáng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10883",
+   "word": "灼热",
+   "pinyin": "zhuórè",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10889",
+   "word": "着实",
+   "pinyin": "zhuóshí",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10891",
+   "word": "着想",
+   "pinyin": "zhuóxiǎng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10892",
+   "word": "着眼",
+   "pinyin": "zhuóyǎn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10893",
+   "word": "着重",
+   "pinyin": "zhuózhòng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10895",
+   "word": "兹",
+   "pinyin": "zī",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10936",
+   "word": "字体",
+   "pinyin": "zìtǐ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10938",
+   "word": "宗",
+   "pinyin": "zōng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10942",
+   "word": "踪迹",
+   "pinyin": "zōngjì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10947",
+   "word": "纵横",
+   "pinyin": "zònghéng",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10950",
+   "word": "纵深",
+   "pinyin": "zòngshēn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10960",
+   "word": "租赁",
+   "pinyin": "zūlìn",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10962",
+   "word": "足迹",
+   "pinyin": "zújì",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10966",
+   "word": "阻挠",
+   "pinyin": "zǔnáo",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  },
+  {
+   "id": "10972",
+   "word": "祖母",
+   "pinyin": "zǔmǔ",
+   "reason": "Không phù hợp chủ đề bài 37–45; giữ nguyên trong dữ liệu CTI gốc."
+  }
+ ]
+}

@@ -1,0 +1,6793 @@
+{
+ "version": "V43.0",
+ "notice": "Từ chuyên đề bổ sung ngoài nhóm CTI HSK 7–9. Mỗi mục có Pinyin, từ loại, nghĩa tiếng Việt trong ngữ cảnh bài, lĩnh vực và mã nguồn tham khảo. Không mục nào thay thế hoặc sửa bản ghi CTI.",
+ "sources": {
+  "XDHY7": {
+   "title": "《现代汉语词典》第7版",
+   "publisher": "商务印书馆",
+   "year": 2016,
+   "type": "từ điển"
+  },
+  "GFCD3": {
+   "title": "《现代汉语规范词典》第3版",
+   "publisher": "外语教学与研究出版社",
+   "year": 2014,
+   "type": "từ điển"
+  },
+  "TERMONLINE": {
+   "title": "术语在线",
+   "org": "全国科学技术名词审定委员会",
+   "url": "https://www.termonline.cn",
+   "type": "thuật ngữ chuẩn"
+  },
+  "CVDICT": {
+   "title": "CVDICT Trung–Việt 2024",
+   "file": "data/cvdict-vi-2024-tones-122523.json",
+   "type": "từ điển song ngữ"
+  },
+  "CTI": {
+   "title": "HSK 3.0 CTI snapshot 2026-12-05",
+   "file": "data/hsk-3.0-cti-2026-12-05.json",
+   "type": "đề cương HSK"
+  },
+  "MOE": {
+   "title": "《现代汉语常用词表》",
+   "publisher": "商务印书馆",
+   "year": 2008,
+   "type": "danh mục từ"
+  }
+ },
+ "lessons": {
+  "37": [
+   {
+    "id": "X37-01",
+    "word": "气候变化",
+    "pinyin": "qìhòu biànhuà",
+    "pos": "名",
+    "vi": "biến đổi khí hậu",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-02",
+    "word": "全球变暖",
+    "pinyin": "quánqiú biàn nuǎn",
+    "pos": "名",
+    "vi": "sự ấm lên toàn cầu",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": "Động từ 变暖 giữ nguyên dạng."
+   },
+   {
+    "id": "X37-03",
+    "word": "碳排放",
+    "pinyin": "tàn páifàng",
+    "pos": "名",
+    "vi": "phát thải carbon",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "GFCD3"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-04",
+    "word": "碳中和",
+    "pinyin": "tàn zhōnghé",
+    "pos": "名",
+    "vi": "trung hòa carbon",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Thuật ngữ chính sách khí hậu."
+   },
+   {
+    "id": "X37-05",
+    "word": "碳达峰",
+    "pinyin": "tàn dáfēng",
+    "pos": "名",
+    "vi": "đạt đỉnh phát thải carbon",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Mốc phát thải cao nhất trước khi giảm."
+   },
+   {
+    "id": "X37-06",
+    "word": "温室气体",
+    "pinyin": "wēnshì qìtǐ",
+    "pos": "名",
+    "vi": "khí nhà kính",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-07",
+    "word": "可再生能源",
+    "pinyin": "kězàishēng néngyuán",
+    "pos": "名",
+    "vi": "năng lượng tái tạo",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-08",
+    "word": "化石燃料",
+    "pinyin": "huàshí ránliào",
+    "pos": "名",
+    "vi": "nhiên liệu hóa thạch",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-09",
+    "word": "极端天气",
+    "pinyin": "jíduān tiānqì",
+    "pos": "名",
+    "vi": "thời tiết cực đoan",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-10",
+    "word": "海平面",
+    "pinyin": "hǎi píngmiàn",
+    "pos": "名",
+    "vi": "mực nước biển",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-11",
+    "word": "冰川融化",
+    "pinyin": "bīngchuān rónghuà",
+    "pos": "动",
+    "vi": "băng tan",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "融化 là động từ, không dùng 熔化 cho băng."
+   },
+   {
+    "id": "X37-12",
+    "word": "生态系统",
+    "pinyin": "shēngtài xìtǒng",
+    "pos": "名",
+    "vi": "hệ sinh thái",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-13",
+    "word": "生物多样性",
+    "pinyin": "shēngwù duōyàngxìng",
+    "pos": "名",
+    "vi": "đa dạng sinh học",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-14",
+    "word": "减排",
+    "pinyin": "jiǎnpái",
+    "pos": "动",
+    "vi": "giảm phát thải",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Viết tắt của 减少排放."
+   },
+   {
+    "id": "X37-15",
+    "word": "脆弱性",
+    "pinyin": "cuìruòxìng",
+    "pos": "名",
+    "vi": "tính dễ bị tổn thương",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Dùng trong đánh giá rủi ro khí hậu."
+   },
+   {
+    "id": "X37-16",
+    "word": "灾害风险",
+    "pinyin": "zāihài fēngxiǎn",
+    "pos": "名",
+    "vi": "rủi ro thiên tai",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-17",
+    "word": "防洪",
+    "pinyin": "fánghóng",
+    "pos": "动",
+    "vi": "phòng chống lũ",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-18",
+    "word": "抗旱",
+    "pinyin": "kànghàn",
+    "pos": "动",
+    "vi": "chống hạn",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-19",
+    "word": "预警系统",
+    "pinyin": "yùjǐng xìtǒng",
+    "pos": "名",
+    "vi": "hệ thống cảnh báo sớm",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-20",
+    "word": "基础设施",
+    "pinyin": "jīchǔ shèshī",
+    "pos": "名",
+    "vi": "cơ sở hạ tầng",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Từ thông dụng, ôn tập có chủ đích."
+   },
+   {
+    "id": "X37-21",
+    "word": "粮食安全",
+    "pinyin": "liángshi ānquán",
+    "pos": "名",
+    "vi": "an ninh lương thực",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-22",
+    "word": "水资源",
+    "pinyin": "shuǐ zīyuán",
+    "pos": "名",
+    "vi": "tài nguyên nước",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-23",
+    "word": "低碳生活",
+    "pinyin": "dītàn shēnghuó",
+    "pos": "名",
+    "vi": "lối sống carbon thấp",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-24",
+    "word": "环保意识",
+    "pinyin": "huánbǎo yìshí",
+    "pos": "名",
+    "vi": "ý thức bảo vệ môi trường",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-25",
+    "word": "污染治理",
+    "pinyin": "wūrǎn zhìlǐ",
+    "pos": "名",
+    "vi": "xử lý ô nhiễm",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-26",
+    "word": "植树造林",
+    "pinyin": "zhíshù zàolín",
+    "pos": "动",
+    "vi": "trồng cây gây rừng",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ bốn âm tiết, ngắt 2+2."
+   },
+   {
+    "id": "X37-27",
+    "word": "荒漠化",
+    "pinyin": "huāngmòhuà",
+    "pos": "名",
+    "vi": "hoang mạc hóa",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-28",
+    "word": "水土流失",
+    "pinyin": "shuǐtǔ liúshī",
+    "pos": "名",
+    "vi": "xói mòn đất",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-29",
+    "word": "清洁能源",
+    "pinyin": "qīngjié néngyuán",
+    "pos": "名",
+    "vi": "năng lượng sạch",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-30",
+    "word": "能源结构",
+    "pinyin": "néngyuán jiégòu",
+    "pos": "名",
+    "vi": "cơ cấu năng lượng",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-31",
+    "word": "能源转型",
+    "pinyin": "néngyuán zhuǎnxíng",
+    "pos": "名",
+    "vi": "chuyển dịch năng lượng",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-32",
+    "word": "国际合作",
+    "pinyin": "guójì hézuò",
+    "pos": "名",
+    "vi": "hợp tác quốc tế",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-33",
+    "word": "责任分担",
+    "pinyin": "zérèn fēndān",
+    "pos": "名",
+    "vi": "chia sẻ trách nhiệm",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "GFCD3"
+    ],
+    "note": "Dùng trong tranh luận về công bằng khí hậu."
+   },
+   {
+    "id": "X37-34",
+    "word": "可持续发展",
+    "pinyin": "kěchíxù fāzhǎn",
+    "pos": "名",
+    "vi": "phát triển bền vững",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-35",
+    "word": "排放标准",
+    "pinyin": "páifàng biāozhǔn",
+    "pos": "名",
+    "vi": "tiêu chuẩn phát thải",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-36",
+    "word": "绿色转型",
+    "pinyin": "lǜsè zhuǎnxíng",
+    "pos": "名",
+    "vi": "chuyển đổi xanh",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-37",
+    "word": "气候适应",
+    "pinyin": "qìhòu shìyìng",
+    "pos": "名",
+    "vi": "thích ứng khí hậu",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-38",
+    "word": "风险管理",
+    "pinyin": "fēngxiǎn guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý rủi ro",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-39",
+    "word": "碳足迹",
+    "pinyin": "tàn zújì",
+    "pos": "名",
+    "vi": "dấu chân carbon",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X37-40",
+    "word": "生态保护",
+    "pinyin": "shēngtài bǎohù",
+    "pos": "名",
+    "vi": "bảo vệ sinh thái",
+    "domain": "Khí hậu – môi trường",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ],
+  "38": [
+   {
+    "id": "X38-01",
+    "word": "旅游业",
+    "pinyin": "lǚyóu yè",
+    "pos": "名",
+    "vi": "ngành du lịch",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-02",
+    "word": "目的地",
+    "pinyin": "mùdìdì",
+    "pos": "名",
+    "vi": "điểm đến",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Địa danh đích của chuyến đi."
+   },
+   {
+    "id": "X38-03",
+    "word": "文化遗产",
+    "pinyin": "wénhuà yíchǎn",
+    "pos": "名",
+    "vi": "di sản văn hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-04",
+    "word": "世界遗产",
+    "pinyin": "shìjiè yíchǎn",
+    "pos": "名",
+    "vi": "di sản thế giới",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-05",
+    "word": "非物质文化遗产",
+    "pinyin": "fēiwùzhì wénhuà yíchǎn",
+    "pos": "名",
+    "vi": "di sản văn hóa phi vật thể",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Ngắt nhịp 3+2+2."
+   },
+   {
+    "id": "X38-06",
+    "word": "名胜古迹",
+    "pinyin": "míngshèng gǔjì",
+    "pos": "名",
+    "vi": "danh lam thắng tích",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-07",
+    "word": "地方风俗",
+    "pinyin": "dìfāng fēngsú",
+    "pos": "名",
+    "vi": "phong tục địa phương",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ bốn âm tiết, ngắt 2+2."
+   },
+   {
+    "id": "X38-08",
+    "word": "手工艺",
+    "pinyin": "shǒugōngyì",
+    "pos": "名",
+    "vi": "thủ công mỹ nghệ",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-09",
+    "word": "传统节日",
+    "pinyin": "chuántǒng jiérì",
+    "pos": "名",
+    "vi": "lễ hội truyền thống",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-10",
+    "word": "民俗活动",
+    "pinyin": "mínsú huódòng",
+    "pos": "名",
+    "vi": "hoạt động dân gian",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-11",
+    "word": "跨文化",
+    "pinyin": "kuà wénhuà",
+    "pos": "形",
+    "vi": "liên văn hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Thường dùng 跨文化交际, 跨文化理解."
+   },
+   {
+    "id": "X38-12",
+    "word": "文化差异",
+    "pinyin": "wénhuà chāyì",
+    "pos": "名",
+    "vi": "khác biệt văn hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-13",
+    "word": "文化认同",
+    "pinyin": "wénhuà rèntóng",
+    "pos": "名",
+    "vi": "bản sắc văn hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-14",
+    "word": "刻板印象",
+    "pinyin": "kèbǎn yìnxiàng",
+    "pos": "名",
+    "vi": "định kiến rập khuôn",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE",
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-15",
+    "word": "成见",
+    "pinyin": "chéngjiàn",
+    "pos": "名",
+    "vi": "thành kiến",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Khác 偏见: 成见 thiên về ấn tượng có sẵn."
+   },
+   {
+    "id": "X38-16",
+    "word": "误解",
+    "pinyin": "wùjiě",
+    "pos": "名",
+    "vi": "hiểu lầm",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Từ thông dụng, ôn tập có chủ đích."
+   },
+   {
+    "id": "X38-17",
+    "word": "相互理解",
+    "pinyin": "xiānghù lǐjiě",
+    "pos": "名",
+    "vi": "hiểu biết lẫn nhau",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-18",
+    "word": "包容性",
+    "pinyin": "bāoróngxìng",
+    "pos": "名",
+    "vi": "tính bao dung",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-19",
+    "word": "旅游承载力",
+    "pinyin": "lǚyóu chéngzàilì",
+    "pos": "名",
+    "vi": "sức chứa du lịch",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Số du khách tối đa môi trường địa phương chịu được."
+   },
+   {
+    "id": "X38-20",
+    "word": "过度开发",
+    "pinyin": "guòdù kāifā",
+    "pos": "名",
+    "vi": "khai thác quá mức",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-21",
+    "word": "商业化",
+    "pinyin": "shāngyèhuà",
+    "pos": "名",
+    "vi": "thương mại hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-22",
+    "word": "生态旅游",
+    "pinyin": "shēngtài lǚyóu",
+    "pos": "名",
+    "vi": "du lịch sinh thái",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-23",
+    "word": "乡村旅游",
+    "pinyin": "xiāngcūn lǚyóu",
+    "pos": "名",
+    "vi": "du lịch nông thôn",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-24",
+    "word": "自由行",
+    "pinyin": "zìyóuxíng",
+    "pos": "名",
+    "vi": "du lịch tự túc",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-25",
+    "word": "旅行团",
+    "pinyin": "lǚxíngtuán",
+    "pos": "名",
+    "vi": "đoàn du lịch",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-26",
+    "word": "导游词",
+    "pinyin": "dǎoyóucí",
+    "pos": "名",
+    "vi": "lời thuyết minh của hướng dẫn viên",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-27",
+    "word": "讲解",
+    "pinyin": "jiǎngjiě",
+    "pos": "动",
+    "vi": "thuyết minh, giảng giải",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-28",
+    "word": "景区管理",
+    "pinyin": "jǐngqū guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý khu thắng cảnh",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-29",
+    "word": "门票收入",
+    "pinyin": "ménpiào shōurù",
+    "pos": "名",
+    "vi": "doanh thu vé",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-30",
+    "word": "旅游经济",
+    "pinyin": "lǚyóu jīngjì",
+    "pos": "名",
+    "vi": "kinh tế du lịch",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-31",
+    "word": "就业机会",
+    "pinyin": "jiùyè jīhuì",
+    "pos": "名",
+    "vi": "cơ hội việc làm",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-32",
+    "word": "接待能力",
+    "pinyin": "jiēdài nénglì",
+    "pos": "名",
+    "vi": "năng lực tiếp đón",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-33",
+    "word": "服务意识",
+    "pinyin": "fúwù yìshí",
+    "pos": "名",
+    "vi": "ý thức phục vụ",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-34",
+    "word": "游客体验",
+    "pinyin": "yóukè tǐyàn",
+    "pos": "名",
+    "vi": "trải nghiệm của du khách",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-35",
+    "word": "纪念品",
+    "pinyin": "jìniànpǐn",
+    "pos": "名",
+    "vi": "quà lưu niệm",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-36",
+    "word": "民俗表演",
+    "pinyin": "mínsú biǎoyǎn",
+    "pos": "名",
+    "vi": "biểu diễn dân gian",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-37",
+    "word": "传统建筑",
+    "pinyin": "chuántǒng jiànzhù",
+    "pos": "名",
+    "vi": "kiến trúc truyền thống",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-38",
+    "word": "语言障碍",
+    "pinyin": "yǔyán zhàng'ài",
+    "pos": "名",
+    "vi": "rào cản ngôn ngữ",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Viết đúng dấu lược trong zhàng'ài."
+   },
+   {
+    "id": "X38-39",
+    "word": "文化输出",
+    "pinyin": "wénhuà shūchū",
+    "pos": "名",
+    "vi": "xuất khẩu văn hóa",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X38-40",
+    "word": "交流项目",
+    "pinyin": "jiāoliú xiàngmù",
+    "pos": "名",
+    "vi": "dự án giao lưu",
+    "domain": "Du lịch – văn hóa",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ],
+  "39": [
+   {
+    "id": "X39-01",
+    "word": "法律文本",
+    "pinyin": "fǎlǜ wénběn",
+    "pos": "名",
+    "vi": "văn bản pháp lý",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-02",
+    "word": "契约精神",
+    "pinyin": "qìyuē jīngshén",
+    "pos": "名",
+    "vi": "tinh thần hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-03",
+    "word": "合同条款",
+    "pinyin": "hétóng tiáokuǎn",
+    "pos": "名",
+    "vi": "điều khoản hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-04",
+    "word": "甲方",
+    "pinyin": "jiǎfāng",
+    "pos": "名",
+    "vi": "bên A",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-05",
+    "word": "乙方",
+    "pinyin": "yǐfāng",
+    "pos": "名",
+    "vi": "bên B",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-06",
+    "word": "签订",
+    "pinyin": "qiāndìng",
+    "pos": "动",
+    "vi": "ký kết",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Trang trọng hơn 签字, dùng cho văn bản."
+   },
+   {
+    "id": "X39-07",
+    "word": "生效条件",
+    "pinyin": "shēngxiào tiáojiàn",
+    "pos": "名",
+    "vi": "điều kiện có hiệu lực",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-08",
+    "word": "履行期限",
+    "pinyin": "lǚxíng qīxiàn",
+    "pos": "名",
+    "vi": "thời hạn thực hiện",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-09",
+    "word": "违约责任",
+    "pinyin": "wéiyuē zérèn",
+    "pos": "名",
+    "vi": "trách nhiệm do vi phạm hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-10",
+    "word": "损害赔偿",
+    "pinyin": "sǔnhài péicháng",
+    "pos": "名",
+    "vi": "bồi thường thiệt hại",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-11",
+    "word": "不可抗力",
+    "pinyin": "bùkě kànglì",
+    "pos": "名",
+    "vi": "bất khả kháng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Sự kiện ngoài khả năng kiểm soát."
+   },
+   {
+    "id": "X39-12",
+    "word": "争议解决",
+    "pinyin": "zhēngyì jiějué",
+    "pos": "名",
+    "vi": "giải quyết tranh chấp",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-13",
+    "word": "仲裁条款",
+    "pinyin": "zhòngcái tiáokuǎn",
+    "pos": "名",
+    "vi": "điều khoản trọng tài",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-14",
+    "word": "管辖法院",
+    "pinyin": "guǎnxiá fǎyuàn",
+    "pos": "名",
+    "vi": "tòa án có thẩm quyền",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-15",
+    "word": "举证责任",
+    "pinyin": "jǔzhèng zérèn",
+    "pos": "名",
+    "vi": "nghĩa vụ chứng minh",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-16",
+    "word": "书面形式",
+    "pinyin": "shūmiàn xíngshì",
+    "pos": "名",
+    "vi": "hình thức văn bản",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-17",
+    "word": "解除合同",
+    "pinyin": "jiěchú hétóng",
+    "pos": "动",
+    "vi": "chấm dứt hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-18",
+    "word": "违约方",
+    "pinyin": "wéiyuē fāng",
+    "pos": "名",
+    "vi": "bên vi phạm",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-19",
+    "word": "合同目的",
+    "pinyin": "hétóng mùdì",
+    "pos": "名",
+    "vi": "mục đích hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Trong luật: 善意取得, 善意第三人."
+   },
+   {
+    "id": "X39-20",
+    "word": "诚信原则",
+    "pinyin": "chéngxìn yuánzé",
+    "pos": "名",
+    "vi": "nguyên tắc trung thực, thiện chí",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-21",
+    "word": "格式条款",
+    "pinyin": "géshì tiáokuǎn",
+    "pos": "名",
+    "vi": "điều khoản mẫu",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-22",
+    "word": "免责条款",
+    "pinyin": "miǎnzé tiáokuǎn",
+    "pos": "名",
+    "vi": "điều khoản miễn trách",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-23",
+    "word": "保密义务",
+    "pinyin": "bǎomì yìwù",
+    "pos": "名",
+    "vi": "nghĩa vụ bảo mật",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-24",
+    "word": "知识产权",
+    "pinyin": "zhīshí chǎnquán",
+    "pos": "名",
+    "vi": "sở hữu trí tuệ",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-25",
+    "word": "行政处罚",
+    "pinyin": "xíngzhèng chǔfá",
+    "pos": "名",
+    "vi": "xử phạt hành chính",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-26",
+    "word": "民事责任",
+    "pinyin": "mínshì zérèn",
+    "pos": "名",
+    "vi": "trách nhiệm dân sự",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-27",
+    "word": "刑事责任",
+    "pinyin": "xíngshì zérèn",
+    "pos": "名",
+    "vi": "trách nhiệm hình sự",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-28",
+    "word": "司法解释",
+    "pinyin": "sīfǎ jiěshì",
+    "pos": "名",
+    "vi": "giải thích tư pháp",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-29",
+    "word": "法条",
+    "pinyin": "fǎtiáo",
+    "pos": "名",
+    "vi": "điều luật",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-30",
+    "word": "判例",
+    "pinyin": "pànlì",
+    "pos": "名",
+    "vi": "án lệ",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-31",
+    "word": "诉讼时效",
+    "pinyin": "sùsòng shíxiào",
+    "pos": "名",
+    "vi": "thời hiệu khởi kiện",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-32",
+    "word": "证据链",
+    "pinyin": "zhèngjù liàn",
+    "pos": "名",
+    "vi": "chuỗi chứng cứ",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-33",
+    "word": "合同审查",
+    "pinyin": "hétóng shěnchá",
+    "pos": "名",
+    "vi": "thẩm định hợp đồng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-34",
+    "word": "风险提示",
+    "pinyin": "fēngxiǎn tíshì",
+    "pos": "名",
+    "vi": "cảnh báo rủi ro",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-35",
+    "word": "权利义务",
+    "pinyin": "quánlì yìwù",
+    "pos": "名",
+    "vi": "quyền và nghĩa vụ",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-36",
+    "word": "违约赔偿",
+    "pinyin": "wéiyuē péicháng",
+    "pos": "名",
+    "vi": "bồi thường do vi phạm",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-37",
+    "word": "公证处",
+    "pinyin": "gōngzhèng chù",
+    "pos": "名",
+    "vi": "phòng công chứng",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-38",
+    "word": "律师函",
+    "pinyin": "lǜshī hán",
+    "pos": "名",
+    "vi": "thư luật sư",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-39",
+    "word": "调解协议",
+    "pinyin": "tiáojiě xiéyì",
+    "pos": "名",
+    "vi": "thỏa thuận hòa giải",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X39-40",
+    "word": "强制执行",
+    "pinyin": "qiángzhì zhíxíng",
+    "pos": "名",
+    "vi": "cưỡng chế thi hành",
+    "domain": "Pháp lý – hợp đồng",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   }
+  ],
+  "40": [
+   {
+    "id": "X40-01",
+    "word": "翻译理论",
+    "pinyin": "fānyì lǐlùn",
+    "pos": "名",
+    "vi": "lý thuyết dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-02",
+    "word": "翻译策略",
+    "pinyin": "fānyì cèlüè",
+    "pos": "名",
+    "vi": "chiến lược dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-03",
+    "word": "直译",
+    "pinyin": "zhíyì",
+    "pos": "名",
+    "vi": "dịch thẳng",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-04",
+    "word": "意译",
+    "pinyin": "yìyì",
+    "pos": "名",
+    "vi": "dịch thoát ý",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-05",
+    "word": "归化",
+    "pinyin": "guīhuà",
+    "pos": "名",
+    "vi": "quy hóa (đưa về văn hóa đích)",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Thuật ngữ của Venuti; đối lập 异化."
+   },
+   {
+    "id": "X40-06",
+    "word": "异化",
+    "pinyin": "yìhuà",
+    "pos": "名",
+    "vi": "dị hóa (giữ yếu tố văn hóa nguồn)",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Không nhầm với 异化 trong triết học."
+   },
+   {
+    "id": "X40-07",
+    "word": "语义对等",
+    "pinyin": "yǔyì duìděng",
+    "pos": "名",
+    "vi": "tương đương ngữ nghĩa",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-08",
+    "word": "功能对等",
+    "pinyin": "gōngnéng duìděng",
+    "pos": "名",
+    "vi": "tương đương chức năng",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-09",
+    "word": "原文",
+    "pinyin": "yuánwén",
+    "pos": "名",
+    "vi": "nguyên văn",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-10",
+    "word": "译文",
+    "pinyin": "yìwén",
+    "pos": "名",
+    "vi": "bản dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-11",
+    "word": "译稿",
+    "pinyin": "yìgǎo",
+    "pos": "名",
+    "vi": "bản thảo bản dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-12",
+    "word": "术语表",
+    "pinyin": "shùyǔ biǎo",
+    "pos": "名",
+    "vi": "bảng thuật ngữ",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-13",
+    "word": "语境",
+    "pinyin": "yǔjìng",
+    "pos": "名",
+    "vi": "ngữ cảnh",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-14",
+    "word": "语体",
+    "pinyin": "yǔtǐ",
+    "pos": "名",
+    "vi": "ngữ thể",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-15",
+    "word": "语气",
+    "pinyin": "yǔqì",
+    "pos": "名",
+    "vi": "ngữ khí, giọng điệu",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-16",
+    "word": "修辞",
+    "pinyin": "xiūcí",
+    "pos": "名",
+    "vi": "tu từ",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-17",
+    "word": "隐喻",
+    "pinyin": "yǐnyù",
+    "pos": "名",
+    "vi": "ẩn dụ",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-18",
+    "word": "双关",
+    "pinyin": "shuāngguān",
+    "pos": "名",
+    "vi": "chơi chữ, song quan",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-19",
+    "word": "谚语",
+    "pinyin": "yànyǔ",
+    "pos": "名",
+    "vi": "tục ngữ",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-20",
+    "word": "音译",
+    "pinyin": "yīnyì",
+    "pos": "名",
+    "vi": "phiên âm",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-21",
+    "word": "增译",
+    "pinyin": "zēngyì",
+    "pos": "名",
+    "vi": "thêm từ khi dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-22",
+    "word": "省译",
+    "pinyin": "shěngyì",
+    "pos": "名",
+    "vi": "lược từ khi dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-23",
+    "word": "校订",
+    "pinyin": "jiàodìng",
+    "pos": "动",
+    "vi": "hiệu đính",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-24",
+    "word": "审校",
+    "pinyin": "shěnjiào",
+    "pos": "动",
+    "vi": "thẩm định bản dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-25",
+    "word": "定稿",
+    "pinyin": "dìnggǎo",
+    "pos": "动",
+    "vi": "chốt bản cuối",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-26",
+    "word": "字幕翻译",
+    "pinyin": "zìmù fānyì",
+    "pos": "名",
+    "vi": "dịch phụ đề",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-27",
+    "word": "同声传译",
+    "pinyin": "tóngshēng chuányì",
+    "pos": "名",
+    "vi": "phiên dịch đồng thời",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-28",
+    "word": "交替传译",
+    "pinyin": "jiāotì chuányì",
+    "pos": "名",
+    "vi": "phiên dịch nối tiếp",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-29",
+    "word": "笔译",
+    "pinyin": "bǐyì",
+    "pos": "名",
+    "vi": "biên dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-30",
+    "word": "口译",
+    "pinyin": "kǒuyì",
+    "pos": "名",
+    "vi": "phiên dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-31",
+    "word": "译员",
+    "pinyin": "yìyuán",
+    "pos": "名",
+    "vi": "phiên dịch viên",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-32",
+    "word": "本地化",
+    "pinyin": "běndìhuà",
+    "pos": "名",
+    "vi": "bản địa hóa",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-33",
+    "word": "文化负载词",
+    "pinyin": "wénhuà fùzài cí",
+    "pos": "名",
+    "vi": "từ mang yếu tố văn hóa",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-34",
+    "word": "不可译性",
+    "pinyin": "bùkěyìxìng",
+    "pos": "名",
+    "vi": "tính bất khả dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-35",
+    "word": "译者主体性",
+    "pinyin": "yìzhě zhǔtǐxìng",
+    "pos": "名",
+    "vi": "tính chủ thể của người dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-36",
+    "word": "忠实原文",
+    "pinyin": "zhōngshí yuánwén",
+    "pos": "动",
+    "vi": "trung thành với nguyên văn",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-37",
+    "word": "流利",
+    "pinyin": "liúlì",
+    "pos": "形",
+    "vi": "trôi chảy, lưu loát",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-38",
+    "word": "翻译腔",
+    "pinyin": "fānyì qiāng",
+    "pos": "名",
+    "vi": "giọng dịch, văn phong dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Lối diễn đạt gượng theo ngôn ngữ nguồn."
+   },
+   {
+    "id": "X40-39",
+    "word": "机器翻译",
+    "pinyin": "jīqì fānyì",
+    "pos": "名",
+    "vi": "dịch máy",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X40-40",
+    "word": "译著",
+    "pinyin": "yìzhù",
+    "pos": "名",
+    "vi": "tác phẩm dịch",
+    "domain": "Biên dịch – ngôn ngữ",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Tác phẩm được dịch và xuất bản."
+   }
+  ],
+  "41": [
+   {
+    "id": "X41-01",
+    "word": "研究设计",
+    "pinyin": "yánjiū shèjì",
+    "pos": "名",
+    "vi": "thiết kế nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-02",
+    "word": "研究问题",
+    "pinyin": "yánjiū wèntí",
+    "pos": "名",
+    "vi": "câu hỏi nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-03",
+    "word": "研究假设",
+    "pinyin": "yánjiū jiǎshè",
+    "pos": "名",
+    "vi": "giả thuyết nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-04",
+    "word": "文献综述",
+    "pinyin": "wénxiàn zōngshù",
+    "pos": "名",
+    "vi": "tổng quan tài liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-05",
+    "word": "一手资料",
+    "pinyin": "yīshǒu zīliào",
+    "pos": "名",
+    "vi": "tư liệu sơ cấp",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-06",
+    "word": "二手资料",
+    "pinyin": "èrshǒu zīliào",
+    "pos": "名",
+    "vi": "tư liệu thứ cấp",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-07",
+    "word": "资料来源",
+    "pinyin": "zīliào láiyuán",
+    "pos": "名",
+    "vi": "nguồn tư liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-08",
+    "word": "数据采集",
+    "pinyin": "shùjù cǎijí",
+    "pos": "名",
+    "vi": "thu thập dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-09",
+    "word": "样本量",
+    "pinyin": "yàngběn liàng",
+    "pos": "名",
+    "vi": "cỡ mẫu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-10",
+    "word": "抽样方法",
+    "pinyin": "chōuyàng fāngfǎ",
+    "pos": "名",
+    "vi": "phương pháp chọn mẫu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-11",
+    "word": "问卷设计",
+    "pinyin": "wènjuàn shèjì",
+    "pos": "名",
+    "vi": "thiết kế bảng hỏi",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-12",
+    "word": "访谈提纲",
+    "pinyin": "fǎngtán tígāng",
+    "pos": "名",
+    "vi": "dàn ý phỏng vấn",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-13",
+    "word": "实地调查",
+    "pinyin": "shídì diàochá",
+    "pos": "名",
+    "vi": "điều tra thực địa",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-14",
+    "word": "参与观察",
+    "pinyin": "cānyǔ guānchá",
+    "pos": "名",
+    "vi": "quan sát tham dự",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-15",
+    "word": "定量研究",
+    "pinyin": "dìngliàng yánjiū",
+    "pos": "名",
+    "vi": "nghiên cứu định lượng",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-16",
+    "word": "定性研究",
+    "pinyin": "dìngxìng yánjiū",
+    "pos": "名",
+    "vi": "nghiên cứu định tính",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-17",
+    "word": "案例研究",
+    "pinyin": "ànlì yánjiū",
+    "pos": "名",
+    "vi": "nghiên cứu tình huống",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-18",
+    "word": "对照组",
+    "pinyin": "duìzhào zǔ",
+    "pos": "名",
+    "vi": "nhóm đối chứng",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-19",
+    "word": "变量",
+    "pinyin": "biànliàng",
+    "pos": "名",
+    "vi": "biến số",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-20",
+    "word": "自变量",
+    "pinyin": "zìbiànliàng",
+    "pos": "名",
+    "vi": "biến độc lập",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-21",
+    "word": "因变量",
+    "pinyin": "yīnbiànliàng",
+    "pos": "名",
+    "vi": "biến phụ thuộc",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-22",
+    "word": "相关性",
+    "pinyin": "xiāngguānxìng",
+    "pos": "名",
+    "vi": "tính tương quan",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-23",
+    "word": "因果性",
+    "pinyin": "yīnguǒxìng",
+    "pos": "名",
+    "vi": "tính nhân quả",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-24",
+    "word": "信度",
+    "pinyin": "xìndù",
+    "pos": "名",
+    "vi": "độ tin cậy",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-25",
+    "word": "效度",
+    "pinyin": "xiàodù",
+    "pos": "名",
+    "vi": "độ hiệu lực",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-26",
+    "word": "数据分析",
+    "pinyin": "shùjù fēnxī",
+    "pos": "名",
+    "vi": "phân tích dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-27",
+    "word": "描述统计",
+    "pinyin": "miáoshù tǒngjì",
+    "pos": "名",
+    "vi": "thống kê mô tả",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-28",
+    "word": "推断统计",
+    "pinyin": "tuīduàn tǒngjì",
+    "pos": "名",
+    "vi": "thống kê suy luận",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-29",
+    "word": "显著性",
+    "pinyin": "xiǎnzhùxìng",
+    "pos": "名",
+    "vi": "mức ý nghĩa thống kê",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-30",
+    "word": "平均值",
+    "pinyin": "píngjūnzhí",
+    "pos": "名",
+    "vi": "giá trị trung bình",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-31",
+    "word": "中位数",
+    "pinyin": "zhōngwèishù",
+    "pos": "名",
+    "vi": "trung vị",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-32",
+    "word": "标准差",
+    "pinyin": "biāozhǔnchā",
+    "pos": "名",
+    "vi": "độ lệch chuẩn",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-33",
+    "word": "图表",
+    "pinyin": "túbiǎo",
+    "pos": "名",
+    "vi": "biểu đồ và bảng",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-34",
+    "word": "数据来源",
+    "pinyin": "shùjù láiyuán",
+    "pos": "名",
+    "vi": "nguồn dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-35",
+    "word": "原始数据",
+    "pinyin": "yuánshǐ shùjù",
+    "pos": "名",
+    "vi": "dữ liệu thô",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-36",
+    "word": "数据清洗",
+    "pinyin": "shùjù qīngxǐ",
+    "pos": "名",
+    "vi": "làm sạch dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-37",
+    "word": "编码",
+    "pinyin": "biānmǎ",
+    "pos": "动",
+    "vi": "mã hóa",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-38",
+    "word": "分类",
+    "pinyin": "fēnlèi",
+    "pos": "动",
+    "vi": "phân loại",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-39",
+    "word": "归档",
+    "pinyin": "guīdǎng",
+    "pos": "动",
+    "vi": "lưu trữ hồ sơ",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-40",
+    "word": "检索",
+    "pinyin": "jiǎnsuǒ",
+    "pos": "动",
+    "vi": "tra cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-41",
+    "word": "资料库",
+    "pinyin": "zīliàokù",
+    "pos": "名",
+    "vi": "kho dữ liệu, nguồn tư liệu số",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-42",
+    "word": "关键词",
+    "pinyin": "guānjiàncí",
+    "pos": "名",
+    "vi": "từ khóa",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-43",
+    "word": "内容提要",
+    "pinyin": "nèiróng tíyào",
+    "pos": "名",
+    "vi": "tóm tắt nội dung",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Phân biệt với 摘要 (đề cương HSK 7–9 đã có)."
+   },
+   {
+    "id": "X41-44",
+    "word": "引言",
+    "pinyin": "yǐnyán",
+    "pos": "名",
+    "vi": "phần mở đầu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-45",
+    "word": "研究背景",
+    "pinyin": "yánjiū bèijǐng",
+    "pos": "名",
+    "vi": "bối cảnh nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-46",
+    "word": "研究目的",
+    "pinyin": "yánjiū mùdì",
+    "pos": "名",
+    "vi": "mục đích nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-47",
+    "word": "研究方法",
+    "pinyin": "yánjiū fāngfǎ",
+    "pos": "名",
+    "vi": "phương pháp nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-48",
+    "word": "研究结果",
+    "pinyin": "yánjiū jiéguǒ",
+    "pos": "名",
+    "vi": "kết quả nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-49",
+    "word": "讨论部分",
+    "pinyin": "tǎolùn bùfèn",
+    "pos": "名",
+    "vi": "phần thảo luận",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-50",
+    "word": "研究结论",
+    "pinyin": "yánjiū jiélùn",
+    "pos": "名",
+    "vi": "kết luận nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-51",
+    "word": "研究局限",
+    "pinyin": "yánjiū júxiàn",
+    "pos": "名",
+    "vi": "hạn chế của nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-52",
+    "word": "后续研究",
+    "pinyin": "hòuxù yánjiū",
+    "pos": "名",
+    "vi": "nghiên cứu tiếp theo",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-53",
+    "word": "参考文献",
+    "pinyin": "cānkǎo wénxiàn",
+    "pos": "名",
+    "vi": "tài liệu tham khảo",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-54",
+    "word": "引用格式",
+    "pinyin": "yǐnyòng géshì",
+    "pos": "名",
+    "vi": "định dạng trích dẫn",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-55",
+    "word": "直接引用",
+    "pinyin": "zhíjiē yǐnyòng",
+    "pos": "名",
+    "vi": "trích dẫn trực tiếp",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-56",
+    "word": "间接引用",
+    "pinyin": "jiànjiē yǐnyòng",
+    "pos": "名",
+    "vi": "trích dẫn gián tiếp",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-57",
+    "word": "转引",
+    "pinyin": "zhuǎnyǐn",
+    "pos": "动",
+    "vi": "trích dẫn qua nguồn khác",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-58",
+    "word": "剽窃",
+    "pinyin": "piāoqiè",
+    "pos": "动",
+    "vi": "đạo văn, sao chép",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-59",
+    "word": "学术规范",
+    "pinyin": "xuéshù guīfàn",
+    "pos": "名",
+    "vi": "quy phạm học thuật",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-60",
+    "word": "研究伦理",
+    "pinyin": "yánjiū lúnlǐ",
+    "pos": "名",
+    "vi": "đạo đức nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-61",
+    "word": "知情同意",
+    "pinyin": "zhīqíng tóngyì",
+    "pos": "名",
+    "vi": "đồng ý có hiểu biết",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-62",
+    "word": "匿名处理",
+    "pinyin": "nìmíng chǔlǐ",
+    "pos": "名",
+    "vi": "xử lý ẩn danh",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-63",
+    "word": "数据保护",
+    "pinyin": "shùjù bǎohù",
+    "pos": "名",
+    "vi": "bảo vệ dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-64",
+    "word": "同行评议",
+    "pinyin": "tóngháng píngyì",
+    "pos": "名",
+    "vi": "bình duyệt đồng nghiệp",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-65",
+    "word": "预印本",
+    "pinyin": "yùyìnběn",
+    "pos": "名",
+    "vi": "bản in trước",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-66",
+    "word": "学术期刊",
+    "pinyin": "xuéshù qīkān",
+    "pos": "名",
+    "vi": "tạp chí học thuật",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-67",
+    "word": "研究报告",
+    "pinyin": "yánjiū bàogào",
+    "pos": "名",
+    "vi": "báo cáo nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-68",
+    "word": "调研报告",
+    "pinyin": "diàoyán bàogào",
+    "pos": "名",
+    "vi": "báo cáo khảo sát",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-69",
+    "word": "进度安排",
+    "pinyin": "jìndù ānpái",
+    "pos": "名",
+    "vi": "sắp xếp tiến độ",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-70",
+    "word": "资料整理",
+    "pinyin": "zīliào zhěnglǐ",
+    "pos": "名",
+    "vi": "sắp xếp tư liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-71",
+    "word": "资料核实",
+    "pinyin": "zīliào héshí",
+    "pos": "名",
+    "vi": "kiểm chứng tư liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-72",
+    "word": "交叉验证",
+    "pinyin": "jiāochā yànzhèng",
+    "pos": "名",
+    "vi": "kiểm chứng chéo",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-73",
+    "word": "三角验证",
+    "pinyin": "sānjiǎo yànzhèng",
+    "pos": "名",
+    "vi": "tam giác hóa dữ liệu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-74",
+    "word": "理论框架",
+    "pinyin": "lǐlùn kuàngjià",
+    "pos": "名",
+    "vi": "khung lý thuyết",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-75",
+    "word": "概念界定",
+    "pinyin": "gàiniàn jièdìng",
+    "pos": "名",
+    "vi": "định nghĩa khái niệm",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-76",
+    "word": "操作定义",
+    "pinyin": "cāozuò dìngyì",
+    "pos": "名",
+    "vi": "định nghĩa thao tác",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-77",
+    "word": "研究空白",
+    "pinyin": "yánjiū kòngbái",
+    "pos": "名",
+    "vi": "khoảng trống nghiên cứu",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-78",
+    "word": "学术贡献",
+    "pinyin": "xuéshù gòngxiàn",
+    "pos": "名",
+    "vi": "đóng góp học thuật",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-79",
+    "word": "实践意义",
+    "pinyin": "shíjiàn yìyì",
+    "pos": "名",
+    "vi": "ý nghĩa thực tiễn",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X41-80",
+    "word": "文献管理",
+    "pinyin": "wénxiàn guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý tài liệu tham khảo",
+    "domain": "Nghiên cứu – tư liệu",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Dùng phần mềm trích dẫn để quản lý."
+   }
+  ],
+  "42": [
+   {
+    "id": "X42-01",
+    "word": "学术论证",
+    "pinyin": "xuéshù lùnzhèng",
+    "pos": "名",
+    "vi": "lập luận học thuật",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-02",
+    "word": "论证结构",
+    "pinyin": "lùnzhèng jiégòu",
+    "pos": "名",
+    "vi": "cấu trúc lập luận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-03",
+    "word": "中心论点",
+    "pinyin": "zhōngxīn lùndiǎn",
+    "pos": "名",
+    "vi": "luận điểm trung tâm",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-04",
+    "word": "分论点",
+    "pinyin": "fēn lùndiǎn",
+    "pos": "名",
+    "vi": "luận điểm phụ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-05",
+    "word": "论据",
+    "pinyin": "lùnjù",
+    "pos": "名",
+    "vi": "luận cứ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-06",
+    "word": "事实论据",
+    "pinyin": "shìshí lùnjù",
+    "pos": "名",
+    "vi": "luận cứ thực tế",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-07",
+    "word": "理论论据",
+    "pinyin": "lǐlùn lùnjù",
+    "pos": "名",
+    "vi": "luận cứ lý thuyết",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-08",
+    "word": "数据支撑",
+    "pinyin": "shùjù zhīchēng",
+    "pos": "名",
+    "vi": "sự hỗ trợ của dữ liệu",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-09",
+    "word": "例证",
+    "pinyin": "lìzhèng",
+    "pos": "名",
+    "vi": "ví dụ chứng minh",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-10",
+    "word": "反例",
+    "pinyin": "fǎnlì",
+    "pos": "名",
+    "vi": "phản ví dụ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-11",
+    "word": "推理过程",
+    "pinyin": "tuīlǐ guòchéng",
+    "pos": "名",
+    "vi": "quá trình suy luận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-12",
+    "word": "演绎推理",
+    "pinyin": "yǎnyì tuīlǐ",
+    "pos": "名",
+    "vi": "suy luận diễn dịch",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-13",
+    "word": "归纳推理",
+    "pinyin": "guīnà tuīlǐ",
+    "pos": "名",
+    "vi": "suy luận quy nạp",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-14",
+    "word": "类比推理",
+    "pinyin": "lèibǐ tuīlǐ",
+    "pos": "名",
+    "vi": "suy luận loại suy",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-15",
+    "word": "因果推理",
+    "pinyin": "yīnguǒ tuīlǐ",
+    "pos": "名",
+    "vi": "suy luận nhân quả",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-16",
+    "word": "前提",
+    "pinyin": "qiántí",
+    "pos": "名",
+    "vi": "tiền đề",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-17",
+    "word": "大前提",
+    "pinyin": "dà qiántí",
+    "pos": "名",
+    "vi": "đại tiền đề",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-18",
+    "word": "小前提",
+    "pinyin": "xiǎo qiántí",
+    "pos": "名",
+    "vi": "tiểu tiền đề",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-19",
+    "word": "有效性",
+    "pinyin": "yǒuxiàoxìng",
+    "pos": "名",
+    "vi": "tính hiệu lực",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-20",
+    "word": "充分性",
+    "pinyin": "chōngfènxìng",
+    "pos": "名",
+    "vi": "tính đầy đủ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-21",
+    "word": "必要性",
+    "pinyin": "bìyàoxìng",
+    "pos": "名",
+    "vi": "tính cần thiết",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-22",
+    "word": "自洽",
+    "pinyin": "zìqià",
+    "pos": "形",
+    "vi": "tự nhất quán",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-23",
+    "word": "严谨性",
+    "pinyin": "yánjǐnxìng",
+    "pos": "名",
+    "vi": "tính chặt chẽ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-24",
+    "word": "逻辑漏洞",
+    "pinyin": "luójí lòudòng",
+    "pos": "名",
+    "vi": "lỗ hổng logic",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-25",
+    "word": "逻辑链条",
+    "pinyin": "luójí liàntiáo",
+    "pos": "名",
+    "vi": "chuỗi logic",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-26",
+    "word": "以偏概全",
+    "pinyin": "yǐpiāngàiquán",
+    "pos": "动",
+    "vi": "khái quát vội vàng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ, ngắt 2+2."
+   },
+   {
+    "id": "X42-27",
+    "word": "偷换概念",
+    "pinyin": "tōuhuàn gàiniàn",
+    "pos": "动",
+    "vi": "đánh tráo khái niệm",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-28",
+    "word": "循环论证",
+    "pinyin": "xúnhuán lùnzhèng",
+    "pos": "名",
+    "vi": "lập luận vòng tròn",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-29",
+    "word": "诉诸权威",
+    "pinyin": "sùzhū quánwēi",
+    "pos": "动",
+    "vi": "viện dẫn uy quyền",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": "Ngụy biện dựa vào uy tín thay vì lý lẽ."
+   },
+   {
+    "id": "X42-30",
+    "word": "诉诸情感",
+    "pinyin": "sùzhū qínggǎn",
+    "pos": "动",
+    "vi": "đánh vào cảm xúc",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-31",
+    "word": "稻草人谬误",
+    "pinyin": "dàocǎorén miùwù",
+    "pos": "名",
+    "vi": "ngụy biện bù nhìn rơm",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-32",
+    "word": "滑坡谬误",
+    "pinyin": "huápō miùwù",
+    "pos": "名",
+    "vi": "ngụy biện dốc trượt",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-33",
+    "word": "人身攻击",
+    "pinyin": "rénshēn gōngjī",
+    "pos": "名",
+    "vi": "công kích cá nhân",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-34",
+    "word": "双重标准",
+    "pinyin": "shuāngchóng biāozhǔn",
+    "pos": "名",
+    "vi": "tiêu chuẩn kép",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-35",
+    "word": "幸存者偏差",
+    "pinyin": "xìngcúnzhě piānchā",
+    "pos": "名",
+    "vi": "thiên lệch người sống sót",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-36",
+    "word": "确认偏误",
+    "pinyin": "quèrèn piānwù",
+    "pos": "名",
+    "vi": "thiên lệch xác nhận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-37",
+    "word": "样本偏差",
+    "pinyin": "yàngběn piānchā",
+    "pos": "名",
+    "vi": "thiên lệch mẫu",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-38",
+    "word": "选择性引用",
+    "pinyin": "xuǎnzéxìng yǐnyòng",
+    "pos": "名",
+    "vi": "trích dẫn chọn lọc",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-39",
+    "word": "曲解",
+    "pinyin": "qūjiě",
+    "pos": "动",
+    "vi": "xuyên tạc, bóp méo ý",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ, ngắt 2+2."
+   },
+   {
+    "id": "X42-40",
+    "word": "夸大其词",
+    "pinyin": "kuādà qící",
+    "pos": "动",
+    "vi": "phóng đại",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-41",
+    "word": "驳论",
+    "pinyin": "bólùn",
+    "pos": "名",
+    "vi": "phản biện",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-42",
+    "word": "立论",
+    "pinyin": "lìlùn",
+    "pos": "名",
+    "vi": "lập luận xây dựng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Đối lập với 驳论."
+   },
+   {
+    "id": "X42-43",
+    "word": "论证充分",
+    "pinyin": "lùnzhèng chōngfèn",
+    "pos": "形",
+    "vi": "lập luận đầy đủ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-44",
+    "word": "观点明确",
+    "pinyin": "guāndiǎn míngquè",
+    "pos": "形",
+    "vi": "quan điểm rõ ràng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-45",
+    "word": "立场",
+    "pinyin": "lìchǎng",
+    "pos": "名",
+    "vi": "lập trường",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-46",
+    "word": "假设检验",
+    "pinyin": "jiǎshè jiǎnyàn",
+    "pos": "名",
+    "vi": "kiểm định giả thuyết",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-47",
+    "word": "可证伪性",
+    "pinyin": "kězhèngwěixìng",
+    "pos": "名",
+    "vi": "tính khả phủ chứng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-48",
+    "word": "反证法",
+    "pinyin": "fǎnzhèngfǎ",
+    "pos": "名",
+    "vi": "phương pháp phản chứng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-49",
+    "word": "归谬法",
+    "pinyin": "guīmiùfǎ",
+    "pos": "名",
+    "vi": "phương pháp đưa đến phi lý",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-50",
+    "word": "辩证思维",
+    "pinyin": "biànzhèng sīwéi",
+    "pos": "名",
+    "vi": "tư duy biện chứng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-51",
+    "word": "批判性思维",
+    "pinyin": "pīpànxìng sīwéi",
+    "pos": "名",
+    "vi": "tư duy phản biện",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-52",
+    "word": "学术争论",
+    "pinyin": "xuéshù zhēnglùn",
+    "pos": "名",
+    "vi": "tranh luận học thuật",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-53",
+    "word": "学术共识",
+    "pinyin": "xuéshù gòngshí",
+    "pos": "名",
+    "vi": "đồng thuận học thuật",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-54",
+    "word": "争议问题",
+    "pinyin": "zhēngyì wèntí",
+    "pos": "名",
+    "vi": "vấn đề tranh cãi",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-55",
+    "word": "局限条件",
+    "pinyin": "júxiàn tiáojiàn",
+    "pos": "名",
+    "vi": "điều kiện hạn chế",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-56",
+    "word": "适用范围",
+    "pinyin": "shìyòng fànwéi",
+    "pos": "名",
+    "vi": "phạm vi áp dụng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-57",
+    "word": "边界条件",
+    "pinyin": "biānjiè tiáojiàn",
+    "pos": "名",
+    "vi": "điều kiện biên",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-58",
+    "word": "结论强度",
+    "pinyin": "jiélùn qiángdù",
+    "pos": "名",
+    "vi": "độ mạnh của kết luận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-59",
+    "word": "证据等级",
+    "pinyin": "zhèngjù děngjí",
+    "pos": "名",
+    "vi": "cấp độ chứng cứ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-60",
+    "word": "一手证据",
+    "pinyin": "yīshǒu zhèngjù",
+    "pos": "名",
+    "vi": "chứng cứ sơ cấp",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-61",
+    "word": "间接证据",
+    "pinyin": "jiànjiē zhèngjù",
+    "pos": "名",
+    "vi": "chứng cứ gián tiếp",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-62",
+    "word": "反方",
+    "pinyin": "fǎnfāng",
+    "pos": "名",
+    "vi": "bên phản đối",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-63",
+    "word": "正方",
+    "pinyin": "zhèngfāng",
+    "pos": "名",
+    "vi": "bên ủng hộ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-64",
+    "word": "质询",
+    "pinyin": "zhìxún",
+    "pos": "动",
+    "vi": "chất vấn",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-65",
+    "word": "答复",
+    "pinyin": "dáfù",
+    "pos": "动",
+    "vi": "trả lời, hồi đáp",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-66",
+    "word": "屈从",
+    "pinyin": "qūcóng",
+    "pos": "动",
+    "vi": "khuất phục, nhượng bộ trước áp lực",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-67",
+    "word": "折中",
+    "pinyin": "zhézhōng",
+    "pos": "动",
+    "vi": "dung hòa",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-68",
+    "word": "说服力",
+    "pinyin": "shuōfúlì",
+    "pos": "名",
+    "vi": "sức thuyết phục",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-69",
+    "word": "可信度",
+    "pinyin": "kěxìndù",
+    "pos": "名",
+    "vi": "độ tin cậy",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-70",
+    "word": "论证负担",
+    "pinyin": "lùnzhèng fùdān",
+    "pos": "名",
+    "vi": "nghĩa vụ chứng minh",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-71",
+    "word": "证据责任",
+    "pinyin": "zhèngjù zérèn",
+    "pos": "名",
+    "vi": "trách nhiệm chứng cứ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-72",
+    "word": "逻辑谬误",
+    "pinyin": "luójí miùwù",
+    "pos": "名",
+    "vi": "ngụy biện logic",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-73",
+    "word": "谬误",
+    "pinyin": "miùwù",
+    "pos": "名",
+    "vi": "ngụy biện, sai lầm logic",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-74",
+    "word": "偏颇",
+    "pinyin": "piānpō",
+    "pos": "名",
+    "vi": "thiên lệch, không công bằng",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-75",
+    "word": "客观性",
+    "pinyin": "kèguānxìng",
+    "pos": "名",
+    "vi": "tính khách quan",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-76",
+    "word": "主观性",
+    "pinyin": "zhǔguānxìng",
+    "pos": "名",
+    "vi": "tính chủ quan",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-77",
+    "word": "学术诚信",
+    "pinyin": "xuéshù chéngxìn",
+    "pos": "名",
+    "vi": "liêm chính học thuật",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-78",
+    "word": "论证质量",
+    "pinyin": "lùnzhèng zhìliàng",
+    "pos": "名",
+    "vi": "chất lượng lập luận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-79",
+    "word": "严密论证",
+    "pinyin": "yánmì lùnzhèng",
+    "pos": "名",
+    "vi": "lập luận chặt chẽ",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X42-80",
+    "word": "论辩",
+    "pinyin": "lùnbiàn",
+    "pos": "动",
+    "vi": "tranh biện, biện luận",
+    "domain": "Lập luận học thuật",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ],
+  "43": [
+   {
+    "id": "X43-01",
+    "word": "演讲结构",
+    "pinyin": "yǎnjiǎng jiégòu",
+    "pos": "名",
+    "vi": "cấu trúc bài thuyết trình",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-02",
+    "word": "开篇",
+    "pinyin": "kāipiān",
+    "pos": "名",
+    "vi": "phần mở đầu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-03",
+    "word": "结束语",
+    "pinyin": "jiéshùyǔ",
+    "pos": "名",
+    "vi": "lời kết",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-04",
+    "word": "中心思想",
+    "pinyin": "zhōngxīn sīxiǎng",
+    "pos": "名",
+    "vi": "tư tưởng trung tâm",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-05",
+    "word": "逻辑顺序",
+    "pinyin": "luójí shùnxù",
+    "pos": "名",
+    "vi": "trình tự logic",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-06",
+    "word": "时间顺序",
+    "pinyin": "shíjiān shùnxù",
+    "pos": "名",
+    "vi": "trình tự thời gian",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-07",
+    "word": "空间顺序",
+    "pinyin": "kōngjiān shùnxù",
+    "pos": "名",
+    "vi": "trình tự không gian",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-08",
+    "word": "过渡句",
+    "pinyin": "guòdù jù",
+    "pos": "名",
+    "vi": "câu chuyển ý",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-09",
+    "word": "过渡词",
+    "pinyin": "guòdù cí",
+    "pos": "名",
+    "vi": "từ chuyển ý",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-10",
+    "word": "重点突出",
+    "pinyin": "zhòngdiǎn tūchū",
+    "pos": "形",
+    "vi": "trọng tâm nổi bật",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-11",
+    "word": "层层递进",
+    "pinyin": "céngcéng dìjìn",
+    "pos": "动",
+    "vi": "tiến dần từng lớp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ, ngắt 2+2."
+   },
+   {
+    "id": "X43-12",
+    "word": "举例说明",
+    "pinyin": "jǔlì shuōmíng",
+    "pos": "动",
+    "vi": "nêu ví dụ minh họa",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-13",
+    "word": "数据展示",
+    "pinyin": "shùjù zhǎnshì",
+    "pos": "名",
+    "vi": "trình bày dữ liệu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-14",
+    "word": "图表设计",
+    "pinyin": "túbiǎo shèjì",
+    "pos": "名",
+    "vi": "thiết kế biểu đồ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-15",
+    "word": "幻灯片",
+    "pinyin": "huàndēngpiàn",
+    "pos": "名",
+    "vi": "slide trình chiếu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Đọc huàn, không phải huán."
+   },
+   {
+    "id": "X43-16",
+    "word": "内容框架",
+    "pinyin": "nèiróng kuàngjià",
+    "pos": "名",
+    "vi": "khung nội dung",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-17",
+    "word": "讲稿",
+    "pinyin": "jiǎnggǎo",
+    "pos": "名",
+    "vi": "bản thảo bài nói",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-18",
+    "word": "排练",
+    "pinyin": "páiliàn",
+    "pos": "动",
+    "vi": "luyện tập",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Trong ngữ cảnh thuyết trình: chạy thử."
+   },
+   {
+    "id": "X43-19",
+    "word": "语速",
+    "pinyin": "yǔsù",
+    "pos": "名",
+    "vi": "tốc độ nói",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-20",
+    "word": "音量",
+    "pinyin": "yīnliàng",
+    "pos": "名",
+    "vi": "âm lượng",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-21",
+    "word": "停歇",
+    "pinyin": "tíngxiē",
+    "pos": "动",
+    "vi": "dừng nghỉ, ngắt",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-22",
+    "word": "重音",
+    "pinyin": "zhòngyīn",
+    "pos": "名",
+    "vi": "trọng âm",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-23",
+    "word": "语调",
+    "pinyin": "yǔdiào",
+    "pos": "名",
+    "vi": "ngữ điệu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-24",
+    "word": "眼神交流",
+    "pinyin": "yǎnshén jiāoliú",
+    "pos": "名",
+    "vi": "giao tiếp bằng ánh mắt",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-25",
+    "word": "肢体语言",
+    "pinyin": "zhītǐ yǔyán",
+    "pos": "名",
+    "vi": "ngôn ngữ cơ thể",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-26",
+    "word": "手势",
+    "pinyin": "shǒushì",
+    "pos": "名",
+    "vi": "cử chỉ tay",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-27",
+    "word": "站姿",
+    "pinyin": "zhànzī",
+    "pos": "名",
+    "vi": "tư thế đứng",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-28",
+    "word": "舞台表现",
+    "pinyin": "wǔtái biǎoxiàn",
+    "pos": "名",
+    "vi": "phong thái trên sân khấu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-29",
+    "word": "紧张情绪",
+    "pinyin": "jǐnzhāng qíngxù",
+    "pos": "名",
+    "vi": "cảm xúc hồi hộp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-30",
+    "word": "临场发挥",
+    "pinyin": "línchǎng fāhuī",
+    "pos": "动",
+    "vi": "thể hiện tại chỗ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-31",
+    "word": "控场",
+    "pinyin": "kòngchǎng",
+    "pos": "动",
+    "vi": "kiểm soát hội trường",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-32",
+    "word": "互动环节",
+    "pinyin": "hùdòng huánjié",
+    "pos": "名",
+    "vi": "phần tương tác",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-33",
+    "word": "提问环节",
+    "pinyin": "tíwèn huánjié",
+    "pos": "名",
+    "vi": "phần hỏi đáp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-34",
+    "word": "现场提问",
+    "pinyin": "xiànchǎng tíwèn",
+    "pos": "名",
+    "vi": "hỏi tại chỗ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-35",
+    "word": "即兴回答",
+    "pinyin": "jíxìng huídá",
+    "pos": "动",
+    "vi": "trả lời ứng tác",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-36",
+    "word": "盘问",
+    "pinyin": "pánwèn",
+    "pos": "动",
+    "vi": "hỏi vặn, tra hỏi",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-37",
+    "word": "阐明",
+    "pinyin": "chǎnmíng",
+    "pos": "动",
+    "vi": "làm sáng tỏ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-38",
+    "word": "重复要点",
+    "pinyin": "chóngfù yàodiǎn",
+    "pos": "动",
+    "vi": "nhắc lại ý chính",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-39",
+    "word": "总结陈词",
+    "pinyin": "zǒngjié chéncí",
+    "pos": "名",
+    "vi": "lời tổng kết",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-40",
+    "word": "反馈意见",
+    "pinyin": "fǎnkuì yìjiàn",
+    "pos": "名",
+    "vi": "ý kiến phản hồi",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-41",
+    "word": "建设性",
+    "pinyin": "jiànshèxìng",
+    "pos": "形",
+    "vi": "tính xây dựng",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-42",
+    "word": "专业性",
+    "pinyin": "zhuānyèxìng",
+    "pos": "名",
+    "vi": "tính chuyên nghiệp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-43",
+    "word": "说服技巧",
+    "pinyin": "shuōfú jìqiǎo",
+    "pos": "名",
+    "vi": "kỹ năng thuyết phục",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-44",
+    "word": "开场吸引",
+    "pinyin": "kāichǎng xīyǐn",
+    "pos": "动",
+    "vi": "thu hút ngay phần mở đầu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-45",
+    "word": "结尾呼应",
+    "pinyin": "jiéwěi hūyìng",
+    "pos": "动",
+    "vi": "kết bài hô ứng mở bài",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-46",
+    "word": "演讲焦虑",
+    "pinyin": "yǎnjiǎng jiāolǜ",
+    "pos": "名",
+    "vi": "lo âu khi thuyết trình",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-47",
+    "word": "深呼吸",
+    "pinyin": "shēnhūxī",
+    "pos": "动",
+    "vi": "hít thở sâu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-48",
+    "word": "目光接触",
+    "pinyin": "mùguāng jiēchù",
+    "pos": "名",
+    "vi": "tiếp xúc ánh mắt",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-49",
+    "word": "听众分析",
+    "pinyin": "tīngzhòng fēnxī",
+    "pos": "名",
+    "vi": "phân tích người nghe",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-50",
+    "word": "受众需求",
+    "pinyin": "shòuzhòng xūqiú",
+    "pos": "名",
+    "vi": "nhu cầu người nghe",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-51",
+    "word": "信息密度",
+    "pinyin": "xìnxī mìdù",
+    "pos": "名",
+    "vi": "mật độ thông tin",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-52",
+    "word": "通俗易懂",
+    "pinyin": "tōngsú yìdǒng",
+    "pos": "形",
+    "vi": "dễ hiểu, phổ thông",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-53",
+    "word": "专业术语",
+    "pinyin": "zhuānyè shùyǔ",
+    "pos": "名",
+    "vi": "thuật ngữ chuyên môn",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-54",
+    "word": "解释说明",
+    "pinyin": "jiěshì shuōmíng",
+    "pos": "动",
+    "vi": "giải thích",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-55",
+    "word": "类比说明",
+    "pinyin": "lèibǐ shuōmíng",
+    "pos": "动",
+    "vi": "giải thích bằng loại suy",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-56",
+    "word": "故事引入",
+    "pinyin": "gùshì yǐnrù",
+    "pos": "动",
+    "vi": "dẫn dắt bằng câu chuyện",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-57",
+    "word": "问答技巧",
+    "pinyin": "wèndá jìqiǎo",
+    "pos": "名",
+    "vi": "kỹ năng hỏi đáp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-58",
+    "word": "异议处理",
+    "pinyin": "yìyì chǔlǐ",
+    "pos": "名",
+    "vi": "xử lý ý kiến phản đối",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-59",
+    "word": "时间控制",
+    "pinyin": "shíjiān kòngzhì",
+    "pos": "名",
+    "vi": "kiểm soát thời gian",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-60",
+    "word": "超时",
+    "pinyin": "chāoshí",
+    "pos": "动",
+    "vi": "quá giờ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-61",
+    "word": "提前结束",
+    "pinyin": "tíqián jiéshù",
+    "pos": "动",
+    "vi": "kết thúc sớm",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-62",
+    "word": "会议发言",
+    "pinyin": "huìyì fāyán",
+    "pos": "名",
+    "vi": "phát biểu tại hội nghị",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-63",
+    "word": "汇报工作",
+    "pinyin": "huìbào gōngzuò",
+    "pos": "动",
+    "vi": "báo cáo công việc",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-64",
+    "word": "述职报告",
+    "pinyin": "shùzhí bàogào",
+    "pos": "名",
+    "vi": "báo cáo công tác",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-65",
+    "word": "项目汇报",
+    "pinyin": "xiàngmù huìbào",
+    "pos": "名",
+    "vi": "báo cáo dự án",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-66",
+    "word": "演示文稿",
+    "pinyin": "yǎnshì wéngǎo",
+    "pos": "名",
+    "vi": "bài trình chiếu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-67",
+    "word": "讲稿备注",
+    "pinyin": "jiǎnggǎo bèizhù",
+    "pos": "名",
+    "vi": "ghi chú cho bài nói",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-68",
+    "word": "逻辑清晰",
+    "pinyin": "luójí qīngxī",
+    "pos": "形",
+    "vi": "logic rõ ràng",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-69",
+    "word": "条理分明",
+    "pinyin": "tiáolǐ fēnmíng",
+    "pos": "形",
+    "vi": "mạch lạc rõ ràng",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-70",
+    "word": "言简意赅",
+    "pinyin": "yánjiǎn yìgāi",
+    "pos": "形",
+    "vi": "lời ít ý đủ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ, ngắt 2+2."
+   },
+   {
+    "id": "X43-71",
+    "word": "深入浅出",
+    "pinyin": "shēnrù qiǎnchū",
+    "pos": "形",
+    "vi": "sâu sắc mà dễ hiểu",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": "Thành ngữ, ngắt 2+2."
+   },
+   {
+    "id": "X43-72",
+    "word": "感染力",
+    "pinyin": "gǎnrǎnlì",
+    "pos": "名",
+    "vi": "sức lay động",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-73",
+    "word": "亲切感",
+    "pinyin": "qīnqiègǎn",
+    "pos": "名",
+    "vi": "cảm giác gần gũi",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-74",
+    "word": "职业形象",
+    "pinyin": "zhíyè xíngxiàng",
+    "pos": "名",
+    "vi": "hình ảnh nghề nghiệp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-75",
+    "word": "商务礼仪",
+    "pinyin": "shāngwù lǐyí",
+    "pos": "名",
+    "vi": "lễ nghi thương mại",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-76",
+    "word": "倾听技巧",
+    "pinyin": "qīngtīng jìqiǎo",
+    "pos": "名",
+    "vi": "kỹ năng lắng nghe",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-77",
+    "word": "非语言沟通",
+    "pinyin": "fēiyǔyán gōutōng",
+    "pos": "名",
+    "vi": "giao tiếp phi ngôn ngữ",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-78",
+    "word": "双向沟通",
+    "pinyin": "shuāngxiàng gōutōng",
+    "pos": "名",
+    "vi": "giao tiếp hai chiều",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-79",
+    "word": "沟通障碍",
+    "pinyin": "gōutōng zhàng'ài",
+    "pos": "名",
+    "vi": "rào cản giao tiếp",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X43-80",
+    "word": "有效沟通",
+    "pinyin": "yǒuxiào gōutōng",
+    "pos": "名",
+    "vi": "giao tiếp hiệu quả",
+    "domain": "Thuyết trình – giao tiếp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ],
+  "44": [
+   {
+    "id": "X44-01",
+    "word": "研讨会",
+    "pinyin": "yántǎohuì",
+    "pos": "名",
+    "vi": "hội thảo",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-02",
+    "word": "学术会议",
+    "pinyin": "xuéshù huìyì",
+    "pos": "名",
+    "vi": "hội nghị học thuật",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-03",
+    "word": "会议议程",
+    "pinyin": "huìyì yìchéng",
+    "pos": "名",
+    "vi": "chương trình hội nghị",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-04",
+    "word": "主持人",
+    "pinyin": "zhǔchírén",
+    "pos": "名",
+    "vi": "người chủ trì",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-05",
+    "word": "发言者",
+    "pinyin": "fāyánzhě",
+    "pos": "名",
+    "vi": "người phát biểu",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-06",
+    "word": "与会者",
+    "pinyin": "yùhuìzhě",
+    "pos": "名",
+    "vi": "người tham dự",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-07",
+    "word": "开幕致辞",
+    "pinyin": "kāimù zhìcí",
+    "pos": "名",
+    "vi": "lời khai mạc",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-08",
+    "word": "主题报告",
+    "pinyin": "zhǔtí bàogào",
+    "pos": "名",
+    "vi": "báo cáo chuyên đề",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-09",
+    "word": "分组讨论",
+    "pinyin": "fēnzǔ tǎolùn",
+    "pos": "名",
+    "vi": "thảo luận nhóm",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-10",
+    "word": "圆桌会议",
+    "pinyin": "yuánzhuō huìyì",
+    "pos": "名",
+    "vi": "hội nghị bàn tròn",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-11",
+    "word": "自由讨论",
+    "pinyin": "zìyóu tǎolùn",
+    "pos": "名",
+    "vi": "thảo luận tự do",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-12",
+    "word": "发言权",
+    "pinyin": "fāyánquán",
+    "pos": "名",
+    "vi": "quyền phát biểu",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-13",
+    "word": "投票",
+    "pinyin": "tóupiào",
+    "pos": "动",
+    "vi": "bỏ phiếu",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-14",
+    "word": "多数票",
+    "pinyin": "duōshù piào",
+    "pos": "名",
+    "vi": "đa số phiếu",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-15",
+    "word": "全体同意",
+    "pinyin": "quántǐ tóngyì",
+    "pos": "名",
+    "vi": "nhất trí toàn thể",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-16",
+    "word": "会议纪要",
+    "pinyin": "huìyì jìyào",
+    "pos": "名",
+    "vi": "biên bản họp",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-17",
+    "word": "后续跟进",
+    "pinyin": "hòuxù gēnjìn",
+    "pos": "动",
+    "vi": "theo dõi tiếp theo",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-18",
+    "word": "谈判桌",
+    "pinyin": "tánpàn zhuō",
+    "pos": "名",
+    "vi": "bàn đàm phán",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-19",
+    "word": "谈判双方",
+    "pinyin": "tánpàn shuāngfāng",
+    "pos": "名",
+    "vi": "hai bên đàm phán",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-20",
+    "word": "谈判目标",
+    "pinyin": "tánpàn mùbiāo",
+    "pos": "名",
+    "vi": "mục tiêu đàm phán",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-21",
+    "word": "下限",
+    "pinyin": "xiàxiàn",
+    "pos": "名",
+    "vi": "giới hạn dưới",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-22",
+    "word": "让步空间",
+    "pinyin": "ràngbù kōngjiān",
+    "pos": "名",
+    "vi": "dư địa nhượng bộ",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-23",
+    "word": "交换条件",
+    "pinyin": "jiāohuàn tiáojiàn",
+    "pos": "名",
+    "vi": "điều kiện trao đổi",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-24",
+    "word": "砝码",
+    "pinyin": "fǎmǎ",
+    "pos": "名",
+    "vi": "quả cân, con bài thương lượng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-25",
+    "word": "利益诉求",
+    "pinyin": "lìyì sùqiú",
+    "pos": "名",
+    "vi": "lợi ích và yêu cầu",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-26",
+    "word": "核心利益",
+    "pinyin": "héxīn lìyì",
+    "pos": "名",
+    "vi": "lợi ích cốt lõi",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-27",
+    "word": "共同利益",
+    "pinyin": "gòngtóng lìyì",
+    "pos": "名",
+    "vi": "lợi ích chung",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-28",
+    "word": "互利",
+    "pinyin": "hùlì",
+    "pos": "形",
+    "vi": "cùng có lợi",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-29",
+    "word": "零和博弈",
+    "pinyin": "línghé bóyì",
+    "pos": "名",
+    "vi": "trò chơi tổng bằng không",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-30",
+    "word": "僵持",
+    "pinyin": "jiāngchí",
+    "pos": "名",
+    "vi": "giằng co bế tắc",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-31",
+    "word": "破局",
+    "pinyin": "pòjú",
+    "pos": "动",
+    "vi": "phá thế bế tắc",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-32",
+    "word": "调解人",
+    "pinyin": "tiáojiěrén",
+    "pos": "名",
+    "vi": "người hòa giải",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-33",
+    "word": "第三方",
+    "pinyin": "dìsān fāng",
+    "pos": "名",
+    "vi": "bên thứ ba",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-34",
+    "word": "斡旋",
+    "pinyin": "wòxuán",
+    "pos": "动",
+    "vi": "trung gian hòa giải",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-35",
+    "word": "妥协方案",
+    "pinyin": "tuǒxié fāng'àn",
+    "pos": "名",
+    "vi": "phương án thỏa hiệp",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-36",
+    "word": "折中办法",
+    "pinyin": "zhézhōng bànfǎ",
+    "pos": "名",
+    "vi": "biện pháp dung hòa",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-37",
+    "word": "附加条件",
+    "pinyin": "fùjiā tiáojiàn",
+    "pos": "名",
+    "vi": "điều kiện kèm theo",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-38",
+    "word": "保留意见",
+    "pinyin": "bǎoliú yìjiàn",
+    "pos": "名",
+    "vi": "bảo lưu ý kiến",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-39",
+    "word": "达成一致",
+    "pinyin": "dáchéng yīzhì",
+    "pos": "动",
+    "vi": "đạt nhất trí",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-40",
+    "word": "签署协议",
+    "pinyin": "qiānshǔ xiéyì",
+    "pos": "动",
+    "vi": "ký thỏa thuận",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-41",
+    "word": "口头承诺",
+    "pinyin": "kǒutóu chéngnuò",
+    "pos": "名",
+    "vi": "cam kết miệng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-42",
+    "word": "书面确认",
+    "pinyin": "shūmiàn quèrèn",
+    "pos": "名",
+    "vi": "xác nhận bằng văn bản",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-43",
+    "word": "履约",
+    "pinyin": "lǚyuē",
+    "pos": "动",
+    "vi": "thực hiện hợp đồng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-44",
+    "word": "失信",
+    "pinyin": "shīxìn",
+    "pos": "动",
+    "vi": "mất tín nhiệm",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-45",
+    "word": "冲突管理",
+    "pinyin": "chōngtū guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý xung đột",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-46",
+    "word": "情绪管理",
+    "pinyin": "qíngxù guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý cảm xúc",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-47",
+    "word": "倾听",
+    "pinyin": "qīngtīng",
+    "pos": "动",
+    "vi": "lắng nghe",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-48",
+    "word": "复述",
+    "pinyin": "fùshù",
+    "pos": "动",
+    "vi": "diễn đạt lại",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-49",
+    "word": "澄清问题",
+    "pinyin": "chéngqīng wèntí",
+    "pos": "动",
+    "vi": "làm rõ vấn đề",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-50",
+    "word": "开放式提问",
+    "pinyin": "kāifàngshì tíwèn",
+    "pos": "名",
+    "vi": "câu hỏi mở",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-51",
+    "word": "封闭式提问",
+    "pinyin": "fēngbìshì tíwèn",
+    "pos": "名",
+    "vi": "câu hỏi đóng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-52",
+    "word": "换位思考",
+    "pinyin": "huànwèi sīkǎo",
+    "pos": "动",
+    "vi": "đặt mình vào vị trí khác",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-53",
+    "word": "共同点",
+    "pinyin": "gòngtóngdiǎn",
+    "pos": "名",
+    "vi": "điểm chung",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-54",
+    "word": "分歧点",
+    "pinyin": "fēnqídiǎn",
+    "pos": "名",
+    "vi": "điểm bất đồng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-55",
+    "word": "优先级",
+    "pinyin": "yōuxiānjí",
+    "pos": "名",
+    "vi": "mức ưu tiên",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-56",
+    "word": "备选方案",
+    "pinyin": "bèixuǎn fāng'àn",
+    "pos": "名",
+    "vi": "phương án dự phòng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-57",
+    "word": "风险评估",
+    "pinyin": "fēngxiǎn pínggū",
+    "pos": "名",
+    "vi": "đánh giá rủi ro",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-58",
+    "word": "谈判策略",
+    "pinyin": "tánpàn cèlüè",
+    "pos": "名",
+    "vi": "chiến lược đàm phán",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-59",
+    "word": "时间压力",
+    "pinyin": "shíjiān yālì",
+    "pos": "名",
+    "vi": "áp lực thời gian",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-60",
+    "word": "信息不对称",
+    "pinyin": "xìnxī bù duìchèn",
+    "pos": "名",
+    "vi": "bất đối xứng thông tin",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-61",
+    "word": "议价能力",
+    "pinyin": "yìjià nénglì",
+    "pos": "名",
+    "vi": "năng lực mặc cả",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-62",
+    "word": "合作意向",
+    "pinyin": "hézuò yìxiàng",
+    "pos": "名",
+    "vi": "ý định hợp tác",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-63",
+    "word": "意向书",
+    "pinyin": "yìxiàngshū",
+    "pos": "名",
+    "vi": "thư ngỏ ý",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-64",
+    "word": "备忘记录",
+    "pinyin": "bèiwàng jìlù",
+    "pos": "名",
+    "vi": "bản ghi nhớ",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-65",
+    "word": "框架协议",
+    "pinyin": "kuàngjià xiéyì",
+    "pos": "名",
+    "vi": "thỏa thuận khung",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-66",
+    "word": "执行细节",
+    "pinyin": "zhíxíng xìjié",
+    "pos": "名",
+    "vi": "chi tiết thực hiện",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-67",
+    "word": "责任分工",
+    "pinyin": "zérèn fēngōng",
+    "pos": "名",
+    "vi": "phân công trách nhiệm",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-68",
+    "word": "时间表",
+    "pinyin": "shíjiānbiǎo",
+    "pos": "名",
+    "vi": "lịch trình",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-69",
+    "word": "阶段性成果",
+    "pinyin": "jiēduànxìng chéngguǒ",
+    "pos": "名",
+    "vi": "kết quả từng giai đoạn",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-70",
+    "word": "复盘",
+    "pinyin": "fùpán",
+    "pos": "动",
+    "vi": "rà soát lại sau việc",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-71",
+    "word": "经验总结",
+    "pinyin": "jīngyàn zǒngjié",
+    "pos": "名",
+    "vi": "tổng kết kinh nghiệm",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-72",
+    "word": "会议效率",
+    "pinyin": "huìyì xiàolǜ",
+    "pos": "名",
+    "vi": "hiệu quả hội họp",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-73",
+    "word": "议程设置",
+    "pinyin": "yìchéng shèzhì",
+    "pos": "名",
+    "vi": "thiết lập chương trình nghị sự",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-74",
+    "word": "议程项目",
+    "pinyin": "yìchéng xiàngmù",
+    "pos": "名",
+    "vi": "mục trong chương trình nghị sự",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-75",
+    "word": "提案",
+    "pinyin": "tí'àn",
+    "pos": "名",
+    "vi": "đề án",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-76",
+    "word": "动议",
+    "pinyin": "dòngyì",
+    "pos": "名",
+    "vi": "động nghị",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-77",
+    "word": "附议",
+    "pinyin": "fùyì",
+    "pos": "动",
+    "vi": "tán thành động nghị",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-78",
+    "word": "反对票",
+    "pinyin": "fǎnduì piào",
+    "pos": "动",
+    "vi": "phiếu phản đối",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-79",
+    "word": "弃权票",
+    "pinyin": "qìquán piào",
+    "pos": "动",
+    "vi": "phiếu trắng",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X44-80",
+    "word": "共识文件",
+    "pinyin": "gòngshí wénjiàn",
+    "pos": "名",
+    "vi": "văn kiện đồng thuận",
+    "domain": "Hội thảo – đàm phán",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ],
+  "45": [
+   {
+    "id": "X45-01",
+    "word": "综合项目",
+    "pinyin": "zōnghé xiàngmù",
+    "pos": "名",
+    "vi": "dự án tổng hợp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-02",
+    "word": "选题",
+    "pinyin": "xuǎntí",
+    "pos": "动",
+    "vi": "chọn đề tài",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-03",
+    "word": "选题意义",
+    "pinyin": "xuǎntí yìyì",
+    "pos": "名",
+    "vi": "ý nghĩa đề tài",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-04",
+    "word": "研究价值",
+    "pinyin": "yánjiū jiàzhí",
+    "pos": "名",
+    "vi": "giá trị nghiên cứu",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-05",
+    "word": "可行性",
+    "pinyin": "kěxíngxìng",
+    "pos": "名",
+    "vi": "tính khả thi",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-06",
+    "word": "开题报告",
+    "pinyin": "kāití bàogào",
+    "pos": "名",
+    "vi": "báo cáo mở đề tài",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-07",
+    "word": "开题答辩",
+    "pinyin": "kāití dábiàn",
+    "pos": "名",
+    "vi": "bảo vệ đề cương",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-08",
+    "word": "中期检查",
+    "pinyin": "zhōngqī jiǎnchá",
+    "pos": "名",
+    "vi": "kiểm tra giữa kỳ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-09",
+    "word": "结项报告",
+    "pinyin": "jiéxiàng bàogào",
+    "pos": "名",
+    "vi": "báo cáo kết thúc dự án",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-10",
+    "word": "项目计划书",
+    "pinyin": "xiàngmù jìhuàshū",
+    "pos": "名",
+    "vi": "bản kế hoạch dự án",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-11",
+    "word": "项目目标",
+    "pinyin": "xiàngmù mùbiāo",
+    "pos": "名",
+    "vi": "mục tiêu dự án",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-12",
+    "word": "项目范围",
+    "pinyin": "xiàngmù fànwéi",
+    "pos": "名",
+    "vi": "phạm vi dự án",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-13",
+    "word": "阶段目标",
+    "pinyin": "jiēduàn mùbiāo",
+    "pos": "名",
+    "vi": "mục tiêu giai đoạn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-14",
+    "word": "任务分解",
+    "pinyin": "rènwu fēnjiě",
+    "pos": "名",
+    "vi": "phân rã nhiệm vụ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-15",
+    "word": "团队协作",
+    "pinyin": "tuánduì xiézuò",
+    "pos": "名",
+    "vi": "hợp tác nhóm",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-16",
+    "word": "角色分工",
+    "pinyin": "juésè fēngōng",
+    "pos": "名",
+    "vi": "phân vai",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-17",
+    "word": "负责人",
+    "pinyin": "fùzérén",
+    "pos": "名",
+    "vi": "người phụ trách",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-18",
+    "word": "指导教师",
+    "pinyin": "zhǐdǎo jiàoshī",
+    "pos": "名",
+    "vi": "giáo viên hướng dẫn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-19",
+    "word": "评审委员会",
+    "pinyin": "píngshěn wěiyuánhuì",
+    "pos": "名",
+    "vi": "hội đồng đánh giá",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-20",
+    "word": "答辩委员会",
+    "pinyin": "dábiàn wěiyuánhuì",
+    "pos": "名",
+    "vi": "hội đồng bảo vệ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-21",
+    "word": "答辩陈述",
+    "pinyin": "dábiàn chénshù",
+    "pos": "名",
+    "vi": "phần trình bày bảo vệ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-22",
+    "word": "答辩提纲",
+    "pinyin": "dábiàn tígāng",
+    "pos": "名",
+    "vi": "dàn ý bảo vệ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-23",
+    "word": "评审意见",
+    "pinyin": "píngshěn yìjiàn",
+    "pos": "名",
+    "vi": "ý kiến đánh giá",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-24",
+    "word": "修改意见",
+    "pinyin": "xiūgǎi yìjiàn",
+    "pos": "名",
+    "vi": "ý kiến sửa đổi",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-25",
+    "word": "终稿",
+    "pinyin": "zhōnggǎo",
+    "pos": "名",
+    "vi": "bản cuối",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-26",
+    "word": "提交期限",
+    "pinyin": "tíjiāo qīxiàn",
+    "pos": "名",
+    "vi": "hạn nộp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-27",
+    "word": "项目成果",
+    "pinyin": "xiàngmù chéngguǒ",
+    "pos": "名",
+    "vi": "kết quả dự án",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-28",
+    "word": "研究成果",
+    "pinyin": "yánjiū chéngguǒ",
+    "pos": "名",
+    "vi": "thành quả nghiên cứu",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-29",
+    "word": "实践成果",
+    "pinyin": "shíjiàn chéngguǒ",
+    "pos": "名",
+    "vi": "kết quả thực tiễn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-30",
+    "word": "创新点",
+    "pinyin": "chuàngxīndiǎn",
+    "pos": "名",
+    "vi": "điểm mới",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-31",
+    "word": "研究不足",
+    "pinyin": "yánjiū bùzú",
+    "pos": "名",
+    "vi": "thiếu sót của nghiên cứu",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-32",
+    "word": "改进方向",
+    "pinyin": "gǎijìn fāngxiàng",
+    "pos": "名",
+    "vi": "hướng cải thiện",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-33",
+    "word": "未来展望",
+    "pinyin": "wèilái zhǎnwàng",
+    "pos": "名",
+    "vi": "triển vọng tương lai",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-34",
+    "word": "应用前景",
+    "pinyin": "yìngyòng qiánjǐng",
+    "pos": "名",
+    "vi": "triển vọng ứng dụng",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-35",
+    "word": "推广价值",
+    "pinyin": "tuīguǎng jiàzhí",
+    "pos": "名",
+    "vi": "giá trị nhân rộng",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-36",
+    "word": "社会效益",
+    "pinyin": "shèhuì xiàoyì",
+    "pos": "名",
+    "vi": "hiệu ích xã hội",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-37",
+    "word": "经济效益",
+    "pinyin": "jīngjì xiàoyì",
+    "pos": "名",
+    "vi": "hiệu quả kinh tế",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-38",
+    "word": "成本预算",
+    "pinyin": "chéngběn yùsuàn",
+    "pos": "名",
+    "vi": "dự toán chi phí",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-39",
+    "word": "资源分配",
+    "pinyin": "zīyuán fēnpèi",
+    "pos": "名",
+    "vi": "phân bổ nguồn lực",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-40",
+    "word": "进度控制",
+    "pinyin": "jìndù kòngzhì",
+    "pos": "名",
+    "vi": "kiểm soát tiến độ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-41",
+    "word": "质量控制",
+    "pinyin": "zhìliàng kòngzhì",
+    "pos": "名",
+    "vi": "kiểm soát chất lượng",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-42",
+    "word": "风险应对",
+    "pinyin": "fēngxiǎn yìngduì",
+    "pos": "名",
+    "vi": "ứng phó rủi ro",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-43",
+    "word": "应急预案",
+    "pinyin": "yìngjí yù'àn",
+    "pos": "名",
+    "vi": "phương án khẩn cấp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-44",
+    "word": "沟通机制",
+    "pinyin": "gōutōng jīzhì",
+    "pos": "名",
+    "vi": "cơ chế giao tiếp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-45",
+    "word": "汇报制度",
+    "pinyin": "huìbào zhìdù",
+    "pos": "名",
+    "vi": "chế độ báo cáo",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-46",
+    "word": "阶段汇报",
+    "pinyin": "jiēduàn huìbào",
+    "pos": "名",
+    "vi": "báo cáo giai đoạn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-47",
+    "word": "数据汇总",
+    "pinyin": "shùjù huìzǒng",
+    "pos": "名",
+    "vi": "tổng hợp dữ liệu",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-48",
+    "word": "结论提炼",
+    "pinyin": "jiélùn tíliàn",
+    "pos": "名",
+    "vi": "đúc kết kết luận",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-49",
+    "word": "观点整合",
+    "pinyin": "guāndiǎn zhěnghé",
+    "pos": "名",
+    "vi": "tích hợp quan điểm",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-50",
+    "word": "文献支撑",
+    "pinyin": "wénxiàn zhīchēng",
+    "pos": "名",
+    "vi": "sự hỗ trợ của tài liệu",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-51",
+    "word": "实证分析",
+    "pinyin": "shízhèng fēnxī",
+    "pos": "名",
+    "vi": "phân tích thực chứng",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-52",
+    "word": "案例分析",
+    "pinyin": "ànlì fēnxī",
+    "pos": "名",
+    "vi": "phân tích tình huống",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-53",
+    "word": "对比分析",
+    "pinyin": "duìbǐ fēnxī",
+    "pos": "名",
+    "vi": "phân tích so sánh",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-54",
+    "word": "综合评估",
+    "pinyin": "zōnghé pínggū",
+    "pos": "名",
+    "vi": "đánh giá tổng hợp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-55",
+    "word": "学术表达",
+    "pinyin": "xuéshù biǎodá",
+    "pos": "名",
+    "vi": "diễn đạt học thuật",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-56",
+    "word": "书面报告",
+    "pinyin": "shūmiàn bàogào",
+    "pos": "名",
+    "vi": "báo cáo bằng văn bản",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-57",
+    "word": "口头汇报",
+    "pinyin": "kǒutóu huìbào",
+    "pos": "名",
+    "vi": "báo cáo miệng",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-58",
+    "word": "答辩技巧",
+    "pinyin": "dábiàn jìqiǎo",
+    "pos": "名",
+    "vi": "kỹ năng bảo vệ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-59",
+    "word": "提问应对",
+    "pinyin": "tíwèn yìngduì",
+    "pos": "名",
+    "vi": "ứng phó câu hỏi",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-60",
+    "word": "专家提问",
+    "pinyin": "zhuānjiā tíwèn",
+    "pos": "名",
+    "vi": "chuyên gia đặt câu hỏi",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-61",
+    "word": "论证完整",
+    "pinyin": "lùnzhèng wánzhěng",
+    "pos": "形",
+    "vi": "lập luận trọn vẹn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-62",
+    "word": "逻辑严密",
+    "pinyin": "luójí yánmì",
+    "pos": "形",
+    "vi": "logic chặt chẽ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-63",
+    "word": "结构完整",
+    "pinyin": "jiégòu wánzhěng",
+    "pos": "形",
+    "vi": "kết cấu đầy đủ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-64",
+    "word": "格式规范",
+    "pinyin": "géshì guīfàn",
+    "pos": "名",
+    "vi": "định dạng chuẩn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-65",
+    "word": "引用规范",
+    "pinyin": "yǐnyòng guīfàn",
+    "pos": "名",
+    "vi": "quy chuẩn trích dẫn",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-66",
+    "word": "伦理审查",
+    "pinyin": "lúnlǐ shěnchá",
+    "pos": "名",
+    "vi": "thẩm định đạo đức",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-67",
+    "word": "团队合作",
+    "pinyin": "tuánduì hézuò",
+    "pos": "名",
+    "vi": "hợp tác nhóm",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-68",
+    "word": "个人贡献",
+    "pinyin": "gèrén gòngxiàn",
+    "pos": "名",
+    "vi": "đóng góp cá nhân",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-69",
+    "word": "分工协作",
+    "pinyin": "fēngōng xiézuò",
+    "pos": "名",
+    "vi": "phân công phối hợp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-70",
+    "word": "时间管理",
+    "pinyin": "shíjiān guǎnlǐ",
+    "pos": "名",
+    "vi": "quản lý thời gian",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-71",
+    "word": "压力应对",
+    "pinyin": "yālì yìngduì",
+    "pos": "名",
+    "vi": "ứng phó áp lực",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-72",
+    "word": "自我反思",
+    "pinyin": "zìwǒ fǎnsī",
+    "pos": "名",
+    "vi": "tự phản tư",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-73",
+    "word": "学习收获",
+    "pinyin": "xuéxí shōuhuò",
+    "pos": "名",
+    "vi": "thu hoạch học tập",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-74",
+    "word": "能力提升",
+    "pinyin": "nénglì tíshēng",
+    "pos": "名",
+    "vi": "nâng cao năng lực",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-75",
+    "word": "综合能力",
+    "pinyin": "zōnghé nénglì",
+    "pos": "名",
+    "vi": "năng lực tổng hợp",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-76",
+    "word": "语言能力",
+    "pinyin": "yǔyán nénglì",
+    "pos": "名",
+    "vi": "năng lực ngôn ngữ",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-77",
+    "word": "跨文化交际",
+    "pinyin": "kuà wénhuà jiāojì",
+    "pos": "名",
+    "vi": "giao tiếp liên văn hóa",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "TERMONLINE"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-78",
+    "word": "学术写作",
+    "pinyin": "xuéshù xiězuò",
+    "pos": "名",
+    "vi": "viết học thuật",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-79",
+    "word": "独立思考",
+    "pinyin": "dúlì sīkǎo",
+    "pos": "名",
+    "vi": "tư duy độc lập",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   },
+   {
+    "id": "X45-80",
+    "word": "终身学习",
+    "pinyin": "zhōngshēn xuéxí",
+    "pos": "名",
+    "vi": "học tập suốt đời",
+    "domain": "Dự án tổng hợp",
+    "source": [
+     "XDHY7"
+    ],
+    "note": ""
+   }
+  ]
+ }
+}

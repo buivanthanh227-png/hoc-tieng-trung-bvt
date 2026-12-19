@@ -1,0 +1,427 @@
+{
+ "n": 37,
+ "phase": 3,
+ "title": "气候变化与人类的适应",
+ "vi": "Biến đổi khí hậu và sự thích ứng của con người",
+ "theme": "Khí hậu toàn cầu · phát thải · năng lượng tái tạo · rủi ro thiên tai · thích ứng và giảm thiểu",
+ "domains": [
+  "气候",
+  "环境",
+  "能源"
+ ],
+ "keyWords": [
+  "气候变化",
+  "碳中和",
+  "温室气体",
+  "可再生能源",
+  "极端天气",
+  "生态保护"
+ ],
+ "grammarIds": [
+  575,
+  576,
+  577
+ ],
+ "vocabularyIds": [
+  "10050",
+  "9979",
+  "9879",
+  "9550",
+  "9545",
+  "9344",
+  "9171",
+  "8986",
+  "8979",
+  "8978",
+  "8976",
+  "8903",
+  "8902",
+  "8864",
+  "8757",
+  "8592",
+  "8513",
+  "10793",
+  "10726",
+  "10228",
+  "10132",
+  "10025",
+  "9992",
+  "9976",
+  "9858",
+  "9826",
+  "9801",
+  "9763",
+  "9352",
+  "9318",
+  "9273",
+  "9185",
+  "9184",
+  "9165",
+  "8946",
+  "8904",
+  "8897",
+  "8866",
+  "8732",
+  "8367",
+  "8142",
+  "8067",
+  "7080",
+  "7040",
+  "6690",
+  "6510",
+  "6357",
+  "6352",
+  "5520",
+  "10795",
+  "10540",
+  "10534",
+  "10395",
+  "10276",
+  "10197",
+  "10182",
+  "10167",
+  "10087",
+  "10013",
+  "9269",
+  "8596",
+  "7902",
+  "7591",
+  "7552",
+  "7243",
+  "7078",
+  "6929",
+  "10908",
+  "10338",
+  "9086",
+  "8096",
+  "7837",
+  "9671",
+  "8298",
+  "8300",
+  "8305",
+  "8311",
+  "8312",
+  "8318",
+  "8323",
+  "8374",
+  "8379",
+  "8395",
+  "8422",
+  "8424"
+ ],
+ "goals": [
+  "Giải thích chuỗi nhân quả từ phát thải khí nhà kính đến biến đổi khí hậu bằng cấu trúc 连……都……，更不用说……了。",
+  "Đọc hiểu bài phân tích về thích ứng và giảm thiểu ở một thành phố ven biển.",
+  "Phân biệt 适应 (thích ứng) với 减缓 (giảm thiểu) qua tình huống cụ thể.",
+  "Viết bản đề xuất 240–290 chữ về kế hoạch thích ứng khí hậu cho thành phố ven biển.",
+  "Thảo luận có phản biện về chia sẻ trách nhiệm giữa cá nhân, doanh nghiệp và chính phủ."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“降”",
+   "note": "降 đọc jiàng trong 下降、降温、降水 (giảm); đọc xiáng trong 投降 (đầu hàng). Câu dưới đây dùng jiàng.",
+   "zh": "沿海城市夏季气温上升，冬季降温的幅度却在缩小。",
+   "vi": "Nhiệt độ mùa hè ở thành phố ven biển tăng, trong khi mức giảm nhiệt độ mùa đông lại thu hẹp."
+  },
+  {
+   "term": "多音字“处”",
+   "note": "处 đọc chǔ khi là động từ (处理, 处于), đọc chù khi chỉ nơi chốn (到处, 住处). Câu dưới đây dùng cả hai âm.",
+   "zh": "处理极端天气的风险，需要到处都有预警。",
+   "vi": "Xử lý rủi ro thời tiết cực đoan cần có cảnh báo ở khắp nơi."
+  },
+  {
+   "term": "“一”的变调",
+   "note": "一 đọc yí trước thanh 4 (一旦 yídàn), đọc yì trước thanh 1, 2, 3 (一连 yìlián). Không đọc yī trong hai trường hợp này.",
+   "zh": "一旦海平面继续上升，一连串问题就会出现。",
+   "vi": "Một khi mực nước biển tiếp tục dâng, một loạt vấn đề sẽ xuất hiện."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "规划局会议：加高海堤，还是给水让路",
+   "lines": [
+    [
+     "规划师",
+     "按现在的排放趋势，本世纪末海平面可能上升半米以上。连老城区的排水系统都撑不住，更不用说新建的滨海片区了。",
+     "Theo xu hướng phát thải hiện nay, cuối thế kỷ này mực nước biển có thể dâng hơn nửa mét. Ngay hệ thống thoát nước khu phố cũ cũng không chịu nổi, huống hồ khu ven biển mới xây."
+    ],
+    [
+     "局长",
+     "加高海堤是最直接的办法。",
+     "Nâng cao đê biển là cách trực tiếp nhất."
+    ],
+    [
+     "生态学家",
+     "加高堤坝尚且要花几十亿，何况它只能挡住水，挡不住地面下沉。",
+     "Nâng cao đê đã tốn hàng tỷ, huống chi nó chỉ chặn được nước, không chặn được đất lún."
+    ],
+    [
+     "规划师",
+     "所以我建议退堤还滩：把最外侧一公里让给湿地。",
+     "Vì vậy tôi đề nghị lùi đê trả bãi: nhường một ki-lô-mét ngoài cùng cho đất ngập nước."
+    ],
+    [
+     "财政官员",
+     "让出去的地，地价损失谁来承担？",
+     "Đất nhường ra, thiệt hại giá đất ai chịu?"
+    ],
+    [
+     "生态学家",
+     "湿地能削减风暴潮，这笔账要算进去。连保险费都会下降，更不用说长期的维护成本了。",
+     "Đất ngập nước giảm được nước dâng do bão, khoản này phải tính vào. Ngay phí bảo hiểm cũng giảm, huống hồ chi phí bảo trì dài hạn."
+    ],
+    [
+     "局长",
+     "那就做两套方案，把成本和风险都摆出来再定。",
+     "Vậy làm hai phương án, đưa cả chi phí và rủi ro ra rồi quyết."
+    ]
+   ]
+  },
+  {
+   "title": "企业座谈会：减排的成本谁来付",
+   "lines": [
+    [
+     "企业家",
+     "我们厂刚完成技改，再减排就得换整条生产线。",
+     "Nhà máy chúng tôi vừa cải tạo kỹ thuật, giảm phát thải nữa thì phải thay cả dây chuyền."
+    ],
+    [
+     "环保部门",
+     "排放标准明年起收紧，这不是商量，是底线。",
+     "Tiêu chuẩn phát thải siết từ năm sau, đây không phải thương lượng, mà là giới hạn."
+    ],
+    [
+     "企业家",
+     "标准提高，成本就上去，产品还怎么竞争？",
+     "Tiêu chuẩn nâng, chi phí tăng, sản phẩm còn cạnh tranh thế nào?"
+    ],
+    [
+     "经济学家",
+     "成本确实会转移。但连上游的能源企业都在转型，更不用说下游的制造环节了。",
+     "Chi phí đúng là sẽ chuyển dịch. Nhưng ngay doanh nghiệp năng lượng thượng nguồn cũng đang chuyển đổi, huống hồ khâu sản xuất hạ nguồn."
+    ],
+    [
+     "企业家",
+     "那政府能不能给过渡期？",
+     "Vậy chính phủ có thể cho giai đoạn chuyển tiếp không?"
+    ],
+    [
+     "环保部门",
+     "可以给三年，但每年必须公开排放数据，接受第三方核查。",
+     "Có thể cho ba năm, nhưng mỗi năm phải công khai dữ liệu phát thải, chịu bên thứ ba thẩm tra."
+    ],
+    [
+     "经济学家",
+     "公开数据，一来能防止偷排，二来能引导绿色采购，三来能降低融资成本。",
+     "Công khai dữ liệu, một là ngăn xả trộm, hai là dẫn dắt mua sắm xanh, ba là giảm chi phí huy động vốn."
+    ]
+   ]
+  },
+  {
+   "title": "家庭晚餐：低碳生活是不是作秀",
+   "lines": [
+    [
+     "女儿",
+     "同学说我自带水杯是作秀。",
+     "Bạn học nói con tự mang cốc là làm màu."
+    ],
+    [
+     "父亲",
+     "一个人的水杯改变不了气候。",
+     "Cốc của một người không thay đổi được khí hậu."
+    ],
+    [
+     "母亲",
+     "但连水杯都不肯带，更不用说改变出行方式了。",
+     "Nhưng ngay cốc cũng không chịu mang, huống hồ thay đổi cách đi lại."
+    ],
+    [
+     "女儿",
+     "那到底有用吗？",
+     "Vậy rốt cuộc có ích không?"
+    ],
+    [
+     "母亲",
+     "单看一个人，作用很小；连成一片，就能推动企业改包装。",
+     "Nhìn một người thì tác dụng rất nhỏ; nối thành một khối thì đẩy được doanh nghiệp đổi bao bì."
+    ],
+    [
+     "父亲",
+     "这么说，个人的选择和制度是互相推的。",
+     "Nói vậy, lựa chọn cá nhân và thể chế đẩy nhau cùng tiến."
+    ],
+    [
+     "女儿",
+     "那我明天继续带，还要拉上班长。",
+     "Vậy mai con tiếp tục mang, còn rủ cả lớp trưởng."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市气象局通报：过去十年，本市年平均气温上升零点六摄氏度，极端高温日数由每年七天增加到十五天。为应对风险，市政府已建成三级预警系统，并在低洼片区加装排水泵站。气象局提醒，高温期间老人和户外工作者应减少午后外出，社区要开放避暑点。",
+  "vi": "Sở khí tượng thành phố thông báo: mười năm qua, nhiệt độ trung bình năm của thành phố tăng 0,6 độ C, số ngày nắng nóng cực đoan tăng từ bảy ngày lên mười lăm ngày mỗi năm. Để ứng phó rủi ro, chính quyền thành phố đã xây hệ thống cảnh báo ba cấp và lắp thêm trạm bơm thoát nước ở các khu trũng. Sở khí tượng nhắc nhở, trong thời gian nắng nóng, người già và người lao động ngoài trời nên hạn chế ra ngoài buổi chiều, cộng đồng cần mở điểm tránh nóng.",
+  "question": "Mười năm qua, số ngày nắng nóng cực đoan của thành phố thay đổi thế nào?",
+  "options": [
+   "Từ bảy ngày tăng lên mười lăm ngày",
+   "Từ mười lăm ngày giảm còn bảy ngày",
+   "Gần như không thay đổi"
+  ],
+  "answer": 0,
+  "why": "Bản tin nêu rõ: số ngày nắng nóng cực đoan tăng từ bảy ngày lên mười lăm ngày mỗi năm."
+ },
+ "reading": {
+  "title": "适应不是认输",
+  "zh": "谈气候变化，人们先想到减排：少烧煤、多用可再生能源、提高能效。这当然重要，但减排管的是未来，而已经发生的变化必须面对。沿海城市要防海水倒灌，农业要换耐旱品种，城市要重排排水系统——这些叫适应。有人把适应理解成认输，好像一修海堤就等于放弃减排。其实两者是一件事的两面：减排决定风险有多大，适应决定我们扛不扛得住。更值得警惕的是“帮倒忙的适应”：为了防涝把河道全部硬化，结果洪水更快地冲向下游；为了保水源大量抽取地下水，反而加速地面沉降。适应不是修得越多越好，而是要先算清楚风险落在谁身上。低收入社区往往住在低洼处，预警再及时，没有车、没有假，也走不了。所以真正的适应方案，必须把最脆弱的人放在第一行，而不是最后一页。",
+  "vi": "Nói về biến đổi khí hậu, người ta nghĩ trước đến giảm phát thải: đốt ít than, dùng nhiều năng lượng tái tạo, nâng cao hiệu suất. Điều này dĩ nhiên quan trọng, nhưng giảm phát thải quản lý tương lai, còn những thay đổi đã xảy ra thì phải đối mặt. Thành phố ven biển phải chống nước biển tràn, nông nghiệp phải đổi giống chịu hạn, đô thị phải làm lại hệ thống thoát nước — đó gọi là thích ứng. Có người hiểu thích ứng là bỏ cuộc, như thể hễ xây đê là từ bỏ giảm phát thải. Thật ra hai việc là hai mặt của một vấn đề: giảm phát thải quyết định rủi ro lớn đến đâu, thích ứng quyết định ta có chịu nổi hay không. Đáng cảnh giác hơn là “thích ứng giúp ngược”: để chống ngập mà cứng hóa toàn bộ sông ngòi, kết quả lũ lao xuống hạ lưu nhanh hơn; để giữ nguồn nước mà hút nước ngầm ồ ạt, lại càng làm đất lún nhanh. Thích ứng không phải xây càng nhiều càng tốt, mà trước hết phải tính rõ rủi ro rơi vào ai. Cộng đồng thu nhập thấp thường sống ở nơi trũng, cảnh báo có kịp thời mà không có xe, không có ngày nghỉ thì cũng không đi được. Vì vậy phương án thích ứng thật sự phải đặt người dễ bị tổn thương nhất ở dòng đầu tiên, chứ không phải trang cuối cùng."
+ },
+ "recall": [
+  [
+   "biến đổi khí hậu",
+   "气候变化"
+  ],
+  [
+   "trung hòa carbon",
+   "碳中和"
+  ],
+  [
+   "khí nhà kính",
+   "温室气体"
+  ],
+  [
+   "thời tiết cực đoan",
+   "极端天气"
+  ],
+  [
+   "hệ thống cảnh báo sớm",
+   "预警系统"
+  ]
+ ],
+ "quiz": [
+  [
+   "Bài đọc phân biệt hai việc gì?",
+   [
+    "Giảm phát thải và thích ứng",
+    "Trồng rừng và đốt than",
+    "Dự báo và cứu hộ"
+   ],
+   0,
+   "Bài đọc mở đầu bằng giảm phát thải rồi chuyển sang thích ứng."
+  ],
+  [
+   "“帮倒忙的适应” trong bài là gì?",
+   [
+    "Biện pháp thích ứng gây hại thêm",
+    "Cách gọi khác của giảm phát thải",
+    "Hình thức tuyên truyền"
+   ],
+   0,
+   "Bài nêu ví dụ cứng hóa toàn bộ sông ngòi và hút nước ngầm."
+  ],
+  [
+   "Vì sao phải đặt người dễ bị tổn thương lên đầu?",
+   [
+    "Họ thường sống ở nơi trũng, khó tự sơ tán",
+    "Họ có nhiều tiền hơn",
+    "Họ không cần cảnh báo"
+   ],
+   0,
+   "Bài đọc nêu rõ điều này ở cuối."
+  ],
+  [
+   "Điền từ: 减排决定风险有多大，适应决定我们___。",
+   [
+    "扛不扛得住",
+    "赚不赚钱",
+    "说不说得出"
+   ],
+   0,
+   "Đây là câu đối lập trung tâm của bài."
+  ],
+  [
+   "Theo bài, thích ứng tốt trước hết phải làm gì?",
+   [
+    "Tính rõ rủi ro rơi vào ai",
+    "Xây càng nhiều càng tốt",
+    "Chờ dữ liệu hoàn hảo"
+   ],
+   0,
+   "Bài đọc nhấn mạnh thứ tự ưu tiên."
+  ]
+ ],
+ "writing": [
+  "气",
+  "候",
+  "排",
+  "放",
+  "适",
+  "应"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为一座沿海城市提出气候适应方案：风险、优先人群、三项措施、资金来源。",
+  "requirements": [
+   "Nêu hai rủi ro cụ thể",
+   "Xác định nhóm ưu tiên",
+   "Ba biện pháp khác loại",
+   "Có nguồn kinh phí rõ ràng"
+  ],
+  "outline": [
+   "Rủi ro: nước biển dâng, mưa lớn gây ngập",
+   "Ưu tiên: cư dân vùng trũng, người già, lao động ngoài trời",
+   "Giải pháp: đê mềm, hồ điều hòa ngầm, cảnh báo ba cấp",
+   "Kinh phí: ngân sách thành phố và quỹ khí hậu",
+   "Giám sát: công bố dữ liệu hằng năm"
+  ],
+  "modelZh": "本市面临两类风险：一是海平面上升导致海水倒灌，二是短时强降雨造成内涝。连新建片区的排水系统都按旧标准设计，更不用说二十年前建成的老城区了。为此，方案把低洼社区、独居老人和户外工作者列为优先人群。措施有三：其一，把最外侧一公里退为湿地，用软岸代替硬堤；其二，在三个易涝片区修建地下蓄水池，暴雨时暂存雨水；其三，完善三级预警，预警信息必须送到每一户，而不是只发在网站上。资金方面，市财政承担六成，其余申请国家和国际气候基金。方案实施后，每年公布积水点和受灾户数，接受公众监督。",
+  "modelVi": "Thành phố này đối mặt hai loại rủi ro: một là nước biển dâng khiến nước biển tràn vào, hai là mưa lớn ngắn giờ gây ngập nội đô. Ngay hệ thống thoát nước khu mới cũng thiết kế theo tiêu chuẩn cũ, huống hồ khu phố cũ xây từ hai mươi năm trước. Vì vậy, phương án đặt cộng đồng trũng, người già sống một mình và lao động ngoài trời vào nhóm ưu tiên. Biện pháp có ba: thứ nhất, lùi một ki-lô-mét ngoài cùng thành đất ngập nước, dùng bờ mềm thay đê cứng; thứ hai, xây hồ chứa ngầm ở ba khu dễ ngập, tạm giữ nước mưa khi mưa lớn; thứ ba, hoàn thiện cảnh báo ba cấp, thông tin cảnh báo phải đến từng hộ, không chỉ đăng trên website. Về kinh phí, ngân sách thành phố chịu sáu phần, phần còn lại xin quỹ khí hậu quốc gia và quốc tế. Sau khi triển khai, hằng năm công bố số điểm ngập và số hộ bị ảnh hưởng để công chúng giám sát.",
+  "criteria": [
+   "Có hai rủi ro khác loại",
+   "Có nhóm ưu tiên rõ",
+   "Ba biện pháp không trùng nhau",
+   "Có tỉ lệ kinh phí",
+   "Dùng đúng 连……都……，更不用说……了"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "连最富的国家都难以独自承担气候变化的代价，更不用说小岛屿国家了。",
+   "vi": "Ngay cả quốc gia giàu nhất cũng khó tự mình gánh chịu cái giá của biến đổi khí hậu, huống hồ các quốc đảo nhỏ.",
+   "notes": [
+    "“连……都……，更不用说……了” dịch “ngay cả… cũng…, huống hồ…”.",
+    "“难以独自承担” dịch “khó tự mình gánh chịu”.",
+    "“代价” ở đây là “cái giá”, không phải “chi phí” thuần túy.",
+    "Giữ “quốc đảo nhỏ” cho 小岛屿国家."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Thích ứng không phải là bỏ cuộc, mà là chuẩn bị cho những thay đổi đã không thể tránh.",
+   "zh": "适应不是放弃，而是为已经无法避免的变化做准备。",
+   "notes": [
+    "“không phải… mà là…” dịch 不是……而是…….",
+    "“bỏ cuộc” dịch 放弃.",
+    "“đã không thể tránh” dịch 已经无法避免.",
+    "Giữ thì hiện tại vì đây là định nghĩa."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“减排成本应由谁承担”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "排放",
+   "责任",
+   "成本",
+   "公平",
+   "过渡期"
+  ],
+  "modelZh": "我的立场是：成本应按排放量和支付能力共同分担。第一，历史排放多的企业享受了增长红利，理应多承担治理费用。第二，低收入家庭连电费上涨都难以承受，更不用说为减排额外付费，因此需要补贴。反过来看，如果一律按人头分摊，结果会是富人几乎无感、穷人负担加重。所以我提出一个条件：任何分摊方案都必须公开计算方法，并设置三年过渡期。",
+  "modelVi": "Lập trường của tôi là: chi phí phải chia theo lượng phát thải và khả năng chi trả. Thứ nhất, doanh nghiệp phát thải nhiều trong lịch sử đã hưởng lợi từ tăng trưởng, đương nhiên phải chịu nhiều chi phí xử lý hơn. Thứ hai, hộ thu nhập thấp ngay tiền điện tăng cũng khó chịu, huống hồ trả thêm cho giảm phát thải, nên cần trợ cấp. Nhìn ngược lại, nếu chia đều theo đầu người, kết quả sẽ là người giàu gần như không cảm nhận, người nghèo thêm nặng. Vì vậy tôi nêu một điều kiện: mọi phương án chia đều phải công khai cách tính và có giai đoạn chuyển tiếp ba năm.",
+  "criteria": [
+   "Lập trường hai tầng rõ",
+   "Hai lý do độc lập",
+   "Có phản ví dụ chia đều",
+   "Có điều kiện công khai và 3 năm",
+   "Dùng đúng 连……都……，更不用说……了"
+  ]
+ }
+}

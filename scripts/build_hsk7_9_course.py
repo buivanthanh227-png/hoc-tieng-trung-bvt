@@ -71,6 +71,47 @@ def load_glosses():
     return by_word, by_id
 
 
+def load_supplemental():
+    """Authored topical vocabulary outside the CTI HSK 7-9 band, each with a source."""
+    path = os.path.join(CONTENT, 'extra-vocabulary.json')
+    data = read_json(path)
+    sources = data['sources']
+    by_lesson, seen_ids, seen_words = {}, {}, {}
+    for lesson_key, items in data['lessons'].items():
+        number = int(lesson_key)
+        rows = []
+        for item in items:
+            for field in ('id', 'word', 'pinyin', 'pos', 'vi', 'domain'):
+                if not item.get(field):
+                    raise SystemExit(f'supplemental {item.get("id")} is missing {field}')
+            if not item.get('source'):
+                raise SystemExit(f'supplemental {item["id"]} has no source')
+            for code in item['source']:
+                if code not in sources:
+                    raise SystemExit(f'supplemental {item["id"]} cites unknown source {code}')
+            if item['id'] in seen_ids:
+                raise SystemExit(f'duplicate supplemental id {item["id"]}')
+            if item['word'] in seen_words:
+                raise SystemExit(f'duplicate supplemental word {item["word"]}')
+            seen_ids[item['id']] = number
+            seen_words[item['word']] = number
+            rows.append({
+                'id': item['id'],
+                'word': item['word'],
+                'headword': item['word'],
+                'pinyin': item['pinyin'],
+                'pos': item['pos'],
+                'vi': item['vi'],
+                'domain': item['domain'],
+                'level': '7-9-bổ sung',
+                'glossSource': 'BVT-SUPPLEMENT',
+                'sourceRef': item['source'],
+                'sourceNote': item.get('note', ''),
+            })
+        by_lesson[number] = rows
+    return by_lesson, sources, seen_words
+
+
 DOMAIN_RULES = [
     ('翻译', r'dịch|phiên dịch|ngữ pháp|phát âm|từ vựng|bản dịch|thuật ngữ|ngôn ngữ|chữ hán|pinyin|nghĩa'),
     ('数据', r'số liệu|tỉ lệ|thống kê|chỉ số|phần trăm|xu hướng|dự báo|đo đạc|tính toán|mức tăng|số lượng|trung bình|biểu đồ|dữ liệu'),
@@ -212,6 +253,7 @@ def main():
     cvdict = load_cvdict()
     gloss_by_word, gloss_by_id = load_glosses()
     grammar_notes = read_json(os.path.join(CONTENT, 'grammar-notes.json'))
+    supplemental, supplemental_sources, supplemental_words = load_supplemental()
 
     entries, unresolved = {}, []
     for record in records:
@@ -254,13 +296,18 @@ def main():
     weights = char_weights(snapshot['records'])
     for entry in entries.values():
         entry['difficulty'] = round(difficulty({'word': entry['word']}, weights), 3)
+    for rows in supplemental.values():
+        for entry in rows:
+            entry['difficulty'] = round(difficulty({'word': entry['word']}, weights), 3)
 
     assigned, key_warnings = {}, []
     for lesson in lessons:
         for word in lesson['keyWords']:
             matches = [entry for entry in entries.values() if entry['headword'] == word]
             if not matches:
-                key_warnings.append(f"lesson {lesson['n']}: '{word}' is outside the HSK 7-9 CTI set")
+                if word in supplemental_words:
+                    continue
+                key_warnings.append(f"lesson {lesson['n']}: '{word}' is outside the HSK 7-9 CTI and supplemental sets")
                 continue
             for match in matches:
                 if match['id'] in assigned and assigned[match['id']] != lesson['n']:
@@ -283,6 +330,7 @@ def main():
     used = set()
     for lesson, quota in zip(lessons, quotas):
         explicit = [str(word_id) for word_id in lesson.get('vocabularyIds', [])]
+        extras = supplemental.get(lesson['n'], [])
         if explicit:
             chosen = []
             for word_id in explicit:
@@ -292,8 +340,15 @@ def main():
                     raise SystemExit(f"Lesson {lesson['n']}: word {word_id} is already used by an earlier lesson")
                 used.add(word_id)
                 chosen.append(entries[word_id])
-            if len(chosen) != quota:
-                raise SystemExit(f"Lesson {lesson['n']} declares {len(chosen)} words, expected {quota}")
+            cti_words = {entry['headword'] for entry in chosen}
+            for extra in extras:
+                if extra['word'] in cti_words:
+                    raise SystemExit(f"Lesson {lesson['n']}: supplemental '{extra['word']}' duplicates a CTI word in the same lesson")
+            if len(chosen) + len(extras) != quota:
+                raise SystemExit(f"Lesson {lesson['n']} declares {len(chosen)} CTI + {len(extras)} supplemental words, expected {quota}")
+            chosen = chosen + extras
+            lesson['_ctiCount'] = len(explicit)
+            lesson['_supplementalCount'] = len(extras)
         else:
             chosen = [entries[entry_id] for entry_id, number in assigned.items() if number == lesson['n']]
             for domain in list(lesson['domains']) + DOMAINS + ['通用']:
@@ -305,12 +360,19 @@ def main():
             if len(chosen) != quota:
                 raise SystemExit(f"Lesson {lesson['n']} cannot be filled: {len(chosen)}/{quota}")
             used.update(entry['id'] for entry in chosen)
-        lesson['_words'] = sorted(chosen, key=lambda item: (item['difficulty'], int(item['id'])))
+        lesson['_words'] = sorted(chosen, key=lambda item: (item['difficulty'], int(item['id']) if item['id'].isdigit() else 10 ** 9))
 
     leftover = [entry for bucket in buckets.values() for entry in bucket]
     if full_course:
-        if len(used) != TOTAL_WORDS:
-            raise SystemExit(f'vocabulary coverage {len(used)}/{TOTAL_WORDS}')
+        unused_path = os.path.join(CONTENT, 'vocabulary-unused-cti.json')
+        unused = read_json(unused_path)
+        unused_ids = {str(item['id']) for item in unused['records']}
+        if len(unused_ids) != unused['count']:
+            raise SystemExit('unused CTI record count mismatch')
+        if unused_ids & used:
+            raise SystemExit(f'unused CTI list overlaps assigned words: {sorted(unused_ids & used)[:5]}')
+        if used | unused_ids != set(entries):
+            raise SystemExit(f'vocabulary accounting {len(used)} used + {len(unused_ids)} unused != {TOTAL_WORDS}')
         if leftover:
             raise SystemExit(f'{len(leftover)} vocabulary entries were not assigned to a lesson')
 
@@ -328,6 +390,8 @@ def main():
         'totalVocabulary': TOTAL_WORDS,
         'totalGrammar': TOTAL_GRAMMAR,
         'totalLessons': TOTAL_LESSONS,
+        'supplementalSourceFile': 'content/hsk7-9/extra-vocabulary.json',
+        'unusedCtiFile': 'content/hsk7-9/vocabulary-unused-cti.json',
         'phases': [
             {'phase': 1, 'title': 'Giai đoạn 1 – Học thuật và diễn đạt nâng cao', 'lessons': 'Bài 1–15'},
             {'phase': 2, 'title': 'Giai đoạn 2 – Phân tích và ứng dụng chuyên sâu', 'lessons': 'Bài 16–30'},
@@ -371,6 +435,11 @@ def main():
                 'examples': [{'zh': ex['zh'], 'py': ex['pinyin'], 'vi': ex['vi']} for ex in item['examples'][:3]],
             })
         words = [[entry['id'], entry['headword'], entry['pinyin'], entry['vi']] for entry in lesson['_words']]
+        word_sources = [{
+            'id': entry['id'],
+            'type': 'CTI' if entry['glossSource'] in ('BVT', 'CVDICT') else 'SUPPLEMENT',
+            'ref': entry.get('sourceRef', []),
+        } for entry in lesson['_words']]
         record = {
             'level': '7-9',
             'n': lesson['n'],
@@ -394,7 +463,10 @@ def main():
             'translation': {},
             'speaking': {},
             'words': words,
+            'wordSources': word_sources,
             'wordCount': len(words),
+            'ctiWordCount': lesson.get('_ctiCount', len(words)),
+            'supplementalWordCount': lesson.get('_supplementalCount', 0),
         }
         for item in lesson['pronunciation']:
             record['pronunciation'].append([item['term'], item['note'], item['zh'], build_pinyin(item['zh']), item['vi'], '', '', ''])
@@ -479,13 +551,18 @@ def main():
         'total': TOTAL_WORDS,
         'fromCvdict': sum(1 for entry in entries.values() if entry['glossSource'] == 'CVDICT'),
         'authoredByBvt': sum(1 for entry in entries.values() if entry['glossSource'] == 'BVT'),
+        'ctiAssigned': sum(item.get('ctiWordCount', 0) for item in result['lessons']),
+        'supplemental': sum(item.get('supplementalWordCount', 0) for item in result['lessons']),
+        'supplementalSources': supplemental_sources,
     }
+    if full_course:
+        result['unusedCtiVocabulary'] = read_json(os.path.join(CONTENT, 'vocabulary-unused-cti.json'))
     result['domains'] = DOMAINS + ['通用']
 
     if not full_course:
         print('partial mode: validated', len(result['lessons']), 'lessons, no output written')
         for item in result['lessons']:
-            print(f"lesson {item['n']:02d}: words={item['wordCount']} grammar={len(item['grammar'])}")
+            print(f"lesson {item['n']:02d}: words={item['wordCount']} (cti {item['ctiWordCount']} + bổ sung {item['supplementalWordCount']}) grammar={len(item['grammar'])}")
         return
 
     with open(OUT, 'w', encoding='utf-8') as handle:
