@@ -70,14 +70,55 @@ test('HSK 8 audit fixes stay applied in generated content', () => {
   assert.match(byId.get('532').examples[1].py, /gào su/);
   assert.match(byId.get('534').examples[0].py, /luò de ge/);
   assert.match(byId.get('540').examples[0].py, /chī tou er/);
+  assert.match(byId.get('494').examples[0].py, /rào de bǎ chē/);
+  assert.match(byId.get('499').examples[1].py, /dào de zǎo/);
+  assert.match(byId.get('509').examples[0].zh, /一口道地的北京口音/);
+  assert.match(byId.get('509').examples[0].py, /yì kǒu dào dì de/);
+  assert.match(byId.get('509').examples[1].py, /bù hǎo yì si de/);
+  assert.match(byId.get('514').examples[1].py, /xīn píng qì hé de shuō/);
+  assert.match(byId.get('542').examples[0].zh, /最密集的地方/);
+  assert.match(byId.get('542').examples[0].py, /zuì mìjí de dìfāng/);
+  assert.match(byId.get('528').examples[0].py, /yūn de chī le tǔ/);
+  assert.match(byId.get('528').examples[1].py, /xiè lòu/);
+  assert.match(byId.get('528').examples[1].py, /wǎn shang/);
+  assert.match(byId.get('497').examples[1].py, /dà bù fen/);
+  assert.match(byId.get('509').examples[0].py, /zǎo shang/);
+  assert.match(byId.get('509').examples[0].py, /wǎn shang/);
+  assert.match(byId.get('524').examples[0].py, /shì qing/);
+  assert.match(byId.get('537').examples[1].py, /shì qing/);
+  assert.match(byId.get('532').examples[1].py, /bù tíng de ān wèi/);
+  assert.match(byId.get('541').examples[1].py, /rén děi wàng qián kàn/);
+  const lesson16 = c2.find(lesson => lesson.n === 16);
+  const lesson19 = c2.find(lesson => lesson.n === 19);
+  const lesson22 = c2.find(lesson => lesson.n === 22);
+  const lesson24 = c2.find(lesson => lesson.n === 24);
+  const lesson25 = c2.find(lesson => lesson.n === 25);
+  const lesson28 = c2.find(lesson => lesson.n === 28);
+  const lesson29 = c2.find(lesson => lesson.n === 29);
+  assert.match(lesson16.writingTask.modelPinyin, /bù fen/);
+  assert.ok(!lesson16.writingTask.modelPinyin.includes('bù fèn'));
+  assert.match(lesson19.reading.py, /míng zi/);
+  assert.match(lesson19.reading.py, /zǎo shang/);
+  assert.match(lesson19.dialogues[0].lines.find(line => line[1].includes('位置'))[2], /wèi zhì/);
+  assert.match(lesson25.writingTask.modelPinyin, /xué shēng/);
+  assert.match(lesson29.dialogues[0].lines.find(line => line[1].includes('含糊'))[2], /hán hu/);
+  assert.match(lesson22.dialogues[0].titlePinyin, /yí kuài kòng dì/);
+  assert.match(lesson22.writingTask.modelPinyin, /yī céng zhù hù/);
+  assert.match(lesson22.writingTask.modelPinyin, /yī lóu bù chéng dān/);
+  assert.match(lesson24.pronunciation.find(row => row[2].includes('怎么数'))[3], /zěn me shǔ/);
+  assert.match(lesson28.pronunciation.find(row => row[2].includes('铺开'))[3], /pū kāi/);
+  assert.match(lesson29.pronunciation.find(row => row[2].includes('泄露'))[3], /xiè lòu/);
+  assert.ok(JSON.stringify(lesson29).includes('xiè lòu'));
+  assert.ok(!JSON.stringify(c2).includes('dū huì'));
 });
 
 test('HSK 8 grammar overrides stay scoped to C2 and are loaded by the builder', () => {
   const ids = Object.keys(overrides).map(Number);
-  assert.equal(ids.length, 30);
+  assert.equal(ids.length, 31);
   assert.ok(ids.every(id => id >= 494 && id <= 553));
   assert.ok(builder.includes('grammar_overrides_path'));
   assert.ok(builder.includes("override.get('examples')"));
+  assert.ok(builder.includes("lesson.get('pinyinOverrides')"));
 });
 
 test('HSK 8 layout and writing fallback stay available in the shared runtime', () => {
