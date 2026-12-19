@@ -188,6 +188,7 @@ async function bootRuntime() {
   const column = fakeElement();
   const main = fakeElement();
   const head = fakeElement();
+  const footer = fakeElement();
   const listeners = [];
   const panelRegistry = { '#course-levels': levelBox, '#course-lessons': list, '#course-lesson': lesson };
   const document = {
@@ -200,7 +201,7 @@ async function bootRuntime() {
       return null;
     },
     querySelectorAll: () => [],
-    getElementById: () => null,
+    getElementById: id => id === 'app-footer-meta' ? footer : null,
   };
   const window = {
     addEventListener(type, handler) { if (type === 'click') listeners.push(handler); },
@@ -234,7 +235,7 @@ async function bootRuntime() {
     }
     throw new Error('timeout waiting for ' + label);
   };
-  return { window, levelBox, list, lesson, click, settle };
+  return { window, levelBox, list, lesson, footer, click, settle };
 }
 
 const GROUPS = [['7', 1, 15], ['8', 16, 30], ['9', 31, 45]];
@@ -255,7 +256,8 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
     const nums = [...ui.list.innerHTML.matchAll(/data-open-lesson="(\d+)"/g)].map(m => Number(m[1]));
     assert.equal(nums.length, 15, 'group ' + level + ' must list 15 lessons');
     assert.deepEqual(nums, Array.from({ length: 15 }, (_, i) => start + i), 'group ' + level + ' must list global lessons ' + start + '-' + end);
-    assert.ok(ui.list.innerHTML.includes('course-group-note'), 'group ' + level + ' shows the pedagogical-split note');
+    assert.ok(!ui.list.innerHTML.includes('course-group-note'), 'the note is not repeated under each group');
+    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 1, 'the pedagogical note appears once in the footer');
     assert.ok(!ui.list.innerHTML.includes('course-phase'), 'group ' + level + ' must not reuse phase headings');
     assert.match(ui.list.innerHTML, new RegExp('HSK 7–9\\.Bài' + end));
   }

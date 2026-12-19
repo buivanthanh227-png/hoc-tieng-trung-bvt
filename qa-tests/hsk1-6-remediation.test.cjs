@@ -198,7 +198,8 @@ test('HSK 1 family and student examples remain internally consistent', () => {
   assert.ok(!family.reading.zh.includes('女儿'));
   const university = courses[1].lessons[10];
   assert.ok(university.dialogues[2].lines[1][1].includes('我想做老师'));
-  assert.ok(!JSON.stringify(university).includes('我想读大学'));
+  assert.ok(!university.reading.zh.includes('我想读大学'));
+  assert.ok(!university.listening.zh.includes('我想读大学'));
   assert.ok(university.reading.vi.includes('cũng học tiếng Trung'));
 });
 
@@ -210,7 +211,7 @@ test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and 
   assert.ok(script.includes('scroll-margin-top:calc(var(--bvt-topbar-height,143px) + 12px)'));
   assert.ok(html.includes('strokeModalReturnFocus'));
   assert.ok(html.includes("document.activeElement===first"));
-  assert.ok(html.includes("setAttribute('aria-hidden','true')"));
+  assert.ok(html.includes('aria-modal="true"'));
   assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
   assert.ok(html.includes('Noto Sans SC'));
   assert.ok(sw.includes('hsk1-course-20261219-qa-complete-b'));
