@@ -214,7 +214,7 @@ test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and 
   assert.ok(html.includes('aria-modal="true"'));
   assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
   assert.ok(html.includes('Noto Sans SC'));
-  assert.ok(sw.includes('hsk1-course-20261219-qa-complete-b'));
+  assert.ok(sw.includes('hsk1-course-20261219-gemini-remediation-a'));
 });
 
 
