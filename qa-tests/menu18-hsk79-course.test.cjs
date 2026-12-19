@@ -101,7 +101,8 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
   assert.ok(script.includes("config.totalLessons?config.totalLessons+' bài · '+config.total.toLocaleString('vi-VN')+' từ vựng'"));
   assert.ok(script.includes("const levelTag=config.sourceLevel?'HSK 7–9':'HSK'+n;"));
   assert.ok(script.includes('course-group-note'));
-  assert.ok(script.includes('không phải cấp độ chính thức'), 'the UI must state the groups are a BVT pedagogical split');
+  assert.ok(!script.includes('không phải cấp độ chính thức'), 'the explanatory notice must not be injected into the website UI');
+  assert.ok(read('README.md').includes('không phải ba cấp độ HSK chính thức độc lập'), 'the HSK 7-9 pedagogical context remains documented in README');
   assert.ok(!script.includes('Giai đoạn '), 'phase headings are replaced by three separate levels');
   assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=rawLevel==='7-9'?'HSK 7–9':'HSK'+level"));
   assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"));
@@ -258,7 +259,7 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
     assert.equal(nums.length, 15, 'group ' + level + ' must list 15 lessons');
     assert.deepEqual(nums, Array.from({ length: 15 }, (_, i) => start + i), 'group ' + level + ' must list global lessons ' + start + '-' + end);
     assert.ok(!ui.list.innerHTML.includes('course-group-note'), 'the note is not repeated under each group');
-    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 1, 'the pedagogical note appears once in the footer');
+    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 0, 'the global footer must not contain the pedagogical note');
     assert.ok(!ui.list.innerHTML.includes('course-phase'), 'group ' + level + ' must not reuse phase headings');
     assert.match(ui.list.innerHTML, new RegExp('HSK 7–9\\.Bài' + end));
   }
