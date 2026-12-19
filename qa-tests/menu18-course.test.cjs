@@ -52,6 +52,7 @@ test('Menu 18 keeps a compact vertical selector and opens a separate lesson-list
   assert.ok(script.includes('#course-levels button>b{font-size:14px;'));
   assert.ok(script.includes('#course-levels small{margin:0;color:#fff;font-size:12px;'));
   assert.ok(script.includes('@media(max-width:700px){#course-levels{grid-template-columns:1fr;gap:8px}'));
+  assert.ok(script.includes('min-height:46px;padding:7px 11px'));
   assert.ok(script.includes('#course-levels button>b{font-size:13px}'));
   assert.ok(script.includes('#course-levels small{font-size:11px;line-height:1.25}'));
   assert.ok(script.includes('min-height:48px;padding:8px 12px'));
