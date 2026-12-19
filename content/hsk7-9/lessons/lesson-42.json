@@ -22,50 +22,19 @@
   587
  ],
  "vocabularyIds": [
-  "9774",
-  "9778",
-  "9782",
-  "9793",
-  "9795",
   "9797",
   "9798",
   "9802",
   "9806",
-  "9814",
-  "9818",
   "9849",
-  "9850",
-  "9863",
-  "9872",
   "9887",
-  "9896",
-  "9897",
-  "9923",
-  "9934",
-  "9977",
-  "9997",
-  "10058",
   "10069",
   "10077",
-  "10098",
   "10117",
-  "10121",
-  "10176",
   "10183",
-  "10195",
   "10203",
   "10207",
-  "10217",
-  "10218",
-  "10223",
-  "10226",
-  "10233",
-  "10239",
-  "10275",
-  "10278",
-  "10289",
-  "10293",
-  "10355"
+  "10275"
  ],
  "goals": [
   "Xác định luận điểm trung tâm, luận cứ và mối liên hệ giữa chúng.",
@@ -225,8 +194,8 @@
  },
  "reading": {
   "title": "论证不是吵架",
-  "zh": "论证的目的不是压倒对方，而是让一个判断变得可以检验。所以第一步不是找证据，而是把话说清楚：你到底主张什么？在什么范围内主张？如果主张是“短视频一律有害”，那只需一个反例就能推翻；如果主张是“长时间使用与睡眠不足相关”，讨论才有意义。第二步才是找论据，而且要找最强的那种：能直接支持、来源可靠、可以被别人复核。第三步是自我攻击：主动找出对自己最不利的反例，看看结论还站不站得住。很多人怕这一步，其实这一步才是论证的分水岭。最后要区分三种关系：相关、因果和因果方向。两个变量一起变化，只能说明相关；要说因果，至少需要时间顺序、排除干扰、机制解释。论证的说服力，不来自音量，而来自它经得起追问：每一个前提都能摊开，每一步推理都能重走。",
-  "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được."
+  "zh": "论证的目的不是压倒对方，而是让一个判断变得可以检验。所以第一步不是找证据，而是把话说清楚：你到底主张什么？在什么范围内主张？如果主张是“短视频一律有害”，那只需一个反例就能推翻；如果主张是“长时间使用与睡眠不足相关”，讨论才有意义。第二步才是找论据，而且要找最强的那种：能直接支持、来源可靠、可以被别人复核。第三步是自我攻击：主动找出对自己最不利的反例，看看结论还站不站得住。很多人怕这一步，其实这一步才是论证的分水岭。最后要区分三种关系：相关、因果和因果方向。两个变量一起变化，只能说明相关；要说因果，至少需要时间顺序、排除干扰、机制解释。论证的说服力，不来自音量，而来自它经得起追问：每一个前提都能摊开，每一步推理都能重走。论证的第一步，是把论题说清楚。论题太宽，什么都能扯；太窄，又证明不了什么。第二步是分清条件和结论：充分条件保证“有它就行”，必要条件只说“没它不行”，两者不能互换。第三步是检查反驳：如果对方举出一个反例，你的结论就要缩小范围，而不是假装没看见。还要小心相关关系：两个变量一起变，可能是第三个变量在背后起作用，这就是混淆变量。承认局限，不会削弱论证，反而让论证更可信。",
+  "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được.Bước đầu của lập luận là nói rõ luận đề. Luận đề quá rộng thì cái gì cũng kéo vào được; quá hẹp thì lại chẳng chứng minh được gì. Bước hai là phân biệt điều kiện và kết luận: điều kiện đủ bảo đảm “có nó là được”, điều kiện cần chỉ nói “không có nó thì không được”, hai thứ không thể thay thế nhau. Bước ba là kiểm tra phản bác: nếu đối phương nêu một phản ví dụ, kết luận của bạn phải thu hẹp phạm vi, chứ không phải giả vờ không thấy. Còn phải cẩn thận với quan hệ tương quan: hai biến cùng thay đổi có thể do biến thứ ba đứng sau tác động, đó là biến gây nhiễu. Thừa nhận hạn chế không làm lập luận yếu đi, mà còn làm nó đáng tin hơn."
  },
  "recall": [
   [
