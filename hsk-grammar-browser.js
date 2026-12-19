@@ -1,6 +1,6 @@
 (function (win, doc) {
   'use strict';
-  const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a';
+  const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-b';
   const PAGE_SIZE = 10;
   const LEVELS = [
     { value: 'all', label: 'Tất cả', count: 593 },
