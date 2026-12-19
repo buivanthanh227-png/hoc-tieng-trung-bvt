@@ -101,7 +101,8 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
   assert.ok(script.includes("config.totalLessons?config.totalLessons+' bài · '+config.total.toLocaleString('vi-VN')+' từ vựng'"));
   assert.ok(script.includes("const levelTag=config.sourceLevel?'HSK 7–9':'HSK'+n;"));
   assert.ok(script.includes('course-group-note'));
-  assert.ok(script.includes('không phải cấp độ chính thức'), 'the UI must state the groups are a BVT pedagogical split');
+  assert.ok(!script.includes('không phải cấp độ chính thức'), 'the explanatory notice must not be injected into the website UI');
+  assert.ok(read('README.md').includes('không phải ba cấp độ HSK chính thức độc lập'), 'the HSK 7-9 pedagogical context remains documented in README');
   assert.ok(!script.includes('Giai đoạn '), 'phase headings are replaced by three separate levels');
   assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=rawLevel==='7-9'?'HSK 7–9':'HSK'+level"));
   assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"));

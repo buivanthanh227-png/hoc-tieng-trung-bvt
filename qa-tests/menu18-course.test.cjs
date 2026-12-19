@@ -247,8 +247,14 @@ test('Menu 18 title replaces the level picker heading and does not show count/st
   assert.ok(!script.includes('Tham chiếu New HSK Course 1 và 2 trên Bdemy'));
 });
 
-test('The HSK 1 and 2 course source note is listed in the global footer, not inside Menu 18', () => {
-  assert.ok(html.includes('Giáo trình HSK 1 và HSK 2: tham chiếu New HSK Course 1 và 2 trên Bdemy; phần giải thích tiếng Việt, ví dụ và hoạt động luyện tập được biên soạn cho BVT.'));
+test('HSK 1-2 course provenance is documented in README, not the website footer', () => {
+  const footer = html.split('<footer class="app-footer-meta" id="app-footer-meta">')[1]?.split('</footer>')[0] || '';
+  assert.ok(footer.includes('CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH'));
+  assert.ok(!footer.includes('Bdemy'));
+  assert.ok(!footer.includes('Giáo trình HSK 1 và HSK 2'));
+  const readme = read('README.md');
+  assert.ok(readme.includes('New HSK Course 1 và New HSK Course 2 trên Bdemy'));
+  assert.ok(readme.includes('bdemy.co/library/new-hsk-course-1-textbook/read'));
 });
 
 
