@@ -4,11 +4,13 @@
 - Nhánh: `audit/menu18-hsk1-9-language-editorial`
 - Pull Request: [#139](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/pull/139)
 - Gốc: `origin/main` @ `39eb474` (Merge HSK 6-9 audit integration, V43.0)
-- Commit dữ liệu và kiểm thử: `b47bc6e6fb74b7f9992ac56f63ed62aee3863085`
-- Commit báo cáo: `f69f964bd376cc0de06a28979084fd99d745938c`
+- Commit dữ liệu và kiểm thử (đợt đầu): `b47bc6e6fb74b7f9992ac56f63ed62aee3863085`
+- Commit báo cáo (đợt đầu): `f69f964bd376cc0de06a28979084fd99d745938c`
+- Head cuối của PR: `98c1d417d088978f5ba2a08a12cd23968687ea33`
+- Merge commit trên `main`: `8c1fa0dbceb88cd7ce9409f06bf59cc616892159`
 - Phạm vi: Menu 18 — **GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)**, HSK 1–6 và HSK 7–9 (C1/C2/C3)
 - Phiên bản ứng dụng: giữ nguyên **V43.0**. Menu 18 không có phiên bản riêng.
-- Ngoài phạm vi: không thiết kế lại giao diện, không đổi schema Supabase, không đổi dữ liệu CTI gốc, không triển khai production.
+- Ngoài phạm vi: không thiết kế lại giao diện, không đổi schema Supabase, không đổi dữ liệu CTI gốc. Đợt cuối merge PR #139 và triển khai GitHub Pages theo yêu cầu bàn giao.
 
 > **Cập nhật sau review PR #139:** các mục P1/P2/P3 được nêu trong `FINAL-REVIEW-PR139.md` đã được xử lý hoặc phân loại lại. Bổ sung **181 trường Pinyin (223 token chứa `一`)** ở HSK 2/4/5/7–9 và **24 ví dụ trong 4 bản ghi** ngân hàng ngữ pháp; sửa cache Menu 1.3 sang revision `20261219-editorial-b`; thêm kiểm thử hồi quy. Bộ QA hiện có **392 pass / 0 fail**, Python Pinyin **12/12 PASS**, validator HSK 7–9 **PASS**. Chi tiết ở mục 13.
 
@@ -276,9 +278,11 @@ Quy ước này được khóa bằng test ở `scripts/test_build_pinyin.py` v�
 
 ### 13.8. Merge, CI và triển khai
 
-- Đã fetch `origin/main`; `origin/main` vẫn ở `39eb474`, là merge-base của nhánh. Merge `origin/main` sẽ là **Already up to date**, không tạo merge commit giả.
-- CI sẽ được kiểm tra trên head mới sau khi push. Không merge PR, không deploy production trong đợt này; trạng thái production không được tuyên bố là đã thay đổi.
-- Nếu CI đỏ, phải xử lý trước khi báo hoàn tất.
+- Đã fetch `origin/main`; `origin/main` vẫn ở `39eb474`, là merge-base của nhánh. Merge `origin/main` trả **Already up to date**, không tạo merge commit giả.
+- PR #139 được merge bằng GitHub async merge API tại head `98c1d41`; merge commit trên `main` là `8c1fa0d`.
+- CI trên PR: 4 workflow success (`50491539033`, `50491539034`, `50491539040`, `50491539075`) cùng Vercel preview.
+- CI trên `main`: deploy Pages `50491603991` success; QA `50491604046`, repository regression `50491603962`, Menu 3 mapping `50491603961` đều success.
+- Production `build-info.json` xác nhận `git_sha=8c1fa0d`, `version=V43.0`; Playwright production 4 viewport pass; cả 9 cấp HSK mở được bài đầu tiên với 15 bài/cấp.
 
 ### 13.9. Cache Menu 1.3
 
@@ -290,4 +294,4 @@ Quy ước này được khóa bằng test ở `scripts/test_build_pinyin.py` v�
 
 ### 13.10. Kết luận cập nhật
 
-Các lỗi P1 đã xác minh đã được sửa và khóa bằng test. Quy ước `一` đã được định nghĩa rõ, áp dụng cho toàn bộ văn bản HSK 1–6 và dữ liệu HSK 7–9, đồng thời sửa các ví dụ ngân hàng ngữ pháp cùng loại. Không có thay đổi dữ liệu CTI gốc, ID, số lượng bài/từ vựng hoặc V43.0. Giới hạn còn lại là xác minh native/audio và các mục P3 backlog; báo cáo không tuyên bố các mục đó đã hoàn tất.
+Các lỗi P1/P2/P3 đã xác minh đã được sửa và khóa bằng test. Quy ước `一` đã được định nghĩa rõ, áp dụng cho toàn bộ văn bản HSK 1–6 và dữ liệu HSK 7–9, đồng thời sửa các ví dụ ngân hàng ngữ pháp cùng loại. Cache Menu 1.3 đã được bump và kiểm tra trên production. PR #139 đã merge vào `main` tại `8c1fa0d`; GitHub Pages đã triển khai đúng commit và Playwright xác nhận giao diện hoạt động. Không có thay đổi dữ liệu CTI gốc, ID, số lượng bài/từ vựng hoặc V43.0. Giới hạn còn lại là xác minh native/audio và các mục P3 backlog; báo cáo không tuyên bố các mục đó đã hoàn tất.
