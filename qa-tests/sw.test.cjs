@@ -237,7 +237,7 @@ test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261219-gemini-remediation-a'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261219-qa-remediation-a'/);
-  for (const [level,suffix] of [[3,"20261218-remediation-a"],[4,"20261218-remediation-a"],[5,"20261219b"],[6,"20261219b"]]) {
+  for (const [level,suffix] of [[3,"20261219-audit-fix-a"],[4,"20261218-remediation-a"],[5,"20261219b"],[6,"20261219b"]]) {
     assert.ok(SOURCE.includes("./data/hsk"+level+"-course-lessons.json?v=hsk"+level+"-course-"+suffix));
   }
   assert.match(SOURCE, /skipWaiting/);
