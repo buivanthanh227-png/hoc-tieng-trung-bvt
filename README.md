@@ -37,7 +37,7 @@
 15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
 16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
 17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
-18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1 và HSK 2 đều có đủ 15 bài theo thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. Màu trong giáo trình đồng bộ với nút cấp độ ở Menu 1.2: HSK 1 màu tím; HSK 2 màu xanh ngọc. Mỗi bài bỏ khu vực video/hoạt hình; liên kết audio ngoài đặt ở phần cuối bài.
+18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1–6 có đủ 15 bài mỗi cấp; HSK 7–9 có 45 bài. HSK 1 và HSK 2 bám thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. HSK 7–9 dùng 5.600 vị trí từ vựng (CTI và từ chuyên đề bổ sung có ghi nguồn), 134 cấu trúc ngữ pháp và 14 phần mỗi bài: thêm bài viết học thuật, dịch hai chiều và luyện nói so với 11 phần của HSK 1–6. Màu trong giáo trình đồng bộ với nút cấp độ ở Menu 1.2: HSK 1 màu tím; HSK 2 màu xanh ngọc. Mỗi bài bỏ khu vực video/hoạt hình; liên kết audio ngoài đặt ở phần cuối bài.
 
 ---
 
@@ -45,6 +45,7 @@
 
 - **Từ điển CVDICT (`data/cvdict-vi-2024-tones-122523.json`):** 122.523 mục từ điển tiếng Trung – Pinyin – nghĩa tiếng Việt, được tải riêng và lưu cache trên thiết bị qua Service Worker/IndexedDB.
 - **Từ vựng HSK 3.0 (`data/hsk-3.0-cti-2026-12-05.json`, `hsk-dictionary.js`):** Snapshot đề cương HSK 3.0 của CTI gồm 11.000 mục, phân loại theo cấp độ HSK và đối chiếu nghĩa chính xác với CVDICT. Xem chi tiết tại [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
+- **Giáo trình HSK 7–9 (`data/hsk7-9-course-lessons.json`, `content/hsk7-9/`, `menu18-hsk-course.js`):** 45 bài, 5.600 vị trí từ vựng, 134 cấu trúc ngữ pháp; dữ liệu sinh từ `content/hsk7-9/lessons/lesson-01..45.json` bằng `scripts/build_hsk7_9_course.py` và kiểm tra bằng `scripts/validate_hsk7_9_lessons.py`. Aggregate được cache lười (runtime cache) để mở bài khi offline sau lần tải đầu.
 - **Giáo trình HSK 3.0 (`data/hsk1-course-lessons.json`, `data/hsk2-course-lessons.json`, `menu18-hsk-course.js`):** HSK 1 gồm 15 bài/300 từ; HSK 2 gồm 15 bài/200 từ mới, 45 điểm ngôn ngữ được triển khai theo bài, giao diện xanh ngọc đồng bộ với màu HSK 2 ở Menu 1.2, audio phát âm và luyện viết qua Menu 7. Dữ liệu HSK 2 được precache để mở bài khi offline.
 - **Ngữ pháp HSK 3.0 (`data/hsk-grammar-3.0-cti-2026-12-10.json`, `data/menu1-grammar-593-vi.json`, `hsk-grammar-browser.js`):** Bộ dữ liệu 593 cấu trúc ngữ pháp HSK 3.0 kèm giải thích tiếng Việt, Pinyin và câu ví dụ. Xem chi tiết tại [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
 

@@ -303,4 +303,13 @@ When product decisions change:
 - The Menu 18 bank loads after authentication and its settings are read/written through the existing owner-scoped `menu18_profiles` row. No Supabase schema, RLS policy, authentication setting or paid service is changed.
 - “Hỏi AI về mục này” sends the selected source entry and its examples into the existing chat composer. Treat the AI's Vietnamese explanation as supplementary, not as original CTI text.
 - The data, public browser, personal bank, responsive styles and service-worker runtime cache are covered by `qa-tests/hsk-grammar-browser.test.cjs` and `qa-tests/sw.test.cjs`.
-\n\n## Current verified Menu 18 course status (2026-12-18)\n\n- Release label remains **V43.0**. Menu 18 contains data-backed HSK 1–6 courses, each with 15 lessons; do not use the historical statement that only HSK 1 Lesson 01 is implemented.\n- HSK 1–6 data, tests, runtime cache URLs and Service Worker pre-cache entries must be kept in sync when course files change.\n- HSK grammar cross-links must use verified IDs from the CTI/grammar bank; never invent placeholder IDs.\n- Reading passages should be distinct from dialogue transcripts. Quiz distractors must remain grammatical and answer positions must not reveal a fixed pattern.\n
+
+## Current verified Menu 18 course status (2026-12-19)
+
+- Release label remains **V43.0**. Menu 18 contains data-backed HSK 1–6 courses (15 lessons each) and HSK 7–9 with 45 lessons loaded from `data/hsk7-9-course-lessons.json`.
+- HSK 7–9 shows as level `7-9` next to HSK 1–6: 45 lessons grouped in three phase blocks (1–15, 16–30, 31–45), 5.600 vocabulary slots and 134 grammar IDs. Lessons render 14 parts: the 11 shared parts plus academic writing, two-way translation and speaking practice.
+- HSK 7–9 vocabulary labels distinguish CTI entries (`ID kho HSK BVT`) from sourced supplemental terms (`Từ chuyên đề bổ sung · ngoài kho CTI`). Never present supplemental terms as CTI records.
+- Menu 18 has no progress persistence; do not claim saved lesson progress for any level until a storage mechanism is designed and tested.
+- HSK 1–6 data, tests, runtime cache URLs and Service Worker entries must stay in sync when course files change. The HSK 7–9 aggregate is runtime-cached lazily, not pre-cached at install.
+- HSK grammar cross-links must use verified IDs from the CTI/grammar bank; never invent placeholder IDs.
+- Reading passages should be distinct from dialogue transcripts. Quiz distractors must remain grammatical and answer positions must not reveal a fixed pattern.
