@@ -229,7 +229,7 @@ Quy ước này được khóa bằng test ở `scripts/test_build_pinyin.py` v�
 
 - **HSK 2/4/5:** chuẩn hóa 82 trường Pinyin (92 âm tiết `一`) trong bài đọc, bài nghe, hội thoại, ngữ pháp, phát âm, quiz, recall và tiêu đề. Ví dụ: `一张 → yì zhāng`, `一本 → yì běn`, `一遍 → yí biàn`, `一步一步 → yí bù yí bù`, `一种 → yì zhǒng`, `第一次 → dì yī cì`.
 - **HSK 7–9:** rebuild từ nguồn với 74 trường Pinyin (104 âm tiết `一`) được sửa; các dạng `第一`, `同一`, `统一`, `唯一`, `单一`, `一般`, `一一` đều giữ `yī`.
-- **Ngân hàng ngữ pháp:** sửa 24 ví dụ trong 27 bản ghi đã kiểm toán, gồm `一幢 → yí zhuàng`, `一宗 → yì zōng`, `一顿 → yí dùn`, `一种 → yì zhǒng`, `一丝毫 → yì sīháo`, `一般 → yībān`, `第一 → dì yī`.
+- **Ngân hàng ngữ pháp:** sửa 24 ví dụ trong 4 bản ghi (ID 462, 467, 470, 476), gồm `一幢 → yí zhuàng`, `一宗 → yì zōng`, `一顿 → yí dùn`, `一种 → yì zhǒng`, `一丝毫 → yì sīháo`, `一般 → yībān`, `第一 → dì yī`.
 - Tổng cộng: **180 trường Pinyin, 221 âm tiết `一`**; không có thay đổi nào ngoài trường Pinyin (đã kiểm tra token-level diff).
 
 ### 13.5. P3 và backlog
