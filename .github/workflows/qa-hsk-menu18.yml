@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, qa/menu18-hsk1-6-p0-p1-remediation]
+    branches: [main, qa/menu18-hsk1-6-p0-p1-remediation, openhands/hsk7-9-course-review]
 permissions:
   contents: read
 jobs:
