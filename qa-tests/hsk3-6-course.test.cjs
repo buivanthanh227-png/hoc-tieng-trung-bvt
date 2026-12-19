@@ -157,7 +157,7 @@ test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and qui
 test('HSK5 and HSK6 have independent, lesson-specific learning content', () => {
   const hsk5 = courses[5], hsk6 = courses[6];
   assert.equal(hsk5.version, 'HSK5-15-lesson-content-v3-canonical-grammar-20261219');
-  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v3-independent-20261219');
+  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v4-canonical-grammar-with-hsk5-review-20261219');
   for (const [level, course, goalCount] of [[5,hsk5,4],[6,hsk6,5]]) {
     assert.equal(new Set(course.lessons.map(x => JSON.stringify(x.goals))).size, 15);
     assert.ok(course.lessons.every(x => x.goals.length === goalCount));
