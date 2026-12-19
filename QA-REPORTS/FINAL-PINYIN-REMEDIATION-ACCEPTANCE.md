@@ -275,7 +275,11 @@ Thư mục: `QA-REPORTS/evidence-pinyin-remediation/`.
 
 ---
 
-## 15. Kết luận
+## 15. Ghi chú về PR tài liệu
+
+Báo cáo này và evidence được commit trong PR tài liệu riêng (docs-only). PR đó không thay đổi ứng dụng, dữ liệu, schema, workflow hay V43.0. Nếu PR tài liệu được merge sau thời điểm nghiệm thu ứng dụng, `main` có thể có thêm commit tài liệu; application code và dữ liệu vẫn là commit `ab0d705`. Mọi số liệu production trong báo cáo này được đo tại thời điểm nghiệm thu ứng dụng.
+
+## 16. Kết luận
 
 Tất cả tiêu chí nghiệm thu đã đạt:
 
