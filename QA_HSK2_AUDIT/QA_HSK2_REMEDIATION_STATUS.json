@@ -1,0 +1,428 @@
+{
+  "audit": {
+    "branch": "qa/hsk2-full-audit",
+    "source": "QA_HSK2_AUDIT/QA_HSK2_ISSUES.json"
+  },
+  "remediation": {
+    "branch": "fix/hsk2-audit-remediation",
+    "baseCommit": "f1b5bff26e0a4d9f715e261901847347a6454651",
+    "implementationCommit": "c1a55afde9555f76b91a52610f66355c283e931f",
+    "date": "2026-12-19",
+    "appVersion": "V43.0",
+    "tests": {
+      "suites": 35,
+      "cases": 298,
+      "failures": 0
+    },
+    "summary": {
+      "fixed": 29,
+      "partial": 2,
+      "notFixed": 0
+    }
+  },
+  "issues": [
+    {
+      "id": "HSK2-001",
+      "severity": "P1",
+      "category": "Data / Pinyin",
+      "lessons": "1-15 (all)",
+      "title": "Pinyin hiển thị dưới câu tiếng Trung của phần PHÁT ÂM không khớp câu tiếng Trung",
+      "status": "FIXED",
+      "fix": "Đồng bộ pronunciation[i][5]=[3] cho 45/45 mục; pinyin hiển thị khớp câu tiếng Trung.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-002",
+      "severity": "P1",
+      "category": "Function / Audio",
+      "lessons": "1-15 (all)",
+      "title": "Nút nghe của phần PHÁT ÂM đọc câu hướng dẫn thay vì từ/câu mục tiêu",
+      "status": "FIXED",
+      "fix": "HSK 2 dùng data-speak=x[0] (từ mục tiêu); nút nghe toàn bộ ghép các từ mục tiêu.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-003",
+      "severity": "P1",
+      "category": "Function / Data",
+      "lessons": "2,5,6,7,8,15",
+      "title": "Mục LUYỆN VIẾT chứa hậu tố số của ID kho (别1, 等1, 花1, 打1, 点2, 花2, 过去1) làm nút luyện viết không hoạt động",
+      "status": "FIXED",
+      "fix": "Bỏ hậu tố số khỏi 90 mục writing; nút 别/等/花/打/点/过 mở đúng công cụ.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-004",
+      "severity": "P1",
+      "category": "Content / Function",
+      "lessons": "1-15 (all)",
+      "title": "Phần ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ không hiển thị nghĩa tiếng Việt, chỉ có nhãn chung; mục 4 là câu meta",
+      "status": "FIXED",
+      "fix": "3 mục ôn tập có nghĩa tiếng Việt; mục 4 dùng câu cuối thật của hội thoại chính.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-005",
+      "severity": "P1",
+      "category": "Data / Pinyin",
+      "lessons": "7,9,10",
+      "title": "Lỗi thanh điệu / ranh giới từ trong pinyin câu học thuật",
+      "status": "FIXED",
+      "fix": "Sửa zháojí, jiāo juàn, měi zhōu dōu huì, měi tiān xiàwǔ.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-006",
+      "severity": "P1",
+      "category": "Data / Meaning",
+      "lessons": "4,8",
+      "title": "Nghĩa tiếng Việt của từ đồng hình 过 và 花 bị gộp chung, gắn sai từ loại",
+      "status": "FIXED",
+      "fix": "Tách gloss theo từ loại cho 过 (351/347) và 花 (357/358).",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-007",
+      "severity": "P2",
+      "category": "Content / Quiz",
+      "lessons": "1-15 (all)",
+      "title": "Câu hỏi Q4 hỏi “Người B trả lời thế nào” nhưng đáp án đúng là câu cuối do người A (hoặc C) nói",
+      "status": "FIXED",
+      "fix": "Q4 đổi thành “Câu cuối trong hội thoại chính là gì?” và đáp án đúng.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-008",
+      "severity": "P2",
+      "category": "Content / Quiz",
+      "lessons": "1,3,4,6,7,9,10,12,13,15",
+      "title": "Giải thích Q2 luôn nói “Câu đầu tiên” dù đáp án đúng nằm ở vị trí 1 hoặc 2",
+      "status": "FIXED",
+      "fix": "Giải thích Q2 dùng đúng phương án đúng, bỏ “Câu đầu tiên”.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-009",
+      "severity": "P2",
+      "category": "Content / Dialogue",
+      "lessons": "1,5,13 (và 14)",
+      "title": "Vai người nói bị đảo giữa hội thoại chính và hội thoại mở rộng ở Bài 1, 5, 13",
+      "status": "FIXED",
+      "fix": "Gán lại vai nhất quán Bài 1/5/13/14; test kiểm tra luân phiên 2 người nói.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-010",
+      "severity": "P2",
+      "category": "Content / Data",
+      "lessons": "1-15",
+      "title": "43/200 từ vựng không xuất hiện trong bất kỳ văn bản tiếng Trung nào của bài",
+      "status": "FIXED",
+      "fix": "Bổ sung đoạn nghe riêng; 200/200 từ xuất hiện trong văn bản tiếng Trung.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-011",
+      "severity": "P2",
+      "category": "Content / Dialogue",
+      "lessons": "7",
+      "title": "Hai hội thoại của Bài 7 gần như trùng nhau (độ tương đồng 0,83) và lặp câu",
+      "status": "FIXED",
+      "fix": "Viết lại hội thoại mở rộng Bài 7; độ tương đồng dưới 0,5.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-012",
+      "severity": "P2",
+      "category": "Data / Formatting",
+      "lessons": "1-15",
+      "title": "Bản dịch tiếng Việt dùng dấu câu tiếng Trung (。？！)",
+      "status": "FIXED",
+      "fix": "Chuẩn hóa 135 trường tiếng Việt sang dấu . ? !; giữ dấu Trung trong trích dẫn tiếng Trung.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-013",
+      "severity": "P2",
+      "category": "Translation",
+      "lessons": "1",
+      "title": "Dịch sai quan hệ trong bài đọc Bài 1: “Cô của cô Vương” thay vì “Chị gái của cô Vương”",
+      "status": "FIXED",
+      "fix": "Sửa bản dịch Bài 1 thành “Chị gái của cô Vương…”.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-014",
+      "severity": "P2",
+      "category": "Function / UX",
+      "lessons": "1-15",
+      "title": "Kiểm tra đáp án ÔN TẬP phân biệt dấu câu: gõ đúng câu nhưng thiếu “。” bị tính sai",
+      "status": "FIXED",
+      "fix": "Thêm normRecall bỏ qua khoảng trắng/dấu câu; gõ thiếu 。 vẫn đúng.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-015",
+      "severity": "P2",
+      "category": "UI / UX",
+      "lessons": "1-15",
+      "title": "Nút 🔊/✍️ chỉ 30–32px và pinyin 11px/body 12px trên mobile",
+      "status": "FIXED",
+      "fix": "Mobile: nút 44×44px, pinyin 13px, body 13px; đo trực tiếp 390px.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-016",
+      "severity": "P2",
+      "category": "Consistency",
+      "lessons": "HSK1 vs HSK2",
+      "title": "HSK 1 và HSK 2 xử lý cùng thành phần nhưng dữ liệu khác nhau",
+      "status": "FIXED",
+      "fix": "HSK 2 áp dụng cùng quy tắc dữ liệu với HSK 1; x[5] đúng 45/45, writing sạch hậu tố số.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-017",
+      "severity": "P3",
+      "category": "Content / Grammar",
+      "lessons": "3,13,5,14",
+      "title": "Trùng tiêu đề cấu trúc ngữ pháp: “……以后 + hành động” (Bài 3, 13) và “在 + địa điểm + động từ” (Bài 5, 14)",
+      "status": "FIXED",
+      "fix": "Đổi 2 tiêu đề trùng thành “(mở rộng)”; 45 tiêu đề duy nhất.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-018",
+      "severity": "P3",
+      "category": "Data / Formatting",
+      "lessons": "1-15",
+      "title": "goalsPinyin của mục tiêu 3 là chuỗi từ khóa rời (“le qǐng gěi”), hiển thị dưới câu tiếng Việt",
+      "status": "FIXED",
+      "fix": "goalsPinyin = [\"\", \"\", \"\"]; không còn từ khóa rời dưới mục tiêu tiếng Việt.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-019",
+      "severity": "P3",
+      "category": "Data / Formatting",
+      "lessons": "1-15",
+      "title": "Pinyin hội thoại mở rộng viết thường, khoảng cách không nhất quán; danh từ riêng tách rời",
+      "status": "FIXED",
+      "fix": "Chuẩn hóa pinyin hội thoại: viết hoa đầu câu, ghép tên riêng; 0 câu bắt đầu chữ thường.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-020",
+      "severity": "P3",
+      "category": "Data / Formatting",
+      "lessons": "14",
+      "title": "Hiển thị hai cách đọc “shéi/shuí” trong cùng một câu",
+      "status": "FIXED",
+      "fix": "Thay shéi/shuí bằng shéi; không còn shuí.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-021",
+      "severity": "P3",
+      "category": "UI / Layout",
+      "lessons": "1",
+      "title": "Từ 4 chữ “不好意思” bị xuống 2 dòng trong cột từ vựng 85px/75px",
+      "status": "FIXED",
+      "fix": "Cột từ vựng 100px; 不好意思 100×32px một dòng trên 390px.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-022",
+      "severity": "P3",
+      "category": "Documentation / UI",
+      "lessons": "1-15",
+      "title": "URL nguồn Bdemy trả HTTP 404 và không có liên kết nguồn/audio ngoài trong bài",
+      "status": "PARTIAL",
+      "fix": "Thêm sourceStatus và ghi chú Bdemy 404; không thêm liên kết chết/không rehost sách.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-023",
+      "severity": "P3",
+      "category": "Content / Design",
+      "lessons": "1-15",
+      "title": "Bài nghe dùng lại đúng hội thoại chính; phương án nhiễu cố định",
+      "status": "FIXED",
+      "fix": "15 đoạn nghe mới khác hội thoại chính; đáp án 5/5/5.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-024",
+      "severity": "P3",
+      "category": "Consistency / Coverage",
+      "lessons": "1-15",
+      "title": "45 cấu trúc ngữ pháp của khóa không liên kết với 78 cấu trúc HSK 2 trong Menu 1.3",
+      "status": "PARTIAL",
+      "fix": "Thêm sourceLevel=2 + sourceIds cho 45/45; 30 mục khớp trực tiếp, 15 mục có sourceNote.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-025",
+      "severity": "P3",
+      "category": "Data / Content",
+      "lessons": "2,5,7,8",
+      "title": "Mô tả phát âm dùng placeholder “xem nghĩa trong phần từ vựng” cho 4 từ",
+      "status": "FIXED",
+      "fix": "Thay placeholder bằng hướng dẫn đọc từ trọng tâm cụ thể.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-026",
+      "severity": "P3",
+      "category": "Data / Consistency",
+      "lessons": "4",
+      "title": "writingPinyin của “过” Bài 4 là “Guò” nhưng từ vựng cùng bài là “guo” (trợ từ)",
+      "status": "FIXED",
+      "fix": "writingPinyin của 过 Bài 4 = guo, khớp trợ từ.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-027",
+      "severity": "P3",
+      "category": "Translation",
+      "lessons": "4",
+      "title": "Ví dụ ngữ pháp Bài 4 là câu hỏi nhưng bản dịch tiếng Việt là câu kể",
+      "status": "FIXED",
+      "fix": "Sửa bản dịch ví dụ ngữ pháp Bài 4 thành câu hỏi.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-028",
+      "severity": "P3",
+      "category": "UI / Layout",
+      "lessons": "1-15",
+      "title": "Nút “Trợ lý AI đa năng” nổi che nội dung bài học trên mobile",
+      "status": "FIXED",
+      "fix": "Host nhận hsk2-lesson-open khi mở bài; launcher display:none, hiện lại khi về danh sách.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-029",
+      "severity": "P3",
+      "category": "Content / Dialogue",
+      "lessons": "9,14",
+      "title": "Mâu thuẫn nhỏ trong tình huống hội thoại Bài 9 và 14",
+      "status": "FIXED",
+      "fix": "Bài 9 D2 gọi cà phê khớp D1; Bài 14 D2 nói có thể ở nhà một mình.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-030",
+      "severity": "P3",
+      "category": "Feature gap",
+      "lessons": "1-15",
+      "title": "Không có chức năng tìm kiếm/lọc từ vựng trong HSK 2",
+      "status": "FIXED",
+      "fix": "Thêm ô tìm kiếm/lọc 15 bài; đã kiểm tra 西安→Bài 3, 7→Bài 7.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    },
+    {
+      "id": "HSK2-031",
+      "severity": "P3",
+      "category": "UX / Loading",
+      "lessons": "1-15",
+      "title": "Không có chỉ báo “Đang tải…” khi danh sách bài HSK 2 đang tải",
+      "status": "FIXED",
+      "fix": "Thêm trạng thái “Đang tải danh sách bài HSK 2…” trước khi dữ liệu về.",
+      "evidence": [
+        "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
+        "qa-tests/hsk2-course.test.cjs"
+      ]
+    }
+  ]
+}
