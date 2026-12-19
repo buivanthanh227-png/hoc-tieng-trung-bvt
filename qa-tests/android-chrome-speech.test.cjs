@@ -14,9 +14,10 @@ const helper = html.slice(start, end);
 function makeRuntime() {
   const spoken = [];
   let resumeCalls = 0;
+  let cancelCalls = 0;
   const synth = {
     speaking: false, pending: false, paused: true,
-    cancel() { this.speaking = false; this.pending = false; },
+    cancel() { cancelCalls++; this.speaking = false; this.pending = false; },
     resume() { resumeCalls++; this.paused = false; },
     speak(utterance) { spoken.push(utterance); this.pending = true; }
   };
@@ -35,7 +36,7 @@ function makeRuntime() {
     '\nglobalThis.api={speak,speakAuto,bvtSpeakQueue};',
     context
   );
-  return { api: context.api, spoken, synth, get resumeCalls() { return resumeCalls; } };
+  return { api: context.api, spoken, synth, get resumeCalls() { return resumeCalls; }, get cancelCalls() { return cancelCalls; } };
 }
 
 test('Chinese playback uses zh-CN without pinning a device voice', () => {
@@ -77,4 +78,16 @@ test('the helper does not block when the device returns an empty voice list', ()
   runtime.api.speakAuto('Xin chào');
   assert.equal(runtime.spoken.length, 1);
   assert.equal(runtime.spoken[0].lang, 'vi-VN');
+});
+
+
+test('a new speech request cancels queued speech even before speaking or pending becomes true', () => {
+  const runtime = makeRuntime();
+  runtime.api.speak('一');
+  assert.equal(runtime.cancelCalls, 1);
+  runtime.api.speak('二');
+  assert.equal(runtime.cancelCalls, 2);
+  const countAfterSecondRequest = runtime.spoken.length;
+  runtime.spoken[0].onend();
+  assert.equal(runtime.spoken.length, countAfterSecondRequest, 'the cancelled first utterance must not continue its queue');
 });

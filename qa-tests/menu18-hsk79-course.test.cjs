@@ -82,7 +82,7 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
   assert.ok(script.includes('function lessonRange(){const config=HSK_COURSE_CONFIG[active];return config&&config.range?config.range:[1,lessonTotal()];}'));
   assert.ok(script.includes('function isLastLesson(){return activeLessonNumber>=lessonRange()[1];}'));
-  assert.ok(script.includes('function navActions(){const last=isLastLesson();'));
+  assert.ok(script.includes('function navActions(){const range=lessonRange(),first=activeLessonNumber<=range[0],last=activeLessonNumber>=range[1];'));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(!isLastLesson())open(activeLessonNumber+1);return;}"));
   assert.ok(script.includes("async function open(n=1){if(!LEVELS.includes(active))return;const range=lessonRange(),requested=Number(n)||range[0];if(requested<range[0]||requested>range[1])return;"));
   assert.ok(script.includes('if(config.sourceLevel)return loadHsk79Level(config);'));
@@ -119,7 +119,7 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
   assert.equal(dictColors['七-九级'], groupPalette['7'], 'C1 keeps the HSK 7-9 indigo from Menu 1.2');
   for (const level of ['8', '9']) assert.ok(script.includes("'" + level + "':{main:'" + groupPalette[level] + "'"), 'HSK 7-9 group ' + level + ' must use its own identity colour');
   assert.ok(script.includes("const LEVEL_BUTTON_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#course-levels [data-level=\"'+level+'\"]{background:'+t.main+'}').join('');"));
-  assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE'));
+  assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE+HSK1_QA_STYLE'));
   assert.ok(script.includes('#course-levels button{display:flex;flex-direction:column;gap:5px;min-height:60px;padding:10px;border:1px solid transparent;border-radius:10px;background:#475569;color:#fff;'));
   assert.ok(script.includes('#course-levels small{color:#fff;'));
   assert.ok(script.includes('#course-levels button[aria-pressed=true]{outline:3px solid rgba(15,23,42,.25);'));
@@ -130,13 +130,13 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-colors-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-colors-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk1-qa-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk1-qa-b'));
   assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-colors-20261219d'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk1-qa-complete-20261219b'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
@@ -188,6 +188,7 @@ async function bootRuntime() {
   const column = fakeElement();
   const main = fakeElement();
   const head = fakeElement();
+  const footer = fakeElement();
   const listeners = [];
   const panelRegistry = { '#course-levels': levelBox, '#course-lessons': list, '#course-lesson': lesson };
   const document = {
@@ -200,6 +201,7 @@ async function bootRuntime() {
       return null;
     },
     querySelectorAll: () => [],
+    getElementById: id => id === 'app-footer-meta' ? footer : null,
   };
   const window = {
     addEventListener(type, handler) { if (type === 'click') listeners.push(handler); },
@@ -233,7 +235,7 @@ async function bootRuntime() {
     }
     throw new Error('timeout waiting for ' + label);
   };
-  return { window, levelBox, list, lesson, click, settle };
+  return { window, levelBox, list, lesson, footer, click, settle };
 }
 
 const GROUPS = [['7', 1, 15], ['8', 16, 30], ['9', 31, 45]];
@@ -254,7 +256,8 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
     const nums = [...ui.list.innerHTML.matchAll(/data-open-lesson="(\d+)"/g)].map(m => Number(m[1]));
     assert.equal(nums.length, 15, 'group ' + level + ' must list 15 lessons');
     assert.deepEqual(nums, Array.from({ length: 15 }, (_, i) => start + i), 'group ' + level + ' must list global lessons ' + start + '-' + end);
-    assert.ok(ui.list.innerHTML.includes('course-group-note'), 'group ' + level + ' shows the pedagogical-split note');
+    assert.ok(!ui.list.innerHTML.includes('course-group-note'), 'the note is not repeated under each group');
+    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 1, 'the pedagogical note appears once in the footer');
     assert.ok(!ui.list.innerHTML.includes('course-phase'), 'group ' + level + ' must not reuse phase headings');
     assert.match(ui.list.innerHTML, new RegExp('HSK 7–9\\.Bài' + end));
   }

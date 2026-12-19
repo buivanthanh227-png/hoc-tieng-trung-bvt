@@ -7,6 +7,8 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
+const html = read('index.html');
+const sw = read('sw.js');
 const levels = [1,2,3,4,5,6];
 const courses = Object.fromEntries(levels.map(level => [level, JSON.parse(read('data/hsk'+level+'-course-lessons.json'))]));
 const han = /[\u3400-\u9fff]/;
@@ -97,7 +99,7 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261218-remediation-a';
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-qa-complete-b';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
   for (const [level,suffix] of [[2,'20261218-remediation-a'],[3,'20261218-remediation-a'],[4,'20261218-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
@@ -154,4 +156,63 @@ test('HSK 1–6 dialogue texts are complete and have no exact duplicates within 
       }
     }
   }
+});
+
+
+test('HSK 1 vocabulary meanings are learner-facing and free of raw dictionary artifacts', () => {
+  const words = courses[1].lessons.flatMap(lesson => lesson.words);
+  assert.equal(words.length, 300);
+  assert.equal(new Set(words.map(word => String(word[0]))).size, 300);
+  assert.equal(new Set(words.map(word => word[1])).size, 300);
+  for (const [id, hanzi, pinyin, meaning] of words) {
+    assert.ok(id && hanzi && pinyin && meaning, 'Incomplete HSK1 word record: '+hanzi);
+    assert.ok(!/viết tắt của|biến thể er hoá|LT:/i.test(meaning) && !meaning.includes('|') && !meaning.includes('['), 'Raw dictionary artifact in '+hanzi);
+  }
+});
+
+test('HSK 1 writing characters belong to the lesson vocabulary and Pinyin is lowercase', () => {
+  for (const lesson of courses[1].lessons) {
+    const lessonCharacters = new Set(lesson.words.flatMap(word => [...word[1]]));
+    assert.equal(lesson.writing.length, lesson.writingPinyin.length, 'Writing Pinyin count mismatch in lesson '+lesson.n);
+    for (const character of lesson.writing) assert.ok(lessonCharacters.has(character), 'Writing character '+character+' is not in lesson '+lesson.n+' vocabulary');
+    for (const pinyin of lesson.writingPinyin) assert.equal(pinyin, pinyin.toLowerCase(), 'Writing Pinyin must be lowercase in lesson '+lesson.n);
+  }
+});
+
+test('HSK 1 Pinyin spellings are consistent and slash alternatives do not leak into lesson content', () => {
+  const serialized = JSON.stringify(courses[1]);
+  assert.doesNotMatch(serialized, /shéi\/shuí/);
+  assert.doesNotMatch(serialized, /nǚ’ér/);
+  assert.doesNotMatch(serialized, /xuéshēng/);
+  assert.doesNotMatch(serialized, /nàbiān|zhèbiān|wàibiān|nàlǐ|zhèlǐ/);
+  assert.doesNotMatch(serialized, /búxià/);
+  for (const lesson of courses[1].lessons) assert.ok(!lesson.reading.py.includes('、'), 'Pinyin list separator in lesson '+lesson.n);
+});
+
+test('HSK 1 family and student examples remain internally consistent', () => {
+  const family = courses[1].lessons[3];
+  assert.equal(family.title, '我家有四口人');
+  assert.ok(family.reading.zh.includes('我今年十八岁'));
+  assert.ok(family.reading.zh.includes('哥哥今年二十岁'));
+  assert.ok(!family.reading.zh.includes('两个孩子'));
+  assert.ok(!family.reading.zh.includes('女儿'));
+  const university = courses[1].lessons[10];
+  assert.ok(university.dialogues[2].lines[1][1].includes('我想做老师'));
+  assert.ok(!university.reading.zh.includes('我想读大学'));
+  assert.ok(!university.listening.zh.includes('我想读大学'));
+  assert.ok(university.reading.vi.includes('cũng học tiếng Trung'));
+});
+
+test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and responsive targets', () => {
+  assert.ok(script.includes('data-prev-lesson'));
+  assert.ok(script.includes("if(target.closest('[data-prev-lesson]'))"));
+  assert.ok(script.includes('HSK1_QA_STYLE'));
+  assert.ok(script.includes('min-width:44px;min-height:44px'));
+  assert.ok(script.includes('scroll-margin-top:calc(var(--bvt-topbar-height,143px) + 12px)'));
+  assert.ok(html.includes('strokeModalReturnFocus'));
+  assert.ok(html.includes("document.activeElement===first"));
+  assert.ok(html.includes('aria-modal="true"'));
+  assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
+  assert.ok(html.includes('Noto Sans SC'));
+  assert.ok(sw.includes('hsk1-course-20261219-qa-complete-b'));
 });
