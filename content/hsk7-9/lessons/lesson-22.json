@@ -1,0 +1,478 @@
+{
+ "n": 22,
+ "phase": 3,
+ "title": "好政策不是好口号",
+ "vi": "Chính sách tốt không phải khẩu hiệu hay",
+ "theme": "Chính sách công · quản trị đô thị · ngân sách · giám sát · thực thi",
+ "domains": [
+  "治理",
+  "政策",
+  "社会"
+ ],
+ "keyWords": [
+  "落实",
+  "廉洁",
+  "举措",
+  "选民",
+  "腐败",
+  "典范"
+ ],
+ "grammarIds": [
+  519,
+  520,
+  522
+ ],
+ "vocabularyIds": [
+  5582,
+  5693,
+  5719,
+  5726,
+  5750,
+  5751,
+  5773,
+  5952,
+  6103,
+  6132,
+  6146,
+  6234,
+  6235,
+  6236,
+  6237,
+  6274,
+  6277,
+  6340,
+  6353,
+  6375,
+  6410,
+  6517,
+  6646,
+  6647,
+  6648,
+  6649,
+  6675,
+  6677,
+  6735,
+  6756,
+  6832,
+  6958,
+  6959,
+  6989,
+  7183,
+  7184,
+  7274,
+  7276,
+  7277,
+  7279,
+  7281,
+  7354,
+  7357,
+  7402,
+  7485,
+  7562,
+  7644,
+  7653,
+  7746,
+  7748,
+  7749,
+  7750,
+  7751,
+  7752,
+  7829,
+  7904,
+  7916,
+  7980,
+  7981,
+  7994,
+  8021,
+  8118,
+  8221,
+  8222,
+  8247,
+  8270,
+  8283,
+  8319,
+  8377,
+  8496,
+  8502,
+  8506,
+  8514,
+  8525,
+  8535,
+  8598,
+  8693,
+  8758,
+  8842,
+  9077,
+  9079,
+  9097,
+  9196,
+  9241,
+  9305,
+  9309,
+  9331,
+  9337,
+  9357,
+  9414,
+  9458,
+  9487,
+  9505,
+  9506,
+  9629,
+  9696,
+  9697,
+  9756,
+  9803,
+  9815,
+  9821,
+  9838,
+  9903,
+  9905,
+  9910,
+  9936,
+  9954,
+  10044,
+  10259,
+  10279,
+  10286,
+  10298,
+  10313,
+  10408,
+  10506,
+  10550,
+  10712,
+  10869,
+  10870,
+  10996,
+  5412,
+  5418,
+  5419,
+  5421,
+  5423
+ ],
+ "goals": [
+  "Phân biệt “chính sách”, “biện pháp” và “thực thi” trong quản trị công.",
+  "Đọc hiểu bài phân tích vì sao chính sách tốt vẫn thất bại khi triển khai.",
+  "Phân tích vai trò của ngân sách, giám sát và sự tham gia của người dân.",
+  "Viết đề xuất chính sách có mục tiêu, chi phí và chỉ số đánh giá.",
+  "Thảo luận có phản biện về đánh đổi giữa hiệu quả và tính đại diện."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“参”",
+   "note": "参 đọc cān khi nghĩa “tham gia” (参与, 参加), đọc shēn khi chỉ sâm (人参), đọc cēn trong 参差. Câu dưới đây là cān.",
+   "zh": "居民参与得越早，政策改得越少。",
+   "vi": "Người dân tham gia càng sớm, chính sách phải sửa càng ít."
+  },
+  {
+   "term": "多音字“与”",
+   "note": "与 đọc yǔ khi nghĩa “và, với”, đọc yù khi nghĩa “tham dự” (参与, 与会). Trong 参与, 与 đọc yù.",
+   "zh": "参与不是举手表决，而是提前拿到材料。",
+   "vi": "Tham gia không phải giơ tay biểu quyết, mà là có tài liệu từ trước."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“听证会” ngắt 2+1, trọng âm rơi vào 会; “绩效考核” ngắt 2+2. Đọc sai nhịp dễ bị hiểu thành “nghe chứng” và “khảo sát”.",
+   "zh": "听证会和绩效考核，是这次改革的两个抓手。",
+   "vi": "Phiên điều trần và đánh giá hiệu suất là hai điểm nắm của cải cách lần này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "听证会：一块空地建什么",
+   "lines": [
+    [
+     "规划部门",
+     "这块地原计划建停车场，能缓解周边停车难。",
+     "Lô đất này dự kiến xây bãi đỗ xe, giảm khó khăn đỗ xe quanh đây."
+    ],
+    [
+     "居民甲",
+     "我们缺的是活动场地。老人每天在马路边跳舞。",
+     "Cái chúng tôi thiếu là chỗ sinh hoạt. Người già ngày nào cũng nhảy ở lề đường."
+    ],
+    [
+     "规划部门",
+     "如果改成公园，停车问题会更严重。",
+     "Nếu đổi thành công viên, vấn đề đỗ xe sẽ nặng hơn."
+    ],
+    [
+     "居民乙",
+     "能不能一半一半？地下停车，地上公园。",
+     "Có thể chia đôi không? Đỗ xe dưới đất, công viên trên mặt đất."
+    ],
+    [
+     "规划部门",
+     "技术上可行，但造价要提高三成。",
+     "Về kỹ thuật khả thi, nhưng chi phí tăng ba mươi phần trăm."
+    ],
+    [
+     "居民甲",
+     "钱从哪来？",
+     "Tiền từ đâu?"
+    ],
+    [
+     "规划部门",
+     "一部分区财政，一部分停车收费慢慢回收。",
+     "Một phần ngân sách quận, một phần thu phí đỗ xe thu hồi dần."
+    ],
+    [
+     "居民乙",
+     "这样一来，两边都能接受。真是的，早这样商量不就好了。",
+     "Như vậy thì hai bên đều chấp nhận được. Thật đấy, bàn thế này từ đầu có phải hơn không."
+    ]
+   ]
+  },
+  {
+   "title": "街道办会议：政策到了最后一公里",
+   "lines": [
+    [
+     "街道干部",
+     "区里要求下个月完成老旧小区改造登记，覆盖率要达到九成。",
+     "Quận yêu cầu tháng sau hoàn thành đăng ký cải tạo khu cũ, tỉ lệ bao phủ phải đạt chín mươi phần trăm."
+    ],
+    [
+     "社区主任",
+     "九成可以，但要人。我们三个社区只有五个工作人员。",
+     "Chín mươi phần trăm được, nhưng cần người. Ba khu chúng tôi chỉ có năm nhân viên."
+    ],
+    [
+     "街道干部",
+     "可以从物业和志愿者里抽人。",
+     "Có thể lấy người từ ban quản lý và tình nguyện viên."
+    ],
+    [
+     "社区主任",
+     "志愿者可以帮忙登记，但不能解释政策，解释错了更麻烦。",
+     "Tình nguyện viên giúp đăng ký được, nhưng không giải thích chính sách được, giải thích sai còn rắc rối hơn."
+    ],
+    [
+     "街道干部",
+     "那我们出两份材料：一份给居民看的问答，一份给工作人员用的口径。",
+     "Vậy chúng tôi ra hai tài liệu: một bản hỏi đáp cho dân, một bản hướng dẫn trả lời cho nhân viên."
+    ],
+    [
+     "社区主任",
+     "还要有个电话，居民有问题能打。",
+     "Còn cần một số điện thoại để dân có vấn đề gọi được."
+    ],
+    [
+     "街道干部",
+     "总的来说，先把材料和人配齐，再谈覆盖率。",
+     "Tóm lại, lo đủ tài liệu và người trước, rồi mới bàn tỉ lệ bao phủ."
+    ]
+   ]
+  },
+  {
+   "title": "预算审议：钱该花在哪一排",
+   "lines": [
+    [
+     "代表甲",
+     "今年教育预算增加百分之六，但校车补贴减少了。",
+     "Năm nay ngân sách giáo dục tăng sáu phần trăm, nhưng trợ cấp xe đưa đón giảm."
+    ],
+    [
+     "财政部门",
+     "校车补贴并入交通专项，总额没变。",
+     "Trợ cấp xe đưa đón gộp vào mục giao thông, tổng số không đổi."
+    ],
+    [
+     "代表甲",
+     "总额没变，但审批环节多了两道，学校要等两个月。",
+     "Tổng không đổi, nhưng thêm hai bước phê duyệt, trường phải đợi hai tháng."
+    ],
+    [
+     "财政部门",
+     "这是为了防止重复申请。",
+     "Đây là để tránh xin trùng."
+    ],
+    [
+     "代表乙",
+     "防重复可以理解，但能不能先拨后审？",
+     "Chống trùng thì hiểu được, nhưng có thể cấp trước kiểm sau không?"
+    ],
+    [
+     "财政部门",
+     "可以试点：先按上年额度预拨七成，年底结算。",
+     "Có thể thí điểm: tạm cấp bảy mươi phần trăm theo mức năm trước, cuối năm quyết toán."
+    ],
+    [
+     "代表甲",
+     "这样一来，学校就不用等钱了。",
+     "Như vậy trường không phải đợi tiền nữa."
+    ],
+    [
+     "主持人",
+     "那就把这个方案写进审议意见。",
+     "Vậy ghi phương án này vào ý kiến thẩm tra."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市政府昨天公布，今年将把十七项审批事项合并为五项，平均办理时间从九个工作日压缩到四个。改革后，企业只需提交一套材料，由系统自动分发到相关部门。市政府表示，下一步将公开每项审批的平均耗时，接受社会监督。市政务服务部门表示，下一步将把企业开办、施工许可等高频事项也纳入统一平台。",
+  "vi": "Chính quyền thành phố hôm qua công bố: năm nay sẽ gộp mười bảy mục phê duyệt thành năm, thời gian xử lý trung bình giảm từ chín ngày làm việc xuống bốn ngày. Sau cải cách, doanh nghiệp chỉ cần nộp một bộ hồ sơ, hệ thống tự phân phối đến các cơ quan liên quan. Chính quyền cho biết bước tiếp theo sẽ công khai thời gian xử lý trung bình của từng mục, chịu sự giám sát của xã hội. Sở dịch vụ hành chính cho biết bước tiếp theo sẽ đưa các việc tần suất cao như thành lập doanh nghiệp, giấy phép xây dựng vào nền tảng thống nhất.",
+  "question": "Sau cải cách doanh nghiệp cần nộp mấy bộ hồ sơ?",
+  "options": [
+   "Một bộ",
+   "Năm bộ",
+   "Mười bảy bộ"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: chỉ cần nộp một bộ hồ sơ, hệ thống tự phân phối."
+ },
+ "reading": {
+  "title": "政策落地靠三件小事",
+  "zh": "评价一项公共政策，不能只看文件写得好不好，还要看它落地时发生了什么。第一件小事是窗口。同样一项补贴，如果申请要跑三个部门、交八份材料，实际领取的人就会大幅减少。政策没有失效，是被手续挡住了。第二件小事是口径。基层工作人员如果说不清政策边界，居民就会得到不同答案。同一栋楼，有人被告知符合条件，有人被告知不符合，信任就是这样一点点流失的。第三件小事是反馈。政策执行半年后，有没有人系统地收集“哪里卡住了”？如果没有，问题只能等到媒体曝光才被看见。这三件事都不宏大，却决定了政策的实际效果。说到底，治理能力不在于能写出多漂亮的规划，而在于能不能把一件小事稳定地做好一千次。换句话说，政策的好坏不取决于文件里的形容词，而取决于普通人在窗口前花了多少时间。",
+  "vi": "Đánh giá một chính sách công không thể chỉ nhìn văn bản viết hay hay không, mà còn phải xem khi triển khai đã xảy ra chuyện gì. Việc nhỏ thứ nhất là quầy tiếp nhận. Cùng một khoản trợ cấp, nếu xin phải chạy ba cơ quan, nộp tám loại giấy tờ, số người thực sự nhận được sẽ giảm mạnh. Chính sách không mất hiệu lực, nó bị thủ tục chặn lại. Việc nhỏ thứ hai là cách giải thích. Nhân viên cơ sở nếu không nói rõ ranh giới chính sách, người dân sẽ nhận được câu trả lời khác nhau. Cùng một tòa nhà, người được bảo là đủ điều kiện, người bị bảo là không đủ, niềm tin mất dần theo cách đó. Việc nhỏ thứ ba là phản hồi. Sau nửa năm thực hiện, có ai thu thập một cách hệ thống “chỗ nào bị tắc” không? Nếu không, vấn đề chỉ được thấy khi báo chí phanh phui. Ba việc này đều không lớn, nhưng quyết định hiệu quả thực tế của chính sách. Suy cho cùng, năng lực quản trị không nằm ở chỗ viết được quy hoạch đẹp đến đâu, mà ở chỗ có làm tốt một việc nhỏ một cách ổn định một nghìn lần hay không. Nói cách khác, chính sách tốt hay xấu không phụ thuộc tính từ trong văn bản, mà phụ thuộc người dân mất bao nhiêu thời gian trước quầy."
+ },
+ "recall": [
+  [
+   "thực hiện, đưa vào thực tế",
+   "落实"
+  ],
+  [
+   "liêm khiết",
+   "廉洁"
+  ],
+  [
+   "biện pháp, động thái",
+   "举措"
+  ],
+  [
+   "cử tri",
+   "选民"
+  ],
+  [
+   "tham nhũng",
+   "腐败"
+  ]
+ ],
+ "quiz": [
+  [
+   "Đánh giá chính sách cần nhìn gì?",
+   [
+    "Chuyện gì xảy ra khi triển khai",
+    "Độ dày văn bản",
+    "Quy mô họp báo"
+   ],
+   0,
+   "Bài đọc mở đầu bằng yêu cầu nhìn thực tế triển khai."
+  ],
+  [
+   "Vì sao số người nhận trợ cấp giảm?",
+   [
+    "Thủ tục quá nhiều",
+    "Trợ cấp quá ít",
+    "Tuyên truyền chưa đủ"
+   ],
+   0,
+   "Tác giả nói chính sách bị thủ tục chặn lại."
+  ],
+  [
+   "Giải thích không thống nhất gây ra gì?",
+   [
+    "Người dân nhận câu trả lời khác nhau, mất niềm tin",
+    "Tăng hiệu quả",
+    "Giảm chi phí"
+   ],
+   0,
+   "Ví dụ cùng một tòa nhà, hai câu trả lời khác nhau."
+  ],
+  [
+   "Việc nhỏ thứ ba là gì?",
+   [
+    "Thu thập phản hồi có hệ thống",
+    "Tăng cuộc họp",
+    "Đổi lãnh đạo"
+   ],
+   0,
+   "Bài đọc hỏi “chỗ nào bị tắc” và cần thu thập hệ thống."
+  ],
+  [
+   "Điền từ: 治理能力在于能不能把一件小事稳定地做好___。",
+   [
+    "一千次",
+    "一次",
+    "十次"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "政",
+  "策",
+  "落",
+  "实",
+  "监",
+  "督"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字的政策建议：解决老旧小区加装电梯推进缓慢。需含目标、三项措施、成本来源和一个评估指标。",
+  "requirements": [
+   "Mục tiêu có con số",
+   "Ba biện pháp khác nhau, có thứ tự",
+   "Nêu nguồn chi phí",
+   "Có một chỉ số đánh giá"
+  ],
+  "outline": [
+   "Vấn đề: đồng thuận khó, chi phí cao, thủ tục dài",
+   "Mục tiêu: 2 năm, 60% tòa đủ điều kiện",
+   "Biện pháp 1: quy trình đồng thuận theo tầng",
+   "Biện pháp 2: quỹ hỗ trợ + trả góp",
+   "Biện pháp 3: một cửa xử lý thủ tục",
+   "Đánh giá: số tòa hoàn thành/năm"
+  ],
+  "modelZh": "老旧小区加装电梯，难在三处：一层住户反对、费用分摊谈不拢、审批流程太长。目标是两年内完成六成符合条件楼栋。第一，改“全体同意”为“分层表决”：一楼不承担建设费，且享有采光补偿；二楼以上按楼层递增分摊。表决规则写清楚，避免每次重谈。第二，设专项补助，覆盖总造价的四成，其余部分允许公积金提取和低息分期。第三，把规划、消防、质监合并为一个窗口，材料一次提交，二十个工作日内答复。评估指标只看一个：每年实际完工的楼栋数，而不是签了多少意向书。说到底，政策要解决的是具体的人愿不愿意签字，不是文件里写得多完整。",
+  "modelVi": "Lắp thang máy cho khu nhà cũ khó ở ba chỗ: hộ tầng một phản đối, chi phí chia không thống nhất, thủ tục phê duyệt quá dài. Mục tiêu là trong hai năm hoàn thành sáu mươi phần trăm tòa đủ điều kiện. Thứ nhất, đổi “toàn bộ đồng ý” thành “biểu quyết theo tầng”: tầng một không chịu phí xây dựng và được bồi thường ánh sáng; từ tầng hai trở lên chia theo tầng tăng dần. Quy tắc biểu quyết ghi rõ, tránh mỗi lần lại phải bàn lại. Thứ hai, lập trợ cấp chuyên mục, bao bốn mươi phần trăm tổng chi phí, phần còn lại cho phép rút quỹ nhà ở và trả góp lãi thấp. Thứ ba, gộp quy hoạch, phòng cháy, giám định chất lượng vào một cửa, nộp hồ sơ một lần, trả lời trong hai mươi ngày làm việc. Chỉ số đánh giá chỉ nhìn một thứ: số tòa thực sự hoàn thành mỗi năm, không phải số bản cam kết đã ký. Suy cho cùng, chính sách phải giải quyết việc người cụ thể có chịu ký hay không, không phải văn bản viết đầy đủ đến đâu.",
+  "criteria": [
+   "Mục tiêu có số và thời hạn",
+   "Ba biện pháp xử lý ba nút khác nhau",
+   "Có nguồn chi phí cụ thể",
+   "Chỉ số đánh giá là kết quả, không phải hoạt động",
+   "Dùng đúng 这样一来 hoặc 总的来说"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "好的治理，不是让所有问题一次解决，而是让每一个问题都有人负责、有处可说、有期限可等。",
+   "vi": "Quản trị tốt không phải giải quyết mọi vấn đề một lần, mà là để mỗi vấn đề đều có người chịu trách nhiệm, có nơi để nói, có thời hạn để chờ.",
+   "notes": [
+    "“不是……而是……” giữ nguyên cấu trúc đối lập.",
+    "“有处可说” dịch “có nơi để nói”, giữ nghĩa kênh phản ánh.",
+    "Ba vế “có người / có nơi / có thời hạn” giữ đối xứng như bản gốc.",
+    "“治理” dịch “quản trị”, không dùng “cai trị” vì sai sắc thái hiện đại."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Ngân sách là một bản tuyên bố về thứ tự ưu tiên. Muốn biết một thành phố thực sự coi trọng điều gì, hãy xem tiền của nó đi đâu.",
+   "zh": "预算是一份关于优先顺序的声明。想知道一座城市真正重视什么，就看它的钱花到哪里去了。",
+   "notes": [
+    "“bản tuyên bố” dịch 一份声明, giữ tính văn bản.",
+    "“thứ tự ưu tiên” dịch 优先顺序, thuật ngữ chuẩn.",
+    "“thực sự coi trọng” dịch 真正重视, nhấn tính thực chất.",
+    "“tiền của nó đi đâu” dịch 钱花到哪里去了, khẩu ngữ tự nhiên."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“城市治理应该更重视效率还是更重视参与？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một cơ chế cụ thể.",
+  "keywords": [
+   "效率",
+   "参与",
+   "听证",
+   "时限",
+   "反馈"
+  ],
+  "modelZh": "我的立场是：日常事务重效率，重大事项重参与。第一，修一条路、换一批路灯，居民关心的是什么时候修好，不是开多少次会。这类事应当有时限、有责任人、有公开进度。第二，涉及利益重新分配的事，比如拆迁、建垃圾站、调整学区，必须让受影响的人提前参与。没有参与的决策，执行成本往往更高：一纸通知可能换来三个月的投诉。反过来看，如果所有事都走听证，效率会被拖垮，最后连日常维护都做不完。因此我提出一个机制：按影响面分级。影响一百人以下、预算五十万以下的，部门决定，七天内公示；超过这个范围的，必须听证，并把意见逐条回应。分级标准公开，谁也不能随意改变。",
+  "modelVi": "Lập trường của tôi là: việc thường ngày ưu tiên hiệu quả, việc lớn ưu tiên tham gia. Thứ nhất, sửa một con đường, thay một loạt đèn đường, người dân quan tâm khi nào xong, không phải họp bao nhiêu lần. Loại việc này nên có thời hạn, có người chịu trách nhiệm, có tiến độ công khai. Thứ hai, việc liên quan phân phối lại lợi ích, như giải tỏa, xây trạm rác, điều chỉnh khu tuyển sinh, phải để người bị ảnh hưởng tham gia từ trước. Quyết định không có tham gia thường có chi phí thực thi cao hơn: một tờ thông báo có thể đổi lấy ba tháng khiếu nại. Nhìn ngược lại, nếu việc gì cũng mở điều trần, hiệu quả sẽ bị kéo sụp, cuối cùng đến bảo trì thường ngày cũng không xong. Vì thế tôi đề nghị một cơ chế: phân tầng theo phạm vi ảnh hưởng. Dưới một trăm người bị ảnh hưởng, ngân sách dưới năm trăm nghìn, bộ phận tự quyết, công khai trong bảy ngày; vượt mức đó phải điều trần và trả lời từng ý kiến. Tiêu chí phân tầng công khai, không ai được tùy ý thay đổi.",
+  "criteria": [
+   "Lập trường phân loại theo quy mô",
+   "Hai lý do gắn với hai loại việc",
+   "Phản ví dụ về điều trần tràn lan",
+   "Cơ chế có ngưỡng cụ thể",
+   "Dùng đúng 总的来说 hoặc 这样一来"
+  ]
+ }
+}

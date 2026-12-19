@@ -369,3 +369,83 @@ Hai lỗi cũ (cache name `sw.js`) giữ nguyên, không phát sinh lỗi mới.
 2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json`.
 3. Chưa có file audio thật; Pinyin chưa được chuyên gia bản ngữ xác minh toàn bộ.
 4. Hai test cũ vẫn đỏ, ngoài phạm vi.
+
+---
+
+# Đợt 5 – Bài 21–25
+
+## 32. Thống kê Bài 21–25
+
+| Bài | Chủ đề | Từ | Ngữ pháp | Hội thoại | Nghe | Đọc |
+|---|---|---|---|---|---|---|
+| 21 | 法律、权利与公民责任 | 125 | 516, 517, 518 | Trợ giúp pháp lý · tuyên truyền pháp luật · hòa giải | 128 chữ | 306 chữ |
+| 22 | 公共政策与城市治理 | 125 | 519, 520, 522 | Điều trần · họp phường · thẩm tra ngân sách | 137 chữ | 324 chữ |
+| 23 | 舆论形成与危机传播 | 124 | 523, 524, 527 | Tòa soạn · họp khủng hoảng · tranh luận mạng | 121 chữ | 367 chữ |
+| 24 | 数据、统计与证据 | 124 | 528, 529, 531 | Họp nhóm dữ liệu · tòa soạn · đánh giá chính sách | 122 chữ | 356 chữ |
+| 25 | 科学研究与方法论 | 124 | 532, 534, 535 | Hướng dẫn luận văn · họp lab · phản biện bài báo | 117 chữ | 320 chữ |
+
+- Tổng đợt 5: 622 từ, 15 ngữ pháp, 15 hội thoại, 5 bài nghe, 5 bài đọc, 5 bài viết mẫu, 10 bài dịch, 5 bài nói.
+- Lũy kế: 25 bài, **3.112 từ duy nhất**, **80 cấu trúc ngữ pháp duy nhất**.
+
+**Ghi chú quota:** đề bài ghi 124 từ/bài (620 từ), nhưng công thức quota trong `build_hsk7_9_course.py` (`125 if (n-1)%9 < 4`) yêu cầu bài 21–22 là 125, bài 23–25 là 124, tổng 622. Validator đọc trực tiếp công thức này, nên đã phân bổ theo builder; chênh lệch +2 từ so với bảng trong đề bài.
+
+## 33. Từ vựng đợt 5
+
+| Bài | Số từ | Lõi | Bổ trợ |
+|---|---|---|---|
+| 21 | 125 | 125 | 0 |
+| 22 | 125 | 125 | 0 |
+| 23 | 124 | 124 | 0 |
+| 24 | 124 | 124 | 0 |
+| 25 | 124 | 124 | 0 |
+
+Không trùng ID với Bài 1–20 hoặc giữa các bài trong đợt; toàn bộ thuộc CTI 七-九级.
+
+## 34. Ngữ pháp đợt 5
+
+| Bài | grammarIds | Nhóm chức năng |
+|---|---|---|
+| 21 | 516, 517, 518 | 无论如何, 要我说, 这不 |
+| 22 | 519, 520, 522 | 这样一来, 真是的, 总的来说 |
+| 23 | 523, 524, 527 | 总而言之, X到这个地步, X就X个Y |
+| 24 | 528, 529, 531 | X了Y，Y了X, X也好Y也罢, 不亚于 |
+| 25 | 532, 534, 535 | 不知X才好, 动词+得个, 动词+个X |
+
+## 35. Pinyin đợt 5
+
+Kiểm tra tay thêm 10 trường hợp: 遗 (yí), 假 (jiǎ), 参 (cān), 与 (yù trong 参与), 曝 (bào), 哄 (hōng), 数 (shù/shǔ), 量 (liàng), 钻 (zuān), 兴 (xīng). Tổng số mục: 46.
+
+Chờ xác minh: 听证会, 舆情监测, 置信区间, 显著性检验, 同行评议 — chưa có bản ghi âm chuẩn.
+
+## 36. Lỗi phát hiện trong đợt 5
+
+| Lỗi | Xử lý |
+|---|---|
+| Bài 21: câu dịch tiếng Việt lẫn ký tự Hán (“Chủ拖”) | Sửa thành “Sếp nợ ba tháng lương” |
+| Bài 22: bài đọc 284 chữ, dưới ngưỡng 300 | Bổ sung một câu kết, 324 chữ + dịch tương ứng |
+| Bài nghe 21–25 dài 86–100 chữ | Bổ sung một câu, hiện 117–137 chữ |
+| Bài 1–20 | Không sửa |
+
+## 37. Kiểm thử đợt 5
+
+```
+python3 scripts/validate_hsk7_9_lessons.py
+  files: 25  checks: 11894  RESULT: PASS
+  unique vocabulary: 3112  unique grammar: 80
+
+python3 scripts/build_hsk7_9_course.py --partial
+  partial mode: validated 25 lessons, no output written
+
+node --test qa-tests/*.test.cjs
+  tests 264 · pass 262 · fail 2  (2 lỗi cũ, không đổi so với baseline)
+
+git diff --check
+  clean
+```
+
+## 38. Còn tồn tại
+
+1. 25/45 bài; Bài 26–45 chưa làm.
+2. Chưa tích hợp runtime, chưa tạo `data/hsk7-9-course-lessons.json`.
+3. Chưa có audio thật; Pinyin chưa được người bản ngữ xác minh toàn bộ.
+4. Hai test cũ vẫn đỏ (cache name `sw.js`), ngoài phạm vi.

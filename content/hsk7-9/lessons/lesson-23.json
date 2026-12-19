@@ -1,0 +1,476 @@
+{
+ "n": 23,
+ "phase": 3,
+ "title": "一条消息是怎么变成“事实”的",
+ "vi": "Một tin nhắn trở thành “sự thật” như thế nào",
+ "theme": "Dư luận · truyền thông · khủng hoảng · kiểm chứng · quản trị danh tiếng",
+ "domains": [
+  "媒体",
+  "社会",
+  "传播"
+ ],
+ "keyWords": [
+  "丑闻",
+  "声誉",
+  "名声",
+  "名誉",
+  "呼声",
+  "揭露"
+ ],
+ "grammarIds": [
+  523,
+  524,
+  527
+ ],
+ "vocabularyIds": [
+  5452,
+  5733,
+  5885,
+  5970,
+  5989,
+  6022,
+  6041,
+  6077,
+  6141,
+  6156,
+  6190,
+  6201,
+  6213,
+  6218,
+  6302,
+  6328,
+  6362,
+  6365,
+  6429,
+  6433,
+  6434,
+  6435,
+  6436,
+  6439,
+  6441,
+  6442,
+  6443,
+  6444,
+  6445,
+  6451,
+  6463,
+  6466,
+  6585,
+  6595,
+  6749,
+  6830,
+  6903,
+  6904,
+  6905,
+  6906,
+  6907,
+  6908,
+  6909,
+  6912,
+  6913,
+  6943,
+  6956,
+  7049,
+  7081,
+  7083,
+  7084,
+  7086,
+  7089,
+  7090,
+  7096,
+  7100,
+  7151,
+  7155,
+  7163,
+  7164,
+  7165,
+  7167,
+  7180,
+  7187,
+  7188,
+  7204,
+  7224,
+  7236,
+  7239,
+  7253,
+  7255,
+  7296,
+  7297,
+  7308,
+  7379,
+  7463,
+  7481,
+  7482,
+  7483,
+  7484,
+  7498,
+  7539,
+  7546,
+  7561,
+  7599,
+  7660,
+  7762,
+  7778,
+  7779,
+  7780,
+  7789,
+  7792,
+  7802,
+  7809,
+  7840,
+  7868,
+  7869,
+  7871,
+  7873,
+  7874,
+  7925,
+  7967,
+  8032,
+  8041,
+  8068,
+  8086,
+  8087,
+  8088,
+  8112,
+  8113,
+  8126,
+  8134,
+  8150,
+  8171,
+  8175,
+  8180,
+  8194,
+  8220,
+  8239,
+  8248,
+  8251,
+  8265,
+  8280,
+  8291
+ ],
+ "goals": [
+  "Phân biệt “sự kiện”, “cách kể” và “dư luận” trong quá trình hình thành tin tức.",
+  "Đọc hiểu bài phân tích về tốc độ lan truyền và trách nhiệm kiểm chứng.",
+  "Phân tích các bước xử lý khủng hoảng truyền thông có nguyên tắc.",
+  "Viết một thông cáo phản hồi khủng hoảng có thời gian và bằng chứng.",
+  "Thảo luận có phản biện về ranh giới giữa tự do báo chí và trách nhiệm."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“曝”",
+   "note": "曝 đọc bào trong 曝光 (phơi sáng, đưa ra ánh sáng), đọc pù trong 曝晒 (phơi nắng). Câu dưới đây là bào.",
+   "zh": "照片一曝光，事情就压不住了。",
+   "vi": "Bức ảnh vừa bị đưa ra ánh sáng, sự việc không còn giữ kín được."
+  },
+  {
+   "term": "多音字“哄”",
+   "note": "哄 đọc hōng khi nghĩa “ồn ào, xúm vào” (哄动, 一哄而上), đọc hǒng khi nghĩa “dỗ”, đọc hòng khi nghĩa “quấy”. Câu dưới đây là hōng.",
+   "zh": "评论区一哄而上，理性讨论就没有了。",
+   "vi": "Bình luận xúm vào một loạt, thảo luận lý tính biến mất."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“危机公关” ngắt 2+2, trọng âm rơi vào 公关; “舆情监测” ngắt 2+2, trọng âm rơi vào 监测. Đọc liền dễ nghe thành “nguy cơ công quan”.",
+   "zh": "危机公关和舆情监测，是这次培训的两块内容。",
+   "vi": "Quan hệ công chúng khủng hoảng và giám sát dư luận là hai nội dung của buổi tập huấn này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "编辑部：这条消息能不能发",
+   "lines": [
+    [
+     "记者",
+     "网上传一个学校食堂用过期食材，有照片，我想今天发。",
+     "Trên mạng lan tin một trường dùng nguyên liệu quá hạn, có ảnh, tôi muốn đăng hôm nay."
+    ],
+    [
+     "编辑",
+     "照片能确认是那个食堂吗？拍摄时间呢？",
+     "Ảnh xác nhận được là căng tin đó không? Thời gian chụp?"
+    ],
+    [
+     "记者",
+     "发布者说是昨天，但没给原图。",
+     "Người đăng nói là hôm qua, nhưng không đưa ảnh gốc."
+    ],
+    [
+     "编辑",
+     "那就先打电话给学校和监管部门，两边都要问。",
+     "Vậy gọi cho trường và cơ quan quản lý trước, hỏi cả hai bên."
+    ],
+    [
+     "记者",
+     "如果他们不回呢？",
+     "Nếu họ không trả lời?"
+    ],
+    [
+     "编辑",
+     "不回也要写进去：截至发稿，校方未回应。这不是站队，是交代。",
+     "Không trả lời cũng phải ghi: đến giờ phát hành, nhà trường chưa phản hồi. Đây không phải chọn phe, mà là minh bạch."
+    ],
+    [
+     "记者",
+     "那标题怎么写？",
+     "Vậy tiêu đề viết thế nào?"
+    ],
+    [
+     "编辑",
+     "标题只写已核实的事实。事情闹到这个份上，读者要的是真相，不是情绪。",
+     "Tiêu đề chỉ ghi sự thật đã kiểm chứng. Sự việc đã đến mức này, người đọc cần sự thật, không phải cảm xúc."
+    ]
+   ]
+  },
+  {
+   "title": "企业危机会议：先道歉还是先解释",
+   "lines": [
+    [
+     "公关负责人",
+     "视频已经传了二十万次，评论区都在骂。",
+     "Video đã lan hai trăm nghìn lần, bình luận đều chửi."
+    ],
+    [
+     "总经理",
+     "我们的产品确实有问题，但视频里有些说法夸大了。",
+     "Sản phẩm của chúng ta đúng là có vấn đề, nhưng một số nội dung trong video bị phóng đại."
+    ],
+    [
+     "公关负责人",
+     "那就分两步：今天先道歉并公布召回方案，明天再说明被夸大的部分。",
+     "Vậy chia hai bước: hôm nay xin lỗi và công bố phương án thu hồi, mai giải thích phần bị phóng đại."
+    ],
+    [
+     "总经理",
+     "会不会显得心虚？",
+     "Có vẻ như mình yếu thế không?"
+    ],
+    [
+     "公关负责人",
+     "不会。先解决受影响的人，再谈事实细节，顺序不能反。",
+     "Không. Giải quyết người bị ảnh hưởng trước, rồi mới bàn chi tiết sự thật, thứ tự không thể đảo."
+    ],
+    [
+     "总经理",
+     "召回要多少钱？",
+     "Thu hồi tốn bao nhiêu?"
+    ],
+    [
+     "公关负责人",
+     "预算已经算了，比拖三个月的损失小。说真的，越拖越贵。",
+     "Ngân sách đã tính, nhỏ hơn thiệt hại của ba tháng kéo dài. Nói thật, càng kéo càng đắt."
+    ]
+   ]
+  },
+  {
+   "title": "网络讨论：一段视频能证明什么",
+   "lines": [
+    [
+     "网友甲",
+     "视频里店员明明推了顾客，这还有什么好讨论的？",
+     "Trong video nhân viên rõ ràng đẩy khách, còn gì để bàn?"
+    ],
+    [
+     "网友乙",
+     "视频只有八秒，前面发生了什么我们不知道。",
+     "Video chỉ tám giây, trước đó xảy ra gì chúng ta không biết."
+    ],
+    [
+     "网友甲",
+     "你这是在替商家说话吧？",
+     "Cậu đang nói đỡ cho cửa hàng đấy à?"
+    ],
+    [
+     "网友乙",
+     "不是替谁说话，是提醒别拿八秒当全部。",
+     "Không nói đỡ cho ai, chỉ nhắc đừng lấy tám giây làm toàn bộ."
+    ],
+    [
+     "网友甲",
+     "那你说怎么办？",
+     "Vậy cậu nói xem làm thế nào?"
+    ],
+    [
+     "网友乙",
+     "看完整监控、看双方说法、看处理结果。缺一样，结论就只能是暂时的。",
+     "Xem toàn bộ camera, xem lời hai bên, xem kết quả xử lý. Thiếu một thứ, kết luận chỉ là tạm thời."
+    ],
+    [
+     "网友甲",
+     "行吧，那我等官方通报。",
+     "Được rồi, vậy tôi đợi thông báo chính thức."
+    ],
+    [
+     "网友乙",
+     "等通报也是等，但别在等的过程中先判了。",
+     "Đợi thông báo cũng là đợi, nhưng đừng phán trước trong lúc đợi."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市网信办昨天通报，一则“某超市食品检出问题”的消息在两天内被转发八万次，经检测为不实信息。发布者已删除内容并公开道歉。网信办提醒，转发前应查看信息来源，对无法核实的消息不要二次传播。平台方面表示，已对相关账号采取限制措施，并上线来源标注功能。",
+  "vi": "Phòng quản lý mạng thành phố hôm qua thông báo: một tin “siêu thị nọ phát hiện vấn đề trong thực phẩm” bị chuyển tiếp tám mươi nghìn lần trong hai ngày, qua kiểm nghiệm là thông tin không đúng. Người đăng đã xóa nội dung và xin lỗi công khai. Cơ quan này nhắc trước khi chuyển tiếp nên xem nguồn tin, không lan truyền lần hai với tin không kiểm chứng được. Phía nền tảng cho biết đã áp dụng biện pháp hạn chế với tài khoản liên quan và đưa chức năng ghi nguồn vào sử dụng.",
+  "question": "Cơ quan quản lý mạng nhắc gì trước khi chuyển tiếp?",
+  "options": [
+   "Xem nguồn tin",
+   "Chuyển tiếp nhanh hơn",
+   "Liên hệ luật sư"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: trước khi chuyển tiếp phải xem nguồn, không lan truyền tin không kiểm chứng được."
+ },
+ "reading": {
+  "title": "先核实，再转发",
+  "zh": "一条消息要变成“事实”，通常要经过三步：有人看见、有人讲述、有人相信。前两步需要时间，第三步却常常只要几秒钟。社交平台把这三步压缩了。一张照片、一段八秒视频，配上情绪化的标题，就足以让几万人同时得出结论。至于照片拍于何时、视频前发生了什么、当事人有没有解释，往往被放在最后，甚至永远不来。这不是说公众不理性，而是信息环境在奖励速度。转发最快的人获得关注，核实最慢的人失去流量。要改变这种激励，靠呼吁不够，需要机制：平台标注信息来源，媒体公开核实过程，学校教基本的核查方法。当然，核实也有代价。过度谨慎会让重要信息延迟，延误本身也可能造成伤害。因此，核实的目标不是无限求证，而是让关键事实达到“足以行动”的程度：谁、何时、何地、发生了什么、谁负责。说到底，判断一条消息，先问它是谁说的，再问它能不能被独立证实。这两问，比任何情绪都可靠。",
+  "vi": "Một tin muốn trở thành “sự thật” thường qua ba bước: có người thấy, có người kể, có người tin. Hai bước đầu cần thời gian, bước thứ ba thường chỉ cần vài giây. Nền tảng xã hội nén ba bước này lại. Một bức ảnh, một video tám giây, cộng tiêu đề đầy cảm xúc, đủ để vài chục nghìn người cùng kết luận. Còn ảnh chụp khi nào, trước video xảy ra gì, đương sự có giải thích không, thường bị đặt cuối, thậm chí không bao giờ đến. Đây không phải nói công chúng thiếu lý tính, mà là môi trường thông tin đang thưởng cho tốc độ. Người chuyển tiếp nhanh nhất được chú ý, người kiểm chứng chậm nhất mất lưu lượng. Muốn thay đổi động lực này, kêu gọi là không đủ, cần cơ chế: nền tảng ghi nguồn tin, báo chí công khai quá trình kiểm chứng, trường học dạy cách kiểm tra cơ bản. Đương nhiên, kiểm chứng cũng có giá. Quá thận trọng sẽ làm tin quan trọng bị chậm, sự chậm trễ cũng có thể gây hại. Vì thế, mục tiêu của kiểm chứng không phải truy vấn vô hạn, mà là đưa sự thật then chốt đến mức “đủ để hành động”: ai, khi nào, ở đâu, xảy ra gì, ai chịu trách nhiệm. Suy cho cùng, đánh giá một tin, trước hết hỏi ai nói, rồi hỏi có thể được xác nhận độc lập không. Hai câu hỏi này đáng tin hơn mọi cảm xúc."
+ },
+ "recall": [
+  [
+   "bê bối, scandal",
+   "丑闻"
+  ],
+  [
+   "uy tín",
+   "声誉"
+  ],
+  [
+   "tiếng tăm",
+   "名声"
+  ],
+  [
+   "danh dự",
+   "名誉"
+  ],
+  [
+   "tiếng nói, sự ủng hộ",
+   "呼声"
+  ]
+ ],
+ "quiz": [
+  [
+   "Ba bước biến tin thành “sự thật” KHÔNG gồm bước nào?",
+   [
+    "Có người thấy",
+    "Có người kể",
+    "Có người bấm thích"
+   ],
+   2,
+   "Ba bước là: thấy, kể, tin."
+  ],
+  [
+   "Nền tảng xã hội nén bước nào lại?",
+   [
+    "Bước thứ ba (tin)",
+    "Bước thứ nhất",
+    "Cả ba đều không"
+   ],
+   0,
+   "Bài đọc nói bước thứ ba chỉ còn vài giây."
+  ],
+  [
+   "Tác giả nói môi trường thông tin thưởng cho điều gì?",
+   [
+    "Tốc độ",
+    "Độ chính xác",
+    "Độ sâu"
+   ],
+   0,
+   "Người chuyển tiếp nhanh được chú ý."
+  ],
+  [
+   "Mục tiêu của kiểm chứng là gì?",
+   [
+    "Đưa sự thật then chốt đến mức đủ để hành động",
+    "Truy vấn vô hạn",
+    "Trì hoãn phát hành"
+   ],
+   0,
+   "Bài đọc nêu rõ tiêu chí “đủ để hành động”."
+  ],
+  [
+   "Điền từ: 先问它是谁说的，再问它能不能被___。",
+   [
+    "独立证实",
+    "转发",
+    "删除"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "舆",
+  "论",
+  "核",
+  "实",
+  "声",
+  "明"
+ ],
+ "writingTask": {
+  "prompt": "某公司产品被指质量问题，视频热传。请写 250–300 字声明：已核实的事实、措施、时间表、联系方式。",
+  "requirements": [
+   "Tách rõ điều đã xác nhận và điều đang xác minh",
+   "Có biện pháp cụ thể cho người bị ảnh hưởng",
+   "Có mốc thời gian",
+   "Có kênh liên hệ và cam kết cập nhật"
+  ],
+  "outline": [
+   "Mở: ghi nhận phản ánh, xin lỗi nếu có thiệt hại",
+   "Đã xác nhận: lô hàng, thời gian, số lượng",
+   "Đang xác minh: nguyên nhân, phạm vi",
+   "Biện pháp: thu hồi, đổi trả, bồi thường",
+   "Mốc thời gian và kênh liên hệ"
+  ],
+  "modelZh": "关于网络上反映的我公司某批次产品问题，现说明如下。第一，已确认的事实：该批次产品共一千二百件，生产日期为上月八日，目前已暂停销售。第二，正在核实的内容：视频中提到的异味原因，我们已送第三方机构检测，预计五个工作日内出结果。第三，已采取的措施：凡购买该批次产品的顾客，可凭小票无条件退换；如因使用造成损失，公司将依法承担。第四，时间安排：本月二十日前完成全部召回，二十五日前公布检测报告。第五，联系方式：客服电话与线上通道二十四小时开放。我们接受监督，也会在结果出来后第一时间公布，不回避、不拖延。",
+  "modelVi": "Về vấn đề sản phẩm thuộc một lô của công ty được phản ánh trên mạng, nay xin trình bày như sau. Thứ nhất, sự thật đã xác nhận: lô sản phẩm này gồm một nghìn hai trăm chiếc, ngày sản xuất là mùng tám tháng trước, hiện đã tạm dừng bán. Thứ hai, nội dung đang xác minh: nguyên nhân mùi lạ nêu trong video, chúng tôi đã gửi cơ quan bên thứ ba kiểm nghiệm, dự kiến có kết quả trong năm ngày làm việc. Thứ ba, biện pháp đã áp dụng: khách đã mua lô này có thể đổi trả vô điều kiện khi có hóa đơn; nếu sử dụng gây thiệt hại, công ty chịu trách nhiệm theo pháp luật. Thứ tư, tiến độ thời gian: hoàn tất thu hồi trước ngày hai mươi tháng này, công bố báo cáo kiểm nghiệm trước ngày hai mươi lăm. Thứ năm, kênh liên hệ: điện thoại chăm sóc khách hàng và kênh trực tuyến mở hai mươi bốn giờ. Chúng tôi chấp nhận giám sát, và sẽ công bố ngay khi có kết quả, không né tránh, không trì hoãn.",
+  "criteria": [
+   "Phân biệt rõ đã xác nhận / đang xác minh",
+   "Có biện pháp cho người bị ảnh hưởng",
+   "Có hai mốc thời gian cụ thể",
+   "Có kênh liên hệ",
+   "Dùng đúng 总而言之 hoặc 说真的"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "谣言最怕的不是删帖，而是有人把完整的时间线摆出来。信息越具体，猜测的空间就越小。",
+   "vi": "Điều tin đồn sợ nhất không phải bị xóa bài, mà là có người đưa ra toàn bộ dòng thời gian. Thông tin càng cụ thể, không gian cho phỏng đoán càng nhỏ.",
+   "notes": [
+    "“最怕的不是……而是……” giữ cấu trúc nhấn mạnh.",
+    "“删帖” dịch “bị xóa bài”, giữ nghĩa hành động quản lý nội dung.",
+    "“摆出来” dịch “đưa ra”, giữ sắc thái công khai.",
+    "“猜测的空间” dịch “không gian cho phỏng đoán”, giữ ẩn dụ không gian."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một thông cáo tốt không cần viết dài, nhưng phải trả lời được ba câu: chuyện gì đã xảy ra, ai chịu trách nhiệm, tiếp theo sẽ làm gì.",
+   "zh": "一份好的声明不需要写得很长，但必须回答三个问题：发生了什么、谁负责、接下来怎么办。",
+   "notes": [
+    "“không cần viết dài” dịch 不需要写得很长, giữ mức độ vừa phải.",
+    "“phải trả lời được” dịch 必须回答, nghĩa vụ.",
+    "Ba câu hỏi giữ đối xứng 3+3+5 âm tiết như bản gốc.",
+    "“tiếp theo sẽ làm gì” dịch 接下来怎么办, khẩu ngữ tự nhiên."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“媒体报道应该更快还是更准？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một quy tắc cụ thể.",
+  "keywords": [
+   "速度",
+   "准确",
+   "核实",
+   "时效",
+   "责任"
+  ],
+  "modelZh": "我的立场是：准确优先，但速度不能放弃。第一，准确是媒体的底线。一条错误信息造成的伤害，往往需要十条更正才能弥补，而且很多人根本看不到更正。第二，速度关系到公共安全。地震、疫情、交通中断，晚一小时发布，可能就多一批人陷入危险。反过来看，如果为了快而放弃核实，媒体就从“记录者”变成了“放大器”，越有影响力，危害越大。因此我提出一个规则：事实性内容必须核实到“两个独立来源”；紧急情况下可以先发“正在核实”，但必须给出下一次更新的时间。这样既不隐瞒，也不抢跑。",
+  "modelVi": "Lập trường của tôi là: ưu tiên chính xác, nhưng không bỏ tốc độ. Thứ nhất, chính xác là ranh giới đáy của báo chí. Thiệt hại do một tin sai thường cần mười lần đính chính mới bù được, mà nhiều người không hề thấy đính chính. Thứ hai, tốc độ liên quan an toàn công cộng. Động đất, dịch bệnh, giao thông gián đoạn, chậm một giờ có thể thêm một nhóm người rơi vào nguy hiểm. Nhìn ngược lại, nếu vì nhanh mà bỏ kiểm chứng, báo chí từ “người ghi chép” biến thành “bộ khuếch đại”, càng có ảnh hưởng càng gây hại. Vì thế tôi đề nghị một quy tắc: nội dung sự thật phải kiểm chứng đến “hai nguồn độc lập”; trong tình huống khẩn cấp có thể đăng “đang xác minh”, nhưng phải nêu thời điểm cập nhật tiếp theo. Như vậy không che giấu, cũng không chạy trước.",
+  "criteria": [
+   "Lập trường có thứ tự ưu tiên",
+   "Hai lý do độc lập",
+   "Phản ví dụ về bỏ kiểm chứng",
+   "Quy tắc có tiêu chí hai nguồn",
+   "Dùng đúng 反过来看 hoặc 总而言之"
+  ]
+ }
+}

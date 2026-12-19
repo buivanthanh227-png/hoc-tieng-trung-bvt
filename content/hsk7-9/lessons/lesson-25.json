@@ -1,0 +1,476 @@
+{
+ "n": 25,
+ "phase": 3,
+ "title": "研究的第一步不是找答案",
+ "vi": "Bước đầu của nghiên cứu không phải tìm đáp án",
+ "theme": "Khoa học · phương pháp luận · giả thuyết · công bố · liêm chính nghiên cứu",
+ "domains": [
+  "学术",
+  "科学",
+  "伦理"
+ ],
+ "keyWords": [
+  "诠释",
+  "专著",
+  "摘要",
+  "隐含",
+  "郑重",
+  "使命"
+ ],
+ "grammarIds": [
+  532,
+  534,
+  535
+ ],
+ "vocabularyIds": [
+  5498,
+  5506,
+  5567,
+  5703,
+  5716,
+  5784,
+  5847,
+  5884,
+  5890,
+  5892,
+  5894,
+  5895,
+  6032,
+  6066,
+  6119,
+  6122,
+  6222,
+  6420,
+  6449,
+  6459,
+  6474,
+  6587,
+  6588,
+  6613,
+  6625,
+  6651,
+  6728,
+  6766,
+  7128,
+  7215,
+  7217,
+  7262,
+  7299,
+  7301,
+  7352,
+  7601,
+  7656,
+  7738,
+  7863,
+  7961,
+  8006,
+  8114,
+  8116,
+  8217,
+  8252,
+  8263,
+  8266,
+  8292,
+  8450,
+  8485,
+  8522,
+  8523,
+  8526,
+  8527,
+  8528,
+  8529,
+  8541,
+  8584,
+  8594,
+  8604,
+  8675,
+  8713,
+  8724,
+  8750,
+  8793,
+  8837,
+  8852,
+  9039,
+  9084,
+  9191,
+  9217,
+  9279,
+  9499,
+  9591,
+  9598,
+  9736,
+  9739,
+  9852,
+  9882,
+  9904,
+  9948,
+  9961,
+  9985,
+  10010,
+  10026,
+  10068,
+  10099,
+  10149,
+  10187,
+  10189,
+  10191,
+  10192,
+  10210,
+  10216,
+  10238,
+  10242,
+  10257,
+  10273,
+  10330,
+  10381,
+  10402,
+  10462,
+  10472,
+  10487,
+  10541,
+  10553,
+  10614,
+  10654,
+  10663,
+  10671,
+  10695,
+  10778,
+  10780,
+  10816,
+  10817,
+  10818,
+  10819,
+  10832,
+  10833,
+  10834,
+  10835,
+  10840,
+  10856,
+  10862
+ ],
+ "goals": [
+  "Phân biệt “giả thuyết”, “kết quả” và “kết luận” trong một nghiên cứu.",
+  "Đọc hiểu bài phân tích về khả năng lặp lại và giá trị của bằng chứng.",
+  "Phân tích các tiêu chí đánh giá một bài báo khoa học.",
+  "Viết đề cương nghiên cứu ngắn có câu hỏi, phương pháp và hạn chế.",
+  "Thảo luận có phản biện về ranh giới giữa nghiên cứu và ứng dụng."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“钻”",
+   "note": "钻 đọc zuān khi nghĩa “chui, đào sâu” (钻研, 钻进), đọc zuàn khi chỉ “mũi khoan, đồ trang sức” (钻石). Câu dưới đây là zuān.",
+   "zh": "做研究要钻得进去，也要出得来。",
+   "vi": "Làm nghiên cứu phải chui vào được sâu, cũng phải ra được."
+  },
+  {
+   "term": "多音字“兴”",
+   "note": "兴 đọc xīng khi nghĩa “hưng thịnh, bắt đầu” (兴起, 兴奋), đọc xìng khi nghĩa “hứng thú” (兴趣, 高兴). Câu dưới đây là xīng.",
+   "zh": "一个方向能不能兴起来，靠的是结果能不能被重复。",
+   "vi": "Một hướng có phát triển lên được hay không dựa vào việc kết quả có lặp lại được không."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“同行评议” ngắt 2+2, trọng âm rơi vào 评议; “可重复性” ngắt 3+2, trọng âm rơi vào 重复. Đọc sai nhịp dễ nghe thành “cùng đi bình nghị”.",
+   "zh": "同行评议和可重复性，是科学共同体的两条底线。",
+   "vi": "Phản biện đồng nghiệp và khả năng lặp lại là hai ranh giới đáy của cộng đồng khoa học."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "导师指导：别急着证明自己对",
+   "lines": [
+    [
+     "学生",
+     "老师，我的实验做完了，数据基本支持我的假设，我想直接写结论。",
+     "Thưa thầy, thí nghiệm xong rồi, dữ liệu cơ bản ủng hộ giả thuyết, em muốn viết kết luận luôn."
+    ],
+    [
+     "导师",
+     "先别急。你有没有做过能推翻自己的检验？",
+     "Đừng vội. Em đã làm kiểm tra có thể bác bỏ chính mình chưa?"
+    ],
+    [
+     "学生",
+     "没有，我主要是找支持证据。",
+     "Chưa, em chủ yếu tìm bằng chứng ủng hộ."
+    ],
+    [
+     "导师",
+     "那就危险了。只找支持证据，任何假设都能“被证明”。",
+     "Vậy là nguy hiểm. Chỉ tìm bằng chứng ủng hộ thì giả thuyết nào cũng “được chứng minh”."
+    ],
+    [
+     "学生",
+     "那我该怎么做？",
+     "Vậy em nên làm gì?"
+    ],
+    [
+     "导师",
+     "补一组对照，再想想什么结果会让你放弃这个假设。想不出来，说明假设本身写得不清楚。",
+     "Bổ sung một nhóm đối chứng, rồi nghĩ xem kết quả nào sẽ khiến em từ bỏ giả thuyết. Không nghĩ ra nghĩa là giả thuyết viết chưa rõ."
+    ],
+    [
+     "学生",
+     "我确实没想过放弃的条件。",
+     "Em đúng là chưa nghĩ đến điều kiện từ bỏ."
+    ],
+    [
+     "导师",
+     "不知该先补哪一块是正常的，但这一步不能跳。",
+     "Không biết nên bổ sung phần nào trước là bình thường, nhưng bước này không thể bỏ."
+    ]
+   ]
+  },
+  {
+   "title": "实验室会议：结果重复不出来",
+   "lines": [
+    [
+     "研究员甲",
+     "按论文的方法做了三次，结果都对不上。",
+     "Làm theo phương pháp trong bài ba lần, kết quả đều không khớp."
+    ],
+    [
+     "研究员乙",
+     "参数是不是不一样？温度、浓度、时间。",
+     "Thông số có khác không? Nhiệt độ, nồng độ, thời gian."
+    ],
+    [
+     "研究员甲",
+     "温度一样，浓度按论文写的配的。",
+     "Nhiệt độ giống, nồng độ pha theo bài viết."
+    ],
+    [
+     "研究员乙",
+     "那可能论文没写全。很多细节在补充材料里，甚至根本没写。",
+     "Vậy có thể bài viết không đầy đủ. Nhiều chi tiết ở tài liệu bổ sung, thậm chí không viết."
+    ],
+    [
+     "研究员甲",
+     "要不要联系作者？",
+     "Có nên liên hệ tác giả không?"
+    ],
+    [
+     "研究员乙",
+     "要，先礼后兵。问清楚步骤，再决定是不是写评论。",
+     "Nên, trước lễ sau binh. Hỏi rõ các bước, rồi mới quyết định có viết bình luận hay không."
+    ],
+    [
+     "研究员甲",
+     "如果作者不回呢？",
+     "Nếu tác giả không trả lời?"
+    ],
+    [
+     "研究员乙",
+     "那就把我们的重复过程和原始数据整理好，投给期刊的重复性栏目。",
+     "Vậy sắp xếp quá trình lặp lại và dữ liệu gốc của chúng ta, gửi cho chuyên mục tái lập của tạp chí."
+    ]
+   ]
+  },
+  {
+   "title": "审稿意见：方法写得太省",
+   "lines": [
+    [
+     "审稿人",
+     "样本只有三十人，却做了六个分组，每组五个人，统计效力不够。",
+     "Mẫu chỉ ba mươi người mà chia sáu nhóm, mỗi nhóm năm người, lực thống kê không đủ."
+    ],
+    [
+     "作者",
+     "我们受条件限制，只能招到这些。",
+     "Chúng tôi bị giới hạn điều kiện, chỉ tuyển được chừng đó."
+    ],
+    [
+     "审稿人",
+     "限制可以理解，但结论要跟着收缩。现在写“普遍适用”，超出了数据能支持的范围。",
+     "Hạn chế thì hiểu được, nhưng kết luận phải co lại theo. Hiện viết “áp dụng phổ biến” là vượt quá phạm vi dữ liệu ủng hộ."
+    ],
+    [
+     "作者",
+     "那我们改成“在特定条件下观察到”。",
+     "Vậy chúng tôi đổi thành “quan sát trong điều kiện cụ thể”."
+    ],
+    [
+     "审稿人",
+     "对，再把局限单独写一段，别藏在讨论最后一句。",
+     "Đúng, rồi viết hạn chế thành một đoạn riêng, đừng giấu ở câu cuối phần thảo luận."
+    ],
+    [
+     "作者",
+     "明白了，我们改完再投。",
+     "Hiểu rồi, chúng tôi sửa xong sẽ gửi lại."
+    ],
+    [
+     "审稿人",
+     "还有一点，图表要能单独看懂，别让读者来回翻正文。",
+     "Còn một điểm, biểu đồ phải tự đọc hiểu được, đừng để người đọc lật qua lật lại phần chính văn."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "某期刊昨天宣布撤回一篇两年前发表的论文。原因是作者无法提供原始数据，另有两个实验室重复实验均未得到相同结果。期刊表示，撤回不等于指控造假，但数据缺失本身已影响结论的可信度。期刊同时公布了处理流程，并表示将在三个月内更新作者申诉的结果。",
+  "vi": "Một tạp chí hôm qua công bố rút một bài báo công bố hai năm trước. Nguyên nhân là tác giả không cung cấp được dữ liệu gốc, và hai phòng thí nghiệm khác lặp lại thí nghiệm đều không thu được kết quả giống. Tạp chí cho biết rút bài không đồng nghĩa với cáo buộc gian lận, nhưng việc thiếu dữ liệu tự nó đã ảnh hưởng đến độ tin cậy của kết luận. Tạp chí đồng thời công bố quy trình xử lý và cho biết sẽ cập nhật kết quả khiếu nại của tác giả trong ba tháng.",
+  "question": "Tạp chí nói rút bài có đồng nghĩa với cáo buộc gian lận không?",
+  "options": [
+   "Không đồng nghĩa",
+   "Đồng nghĩa",
+   "Không đưa ra ý kiến"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: rút bài không bằng cáo buộc gian lận, nhưng thiếu dữ liệu làm giảm độ tin cậy."
+ },
+ "reading": {
+  "title": "可重复，才可信",
+  "zh": "科学结论的力量，不来自某个权威说了算，而来自别人能不能重复。一个结果只有被独立重复，才算进入公共知识。重复并不容易。实验条件、试剂批次、操作习惯，任何一项不同都可能改变结果。因此，规范的论文会写清方法，公开数据，说明局限。写不清楚，别人就无法判断失败是方法问题，还是结论本身有问题。近年来，心理学、医学等领域出现了“重复危机”：大量经典研究在大样本重复中效果变小，甚至消失。原因复杂，包括样本太小、选择性报告、发表偏倚。这些问题不一定是造假，但都会让文献整体偏乐观。应对办法正在形成：预注册研究设计，公开原始数据与分析代码，期刊设立重复性栏目，评价体系不再只看发表数量。说到底，科学的诚实不是“我从不犯错”，而是“我留下让别人检查的路径”。",
+  "vi": "Sức mạnh của kết luận khoa học không đến từ việc một người có thẩm quyền nói là đúng, mà từ việc người khác có lặp lại được hay không. Một kết quả chỉ được coi là vào tri thức công cộng khi được lặp lại độc lập. Lặp lại không dễ. Điều kiện thí nghiệm, lô thuốc thử, thói quen thao tác, bất kỳ khác biệt nào cũng có thể thay đổi kết quả. Vì thế, bài báo chuẩn mực phải viết rõ phương pháp, công khai dữ liệu, nêu hạn chế. Viết không rõ, người khác không thể phán đoán thất bại là do phương pháp hay do chính kết luận có vấn đề. Những năm gần đây, các lĩnh vực tâm lý học, y học xuất hiện “khủng hoảng tái lập”: nhiều nghiên cứu kinh điển khi lặp lại với mẫu lớn thì hiệu ứng nhỏ đi, thậm chí biến mất. Nguyên nhân phức tạp, gồm mẫu quá nhỏ, báo cáo có chọn lọc, thiên lệch công bố. Những vấn đề này không nhất thiết là gian lận, nhưng đều khiến toàn bộ tài liệu lạc quan hơn thực tế. Cách ứng phó đang hình thành: đăng ký trước thiết kế nghiên cứu, công khai dữ liệu gốc và mã phân tích, tạp chí lập chuyên mục tái lập, hệ thống đánh giá không chỉ nhìn số lượng công bố. Suy cho cùng, sự trung thực của khoa học không phải “tôi không bao giờ sai”, mà là “tôi để lại con đường cho người khác kiểm tra”."
+ },
+ "recall": [
+  [
+   "diễn giải, cắt nghĩa",
+   "诠释"
+  ],
+  [
+   "chuyên khảo",
+   "专著"
+  ],
+  [
+   "tóm tắt, trích yếu",
+   "摘要"
+  ],
+  [
+   "hàm ẩn",
+   "隐含"
+  ],
+  [
+   "trang trọng, nghiêm túc",
+   "郑重"
+  ]
+ ],
+ "quiz": [
+  [
+   "Sức mạnh của kết luận khoa học đến từ đâu?",
+   [
+    "Người khác có lặp lại được hay không",
+    "Uy quyền",
+    "Báo chí"
+   ],
+   0,
+   "Bài đọc mở đầu bằng luận điểm về tái lập."
+  ],
+  [
+   "Bài báo chuẩn mực phải viết rõ gì?",
+   [
+    "Phương pháp, dữ liệu, hạn chế",
+    "Chỉ kết luận",
+    "Chỉ tóm tắt"
+   ],
+   0,
+   "Bài đọc liệt kê ba yêu cầu."
+  ],
+  [
+   "Nguyên nhân “khủng hoảng tái lập” KHÔNG gồm?",
+   [
+    "Mẫu quá nhỏ",
+    "Báo cáo có chọn lọc",
+    "Người đọc quá nhiều"
+   ],
+   2,
+   "Ba nguyên nhân là mẫu nhỏ, chọn lọc, thiên lệch công bố."
+  ],
+  [
+   "Cách ứng phó nào KHÔNG được nêu?",
+   [
+    "Đăng ký trước thiết kế",
+    "Công khai dữ liệu",
+    "Giảm số bài công bố xuống một nửa"
+   ],
+   2,
+   "Bài đọc nêu đăng ký trước, công khai, chuyên mục tái lập, đổi cách đánh giá."
+  ],
+  [
+   "Điền từ: 科学的诚实是留下让别人检查的___。",
+   [
+    "路径",
+    "印象",
+    "口号"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "研",
+  "究",
+  "假",
+  "设",
+  "数",
+  "据"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字的研究设想：题目、研究问题、方法、预期结果、局限。",
+  "requirements": [
+   "Câu hỏi nghiên cứu cụ thể, không quá rộng",
+   "Phương pháp có mẫu và cách đo",
+   "Dự kiến kết quả gắn với câu hỏi",
+   "Nêu hạn chế trước khi làm"
+  ],
+  "outline": [
+   "Đề tài và câu hỏi",
+   "Mẫu: 120 sinh viên, hai nhóm",
+   "Cách đo: bảng hỏi + dữ liệu ứng dụng",
+   "Dự kiến: nhóm A giảm 15% thời gian dùng",
+   "Hạn chế: tự khai, một trường"
+  ],
+  "modelZh": "题目：短视频使用提醒对大学生睡前使用时长的影响。研究问题：弹出提醒能否在四周内减少睡前使用时长？方法：招募一百二十名自愿参与的大学生，随机分为两组，实验组每晚十点收到提醒，对照组不收到。测量两项：应用后台记录的使用时长，以及每周一次的睡眠质量自评。预期结果是实验组睡前使用时长平均减少百分之十五，睡眠自评略有改善。局限有三点：第一，样本来自一所学校，不能推及全部大学生；第二，后台数据只能记录本机使用，多设备用户可能被低估；第三，提醒本身可能带来心理压力，影响自评。为降低偏差，研究设计会在开始前预注册，并在结束后公开匿名数据。",
+  "modelVi": "Đề tài: ảnh hưởng của nhắc nhở sử dụng video ngắn đến thời lượng dùng trước giờ ngủ của sinh viên. Câu hỏi nghiên cứu: nhắc nhở bật lên có giảm được thời lượng dùng trước ngủ trong bốn tuần không? Phương pháp: tuyển một trăm hai mươi sinh viên tự nguyện, chia ngẫu nhiên hai nhóm, nhóm thí nghiệm nhận nhắc lúc mười giờ tối mỗi ngày, nhóm đối chứng không nhận. Đo hai thứ: thời lượng dùng do ứng dụng ghi lại, và tự đánh giá chất lượng giấc ngủ mỗi tuần một lần. Kết quả dự kiến: nhóm thí nghiệm giảm trung bình mười lăm phần trăm thời lượng dùng trước ngủ, tự đánh giá giấc ngủ cải thiện nhẹ. Hạn chế có ba: thứ nhất, mẫu từ một trường, không suy rộng cho toàn bộ sinh viên; thứ hai, dữ liệu nền chỉ ghi trên máy này, người dùng nhiều thiết bị có thể bị đánh giá thấp; thứ ba, bản thân nhắc nhở có thể gây áp lực tâm lý, ảnh hưởng tự đánh giá. Để giảm sai lệch, thiết kế sẽ được đăng ký trước khi bắt đầu, và công khai dữ liệu ẩn danh sau khi kết thúc.",
+  "criteria": [
+   "Câu hỏi hẹp và trả lời được",
+   "Có mẫu, cách chia nhóm, cách đo",
+   "Dự kiến kết quả có con số",
+   "Ba hạn chế khác loại",
+   "Dùng đúng 不知……才好 hoặc 动词+个X"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "一篇论文的价值，不在于它回答了多少问题，而在于它把问题问得足够清楚，让后来的人知道从哪里接着做。",
+   "vi": "Giá trị của một bài báo không nằm ở chỗ nó trả lời được bao nhiêu câu hỏi, mà ở chỗ nó đặt câu hỏi đủ rõ để người sau biết tiếp tục từ đâu.",
+   "notes": [
+    "“不在于……而在于……” giữ cấu trúc đối lập.",
+    "“问得足够清楚” dịch “đặt câu hỏi đủ rõ”, giữ động từ “đặt”.",
+    "“从哪里接着做” dịch “tiếp tục từ đâu”, khẩu ngữ tự nhiên.",
+    "“论文” dịch “bài báo”, không dùng “luận văn” vì khác thể loại."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Không có phương pháp nào hoàn hảo. Điều quan trọng là nói rõ phương pháp của mình sai ở đâu, để người đọc biết nên tin đến mức nào.",
+   "zh": "没有哪种方法是完美的。重要的是说清楚自己的方法错在哪里，让读者知道该信到什么程度。",
+   "notes": [
+    "“hoàn hảo” dịch 完美的, giữ nghĩa tuyệt đối.",
+    "“sai ở đâu” dịch 错在哪里, khẩu ngữ.",
+    "“tin đến mức nào” dịch 信到什么程度, giữ mức độ.",
+    "Câu đầu ngắn, giữ nhịp dứt khoát như bản gốc."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“研究成果应该先发表还是先应用？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện cụ thể.",
+  "keywords": [
+   "发表",
+   "应用",
+   "验证",
+   "风险",
+   "伦理"
+  ],
+  "modelZh": "我的立场是：先经过最低限度的验证，再谈应用；但不必等到完美。第一，未验证的成果直接应用，风险由使用者承担。一项医疗方案如果在几十人身上有效就推广，副作用可能要几年后才暴露。第二，等待完美也不现实。公共卫生、灾害应对这类问题，等不起十年。反过来看，如果所有研究都必须先发在顶级期刊才能用，很多来自小机构、小样本但有价值的发现会被埋没。因此我提出一个条件：只要通过独立重复、通过伦理审查、并且公开数据和局限，就可以在受控范围内应用，同时继续监测。发表和应用不是先后关系，而是并行关系，中间用“监测”连接。",
+  "modelVi": "Lập trường của tôi là: phải qua kiểm chứng tối thiểu rồi mới bàn ứng dụng, nhưng không cần đợi hoàn hảo. Thứ nhất, ứng dụng thẳng kết quả chưa kiểm chứng thì rủi ro do người sử dụng gánh. Một phương án y tế nếu hiệu quả trên vài chục người đã triển khai, tác dụng phụ có thể vài năm sau mới lộ. Thứ hai, đợi hoàn hảo cũng không thực tế. Các vấn đề như y tế công cộng, ứng phó thiên tai không thể đợi mười năm. Nhìn ngược lại, nếu mọi nghiên cứu đều phải đăng trên tạp chí hàng đầu mới được dùng, nhiều phát hiện có giá trị từ cơ sở nhỏ, mẫu nhỏ sẽ bị chôn vùi. Vì thế tôi nêu một điều kiện: chỉ cần qua lặp lại độc lập, qua thẩm định đạo đức, công khai dữ liệu và hạn chế, thì có thể ứng dụng trong phạm vi kiểm soát, đồng thời tiếp tục giám sát. Công bố và ứng dụng không phải quan hệ trước sau, mà là song song, nối với nhau bằng “giám sát”.",
+  "criteria": [
+   "Lập trường có điều kiện tối thiểu",
+   "Hai lý do độc lập",
+   "Phản ví dụ về chỉ dùng nghiên cứu đăng báo lớn",
+   "Điều kiện gồm ba yếu tố cụ thể",
+   "Dùng đúng 反过来看 hoặc 说到底"
+  ]
+ }
+}

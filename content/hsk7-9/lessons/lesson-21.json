@@ -1,0 +1,477 @@
+{
+ "n": 21,
+ "phase": 3,
+ "title": "权利写在纸上，责任落在行动上",
+ "vi": "Quyền ghi trên giấy, trách nhiệm nằm ở hành động",
+ "theme": "Pháp luật · quyền và nghĩa vụ · tố tụng · chứng cứ · trách nhiệm công dân",
+ "domains": [
+  "法律",
+  "社会",
+  "治理"
+ ],
+ "keyWords": [
+  "诉讼",
+  "起诉",
+  "索赔",
+  "仲裁",
+  "遗嘱",
+  "选举"
+ ],
+ "grammarIds": [
+  516,
+  517,
+  518
+ ],
+ "vocabularyIds": [
+  5450,
+  5708,
+  5850,
+  6002,
+  6005,
+  6009,
+  6149,
+  6159,
+  6162,
+  6163,
+  6216,
+  6245,
+  6248,
+  6309,
+  6454,
+  6455,
+  6535,
+  6868,
+  6884,
+  6885,
+  6886,
+  6887,
+  6897,
+  6936,
+  6955,
+  7284,
+  7311,
+  7312,
+  7355,
+  7464,
+  7593,
+  7594,
+  7595,
+  7596,
+  7597,
+  7598,
+  7640,
+  7641,
+  7722,
+  7801,
+  7803,
+  8050,
+  8208,
+  8240,
+  8242,
+  8245,
+  8284,
+  8352,
+  8573,
+  8617,
+  8647,
+  8648,
+  8650,
+  8653,
+  8654,
+  8674,
+  8678,
+  8679,
+  8680,
+  8682,
+  8744,
+  8747,
+  8748,
+  8753,
+  8778,
+  8933,
+  8934,
+  8935,
+  8937,
+  8942,
+  8964,
+  8967,
+  9025,
+  9048,
+  9051,
+  9052,
+  9054,
+  9254,
+  9280,
+  9289,
+  9290,
+  9292,
+  9293,
+  9321,
+  9322,
+  9377,
+  9391,
+  9479,
+  9503,
+  9553,
+  9555,
+  9637,
+  9829,
+  10073,
+  10074,
+  10270,
+  10324,
+  10326,
+  10773,
+  10807,
+  10808,
+  10871,
+  10924,
+  10939,
+  10940,
+  10954,
+  10983,
+  5521,
+  5525,
+  5526,
+  5695,
+  5697,
+  5777,
+  5793,
+  5819,
+  5821,
+  5822,
+  5916,
+  6148,
+  6246,
+  6249,
+  6484,
+  6811,
+  7152,
+  7234
+ ],
+ "goals": [
+  "Phân biệt “quyền”, “nghĩa vụ” và “trách nhiệm” bằng định nghĩa và ví dụ pháp lý.",
+  "Đọc hiểu bài phân tích về cái giá của việc thực thi quyền.",
+  "Phân tích trình tự giải quyết tranh chấp: thương lượng, hòa giải, trọng tài, tố tụng.",
+  "Viết đoạn phân tích một tình huống pháp lý có nêu chứng cứ và hệ quả.",
+  "Thảo luận có phản biện về giới hạn của quyền và nghĩa vụ công dân."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“遗”",
+   "note": "遗 đọc yí khi nghĩa “để lại, di sản” (遗嘱, 遗留), đọc wèi khi nghĩa “tặng, gửi” (遗之千金). Câu dưới đây là yí.",
+   "zh": "遗嘱要写清楚，不能只在口头上说。",
+   "vi": "Di chúc phải viết rõ ràng, không thể chỉ nói miệng."
+  },
+  {
+   "term": "多音字“假”",
+   "note": "假 đọc jiǎ khi nghĩa “giả” (假的, 假冒), đọc jià khi nghĩa “nghỉ” (假期, 放假). Câu dưới đây là jiǎ.",
+   "zh": "证据如果是假的，整个案子都要重新看。",
+   "vi": "Nếu chứng cứ là giả, cả vụ án phải xem lại."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“诉讼” ngắt 1+1, trọng âm rơi vào 讼; “仲裁” ngắt 1+1, trọng âm rơi vào 裁. Đọc nhầm trọng âm dễ nghe thành “sù sòng” hoặc “zhòng cái” rời rạc.",
+   "zh": "诉讼和仲裁，是两种不同的解决方式。",
+   "vi": "Tố tụng và trọng tài là hai cách giải quyết khác nhau."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "法律援助中心：拖欠工资怎么办",
+   "lines": [
+    [
+     "来访者",
+     "老板拖了三个月工资，我只有微信聊天记录。",
+     "Sếp nợ ba tháng lương, tôi chỉ có lịch sử chat WeChat."
+    ],
+    [
+     "值班律师",
+     "聊天记录可以作为证据，但要完整，别只截几句。",
+     "Lịch sử chat có thể dùng làm chứng cứ, nhưng phải đầy đủ, đừng chỉ chụp vài câu."
+    ],
+    [
+     "来访者",
+     "那我先去起诉吗？",
+     "Vậy tôi đi khởi kiện luôn à?"
+    ],
+    [
+     "值班律师",
+     "先别急。先书面催告，再申请劳动仲裁。仲裁不收费，时间也比诉讼短。",
+     "Đừng vội. Trước hết gửi văn bản đòi nợ, rồi xin trọng tài lao động. Trọng tài không thu phí, thời gian cũng ngắn hơn tố tụng."
+    ],
+    [
+     "来访者",
+     "如果他不承认怎么办？",
+     "Nếu ông ấy không thừa nhận thì sao?"
+    ],
+    [
+     "值班律师",
+     "那就看证据链：工资转账记录、考勤、同事证言。无论如何，别自己去堵门，那样你反而可能违法。",
+     "Vậy xem chuỗi chứng cứ: lịch sử chuyển lương, chấm công, lời khai đồng nghiệp. Dù thế nào, đừng tự đi chặn cửa, làm vậy bạn lại có thể vi phạm pháp luật."
+    ],
+    [
+     "来访者",
+     "明白了，我先整理材料。",
+     "Tôi hiểu rồi, tôi sắp xếp tài liệu trước."
+    ]
+   ]
+  },
+  {
+   "title": "社区普法讲座：权利和义务是一对",
+   "lines": [
+    [
+     "居民",
+     "我家楼上天天漏水，我能不能直接把他家门锁了？",
+     "Nhà trên rò nước suốt ngày, tôi có thể khóa cửa nhà họ luôn không?"
+    ],
+    [
+     "律师",
+     "不能。你有权要求他停止侵害、赔偿损失，但无权限制他人人身和财产。",
+     "Không được. Bạn có quyền yêu cầu họ chấm dứt xâm hại, bồi thường thiệt hại, nhưng không có quyền hạn chế thân thể và tài sản của người khác."
+    ],
+    [
+     "居民",
+     "那我该怎么办？",
+     "Vậy tôi phải làm gì?"
+    ],
+    [
+     "律师",
+     "三步：拍照记录、书面通知、请物业或居委会调解。调解不成再起诉。",
+     "Ba bước: chụp ảnh ghi lại, thông báo bằng văn bản, nhờ ban quản lý hoặc ủy ban khu phố hòa giải. Hòa giải không xong mới khởi kiện."
+    ],
+    [
+     "居民",
+     "走这些程序要很久吧？",
+     "Làm mấy thủ tục này lâu lắm nhỉ?"
+    ],
+    [
+     "律师",
+     "是慢，但慢有慢的道理。你维权的同时，也在保护自己不被反诉。",
+     "Chậm thật, nhưng chậm có lý do. Trong lúc bảo vệ quyền, bạn cũng đang bảo vệ mình khỏi bị kiện ngược."
+    ],
+    [
+     "居民",
+     "这不，我邻居就是自己动手，最后赔了钱。",
+     "Đấy, hàng xóm nhà tôi tự ra tay, cuối cùng phải đền tiền."
+    ],
+    [
+     "律师",
+     "所以说，权利要用对方式行使。",
+     "Nên quyền phải được thực hiện đúng cách."
+    ]
+   ]
+  },
+  {
+   "title": "调解室：一份没写清的合同",
+   "lines": [
+    [
+     "调解员",
+     "合同里只写了“尽快交货”，没写具体日期。",
+     "Hợp đồng chỉ ghi “giao hàng càng sớm càng tốt”, không ghi ngày cụ thể."
+    ],
+    [
+     "买方",
+     "我们理解的是一个月内。",
+     "Chúng tôi hiểu là trong vòng một tháng."
+    ],
+    [
+     "卖方",
+     "原料紧张，我以为可以晚一点。",
+     "Nguyên liệu khan hiếm, tôi tưởng có thể muộn hơn."
+    ],
+    [
+     "调解员",
+     "双方都没有恶意，问题是条款太模糊。现在两个方案：一是延期交货并降价百分之五，二是解除合同、退还定金。",
+     "Hai bên đều không có ác ý, vấn đề là điều khoản quá mơ hồ. Giờ có hai phương án: một là giao muộn và giảm giá năm phần trăm, hai là chấm dứt hợp đồng, hoàn lại tiền đặt cọc."
+    ],
+    [
+     "买方",
+     "我们急着用，降价也解决不了。",
+     "Chúng tôi cần gấp, giảm giá cũng không giải quyết được."
+    ],
+    [
+     "卖方",
+     "那我可以先交一半，剩下的下月十五号前交。",
+     "Vậy tôi giao trước một nửa, phần còn lại trước ngày mười lăm tháng sau."
+    ],
+    [
+     "调解员",
+     "要我说，这个方案最实际。写进调解协议，双方签字，就有约束力。",
+     "Theo tôi, phương án này thực tế nhất. Ghi vào thỏa thuận hòa giải, hai bên ký là có ràng buộc."
+    ],
+    [
+     "买方",
+     "无论如何，以后合同必须写清日期。",
+     "Dù thế nào, sau này hợp đồng phải ghi rõ ngày."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市中级人民法院昨天发布白皮书：去年受理民事案件四万一千件，其中调解结案占四成。法院提醒，起诉前应先固定证据，包括合同、转账记录和沟通记录；仅有口头约定的案件，胜诉难度明显更大。法院同时提醒，调解协议一经签署即具有法律效力，任何一方不履行都可以申请强制执行。",
+  "vi": "Tòa án nhân dân trung cấp thành phố hôm qua công bố sách trắng: năm ngoái tiếp nhận bốn mươi mốt nghìn vụ án dân sự, trong đó hòa giải kết thúc chiếm bốn mươi phần trăm. Tòa nhắc trước khi khởi kiện nên cố định chứng cứ, gồm hợp đồng, lịch sử chuyển khoản và ghi chép trao đổi; các vụ chỉ có thỏa thuận miệng thì khả năng thắng kiện thấp hơn rõ rệt. Tòa cũng nhắc thỏa thuận hòa giải sau khi ký có hiệu lực pháp lý, bên nào không thực hiện đều có thể bị yêu cầu cưỡng chế thi hành.",
+  "question": "Tòa nhắc trước khi khởi kiện nên làm gì?",
+  "options": [
+   "Cố định chứng cứ",
+   "Tìm báo chí",
+   "Trả tiền trước"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: cần cố định hợp đồng, chuyển khoản và ghi chép trao đổi trước khi khởi kiện."
+ },
+ "reading": {
+  "title": "权利不是免费的",
+  "zh": "很多人以为，权利写在法律里，就等于自动实现。现实是，权利的实现需要成本：时间、金钱、证据，还有心理承受力。一个工人被拖欠三个月工资，法律上他当然有权要回。但要回的过程可能包括：整理证据、申请仲裁、等待开庭、执行判决。每一步都要时间，而这段时间他还要生活。这就是为什么法律援助、简化程序、集体协商这些制度安排很重要。它们不改变权利的内容，只降低实现权利的成本。反过来看，成本过低也会带来问题。如果起诉几乎零成本，恶意诉讼会增加，法院被大量琐碎案件占满，真正需要保护的人反而排队更久。所以，一个好的制度不是让权利无限容易，而是让正当的权利足够容易，让不正当的请求足够困难。这个平衡点，需要立法者、法官和公众一起讨论。",
+  "vi": "Nhiều người tưởng quyền được ghi trong luật là đương nhiên thực hiện được. Thực tế, việc thực hiện quyền cần chi phí: thời gian, tiền bạc, chứng cứ và sức chịu đựng tâm lý. Một công nhân bị nợ ba tháng lương, về mặt pháp lý đương nhiên có quyền đòi lại. Nhưng quá trình đòi có thể gồm: sắp xếp chứng cứ, xin trọng tài, chờ mở phiên, thi hành bản án. Mỗi bước đều tốn thời gian, mà trong thời gian đó anh ta vẫn phải sống. Đó là lý do các thiết chế như trợ giúp pháp lý, đơn giản hóa thủ tục, thương lượng tập thể rất quan trọng. Chúng không thay đổi nội dung quyền, chỉ giảm chi phí thực hiện quyền. Nhìn ngược lại, chi phí quá thấp cũng gây vấn đề. Nếu khởi kiện gần như không tốn kém, kiện tụng ác ý sẽ tăng, tòa án bị lấp đầy bởi các vụ vụn vặn, người thực sự cần bảo vệ lại phải xếp hàng lâu hơn. Vì thế, một thiết chế tốt không phải làm cho quyền dễ vô hạn, mà là làm cho quyền chính đáng đủ dễ, và yêu cầu không chính đáng đủ khó. Điểm cân bằng này cần nhà lập pháp, thẩm phán và công chúng cùng bàn."
+ },
+ "recall": [
+  [
+   "tố tụng",
+   "诉讼"
+  ],
+  [
+   "khởi kiện",
+   "起诉"
+  ],
+  [
+   "đòi bồi thường",
+   "索赔"
+  ],
+  [
+   "trọng tài",
+   "仲裁"
+  ],
+  [
+   "di chúc",
+   "遗嘱"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả nói thực hiện quyền cần gì?",
+   [
+    "Chi phí: thời gian, tiền, chứng cứ",
+    "Chỉ cần điều luật",
+    "Chỉ cần luật sư"
+   ],
+   0,
+   "Bài đọc liệt kê bốn loại chi phí, gồm cả sức chịu đựng tâm lý."
+  ],
+  [
+   "Trợ giúp pháp lý có tác dụng gì?",
+   [
+    "Giảm chi phí thực hiện quyền",
+    "Thay đổi nội dung quyền",
+    "Thay thế tòa án"
+   ],
+   0,
+   "Bài đọc nói rõ: không đổi nội dung, chỉ giảm chi phí."
+  ],
+  [
+   "Khởi kiện gần như miễn phí dẫn đến gì?",
+   [
+    "Kiện tụng ác ý tăng",
+    "Số vụ giảm",
+    "Hiệu quả tăng"
+   ],
+   0,
+   "Tác giả nêu hệ quả tiêu cực của chi phí quá thấp."
+  ],
+  [
+   "Mục tiêu của thiết chế tốt là gì?",
+   [
+    "Quyền chính đáng đủ dễ, yêu cầu không chính đáng đủ khó",
+    "Mọi vụ đều hòa giải",
+    "Bỏ tố tụng"
+   ],
+   0,
+   "Câu kết nêu rõ tiêu chí cân bằng."
+  ],
+  [
+   "Điền từ: 权利写在法律里，不等于___。",
+   [
+    "自动实现",
+    "不存在",
+    "无效"
+   ],
+   0,
+   "Câu mở đầu của bài đọc."
+  ]
+ ],
+ "writing": [
+  "权",
+  "利",
+  "诉",
+  "讼",
+  "证",
+  "据"
+ ],
+ "writingTask": {
+  "prompt": "某租客退租时房东拒退押金，租客只有转账记录和聊天记录。请写 250–300 字分析：证据是否充分、可选途径、主要风险。",
+  "requirements": [
+   "Đánh giá chứng cứ theo tiêu chí cụ thể",
+   "Nêu hai con đường giải quyết trở lên",
+   "Nêu một rủi ro thực tế",
+   "Kết luận có điều kiện"
+  ],
+  "outline": [
+   "Chứng cứ hiện có: chuyển khoản + chat",
+   "Đánh giá: chứng minh được quan hệ thuê, chưa chứng minh tình trạng nhà",
+   "Con đường: thương lượng có văn bản → hòa giải → kiện",
+   "Rủi ro: thời gian, chi phí, thiếu biên bản bàn giao",
+   "Kết: bổ sung ảnh, nhân chứng trước khi kiện"
+  ],
+  "modelZh": "先看证据。转账记录能证明押金数额和支付时间，聊天记录能证明租赁关系和退租事实，这两点基本够用。但还缺一项关键证据：退租时房屋状况的证明。如果没有交房照片、验收单或第三方见证，房东可能反过来说房屋受损。因此，建议先补证：整理入住和退租时的照片，找当时的邻居或中介作证。再看途径。第一步是书面催告，写明金额和期限；第二步请居委会或街道调解；第三步才是起诉。诉讼标的额不大，可以走小额诉讼程序，时间相对短。主要风险有两个：一是执行难，即使胜诉，对方也可能拖；二是时间成本，几个月下来，押金可能还不够误工费。我的判断是：金额不大、证据能补齐，先调解；证据补不齐，就别急着起诉。",
+  "modelVi": "Trước hết xem chứng cứ. Lịch sử chuyển khoản chứng minh số tiền đặt cọc và thời điểm trả, lịch sử chat chứng minh quan hệ thuê và việc trả nhà, hai điểm này cơ bản đủ. Nhưng còn thiếu một chứng cứ then chốt: tình trạng nhà khi trả. Nếu không có ảnh bàn giao, biên bản nghiệm thu hay người chứng kiến, chủ nhà có thể quay lại nói nhà bị hư hại. Vì thế, nên bổ sung chứng cứ trước: sắp xếp ảnh lúc vào và lúc trả, nhờ hàng xóm hoặc môi giới khi đó làm chứng. Sau đó xem đường đi. Bước một là gửi văn bản đòi, ghi rõ số tiền và thời hạn; bước hai nhờ ủy ban khu phố hoặc phường hòa giải; bước ba mới khởi kiện. Giá trị tranh chấp không lớn, có thể đi thủ tục kiện nhỏ, thời gian tương đối ngắn. Rủi ro chính có hai: một là khó thi hành, dù thắng kiện đối phương vẫn có thể kéo dài; hai là chi phí thời gian, vài tháng trôi qua, tiền cọc có thể không đủ bù công mất. Phán đoán của tôi: số tiền không lớn, chứng cứ bổ sung được thì hòa giải trước; chứng cứ không bổ sung được thì đừng vội kiện.",
+  "criteria": [
+   "Đánh giá chứng cứ theo hai tiêu chí",
+   "Nêu ít nhất hai con đường",
+   "Có rủi ro thi hành hoặc thời gian",
+   "Kết luận có điều kiện",
+   "Dùng đúng 无论如何 hoặc 要我说"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "法律不保证每个人都能赢，它保证每个人都能按照同一套规则说话。规则本身是否公平，是另一个问题，而且是一个需要不断讨论的问题。",
+   "vi": "Pháp luật không bảo đảm mọi người đều thắng, nó bảo đảm mọi người đều được nói theo cùng một bộ quy tắc. Bản thân quy tắc có công bằng hay không là vấn đề khác, và là vấn đề cần được thảo luận liên tục.",
+   "notes": [
+    "“不保证……它保证……” giữ cấu trúc đối lập, không đổi thành “không phải…… mà là……”.",
+    "“按照同一套规则说话” dịch “nói theo cùng một bộ quy tắc”, giữ ẩn dụ “nói”.",
+    "“规则本身” dịch “bản thân quy tắc”, nhấn tính tự thân.",
+    "“不断讨论” dịch “thảo luận liên tục”, tránh “không ngừng” vì sắc thái mạnh hơn."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một người chỉ biết quyền của mình mà không biết nghĩa vụ của mình, thường sẽ dùng quyền để làm tổn thương người khác.",
+   "zh": "一个人只知道自己的权利，不知道自己的义务，往往会用权利去伤害别人。",
+   "notes": [
+    "“chỉ biết…… không biết……” giữ cấu trúc song hành.",
+    "“nghĩa vụ” dịch 义务, thuật ngữ chuẩn, không dùng 责任 (trách nhiệm).",
+    "“thường sẽ” dịch 往往会, giữ mức độ phỏng đoán.",
+    "“dùng quyền để làm tổn thương” dịch 用权利去伤害, giữ quan hệ công cụ."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“公民行使权利是否应该设限？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một tiêu chí cụ thể.",
+  "keywords": [
+   "权利",
+   "限制",
+   "他人",
+   "公共利益",
+   "程序"
+  ],
+  "modelZh": "我的立场是：权利必须有边界，但边界要由法律明确，而不是由权力随意划定。第一，权利的边界是不伤害他人。你有言论自由，但不能造谣；你有财产权，但不能堵住消防通道。第二，边界的划定必须经过公开程序。如果今天一个部门说不行就不行，明天换个人又说可以，权利就变成了恩赐。反过来看，如果边界定得过宽，比如只要不直接动手就都算合法，网络暴力、恶意举报就会泛滥。因此，我提出一个标准：任何限制都要能回答三个问题——保护了什么具体利益？限制是否最小必要？有没有申诉渠道？三个问题都答得清楚，限制才算正当。",
+  "modelVi": "Lập trường của tôi là: quyền phải có ranh giới, nhưng ranh giới phải do pháp luật xác định rõ, không phải do quyền lực tùy tiện vạch ra. Thứ nhất, ranh giới của quyền là không làm hại người khác. Bạn có tự do ngôn luận, nhưng không được bịa đặt; bạn có quyền tài sản, nhưng không được chặn lối thoát hiểm. Thứ hai, việc vạch ranh giới phải qua thủ tục công khai. Nếu hôm nay một cơ quan nói không được là không được, mai đổi người lại nói được, thì quyền biến thành ân huệ. Nhìn ngược lại, nếu ranh giới quá rộng, ví dụ chỉ cần không trực tiếp ra tay là đều hợp pháp, bạo lực mạng và tố cáo ác ý sẽ tràn lan. Vì thế, tôi đưa ra một tiêu chuẩn: mọi hạn chế đều phải trả lời được ba câu — bảo vệ lợi ích cụ thể nào? Hạn chế có tối thiểu cần thiết không? Có kênh khiếu nại không? Ba câu trả lời rõ ràng thì hạn chế mới chính đáng.",
+  "criteria": [
+   "Lập trường phân biệt ranh giới và tùy tiện",
+   "Hai lý do độc lập",
+   "Phản ví dụ về ranh giới quá rộng",
+   "Ba câu hỏi kiểm tra cụ thể",
+   "Dùng đúng 反过来看 hoặc 要我说"
+  ]
+ }
+}

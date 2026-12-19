@@ -1,0 +1,477 @@
+{
+ "n": 24,
+ "phase": 3,
+ "title": "数字不会说谎，但会误导",
+ "vi": "Con số không nói dối, nhưng có thể đánh lừa",
+ "theme": "Dữ liệu · thống kê · suy luận · sai lệch · trình bày bằng chứng",
+ "domains": [
+  "数据",
+  "研究",
+  "传播"
+ ],
+ "keyWords": [
+  "抽查",
+  "凸显",
+  "直观",
+  "走势",
+  "标记",
+  "显现"
+ ],
+ "grammarIds": [
+  528,
+  529,
+  531
+ ],
+ "vocabularyIds": [
+  5474,
+  5550,
+  5578,
+  5581,
+  5634,
+  5635,
+  5678,
+  5679,
+  5680,
+  5681,
+  5805,
+  5881,
+  5953,
+  5954,
+  6128,
+  6130,
+  6135,
+  6140,
+  6143,
+  6144,
+  6339,
+  6341,
+  6342,
+  6345,
+  6351,
+  6399,
+  6498,
+  6583,
+  6607,
+  6634,
+  6636,
+  6644,
+  6697,
+  6711,
+  6798,
+  6848,
+  6880,
+  6898,
+  6934,
+  7000,
+  7059,
+  7062,
+  7064,
+  7212,
+  7213,
+  7271,
+  7273,
+  7307,
+  7457,
+  7469,
+  7505,
+  7519,
+  7560,
+  7652,
+  7688,
+  7717,
+  7744,
+  7770,
+  7817,
+  7819,
+  7878,
+  8009,
+  8213,
+  8246,
+  8273,
+  8288,
+  8294,
+  8316,
+  8326,
+  8401,
+  8414,
+  8469,
+  8470,
+  8473,
+  8500,
+  8516,
+  8532,
+  8537,
+  8582,
+  8605,
+  8639,
+  8701,
+  8716,
+  8745,
+  8770,
+  8831,
+  8844,
+  8869,
+  8901,
+  8907,
+  8918,
+  8936,
+  9023,
+  9035,
+  9065,
+  9066,
+  9068,
+  9070,
+  9071,
+  9072,
+  9096,
+  9117,
+  9123,
+  9129,
+  9233,
+  9413,
+  9442,
+  9449,
+  9509,
+  9515,
+  9516,
+  9595,
+  9628,
+  9630,
+  9655,
+  9669,
+  9701,
+  9708,
+  9819,
+  9844,
+  9845,
+  9846,
+  9847,
+  9848
+ ],
+ "goals": [
+  "Phân biệt “dữ liệu”, “chỉ số” và “kết luận” trong một báo cáo.",
+  "Đọc hiểu bài phân tích về các cách con số có thể gây hiểu sai.",
+  "Phân tích quan hệ tương quan và nhân quả bằng ví dụ cụ thể.",
+  "Viết đoạn phân tích dữ liệu có nêu giả định và giới hạn.",
+  "Thảo luận có phản biện về việc trình bày số liệu trong tranh luận công khai."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“数”",
+   "note": "数 đọc shù khi nghĩa “số, con số” (数据, 数量), đọc shǔ khi nghĩa “đếm” (数一数), đọc shuò trong 数见不鲜. Câu dưới đây là shù.",
+   "zh": "数据不会自己说话，要看怎么数、跟谁比。",
+   "vi": "Dữ liệu không tự nói, phải xem đếm thế nào, so với ai."
+  },
+  {
+   "term": "多音字“量”",
+   "note": "量 đọc liàng khi nghĩa “số lượng, mức” (样本量, 质量), đọc liáng khi nghĩa “đo” (量体温). Câu dưới đây là liàng.",
+   "zh": "样本量不够，结论就站不住。",
+   "vi": "Cỡ mẫu không đủ thì kết luận không đứng vững."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“置信区间” ngắt 2+2, trọng âm rơi vào 区间; “显著性检验” ngắt 3+2, trọng âm rơi vào 检验. Đọc sai nhịp dễ bị hiểu thành “tự tin” và “kiểm tra rõ ràng”.",
+   "zh": "置信区间和显著性检验，是报告里最容易被跳过的两处。",
+   "vi": "Khoảng tin cậy và kiểm định ý nghĩa là hai chỗ dễ bị bỏ qua nhất trong báo cáo."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "数据团队会议：这张图有问题",
+   "lines": [
+    [
+     "分析师",
+     "这张销售图显示，我们第三季度增长了两倍。",
+     "Biểu đồ bán hàng này cho thấy quý ba chúng ta tăng gấp ba."
+    ],
+    [
+     "数据主管",
+     "纵轴是从多少开始的？",
+     "Trục tung bắt đầu từ đâu?"
+    ],
+    [
+     "分析师",
+     "从八十开始，不是从零。",
+     "Từ tám mươi, không phải từ không."
+    ],
+    [
+     "数据主管",
+     "那视觉上夸大了。从零开始，增长看起来只有百分之十二。",
+     "Vậy là phóng đại về mặt thị giác. Bắt đầu từ không, mức tăng trông chỉ mười hai phần trăm."
+    ],
+    [
+     "分析师",
+     "可百分之十二也是增长啊。",
+     "Nhưng mười hai phần trăm cũng là tăng mà."
+    ],
+    [
+     "数据主管",
+     "是增长，但不能用一张夸大的图去说服人。要说服，就把绝对数和百分比一起放。",
+     "Là tăng, nhưng không thể dùng biểu đồ phóng đại để thuyết phục. Muốn thuyết phục thì đặt cả số tuyệt đối và phần trăm cạnh nhau."
+    ],
+    [
+     "分析师",
+     "明白了，我重做一版，注明纵轴起点。",
+     "Tôi hiểu rồi, làm lại bản khác, ghi rõ điểm bắt đầu trục tung."
+    ]
+   ]
+  },
+  {
+   "title": "编辑部：这个百分比从哪来",
+   "lines": [
+    [
+     "记者",
+     "稿子里写“七成家长反对”，来源是一份网络问卷。",
+     "Bài viết ghi “bảy mươi phần trăm phụ huynh phản đối”, nguồn là một bảng hỏi online."
+    ],
+    [
+     "编辑",
+     "问卷发在哪里？多少人填？",
+     "Bảng hỏi phát ở đâu? Bao nhiêu người điền?"
+    ],
+    [
+     "记者",
+     "发在一个家长群里，回收两百份。",
+     "Phát trong một nhóm phụ huynh, thu về hai trăm phiếu."
+    ],
+    [
+     "编辑",
+     "那只能说“参与调查的两百名家长中，七成反对”，不能说“七成家长”。",
+     "Vậy chỉ được nói “trong hai trăm phụ huynh tham gia khảo sát, bảy mươi phần trăm phản đối”, không được nói “bảy mươi phần trăm phụ huynh”."
+    ],
+    [
+     "记者",
+     "这样写会不会太啰嗦？",
+     "Viết vậy có dài dòng quá không?"
+    ],
+    [
+     "编辑",
+     "啰嗦一点，准确一点。差几个字，结论就从“调查”变成了“全体”。",
+     "Dài một chút, chính xác một chút. Khác vài chữ, kết luận từ “khảo sát” biến thành “toàn bộ”."
+    ],
+    [
+     "记者",
+     "那我再加上样本说明。",
+     "Vậy tôi thêm phần mô tả mẫu."
+    ],
+    [
+     "编辑",
+     "对，读者有权知道这个数字是怎么来的。",
+     "Đúng, người đọc có quyền biết con số này từ đâu ra."
+    ]
+   ]
+  },
+  {
+   "title": "政策评估会：相关不等于因果",
+   "lines": [
+    [
+     "研究员甲",
+     "装了路灯的路段，事故率下降了百分之三十。",
+     "Đoạn đường lắp đèn, tỉ lệ tai nạn giảm ba mươi phần trăm."
+    ],
+    [
+     "研究员乙",
+     "同期这些路段是不是也限速了？",
+     "Cùng thời gian, các đoạn này có bị giới hạn tốc độ không?"
+    ],
+    [
+     "研究员甲",
+     "是，去年一起调整的。",
+     "Có, điều chỉnh cùng năm ngoái."
+    ],
+    [
+     "研究员乙",
+     "那事故下降就不能全算在路灯上。X也好，Y也罢，两个因素混在一起，结论就分不清。",
+     "Vậy mức giảm không thể quy hết cho đèn đường. Dù là X hay Y, hai yếu tố trộn vào nhau thì không tách được kết luận."
+    ],
+    [
+     "研究员甲",
+     "可以找没有限速的对照路段。",
+     "Có thể tìm đoạn đối chứng không giới hạn tốc độ."
+    ],
+    [
+     "研究员乙",
+     "对，有对照组，结论才不亚于一篇正式论文的说服力。",
+     "Đúng, có nhóm đối chứng thì sức thuyết phục không kém một bài báo khoa học chính thức."
+    ],
+    [
+     "研究员甲",
+     "那我重新跑一遍模型。",
+     "Vậy tôi chạy lại mô hình."
+    ],
+    [
+     "主持人",
+     "这个态度就对了，先怀疑，再下结论。",
+     "Thái độ này là đúng, nghi ngờ trước, kết luận sau."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市统计局公布上月居民消费价格指数，同比上涨百分之二点一。统计部门说明，指数反映的是“一篮子商品”的平均变化，不同家庭的感受会有差异：租房家庭对房租更敏感，有车家庭对油价更敏感。统计部门强调，指数按季度调整权重，公众可以在官网下载完整的分项数据。",
+  "vi": "Cục thống kê thành phố công bố chỉ số giá tiêu dùng cư dân tháng trước, tăng hai phẩy một phần trăm so với cùng kỳ. Cơ quan thống kê giải thích chỉ số phản ánh biến động bình quân của “một rổ hàng hóa”, cảm nhận của các hộ khác nhau sẽ khác nhau: hộ thuê nhà nhạy với tiền thuê hơn, hộ có xe nhạy với giá xăng hơn. Cơ quan thống kê nhấn mạnh chỉ số điều chỉnh trọng số theo quý, công chúng có thể tải dữ liệu chi tiết từng mục trên trang chính thức.",
+  "question": "Cơ quan thống kê nói chỉ số phản ánh điều gì?",
+  "options": [
+   "Biến động bình quân của một rổ hàng hóa",
+   "Chi tiêu thực tế của từng hộ",
+   "Nhóm thu nhập cao nhất"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: chỉ số là biến động bình quân của “một rổ hàng hóa”, nên cảm nhận từng hộ khác nhau."
+ },
+ "reading": {
+  "title": "平均数会骗人",
+  "zh": "平均数是最常用、也最容易被误读的统计量。它把很多不同的个体压缩成一个数字，方便比较，也方便掩盖差异。一个经典例子：某公司宣布员工平均月薪一万五千元。听起来不错，但如果老板一人拿二十万，其余二十人各拿五千，平均数照样是一万五千。这个数字没有说谎，但它描述的“平均人”并不存在。比平均数更有信息量的，是中位数和分布。中位数告诉你“一半人在这个水平以上，一半人在以下”；分布告诉你“差距有多大”。除了平均，还有三种常见误导：一是只报相对数，不报绝对数，“增长百分之三百”可能只是从一人涨到四人；二是只报有利时段，把起点选在低谷；三是把相关说成因果，比如“喝咖啡的人寿命更长”，忽略了喝咖啡的人可能收入更高、医疗条件更好。避免被误导，不需要成为统计学家，只需要养成三个习惯：问分母是多少，问和谁比，问还有哪些可能的原因。",
+  "vi": "Số bình quân là thống kê được dùng nhiều nhất và cũng dễ bị hiểu sai nhất. Nó nén nhiều cá thể khác nhau thành một con số, tiện so sánh, cũng tiện che giấu khác biệt. Một ví dụ kinh điển: một công ty công bố lương bình quân nhân viên mười lăm nghìn tệ. Nghe khá ổn, nhưng nếu ông chủ một mình nhận hai trăm nghìn, hai mươi người còn lại mỗi người năm nghìn, số bình quân vẫn là mười lăm nghìn. Con số này không nói dối, nhưng “người bình quân” mà nó mô tả không tồn tại. Có nhiều thông tin hơn số bình quân là trung vị và phân bố. Trung vị cho biết “một nửa người ở mức này trở lên, một nửa ở dưới”; phân bố cho biết “khoảng cách lớn đến đâu”. Ngoài bình quân, còn ba kiểu gây nhầm lẫn phổ biến: một là chỉ báo số tương đối, không báo số tuyệt đối, “tăng ba trăm phần trăm” có thể chỉ là từ một người lên bốn người; hai là chỉ báo giai đoạn có lợi, chọn điểm khởi đầu ở đáy; ba là biến tương quan thành nhân quả, ví dụ “người uống cà phê sống lâu hơn”, bỏ qua việc người uống cà phê có thể thu nhập cao hơn, điều kiện y tế tốt hơn. Tránh bị đánh lừa không cần trở thành nhà thống kê, chỉ cần hình thành ba thói quen: hỏi mẫu số là bao nhiêu, hỏi so với ai, hỏi còn nguyên nhân nào khác."
+ },
+ "recall": [
+  [
+   "lấy mẫu kiểm tra",
+   "抽查"
+  ],
+  [
+   "làm nổi bật",
+   "凸显"
+  ],
+  [
+   "trực quan",
+   "直观"
+  ],
+  [
+   "xu hướng",
+   "走势"
+  ],
+  [
+   "dấu hiệu, đánh dấu",
+   "标记"
+  ]
+ ],
+ "quiz": [
+  [
+   "Vấn đề của số bình quân là gì?",
+   [
+    "Che giấu khác biệt giữa các cá thể",
+    "Tính toán sai",
+    "Không so sánh được"
+   ],
+   0,
+   "Bài đọc: nó nén nhiều cá thể thành một số."
+  ],
+  [
+   "Chỉ số nào nhiều thông tin hơn bình quân?",
+   [
+    "Trung vị và phân bố",
+    "Giá trị lớn nhất",
+    "Tổng số"
+   ],
+   0,
+   "Bài đọc nêu trung vị và phân bố."
+  ],
+  [
+   "“Tăng ba trăm phần trăm” có thể chỉ là gì?",
+   [
+    "Từ một người lên bốn người",
+    "Từ một trăm lên bốn trăm",
+    "Hoàn toàn bịa đặt"
+   ],
+   0,
+   "Ví dụ về chỉ báo tương đối, không báo tuyệt đối."
+  ],
+  [
+   "Ví dụ nào là biến tương quan thành nhân quả?",
+   [
+    "Người uống cà phê sống lâu hơn",
+    "Hút thuốc có hại",
+    "Vận động có lợi"
+   ],
+   0,
+   "Bài đọc dùng ví dụ cà phê để chỉ lỗi suy luận."
+  ],
+  [
+   "Điền từ: 问分母是多少，问和谁比，问还有哪些___。",
+   [
+    "可能的原因",
+    "名人",
+    "新闻"
+   ],
+   0,
+   "Ba thói quen ở cuối bài đọc."
+  ]
+ ],
+ "writing": [
+  "数",
+  "据",
+  "统",
+  "计",
+  "走",
+  "势"
+ ],
+ "writingTask": {
+  "prompt": "某报告称“用户满意度提升 300%”。请写 250–300 字的质疑与核实清单，列出五个必须问清的问题。",
+  "requirements": [
+   "Năm câu hỏi khác nhau, có thứ tự",
+   "Có câu hỏi về mẫu và mẫu số",
+   "Có câu hỏi về cách đo",
+   "Kết luận nêu điều kiện để tin con số"
+  ],
+  "outline": [
+   "Câu 1: mẫu bao nhiêu, chọn thế nào",
+   "Câu 2: mức nền trước đó là bao nhiêu",
+   "Câu 3: đo bằng thang nào, ai đo",
+   "Câu 4: có so sánh với nhóm đối chứng không",
+   "Câu 5: khoảng thời gian nào",
+   "Kết: tin khi có mẫu, thang đo và dữ liệu gốc"
+  ],
+  "modelZh": "“满意度提升 300%”听起来很惊人，但至少要问五个问题。第一，样本是多少、怎么选的？如果只调查了二十个老客户，结论不能推及全部用户。第二，原来的基数是多少？从 1 分提到 4 分是提升 300%，从 60 分提到 80 分只有 33%，两者意义完全不同。第三，用什么量表测量？“满意”是五分制还是百分制，问题怎么问的？第四，有没有对照组？同期未使用新功能的用户满意度如何？第五，统计区间是多久？一个月的数据和一年的数据不能混着说。这五个问题都能给出书面答案，并且附上原始数据，这个数字才值得引用。否则，它只是一个好看的说法。",
+  "modelVi": "“Mức hài lòng tăng 300%” nghe rất ấn tượng, nhưng tối thiểu phải hỏi năm câu. Thứ nhất, mẫu bao nhiêu, chọn thế nào? Nếu chỉ khảo sát hai mươi khách quen, kết luận không thể suy ra toàn bộ người dùng. Thứ hai, mức nền ban đầu là bao nhiêu? Từ 1 điểm lên 4 điểm là tăng 300%, từ 60 điểm lên 80 điểm chỉ 33%, ý nghĩa hoàn toàn khác. Thứ ba, đo bằng thang nào? “Hài lòng” là thang năm bậc hay thang trăm điểm, câu hỏi đặt thế nào? Thứ tư, có nhóm đối chứng không? Người dùng không dùng tính năng mới cùng kỳ có mức hài lòng ra sao? Thứ năm, khoảng thời gian thống kê là bao lâu? Số liệu một tháng và một năm không thể nói lẫn. Năm câu này đều có câu trả lời bằng văn bản, kèm dữ liệu gốc, thì con số mới đáng trích dẫn. Nếu không, nó chỉ là một cách nói đẹp.",
+  "criteria": [
+   "Năm câu hỏi độc lập",
+   "Có câu về mẫu và mức nền",
+   "Có câu về thang đo và đối chứng",
+   "Kết luận có điều kiện",
+   "Dùng đúng 不亚于 hoặc X也好，Y也罢"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "数据本身没有立场，选择哪个数据、怎么呈现，却有立场。一张图的纵轴从哪里开始，往往比图上的趋势更能说明作者的意图。",
+   "vi": "Bản thân dữ liệu không có lập trường, nhưng chọn dữ liệu nào, trình bày thế nào thì có lập trường. Trục tung của một biểu đồ bắt đầu từ đâu thường nói rõ ý đồ của tác giả hơn cả xu hướng trên biểu đồ.",
+   "notes": [
+    "“没有立场……却有立场” giữ phép đối lập, không làm mềm.",
+    "“纵轴从哪里开始” dịch “trục tung bắt đầu từ đâu”, thuật ngữ chuẩn.",
+    "“更能说明作者的意图” dịch “nói rõ ý đồ của tác giả hơn”, so sánh hơn.",
+    "“呈现” dịch “trình bày”, không dùng “hiển thị” (thiên về kỹ thuật)."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một con số không có mẫu số thì không có nghĩa. Nói “ba mươi phần trăm người ủng hộ” mà không nói hỏi bao nhiêu người, thì câu đó chưa phải là thông tin.",
+   "zh": "一个数字没有分母就没有意义。说“百分之三十的人支持”却不说问了多少人，这句话还不能算信息。",
+   "notes": [
+    "“không có mẫu số thì không có nghĩa” dịch 没有分母就没有意义, giữ cấu trúc điều kiện.",
+    "“chưa phải là thông tin” dịch 还不能算信息, sắc thái phủ định có điều kiện.",
+    "Giữ nguyên cách nói “百分之三十的人支持” trong ngoặc kép.",
+    "“hỏi bao nhiêu người” dịch 问了多少人, khẩu ngữ tự nhiên."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“公共讨论中，数据应该由谁解释？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một cơ chế cụ thể.",
+  "keywords": [
+   "数据",
+   "解释",
+   "专家",
+   "公众",
+   "透明"
+  ],
+  "modelZh": "我的立场是：数据由专业机构解释，但解释过程必须公开，接受公众质询。第一，专业解释能减少误读。同样的相关系数，外行容易当成因果，专业机构有责任说明适用条件。第二，公开过程能减少不信任。如果只给结论不给方法，公众只能选择相信或不相信，这本身就是社会成本。反过来看，如果让每个利益相关方各自解释，数据就会变成工具：同一组数字，双方各取一半，谁也说服不了谁。因此我提出一个机制：发布数据时同时发布三样东西——原始口径、计算方法、局限性说明；并设一个固定的质询渠道，由第三方在两周内答复。解释权可以集中，但解释必须可检验。",
+  "modelVi": "Lập trường của tôi là: dữ liệu do cơ quan chuyên môn giải thích, nhưng quá trình giải thích phải công khai, chịu chất vấn của công chúng. Thứ nhất, giải thích chuyên môn giảm hiểu sai. Cùng một hệ số tương quan, người ngoài dễ coi là nhân quả, cơ quan chuyên môn có trách nhiệm nêu điều kiện áp dụng. Thứ hai, công khai quá trình giảm bất tín nhiệm. Nếu chỉ cho kết luận mà không cho phương pháp, công chúng chỉ còn cách tin hoặc không tin, đó tự nó là chi phí xã hội. Nhìn ngược lại, nếu để mỗi bên liên quan tự giải thích, dữ liệu sẽ thành công cụ: cùng một nhóm số, hai bên mỗi bên lấy một nửa, không ai thuyết phục được ai. Vì thế tôi đề nghị một cơ chế: khi công bố dữ liệu, công bố kèm ba thứ — định nghĩa gốc, cách tính, và phần hạn chế; đồng thời lập một kênh chất vấn cố định, bên thứ ba trả lời trong hai tuần. Quyền giải thích có thể tập trung, nhưng cách giải thích phải kiểm chứng được.",
+  "criteria": [
+   "Lập trường tách quyền và trách nhiệm",
+   "Hai lý do độc lập",
+   "Phản ví dụ về mỗi bên tự giải thích",
+   "Cơ chế có ba thành phần cụ thể",
+   "Dùng đúng 反过来看 hoặc X了Y，Y了X"
+  ]
+ }
+}
