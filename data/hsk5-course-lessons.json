@@ -1,5 +1,5 @@
 {
-  "version": "HSK5-15-lesson-content-v2-independent-20261219",
+  "version": "HSK5-15-lesson-content-v3-canonical-grammar-20261219",
   "level": 5,
   "source": "https://www.chinesetest.cn/syllabus",
   "vocabularySource": "data/hsk-3.0-cti-2026-12-05.json · primary level 五级",
@@ -42,47 +42,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "超—、多—、反—、无—、亚—、准—",
-          "note": "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
-          "zh": "这是一种超出预期的现象。",
-          "py": "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
-          "vi": "tiền tố"
+          "id": 340,
+          "title": "—头",
+          "titlePinyin": "— tóu",
+          "note": "—头 là hậu tố kết hợp với danh từ để chỉ “bên trong/bằng vật liệu/thời điểm”; ý nghĩa phụ thuộc ngữ cảnh.",
+          "zh": "那块石头上刻着一些汉字。",
+          "py": "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+          "vi": "Trên tảng đá đó khắc vài chữ Hán.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "—化、—式、—型、—性",
-          "note": "Các hậu tố này kết hợp với từ gốc để tạo danh từ hoặc tính từ chỉ quá trình biến đổi, kiểu loại hay tính chất; nghĩa cụ thể phụ thuộc từ gốc.",
-          "zh": "这种变化具有长期性。",
-          "py": "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
-          "vi": "hậu tố",
-          "notePinyin": ""
+          "id": 341,
+          "title": "彼此、如此、本",
+          "titlePinyin": "Bǐ cǐ、 rú cǐ、 běn",
+          "note": "彼此 chỉ hai phía cùng tác động hoặc quan hệ tương hỗ; 如此 nhấn mạnh mức độ đã nêu; 本 dùng ở văn viết/trang trọng.",
+          "zh": "在日常交流中，我们应该尊重彼此。",
+          "py": "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
+          "vi": "Trong giao tiếp hằng ngày, chúng ta nên tôn trọng lẫn nhau.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "人家",
-          "note": "人家 có thể chỉ người khác, người ta, hoặc dùng trong khẩu ngữ để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp.",
-          "zh": "人家已经把材料交上去了。",
-          "py": "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
-          "vi": "người ta",
-          "notePinyin": ""
+          "id": 342,
+          "title": "册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周",
+          "titlePinyin": "Cè、 duǒ、 jiè、 kē、 pǐ、 xíng、 jià、 qún、 zhī、 gēn、 pī、 shù、 fù、 jí、 zhōu",
+          "note": "Các danh lượng từ chỉ đơn vị vật phẩm, đàn, loài, tổ chức, phần, bộ hoặc chu kỳ cụ thể.",
+          "zh": "这册历史书讲述了古代中国的发展过程。",
+          "py": "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。",
+          "vi": "Cuốn sách lịch sử này trình bày quá trình phát triển của Trung Quốc cổ đại.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "串、滴、枝、扇、卷",
-          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
-          "zh": "一串钥匙掉在地上。",
-          "py": "yī chuàn yào shi diào zài dì shàng 。",
-          "vi": "lượng từ chuyên dụng"
+          "id": 343,
+          "title": "眼",
+          "titlePinyin": "Yǎn",
+          "note": "眼 là danh lượng từ chỉ một cái nhìn; động từ nhìn thêm 一眼 nghĩa là nhìn nhanh hoặc liếc.",
+          "zh": "新娘看了一眼新郎，害羞得低下了头。",
+          "py": "Xīn niáng kàn le yì yǎn xīn láng， hài xiū dé dī xià le tóu。",
+          "vi": "Cô dâu liếc nhìn chú rể rồi xấu hổ cúi đầu.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "番",
-          "note": "一番 thường kết hợp với danh từ chỉ hoạt động như 讨论, nhấn mạnh một lượt hoặc một quá trình diễn ra đáng kể.",
-          "zh": "经过一番讨论，双方达成了共识。",
-          "py": "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
-          "vi": "một phen",
-          "notePinyin": ""
+          "id": 344,
+          "title": "过于、相当、较1、可2、格外、极其",
+          "titlePinyin": "Guò yú、 xiāng dāng、 jiào 1、 kě 2、 gé wài、 jí qí",
+          "note": "这些副词 dùng để tăng mức độ: 过于 và 格外/极其 tăng khá rõ rệt, 相当/较 biểu thị mức tương đối, 可 có sắc thái nhấn mạnh.",
+          "zh": "他在面试时过于紧张，连话都说不清楚了。",
+          "py": "Tā zài miàn shì shí guò yú jǐn zhāng， lián huà dōu shuō bù qīng chǔ le。",
+          "vi": "Anh ấy quá căng thẳng trong buổi phỏng vấn nên lời nói cũng không rõ.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -236,44 +243,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对不同年龄群体的错误率与投诉记录？",
+          "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “—头”?",
           [
-            "资料越多就越不需要核实来源",
-            "用可核验资料区分事实、推测和个人立场",
-            "只选择支持原有看法的数据即可"
-          ],
-          1,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应老年用户和语言能力较弱的用户的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求",
-            "让相关群体参与讨论，并根据反馈调整方案"
-          ],
-          2,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
-        ],
-        [
-          "针对个人信息泄露与自动化误判，较稳妥的实施方式是什么？",
-          [
-            "先小规模试行，同时记录风险、成本和效果",
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料"
+            "那块石头上刻着一些汉字。",
+            "在日常交流中，我们应该尊重彼此。",
+            "这册历史书讲述了古代中国的发展过程。"
           ],
           0,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "—头 là hậu tố kết hợp với danh từ để chỉ “bên trong/bằng vật liệu/thời điểm”; ý nghĩa phụ thuộc ngữ cảnh.",
+          "",
+          [
+            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。"
+          ]
         ],
         [
-          "评价《人工智能与责任》的方案时，哪项标准最全面？",
+          "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “彼此、如此、本”?",
           [
-            "只看短期完成数量",
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看方案是否容易宣传"
+            "那块石头上刻着一些汉字。",
+            "在日常交流中，我们应该尊重彼此。",
+            "这册历史书讲述了古代中国的发展过程。"
           ],
           1,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "彼此 chỉ hai phía cùng tác động hoặc quan hệ tương hỗ; 如此 nhấn mạnh mức độ đã nêu; 本 dùng ở văn viết/trang trọng.",
+          "",
+          [
+            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。"
+          ]
+        ],
+        [
+          "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周”?",
+          [
+            "那块石头上刻着一些汉字。",
+            "在日常交流中，我们应该尊重彼此。",
+            "这册历史书讲述了古代中国的发展过程。"
+          ],
+          2,
+          "Các danh lượng từ chỉ đơn vị vật phẩm, đàn, loài, tổ chức, phần, bộ hoặc chu kỳ cụ thể.",
+          "",
+          [
+            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。"
+          ]
+        ],
+        [
+          "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “眼”?",
+          [
+            "新娘看了一眼新郎，害羞得低下了头。",
+            "那块石头上刻着一些汉字。",
+            "在日常交流中，我们应该尊重彼此。"
+          ],
+          0,
+          "眼 là danh lượng từ chỉ một cái nhìn; động từ nhìn thêm 一眼 nghĩa là nhìn nhanh hoặc liếc.",
+          "",
+          [
+            "Xīn niáng kàn le yì yǎn xīn láng， hài xiū dé dī xià le tóu。",
+            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。"
+          ]
         ]
       ],
       "writing": [
@@ -975,44 +1006,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "特、异常、较为",
-          "note": "Nhóm phó từ này điều chỉnh cường độ của hành động hoặc tính chất. Trong câu mẫu, hãy chú ý vị trí của từ chỉ mức độ trước vị ngữ.",
-          "zh": "这个解释较为合理。",
-          "py": "zhè ge jiě shì jiào wéi hé lǐ 。",
-          "vi": "mức độ"
+          "id": 345,
+          "title": "时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚",
+          "titlePinyin": "Shí kè、 céng jīng、 lì kè、 lián máng、 shǐ zhōng、 zǎo yǐ、 jí jiāng、 jí máng、 jiàn jiàn、 jǐn kuài、 zǎo wǎn",
+          "note": "Các trạng từ chỉ thời gian, trình độ thực hiện hoặc tiến trình: lúc nào, đã từng, lập tức, liên tục, sắp, dần dần, sớm muộn.",
+          "zh": "父母要时刻关心孩子的心理健康。",
+          "py": "Fù mǔ yào shí kè guān xīn hái zi de xīn lǐ jiàn kāng。",
+          "vi": "Cha mẹ phải lúc nào cũng quan tâm đến sức khỏe tâm lý của con.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "净、一同、大都",
-          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
-          "zh": "参加者大都同意这个方案。",
-          "py": "cān jiā zhě dà dū tóng yì zhè ge fāng àn 。",
-          "vi": "phạm vi"
+          "id": 346,
+          "title": "老是、通常、时常",
+          "titlePinyin": "Lǎo shì、 tōng cháng、 shí cháng",
+          "note": "老是 chỉ sự lặp lại gây phiền; 通常 và 时常 biểu thị trạng thái hoặc thói quen thường xuyên.",
+          "zh": "他最近老是熬夜，所以脸色很不好。",
+          "py": "Tā zuì jìn lǎo shì áo yè， suǒ yǐ liǎn sè hěn bù hǎo。",
+          "vi": "Gần đây anh ấy thường xuyên thức khuya nên sắc mặt rất kém.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "一时、不时、仍旧、依旧、一向",
-          "note": "Nhóm từ này bổ nghĩa thời điểm hoặc tần suất; thông thường đặt trước cụm vị ngữ để xác định khi nào hoặc bao lâu hành động diễn ra.",
-          "zh": "他一向重视证据。",
-          "py": "tā yí xiàng zhòng shì zhèng jù 。",
-          "vi": "thời gian/tần suất"
+          "id": 347,
+          "title": "尽量、亲自",
+          "titlePinyin": "Jǐn liàng、 qīn zì",
+          "note": "尽量 nghĩa là cố gắng không quá mức khả năng; 亲自 nghĩa là bản thân trực tiếp làm.",
+          "zh": "冬天尽量少吃雪糕，容易着凉。",
+          "py": "Dōng tiān jǐn liàng shǎo chī xuě gāo， róng yì zháo liáng。",
+          "vi": "Mùa đông nên ăn ít kem để tránh bị lạnh.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "一再、再三",
-          "note": "Các phó từ này nhấn mạnh hành động được thực hiện lặp đi lặp lại; thường đứng trước động từ.",
-          "zh": "工作人员再三提醒风险。",
-          "py": "gōng zuò rén yuán zài sān tí xǐng fēng xiǎn 。",
-          "vi": "lặp lại nhiều lần"
+          "id": 348,
+          "title": "便、一旦",
+          "titlePinyin": "Biàn、 yí dàn",
+          "note": "便 biểu thị việc xảy ra ngay sau điều kiện; 一旦 chỉ một sự việc giả định đã xảy ra.",
+          "zh": "会议一结束，我便赶回公司了。",
+          "py": "Huì yì yì jié shù， wǒ biàn gǎn huí gōng sī le。",
+          "vi": "Cuộc họp vừa kết thúc, tôi lập tức quay về công ty.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "不禁、赶忙、特地、特意、偷偷",
-          "note": "Nhóm từ này bổ nghĩa cách thức thực hiện hành động; đặt trước động từ hoặc cụm vị ngữ phù hợp với ngữ cảnh.",
-          "zh": "她不禁想起那段经历。",
-          "py": "tā bù jīn xiǎng qǐ nà duàn jīng lì 。",
-          "vi": "cách thức"
+          "id": 349,
+          "title": "似乎、仿佛",
+          "titlePinyin": "Sì hū、 fǎng fú",
+          "note": "似乎/仿佛 dùng để diễn đạt phỏng đoán hoặc cảm nhận không chắc chắn.",
+          "zh": "他似乎在犹豫要不要接受这份新工作。",
+          "py": "Tā sì hū zài yóu yù yào bu yào jiē shòu zhè fèn xīn gōng zuò。",
+          "vi": "Anh ấy dường như đang do dự có nên nhận công việc mới hay không.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -1166,44 +1207,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对教师流动、课程开设和网络设备的连续数据？",
+          "Trong bài “Bàn về con đường thu hẹp bất bình đẳng giáo dục”, câu nào minh họa cấu trúc “时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚”?",
           [
-            "用可核验资料区分事实、推测和个人立场",
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可"
-          ],
-          0,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应偏远地区学生及其家庭的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "只考虑最容易量化的需求"
+            "他最近老是熬夜，所以脸色很不好。",
+            "父母要时刻关心孩子的心理健康。",
+            "冬天尽量少吃雪糕，容易着凉。"
           ],
           1,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "Các trạng từ chỉ thời gian, trình độ thực hiện hoặc tiến trình: lúc nào, đã từng, lập tức, liên tục, sắp, dần dần, sớm muộn.",
+          "",
+          [
+            "Tā zuì jìn lǎo shì áo yè， suǒ yǐ liǎn sè hěn bù hǎo。",
+            "Fù mǔ yào shí kè guān xīn hái zi de xīn lǐ jiàn kāng。",
+            "Dōng tiān jǐn liàng shǎo chī xuě gāo， róng yì zháo liáng。"
+          ]
         ],
         [
-          "针对资源投入集中在少数示范学校，较稳妥的实施方式是什么？",
+          "Trong bài “Bàn về con đường thu hẹp bất bình đẳng giáo dục”, câu nào minh họa cấu trúc “老是、通常、时常”?",
           [
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料",
-            "先小规模试行，同时记录风险、成本和效果"
+            "父母要时刻关心孩子的心理健康。",
+            "冬天尽量少吃雪糕，容易着凉。",
+            "他最近老是熬夜，所以脸色很不好。"
           ],
           2,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "老是 chỉ sự lặp lại gây phiền; 通常 và 时常 biểu thị trạng thái hoặc thói quen thường xuyên.",
+          "",
+          [
+            "Fù mǔ yào shí kè guān xīn hái zi de xīn lǐ jiàn kāng。",
+            "Dōng tiān jǐn liàng shǎo chī xuě gāo， róng yì zháo liáng。",
+            "Tā zuì jìn lǎo shì áo yè， suǒ yǐ liǎn sè hěn bù hǎo。"
+          ]
         ],
         [
-          "评价《教育公平的现实路径》的方案时，哪项标准最全面？",
+          "Trong bài “Bàn về con đường thu hẹp bất bình đẳng giáo dục”, câu nào minh họa cấu trúc “尽量、亲自”?",
           [
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看短期完成数量",
-            "只看方案是否容易宣传"
+            "冬天尽量少吃雪糕，容易着凉。",
+            "父母要时刻关心孩子的心理健康。",
+            "他最近老是熬夜，所以脸色很不好。"
           ],
           0,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "尽量 nghĩa là cố gắng không quá mức khả năng; 亲自 nghĩa là bản thân trực tiếp làm.",
+          "",
+          [
+            "Dōng tiān jǐn liàng shǎo chī xuě gāo， róng yì zháo liáng。",
+            "Fù mǔ yào shí kè guān xīn hái zi de xīn lǐ jiàn kāng。",
+            "Tā zuì jìn lǎo shì áo yè， suǒ yǐ liǎn sè hěn bù hǎo。"
+          ]
+        ],
+        [
+          "Trong bài “Bàn về con đường thu hẹp bất bình đẳng giáo dục”, câu nào minh họa cấu trúc “便、一旦”?",
+          [
+            "父母要时刻关心孩子的心理健康。",
+            "会议一结束，我便赶回公司了。",
+            "他最近老是熬夜，所以脸色很不好。"
+          ],
+          1,
+          "便 biểu thị việc xảy ra ngay sau điều kiện; 一旦 chỉ một sự việc giả định đã xảy ra.",
+          "",
+          [
+            "Fù mǔ yào shí kè guān xīn hái zi de xīn lǐ jiàn kāng。",
+            "Huì yì yì jié shù， wǒ biàn gǎn huí gōng sī le。",
+            "Tā zuì jìn lǎo shì áo yè， suǒ yǐ liǎn sè hěn bù hǎo。"
+          ]
         ]
       ],
       "writing": [
@@ -1911,44 +1976,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "未必",
-          "note": "Mẫu này biểu thị phán đoán chưa khẳng định hoặc kết quả không nhất thiết xảy ra; không nên dịch thành phủ định tuyệt đối.",
-          "zh": "表面平静未必没有问题。",
-          "py": "biǎo miàn píng jìng wèi bì méi yǒu wèn tí 。",
-          "vi": "chưa chắc"
+          "id": 350,
+          "title": "毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3",
+          "titlePinyin": "Bì jìng、 jū rán、 fǎn zhèng、 gēn běn、 guǒ rán、 jiǎn zhí、 jué duì、 dí què、 fǎn ér、 bái、 gāng hǎo、 kě 3",
+          "note": "Nhóm trạng từ biểu thị suy đoán, nhấn mạnh, khẩu khí hoặc sắc thái bất ngờ như 毕竟、居然、果然、可.",
+          "zh": "毕竟他刚来公司一个月，还需要时间适应。",
+          "py": "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。",
+          "vi": "Dù sao anh ấy mới đến công ty được một tháng, vẫn cần thời gian thích nghi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "恰好、倒是、干脆、明明、总算",
-          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
-          "zh": "我们总算找到了可行方案。",
-          "py": "wǒ men zǒng suàn zhǎo dào le kě xíng fāng àn 。",
-          "vi": "ngữ khí"
+          "id": 351,
+          "title": "自从",
+          "titlePinyin": "Zì cóng",
+          "note": "自从 nêu mốc thời gian bắt đầu, sau đó diễn tả tình hình kéo dài đến nay.",
+          "zh": "自从和丈夫离了婚，她一个人去了很多地方旅行。",
+          "py": "Zì cóng hé zhàng fu lí le hūn， tā yí gè rén qù le hěn duō dì fāng lǚ xíng。",
+          "vi": "Kể từ khi ly hôn với chồng, cô ấy một mình đi du lịch nhiều nơi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "于、至于",
-          "note": "Các từ chỉ phạm vi giới hạn đối tượng hoặc số lượng được nói đến; cần xác định rõ phạm vi mà chúng bao quát trong câu.",
-          "zh": "至于细节，留待下次讨论。",
-          "py": "zhì yú xì jié ， liú dài xià cì tǎo lùn 。",
-          "vi": "đối tượng/phạm vi"
+          "id": 352,
+          "title": "朝、沿（着）",
+          "titlePinyin": "Cháo、 yán （ zhe ）",
+          "note": "朝 chỉ phương hướng; 沿/沿着 chỉ đi theo một tuyến hay hướng cố định.",
+          "zh": "沿着这条路朝东走就是我们今晚要住的酒店。",
+          "py": "Yán zhe zhè tiáo lù cháo dōng zǒu jiù shì wǒ men jīn wǎn yào zhù de jiǔ diàn。",
+          "vi": "Đi dọc con đường này về phía đông chính là khách sạn chúng ta ở tối nay.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "因",
-          "note": "Cấu trúc này nêu nguyên nhân. Xác định thành phần chỉ nguyên nhân và kết quả để tránh đảo sai quan hệ logic.",
-          "zh": "因设备故障，实验暂停。",
-          "py": "yīn shè bèi gù zhàng ， shí yàn zàn tíng 。",
-          "vi": "vì"
+          "id": 353,
+          "title": "替、同1、较2",
+          "titlePinyin": "Tì、 tóng 1、 jiào 2",
+          "note": "替 nghĩa là thay người làm; 同 có thể nghĩa là cùng hoặc cùng với; 较 dùng để so sánh ở mức tương đối.",
+          "zh": "希望这次采访能替我们宣传一下公司的新产品。",
+          "py": "Xī wàng zhè cì cǎi fǎng néng tì wǒ men xuān chuán yí xià gōng sī de xīn chǎn pǐn。",
+          "vi": "Hy vọng lần phỏng vấn này có thể thay công ty quảng bá sản phẩm mới.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "除",
-          "note": "Cấu trúc này dùng để loại trừ một đối tượng khỏi phạm vi chung; cần xác định rõ phần được loại trừ và phần còn lại.",
-          "zh": "除特殊情况外，会议照常举行。",
-          "py": "chú tè shū qíng kuàng wài ， huì yì zhào cháng jǔ xíng 。",
-          "vi": "ngoại trừ"
+          "id": 354,
+          "title": "凭",
+          "titlePinyin": "Píng",
+          "note": "凭 dùng để nêu căn cứ, điều kiện hoặc năng lực làm cơ sở cho kết quả.",
+          "zh": "她凭这部电影成为了今年的最佳导演。",
+          "py": "Tā píng zhè bù diàn yǐng chéng wéi le jīn nián de zuì jiā dǎo yǎn。",
+          "vi": "Cô ấy nhờ bộ phim đó mà trở thành đạo diễn xuất sắc nhất năm nay.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -2102,44 +2177,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对建筑安全评估、居民访谈和租金变化记录？",
+          "Trong bài “Đánh giá sự cân bằng giữa phát triển và ký ức đô thị”, câu nào minh họa cấu trúc “毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3”?",
           [
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可",
-            "用可核验资料区分事实、推测和个人立场"
+            "自从和丈夫离了婚，她一个人去了很多地方旅行。",
+            "沿着这条路朝东走就是我们今晚要住的酒店。",
+            "毕竟他刚来公司一个月，还需要时间适应。"
           ],
           2,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
+          "Nhóm trạng từ biểu thị suy đoán, nhấn mạnh, khẩu khí hoặc sắc thái bất ngờ như 毕竟、居然、果然、可.",
+          "",
+          [
+            "Zì cóng hé zhàng fu lí le hūn， tā yí gè rén qù le hěn duō dì fāng lǚ xíng。",
+            "Yán zhe zhè tiáo lù cháo dōng zǒu jiù shì wǒ men jīn wǎn yào zhù de jiǔ diàn。",
+            "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。"
+          ]
         ],
         [
-          "设计方案时，怎样回应长期居民、小商户与租房家庭的实际需要？",
+          "Trong bài “Đánh giá sự cân bằng giữa phát triển và ký ức đô thị”, câu nào minh họa cấu trúc “自从”?",
           [
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求"
+            "自从和丈夫离了婚，她一个人去了很多地方旅行。",
+            "毕竟他刚来公司一个月，还需要时间适应。",
+            "沿着这条路朝东走就是我们今晚要住的酒店。"
           ],
           0,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "自从 nêu mốc thời gian bắt đầu, sau đó diễn tả tình hình kéo dài đến nay.",
+          "",
+          [
+            "Zì cóng hé zhàng fu lí le hūn， tā yí gè rén qù le hěn duō dì fāng lǚ xíng。",
+            "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。",
+            "Yán zhe zhè tiáo lù cháo dōng zǒu jiù shì wǒ men jīn wǎn yào zhù de jiǔ diàn。"
+          ]
         ],
         [
-          "针对租金上涨导致原居民被迫迁出，较稳妥的实施方式是什么？",
+          "Trong bài “Đánh giá sự cân bằng giữa phát triển và ký ức đô thị”, câu nào minh họa cấu trúc “朝、沿（着）”?",
           [
-            "不设检查机制，直接全面推广",
-            "先小规模试行，同时记录风险、成本和效果",
-            "出现问题后再决定是否收集资料"
+            "毕竟他刚来公司一个月，还需要时间适应。",
+            "沿着这条路朝东走就是我们今晚要住的酒店。",
+            "自从和丈夫离了婚，她一个人去了很多地方旅行。"
           ],
           1,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "朝 chỉ phương hướng; 沿/沿着 chỉ đi theo một tuyến hay hướng cố định.",
+          "",
+          [
+            "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。",
+            "Yán zhe zhè tiáo lù cháo dōng zǒu jiù shì wǒ men jīn wǎn yào zhù de jiǔ diàn。",
+            "Zì cóng hé zhàng fu lí le hūn， tā yí gè rén qù le hěn duō dì fāng lǚ xíng。"
+          ]
         ],
         [
-          "评价《城市更新与记忆》的方案时，哪项标准最全面？",
+          "Trong bài “Đánh giá sự cân bằng giữa phát triển và ký ức đô thị”, câu nào minh họa cấu trúc “替、同1、较2”?",
           [
-            "只看短期完成数量",
-            "只看方案是否容易宣传",
-            "综合考察证据质量、公平性、执行成本与长期影响"
+            "毕竟他刚来公司一个月，还需要时间适应。",
+            "自从和丈夫离了婚，她一个人去了很多地方旅行。",
+            "希望这次采访能替我们宣传一下公司的新产品。"
           ],
           2,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "替 nghĩa là thay người làm; 同 có thể nghĩa là cùng hoặc cùng với; 较 dùng để so sánh ở mức tương đối.",
+          "",
+          [
+            "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。",
+            "Zì cóng hé zhàng fu lí le hūn， tā yí gè rén qù le hěn duō dì fāng lǚ xíng。",
+            "Xī wàng zhè cì cǎi fǎng néng tì wǒ men xuān chuán yí xià gōng sī de xīn chǎn pǐn。"
+          ]
         ]
       ],
       "writing": [
@@ -2847,47 +2946,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "不料",
-          "note": "不料 giới thiệu kết quả bất ngờ trái với dự tính trước đó; thường đứng trước sự việc ngoài dự đoán.",
-          "zh": "他本来准备出发，不料突然下雨。",
-          "py": "tā běn lái zhǔn bèi chū fā ， bù liào tū rán xià yǔ 。",
-          "vi": "không ngờ",
-          "notePinyin": ""
+          "id": 355,
+          "title": "据",
+          "titlePinyin": "Jù",
+          "note": "据 dùng để dẫn nguồn, quan sát hoặc dữ liệu làm căn cứ cho nhận định.",
+          "zh": "据我们掌握的数据，这个地区的石油资源十分丰富。",
+          "py": "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+          "vi": "Theo dữ liệu chúng tôi nắm được, khu vực này có tài nguyên dầu mỏ rất phong phú.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "所",
-          "note": "所 đứng trước động từ trong văn viết để tạo cụm danh từ chỉ đối tượng hoặc nội dung được thực hiện/quan tâm.",
-          "zh": "这是我们所关心的问题。",
-          "py": "zhè shì wǒ men suǒ guān xīn de wèn tí 。",
-          "vi": "所 + động từ",
-          "notePinyin": ""
+          "id": 356,
+          "title": "依据",
+          "titlePinyin": "Yī jù",
+          "note": "依据 là danh từ hoặc động từ dùng để nói đến cơ sở, căn cứ mang tính quy định hoặc tiêu chuẩn.",
+          "zh": "法律的修改应当依据社会现实。",
+          "py": "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
+          "vi": "Việc sửa đổi pháp luật nên dựa trên thực tế xã hội.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "啦、嘛",
-          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
-          "zh": "别急嘛，问题总能解决。",
-          "py": "bié jí ma ， wèn tí zǒng néng jiě jué 。",
-          "vi": "trợ từ ngữ khí"
+          "id": 357,
+          "title": "以及、同2",
+          "titlePinyin": "Yǐ jí、 tóng 2",
+          "note": "以及 dùng nối thành phần đồng loại nhưng trang trọng hơn; 同2 là giới từ/câu ghép “cùng với”.",
+          "zh": "他负责项目的设计、执行以及最终的总结工作。",
+          "py": "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。",
+          "vi": "Anh ấy phụ trách công việc thiết kế, thực hiện và tổng kết cuối cùng của dự án.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "也好",
-          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
-          "zh": "你留在这里也好，先回去也好。",
-          "py": "nǐ liú zài zhè lǐ yě hǎo ， xiān huí qù yě hǎo 。",
-          "vi": "dù...cũng được"
+          "id": 358,
+          "title": "从而、可见、假如、总之",
+          "titlePinyin": "Cóng ér、 kě jiàn、 jiǎ rú、 zǒng zhī",
+          "note": "从而 nêu kết quả tiếp theo; 可见 là kết luận suy ra; 假如 là điều kiện giả định; 总之 là tổng kết.",
+          "zh": "学校更新了教学设备，从而为学生提供了更好的学习环境。",
+          "py": "Xué xiào gēng xīn le jiào xué shè bèi， cóng ér wèi xué shēng tí gōng le gèng hǎo de xué xí huán jìng。",
+          "vi": "Trường học nâng cấp thiết bị giảng dạy, từ đó tạo môi trường học tập tốt hơn cho học sinh.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "左A右B",
-          "note": "Mẫu bốn chữ dùng hai thành tố đối xứng để diễn tả suy nghĩ hoặc hành động qua lại, nhiều hướng.",
-          "zh": "他左思右想，仍然没有决定。",
-          "py": "tā zuǒ sī yòu xiǎng ， réng rán méi yǒu jué dìng 。",
-          "vi": "mẫu bốn chữ",
-          "notePinyin": ""
+          "id": 359,
+          "title": "似的",
+          "titlePinyin": "Shì de",
+          "note": "似的 đặt sau cụm từ để so sánh, gợi hình dung hoặc không chắc chắn.",
+          "zh": "她笑得像个孩子似的。",
+          "py": "Tā xiào dé xiàng gè hái zi shì de。",
+          "vi": "Cô ấy cười như một đứa trẻ.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -3041,44 +3147,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对高温、降雨、停电及社区求助记录？",
+          "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “据”?",
           [
-            "资料越多就越不需要核实来源",
-            "用可核验资料区分事实、推测和个人立场",
-            "只选择支持原有看法的数据即可"
-          ],
-          1,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应低洼地区居民、户外劳动者与行动不便者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求",
-            "让相关群体参与讨论，并根据反馈调整方案"
-          ],
-          2,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
-        ],
-        [
-          "针对预警信息无法及时传达到高风险住户，较稳妥的实施方式是什么？",
-          [
-            "先小规模试行，同时记录风险、成本和效果",
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料"
+            "据我们掌握的数据，这个地区的石油资源十分丰富。",
+            "法律的修改应当依据社会现实。",
+            "他负责项目的设计、执行以及最终的总结工作。"
           ],
           0,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "据 dùng để dẫn nguồn, quan sát hoặc dữ liệu làm căn cứ cho nhận định.",
+          "",
+          [
+            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+            "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
+            "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。"
+          ]
         ],
         [
-          "评价《气候适应与个人选择》的方案时，哪项标准最全面？",
+          "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “依据”?",
           [
-            "只看短期完成数量",
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看方案是否容易宣传"
+            "据我们掌握的数据，这个地区的石油资源十分丰富。",
+            "法律的修改应当依据社会现实。",
+            "他负责项目的设计、执行以及最终的总结工作。"
           ],
           1,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "依据 là danh từ hoặc động từ dùng để nói đến cơ sở, căn cứ mang tính quy định hoặc tiêu chuẩn.",
+          "",
+          [
+            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+            "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
+            "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。"
+          ]
+        ],
+        [
+          "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “以及、同2”?",
+          [
+            "据我们掌握的数据，这个地区的石油资源十分丰富。",
+            "法律的修改应当依据社会现实。",
+            "他负责项目的设计、执行以及最终的总结工作。"
+          ],
+          2,
+          "以及 dùng nối thành phần đồng loại nhưng trang trọng hơn; 同2 là giới từ/câu ghép “cùng với”.",
+          "",
+          [
+            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+            "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
+            "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。"
+          ]
+        ],
+        [
+          "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “从而、可见、假如、总之”?",
+          [
+            "学校更新了教学设备，从而为学生提供了更好的学习环境。",
+            "据我们掌握的数据，这个地区的石油资源十分丰富。",
+            "法律的修改应当依据社会现实。"
+          ],
+          0,
+          "从而 nêu kết quả tiếp theo; 可见 là kết luận suy ra; 假如 là điều kiện giả định; 总之 là tổng kết.",
+          "",
+          [
+            "Xué xiào gēng xīn le jiào xué shè bèi， cóng ér wèi xué shēng tí gōng le gèng hǎo de xué xí huán jìng。",
+            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+            "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。"
+          ]
         ]
       ],
       "writing": [
@@ -3780,49 +3910,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "好（不）容易",
-          "note": "好不容易 nhấn mạnh phải trải qua khó khăn hoặc chờ đợi mới đạt được kết quả.",
-          "zh": "我们好不容易才取得进展。",
-          "py": "wǒ men hǎo bù róng yì cái qǔ dé jìn zhǎn 。",
-          "vi": "vất vả mới",
-          "notePinyin": ""
+          "id": 360,
+          "title": "A来A去",
+          "titlePinyin": "A lái A qù",
+          "note": "A来A去 là cấu trúc lặp động từ để biểu thị hành động lặp đi lặp lại hoặc giao động.",
+          "zh": "我们争来争去，还是没找到最佳方案。",
+          "py": "Wǒ men zhēng lái zhēng qù， hái shì méi zhǎo dào zuì jiā fāng àn。",
+          "vi": "Chúng tôi tranh luận mãi vẫn không tìm ra phương án tốt nhất.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "那倒（也）是",
-          "note": "Cụm khẩu ngữ dùng để thừa nhận một phần ý kiến của người khác, thường mang sắc thái đồng tình có cân nhắc.",
-          "zh": "那倒也是一个合理的解释。",
-          "py": "nà dào yě shì yí gè hé lǐ de jiě shì 。",
-          "vi": "đúng là vậy",
-          "notePinyin": ""
+          "id": 361,
+          "title": "A着A着",
+          "titlePinyin": "A zhe A zhe",
+          "note": "A着A着 dùng để nói trong lúc đang làm việc A thì xảy ra một việc khác ngoài dự tính, thường là việc bất ngờ hoặc không mong muốn. Cấu trúc lặp lại động từ A kèm 着, phía sau là kết quả xảy ra đột ngột. Ví dụ “写着写着作业就睡着了” nghĩa là viết bài viết mãi rồi ngủ thiếp đi.",
+          "zh": "我今天太困了，写着写着作业就睡着了。",
+          "py": "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le.",
+          "vi": "Hôm nay tôi buồn ngủ quá, viết bài viết mãi rồi ngủ thiếp đi lúc nào không hay.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "算了",
-          "note": "算了 dùng để kết thúc tranh luận hoặc từ bỏ một việc vì cho rằng không cần tiếp tục.",
-          "zh": "既然无法改变，算了。",
-          "py": "jì rán wú fǎ gǎi biàn ， suàn le 。",
-          "vi": "thôi bỏ đi",
-          "notePinyin": ""
+          "id": 362,
+          "title": "没A没B",
+          "titlePinyin": "méi A méi B",
+          "note": "没A没B là cấu trúc cố định gồm hai thành tố đối nhau đặt sau 没, dùng để nhấn mạnh một trạng thái hoặc hành vi ở mức quá đáng hoặc thiếu chuẩn mực. Ví dụ 没日没夜 nghĩa là suốt ngày suốt đêm không nghỉ; 没大没小 nghĩa là thiếu lễ độ, không phân biệt trên dưới.",
+          "zh": "你这样没日没夜地工作，身体早晚会出问题的。",
+          "py": "Nǐ zhèyàng méi rì méi yè de gōngzuò, shēntǐ zǎowǎn huì chū wèntí de.",
+          "vi": "Anh làm việc suốt ngày suốt đêm như thế này, sớm muộn gì sức khỏe cũng gặp vấn đề.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "得了",
-          "note": "得了 trong khẩu ngữ có thể dùng để ngăn người khác tiếp tục nói/làm, thường mang sắc thái sốt ruột hoặc không đồng tình.",
-          "zh": "你得了，别再争了。",
-          "py": "nǐ dé le ， bié zài zhēng le 。",
-          "vi": "thôi đi",
-          "notePinyin": ""
+          "id": 363,
+          "title": "说A就A",
+          "titlePinyin": "shuō A jiù A",
+          "note": "说A就A nghĩa là nói làm là làm, tức là quyết định xong thì bắt tay vào làm ngay, không chần chừ hay do dự. Cấu trúc thường dùng với động từ đơn âm như 走, 干 và thể hiện thái độ quyết đoán hoặc phóng khoáng.",
+          "zh": "越来越多的年轻人选择说走就走的旅行。",
+          "py": "Yuèlái yuè duō de niánqīng rén xuǎnzé shuō zǒu jiù zǒu de lǚxíng.",
+          "vi": "Ngày càng nhiều người trẻ chọn những chuyến du lịch cứ nói đi là đi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "A一+量词，B一+量词",
-          "note": "Mẫu phân phối này chia mỗi đối tượng một đơn vị tương ứng, nhấn mạnh sự phân chia đều hoặc riêng từng phần.",
-          "zh": "大家一人一份，公平分配。",
-          "py": "dà jiā yī rén yī fèn ， gōng píng fēn pèi 。",
-          "vi": "mỗi người một",
-          "notePinyin": ""
+          "id": 364,
+          "title": "不得了",
+          "titlePinyin": "bùdéliǎo",
+          "note": "不得了 có hai cách dùng. Thứ nhất, đứng sau “形容词/动词 + 得” để nhấn mạnh mức độ rất cao, nghĩa là “vô cùng, đến mức”, ví dụ 好得不得了 là tốt vô cùng. Thứ hai, dùng riêng như câu cảm thán khi có sự việc nghiêm trọng hoặc cấp bách, tương đương “chết rồi / nguy rồi”.",
+          "zh": "他最近的表现好得不得了，老师都说他进步很大。",
+          "py": "Tā zuìjìn de biǎoxiàn hǎo de bùdéliǎo, lǎoshī dōu shuō tā jìnbù hěn dà.",
+          "vi": "Dạo này cậu ấy thể hiện tốt vô cùng, thầy cô đều nói cậu tiến bộ rất nhiều.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -3976,44 +4111,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对原始文件、采访记录和多家媒体的交叉核验结果？",
+          "Trong bài “Phân biệt diễn giải truyền thông và dữ kiện”, câu nào minh họa cấu trúc “A来A去”?",
           [
-            "用可核验资料区分事实、推测和个人立场",
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可"
-          ],
-          0,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应依赖社交平台获取消息的读者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "只考虑最容易量化的需求"
+            "我今天太困了，写着写着作业就睡着了。",
+            "我们争来争去，还是没找到最佳方案。",
+            "你这样没日没夜地工作，身体早晚会出问题的。"
           ],
           1,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "A来A去 là cấu trúc lặp động từ để biểu thị hành động lặp đi lặp lại hoặc giao động.",
+          "",
+          [
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le.",
+            "Wǒ men zhēng lái zhēng qù， hái shì méi zhǎo dào zuì jiā fāng àn。",
+            "Nǐ zhèyàng méi rì méi yè de gōngzuò, shēntǐ zǎowǎn huì chū wèntí de."
+          ]
         ],
         [
-          "针对未经证实的信息迅速扩散并损害当事人名誉，较稳妥的实施方式是什么？",
+          "Trong bài “Phân biệt diễn giải truyền thông và dữ kiện”, câu nào minh họa cấu trúc “A着A着”?",
           [
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料",
-            "先小规模试行，同时记录风险、成本和效果"
+            "我们争来争去，还是没找到最佳方案。",
+            "你这样没日没夜地工作，身体早晚会出问题的。",
+            "我今天太困了，写着写着作业就睡着了。"
           ],
           2,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "A着A着 dùng để nói trong lúc đang làm việc A thì xảy ra một việc khác ngoài dự tính, thường là việc bất ngờ hoặc không mong muốn. Cấu trúc lặp lại động từ A kèm 着, phía sau là kết quả xảy ra đột ngột. Ví dụ “写着写着作业就睡着了” nghĩa là viết bài viết mãi rồi ngủ thiếp đi.",
+          "",
+          [
+            "Wǒ men zhēng lái zhēng qù， hái shì méi zhǎo dào zuì jiā fāng àn。",
+            "Nǐ zhèyàng méi rì méi yè de gōngzuò, shēntǐ zǎowǎn huì chū wèntí de.",
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le."
+          ]
         ],
         [
-          "评价《媒体叙事与事实判断》的方案时，哪项标准最全面？",
+          "Trong bài “Phân biệt diễn giải truyền thông và dữ kiện”, câu nào minh họa cấu trúc “没A没B”?",
           [
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看短期完成数量",
-            "只看方案是否容易宣传"
+            "你这样没日没夜地工作，身体早晚会出问题的。",
+            "我们争来争去，还是没找到最佳方案。",
+            "我今天太困了，写着写着作业就睡着了。"
           ],
           0,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "没A没B là cấu trúc cố định gồm hai thành tố đối nhau đặt sau 没, dùng để nhấn mạnh một trạng thái hoặc hành vi ở mức quá đáng hoặc thiếu chuẩn mực. Ví dụ 没日没夜 nghĩa là suốt ngày suốt đêm không nghỉ; 没大没小 nghĩa là thiếu lễ độ, không phân biệt trên dưới.",
+          "",
+          [
+            "Nǐ zhèyàng méi rì méi yè de gōngzuò, shēntǐ zǎowǎn huì chū wèntí de.",
+            "Wǒ men zhēng lái zhēng qù， hái shì méi zhǎo dào zuì jiā fāng àn。",
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le."
+          ]
+        ],
+        [
+          "Trong bài “Phân biệt diễn giải truyền thông và dữ kiện”, câu nào minh họa cấu trúc “说A就A”?",
+          [
+            "我们争来争去，还是没找到最佳方案。",
+            "越来越多的年轻人选择说走就走的旅行。",
+            "我今天太困了，写着写着作业就睡着了。"
+          ],
+          1,
+          "说A就A nghĩa là nói làm là làm, tức là quyết định xong thì bắt tay vào làm ngay, không chần chừ hay do dự. Cấu trúc thường dùng với động từ đơn âm như 走, 干 và thể hiện thái độ quyết đoán hoặc phóng khoáng.",
+          "",
+          [
+            "Wǒ men zhēng lái zhēng qù， hái shì méi zhǎo dào zuì jiā fāng àn。",
+            "Yuèlái yuè duō de niánqīng rén xuǎnzé shuō zǒu jiù zǒu de lǚxíng.",
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le."
+          ]
         ]
       ],
       "writing": [
@@ -4721,48 +4880,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "东一A，西一A",
-          "note": "Mẫu này mô tả nhiều vật/điểm xuất hiện rải rác ở các nơi khác nhau, không tập trung.",
-          "zh": "房间里东一堆，西一堆，十分凌乱。",
-          "py": "fáng jiān lǐ dōng yī duī ， xī yī duī ， shí fēn líng luàn 。",
-          "vi": "rải rác",
-          "notePinyin": ""
+          "id": 365,
+          "title": "用不着",
+          "titlePinyin": "yòngbuzháo",
+          "note": "用不着 nghĩa là không cần, không đáng phải làm gì. Cấu trúc dùng khi cho rằng một việc là thừa, không có lý do để làm hoặc không cần ai đó phải bận tâm. Thường gặp trong khẩu ngữ.",
+          "zh": "这点儿小病，用不着去医院。",
+          "py": "Zhè diǎnr xiǎo bìng, yòngbuzháo qù yīyuàn.",
+          "vi": "Chỉ là bệnh vặt thế này, không cần phải đến bệnh viện.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "到……为止",
-          "note": "Cụm này xác định mốc kết thúc của một khoảng thời gian hoặc phạm vi; phần trước nêu mốc được tính đến.",
-          "zh": "截至目前为止，结果仍未公布。",
-          "py": "jié zhì mù qián wéi zhǐ ， jié guǒ réng wèi gōng bù 。",
-          "vi": "cho đến",
-          "notePinyin": ""
+          "id": 366,
+          "title": "从……来看",
+          "titlePinyin": "cóng…… lái kàn",
+          "note": "从……来看 nghĩa là xét từ/nhìn từ góc độ ... thì, dùng để nêu căn cứ hoặc góc nhìn khi đưa ra nhận xét. Phần giữa 从 và 来看 là khía cạnh, phạm vi hoặc hoàn cảnh làm căn cứ, ví dụ 从长远来看 nghĩa là xét về lâu dài.",
+          "zh": "从这次的考试成绩来看，大家都付出了很多努力。",
+          "py": "Cóng zhè cì de kǎoshì chéngjì lái kàn, dàjiā dōu fùchū le hěn duō nǔlì.",
+          "vi": "Xét theo kết quả kỳ thi lần này, mọi người đều đã bỏ ra rất nhiều nỗ lực.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "X到Y头上来了",
-          "note": "Cụm khẩu ngữ nhấn mạnh một trách nhiệm hoặc vấn đề bị đẩy sang cho người khác.",
-          "zh": "怎么把责任推到我头上来了？",
-          "py": "zěn me bǎ zé rèn tuī dào wǒ tóu shàng lái le ？",
-          "vi": "đổ lên đầu",
-          "notePinyin": ""
+          "id": 367,
+          "title": "A的A，B的B",
+          "titlePinyin": "A de A, B de B",
+          "note": "A的A，B的B dùng để miêu tả nhiều hành động hoặc trạng thái khác nhau cùng diễn ra đan xen, A và B là các động từ hoặc tính từ được lặp lại. Cấu trúc nhấn mạnh sự đa dạng, rối rít hoặc không đồng đều của sự việc.",
+          "zh": "这些汉字写得大的大、小的小，一点儿也不整齐。",
+          "py": "Zhèxiē Hànzì xiě de dà de dà, xiǎo de xiǎo, yìdiǎnr yě bù zhěngqí.",
+          "vi": "Những chữ Hán này viết chữ to thì to, chữ nhỏ thì nhỏ, chẳng hề ngay ngắn chút nào.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "不X不……，一X……",
-          "note": "Mẫu này tạo đối lập giữa trạng thái chưa thực hiện và sự thay đổi rõ rệt sau khi hành động xảy ra.",
-          "zh": "不看不知道，一看吓一跳。",
-          "py": "bù kàn bù zhī dào ， yī kàn xià yī tiào 。",
-          "vi": "mẫu tăng tiến",
-          "notePinyin": ""
+          "id": 368,
+          "title": "（自）……以来",
+          "titlePinyin": "(zì)…… yǐlái",
+          "note": "（自）……以来 chỉ mốc thời gian bắt đầu của một tình trạng kéo dài đến hiện tại, tương đương “từ khi… đến nay”. Có thể lược bỏ 自 mà nghĩa vẫn không đổi. Mẫu này thường đi với một sự kiện hoặc một mốc thời gian đứng giữa hai thành phần.",
+          "zh": "自改革开放以来，中国社会发生了巨大的改变。",
+          "py": "Zì gǎigé kāifàng yǐlái, Zhōngguó shèhuì fāshēng le jùdà de gǎibiàn.",
+          "vi": "Kể từ khi cải cách mở cửa, xã hội Trung Quốc đã có những thay đổi to lớn.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "好你个X",
-          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
-          "zh": "好你个聪明人，居然早就知道。",
-          "py": "hǎo nǐ gè cōng míng rén ， jū rán zǎo jiù zhī dào 。",
-          "vi": "cách gọi cảm thán"
+          "id": 369,
+          "title": "由……组成",
+          "titlePinyin": "yóu…… zǔchéng",
+          "note": "由……组成 nghĩa là được cấu thành hoặc gồm có. Cấu trúc nêu các thành phần tạo nên một chỉnh thể: 由 đứng trước phần thành phần, 组成 đứng sau, ví dụ 由三位工程师组成 là gồm ba kỹ sư. Dùng khi mô tả cơ cấu, nội dung hoặc đội ngũ.",
+          "zh": "本课程由理论学习和实践操作两部分内容组成。",
+          "py": "Běn kèchéng yóu lǐlùn xuéxí hé shíjiàn cāozuò liǎng bùfen nèiróng zǔchéng.",
+          "vi": "Khóa học này gồm hai phần nội dung: học lý thuyết và thực hành thao tác.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -4916,44 +5081,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对团队交付质量、员工流动率和匿名反馈？",
+          "Trong bài “Phân tích hiệu quả và văn hóa tổ chức”, câu nào minh họa cấu trúc “用不着”?",
           [
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可",
-            "用可核验资料区分事实、推测和个人立场"
+            "从这次的考试成绩来看，大家都付出了很多努力。",
+            "这些汉字写得大的大、小的小，一点儿也不整齐。",
+            "这点儿小病，用不着去医院。"
           ],
           2,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
+          "用不着 nghĩa là không cần, không đáng phải làm gì. Cấu trúc dùng khi cho rằng một việc là thừa, không có lý do để làm hoặc không cần ai đó phải bận tâm. Thường gặp trong khẩu ngữ.",
+          "",
+          [
+            "Cóng zhè cì de kǎoshì chéngjì lái kàn, dàjiā dōu fùchū le hěn duō nǔlì.",
+            "Zhèxiē Hànzì xiě de dà de dà, xiǎo de xiǎo, yìdiǎnr yě bù zhěngqí.",
+            "Zhè diǎnr xiǎo bìng, yòngbuzháo qù yīyuàn."
+          ]
         ],
         [
-          "设计方案时，怎样回应承担协作任务的一线员工与基层主管的实际需要？",
+          "Trong bài “Phân tích hiệu quả và văn hóa tổ chức”, câu nào minh họa cấu trúc “从……来看”?",
           [
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求"
+            "从这次的考试成绩来看，大家都付出了很多努力。",
+            "这点儿小病，用不着去医院。",
+            "这些汉字写得大的大、小的小，一点儿也不整齐。"
           ],
           0,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "从……来看 nghĩa là xét từ/nhìn từ góc độ ... thì, dùng để nêu căn cứ hoặc góc nhìn khi đưa ra nhận xét. Phần giữa 从 và 来看 là khía cạnh, phạm vi hoặc hoàn cảnh làm căn cứ, ví dụ 从长远来看 nghĩa là xét về lâu dài.",
+          "",
+          [
+            "Cóng zhè cì de kǎoshì chéngjì lái kàn, dàjiā dōu fùchū le hěn duō nǔlì.",
+            "Zhè diǎnr xiǎo bìng, yòngbuzháo qù yīyuàn.",
+            "Zhèxiē Hànzì xiě de dà de dà, xiǎo de xiǎo, yìdiǎnr yě bù zhěngqí."
+          ]
         ],
         [
-          "针对员工为了数字而牺牲质量或相互协作，较稳妥的实施方式是什么？",
+          "Trong bài “Phân tích hiệu quả và văn hóa tổ chức”, câu nào minh họa cấu trúc “A的A，B的B”?",
           [
-            "不设检查机制，直接全面推广",
-            "先小规模试行，同时记录风险、成本和效果",
-            "出现问题后再决定是否收集资料"
+            "这点儿小病，用不着去医院。",
+            "这些汉字写得大的大、小的小，一点儿也不整齐。",
+            "从这次的考试成绩来看，大家都付出了很多努力。"
           ],
           1,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "A的A，B的B dùng để miêu tả nhiều hành động hoặc trạng thái khác nhau cùng diễn ra đan xen, A và B là các động từ hoặc tính từ được lặp lại. Cấu trúc nhấn mạnh sự đa dạng, rối rít hoặc không đồng đều của sự việc.",
+          "",
+          [
+            "Zhè diǎnr xiǎo bìng, yòngbuzháo qù yīyuàn.",
+            "Zhèxiē Hànzì xiě de dà de dà, xiǎo de xiǎo, yìdiǎnr yě bù zhěngqí.",
+            "Cóng zhè cì de kǎoshì chéngjì lái kàn, dàjiā dōu fùchū le hěn duō nǔlì."
+          ]
         ],
         [
-          "评价《工作效率与组织文化》的方案时，哪项标准最全面？",
+          "Trong bài “Phân tích hiệu quả và văn hóa tổ chức”, câu nào minh họa cấu trúc “（自）……以来”?",
           [
-            "只看短期完成数量",
-            "只看方案是否容易宣传",
-            "综合考察证据质量、公平性、执行成本与长期影响"
+            "这点儿小病，用不着去医院。",
+            "从这次的考试成绩来看，大家都付出了很多努力。",
+            "自改革开放以来，中国社会发生了巨大的改变。"
           ],
           2,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "（自）……以来 chỉ mốc thời gian bắt đầu của một tình trạng kéo dài đến hiện tại, tương đương “từ khi… đến nay”. Có thể lược bỏ 自 mà nghĩa vẫn không đổi. Mẫu này thường đi với một sự kiện hoặc một mốc thời gian đứng giữa hai thành phần.",
+          "",
+          [
+            "Zhè diǎnr xiǎo bìng, yòngbuzháo qù yīyuàn.",
+            "Cóng zhè cì de kǎoshì chéngjì lái kàn, dàjiā dōu fùchū le hěn duō nǔlì.",
+            "Zì gǎigé kāifàng yǐlái, Zhōngguó shèhuì fāshēng le jùdà de gǎibiàn."
+          ]
         ]
       ],
       "writing": [
@@ -5661,49 +5850,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "早（也）不X，晚（也）不X",
-          "note": "Mẫu này phê bình thời điểm hoặc cách xử lý không phù hợp, nhấn mạnh việc đáng lẽ phải làm nhưng lại không làm đúng lúc.",
-          "zh": "早也不通知，晚也不说明。",
-          "py": "zǎo yě bù tōng zhī ， wǎn yě bù shuō míng 。",
-          "vi": "không...mà...",
-          "notePinyin": ""
+          "id": 370,
+          "title": "X也不是，Y也不是",
+          "titlePinyin": "X yě bú shì, Y yě bú shì",
+          "note": "X也不是，Y也不是 diễn tả tình thế tiến thoái lưỡng nan: làm thế này không ổn, làm thế kia cũng không xong. Hai vế thường là hai hành động hoặc trạng thái đối nhau, như 坐 và 站, 走 và 留.",
+          "zh": "马上就要面试了，他紧张得坐也不是，站也不是。",
+          "py": "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+          "vi": "Sắp đến giờ phỏng vấn rồi, anh ấy căng thẳng đến mức ngồi cũng không yên, đứng cũng không xong.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "看/瞧+把+宾语+X得",
-          "note": "Mẫu khẩu ngữ dùng 把 để nêu đối tượng rồi đánh giá kết quả/tình trạng mà hành động hoặc lời nói gây ra.",
-          "zh": "瞧你把事情说得多复杂。",
-          "py": "qiáo nǐ bǎ shì qíng shuō dé duō fù zá 。",
-          "vi": "把 + bổ ngữ",
-          "notePinyin": ""
+          "id": 371,
+          "title": "X也X不得，Y也Y不得",
+          "titlePinyin": "X yě X bu dé, Y yě Y bu dé",
+          "note": "X也X不得，Y也Y不得 diễn tả việc làm gì cũng không được, không thể làm theo cách nào, thường vì lo sợ hậu quả hoặc không biết xử lý ra sao. Khác với 370 (dùng 不是 để nói không hợp lý), mẫu này dùng 不得 nên nhấn mạnh sự không được phép hoặc không thể, mang cảm giác bất lực.",
+          "zh": "对这个孩子他实在没办法，打也打不得，说也说不得。",
+          "py": "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
+          "vi": "Với đứa trẻ này anh ấy thực sự hết cách: đánh cũng không được, nói cũng không xong.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "放着X不Y",
-          "note": "Mẫu này phê bình việc bỏ qua một cơ hội/nguồn lực sẵn có mà không tận dụng.",
-          "zh": "放着现成的机会不利用。",
-          "py": "fàng zhe xiàn chéng de jī huì bù lì yòng 。",
-          "vi": "bỏ đó không...",
-          "notePinyin": ""
+          "id": 372,
+          "title": "X是它，Y也是它",
+          "titlePinyin": "X shì tā, Y yě shì tā",
+          "note": "X是它，Y也是它 nghĩa là dù là X hay Y thì cũng đều là một kết quả duy nhất, không có lựa chọn nào khác, phải chấp nhận. Mẫu này nhấn mạnh tính không thể tránh khỏi, và thường mang sắc thái cam chịu hoặc quyết tâm đón nhận.",
+          "zh": "好是它，坏也是它，你没有别的选择。",
+          "py": "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé.",
+          "vi": "Hay dở gì thì cũng là nó, bạn không còn lựa chọn nào khác.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "X了就X了",
-          "note": "Mẫu này chấp nhận sự việc đã xảy ra, thường hàm ý không thể thay đổi và nên tập trung vào bước tiếp theo.",
-          "zh": "输了就输了，关键是总结经验。",
-          "py": "shū le jiù shū le ， guān jiàn shì zǒng jié jīng yàn 。",
-          "vi": "đã...thì...",
-          "notePinyin": ""
+          "id": 373,
+          "title": "X着也是X着",
+          "titlePinyin": "X zhe yě shì X zhe",
+          "note": "X着也是X着 nghĩa là để đó hay làm X cũng như nhau, đằng nào cũng vậy. Mẫu này dùng để đưa ra lý do nên làm một việc, vì nếu không làm thì cũng chẳng có lợi gì. Trong khẩu ngữ, cấu trúc thường đi kèm lời đề nghị hoặc quyết định.",
+          "zh": "闲着也是闲着，明天我准备把车库打扫一遍。",
+          "py": "Xián zhe yě shì xián zhe, míngtiān wǒ zhǔnbèi bǎ chēkù dǎsǎo yí biàn.",
+          "vi": "Rảnh cũng là rảnh, ngày mai tôi định dọn dẹp lại gara xe một lượt.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "这/那也不X，那/这也不Y",
-          "note": "Mẫu liệt kê hai phương án đều bị bác bỏ, thể hiện sự khó khăn khi tìm cách giải quyết.",
-          "zh": "这也不行，那也不行，怎么推进？",
-          "py": "zhè yě bù xíng ， nà yě bù xíng ， zěn me tuī jìn ？",
-          "vi": "cái này không...cái kia không",
-          "notePinyin": ""
+          "id": 374,
+          "title": "不管怎样说",
+          "titlePinyin": "bùguǎn zěnyàng shuō",
+          "note": "不管怎样说 nghĩa là dù sao thì, dù thế nào đi nữa. Cấu trúc dùng để đưa ra nhận định chung, nhấn mạnh điều quan trọng nhất bất kể các ý kiến hay tình huống khác, thường đứng đầu câu và kèm kết luận phía sau. Trong khẩu ngữ có thể nói 不管怎么说 với nghĩa tương tự.",
+          "zh": "不管怎么说，健康才是最重要的，要注意身体。",
+          "py": "Bùguǎn zěnme shuō, jiànkāng cái shì zuì zhòngyào de, yào zhùyì shēntǐ.",
+          "vi": "Dù sao thì sức khỏe vẫn là điều quan trọng nhất, phải chú ý giữ gìn cơ thể.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -5857,44 +6051,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对社区就诊量、照护时数和服务等待时间？",
+          "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X也不是，Y也不是”?",
           [
-            "资料越多就越不需要核实来源",
-            "用可核验资料区分事实、推测和个人立场",
-            "只选择支持原有看法的数据即可"
-          ],
-          1,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应独居老人、慢性病患者及其照护者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求",
-            "让相关群体参与讨论，并根据反馈调整方案"
-          ],
-          2,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
-        ],
-        [
-          "针对基层服务不足导致家庭照护负担过重，较稳妥的实施方式是什么？",
-          [
-            "先小规模试行，同时记录风险、成本和效果",
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料"
+            "马上就要面试了，他紧张得坐也不是，站也不是。",
+            "对这个孩子他实在没办法，打也打不得，说也说不得。",
+            "好是它，坏也是它，你没有别的选择。"
           ],
           0,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "X也不是，Y也不是 diễn tả tình thế tiến thoái lưỡng nan: làm thế này không ổn, làm thế kia cũng không xong. Hai vế thường là hai hành động hoặc trạng thái đối nhau, như 坐 và 站, 走 và 留.",
+          "",
+          [
+            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+            "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
+            "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé."
+          ]
         ],
         [
-          "评价《人口变化与公共服务》的方案时，哪项标准最全面？",
+          "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X也X不得，Y也Y不得”?",
           [
-            "只看短期完成数量",
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看方案是否容易宣传"
+            "马上就要面试了，他紧张得坐也不是，站也不是。",
+            "对这个孩子他实在没办法，打也打不得，说也说不得。",
+            "好是它，坏也是它，你没有别的选择。"
           ],
           1,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "X也X不得，Y也Y不得 diễn tả việc làm gì cũng không được, không thể làm theo cách nào, thường vì lo sợ hậu quả hoặc không biết xử lý ra sao. Khác với 370 (dùng 不是 để nói không hợp lý), mẫu này dùng 不得 nên nhấn mạnh sự không được phép hoặc không thể, mang cảm giác bất lực.",
+          "",
+          [
+            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+            "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
+            "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé."
+          ]
+        ],
+        [
+          "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X是它，Y也是它”?",
+          [
+            "马上就要面试了，他紧张得坐也不是，站也不是。",
+            "对这个孩子他实在没办法，打也打不得，说也说不得。",
+            "好是它，坏也是它，你没有别的选择。"
+          ],
+          2,
+          "X是它，Y也是它 nghĩa là dù là X hay Y thì cũng đều là một kết quả duy nhất, không có lựa chọn nào khác, phải chấp nhận. Mẫu này nhấn mạnh tính không thể tránh khỏi, và thường mang sắc thái cam chịu hoặc quyết tâm đón nhận.",
+          "",
+          [
+            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+            "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
+            "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé."
+          ]
+        ],
+        [
+          "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X着也是X着”?",
+          [
+            "闲着也是闲着，明天我准备把车库打扫一遍。",
+            "马上就要面试了，他紧张得坐也不是，站也不是。",
+            "对这个孩子他实在没办法，打也打不得，说也说不得。"
+          ],
+          0,
+          "X着也是X着 nghĩa là để đó hay làm X cũng như nhau, đằng nào cũng vậy. Mẫu này dùng để đưa ra lý do nên làm một việc, vì nếu không làm thì cũng chẳng có lợi gì. Trong khẩu ngữ, cấu trúc thường đi kèm lời đề nghị hoặc quyết định.",
+          "",
+          [
+            "Xián zhe yě shì xián zhe, míngtiān wǒ zhǔnbèi bǎ chēkù dǎsǎo yí biàn.",
+            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+            "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé."
+          ]
         ]
       ],
       "writing": [
@@ -6596,47 +6814,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "X归X，Y归Y",
-          "note": "Mẫu này tách bạch hai khía cạnh hoặc hai phạm trù, nhấn mạnh không nên đánh đồng chúng.",
-          "zh": "理论归理论，实践归实践。",
-          "py": "lǐ lùn guī lǐ lùn ， shí jiàn guī shí jiàn 。",
-          "vi": "phân biệt hai mặt",
-          "notePinyin": ""
+          "id": 375,
+          "title": "真有你/他/她的",
+          "titlePinyin": "zhēn yǒu nǐ/tā/tā de",
+          "note": "真有你/他/她的 là lời khen hoặc cảm thán trước việc ai đó làm được điều khó khăn hoặc đáng nể, mang sắc thái “giỏi thật đấy”. Trong khẩu ngữ, đôi khi cũng dùng với giọng trêu chọc khi ai đó làm một việc bất ngờ.",
+          "zh": "真有你的，这么难的题目都做对了！",
+          "py": "Zhēn yǒu nǐ de, zhème nán de tímù dōu zuò duì le!",
+          "vi": "Giỏi thật đấy, đề khó thế này mà bạn làm đúng hết rồi!",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "看你X的/瞧他X的",
-          "note": "Từ/cấu trúc này thể hiện thái độ hoặc sắc thái cảm xúc của người nói; ngữ điệu và tình huống giao tiếp quyết định cách hiểu.",
-          "zh": "看你高兴的，像中了大奖一样。",
-          "py": "kàn nǐ gāo xìng de ， xiàng zhōng le dà jiǎng yī yàng 。",
-          "vi": "ngữ khí"
+          "id": 376,
+          "title": "X什么X",
+          "titlePinyin": "X shénme X",
+          "note": "X什么X dùng để ngăn cản hoặc trách ai đó đang làm việc X một cách không thích hợp, mang sắc thái bực bội hoặc phản đối nhẹ. Cấu trúc lặp lại động từ và chèn 什么 ở giữa.",
+          "zh": "吵什么吵，公共场所禁止大声说话！",
+          "py": "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!",
+          "vi": "Ồn ào cái gì mà ồn ào, nơi công cộng cấm nói to!",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "动词/形容词+透了",
-          "note": "透了 đứng sau động từ/tính từ để nhấn mạnh mức độ đạt đến cực điểm.",
-          "zh": "这件事把我累透了。",
-          "py": "zhè jiàn shì bǎ wǒ lèi tòu le 。",
-          "vi": "cực kỳ",
-          "notePinyin": ""
+          "id": 377,
+          "title": "什么X不X（的）",
+          "titlePinyin": "shénme X bu X (de)",
+          "note": "什么X不X（的） dùng để nói không cần bận tâm đến chuyện X hay không X, vì giữa hai bên thân thiết hoặc việc đó vốn là đương nhiên nên không cần khách sáo. Thường dùng để đáp lại lời cảm ơn hoặc lời xin lỗi. Phần（的）có thể lược bỏ.",
+          "zh": "什么谢不谢的，我们之间不用这么客气。",
+          "py": "Shénme xiè bu xiè de, wǒmen zhījiān bú yòng zhème kèqi.",
+          "vi": "Cảm ơn gì mà cảm ơn, giữa chúng ta đâu cần khách sáo thế này.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "非生物主语把字句",
-          "note": "Câu 把 có chủ ngữ là sự vật/sự kiện không phải con người, nhấn mạnh tác động của nó lên tân ngữ.",
-          "zh": "这场大雨把道路冲坏了。",
-          "py": "zhè chǎng dà yǔ bǎ dào lù chōng huài le 。",
-          "vi": "把 nâng cao",
-          "notePinyin": ""
+          "id": 378,
+          "title": "不X白不X",
+          "titlePinyin": "bù X bái bù X",
+          "note": "不X白不X nghĩa là làm X thì không tốn kém gì, không làm thì phí. Dùng khi có một cơ hội được hưởng lợi hoặc có sẵn, nên tận dụng. Mẫu này mang sắc thái thân mật, dùng để thuyết phục người khác cùng làm.",
+          "zh": "音乐会的门票是客户赠送的，咱们不听白不听。",
+          "py": "Yīnyuèhuì de ménpiào shì kèhù zèngsòng de, zánmen bù tīng bái bù tīng.",
+          "vi": "Vé hòa nhạc này là khách hàng tặng, không nghe thì phí, cứ đi nghe thôi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "被字句 với tác nhân",
-          "note": "Câu bị động đặt đối tượng chịu tác động làm chủ đề; chú ý tác nhân, dấu hiệu bị động và kết quả của hành động.",
-          "zh": "方案被委员会一致通过了。",
-          "py": "fāng àn bèi wěi yuán huì yí zhì tōng guò le 。",
-          "vi": "bị động"
+          "id": 379,
+          "title": "X来X去，都是/就是……",
+          "titlePinyin": "X lái X qù, dōu shì / jiù shì ……",
+          "note": "X来X去，都是/就是…… diễn tả hành động lặp đi lặp lại nhiều lần nhưng kết quả vẫn như cũ, hoặc chỉ quanh quẩn ở một điều. Thường dùng để than phiền về sự vô ích hoặc sự lòng vòng của việc đang diễn ra.",
+          "zh": "听来听去，都是一些差不多的意见。",
+          "py": "Tīng lái tīng qù, dōu shì yìxiē chàbuduō de yìjiàn.",
+          "vi": "Nghe đi nghe lại, toàn là những ý kiến na ná nhau.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -6790,44 +7015,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对产品生命周期、包装材料和供应商审查资料？",
+          "Trong bài “Cân nhắc tiêu dùng và phát triển bền vững”, câu nào minh họa cấu trúc “真有你/他/她的”?",
           [
-            "用可核验资料区分事实、推测和个人立场",
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可"
-          ],
-          0,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应价格敏感的家庭与关注环境的消费者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "只考虑最容易量化的需求"
+            "吵什么吵，公共场所禁止大声说话！",
+            "真有你的，这么难的题目都做对了！",
+            "什么谢不谢的，我们之间不用这么客气。"
           ],
           1,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "真有你/他/她的 là lời khen hoặc cảm thán trước việc ai đó làm được điều khó khăn hoặc đáng nể, mang sắc thái “giỏi thật đấy”. Trong khẩu ngữ, đôi khi cũng dùng với giọng trêu chọc khi ai đó làm một việc bất ngờ.",
+          "",
+          [
+            "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!",
+            "Zhēn yǒu nǐ de, zhème nán de tímù dōu zuò duì le!",
+            "Shénme xiè bu xiè de, wǒmen zhījiān bú yòng zhème kèqi."
+          ]
         ],
         [
-          "针对绿色标签缺乏统一标准而造成误导，较稳妥的实施方式是什么？",
+          "Trong bài “Cân nhắc tiêu dùng và phát triển bền vững”, câu nào minh họa cấu trúc “X什么X”?",
           [
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料",
-            "先小规模试行，同时记录风险、成本和效果"
+            "真有你的，这么难的题目都做对了！",
+            "什么谢不谢的，我们之间不用这么客气。",
+            "吵什么吵，公共场所禁止大声说话！"
           ],
           2,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "X什么X dùng để ngăn cản hoặc trách ai đó đang làm việc X một cách không thích hợp, mang sắc thái bực bội hoặc phản đối nhẹ. Cấu trúc lặp lại động từ và chèn 什么 ở giữa.",
+          "",
+          [
+            "Zhēn yǒu nǐ de, zhème nán de tímù dōu zuò duì le!",
+            "Shénme xiè bu xiè de, wǒmen zhījiān bú yòng zhème kèqi.",
+            "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!"
+          ]
         ],
         [
-          "评价《消费选择与可持续性》的方案时，哪项标准最全面？",
+          "Trong bài “Cân nhắc tiêu dùng và phát triển bền vững”, câu nào minh họa cấu trúc “什么X不X（的）”?",
           [
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看短期完成数量",
-            "只看方案是否容易宣传"
+            "什么谢不谢的，我们之间不用这么客气。",
+            "真有你的，这么难的题目都做对了！",
+            "吵什么吵，公共场所禁止大声说话！"
           ],
           0,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "什么X不X（的） dùng để nói không cần bận tâm đến chuyện X hay không X, vì giữa hai bên thân thiết hoặc việc đó vốn là đương nhiên nên không cần khách sáo. Thường dùng để đáp lại lời cảm ơn hoặc lời xin lỗi. Phần（的）có thể lược bỏ.",
+          "",
+          [
+            "Shénme xiè bu xiè de, wǒmen zhījiān bú yòng zhème kèqi.",
+            "Zhēn yǒu nǐ de, zhème nán de tímù dōu zuò duì le!",
+            "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!"
+          ]
+        ],
+        [
+          "Trong bài “Cân nhắc tiêu dùng và phát triển bền vững”, câu nào minh họa cấu trúc “不X白不X”?",
+          [
+            "真有你的，这么难的题目都做对了！",
+            "音乐会的门票是客户赠送的，咱们不听白不听。",
+            "吵什么吵，公共场所禁止大声说话！"
+          ],
+          1,
+          "不X白不X nghĩa là làm X thì không tốn kém gì, không làm thì phí. Dùng khi có một cơ hội được hưởng lợi hoặc có sẵn, nên tận dụng. Mẫu này mang sắc thái thân mật, dùng để thuyết phục người khác cùng làm.",
+          "",
+          [
+            "Zhēn yǒu nǐ de, zhème nán de tímù dōu zuò duì le!",
+            "Yīnyuèhuì de ménpiào shì kèhù zèngsòng de, zánmen bù tīng bái bù tīng.",
+            "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!"
+          ]
         ]
       ],
       "writing": [
@@ -7535,46 +7784,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "要么……要么……",
-          "note": "Cấu trúc đưa ra hai lựa chọn; thông thường người nói cho rằng cần chọn một trong hai.",
-          "zh": "要么调整目标，要么增加资源。",
-          "py": "yào me tiáo zhěng mù biāo ， yào me zēng jiā zī yuán 。",
-          "vi": "lựa chọn",
-          "notePinyin": ""
+          "id": 380,
+          "title": "动词+什么（就）是什么",
+          "titlePinyin": "dòngcí + shénme (jiù) shì shénme",
+          "note": "动词+什么（就）是什么 biểu thị kết luận “muốn/nói/nghĩ thế nào thì xem như thế đó”, thường có sắc thái phê phán hoặc nhấn mạnh việc coi ý muốn chủ quan là chân lý. Câu vừa nêu thường mang nghĩa cần tuân theo quy định hoặc thay đổi cách hành xử; ví dụ “父母说什么就是什么” trong ngữ cảnh con đã lớn là chỉ cách làm của cha mẹ trước đây, không phải quy tắc tuyệt đối.",
+          "zh": "孩子长大了，不像以前，父母说什么就是什么。",
+          "py": "Háizi zhǎngdà le, bú xiàng yǐqián, fùmǔ shuō shénme jiù shì shénme.",
+          "vi": "Con cái đã lớn, không còn như trước nữa, không còn chuyện bố mẹ nói gì là nghe theo nấy.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "虽……但/可/却/也……",
-          "note": "Cấu trúc nhượng bộ rút gọn: vế đầu thừa nhận trở ngại, vế sau nêu kết quả hoặc lập trường không bị thay đổi.",
-          "zh": "虽有困难，但方向不能改变。",
-          "py": "suī yǒu kùn nán ， dàn fāng xiàng bù néng gǎi biàn 。",
-          "vi": "nhượng bộ",
-          "notePinyin": ""
+          "id": 381,
+          "title": "多项状语",
+          "titlePinyin": "duō xiàng zhuàngyǔ",
+          "note": "多项状语 là trường hợp một câu có nhiều trạng ngữ đứng trước động từ chính, bổ nghĩa cho hành động theo nhiều khía cạnh như mục đích, thời gian, nơi chốn, cách thức. Thứ tự thường gặp là mục đích hoặc thời gian đi trước, rồi đến nơi chốn và cách thức, nhưng không phải lúc nào cũng cố định. Khi dịch, có thể đưa một trạng ngữ lên đầu câu để câu tiếng Việt tự nhiên hơn.",
+          "zh": "他为了锻炼身体每天早上在公园里跑步。",
+          "py": "Tā wèile duànliàn shēntǐ, měi tiān zǎoshang zài gōngyuán lǐ pǎobù.",
+          "vi": "Để rèn luyện sức khỏe, mỗi sáng anh ấy đều chạy bộ trong công viên.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "凡是……都……",
-          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
-          "zh": "凡是涉及安全的问题都要记录。",
-          "py": "fán shì shè jí ān quán de wèn tí dōu yào jì lù 。",
-          "vi": "điều kiện khái quát"
+          "id": 382,
+          "title": "动词+得/不得",
+          "titlePinyin": "dòngcí + de/bù de",
+          "note": "Cấu trúc động từ với de/bùde dùng để diễn đạt khả năng hoặc điều kiện cho phép: dạng động từ + de nghĩa là có thể làm hoặc được phép làm; dạng động từ + bùde nghĩa là không thể làm, không phù hợp hoặc không được phép làm.",
+          "zh": "伤害人的玩笑可开不得。",
+          "py": "Shānghài rén de wánxiào kě kāi bù de.",
+          "vi": "Trò đùa làm tổn thương người khác thì tuyệt đối không được đùa.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "除非……才……",
-          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
-          "zh": "除非掌握证据，才可以下结论。",
-          "py": "chú fēi zhǎng wò zhèng jù ， cái kě yǐ xià jié lùn 。",
-          "vi": "trừ khi...mới"
+          "id": 383,
+          "title": "形容词/心理动词+得+不得了",
+          "titlePinyin": "xíngróngcí/xīnlǐ dòngcí + de + bùdéliǎo",
+          "note": "形容词/心理动词+得+不得了 dùng để nhấn mạnh mức độ cao của cảm xúc hoặc trạng thái, nghĩa là vô cùng, đến mức. Trước 得 là tính từ hoặc động từ chỉ tâm lý như 激动, 担心; sau 得 là 不得了. Đây là cách nói khẩu ngữ, thường dùng để miêu tả cảm xúc mạnh.",
+          "zh": "收到大学的录取通知书，她激动得不得了。",
+          "py": "Shōudào dàxué de lùqǔ tōngzhīshū, tā jīdòng de bùdéliǎo.",
+          "vi": "Nhận được giấy báo trúng tuyển đại học, cô ấy vui mừng khôn xiết.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "除非……否则/不然……",
-          "note": "Đây là cấu trúc điều kiện; xác định điều kiện ở vế đầu và kết quả/giới hạn ở vế sau, không hoán đổi hai vế.",
-          "zh": "除非及时修复，否则会扩大损失。",
-          "py": "chú fēi jí shí xiū fù ， fǒu zé huì kuò dà sǔn shī 。",
-          "vi": "trừ khi...nếu không"
+          "id": 384,
+          "title": "趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去",
+          "titlePinyin": "qūxiàng bǔyǔ de yǐnshēn yòngfǎ: biǎoshì zhuàngtài yìyì: dòngcí/xíngróngcí + xiàlái/xiàqù/qǐlái/guòlái/guòqù",
+          "note": "Các bổ ngữ xu hướng 下来, 下去, 起来, 过来, 过去 được mở rộng nghĩa để biểu thị trạng thái: 下来 chỉ sự việc dần lắng xuống hoặc ổn định; 下去 chỉ sự tiếp diễn hoặc giảm dần; 起来 chỉ sự bắt đầu hoặc gom lại thành một trạng thái; 过来 chỉ trở lại trạng thái bình thường, như tỉnh lại; 过去 chỉ chuyển sang trạng thái khác, như ngủ thiếp đi. Khi dịch nên chọn từ tương ứng theo ngữ cảnh.",
+          "zh": "听着窗外的雨声，我的心慢慢地平静下来了。",
+          "py": "Tīngzhe chuāngwài de yǔshēng, wǒ de xīn mànmàn de píngjìng xiàlái le.",
+          "vi": "Nghe tiếng mưa ngoài cửa sổ, lòng tôi từ từ lắng dịu lại.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -7728,44 +7985,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对技艺传承记录、学徒培养情况和社区意见？",
+          "Trong bài “Đề xuất cách truyền đạt di sản”, câu nào minh họa cấu trúc “动词+什么（就）是什么”?",
           [
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可",
-            "用可核验资料区分事实、推测和个人立场"
+            "他为了锻炼身体每天早上在公园里跑步。",
+            "伤害人的玩笑可开不得。",
+            "孩子长大了，不像以前，父母说什么就是什么。"
           ],
           2,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
+          "动词+什么（就）是什么 biểu thị kết luận “muốn/nói/nghĩ thế nào thì xem như thế đó”, thường có sắc thái phê phán hoặc nhấn mạnh việc coi ý muốn chủ quan là chân lý. Câu vừa nêu thường mang nghĩa cần tuân theo quy định hoặc thay đổi cách hành xử; ví dụ “父母说什么就是什么” trong ngữ cảnh con đã lớn là chỉ cách làm của cha mẹ trước đây, không phải quy tắc tuyệt đối.",
+          "",
+          [
+            "Tā wèile duànliàn shēntǐ, měi tiān zǎoshang zài gōngyuán lǐ pǎobù.",
+            "Shānghài rén de wánxiào kě kāi bù de.",
+            "Háizi zhǎngdà le, bú xiàng yǐqián, fùmǔ shuō shénme jiù shì shénme."
+          ]
         ],
         [
-          "设计方案时，怎样回应传承人、青年学徒与当地社区的实际需要？",
+          "Trong bài “Đề xuất cách truyền đạt di sản”, câu nào minh họa cấu trúc “多项状语”?",
           [
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求"
+            "他为了锻炼身体每天早上在公园里跑步。",
+            "孩子长大了，不像以前，父母说什么就是什么。",
+            "伤害人的玩笑可开不得。"
           ],
           0,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "多项状语 là trường hợp một câu có nhiều trạng ngữ đứng trước động từ chính, bổ nghĩa cho hành động theo nhiều khía cạnh như mục đích, thời gian, nơi chốn, cách thức. Thứ tự thường gặp là mục đích hoặc thời gian đi trước, rồi đến nơi chốn và cách thức, nhưng không phải lúc nào cũng cố định. Khi dịch, có thể đưa một trạng ngữ lên đầu câu để câu tiếng Việt tự nhiên hơn.",
+          "",
+          [
+            "Tā wèile duànliàn shēntǐ, měi tiān zǎoshang zài gōngyuán lǐ pǎobù.",
+            "Háizi zhǎngdà le, bú xiàng yǐqián, fùmǔ shuō shénme jiù shì shénme.",
+            "Shānghài rén de wánxiào kě kāi bù de."
+          ]
         ],
         [
-          "针对过度商业化使技艺只剩外在形式，较稳妥的实施方式是什么？",
+          "Trong bài “Đề xuất cách truyền đạt di sản”, câu nào minh họa cấu trúc “动词+得/不得”?",
           [
-            "不设检查机制，直接全面推广",
-            "先小规模试行，同时记录风险、成本和效果",
-            "出现问题后再决定是否收集资料"
+            "孩子长大了，不像以前，父母说什么就是什么。",
+            "伤害人的玩笑可开不得。",
+            "他为了锻炼身体每天早上在公园里跑步。"
           ],
           1,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "Cấu trúc động từ với de/bùde dùng để diễn đạt khả năng hoặc điều kiện cho phép: dạng động từ + de nghĩa là có thể làm hoặc được phép làm; dạng động từ + bùde nghĩa là không thể làm, không phù hợp hoặc không được phép làm.",
+          "",
+          [
+            "Háizi zhǎngdà le, bú xiàng yǐqián, fùmǔ shuō shénme jiù shì shénme.",
+            "Shānghài rén de wánxiào kě kāi bù de.",
+            "Tā wèile duànliàn shēntǐ, měi tiān zǎoshang zài gōngyuán lǐ pǎobù."
+          ]
         ],
         [
-          "评价《文化遗产的当代表达》的方案时，哪项标准最全面？",
+          "Trong bài “Đề xuất cách truyền đạt di sản”, câu nào minh họa cấu trúc “形容词/心理动词+得+不得了”?",
           [
-            "只看短期完成数量",
-            "只看方案是否容易宣传",
-            "综合考察证据质量、公平性、执行成本与长期影响"
+            "孩子长大了，不像以前，父母说什么就是什么。",
+            "他为了锻炼身体每天早上在公园里跑步。",
+            "收到大学的录取通知书，她激动得不得了。"
           ],
           2,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "形容词/心理动词+得+不得了 dùng để nhấn mạnh mức độ cao của cảm xúc hoặc trạng thái, nghĩa là vô cùng, đến mức. Trước 得 là tính từ hoặc động từ chỉ tâm lý như 激动, 担心; sau 得 là 不得了. Đây là cách nói khẩu ngữ, thường dùng để miêu tả cảm xúc mạnh.",
+          "",
+          [
+            "Háizi zhǎngdà le, bú xiàng yǐqián, fùmǔ shuō shénme jiù shì shénme.",
+            "Tā wèile duànliàn shēntǐ, měi tiān zǎoshang zài gōngyuán lǐ pǎobù.",
+            "Shōudào dàxué de lùqǔ tōngzhīshū, tā jīdòng de bùdéliǎo."
+          ]
         ]
       ],
       "writing": [
@@ -8473,48 +8754,54 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "就算……也……",
-          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
-          "zh": "就算意见不同，也可以理性沟通。",
-          "py": "jiù suàn yì jiàn bù tóng ， yě kě yǐ lǐ xìng gōu tōng 。",
-          "vi": "dù cho...cũng"
+          "id": 385,
+          "title": "动词/形容词+得+动词短语",
+          "titlePinyin": "dòngcí/xíngróngcí + de + dòngcí duǎnyǔ",
+          "note": "动词/形容词+得+动词短语 dùng để nêu kết quả hoặc mức độ của hành động hay trạng thái, phần sau 得 là một cụm động từ miêu tả hậu quả, như 忘了时间, 说不出话. Dịch thường là “đến mức… ” hoặc “đến nỗi… ”. Khác với mẫu 386, phần sau 得 không có chủ ngữ riêng.",
+          "zh": "孩子们玩儿得忘了时间，直到天黑才回家。",
+          "py": "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+          "vi": "Bọn trẻ chơi đến mức quên cả thời gian, mãi đến khi trời tối mới về nhà.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "以便",
-          "note": "以便 giới thiệu mục đích hoặc kết quả thuận lợi mà hành động trước đó hướng tới.",
-          "zh": "请留下联系方式，以便后续确认。",
-          "py": "qǐng liú xià lián xì fāng shì ， yǐ biàn hòu xù què rèn 。",
-          "vi": "để tiện",
-          "notePinyin": ""
+          "id": 386,
+          "title": "动词/形容词+得+主谓短语",
+          "titlePinyin": "dòngcí/xíngróngcí + de + zhǔwèi duǎnyǔ",
+          "note": "动词/形容词+得+主谓短语 dùng khi phần sau 得 là một mệnh đề có chủ ngữ và vị ngữ riêng, nêu kết quả hoặc mức độ của hành động hay trạng thái. Dịch thường là “đến mức… đến nỗi… ”. Khác với mẫu 385 (sau 得 là cụm động từ), mẫu này nêu cả một sự việc đầy đủ sau 得.",
+          "zh": "他跑得全身是汗，终于按时到了公司。",
+          "py": "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
+          "vi": "Anh ấy chạy đến mức toàn thân ướt đẫm mồ hôi, cuối cùng cũng đến công ty đúng giờ.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "一时……一时……",
-          "note": "Lặp 一时 để diễn tả trạng thái thay đổi luân phiên hoặc không ổn định theo từng lúc.",
-          "zh": "他的态度一时积极，一时消极。",
-          "py": "tā de tài dù yī shí jī jí ， yī shí xiāo jí 。",
-          "vi": "lúc...lúc...",
-          "notePinyin": ""
+          "id": 387,
+          "title": "动词/形容词+得+固定短语",
+          "titlePinyin": "dòngcí/xíngróngcí + de + gùdìng duǎnyǔ",
+          "note": "动词/形容词+得+固定短语 dùng để nêu mức độ hoặc kết quả, phần sau 得 là thành ngữ hoặc cụm cố định miêu tả trạng thái ở mức cao, như 上气不接下气 (thở không ra hơi) hay 满头大汗 (mồ hôi ướt đẫm cả đầu). Cách nói này sinh động, thường dùng trong văn nói và văn kể.",
+          "zh": "快上课了，他跑得上气不接下气。",
+          "py": "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì.",
+          "vi": "Sắp vào học rồi, anh ấy chạy đến mức thở không ra hơi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "不料与转折",
-          "note": "不料 tạo bước ngoặt bất ngờ, cho biết diễn biến thực tế trái với dự đoán hoặc chuẩn bị trước đó.",
-          "zh": "大家准备充分，不料现场仍然出现变化。",
-          "py": "dà jiā zhǔn bèi chōng fèn ， bù liào xiàn chǎng réng rán chū xiàn biàn huà 。",
-          "vi": "không ngờ",
-          "notePinyin": ""
+          "id": 388,
+          "title": "表示存在、具有：主语+有+着+宾语",
+          "titlePinyin": "biǎoshì cúnzài, jùyǒu: zhǔyǔ + yǒu + zhe + bīnyǔ",
+          "note": "主语+有+着+宾语 dùng để nêu sự tồn tại hoặc sở hữu một điều mang tính lâu dài, sâu sắc, thường là mâu thuẫn, quan hệ, tình cảm hay đặc điểm trừu tượng. 有着 trang trọng hơn 有 và thường thấy trong văn viết.",
+          "zh": "尽管是兄弟，但是他们心里有着很深的矛盾。",
+          "py": "Jǐnguǎn shì xiōngdì, dànshì tāmen xīnli yǒu zhe hěn shēn de máodùn.",
+          "vi": "Dù là anh em ruột thịt, trong lòng họ vẫn có những mâu thuẫn rất sâu sắc.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "不是……而是……",
-          "note": "Cấu trúc sửa lại hoặc bác bỏ cách hiểu thứ nhất rồi nêu phương án đúng ở vế sau.",
-          "zh": "问题不是能力不足，而是目标不清。",
-          "py": "wèn tí bú shì néng lì bù zú ， ér shì mù biāo bù qīng 。",
-          "vi": "không phải...mà là",
-          "notePinyin": ""
+          "id": 389,
+          "title": "表示附着：主语+动词+有+宾语",
+          "titlePinyin": "biǎoshì fùzhuó: zhǔyǔ + dòngcí + yǒu + bīnyǔ",
+          "note": "主语+动词+有+宾语 chỉ việc một vật được gắn, treo, viết hay khắc và trên đó có ghi một nội dung nào đó. 有 đứng sau động từ chỉ hành động gắn kết, mang nghĩa “có… được ghi/treo”. Khác với câu chữ 有 chỉ sự tồn tại thông thường, mẫu này nhấn mạnh sự gắn bó của vật với bề mặt.",
+          "zh": "门关着，墙上挂有“暂停营业”的牌子。",
+          "py": "Mén guān zhe, qiáng shàng guà yǒu “Zàntíng yíngyè” de páizi.",
+          "vi": "Cửa đóng, trên tường treo biển “Tạm ngừng kinh doanh”.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -8668,44 +8955,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对同行评审结果、研究限制和可重复实验资料？",
+          "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “动词/形容词+得+动词短语”?",
           [
-            "资料越多就越不需要核实来源",
-            "用可核验资料区分事实、推测和个人立场",
-            "只选择支持原有看法的数据即可"
-          ],
-          1,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应非专业读者、教师与基层决策者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求",
-            "让相关群体参与讨论，并根据反馈调整方案"
-          ],
-          2,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
-        ],
-        [
-          "针对为了吸引关注而夸大研究结论，较稳妥的实施方式是什么？",
-          [
-            "先小规模试行，同时记录风险、成本和效果",
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料"
+            "孩子们玩儿得忘了时间，直到天黑才回家。",
+            "他跑得全身是汗，终于按时到了公司。",
+            "快上课了，他跑得上气不接下气。"
           ],
           0,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "动词/形容词+得+动词短语 dùng để nêu kết quả hoặc mức độ của hành động hay trạng thái, phần sau 得 là một cụm động từ miêu tả hậu quả, như 忘了时间, 说不出话. Dịch thường là “đến mức… ” hoặc “đến nỗi… ”. Khác với mẫu 386, phần sau 得 không có chủ ngữ riêng.",
+          "",
+          [
+            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+            "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
+            "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì."
+          ]
         ],
         [
-          "评价《科研成果如何走向公众》的方案时，哪项标准最全面？",
+          "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “动词/形容词+得+主谓短语”?",
           [
-            "只看短期完成数量",
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看方案是否容易宣传"
+            "孩子们玩儿得忘了时间，直到天黑才回家。",
+            "他跑得全身是汗，终于按时到了公司。",
+            "快上课了，他跑得上气不接下气。"
           ],
           1,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "动词/形容词+得+主谓短语 dùng khi phần sau 得 là một mệnh đề có chủ ngữ và vị ngữ riêng, nêu kết quả hoặc mức độ của hành động hay trạng thái. Dịch thường là “đến mức… đến nỗi… ”. Khác với mẫu 385 (sau 得 là cụm động từ), mẫu này nêu cả một sự việc đầy đủ sau 得.",
+          "",
+          [
+            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+            "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
+            "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì."
+          ]
+        ],
+        [
+          "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “动词/形容词+得+固定短语”?",
+          [
+            "孩子们玩儿得忘了时间，直到天黑才回家。",
+            "他跑得全身是汗，终于按时到了公司。",
+            "快上课了，他跑得上气不接下气。"
+          ],
+          2,
+          "动词/形容词+得+固定短语 dùng để nêu mức độ hoặc kết quả, phần sau 得 là thành ngữ hoặc cụm cố định miêu tả trạng thái ở mức cao, như 上气不接下气 (thở không ra hơi) hay 满头大汗 (mồ hôi ướt đẫm cả đầu). Cách nói này sinh động, thường dùng trong văn nói và văn kể.",
+          "",
+          [
+            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+            "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
+            "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì."
+          ]
+        ],
+        [
+          "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “表示存在、具有：主语+有+着+宾语”?",
+          [
+            "尽管是兄弟，但是他们心里有着很深的矛盾。",
+            "孩子们玩儿得忘了时间，直到天黑才回家。",
+            "他跑得全身是汗，终于按时到了公司。"
+          ],
+          0,
+          "主语+有+着+宾语 dùng để nêu sự tồn tại hoặc sở hữu một điều mang tính lâu dài, sâu sắc, thường là mâu thuẫn, quan hệ, tình cảm hay đặc điểm trừu tượng. 有着 trang trọng hơn 有 và thường thấy trong văn viết.",
+          "",
+          [
+            "Jǐnguǎn shì xiōngdì, dànshì tāmen xīnli yǒu zhe hěn shēn de máodùn.",
+            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+            "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī."
+          ]
         ]
       ],
       "writing": [
@@ -9407,48 +9718,44 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "既……又……",
-          "note": "Nối hai đặc điểm/hành động cùng tồn tại; hai vế thường có cấu trúc song song.",
-          "zh": "这个方法既节省时间，又能降低风险。",
-          "py": "zhè ge fāng fǎ jì jié shěng shí jiān ， yòu néng jiàng dī fēng xiǎn 。",
-          "vi": "vừa...vừa...",
-          "notePinyin": ""
+          "id": 390,
+          "title": "主语+把+宾语+一+动词",
+          "titlePinyin": "zhǔyǔ + bǎ + bīnyǔ + yī + dòngcí",
+          "note": "主语+把+宾语+一+动词 nhấn mạnh một hành động được làm ngay một lần, nhanh gọn và dứt khoát. 一 đứng trước động từ đơn âm, mang nghĩa “một cái, một phát”. Cấu trúc thường đi kèm phần miêu tả kết quả hoặc phản ứng tiếp theo.",
+          "zh": "孩子把书包一扔，坐在地上哭了起来。",
+          "py": "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+          "vi": "Đứa trẻ quăng phịch cặp sách một cái rồi ngồi bệt xuống đất khóc òa lên.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "至于……来说",
-          "note": "Dùng để chuyển trọng tâm sang một phương diện cụ thể rồi đưa ra nhận xét về phương diện đó.",
-          "zh": "至于实际效果来说，还需要更多数据。",
-          "py": "zhì yú shí jì xiào guǒ lái shuō ， hái xū yào gèng duō shù jù 。",
-          "vi": "còn xét về",
-          "notePinyin": ""
+          "id": 391,
+          "title": "主语+把+宾语1+动词+宾语2",
+          "titlePinyin": "zhǔyǔ + bǎ + bīnyǔ 1 + dòngcí + bīnyǔ 2",
+          "note": "主语+把+宾语1+动词+宾语2 là câu chữ 把 có hai tân ngữ. Tân ngữ thứ nhất đứng sau 把 là đối tượng bị xử lý hoặc bị tiêu hao, thường là tiền hoặc đồ vật; tân ngữ thứ hai đứng sau động từ là kết quả, đích đến hoặc người nhận. Ví dụ 把存款买车 là dùng tiền tiết kiệm để mua xe.",
+          "zh": "他把存款都买车了。",
+          "py": "Tā bǎ cúnkuǎn dōu mǎi chē le.",
+          "vi": "Anh ấy đã dùng hết tiền tiết kiệm để mua xe rồi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "难怪",
-          "note": "难怪 dẫn vào lời giải thích khiến một sự việc trở nên dễ hiểu, tương đương thảo nào/bảo sao.",
-          "zh": "难怪大家对这个结果感到意外。",
-          "py": "nán guài dà jiā duì zhè ge jié guǒ gǎn dào yì wài 。",
-          "vi": "bảo sao",
-          "notePinyin": ""
+          "id": 392,
+          "title": "前后两个动词性词语具有因果、转折、条件关系",
+          "titlePinyin": "qiánhòu liǎng ge dòngxìng cíyǔ jùyǒu yīnguǒ, zhuǎnzhé, tiáojiàn guānxì",
+          "note": "前后两个动词性词语具有因果、转折、条件关系 nghĩa là hai cụm động từ đứng liền nhau có quan hệ nhân quả, chuyển ngoặt hoặc điều kiện. Quan hệ này không được đánh dấu bằng từ nối mà phải hiểu qua nghĩa: nhân quả là vế sau là kết quả của vế trước; chuyển ngoặt là vế sau trái với mong đợi; điều kiện là vế sau là cách đối phó khi có tình huống nêu trước.",
+          "zh": "她丈夫生病住院了。（因果）",
+          "py": "Tā zhàngfu shēngbìng zhùyuàn le. (yīnguǒ)",
+          "vi": "Chồng cô ấy bị ốm phải nhập viện rồi. (nhân quả)",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "幸亏",
-          "note": "幸亏 nêu một điều may mắn đã giúp tránh được kết quả xấu.",
-          "zh": "幸亏及时发现，问题没有扩大。",
-          "py": "xìng kuī jí shí fā xiàn ， wèn tí méi yǒu kuò dà 。",
-          "vi": "may mà",
-          "notePinyin": ""
-        },
-        {
-          "id": 0,
-          "title": "尽管如此",
-          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
-          "zh": "尽管如此，我们仍然要继续改进。",
-          "py": "jǐn guǎn rú cǐ ， wǒ men réng rán yào jì xù gǎi jìn 。",
-          "vi": "mặc dù vậy"
+          "id": 393,
+          "title": "A+形容词+B+数量补语",
+          "titlePinyin": "A + xíngróngcí + B + shùliàng bǔyǔ",
+          "note": "A+形容词+B+数量补语 dùng để so sánh chênh lệch giữa hai đối tượng bằng một tính từ chỉ đặc điểm và một bổ ngữ số lượng, không cần dùng 比. Ví dụ 他高我一头 là anh ấy cao hơn tôi một cái đầu; 哥哥早我两年上学 là anh trai đi học sớm hơn tôi hai năm.",
+          "zh": "他高我一头。",
+          "py": "Tā gāo wǒ yì tóu.",
+          "vi": "Anh ấy cao hơn tôi một cái đầu.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -9602,44 +9909,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对内容审核记录、用户申诉和讨论参与数据？",
+          "Trong bài “Đưa quan điểm về tranh luận trực tuyến”, câu nào minh họa cấu trúc “主语+把+宾语+一+动词”?",
           [
-            "用可核验资料区分事实、推测和个人立场",
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可"
-          ],
-          0,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应青少年用户与容易受到网络攻击的参与者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "只考虑最容易量化的需求"
+            "他把存款都买车了。",
+            "孩子把书包一扔，坐在地上哭了起来。",
+            "她丈夫生病住院了。（因果）"
           ],
           1,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "主语+把+宾语+一+动词 nhấn mạnh một hành động được làm ngay một lần, nhanh gọn và dứt khoát. 一 đứng trước động từ đơn âm, mang nghĩa “một cái, một phát”. Cấu trúc thường đi kèm phần miêu tả kết quả hoặc phản ứng tiếp theo.",
+          "",
+          [
+            "Tā bǎ cúnkuǎn dōu mǎi chē le.",
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+            "Tā zhàngfu shēngbìng zhùyuàn le. (yīnguǒ)"
+          ]
         ],
         [
-          "针对推荐机制不断放大极端观点，较稳妥的实施方式是什么？",
+          "Trong bài “Đưa quan điểm về tranh luận trực tuyến”, câu nào minh họa cấu trúc “主语+把+宾语1+动词+宾语2”?",
           [
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料",
-            "先小规模试行，同时记录风险、成本和效果"
+            "孩子把书包一扔，坐在地上哭了起来。",
+            "她丈夫生病住院了。（因果）",
+            "他把存款都买车了。"
           ],
           2,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "主语+把+宾语1+动词+宾语2 là câu chữ 把 có hai tân ngữ. Tân ngữ thứ nhất đứng sau 把 là đối tượng bị xử lý hoặc bị tiêu hao, thường là tiền hoặc đồ vật; tân ngữ thứ hai đứng sau động từ là kết quả, đích đến hoặc người nhận. Ví dụ 把存款买车 là dùng tiền tiết kiệm để mua xe.",
+          "",
+          [
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+            "Tā zhàngfu shēngbìng zhùyuàn le. (yīnguǒ)",
+            "Tā bǎ cúnkuǎn dōu mǎi chē le."
+          ]
         ],
         [
-          "评价《网络社区与公共讨论》的方案时，哪项标准最全面？",
+          "Trong bài “Đưa quan điểm về tranh luận trực tuyến”, câu nào minh họa cấu trúc “前后两个动词性词语具有因果、转折、条件关系”?",
           [
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看短期完成数量",
-            "只看方案是否容易宣传"
+            "她丈夫生病住院了。（因果）",
+            "孩子把书包一扔，坐在地上哭了起来。",
+            "他把存款都买车了。"
           ],
           0,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "前后两个动词性词语具有因果、转折、条件关系 nghĩa là hai cụm động từ đứng liền nhau có quan hệ nhân quả, chuyển ngoặt hoặc điều kiện. Quan hệ này không được đánh dấu bằng từ nối mà phải hiểu qua nghĩa: nhân quả là vế sau là kết quả của vế trước; chuyển ngoặt là vế sau trái với mong đợi; điều kiện là vế sau là cách đối phó khi có tình huống nêu trước.",
+          "",
+          [
+            "Tā zhàngfu shēngbìng zhùyuàn le. (yīnguǒ)",
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+            "Tā bǎ cúnkuǎn dōu mǎi chē le."
+          ]
+        ],
+        [
+          "Trong bài “Đưa quan điểm về tranh luận trực tuyến”, câu nào minh họa cấu trúc “A+形容词+B+数量补语”?",
+          [
+            "孩子把书包一扔，坐在地上哭了起来。",
+            "他高我一头。",
+            "他把存款都买车了。"
+          ],
+          1,
+          "A+形容词+B+数量补语 dùng để so sánh chênh lệch giữa hai đối tượng bằng một tính từ chỉ đặc điểm và một bổ ngữ số lượng, không cần dùng 比. Ví dụ 他高我一头 là anh ấy cao hơn tôi một cái đầu; 哥哥早我两年上学 là anh trai đi học sớm hơn tôi hai năm.",
+          "",
+          [
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+            "Tā gāo wǒ yì tóu.",
+            "Tā bǎ cúnkuǎn dōu mǎi chē le."
+          ]
         ]
       ],
       "writing": [
@@ -10347,45 +10678,44 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "与此同时",
-          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
-          "zh": "与此同时，另一组正在整理资料。",
-          "py": "yǔ cǐ tóng shí ， lìng yī zǔ zhèng zài zhěng lǐ zī liào 。",
-          "vi": "đồng thời"
+          "id": 394,
+          "title": "主语+被/叫/让+宾语+给+动词+其他成分",
+          "titlePinyin": "zhǔyǔ + bèi/jiào/ràng + bīnyǔ + gěi + dòngcí + qítā chéngfèn",
+          "note": "主语+被/叫/让+宾语+给+动词+其他成分 là câu bị động có thêm 给 trước động từ. Người hoặc vật gây ra hành động đứng sau 被/叫/让, còn 给 đứng trước động từ để nêu rõ hành động cụ thể. Mẫu này thường dùng cho sự việc không mong muốn, như đồ vật bị hỏng, bị thất lạc hoặc bị làm lộn xộn.",
+          "zh": "我新买的衣服被他给洗坏了。",
+          "py": "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le.",
+          "vi": "Chiếc áo mới tôi mua đã bị anh ấy giặt hỏng rồi.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "相反",
-          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
-          "zh": "相反，这个方案更适合长期发展。",
-          "py": "xiāng fǎn ， zhè ge fāng àn gèng shì hé cháng qī fā zhǎn 。",
-          "vi": "ngược lại"
+          "id": 395,
+          "title": "……，便……",
+          "titlePinyin": "……, biàn……",
+          "note": "……，便…… nối hai hành động xảy ra liên tiếp, hành động sau diễn ra ngay sau hành động trước một cách tự nhiên, tương đương “thì, liền, bèn”. 便 mang sắc thái trang trọng hơn 就, thường dùng trong văn viết và kể chuyện.",
+          "zh": "领导还没讲完，他便提前离开了。",
+          "py": "Lǐngdǎo hái méi jiǎng wán, tā biàn tíqián líkāi le.",
+          "vi": "Lãnh đạo còn chưa nói xong, anh ấy đã rời đi trước.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "总而言之",
-          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
-          "zh": "总而言之，证据支持这个结论。",
-          "py": "zǒng ér yán zhī ， zhèng jù zhī chí zhè ge jié lùn 。",
-          "vi": "tóm lại"
+          "id": 396,
+          "title": "或是……，或是……",
+          "titlePinyin": "huòshì……, huòshì……",
+          "note": "或是……，或是…… nêu các phương án lựa chọn, nghĩa là “hoặc là… hoặc là… ”. Cấu trúc dùng để liệt kê những khả năng hoặc lựa chọn mà người nói không cố định một đáp án.",
+          "zh": "晚餐我或是吃面条儿，或是喝粥。",
+          "py": "Wǎncān wǒ huòshì chī miàntiáor, huòshì hē zhōu.",
+          "vi": "Bữa tối tôi hoặc ăn mì, hoặc uống cháo.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "换句话说",
-          "note": "Đây là từ nối diễn đạt quan hệ logic giữa các ý; chọn đúng quan hệ kết luận, bổ sung, đối lập hoặc diễn giải theo ngữ cảnh.",
-          "zh": "换句话说，重点在于如何落实。",
-          "py": "huàn jù huà shuō ， zhòng diǎn zài yú rú hé luò shí 。",
-          "vi": "nói cách khác"
-        },
-        {
-          "id": 0,
-          "title": "尤其是",
-          "note": "Nhấn mạnh một đối tượng hoặc trường hợp nổi bật trong nhóm đã nêu.",
-          "zh": "尤其是年轻人，需要更多实践机会。",
-          "py": "yóu qí shì nián qīng rén ， xū yào gèng duō shí jiàn jī huì 。",
-          "vi": "đặc biệt là",
-          "notePinyin": ""
+          "id": 397,
+          "title": "一旦……，就……",
+          "titlePinyin": "yídàn……, jiù……",
+          "note": "一旦……，就…… nêu một giả định hoặc điều kiện có thể xảy ra, và kết quả đi kèm sẽ xảy ra ngay sau đó, thường là kết quả khó đảo ngược. Dịch là “một khi… thì… ”.",
+          "zh": "一旦养成坏习惯，就很难改变。",
+          "py": "Yídàn yǎngchéng huài xíguàn, jiù hěn nán gǎibiàn.",
+          "vi": "Một khi đã hình thành thói quen xấu, thì rất khó thay đổi.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -10539,44 +10869,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对居住登记、入学申请和基层服务覆盖情况？",
+          "Trong bài “Phân tích trải nghiệm di chuyển và thuộc về”, câu nào minh họa cấu trúc “主语+被/叫/让+宾语+给+动词+其他成分”?",
           [
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可",
-            "用可核验资料区分事实、推测和个人立场"
+            "领导还没讲完，他便提前离开了。",
+            "晚餐我或是吃面条儿，或是喝粥。",
+            "我新买的衣服被他给洗坏了。"
           ],
           2,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
+          "主语+被/叫/让+宾语+给+动词+其他成分 là câu bị động có thêm 给 trước động từ. Người hoặc vật gây ra hành động đứng sau 被/叫/让, còn 给 đứng trước động từ để nêu rõ hành động cụ thể. Mẫu này thường dùng cho sự việc không mong muốn, như đồ vật bị hỏng, bị thất lạc hoặc bị làm lộn xộn.",
+          "",
+          [
+            "Lǐngdǎo hái méi jiǎng wán, tā biàn tíqián líkāi le.",
+            "Wǎncān wǒ huòshì chī miàntiáor, huòshì hē zhōu.",
+            "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le."
+          ]
         ],
         [
-          "设计方案时，怎样回应流动劳动者、随迁子女与新迁入家庭的实际需要？",
+          "Trong bài “Phân tích trải nghiệm di chuyển và thuộc về”, câu nào minh họa cấu trúc “……，便……”?",
           [
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求"
+            "领导还没讲完，他便提前离开了。",
+            "我新买的衣服被他给洗坏了。",
+            "晚餐我或是吃面条儿，或是喝粥。"
           ],
           0,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "……，便…… nối hai hành động xảy ra liên tiếp, hành động sau diễn ra ngay sau hành động trước một cách tự nhiên, tương đương “thì, liền, bèn”. 便 mang sắc thái trang trọng hơn 就, thường dùng trong văn viết và kể chuyện.",
+          "",
+          [
+            "Lǐngdǎo hái méi jiǎng wán, tā biàn tíqián líkāi le.",
+            "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le.",
+            "Wǎncān wǒ huòshì chī miàntiáor, huòshì hē zhōu."
+          ]
         ],
         [
-          "针对手续复杂使部分家庭无法及时获得服务，较稳妥的实施方式是什么？",
+          "Trong bài “Phân tích trải nghiệm di chuyển và thuộc về”, câu nào minh họa cấu trúc “或是……，或是……”?",
           [
-            "不设检查机制，直接全面推广",
-            "先小规模试行，同时记录风险、成本和效果",
-            "出现问题后再决定是否收集资料"
+            "我新买的衣服被他给洗坏了。",
+            "晚餐我或是吃面条儿，或是喝粥。",
+            "领导还没讲完，他便提前离开了。"
           ],
           1,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "或是……，或是…… nêu các phương án lựa chọn, nghĩa là “hoặc là… hoặc là… ”. Cấu trúc dùng để liệt kê những khả năng hoặc lựa chọn mà người nói không cố định một đáp án.",
+          "",
+          [
+            "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le.",
+            "Wǎncān wǒ huòshì chī miàntiáor, huòshì hē zhōu.",
+            "Lǐngdǎo hái méi jiǎng wán, tā biàn tíqián líkāi le."
+          ]
         ],
         [
-          "评价《迁移、身份与归属》的方案时，哪项标准最全面？",
+          "Trong bài “Phân tích trải nghiệm di chuyển và thuộc về”, câu nào minh họa cấu trúc “一旦……，就……”?",
           [
-            "只看短期完成数量",
-            "只看方案是否容易宣传",
-            "综合考察证据质量、公平性、执行成本与长期影响"
+            "我新买的衣服被他给洗坏了。",
+            "领导还没讲完，他便提前离开了。",
+            "一旦养成坏习惯，就很难改变。"
           ],
           2,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "一旦……，就…… nêu một giả định hoặc điều kiện có thể xảy ra, và kết quả đi kèm sẽ xảy ra ngay sau đó, thường là kết quả khó đảo ngược. Dịch là “một khi… thì… ”.",
+          "",
+          [
+            "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le.",
+            "Lǐngdǎo hái méi jiǎng wán, tā biàn tíqián líkāi le.",
+            "Yídàn yǎngchéng huài xíguàn, jiù hěn nán gǎibiàn."
+          ]
         ]
       ],
       "writing": [
@@ -11284,48 +11638,44 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "从而",
-          "note": "从而 nối hành động/nguyên nhân với kết quả hoặc tác động tiếp theo, thường dùng trong văn viết.",
-          "zh": "优化流程，从而减少重复劳动。",
-          "py": "yōu huà liú chéng ， cóng ér jiǎn shǎo chóng fù láo dòng 。",
-          "vi": "từ đó",
-          "notePinyin": ""
+          "id": 398,
+          "title": "假如……，（就）……",
+          "titlePinyin": "jiǎrú……, (jiù)……",
+          "note": "假如……，（就）…… nêu một giả thiết chưa chắc chắn sẽ xảy ra, và có thể lược bỏ 就. Dịch là “nếu, giả sử… thì… ”. Cấu trúc cũng dùng để đặt câu hỏi giả định.",
+          "zh": "假如他们也同意，我们就按照计划开展工作。",
+          "py": "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+          "vi": "Nếu họ cũng đồng ý, chúng ta sẽ triển khai công việc theo kế hoạch.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "以免",
-          "note": "以免 giới thiệu điều không mong muốn cần tránh; thường theo sau một hành động phòng ngừa.",
-          "zh": "请保存备份，以免资料丢失。",
-          "py": "qǐng bǎo cún bèi fèn ， yǐ miǎn zī liào diū shī 。",
-          "vi": "để tránh",
-          "notePinyin": ""
+          "id": 399,
+          "title": "万一……，（就）……",
+          "titlePinyin": "wànyī……, (jiù)……",
+          "note": "万一……，（就）…… nêu một tình huống ít xảy ra nhưng không mong muốn, để chuẩn bị đối phó. Dịch là “lỡ như, nhỡ ra… thì… ”, thường dùng khi bàn kế hoạch dự phòng.",
+          "zh": "万一他不配合，我们就要想其他办法。",
+          "py": "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
+          "vi": "Lỡ như anh ấy không hợp tác, chúng ta sẽ phải nghĩ cách khác.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "以至于",
-          "note": "以至于 giới thiệu kết quả hoặc mức độ phát sinh từ tình huống trước đó, thường mang sắc thái hệ quả mạnh.",
-          "zh": "雨下得太大，以至于道路暂时关闭。",
-          "py": "yǔ xià dé tài dà ， yǐ zhì yú dào lù zàn shí guān bì 。",
-          "vi": "đến mức",
-          "notePinyin": ""
+          "id": 400,
+          "title": "……，要不然/不然……",
+          "titlePinyin": "……, yàoburán/bùrán……",
+          "note": "……，要不然/不然…… nêu hệ quả xấu hoặc điều sẽ xảy ra nếu không có điều đã nói, tương đương “nếu không thì… ”. 要不然 và 不然 có nghĩa gần giống nhau; 不然 cũng dùng để nói về kết quả xấu đã may mắn tránh được.",
+          "zh": "公司需要敢想敢干的年轻人，要不然就很难有发展。",
+          "py": "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn.",
+          "vi": "Công ty cần những người trẻ dám nghĩ dám làm, nếu không thì khó mà phát triển.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "即使……也……",
-          "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
-          "zh": "即使意见不同，也应该保持尊重。",
-          "py": "jí shǐ yì jiàn bù tóng ， yě yīng gāi bǎo chí zūn zhòng 。",
-          "vi": "dù...cũng"
-        },
-        {
-          "id": 0,
-          "title": "既然……就……",
-          "note": "既然 nêu điều đã được xác nhận; 就 giới thiệu kết luận hoặc hành động hợp lý dựa trên điều đó.",
-          "zh": "既然已经决定，就按计划执行。",
-          "py": "jì rán yǐ jīng jué dìng ， jiù àn jì huà zhí xíng 。",
-          "vi": "đã...thì...",
-          "notePinyin": ""
+          "id": 401,
+          "title": "……，因而……",
+          "titlePinyin": "……, yīn'ér……",
+          "note": "……，因而…… nêu kết quả là hệ quả tự nhiên của nguyên nhân vừa nói, tương đương “vì thế, do đó”. Cách nói này trang trọng hơn 所以, thường gặp trong văn viết.",
+          "zh": "她上课坚持认真听讲，因而成绩始终非常优秀。",
+          "py": "Tā shàngkè jiānchí rènzhēn tīngjiǎng, yīn'ér chéngjì shǐzhōng fēicháng yōuxiù.",
+          "vi": "Cô ấy giờ học luôn chăm chú nghe giảng, vì thế thành tích lúc nào cũng rất xuất sắc.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -11479,44 +11829,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对预警发布时间、信息更正记录和现场反馈？",
+          "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “假如……，（就）……”?",
           [
-            "资料越多就越不需要核实来源",
-            "用可核验资料区分事实、推测和个人立场",
-            "只选择支持原有看法的数据即可"
-          ],
-          1,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应信息渠道有限的居民与一线救援人员的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求",
-            "让相关群体参与讨论，并根据反馈调整方案"
-          ],
-          2,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
-        ],
-        [
-          "针对谣言与未经核实的消息造成不必要恐慌，较稳妥的实施方式是什么？",
-          [
-            "先小规模试行，同时记录风险、成本和效果",
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料"
+            "假如他们也同意，我们就按照计划开展工作。",
+            "万一他不配合，我们就要想其他办法。",
+            "公司需要敢想敢干的年轻人，要不然就很难有发展。"
           ],
           0,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "假如……，（就）…… nêu một giả thiết chưa chắc chắn sẽ xảy ra, và có thể lược bỏ 就. Dịch là “nếu, giả sử… thì… ”. Cấu trúc cũng dùng để đặt câu hỏi giả định.",
+          "",
+          [
+            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+            "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
+            "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn."
+          ]
         ],
         [
-          "评价《风险沟通与危机管理》的方案时，哪项标准最全面？",
+          "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “万一……，（就）……”?",
           [
-            "只看短期完成数量",
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看方案是否容易宣传"
+            "假如他们也同意，我们就按照计划开展工作。",
+            "万一他不配合，我们就要想其他办法。",
+            "公司需要敢想敢干的年轻人，要不然就很难有发展。"
           ],
           1,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "万一……，（就）…… nêu một tình huống ít xảy ra nhưng không mong muốn, để chuẩn bị đối phó. Dịch là “lỡ như, nhỡ ra… thì… ”, thường dùng khi bàn kế hoạch dự phòng.",
+          "",
+          [
+            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+            "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
+            "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn."
+          ]
+        ],
+        [
+          "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “……，要不然/不然……”?",
+          [
+            "假如他们也同意，我们就按照计划开展工作。",
+            "万一他不配合，我们就要想其他办法。",
+            "公司需要敢想敢干的年轻人，要不然就很难有发展。"
+          ],
+          2,
+          "……，要不然/不然…… nêu hệ quả xấu hoặc điều sẽ xảy ra nếu không có điều đã nói, tương đương “nếu không thì… ”. 要不然 và 不然 có nghĩa gần giống nhau; 不然 cũng dùng để nói về kết quả xấu đã may mắn tránh được.",
+          "",
+          [
+            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+            "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
+            "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn."
+          ]
+        ],
+        [
+          "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “……，因而……”?",
+          [
+            "她上课坚持认真听讲，因而成绩始终非常优秀。",
+            "假如他们也同意，我们就按照计划开展工作。",
+            "万一他不配合，我们就要想其他办法。"
+          ],
+          0,
+          "……，因而…… nêu kết quả là hệ quả tự nhiên của nguyên nhân vừa nói, tương đương “vì thế, do đó”. Cách nói này trang trọng hơn 所以, thường gặp trong văn viết.",
+          "",
+          [
+            "Tā shàngkè jiānchí rènzhēn tīngjiǎng, yīn'ér chéngjì shǐzhōng fēicháng yōuxiù.",
+            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+            "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ."
+          ]
         ]
       ],
       "writing": [
@@ -12218,48 +12592,44 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "一旦……就……",
-          "note": "一旦 nêu điều kiện khi một sự việc xảy ra; 就 giới thiệu kết quả sẽ theo sau.",
-          "zh": "一旦确认消息，就立即通知大家。",
-          "py": "yí dàn què rèn xiāo xī ， jiù lì jí tōng zhī dà jiā 。",
-          "vi": "một khi...thì",
-          "notePinyin": ""
+          "id": 402,
+          "title": "……，可见……",
+          "titlePinyin": "……, kějiàn……",
+          "note": "……，可见…… dùng để rút ra kết luận từ một sự việc hoặc dẫn chứng đã nêu, tương đương “có thể thấy rằng, điều đó cho thấy”. Vế trước là bằng chứng, vế sau là nhận định.",
+          "zh": "这个项目完成得如此顺利，可见团队的合作非常有效。",
+          "py": "Zhège xiàngmù wánchéng de rúcǐ shùnlì, kějiàn tuánduì de hézuò fēicháng yǒuxiào.",
+          "vi": "Dự án này hoàn thành thuận lợi đến vậy, có thể thấy sự phối hợp của đội ngũ rất hiệu quả.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "越发",
-          "note": "Mẫu lặp nhấn mạnh mức độ hoặc sự biến đổi có tính tương ứng; giữ đủ hai thành phần để biểu đạt trọn quan hệ.",
-          "zh": "经过训练，他越发自信。",
-          "py": "jīng guò xùn liàn ， tā yuè fā zì xìn 。",
-          "vi": "càng thêm"
+          "id": 403,
+          "title": "哪怕……，也……",
+          "titlePinyin": "nǎpà……, yě……",
+          "note": "哪怕……，也…… nêu nhượng bộ mạnh: dù điều kiện khó khăn hoặc bất lợi đến đâu, kết quả vẫn không thay đổi. Dịch là “dù… cũng… ” hoặc “cho dù… vẫn… ”.",
+          "zh": "哪怕时间再紧张，也要按时完成任务。",
+          "py": "Nǎpà shíjiān zài jǐnzhāng, yě yào ànshí wánchéng rènwu.",
+          "vi": "Dù thời gian có gấp gáp đến đâu, vẫn phải hoàn thành nhiệm vụ đúng hạn.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "未免",
-          "note": "未免 dùng để đánh giá một mức độ là hơi quá hoặc chưa thật hợp lý.",
-          "zh": "这样的解释未免过于简单。",
-          "py": "zhè yàng de jiě shì wèi miǎn guò yú jiǎn dān 。",
-          "vi": "không khỏi/hơi",
-          "notePinyin": ""
+          "id": 404,
+          "title": "不但不/不但没有……，反而……",
+          "titlePinyin": "búdàn bù / búdàn méiyǒu……, fǎn'ér……",
+          "note": "不但不/不但没有……，反而…… nêu kết quả ngược lại với mong đợi: không những không làm điều đó, mà còn gây ra điều trái ngược. Dịch là “không những không… mà ngược lại… ”.",
+          "zh": "他不但不改正错误，反而继续犯更大的错误。",
+          "py": "Tā búdàn bù gǎizhèng cuòwù, fǎn'ér jìxù fàn gèng dà de cuòwù.",
+          "vi": "Anh ấy không những không sửa sai, mà còn tiếp tục phạm những sai lầm lớn hơn.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "几乎",
-          "note": "几乎 biểu thị mức độ gần đạt đến hoàn toàn nhưng vẫn còn một khoảng cách nhỏ.",
-          "zh": "这项工作几乎按时完成。",
-          "py": "zhè xiàng gōng zuò jī hū àn shí wán chéng 。",
-          "vi": "gần như",
-          "notePinyin": ""
-        },
-        {
-          "id": 0,
-          "title": "难以",
-          "note": "难以 đứng trước động từ/tính từ để diễn tả việc khó có thể thực hiện hoặc đạt được.",
-          "zh": "复杂原因难以在短时间内说明。",
-          "py": "fù zá yuán yīn nán yǐ zài duǎn shí jiān nèi shuō míng 。",
-          "vi": "khó mà",
-          "notePinyin": ""
+          "id": 405,
+          "title": "不是……，还/还是……",
+          "titlePinyin": "bú shì……, hái / háishi……",
+          "note": "不是……，还/还是…… nêu rằng điều trước chưa đủ, phải thêm một điều nữa mới đầy đủ hoặc đúng. Dịch là “không phải… mà còn/mà vẫn phải… ”.",
+          "zh": "不是光有目标就可以，还要行动起来。",
+          "py": "Bú shì guāng yǒu mùbiāo jiù kěyǐ, hái yào xíngdòng qǐlái.",
+          "vi": "Không phải chỉ có mục tiêu là đủ, mà còn phải bắt tay vào hành động.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -12413,44 +12783,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对阶段性时间安排、收支变化和目标完成记录？",
+          "Trong bài “So sánh lựa chọn ngắn hạn/dài hạn”, câu nào minh họa cấu trúc “……，可见……”?",
           [
-            "用可核验资料区分事实、推测和个人立场",
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可"
-          ],
-          0,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
-        ],
-        [
-          "设计方案时，怎样回应承担家庭照护责任的青年与中年劳动者的实际需要？",
-          [
-            "由单一部门代替所有群体作决定",
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "只考虑最容易量化的需求"
+            "哪怕时间再紧张，也要按时完成任务。",
+            "这个项目完成得如此顺利，可见团队的合作非常有效。",
+            "他不但不改正错误，反而继续犯更大的错误。"
           ],
           1,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "……，可见…… dùng để rút ra kết luận từ một sự việc hoặc dẫn chứng đã nêu, tương đương “có thể thấy rằng, điều đó cho thấy”. Vế trước là bằng chứng, vế sau là nhận định.",
+          "",
+          [
+            "Nǎpà shíjiān zài jǐnzhāng, yě yào ànshí wánchéng rènwu.",
+            "Zhège xiàngmù wánchéng de rúcǐ shùnlì, kějiàn tuánduì de hézuò fēicháng yǒuxiào.",
+            "Tā búdàn bù gǎizhèng cuòwù, fǎn'ér jìxù fàn gèng dà de cuòwù."
+          ]
         ],
         [
-          "针对计划过于僵化而无法应对突发变化，较稳妥的实施方式是什么？",
+          "Trong bài “So sánh lựa chọn ngắn hạn/dài hạn”, câu nào minh họa cấu trúc “哪怕……，也……”?",
           [
-            "不设检查机制，直接全面推广",
-            "出现问题后再决定是否收集资料",
-            "先小规模试行，同时记录风险、成本和效果"
+            "这个项目完成得如此顺利，可见团队的合作非常有效。",
+            "他不但不改正错误，反而继续犯更大的错误。",
+            "哪怕时间再紧张，也要按时完成任务。"
           ],
           2,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "哪怕……，也…… nêu nhượng bộ mạnh: dù điều kiện khó khăn hoặc bất lợi đến đâu, kết quả vẫn không thay đổi. Dịch là “dù… cũng… ” hoặc “cho dù… vẫn… ”.",
+          "",
+          [
+            "Zhège xiàngmù wánchéng de rúcǐ shùnlì, kějiàn tuánduì de hézuò fēicháng yǒuxiào.",
+            "Tā búdàn bù gǎizhèng cuòwù, fǎn'ér jìxù fàn gèng dà de cuòwù.",
+            "Nǎpà shíjiān zài jǐnzhāng, yě yào ànshí wánchéng rènwu."
+          ]
         ],
         [
-          "评价《个人选择与长期规划》的方案时，哪项标准最全面？",
+          "Trong bài “So sánh lựa chọn ngắn hạn/dài hạn”, câu nào minh họa cấu trúc “不但不/不但没有……，反而……”?",
           [
-            "综合考察证据质量、公平性、执行成本与长期影响",
-            "只看短期完成数量",
-            "只看方案是否容易宣传"
+            "他不但不改正错误，反而继续犯更大的错误。",
+            "这个项目完成得如此顺利，可见团队的合作非常有效。",
+            "哪怕时间再紧张，也要按时完成任务。"
           ],
           0,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "不但不/不但没有……，反而…… nêu kết quả ngược lại với mong đợi: không những không làm điều đó, mà còn gây ra điều trái ngược. Dịch là “không những không… mà ngược lại… ”.",
+          "",
+          [
+            "Tā búdàn bù gǎizhèng cuòwù, fǎn'ér jìxù fàn gèng dà de cuòwù.",
+            "Zhège xiàngmù wánchéng de rúcǐ shùnlì, kějiàn tuánduì de hézuò fēicháng yǒuxiào.",
+            "Nǎpà shíjiān zài jǐnzhāng, yě yào ànshí wánchéng rènwu."
+          ]
+        ],
+        [
+          "Trong bài “So sánh lựa chọn ngắn hạn/dài hạn”, câu nào minh họa cấu trúc “不是……，还/还是……”?",
+          [
+            "这个项目完成得如此顺利，可见团队的合作非常有效。",
+            "不是光有目标就可以，还要行动起来。",
+            "哪怕时间再紧张，也要按时完成任务。"
+          ],
+          1,
+          "不是……，还/还是…… nêu rằng điều trước chưa đủ, phải thêm một điều nữa mới đầy đủ hoặc đúng. Dịch là “không phải… mà còn/mà vẫn phải… ”.",
+          "",
+          [
+            "Zhège xiàngmù wánchéng de rúcǐ shùnlì, kějiàn tuánduì de hézuò fēicháng yǒuxiào.",
+            "Bú shì guāng yǒu mùbiāo jiù kěyǐ, hái yào xíngdòng qǐlái.",
+            "Nǎpà shíjiān zài jǐnzhāng, yě yào ànshí wánchéng rènwu."
+          ]
         ]
       ],
       "writing": [
@@ -13158,47 +13552,44 @@
       ],
       "grammar": [
         {
-          "id": 0,
-          "title": "超—、多—、反—、无—、亚—、准—",
-          "note": "Các yếu tố này đứng trước từ gốc để tạo từ mới hoặc bổ sung sắc thái nghĩa. Cần xét từ gốc và ngữ cảnh để xác định nghĩa cụ thể.",
-          "zh": "这是一种超出预期的现象。",
-          "py": "zhè shì yī zhǒng chāo chū yù qī de xiàn xiàng 。",
-          "vi": "tiền tố"
+          "id": 406,
+          "title": "……，为的是……",
+          "titlePinyin": "……, wèi de shì……",
+          "note": "……，为的是…… nêu mục đích cuối cùng của hành động vừa nói, tương đương “làm việc đó là để… ”. Cấu trúc thường đứng sau một hành động cụ thể để giải thích mong muốn đạt được.",
+          "zh": "他每天早起锻炼，为的是保持健康。",
+          "py": "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng.",
+          "vi": "Ngày nào anh ấy cũng dậy sớm tập thể dục, là để giữ gìn sức khỏe.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "—化、—式、—型、—性",
-          "note": "Các hậu tố này kết hợp với từ gốc để tạo danh từ hoặc tính từ chỉ quá trình biến đổi, kiểu loại hay tính chất; nghĩa cụ thể phụ thuộc từ gốc.",
-          "zh": "这种变化具有长期性。",
-          "py": "zhè zhǒng biàn huà jù yǒu cháng qī xìng 。",
-          "vi": "hậu tố",
-          "notePinyin": ""
+          "id": 407,
+          "title": "没有……就没有……",
+          "titlePinyin": "méiyǒu…… jiù méiyǒu……",
+          "note": "没有……就没有…… nêu điều kiện cần thiết: không có A thì chắc chắn không có B. Cấu trúc ngắn gọn, mang tính khái quát, thường dùng để nhấn mạnh vai trò của sự nỗ lực.",
+          "zh": "没有老师的努力付出就没有我们今天的成绩。",
+          "py": "Méiyǒu lǎoshī de nǔlì fùchū jiù méiyǒu wǒmen jīntiān de chéngjì.",
+          "vi": "Không có sự nỗ lực cống hiến của thầy cô thì cũng không có thành tích ngày hôm nay của chúng ta.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "人家",
-          "note": "人家 có thể chỉ người khác, người ta, hoặc dùng trong khẩu ngữ để tự xưng/nhắc đến một người; phải dựa vào ngữ cảnh và quan hệ giao tiếp.",
-          "zh": "人家已经把材料交上去了。",
-          "py": "rén jiā yǐ jīng bǎ cái liào jiāo shàng qù le 。",
-          "vi": "người ta",
-          "notePinyin": ""
+          "id": 408,
+          "title": "不……不……",
+          "titlePinyin": "bù…… bù……",
+          "note": "不……不…… là cấu trúc rút gọn nêu điều kiện bắt buộc: nếu không làm việc A thì không biết được B, hoặc nếu không làm việc C thì sẽ không an toàn. Dịch là “không… thì không… ”.",
+          "zh": "不尝不知道，这种水果的味道果然很独特。",
+          "py": "Bù cháng bù zhīdào, zhè zhǒng shuǐguǒ de wèidào guǒrán hěn dútè.",
+          "vi": "Không nếm thì không biết, hương vị loại trái cây này quả nhiên rất độc đáo.",
+          "sourceLevel": 5
         },
         {
-          "id": 0,
-          "title": "串、滴、枝、扇、卷",
-          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
-          "zh": "一串钥匙掉在地上。",
-          "py": "yī chuàn yào shi diào zài dì shàng 。",
-          "vi": "lượng từ chuyên dụng"
-        },
-        {
-          "id": 0,
-          "title": "番",
-          "note": "一番 thường kết hợp với danh từ chỉ hoạt động như 讨论, nhấn mạnh một lượt hoặc một quá trình diễn ra đáng kể.",
-          "zh": "经过一番讨论，双方达成了共识。",
-          "py": "jīng guò yī fān tǎo lùn ， shuāng fāng dá chéng le gòng shí 。",
-          "vi": "một phen",
-          "notePinyin": ""
+          "id": 409,
+          "title": "再……也……",
+          "titlePinyin": "zài…… yě……",
+          "note": "再……也…… nêu nhượng bộ ở mức cao nhất: dù điều kiện tăng lên đến đâu, kết quả vẫn không thay đổi. Dịch là “dù… đến mấy… cũng… ”.",
+          "zh": "这首歌再听多少遍也不会烦。",
+          "py": "Zhè shǒu gē zài tīng duōshao biàn yě bú huì fán.",
+          "vi": "Bài hát này dù nghe bao nhiêu lần cũng không thấy chán.",
+          "sourceLevel": 5
         }
       ],
       "dialogues": [
@@ -13352,44 +13743,68 @@
           "具体问题和受影响群体是形成可行方案的前提。"
         ],
         [
-          "为什么必须核对公开意见、利益影响评估和方案修订记录？",
+          "Trong bài “Tổng hợp lập luận và đạt đồng thuận”, câu nào minh họa cấu trúc “……，为的是……”?",
           [
-            "资料越多就越不需要核实来源",
-            "只选择支持原有看法的数据即可",
-            "用可核验资料区分事实、推测和个人立场"
+            "没有老师的努力付出就没有我们今天的成绩。",
+            "不尝不知道，这种水果的味道果然很独特。",
+            "他每天早起锻炼，为的是保持健康。"
           ],
           2,
-          "核验资料来源和适用范围，才能避免把推测当成事实。"
+          "……，为的是…… nêu mục đích cuối cùng của hành động vừa nói, tương đương “làm việc đó là để… ”. Cấu trúc thường đứng sau một hành động cụ thể để giải thích mong muốn đạt được.",
+          "",
+          [
+            "Méiyǒu lǎoshī de nǔlì fùchū jiù méiyǒu wǒmen jīntiān de chéngjì.",
+            "Bù cháng bù zhīdào, zhè zhǒng shuǐguǒ de wèidào guǒrán hěn dútè.",
+            "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng."
+          ]
         ],
         [
-          "设计方案时，怎样回应受方案影响但参与渠道有限的居民的实际需要？",
+          "Trong bài “Tổng hợp lập luận và đạt đồng thuận”, câu nào minh họa cấu trúc “没有……就没有……”?",
           [
-            "让相关群体参与讨论，并根据反馈调整方案",
-            "由单一部门代替所有群体作决定",
-            "只考虑最容易量化的需求"
+            "没有老师的努力付出就没有我们今天的成绩。",
+            "他每天早起锻炼，为的是保持健康。",
+            "不尝不知道，这种水果的味道果然很独特。"
           ],
           0,
-          "让受影响群体参与，有助于发现统计数据未呈现的困难。"
+          "没有……就没有…… nêu điều kiện cần thiết: không có A thì chắc chắn không có B. Cấu trúc ngắn gọn, mang tính khái quát, thường dùng để nhấn mạnh vai trò của sự nỗ lực.",
+          "",
+          [
+            "Méiyǒu lǎoshī de nǔlì fùchū jiù méiyǒu wǒmen jīntiān de chéngjì.",
+            "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng.",
+            "Bù cháng bù zhīdào, zhè zhǒng shuǐguǒ de wèidào guǒrán hěn dútè."
+          ]
         ],
         [
-          "针对协商过程流于形式而加深群体不信任，较稳妥的实施方式是什么？",
+          "Trong bài “Tổng hợp lập luận và đạt đồng thuận”, câu nào minh họa cấu trúc “不……不……”?",
           [
-            "不设检查机制，直接全面推广",
-            "先小规模试行，同时记录风险、成本和效果",
-            "出现问题后再决定是否收集资料"
+            "他每天早起锻炼，为的是保持健康。",
+            "不尝不知道，这种水果的味道果然很独特。",
+            "没有老师的努力付出就没有我们今天的成绩。"
           ],
           1,
-          "分阶段试行并持续记录，能够及时发现风险并修正措施。"
+          "不……不…… là cấu trúc rút gọn nêu điều kiện bắt buộc: nếu không làm việc A thì không biết được B, hoặc nếu không làm việc C thì sẽ không an toàn. Dịch là “không… thì không… ”.",
+          "",
+          [
+            "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng.",
+            "Bù cháng bù zhīdào, zhè zhǒng shuǐguǒ de wèidào guǒrán hěn dútè.",
+            "Méiyǒu lǎoshī de nǔlì fùchū jiù méiyǒu wǒmen jīntiān de chéngjì."
+          ]
         ],
         [
-          "评价《从争议到共识》的方案时，哪项标准最全面？",
+          "Trong bài “Tổng hợp lập luận và đạt đồng thuận”, câu nào minh họa cấu trúc “再……也……”?",
           [
-            "只看短期完成数量",
-            "只看方案是否容易宣传",
-            "综合考察证据质量、公平性、执行成本与长期影响"
+            "他每天早起锻炼，为的是保持健康。",
+            "没有老师的努力付出就没有我们今天的成绩。",
+            "这首歌再听多少遍也不会烦。"
           ],
           2,
-          "完整评价需要兼顾证据、公平、成本和长期结果。"
+          "再……也…… nêu nhượng bộ ở mức cao nhất: dù điều kiện tăng lên đến đâu, kết quả vẫn không thay đổi. Dịch là “dù… đến mấy… cũng… ”.",
+          "",
+          [
+            "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng.",
+            "Méiyǒu lǎoshī de nǔlì fùchū jiù méiyǒu wǒmen jīntiān de chéngjì.",
+            "Zhè shǒu gē zài tīng duōshao biàn yě bú huì fán."
+          ]
         ]
       ],
       "writing": [
@@ -14060,5 +14475,6 @@
       ],
       "titlePinyin": "cóng zhēng yì dào gòng shí"
     }
-  ]
+  ],
+  "grammarSource": "data/menu1-grammar-593-vi.json · cấu trúc theo cấp HSK chính thức"
 }
