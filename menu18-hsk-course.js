@@ -11,8 +11,8 @@ const LEVEL_THEMES={
 '5':{main:'#a21caf',dark:'#86198f',light:'#fdf4ff',border:'#f5d0fe',ink:'#86198f'},
 '6':{main:'#854d0e',dark:'#78350f',light:'#fffbeb',border:'#fde68a',ink:'#78350f'},
 '7':{main:'#3730a3',dark:'#312e81',light:'#eef2ff',border:'#c7d2fe',ink:'#312e81'},
-'8':{main:'#3730a3',dark:'#312e81',light:'#eef2ff',border:'#c7d2fe',ink:'#312e81'},
-'9':{main:'#3730a3',dark:'#312e81',light:'#eef2ff',border:'#c7d2fe',ink:'#312e81'}
+'8':{main:'#c2410c',dark:'#9a3412',light:'#fff7ed',border:'#fed7aa',ink:'#7c2d12'},
+'9':{main:'#0f766e',dark:'#115e59',light:'#ecfdf5',border:'#99f6e4',ink:'#134e4a'}
 };
 const LEVEL_THEME_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#panel-hsk-course[data-level="'+level+'"]{--course-main:'+t.main+';--course-dark:'+t.dark+';--course-light:'+t.light+';--course-border:'+t.border+';--course-ink:'+t.ink+';--red:'+t.main+';--red2:'+t.dark+'}').join('')
 +'#panel-hsk-course[data-level] .hsk-course>header{border-color:var(--course-border);background:linear-gradient(135deg,var(--course-light),#fff)}'
@@ -45,7 +45,7 @@ const LEVEL_THEME_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#panel-hs
 +'#panel-hsk-course[data-level] .course-return-btn{border-color:var(--course-main);background:var(--course-light);color:var(--course-ink)}'
 +'#panel-hsk-course[data-level] .course-recall input.correct{border-color:var(--course-main);background:var(--course-light)}'
 +'#panel-hsk-course[data-level] .course-question button.right{border-color:var(--course-main);background:var(--course-light);color:var(--course-dark)}'
-+'#panel-hsk-course[data-level] .course-part-nav button:focus{outline-color:var(--course-main)}'+'.course-phase{margin:14px 0 6px;font-size:12px;font-weight:900;letter-spacing:.02em;color:var(--course-ink)}'
++'#panel-hsk-course[data-level] .course-part-nav button:focus,#panel-hsk-course[data-level] .course-part-nav button.active{outline-color:var(--course-main)}'+'.course-phase{margin:14px 0 6px;font-size:12px;font-weight:900;letter-spacing:.02em;color:var(--course-ink)}'
 +'.course-group-note{margin:0 0 10px;padding:9px 11px;border-radius:10px;background:var(--course-light);border:1px solid var(--course-border);color:var(--course-ink);font-size:12px;line-height:1.5}';
 const LEVELS=['1','2','3','4','5','6','7','8','9'];
 const LEVEL_BUTTON_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#course-levels [data-level="'+level+'"]{background:'+t.main+'}').join('');

@@ -108,6 +108,7 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
 });
 
 test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', () => {
+  const groupPalette = { '7': '#3730a3', '8': '#c2410c', '9': '#0f766e' };
   const dictColors = {};
   for (const m of html.matchAll(/#panel-dict \.hsk-level-button\[data-hsk-level="([^"]+)"\]\{background:(#[0-9a-f]{6})\}/g)) dictColors[m[1]] = m[2];
   const map = { '一级': '1', '二级': '2', '三级': '3', '四级': '4', '五级': '5', '六级': '6', '七-九级': '7' };
@@ -115,8 +116,8 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
     assert.ok(dictColors[vi], 'Menu 1.2 palette missing ' + vi);
     assert.ok(script.includes("'" + level + "':{main:'" + dictColors[vi] + "'"), 'Menu 18 level ' + level + ' must reuse Menu 1.2 colour ' + dictColors[vi]);
   }
-  const indigo = dictColors['七-九级'];
-  for (const level of ['8', '9']) assert.ok(script.includes("'" + level + "':{main:'" + indigo + "'"), 'HSK ' + level + ' must reuse the HSK 7-9 identity colour');
+  assert.equal(dictColors['七-九级'], groupPalette['7'], 'C1 keeps the HSK 7-9 indigo from Menu 1.2');
+  for (const level of ['8', '9']) assert.ok(script.includes("'" + level + "':{main:'" + groupPalette[level] + "'"), 'HSK 7-9 group ' + level + ' must use its own identity colour');
   assert.ok(script.includes("const LEVEL_BUTTON_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#course-levels [data-level=\"'+level+'\"]{background:'+t.main+'}').join('');"));
   assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE'));
   assert.ok(script.includes('#course-levels button{display:flex;flex-direction:column;gap:5px;min-height:60px;padding:10px;border:1px solid transparent;border-radius:10px;background:#475569;color:#fff;'));
@@ -129,13 +130,13 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk789-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk789-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-colors-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-colors-a'));
   assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219c'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-colors-20261219d'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
