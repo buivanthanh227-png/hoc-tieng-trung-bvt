@@ -103,7 +103,7 @@ test('slogan and all 17 menu labels remain readable text without decorative menu
   assert.doesNotMatch(nav, /class="tab-icon/);
   const dictionaryButton = nav.match(/<button class="tab active" data-tab="dict"[\s\S]*?<\/button>/)?.[0] || '';
   const dictionaryLabel = [...dictionaryButton.matchAll(/<span class="tab-label-line[^\"]*"[^>]*>([\s\S]*?)<\/span>/g)].map(match => match[1]).join(' ');
-  assert.equal(dictionaryLabel, 'TỪ ĐIỂN VÀ NGỮ PHÁP HSK 3.0 1 ĐẾN 9');
+  assert.equal(dictionaryLabel, 'TỪ ĐIỂN VÀ NGỮ PHÁP HSK 3.0 (1 ĐẾN 9)');
   const menuLabelLineCss = html.match(/html body \.app-shell #main-tabs \.tab \.tab-label-line\s*\{([^}]*)\}/)?.[1] || '';
   assert.match(menuLabelLineCss, /color:#fff!important/);
   assert.match(menuLabelLineCss, /-webkit-text-fill-color:#fff!important/);
