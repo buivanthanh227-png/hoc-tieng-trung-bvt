@@ -63,7 +63,7 @@
           "title": "专用名量词",
           "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
-          "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
+          "py": "yì dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "Một tá bia được đặt trên bàn.",
           "titlePinyin": "zhuān yòng míng liàng cí"
         },
@@ -71,7 +71,7 @@
           "title": "借用名量词",
           "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
-          "py": "zhuō zi shàng fàng zhe yī hé chá 。",
+          "py": "zhuō zi shàng fàng zhe yì hé chá 。",
           "vi": "Trên bàn đặt một hộp trà.",
           "titlePinyin": "jiè yòng míng liàng cí"
         },
@@ -143,7 +143,7 @@
             [
               "小林",
               "早上读课文，晚上做练习，睡前再检查一遍。",
-              "zǎo shàng dú kè wén ， wǎn shàng zuò liàn xí ， shuì qián zài jiǎn chá yī biàn 。",
+              "zǎo shàng dú kè wén ， wǎn shàng zuò liàn xí ， shuì qián zài jiǎn chá yí biàn 。",
               "Buổi sáng đọc bài khóa, buổi tối làm bài tập, trước khi ngủ kiểm tra lại một lượt."
             ],
             [
@@ -209,7 +209,7 @@
         "title": "学习计划与时间安排",
         "titlePinyin": "xuéxí jìhuà yǔ shíjiān ānpái",
         "zh": "为了提高学习效率，我把本周的任务写在本子上。每天先完成最重要的练习，再检查结果。如果发现问题，我会及时调整计划。合理安排时间，才能一步一步达到目标。",
-        "py": "wèile tígāo xuéxí xiàolǜ, wǒ bǎ běn zhōu de rènwu xiě zài běnzi shàng. měi tiān xiān wánchéng zuì zhòngyào de liànxí, zài jiǎnchá jiéguǒ. rúguǒ fāxiàn wèntí, wǒ huì jíshí tiáozhěng jìhuà. hélǐ ānpái shíjiān, cáinéng yī bù yī bù dádào mùbiāo.",
+        "py": "wèile tígāo xuéxí xiàolǜ, wǒ bǎ běn zhōu de rènwu xiě zài běnzi shàng. měi tiān xiān wánchéng zuì zhòngyào de liànxí, zài jiǎnchá jiéguǒ. rúguǒ fāxiàn wèntí, wǒ huì jíshí tiáozhěng jìhuà. hélǐ ānpái shíjiān, cáinéng yí bù yí bù dádào mùbiāo.",
         "vi": "Để nâng cao hiệu quả học tập, tôi ghi nhiệm vụ của tuần này vào sổ. Mỗi ngày tôi hoàn thành bài luyện quan trọng nhất trước rồi kiểm tra kết quả. Nếu phát hiện vấn đề, tôi sẽ kịp thời điều chỉnh kế hoạch. Sắp xếp thời gian hợp lý thì mới từng bước đạt mục tiêu."
       },
       "recall": [
@@ -748,7 +748,7 @@
           "查看",
           "Từ trọng tâm: xem xét. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请查看一下邮件，里面有重要通知。",
-          "qǐng chákàn yī xià yóu jiàn ， lǐ miàn yǒu zhòng yào tōng zhī 。",
+          "qǐng chákàn yí xià yóu jiàn ， lǐ miàn yǒu zhòng yào tōng zhī 。",
           "Hãy xem qua email, bên trong có thông báo quan trọng."
         ],
         [
@@ -886,7 +886,7 @@
             [
               "王明",
               "经理，客户报名时漏填了一项信息。",
-              "jīng lǐ ， kè hù bào míng shí lòu tián le yī xiàng xìn xī 。",
+              "jīng lǐ ， kè hù bào míng shí lòu tián le yí xiàng xìn xī 。",
               "Giám đốc, khách hàng khi đăng ký đã bỏ sót một mục thông tin."
             ],
             [
@@ -898,7 +898,7 @@
             [
               "王明",
               "需要让他本人来一趟吗？",
-              "xū yào ràng tā běn rén lái yī tàng ma ？",
+              "xū yào ràng tā běn rén lái yí tàng ma ？",
               "Có cần để anh ấy đích thân đến một chuyến không?"
             ],
             [
@@ -1473,7 +1473,7 @@
           "当",
           "Từ trọng tâm: làm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "我想当一名好员工。",
-          "wǒ xiǎng dāng yī míng hǎo yuán gōng 。",
+          "wǒ xiǎng dāng yì míng hǎo yuán gōng 。",
           "Tôi muốn trở thành một nhân viên giỏi."
         ],
         [
@@ -1562,7 +1562,7 @@
             [
               "负责人",
               "欢迎，先了解一下部门的工作流程吧。",
-              "huān yíng ， xiān liǎo jiě yī xià bù mén de gōng zuò liú chéng ba 。",
+              "huān yíng ， xiān liǎo jiě yí xià bù mén de gōng zuò liú chéng ba 。",
               "Chào mừng, trước hết hãy tìm hiểu quy trình làm việc của bộ phận."
             ],
             [
@@ -2210,7 +2210,7 @@
           "份",
           "Từ trọng tâm: lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "请给我一份会议资料。",
-          "qǐng gěi wǒ yī fèn huì yì zī liào 。",
+          "qǐng gěi wǒ yí fèn huì yì zī liào 。",
           "Hãy cho tôi một bản tài liệu cuộc họp."
         ]
       ],
@@ -2302,7 +2302,7 @@
             [
               "陈经理",
               "需要，还要准备一份会议议程。",
-              "xū yào ， hái yào zhǔn bèi yī fèn huì yì yì chéng 。",
+              "xū yào ， hái yào zhǔn bèi yí fèn huì yì yì chéng 。",
               "Cần, còn phải chuẩn bị một bản chương trình họp."
             ]
           ],
@@ -3018,7 +3018,7 @@
             [
               "王明",
               "非常抱歉，我先确认一下具体情况。",
-              "fēi cháng bào qiàn ， wǒ xiān què rèn yī xià jù tǐ qíng kuàng 。",
+              "fēi cháng bào qiàn ， wǒ xiān què rèn yí xià jù tǐ qíng kuàng 。",
               "Rất xin lỗi, tôi xác nhận tình hình cụ thể trước."
             ],
             [
@@ -3054,7 +3054,7 @@
             [
               "小林",
               "可以换一种方式解释，直到对方明白。",
-              "kě yǐ huàn yī zhǒng fāng shì jiě shì ， zhí dào duì fāng míng bái 。",
+              "kě yǐ huàn yì zhǒng fāng shì jiě shì ， zhí dào duì fāng míng bái 。",
               "Có thể giải thích theo cách khác cho đến khi đối phương hiểu."
             ]
           ],
@@ -3837,7 +3837,7 @@
         "title": "城市里的交通选择",
         "titlePinyin": "chéngshì lǐ de jiāotōng xuǎnzé",
         "zh": "上班时间道路比较拥挤，乘坐地铁有时更方便。如果路程不远，也可以骑车或步行。选择交通方式时，要同时考虑时间、费用和天气，不能只看其中一个条件。",
-        "py": "shàngbān shíjiān dàolù bǐjiào yōngjǐ, chéngzuò dìtiě yǒushí gèng fāngbiàn. rúguǒ lùchéng bù yuǎn, yě kěyǐ qí chē huò bùxíng. xuǎnzé jiāotōng fāngshì shí, yào tóngshí kǎolǜ shíjiān, fèiyong hé tiānqì, bù néng zhī kàn qízhōng yī gè tiáojiàn.",
+        "py": "shàngbān shíjiān dàolù bǐjiào yōngjǐ, chéngzuò dìtiě yǒushí gèng fāngbiàn. rúguǒ lùchéng bù yuǎn, yě kěyǐ qí chē huò bùxíng. xuǎnzé jiāotōng fāngshì shí, yào tóngshí kǎolǜ shíjiān, fèiyong hé tiānqì, bù néng zhī kàn qízhōng yí gè tiáojiàn.",
         "vi": "Vào giờ đi làm, đường phố khá đông nên đi tàu điện ngầm đôi khi thuận tiện hơn. Nếu quãng đường không xa, cũng có thể đi xe đạp hoặc đi bộ. Khi chọn phương tiện, cần cân nhắc thời gian, chi phí và thời tiết, không thể chỉ xem một điều kiện."
       },
       "recall": [
@@ -4511,7 +4511,7 @@
             [
               "小林",
               "最好不要，隔一段时间就起来活动一下。",
-              "zuì hǎo bù yào ， gé yī duàn shí jiān jiù qǐ lái huó dòng yī xià 。",
+              "zuì hǎo bù yào ， gé yí duàn shí jiān jiù qǐ lái huó dòng yí xià 。",
               "Tốt nhất là không, cách một khoảng thời gian hãy đứng dậy vận động."
             ]
           ],
@@ -5287,7 +5287,7 @@
       },
       "reading": {
         "title": "一次有计划的旅行",
-        "titlePinyin": "yī cì yǒu jìhuà de lǚxíng",
+        "titlePinyin": "yí cì yǒu jìhuà de lǚxíng",
         "zh": "出发前，我按照日程准备行李，查看车票和天气。到达景区以后，我们先参观博物馆，再去附近的公园。虽然行程比较紧，但是大家互相帮助，最后玩得很愉快。",
         "py": "chūfā qián, wǒ ànzhào rìchéng zhǔnbèi xíngli, chákàn chē piào hé tiānqì. dàodá jǐngqū yǐhòu, wǒmen xiān cānguān bówùguǎn, zài qù fùjìn de gōngyuán. suīrán xíngchéng bǐjiào jǐn, dànshì dàjiā hùxiāng bāngzhù, zuìhòu wán de hěn yúkuài.",
         "vi": "Trước khi khởi hành, tôi chuẩn bị hành lý theo lịch trình, kiểm tra vé xe và thời tiết. Sau khi đến khu tham quan, chúng tôi ghé bảo tàng trước rồi đến công viên gần đó. Tuy lịch trình khá dày nhưng mọi người giúp đỡ lẫn nhau và cuối cùng đều vui vẻ."
@@ -5850,7 +5850,7 @@
           "title": "把字句4",
           "note": "Câu 把 có trạng ngữ chỉ cách thức trước động từ; trạng ngữ làm rõ người nói muốn xử lý đối tượng như thế nào.",
           "zh": "请把文件认真检查一遍。",
-          "py": "qǐng bǎ wén jiàn rèn zhēn jiǎn chá yī biàn 。",
+          "py": "qǐng bǎ wén jiàn rèn zhēn jiǎn chá yí biàn 。",
           "vi": "Hãy kiểm tra tài liệu một lượt cho kỹ.",
           "notePinyin": "",
           "titlePinyin": "bǎ zì jù 4"
@@ -5986,7 +5986,7 @@
             [
               "王明",
               "我会找时间好好谈一谈。",
-              "wǒ huì zhǎo shí jiān hǎo hǎo tán yī tán 。",
+              "wǒ huì zhǎo shí jiān hǎo hǎo tán yì tán 。",
               "Tôi sẽ tìm thời gian nói chuyện tử tế."
             ],
             [
@@ -6072,7 +6072,7 @@
           [
             "wǒ de shēnqǐng bèi xuéxiào pīzhǔn le.",
             "lǎoshī biǎoyáng xiǎo lǐ huídá de hǎo.",
-            "qǐng bǎ wénjiàn rènzhēn jiǎnchá yī biàn."
+            "qǐng bǎ wénjiàn rènzhēn jiǎnchá yí biàn."
           ],
           "bǎ zì jù"
         ],
@@ -6568,7 +6568,7 @@
           "缺",
           "Từ trọng tâm: sự thiếu. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "我们还缺一些清洁工具。",
-          "wǒ men hái quē yī xiē qīng jié gōng jù 。",
+          "wǒ men hái quē yì xiē qīng jié gōng jù 。",
           "Chúng tôi vẫn còn thiếu một ít dụng cụ vệ sinh."
         ]
       ],
@@ -6631,10 +6631,10 @@
           "title": "一边……一边……",
           "note": "Hai hành động diễn ra đồng thời, thường do cùng một chủ thể thực hiện.",
           "zh": "她一边记录一边提问。",
-          "py": "tā yī biān jì lù yī biān tí wèn 。",
+          "py": "tā yì biān jì lù yì biān tí wèn 。",
           "vi": "Cô ấy vừa ghi chép vừa đặt câu hỏi.",
           "notePinyin": "",
-          "titlePinyin": "yī biān …… yī biān ……"
+          "titlePinyin": "yì biān …… yì biān ……"
         }
       ],
       "dialogues": [
@@ -6722,7 +6722,7 @@
             [
               "陈经理",
               "准备一些清洁工具就够了。",
-              "zhǔn bèi yī xiē qīng jié gōng jù jiù gòu le 。",
+              "zhǔn bèi yì xiē qīng jié gōng jù jiù gòu le 。",
               "Chuẩn bị một ít dụng cụ vệ sinh là đủ."
             ]
           ],
@@ -8004,7 +8004,7 @@
           "体重",
           "Từ trọng tâm: trọng lượng cơ thể. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "他每天运动，体重下降了一些。",
-          "tā měi tiān yùn dòng ， tǐzhòng xià jiàng le yī xiē 。",
+          "tā měi tiān yùn dòng ， tǐzhòng xià jiàng le yì xiē 。",
           "Anh ấy vận động mỗi ngày, cân nặng giảm đi một chút."
         ],
         [
@@ -8018,7 +8018,7 @@
           "条件",
           "Từ trọng tâm: điều kiện. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "参加比赛需要满足一些条件。",
-          "cān jiā bǐ sài xū yào mǎn zú yī xiē tiáojiàn 。",
+          "cān jiā bǐ sài xū yào mǎn zú yì xiē tiáojiàn 。",
           "Tham gia cuộc thi cần đáp ứng một số điều kiện."
         ]
       ],
@@ -8089,7 +8089,7 @@
             [
               "小周",
               "你在网上看到一条消息，会马上转发吗？",
-              "nǐ zài wǎng shàng kàn dào yī tiáo xiāo xī ， huì mǎ shàng zhuǎn fā ma ？",
+              "nǐ zài wǎng shàng kàn dào yì tiáo xiāo xī ， huì mǎ shàng zhuǎn fā ma ？",
               "Bạn thấy một tin trên mạng, có chuyển tiếp ngay không?"
             ],
             [
@@ -8119,7 +8119,7 @@
             [
               "王明",
               "经理，网上有一条关于公司的假消息。",
-              "jīng lǐ ， wǎng shàng yǒu yī tiáo guān yú gōng sī de jiǎ xiāo xī 。",
+              "jīng lǐ ， wǎng shàng yǒu yì tiáo guān yú gōng sī de jiǎ xiāo xī 。",
               "Giám đốc, trên mạng có một tin giả về công ty."
             ],
             [
@@ -8917,7 +8917,7 @@
         "title": "工作还是继续学习",
         "titlePinyin": "gōngzuò háishi jìxù xuéxí",
         "zh": "毕业以后，有人选择工作，有人决定继续学习。做决定以前，应该了解自己的兴趣、条件和长远目标。与其匆忙选择，不如比较不同机会，再考虑哪一种安排更适合自己。",
-        "py": "bìyè yǐhòu, yǒu rénxuǎn zé gōngzuò, yǒu rén juédìng jìxù xuéxí. zuò juédìng yǐqián, yīnggāi liǎojiě zìjǐ de xìngqù, tiáojiàn hé chángyuǎn mùbiāo. yǔqí cōngmáng xuǎnzé, bùrú bǐjiào bù tóng jīhuì, zài kǎolǜ nǎ yī zhǒng ānpái gèng shìhé zìjǐ.",
+        "py": "bìyè yǐhòu, yǒu rénxuǎn zé gōngzuò, yǒu rén juédìng jìxù xuéxí. zuò juédìng yǐqián, yīnggāi liǎojiě zìjǐ de xìngqù, tiáojiàn hé chángyuǎn mùbiāo. yǔqí cōngmáng xuǎnzé, bùrú bǐjiào bù tóng jīhuì, zài kǎolǜ nǎ yì zhǒng ānpái gèng shìhé zìjǐ.",
         "vi": "Sau khi tốt nghiệp, có người chọn đi làm, có người tiếp tục học. Trước khi quyết định, nên tìm hiểu sở thích, điều kiện và mục tiêu lâu dài. Thay vì lựa chọn vội vàng, tốt hơn nên so sánh các cơ hội rồi cân nhắc phương án phù hợp."
       },
       "recall": [
@@ -8973,7 +8973,7 @@
           [
             "wǒ nìngkě shǎo xiūxi, yě bù dānwu jìndù.",
             "yǔqí děngdài, bùrú zhǔdòng liánxì.",
-            "wǒ tóngyì, zhī búguò xūyào yī diǎn shíjiān."
+            "wǒ tóngyì, zhī búguò xūyào yì diǎn shíjiān."
           ],
           "yǔqí · bùrú"
         ],
@@ -9525,7 +9525,7 @@
           "title": "专用名量词",
           "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
-          "py": "yī dǎ pí jiǔ fàng zài zhuō shàng 。",
+          "py": "yì dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "Một tá bia được đặt trên bàn.",
           "titlePinyin": "zhuān yòng míng liàng cí"
         }
@@ -10177,7 +10177,7 @@
           "正式",
           "Từ trọng tâm: trang trọng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "这是一份正式的通知。",
-          "zhè shì yī fèn zhèngshì de tōng zhī 。",
+          "zhè shì yí fèn zhèngshì de tōng zhī 。",
           "Đây là một thông báo chính thức."
         ],
         [
@@ -10200,7 +10200,7 @@
           "title": "借用名量词",
           "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "桌子上放着一盒茶。",
-          "py": "zhuō zi shàng fàng zhe yī hé chá 。",
+          "py": "zhuō zi shàng fàng zhe yì hé chá 。",
           "vi": "Trên bàn đặt một hộp trà.",
           "titlePinyin": "jiè yòng míng liàng cí"
         },
@@ -10332,7 +10332,7 @@
             [
               "小林",
               "那下一步你有什么计划？",
-              "nà xià yī bù nǐ yǒu shén me jì huà ？",
+              "nà xià yí bù nǐ yǒu shén me jì huà ？",
               "Vậy bước tiếp theo bạn có kế hoạch gì?"
             ],
             [
@@ -10362,7 +10362,7 @@
         "title": "总结经验并设定新目标",
         "titlePinyin": "zǒngjié jīngyàn bìng shèdìng xīn mùbiāo",
         "zh": "完成一个阶段的工作后，我会总结经验，找出不足。根据同事和客户的反馈，我再调整方法，设定新的目标。只要保持学习并认真行动，就能不断进步。",
-        "py": "wánchéng yī gè jiēduàn de gōngzuò hòu, wǒ huì zǒngjié jīngyàn, zhǎo chū bùzú. gēnjù tóngshì hé kèhù de fǎnkuì, wǒ zài tiáozhěng fāngfǎ, shèdìng xīn de mùbiāo. zhǐyào bǎochí xuéxí bìng rènzhēn xíngdòng, jiù néng búduàn jìnbù.",
+        "py": "wánchéng yí gè jiēduàn de gōngzuò hòu, wǒ huì zǒngjié jīngyàn, zhǎo chū bùzú. gēnjù tóngshì hé kèhù de fǎnkuì, wǒ zài tiáozhěng fāngfǎ, shèdìng xīn de mùbiāo. zhǐyào bǎochí xuéxí bìng rènzhēn xíngdòng, jiù néng búduàn jìnbù.",
         "vi": "Sau khi hoàn thành một giai đoạn công việc, tôi tổng kết kinh nghiệm và tìm ra điểm thiếu sót. Dựa trên phản hồi của đồng nghiệp và khách hàng, tôi điều chỉnh phương pháp rồi đặt mục tiêu mới. Chỉ cần tiếp tục học hỏi và hành động nghiêm túc, chúng ta sẽ tiến bộ."
       },
       "recall": [
@@ -10418,7 +10418,7 @@
           [
             "wǒmen qù guò sān tàng běi jīng.",
             "jīntiān bǐ zuótiān gèngjiā fāngbiàn.",
-            "zhuōzi shàng fàng zhe yī hé chá."
+            "zhuōzi shàng fàng zhe yì hé chá."
           ],
           "jièyòng míng liáng cí"
         ],

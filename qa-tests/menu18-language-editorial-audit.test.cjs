@@ -79,11 +79,30 @@ test('HSK 2 and HSK 4 polyphonic pinyin corrections stay applied', () => {
   assert.equal(word(hsk4, '商量')[2], 'shāngliang');
 });
 
+test('HSK 2/4/5 numeral 一 uses tone sandhi in audited examples', () => {
+  assert.ok(lesson(hsk2, 3).listening.py.includes('yì zhāng dì tú'));
+  assert.ok(lesson(hsk2, 3).listening.py.includes('yì běn shū'));
+  assert.ok(lesson(hsk2, 5).dialogues[0].lines[0][2].includes('dì yī cì'));
+  assert.ok(lesson(hsk4, 1).reading.py.includes('yí bù yí bù'));
+  assert.ok(lesson(hsk4, 1).dialogues[1].lines[1][2].includes('yí biàn'));
+  assert.ok(lesson(hsk4, 8).reading.titlePinyin.includes('yí cì'));
+  assert.ok(lesson(hsk5, 1).reading.py.includes('yì zhǒng kě xíng'));
+});
+
+test('HSK 7-9 fixed-yi words keep first tone', () => {
+  assert.ok(lesson(hsk79, 2).reading.py.includes('tóng yī zǔ shù zì'));
+  assert.ok(lesson(hsk79, 2).reading.py.includes('dì yī jiàn'));
+  assert.ok(lesson(hsk79, 9).dialogues[0].lines[2][2].includes('yī bān liǎng diǎn'));
+  assert.ok(lesson(hsk79, 13).reading.py.includes('wéi yī shǒu duàn'));
+  assert.ok(lesson(hsk79, 22).listening.py.includes('tǒng yī píng tái'));
+  assert.ok(lesson(hsk79, 40).reading.py.includes('dān yī yì fǎ'));
+});
+
 test('HSK 4 adverbial 地 is de while noun 地 stays dì', () => {
   const patient = lesson(hsk4, 3).grammar.find(item => item.zh === '他认真而耐心地解释。');
   const focused = lesson(hsk4, 4).grammar.find(item => item.zh === '他一心一意地准备考试。');
   assert.ok(patient.py.includes('nài xīn de'));
-  assert.ok(focused.py.includes('yí yì de'));
+  assert.ok(focused.py.includes('yì xīn yí yì de'));
   assert.ok(lesson(hsk4, 6).listening.py.includes('dì tiě'));
   assert.ok(lesson(hsk4, 2).dialogues[0].lines[2][2].includes('dì zhǐ'));
 });
@@ -182,8 +201,8 @@ test('Grammar bank text and pinyin stay aligned in audited examples', () => {
     [295, '冰激凌', 'bīngjīlíng', null],
     [441, '把钱还给我', 'bǎ qián huán gěi wǒ', null],
     [462, '免不了会遇到', 'miǎn bù liǎo', null],
-    [467, '一幢两层高', 'yì zhuàng liǎng céng', null],
-    [467, '谈一宗生意', 'tán yī zōng shēngyì', null],
+    [467, '一幢两层高', 'yí zhuàng liǎng céng', null],
+    [467, '谈一宗生意', 'tán yì zōng shēngyì', null],
     [475, '绝不会干这种傻事', 'gàn zhè zhǒng shǎ shì', null],
     [180, '首都北京', 'Shǒudū Běijīng, tā yí ge rén, wǒmen xuésheng.', 'Thủ đô Bắc Kinh, cô ấy một mình, chúng tôi học sinh.'],
     [252, '计划学习一年', 'jìhuà xuéxí yì nián', null],
@@ -196,6 +215,40 @@ test('Grammar bank text and pinyin stay aligned in audited examples', () => {
     assert.ok(item, `${id}: ${zh}`);
     assert.ok(item.pinyin.includes(pinyin), `${id}: ${pinyin}`);
     if (vi) assert.equal(item.vi, vi, `${id}: ${zh}`);
+  }
+});
+
+test('Grammar bank 一 follows the documented sandhi convention', () => {
+  const example = (id, zh) => grammar(id).examples.find(item => item.zh.includes(zh));
+  const checks = [
+    [462, '一步跨进', 'yí bù kuà jìn'],
+    [462, '一开始', 'Yì kāishǐ'],
+    [462, '一下子', 'yí xiàzi'],
+    [462, '进一步', 'jìnyíbù'],
+    [462, '一顿数落', 'yí dùn'],
+    [462, '一种张弛有度', 'yì zhǒng'],
+    [462, '一个更华丽', 'yí gè'],
+    [467, '一截木头', 'yì jié'],
+    [467, '一幢两层高', 'yí zhuàng'],
+    [467, '每一宗案件', 'měi yì zōng'],
+    [467, '谈一宗生意', 'tán yì zōng'],
+    [470, '修筑一条', 'yì tiáo'],
+    [470, '一个人极力反对', 'yí gè rén'],
+    [470, '思考一下', 'yí xià'],
+    [470, '一座通高', 'yí zuò'],
+    [476, '慢一拍', 'yì pāi'],
+    [476, '一桩伤心', 'yì zhuāng'],
+    [476, '丝毫不感兴趣', 'yì sīháo'],
+    [476, '如人间仙境一般', 'yībān'],
+    [476, '一分未得', 'yì fēn'],
+    [476, '最长的一次', 'yí cì'],
+    [476, '一两个小时', 'yì liǎng gè'],
+    [470, '当他们第一次', 'dì yī']
+  ];
+  for (const [id, zh, pinyin] of checks) {
+    const item = example(id, zh);
+    assert.ok(item, `${id}: ${zh}`);
+    assert.ok(item.pinyin.includes(pinyin), `${id}: ${pinyin}`);
   }
 });
 

@@ -299,6 +299,18 @@ def is_adverbial_de(text, index):
     return any(head.endswith(item) for item in DE_HEADS)
 
 
+# These words contain 一 as a fixed morpheme read yī, not a numeral that takes
+# tone sandhi before the following syllable (第一, 同一, 统一, 唯一, 单一, 一般).
+YI_FIXED_PREV = set('第同统唯单逐纯归合均专一')
+YI_FIXED_NEXT = set('一般斑')
+
+
+def is_fixed_yi(chars, index):
+    previous = chars[index - 1] if index else ''
+    following = chars[index + 1] if index + 1 < len(chars) else ''
+    return previous in YI_FIXED_PREV or following in YI_FIXED_NEXT
+
+
 NEUTRAL_WORDS = {
     '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
     '商量': 'shāng liang', '明白': 'míng bai', '东西': 'dōng xi', '朋友': 'péng you',
@@ -312,6 +324,7 @@ NEUTRAL_WORDS = {
 PHRASE_PINYIN = {
     '工作坊': 'gōng zuò fāng',
     '一场': 'yì chǎng',
+    '一幢': 'yí zhuàng',
     '相关': 'xiāng guān',
     '给水': 'gěi shuǐ',
     '框架': 'kuàng jià',
@@ -350,7 +363,9 @@ def build_pinyin(text, overrides=None):
         tone = syllable_tone(following)
         if char == '不' and tone == 4:
             flat[index] = 'bú'
-        if char == '一' and flat[index] == 'yī' and tone:
+        if char == '一' and is_fixed_yi(chars, index):
+            flat[index] = 'yī'
+        elif char == '一' and flat[index] == 'yī' and tone:
             flat[index] = 'yí' if tone == 4 else 'yì'
     for index, char in enumerate(chars):
         before = ''.join(chars[max(0, index - 1):index + 1])

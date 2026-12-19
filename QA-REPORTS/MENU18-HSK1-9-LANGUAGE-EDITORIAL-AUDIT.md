@@ -10,6 +10,8 @@
 - Phiên bản ứng dụng: giữ nguyên **V43.0**. Menu 18 không có phiên bản riêng.
 - Ngoài phạm vi: không thiết kế lại giao diện, không đổi schema Supabase, không đổi dữ liệu CTI gốc, không triển khai production.
 
+> **Cập nhật sau review PR #139:** các mục P1/P2/P3 được nêu trong `FINAL-REVIEW-PR139.md` đã được xử lý hoặc phân loại lại. Bổ sung 180 trường Pinyin (221 âm tiết `一`) ở HSK 2/4/5/7–9 và 24 ví dụ ngân hàng ngữ pháp; thêm kiểm thử hồi quy. Bộ QA hiện có **390 pass / 0 fail**, Python Pinyin **11/11 PASS**, validator HSK 7–9 **PASS**. Chi tiết ở mục 13.
+
 ## 1. Tổng quan HSK 1–9
 
 | Cấp/nhóm | Bài | Vị trí từ vựng | Cấu trúc ngữ pháp | Đoạn hội thoại | Lượt lời | Quiz | Bài nghe |
@@ -148,7 +150,7 @@ Các ID trên nằm trong dữ liệu hiển thị dùng chung với Menu 1.3. �
 - Ngân hàng ngữ pháp: kiểm tra nhanh 1.868 ví dụ; 369 chuỗi có số âm tiết bằng số chữ Hán đều khớp, không phát hiện mismatch mới. Đợt kiểm toán trước ghi nhận 1.861 chuỗi aligned/14 cờ; các cờ còn lại chủ yếu do dấu lược `……`, tách âm tiết hoặc tên riêng, không phải lỗi nghĩa.
 - JSON của tất cả file đã sửa parse thành công; `node --check menu18-hsk-course.js` thành công; `git diff --check` sạch.
 - Validator HSK 7–9: `RESULT: PASS` (còn 2 warning metadata ở bài 31).
-- Toàn bộ bộ QA: **387 pass / 0 fail**.
+- Toàn bộ bộ QA: **390 pass / 0 fail**.
 - Giao diện: Playwright ở 390×844, 768×1024, 1366×768, 1920×1080 — không tràn ngang; HSK 1 bài 1 có 12 thẻ từ, 30 nút loa, 18 nút luyện viết, 12 nút Hỏi AI, 5 quiz, 1 bài nghe, 11 phần điều hướng, nút quay lại; C2 bài 16 có 124 thẻ từ, 5 quiz, 1 bài nghe, 14 phần, nút quay lại; không có lỗi console.
 
 ## 8. Nội dung cần người bản ngữ hoặc giáo viên kiểm tra
@@ -165,9 +167,9 @@ Các ID trên nằm trong dữ liệu hiển thị dùng chung với Menu 1.3. �
 |---|---|
 | Parse JSON tất cả file đã sửa | PASS |
 | `node --check menu18-hsk-course.js` | PASS |
-| `python3 -m unittest scripts/test_build_pinyin.py` | 8/8 PASS |
+| `python3 -m unittest scripts/test_build_pinyin.py` | 11/11 PASS |
 | `python3 scripts/validate_hsk7_9_lessons.py` | PASS (2 warning metadata) |
-| `node --test qa-tests/*.test.cjs` | 387 pass / 0 fail |
+| `node --test qa-tests/*.test.cjs` | 390 pass / 0 fail |
 | `git diff --check` | PASS |
 | Playwright responsive 4 kích thước | PASS, overflow = 0 |
 | Console error khi mở HSK 1 bài 1 | 0 |
@@ -193,6 +195,86 @@ Các ID trên nằm trong dữ liệu hiển thị dùng chung với Menu 1.3. �
 
 ## 12. Kết luận
 
-Đợt kiểm toán đã rà soát đủ 135 bài HSK 1–9 ở mức cấu trúc, dữ liệu và các điểm ngôn ngữ trọng yếu; sửa các lỗi P1 đã xác minh về đáp án, Pinyin, gloss và ngữ pháp; không làm mất dữ liệu, không đổi ID CTI, không đổi V43.0 và không ảnh hưởng các menu khác ngoài các ID ngữ pháp dùng chung đã nêu. Toàn bộ 387 test QA, validator HSK 7–9, kiểm tra JSON/JavaScript và kiểm tra responsive đều đạt.
+Đợt kiểm toán đã rà soát đủ 135 bài HSK 1–9 ở mức cấu trúc, dữ liệu và các điểm ngôn ngữ trọng yếu; sửa các lỗi P1 đã xác minh về đáp án, Pinyin, gloss và ngữ pháp; không làm mất dữ liệu, không đổi ID CTI, không đổi V43.0 và không ảnh hưởng các menu khác ngoài các ID ngữ pháp dùng chung đã nêu. Toàn bộ 390 test QA, validator HSK 7–9, kiểm tra JSON/JavaScript và kiểm tra responsive đều đạt.
 
 Chất lượng giáo trình sau kiểm toán: **tốt hơn rõ rệt ở tính nhất quán đáp án, Pinyin đa âm tự, gloss từ vựng và hướng dẫn tiếng Việt**. Tuy nhiên, đây chưa phải xác minh native toàn bộ; các mục trong backlog và phần “cần người bản ngữ kiểm tra” phải được xử lý trước khi tuyên bố giáo trình đạt chuẩn xuất bản cuối cùng.
+
+## 13. Cập nhật khắc phục sau review PR #139
+
+### 13.1. Phạm vi và trạng thái
+
+- Review gốc: `FINAL-REVIEW-PR139.md`, verdict **REQUEST CHANGES**, head `8221cc881db4af3cf7c16d0bef1cc0c8f761ae59`, base `origin/main` @ `39eb474`.
+- Đã xử lý 3 phát hiện P1 (F-01, F-02, F-03) và 2 phát hiện P2 (F-04, F-05); F-06 được xác minh là metadata không hiển thị; F-07 giữ nguyên là giới hạn chưa xác minh native/audio.
+- Không đổi V43.0, không đổi ID CTI/ngữ pháp, không xóa bài, không đổi số lượng từ vựng, không sửa dữ liệu CTI gốc, không thay đổi schema hay production.
+
+### 13.2. Quy ước Pinyin cho `一`
+
+Đã chọn quy ước thống nhất cho giáo trình:
+
+1. `一` là số từ/định lượng từ: ghi **biến điệu theo thanh của âm tiết kế tiếp** — `yí` trước thanh 4, `yì` trước thanh 1/2/3.
+2. `一` là hình vị cố định đọc `yī`: `第一`, `同一`, `统一`, `唯一`, `单一`, `一般`, `一一`, `逐一`, `不一`, `划一`, `纯一`, `归一`, `合一`, `均一`, `专一`.
+3. Không đổi các từ không phải `一` như `医生 yīshēng`, `衣服 yīfu`, `依赖 yīlài`, `医疗 yīliáo`, `依据 yījù`, `一线 yīxiàn`, `统一 tǒngyī`, `单一 dānyī`, `不一致 bù yīzhì`.
+
+Quy ước này được khóa bằng test ở `scripts/test_build_pinyin.py` và `qa-tests/menu18-language-editorial-audit.test.cjs`.
+
+### 13.3. P1 đã sửa
+
+| Mã | Nội dung | Cách sửa | Bằng chứng |
+|---|---|---|---|
+| F-01 | `build_pinyin()` áp biến điệu `一` cho cả hình vị cố định, sinh `dì yì`, `tóng yì`, `tǒng yì`, `yì bān` | Thêm `is_fixed_yi()` và danh sách hình vị cố định; `一` cố định luôn trả `yī` | `scripts/build_hsk7_9_course.py`; test `test_fixed_yi_words_keep_first_tone` |
+| F-02 | `地` trạng ngữ bị đọc `dì` | Giữ quy tắc `is_adverbial_de()`; dữ liệu HSK 4 dùng `de`, test khóa `nài xīn de`, `yì xīn yí yì de` | `qa-tests/menu18-language-editorial-audit.test.cjs` |
+| F-03 | Test khóa Pinyin sai (`yí yì de`, `yì zhuàng`, `yī zōng`) | Sửa kỳ vọng đúng và thêm test cho `一` số từ/hình vị cố định | 390 Node test pass; 11 Python test pass |
+
+### 13.4. P2 đã sửa
+
+- **HSK 2/4/5:** chuẩn hóa 82 trường Pinyin (92 âm tiết `一`) trong bài đọc, bài nghe, hội thoại, ngữ pháp, phát âm, quiz, recall và tiêu đề. Ví dụ: `一张 → yì zhāng`, `一本 → yì běn`, `一遍 → yí biàn`, `一步一步 → yí bù yí bù`, `一种 → yì zhǒng`, `第一次 → dì yī cì`.
+- **HSK 7–9:** rebuild từ nguồn với 74 trường Pinyin (104 âm tiết `一`) được sửa; các dạng `第一`, `同一`, `统一`, `唯一`, `单一`, `一般`, `一一` đều giữ `yī`.
+- **Ngân hàng ngữ pháp:** sửa 24 ví dụ trong 27 bản ghi đã kiểm toán, gồm `一幢 → yí zhuàng`, `一宗 → yì zōng`, `一顿 → yí dùn`, `一种 → yì zhǒng`, `一丝毫 → yì sīháo`, `一般 → yībān`, `第一 → dì yī`.
+- Tổng cộng: **180 trường Pinyin, 221 âm tiết `一`**; không có thay đổi nào ngoài trường Pinyin (đã kiểm tra token-level diff).
+
+### 13.5. P3 và backlog
+
+| Mục | Trạng thái | Ghi chú |
+|---|---|---|
+| F-05 — template giải thích HSK 5 | Chấp nhận có kiểm soát | Nội dung đúng, có hướng dẫn tiếng Việt; không thay bằng giải thích dài hơn khi chưa có căn cứ native |
+| F-06 — keyWords `派别`, `格格不入` bài 31 | Đã xác minh | Chỉ là metadata, không hiển thị; validator warning được giữ, không sửa dữ liệu bài |
+| F-07 — native/audio | Chưa xác minh | Không tuyên bố đã được người bản ngữ duyệt hoặc audio đạt chuẩn |
+| Viết hoa Pinyin sau dấu câu | Backlog P3 | Cần quy tắc biên tập thống nhất, không sửa hàng loạt trong đợt này |
+| `还是 háishì`, `多少 duōshǎo`, `值得 zhíde` | Backlog P3 | Cách đọc kỹ lưỡng, không sai nghĩa; cần quyết định native |
+| Tên miền từ chuyên đề HSK 7–9 | Backlog P3 | Khác nhãn trình bày, không ảnh hưởng nghĩa |
+
+### 13.6. Kiểm thử sau khắc phục
+
+| Kiểm tra | Kết quả |
+|---|---|
+| `node --test qa-tests/*.test.cjs` | **390 pass / 0 fail** |
+| `python3 -m unittest scripts/test_build_pinyin.py` | **11/11 PASS** |
+| `python3 scripts/validate_hsk7_9_lessons.py` | **PASS** (2 warning metadata bài 31) |
+| JSON parse toàn bộ file đã sửa | PASS |
+| `node --check menu18-hsk-course.js` | PASS |
+| `node --check hsk-grammar-browser.js` | PASS |
+| `git diff --check` | PASS |
+| Token-level diff HSK 1–6 | Chỉ thay đổi âm tiết `一`; không đổi chữ Hán/ID/nghĩa |
+| Token-level diff HSK 7–9 | 104 thay đổi `yí/yì → yī`, đúng các từ cố định |
+| Playwright responsive | Giữ kết quả đợt trước; không đổi UI/CSS trong đợt này |
+
+### 13.7. File thay đổi trong đợt khắc phục
+
+- `scripts/build_hsk7_9_course.py` — quy tắc `一` cố định, `一幢`.
+- `scripts/test_build_pinyin.py` — 3 nhóm test mới.
+- `qa-tests/menu18-language-editorial-audit.test.cjs` — sửa kỳ vọng sai, thêm test HSK 2/4/5, HSK 7–9, grammar bank.
+- `data/hsk2-course-lessons.json`, `data/hsk4-course-lessons.json`, `data/hsk5-course-lessons.json` — Pinyin `一`.
+- `data/hsk7-9-course-lessons.json` — rebuild Pinyin từ nguồn.
+- `data/menu1-grammar-593-vi.json` — 24 ví dụ Pinyin.
+- `QA-REPORTS/MENU18-HSK1-9-LANGUAGE-EDITORIAL-AUDIT.md` — mục 13 này.
+- `QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md` — báo cáo bàn giao cuối.
+
+### 13.8. Merge, CI và triển khai
+
+- Đã fetch `origin/main`; `origin/main` vẫn ở `39eb474`, là merge-base của nhánh. Merge `origin/main` sẽ là **Already up to date**, không tạo merge commit giả.
+- CI sẽ được kiểm tra trên head mới sau khi push. Không merge PR, không deploy production trong đợt này; trạng thái production không được tuyên bố là đã thay đổi.
+- Nếu CI đỏ, phải xử lý trước khi báo hoàn tất.
+
+### 13.9. Kết luận cập nhật
+
+Các lỗi P1 đã xác minh đã được sửa và khóa bằng test. Quy ước `一` đã được định nghĩa rõ, áp dụng cho toàn bộ văn bản HSK 1–6 và dữ liệu HSK 7–9, đồng thời sửa các ví dụ ngân hàng ngữ pháp cùng loại. Không có thay đổi dữ liệu CTI gốc, ID, số lượng bài/từ vựng hoặc V43.0. Giới hạn còn lại là xác minh native/audio và các mục P3 backlog; báo cáo không tuyên bố các mục đó đã hoàn tất.
