@@ -312,11 +312,11 @@
   "vi": "Phòng quản lý mạng thành phố hôm qua thông báo: một tin “siêu thị nọ phát hiện vấn đề trong thực phẩm” bị chuyển tiếp tám mươi nghìn lần trong hai ngày, qua kiểm nghiệm là thông tin không đúng. Người đăng đã xóa nội dung và xin lỗi công khai. Cơ quan này nhắc trước khi chuyển tiếp nên xem nguồn tin, không lan truyền lần hai với tin không kiểm chứng được. Phía nền tảng cho biết đã áp dụng biện pháp hạn chế với tài khoản liên quan và đưa chức năng ghi nguồn vào sử dụng.",
   "question": "Cơ quan quản lý mạng nhắc gì trước khi chuyển tiếp?",
   "options": [
-   "Xem nguồn tin",
    "Chuyển tiếp nhanh hơn",
+   "Xem nguồn tin",
    "Liên hệ luật sư"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu rõ: trước khi chuyển tiếp phải xem nguồn, không lan truyền tin không kiểm chứng được."
  },
  "reading": {
@@ -370,21 +370,21 @@
   [
    "Tác giả nói môi trường thông tin thưởng cho điều gì?",
    [
-    "Tốc độ",
     "Độ chính xác",
+    "Tốc độ",
     "Độ sâu"
    ],
-   0,
+   1,
    "Người chuyển tiếp nhanh được chú ý."
   ],
   [
    "Mục tiêu của kiểm chứng là gì?",
    [
-    "Đưa sự thật then chốt đến mức đủ để hành động",
     "Truy vấn vô hạn",
-    "Trì hoãn phát hành"
+    "Trì hoãn phát hành",
+    "Đưa sự thật then chốt đến mức đủ để hành động"
    ],
-   0,
+   2,
    "Bài đọc nêu rõ tiêu chí “đủ để hành động”."
   ],
   [

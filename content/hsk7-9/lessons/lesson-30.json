@@ -318,11 +318,11 @@
   "vi": "Sở giao thông thành phố tổ chức điều trần về quản lý xe máy ở khu trung tâm, người tham dự gồm đại diện người đi làm, doanh nghiệp giao hàng, chuyên gia an toàn giao thông và tổ chức người khuyết tật. Sở cho biết ý kiến điều trần sẽ được trả lời từng mục, và công bố phương án cuối cùng trong một tháng. Sở cũng cho biết biên bản điều trần sẽ công khai toàn văn, người dân có thể tra trên trang chính thức và tiếp tục gửi ý kiến.",
   "question": "Sở giao thông cam kết gì?",
   "options": [
-   "Trả lời từng ý kiến và công bố phương án trong một tháng",
    "Tổ chức thêm ba cuộc họp",
-   "Hoãn vô thời hạn"
+   "Hoãn vô thời hạn",
+   "Trả lời từng ý kiến và công bố phương án trong một tháng"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: trả lời từng mục và công bố phương án cuối cùng trong một tháng."
  },
  "reading": {
@@ -356,21 +356,21 @@
   [
    "Thất bại phổ biến nhất của phân tích tình huống là gì?",
    [
-    "Có kết luận trước rồi chọn tài liệu",
     "Viết quá ngắn",
+    "Có kết luận trước rồi chọn tài liệu",
     "Thiếu số liệu"
    ],
-   0,
+   1,
    "Bài đọc mở đầu bằng lỗi này."
   ],
   [
    "Cửa thứ nhất yêu cầu tách điều gì?",
    [
-    "“Đã xảy ra gì” và “nên làm gì”",
     "Đúng và sai",
-    "Cũ và mới"
+    "Cũ và mới",
+    "“Đã xảy ra gì” và “nên làm gì”"
    ],
-   0,
+   2,
    "Bài đọc nêu rõ."
   ],
   [
@@ -386,21 +386,21 @@
   [
    "Phân tích tình huống rèn luyện điều gì?",
    [
-    "Tiết chế việc vội thắng",
     "Tốc độ viết",
+    "Tiết chế việc vội thắng",
     "Khả năng ghi nhớ"
    ],
-   0,
+   1,
    "Câu kết nêu rõ."
   ],
   [
    "Điền từ: 直到你习惯在结论后面加上那句“___”。",
    [
-    "如果……就……",
     "总之",
-    "毫无疑问"
+    "毫无疑问",
+    "如果……就……"
    ],
-   0,
+   2,
    "Câu kết của bài đọc."
   ]
  ],

@@ -94,12 +94,12 @@
      "usage": "所谓……，就是…… định nghĩa: cái gọi là… chính là…",
      "error": "Không dùng 所谓 để khẳng định chắc chắn khi chưa giải thích; cần vế 就是.",
      "zh": "所谓绒面涂料，就是视觉效果一流，又不会引发眩晕，触感柔软而有弹性的新型装饰材料。",
-     "py": "Suǒwèi róngmiàn túliào, jiùshì shìjué xiàoguǒ yìliú, yòu bú huì yǐnqǐ xuànyūn, chùgǎn róngruǎn ér yǒu tánxìng de xīnxíng zhuāngshì cáiliào.",
+     "py": "Suǒwèi róngmiàn túliào, jiùshì shìjué xiàoguǒ yìliú, yòu bú huì yǐnfā xuànyūn, chùgǎn róngruǎn ér yǒu tánxìng de xīnxíng zhuāngshì cáiliào.",
      "vi": "Cái gọi là sơn nhung mặt chính là loại vật liệu trang trí mới hiệu quả thị giác xuất sắc, lại không gây chóng mặt, cảm giác sờ mềm mại mà có đàn tính.",
      "examples": [
       {
        "zh": "所谓绒面涂料，就是视觉效果一流，又不会引发眩晕，触感柔软而有弹性的新型装饰材料。",
-       "py": "Suǒwèi róngmiàn túliào, jiùshì shìjué xiàoguǒ yìliú, yòu bú huì yǐnqǐ xuànyūn, chùgǎn róngruǎn ér yǒu tánxìng de xīnxíng zhuāngshì cáiliào.",
+       "py": "Suǒwèi róngmiàn túliào, jiùshì shìjué xiàoguǒ yìliú, yòu bú huì yǐnfā xuànyūn, chùgǎn róngruǎn ér yǒu tánxìng de xīnxíng zhuāngshì cáiliào.",
        "vi": "Cái gọi là sơn nhung mặt chính là loại vật liệu trang trí mới hiệu quả thị giác xuất sắc, lại không gây chóng mặt, cảm giác sờ mềm mại mà có đàn tính."
       },
       {
@@ -118,12 +118,12 @@
      "usage": "换句话说 diễn đạt lại ý vừa nói theo cách khác, thường đơn giản hơn.",
      "error": "Không dùng khi ý mới khác hẳn; đây là diễn đạt lại, không phải thêm ý.",
      "zh": "喀什绝大多数人口是维吾尔族，汉族仅占10%。换句话说，10个人里只有一个是汉族人。",
-     "py": "Kā shén jué dà duō shù rén kǒu shì wéi wú ěr zú， hàn zú jǐn zhàn 10 %。 huàn jù huà shuō， 10 gè rén lǐ zhǐ yǒu yí gè shì hàn zú rén。",
+     "py": "Kā shí jué dà duō shù rén kǒu shì wéi wú ěr zú， hàn zú jǐn zhàn 10 %。 huàn jù huà shuō， 10 gè rén lǐ zhǐ yǒu yí gè shì hàn zú rén。",
      "vi": "Cư dân ở Kashi phần lớn là người Duy Ngô Nhĩ, người Hán chỉ chiếm 10%. Nói cách khác, trong mười người chỉ có một người là người Hán.",
      "examples": [
       {
        "zh": "喀什绝大多数人口是维吾尔族，汉族仅占10%。换句话说，10个人里只有一个是汉族人。",
-       "py": "Kā shén jué dà duō shù rén kǒu shì wéi wú ěr zú， hàn zú jǐn zhàn 10 %。 huàn jù huà shuō， 10 gè rén lǐ zhǐ yǒu yí gè shì hàn zú rén。",
+       "py": "Kā shí jué dà duō shù rén kǒu shì wéi wú ěr zú， hàn zú jǐn zhàn 10 %。 huàn jù huà shuō， 10 gè rén lǐ zhǐ yǒu yí gè shì hàn zú rén。",
        "vi": "Cư dân ở Kashi phần lớn là người Duy Ngô Nhĩ, người Hán chỉ chiếm 10%. Nói cách khác, trong mười người chỉ có một người là người Hán."
       },
       {
@@ -997,7 +997,7 @@
      "10297",
      "意味",
      "yìwèi",
-     "ý nghĩa; hàm ý; hương vị; sắc thái; có nghĩa; ngụ ý; (Đài Loan) cảm nhận",
+     "ý nghĩa; hàm ý; có nghĩa là",
      "名"
     ],
     [
@@ -3229,7 +3229,7 @@
      "9526",
      "推崇",
      "tuīchóng",
-     "đề cao; xem trọng; coi trọng; tôn kính",
+     "đề cao; coi trọng",
      "动"
     ],
     [
@@ -5473,7 +5473,7 @@
      "9990",
      "醒悟",
      "xǐngwù",
-     "tỉnh ngộ; nhận ra sự thật; tỉnh ra; nhận thức thực tế",
+     "tỉnh ngộ; nhận ra",
      "动"
     ],
     [
@@ -8919,7 +8919,7 @@
      "9614",
      "往事",
      "wǎngshì",
-     "sự kiện trong quá khứ; chuyện đã qua",
+     "chuyện đã qua; quá khứ",
      "名"
     ],
     [
@@ -9269,7 +9269,7 @@
      "7718",
      "刊登",
      "kāndēng",
-     "đăng câu chuyện; xuất bản (trên báo hoặc tạp chí)",
+     "đăng (trên báo hoặc tạp chí)",
      "动"
     ],
     [
@@ -12616,7 +12616,7 @@
     "title": "算法没有恶意，但可能有偏见",
     "titlePinyin": "suàn fǎ méi yǒu è yì， dàn kě néng yǒu piān jiàn",
     "zh": "说算法有偏见，很多人第一反应是反驳：机器不会歧视，它只是计算。这话只说对了一半。算法确实没有恶意，但它会忠实地学习数据里的历史。如果过去的录用、放贷、量刑记录本身带有偏向，模型就会把这种偏向当成规律，并且以更高的效率复制出来。更麻烦的是，偏见常常藏在“合理的指标”里。以“连续工作年限”为例，它看起来与能力有关，实际上也会把因生育、照护家人而中断职业的人排除在外。删除性别字段并不能解决问题，因为相关性绕过了这个字段。那么，怎么办？第一步是分组评估：不只看总体准确率，还要看不同群体的误差。第二步是保留申诉渠道：被拒绝的人有权知道主要理由，并有机会补充材料。第三步是明确责任：模型给出建议，决定由人作出，签字的人必须能够解释为什么。技术可以追求效率，制度必须守住底线。二者缺一，算法就会在无人察觉的地方，把旧的不公平变成新的“客观”。",
-    "py": "shuō suàn fǎ yǒu piān jiàn， hěn duō rén dì yì fǎn yìng shì fǎn bó： jī qì bú huì qí shì， tā zhǐ shì jì suàn。 zhè huà zhǐ shuō duì le yí bàn。 suàn fǎ què shí méi yǒu è yì， dàn tā huì zhōng shí dì xué xí shù jù lǐ de lì shǐ。 rú guǒ guò qù de lù yòng、 fàng dài、 liàng xíng jì lù běn shēn dài yǒu piān xiàng， mó xíng jiù huì bǎ zhè zhǒng piān xiàng dàng chéng guī lǜ， bìng qiě yǐ gèng gāo de xiào lǜ fù zhì chū lái。 gèng má fán de shì， piān jiàn cháng cháng cáng zài “hé lǐ de zhǐ biāo” lǐ。 yǐ “lián xù gōng zuò nián xiàn” wèi lì， tā kàn qǐ lái yǔ néng lì yǒu guān， shí jì shàng yě huì bǎ yīn shēng yù、 zhào hù jiā rén ér zhōng duàn zhí yè de rén pái chú zài wài。 shān chú xìng bié zì duàn bìng bù néng jiě jué wèn tí， yīn wèi xiāng guān xìng rào guò le zhè ge zì duàn。 nà me， zěn me bàn？ dì yí bù shì fēn zǔ píng gū： bù zhǐ kàn zǒng tǐ zhǔn què lǜ， hái yào kàn bù tóng qún tǐ de wù chā。 dì èr bù shì bǎo liú shēn sù qú dào： bèi jù jué de rén yǒu quán zhī dao zhǔ yào lǐ yóu， bìng yǒu jī huì bǔ chōng cái liào。 dì sān bù shì míng què zé rèn： mó xíng gěi chū jiàn yì， jué dìng yóu rén zuò chū， qiān zì de rén bì xū néng gòu jiě shì wèi shén me。 jì shù kě yǐ zhuī qiú xiào lǜ， zhì dù bì xū shǒu zhù dǐ xiàn。 èr zhě quē yī， suàn fǎ jiù huì zài wú rén chá jué de dì fang， bǎ jiù de bù gōng píng biàn chéng xīn de “kè guān”。",
+    "py": "shuō suàn fǎ yǒu piān jiàn， hěn duō rén dì yì fǎn yìng shì fǎn bó： jī qì bú huì qí shì， tā zhǐ shì jì suàn。 zhè huà zhǐ shuō duì le yí bàn。 suàn fǎ què shí méi yǒu è yì， dàn tā huì zhōng shí de xué xí shù jù lǐ de lì shǐ。 rú guǒ guò qù de lù yòng、 fàng dài、 liàng xíng jì lù běn shēn dài yǒu piān xiàng， mó xíng jiù huì bǎ zhè zhǒng piān xiàng dàng chéng guī lǜ， bìng qiě yǐ gèng gāo de xiào lǜ fù zhì chū lái。 gèng má fán de shì， piān jiàn cháng cháng cáng zài “hé lǐ de zhǐ biāo” lǐ。 yǐ “lián xù gōng zuò nián xiàn” wèi lì， tā kàn qǐ lái yǔ néng lì yǒu guān， shí jì shàng yě huì bǎ yīn shēng yù、 zhào hù jiā rén ér zhōng duàn zhí yè de rén pái chú zài wài。 shān chú xìng bié zì duàn bìng bù néng jiě jué wèn tí， yīn wèi xiāng guān xìng rào guò le zhè ge zì duàn。 nà me， zěn me bàn？ dì yí bù shì fēn zǔ píng gū： bù zhǐ kàn zǒng tǐ zhǔn què lǜ， hái yào kàn bù tóng qún tǐ de wù chā。 dì èr bù shì bǎo liú shēn sù qú dào： bèi jù jué de rén yǒu quán zhī dao zhǔ yào lǐ yóu， bìng yǒu jī huì bǔ chōng cái liào。 dì sān bù shì míng què zé rèn： mó xíng gěi chū jiàn yì， jué dìng yóu rén zuò chū， qiān zì de rén bì xū néng gòu jiě shì wèi shén me。 jì shù kě yǐ zhuī qiú xiào lǜ， zhì dù bì xū shǒu zhù dǐ xiàn。 èr zhě quē yī， suàn fǎ jiù huì zài wú rén chá jué de dì fang， bǎ jiù de bù gōng píng biàn chéng xīn de “kè guān”。",
     "vi": "Khi nói thuật toán có thiên lệch, nhiều người phản ứng đầu tiên là phản bác: máy móc không phân biệt đối xử, nó chỉ tính toán. Câu này chỉ đúng một nửa. Thuật toán quả thật không có ác ý, nhưng nó học rất trung thành lịch sử trong dữ liệu. Nếu hồ sơ tuyển dụng, cho vay, tuyên án trong quá khứ vốn mang thiên lệch, mô hình sẽ coi thiên lệch đó là quy luật và sao chép với hiệu suất cao hơn. Rắc rối hơn là thiên lệch thường nằm trong những “chỉ số hợp lý”. Lấy “số năm làm việc liên tục” làm ví dụ, nó trông như liên quan đến năng lực, thực tế lại loại ra những người từng gián đoạn nghề nghiệp vì sinh con hoặc chăm sóc gia đình. Xóa trường giới tính không giải quyết được vấn đề, vì sự tương quan đã đi vòng qua trường đó. Vậy phải làm gì? Bước đầu là đánh giá theo nhóm: không chỉ nhìn độ chính xác tổng thể, mà còn xem sai số giữa các nhóm. Bước hai là giữ kênh khiếu nại: người bị từ chối có quyền biết lý do chính và có cơ hội bổ sung hồ sơ. Bước ba là xác định trách nhiệm: mô hình đưa gợi ý, con người ra quyết định, người ký phải giải thích được vì sao. Công nghệ có thể theo đuổi hiệu suất, thể chế phải giữ vững giới hạn. Thiếu một trong hai, thuật toán sẽ biến bất công cũ thành thứ “khách quan” mới ở nơi không ai nhìn thấy.",
     "viPinyin": ""
    },
@@ -14488,7 +14488,7 @@
       [
        "记者",
        "这片地以前是稻田，现在改成了湿地保护区。您当时同意吗？",
-       "zhè piàn de yǐ qián shì dào tián， xiàn zài gǎi chéng le shī dì bǎo hù qū。 nín dāng shí tóng yì ma？",
+       "zhè piàn dì yǐ qián shì dào tián， xiàn zài gǎi chéng le shī dì bǎo hù qū。 nín dāng shí tóng yì ma？",
        "Vùng đất này trước là ruộng lúa, nay chuyển thành khu bảo tồn đất ngập nước. Lúc đó bác có đồng ý không?",
        "jì zhě",
        ""
@@ -14496,7 +14496,7 @@
       [
        "农户",
        "不同意。地是我们的命根子，说不种就不种，谁都想不通。",
-       "bù tóng yì。 de shì wǒ men de mìng gēn zi， shuō bù zhǒng jiù bù zhǒng， shéi dōu xiǎng bù tōng。",
+       "bù tóng yì。 dì shì wǒ men de mìng gēn zi， shuō bù zhǒng jiù bù zhǒng， shéi dōu xiǎng bù tōng。",
        "Không đồng ý. Đất là mạng sống của chúng tôi, bảo không trồng là không trồng, ai cũng không hiểu nổi.",
        "nóng hù",
        ""
@@ -14720,7 +14720,7 @@
     "shēng",
     "tài",
     "shī",
-    "de",
+    "dì",
     "tàn",
     "pái"
    ],
@@ -19170,7 +19170,7 @@
      "8802",
      "人次",
      "réncì",
-     "lượt người; thăm; lượng từ cho số người tham gia",
+     "lượt người",
      "量"
     ],
     [
@@ -24624,7 +24624,7 @@
     },
     {
      "title": "地铁站：早高峰的十分钟",
-     "titlePinyin": "de tiě zhàn： zǎo gāo fēng de shí fēn zhōng",
+     "titlePinyin": "dì tiě zhàn： zǎo gāo fēng de shí fēn zhōng",
      "lines": [
       [
        "乘客",
@@ -24669,7 +24669,7 @@
       [
        "站务员",
        "已经有两家同意了，条件是地铁提供团体票折扣。",
-       "yǐ jīng yǒu liǎng jiā tóng yì le， tiáo jiàn shì de tiě tí gōng tuán tǐ piào zhé kòu。",
+       "yǐ jīng yǒu liǎng jiā tóng yì le， tiáo jiàn shì dì tiě tí gōng tuán tǐ piào zhé kòu。",
        "Đã có hai nhà đồng ý, điều kiện là tàu điện cấp chiết khấu vé theo đoàn.",
        "zhàn wù yuán",
        ""
@@ -24715,7 +24715,7 @@
       [
        "规划师",
        "两块地都有限高，只能选一个先建。",
-       "liǎng kuài de dōu yǒu xiàn gāo， zhǐ néng xuǎn yí gè xiān jiàn。",
+       "liǎng kuài dì dōu yǒu xiàn gāo， zhǐ néng xuǎn yí gè xiān jiàn。",
        "Hai lô đất đều bị giới hạn chiều cao, chỉ có thể chọn một để xây trước.",
        "guī huà shī",
        ""
@@ -24881,7 +24881,7 @@
      "Đánh giá: thời gian đi lại, đúng giờ, chiều dài hàng đợi"
     ],
     "modelZh": "我建议按“先省时间、再改习惯、最后动工程”的顺序推进。第一步，先把公交变快。这个区有三条主干道，公交平均时速只有十二公里。可以先划两条专用道，配合路口信号优先，把时速提到二十公里。成本低，三个月能见效。第二步，改通勤习惯。与区内二十家大型企业协商错峰上班，八点半、九点、九点半三档。每档给予地铁团体票折扣。这一步不需要施工，但需要谈判。第三步，才动工程。等前两步把需求压下来，再决定哪条路真的需要拓宽。否则新路一开通，车流马上填满。评估办法：连续十二个月记录早高峰平均通勤时间、公交准点率、主要路口排队长度。三项里有两项改善，才算成功。",
-    "modelPinyin": "wǒ jiàn yì àn “xiān shěng shí jiān、 zài gǎi xí guàn、 zuì hòu dòng gōng chéng” de shùn xù tuī jìn。 dì yí bù， xiān bǎ gōng jiāo biàn kuài。 zhè ge qū yǒu sān tiáo zhǔ gàn dào， gōng jiāo píng jūn shí sù zhǐ yǒu shí èr gōng lǐ。 kě yǐ xiān huà liǎng tiáo zhuān yòng dào， pèi hé lù kǒu xìn hào yōu xiān， bǎ shí sù tí dào èr shí gōng lǐ。 chéng běn dī， sān gè yuè néng jiàn xiào。 dì èr bù， gǎi tōng qín xí guàn。 yǔ qū nèi èr shí jiā dà xíng qǐ yè xié shāng cuò fēng shàng bān， bā diǎn bàn、 jiǔ diǎn、 jiǔ diǎn bàn sān dàng。 měi dàng jǐ yǔ de tiě tuán tǐ piào zhé kòu。 zhè yí bù bù xū yào shī gōng， dàn xū yào tán pàn。 dì sān bù， cái dòng gōng chéng。 děng qián liǎng bù bǎ xū qiú yā xià lái， zài jué dìng nǎ tiáo lù zhēn de xū yào tuò kuān。 fǒu zé xīn lù yì kāi tōng， chē liú mǎ shàng tián mǎn。 píng gū bàn fǎ： lián xù shí èr gè yuè jì lù zǎo gāo fēng píng jūn tōng qín shí jiān、 gōng jiāo zhǔn diǎn lǜ、 zhǔ yào lù kǒu pái duì cháng dù。 sān xiàng lǐ yǒu liǎng xiàng gǎi shàn， cái suàn chéng gōng。",
+    "modelPinyin": "wǒ jiàn yì àn “xiān shěng shí jiān、 zài gǎi xí guàn、 zuì hòu dòng gōng chéng” de shùn xù tuī jìn。 dì yí bù， xiān bǎ gōng jiāo biàn kuài。 zhè ge qū yǒu sān tiáo zhǔ gàn dào， gōng jiāo píng jūn shí sù zhǐ yǒu shí èr gōng lǐ。 kě yǐ xiān huà liǎng tiáo zhuān yòng dào， pèi hé lù kǒu xìn hào yōu xiān， bǎ shí sù tí dào èr shí gōng lǐ。 chéng běn dī， sān gè yuè néng jiàn xiào。 dì èr bù， gǎi tōng qín xí guàn。 yǔ qū nèi èr shí jiā dà xíng qǐ yè xié shāng cuò fēng shàng bān， bā diǎn bàn、 jiǔ diǎn、 jiǔ diǎn bàn sān dàng。 měi dàng jǐ yǔ dì tiě tuán tǐ piào zhé kòu。 zhè yí bù bù xū yào shī gōng， dàn xū yào tán pàn。 dì sān bù， cái dòng gōng chéng。 děng qián liǎng bù bǎ xū qiú yā xià lái， zài jué dìng nǎ tiáo lù zhēn de xū yào tuò kuān。 fǒu zé xīn lù yì kāi tōng， chē liú mǎ shàng tián mǎn。 píng gū bàn fǎ： lián xù shí èr gè yuè jì lù zǎo gāo fēng píng jūn tōng qín shí jiān、 gōng jiāo zhǔn diǎn lǜ、 zhǔ yào lù kǒu pái duì cháng dù。 sān xiàng lǐ yǒu liǎng xiàng gǎi shàn， cái suàn chéng gōng。",
     "modelVi": "Tôi đề nghị triển khai theo thứ tự “tiết kiệm thời gian trước, đổi thói quen sau, cuối cùng mới làm công trình”. Bước một, làm xe buýt nhanh trước. Quận này có ba trục đường chính, tốc độ trung bình của xe buýt chỉ mười hai km/h. Có thể kẻ hai làn riêng, kết hợp ưu tiên tín hiệu ở giao lộ, nâng lên hai mươi km/h. Chi phí thấp, ba tháng có kết quả. Bước hai, đổi thói quen đi lại. Thương lượng với hai mươi doanh nghiệp lớn trong quận để lệch giờ làm, ba khung tám rưỡi, chín giờ, chín rưỡi. Mỗi khung được chiết khấu vé tàu điện theo đoàn. Bước này không cần thi công nhưng cần đàm phán. Bước ba mới động đến công trình. Đợi hai bước đầu kéo nhu cầu xuống rồi mới quyết định tuyến nào thật sự cần mở rộng. Nếu không, đường mới vừa thông là dòng xe lấp đầy ngay. Cách đánh giá: ghi nhận liên tục mười hai tháng thời gian đi làm trung bình giờ cao điểm, tỉ lệ đúng giờ của xe buýt, chiều dài hàng đợi ở các giao lộ chính. Hai trong ba chỉ số cải thiện mới tính là thành công.",
     "criteria": [
      "Ba bước có thứ tự và lý do",
@@ -24894,7 +24894,7 @@
    "translation": {
     "zh2vi": {
      "zh": "规划最难的，不是画一张漂亮的总图，而是在二十年后，仍有人愿意住在那里。图上的绿地如果没人去，就只是颜色。",
-     "pinyin": "guī huà zuì nán de， bú shì huà yì zhāng piào liàng de zǒng tú， ér shì zài èr shí nián hòu， réng yǒu rén yuàn yì zhù zài nà lǐ。 tú shàng de lǜ de rú guǒ méi rén qù， jiù zhǐ shì yán sè。",
+     "pinyin": "guī huà zuì nán de， bú shì huà yì zhāng piào liàng de zǒng tú， ér shì zài èr shí nián hòu， réng yǒu rén yuàn yì zhù zài nà lǐ。 tú shàng de lǜ dì rú guǒ méi rén qù， jiù zhǐ shì yán sè。",
      "vi": "Điều khó nhất của quy hoạch không phải là vẽ một bản tổng đồ đẹp, mà là hai mươi năm sau vẫn có người muốn sống ở đó. Mảng xanh trên bản đồ nếu không ai đến thì chỉ là màu sắc.",
      "notes": [
       "“总图” dịch “tổng đồ”, thuật ngữ quy hoạch; không dịch “bản đồ lớn”.",
@@ -25501,7 +25501,7 @@
      "7120",
      "划算",
      "huásuàn",
-     "tính toán; cân nhắc (lợi và hại); xem là có lợi; đáng giá; đáng đồng tiền; hiệu quả chi phí",
+     "đáng giá; có lợi",
      "动、形"
     ],
     [
@@ -29459,7 +29459,7 @@
      "9355",
      "探究",
      "tànjiū",
-     "điều tra; đi sâu; thăm dò; nghiên cứu; xem xét",
+     "tìm hiểu; nghiên cứu",
      "动"
     ],
     [
@@ -30848,41 +30848,41 @@
     [
      "Ví dụ thành phố cảng và huyện nội địa cho thấy điều gì?",
      [
-      "Tăng trưởng có thể chỉ tập trung ở vài nơi",
       "Tăng trưởng vô nghĩa",
+      "Tăng trưởng có thể chỉ tập trung ở vài nơi",
       "Nội địa không nên phát triển"
      ],
-     0,
+     1,
      "Tác giả dùng ví dụ để chỉ sự lan tỏa không đồng đều."
     ],
     [
      "Không có tăng trưởng thì tái phân phối thế nào?",
      [
-      "Xung đột gay gắt hơn",
       "Dễ hơn",
-      "Không khác gì"
+      "Không khác gì",
+      "Xung đột gay gắt hơn"
      ],
-     0,
+     2,
      "Bài đọc: chia chiếc bánh không lớn thêm thì xung đột tăng."
     ],
     [
      "Cách nào KHÔNG nằm trong ba biện pháp tác giả nêu?",
      [
+      "Hạn chế di chuyển lao động",
       "Thuế lũy tiến",
-      "Dịch vụ công phổ quát",
-      "Hạn chế di chuyển lao động"
+      "Dịch vụ công phổ quát"
      ],
-     2,
+     0,
      "Biện pháp thứ ba là giữ thị trường lao động linh hoạt, ngược với hạn chế."
     ],
     [
      "Điền từ: 增长提供资源，制度决定这些资源___。",
      [
-      "去哪里",
       "有多少",
+      "去哪里",
       "多快"
      ],
-     0,
+     1,
      "Câu kết của bài đọc."
     ]
    ],
@@ -31032,7 +31032,7 @@
      "10679",
      "支票",
      "zhīpiào",
-     "séc (ngân hàng); séc; LT:本[ben3]"
+     "séc (ngân hàng)"
     ],
     [
      "6127",
@@ -32687,8 +32687,8 @@
     "question": "Vì sao thời gian lưu cảng kéo dài?",
     "questionPinyin": "",
     "options": [
-     "Hai tàu tuyến chính đổi lịch cùng lúc, bãi không xoay kịp",
      "Lượng hàng giảm mạnh",
+     "Hai tàu tuyến chính đổi lịch cùng lúc, bãi không xoay kịp",
      "Thiếu nhân công bốc xếp"
     ],
     "optionsPinyin": [
@@ -32696,7 +32696,7 @@
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe nêu nguyên nhân trực tiếp: hai tàu đổi lịch cùng lúc khiến bãi container không kịp luân chuyển.",
     "whyPinyin": ""
    },
@@ -32734,11 +32734,11 @@
     [
      "Hiệu quả của container và tuyến định kỳ đến từ đâu?",
      [
-      "Tiêu chuẩn hóa",
       "Trợ cấp chính phủ",
-      "Giá dầu thấp"
+      "Giá dầu thấp",
+      "Tiêu chuẩn hóa"
      ],
-     0,
+     2,
      "Bài đọc nêu: cùng thùng, cùng kích thước, cùng chứng từ."
     ],
     [
@@ -32764,11 +32764,11 @@
     [
      "Câu trả lời “khâu nào cần bảo vệ” thường nằm ở đâu?",
      [
-      "Trên dây chuyền sản xuất",
       "Trên bảng báo giá",
-      "Trong quảng cáo"
+      "Trong quảng cáo",
+      "Trên dây chuyền sản xuất"
      ],
-     0,
+     2,
      "Câu kết: câu trả lời thường ở trên dây chuyền, không phải bảng giá."
     ],
     [
@@ -34580,16 +34580,16 @@
     "question": "Giới phân tích nhận định việc hạ lãi suất sẽ thế nào?",
     "questionPinyin": "",
     "options": [
-     "Giảm chi phí vốn của doanh nghiệp, đồng thời ảnh hưởng lợi tức tiền gửi",
      "Chỉ ảnh hưởng thị trường chứng khoán",
-     "Không có tác động"
+     "Không có tác động",
+     "Giảm chi phí vốn của doanh nghiệp, đồng thời ảnh hưởng lợi tức tiền gửi"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu hai tác động: giảm chi phí huy động vốn và ảnh hưởng đến lợi tức tiền gửi.",
     "whyPinyin": ""
    },
@@ -34627,11 +34627,11 @@
     [
      "“Lợi suất dự kiến không đại diện lợi suất thực tế” nói lên điều gì?",
      [
-      "Lợi suất không chắc chắn",
       "Lợi suất chắc chắn đạt",
+      "Lợi suất không chắc chắn",
       "Bản mô tả vô dụng"
      ],
-     0,
+     1,
      "Câu này nhắc rằng con số chỉ là dự kiến."
     ],
     [
@@ -34657,21 +34657,21 @@
     [
      "Mục tiêu của quản trị rủi ro là gì?",
      [
-      "Để người gánh rủi ro biết mình gánh gì",
       "Tiêu diệt mọi rủi ro",
+      "Để người gánh rủi ro biết mình gánh gì",
       "Tăng lợi suất"
      ],
-     0,
+     1,
      "Tác giả định nghĩa rõ: không phải xóa rủi ro mà là minh bạch."
     ],
     [
      "Điền từ: 看不懂收益从哪里来的产品，就___。",
      [
-      "不要买",
       "多买",
-      "问朋友"
+      "问朋友",
+      "不要买"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -34767,7 +34767,7 @@
      "6336",
      "懂事",
      "dǒngshì",
-     "trưởng thành, không còn ngây thơ của trẻ con; nhận biết được chuyện gì đang xảy ra trên thế giới; (đặc biệt là trẻ em) hiểu chuyện; chu đáo; thông minh"
+     "hiểu chuyện; biết điều; hiểu lẽ"
     ],
     [
      "7696",
@@ -36519,20 +36519,20 @@
      "Câu hỏi nào KHÔNG thuộc ba câu chiến lược phải trả lời?",
      [
       "Từ bỏ cái gì",
-      "Ai chịu trách nhiệm",
-      "Giá cổ phiếu đối thủ"
+      "Giá cổ phiếu đối thủ",
+      "Ai chịu trách nhiệm"
      ],
-     2,
+     1,
      "Ba câu là: từ bỏ gì, ai chịu trách nhiệm, đo thế nào."
     ],
     [
      "Nguyên nhân phổ biến nhất của thất bại thực thi là gì?",
      [
-      "Mục tiêu, thẩm quyền, động lực chưa khớp",
       "Nhân viên không cố gắng",
-      "Thị trường xấu"
+      "Thị trường xấu",
+      "Mục tiêu, thẩm quyền, động lực chưa khớp"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ ba yếu tố chưa khớp."
     ],
     [
@@ -36548,11 +36548,11 @@
     [
      "Điền từ: 没有名字的目标等于___。",
      [
-      "没有目标",
       "好目标",
+      "没有目标",
       "长期目标"
      ],
-     0,
+     1,
      "Bài đọc: mục tiêu không có tên người tức là không có mục tiêu."
     ]
    ],
@@ -36654,7 +36654,7 @@
      "7737",
      "考量",
      "kǎoliáng",
-     "cân nhắc; xem xét kỹ lưỡng; sự cân nhắc"
+     "cân nhắc; xem xét"
     ],
     [
      "5755",
@@ -36762,7 +36762,7 @@
      "8830",
      "日程",
      "rìchéng",
-     "lịch trình; hành trình; LT:個|个[ge4]"
+     "lịch trình; lịch làm việc"
     ],
     [
      "9029",
@@ -36828,7 +36828,7 @@
      "10332",
      "印章",
      "yìnzhāng",
-     "con dấu; ấn; dấu; LT:方[fang1]"
+     "con dấu; ấn"
     ],
     [
      "6781",
@@ -37290,7 +37290,7 @@
      "8994",
      "审查",
      "shěnchá",
-     "xem xét, thẩm tra"
+     "thẩm tra; xem xét"
     ],
     [
      "10230",
@@ -38366,8 +38366,8 @@
     "question": "Khâu nào có tỉ lệ hòa giải thành công cao nhất?",
     "questionPinyin": "",
     "options": [
-     "Sau khi hai bên nộp chứng cứ",
      "Lần gặp đầu tiên",
+     "Sau khi hai bên nộp chứng cứ",
      "Ngày mở phiên"
     ],
     "optionsPinyin": [
@@ -38375,7 +38375,7 @@
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe nêu rõ: sau khi chứng cứ được đưa ra, tranh cãi biến thành bài tính nên dễ hòa giải hơn.",
     "whyPinyin": ""
    },
@@ -38413,11 +38413,11 @@
     [
      "Tác giả nói cách hiểu “đàm phán là thuyết phục” trong hợp tác dài hạn thế nào?",
      [
-      "Thường có hại",
       "Luôn hiệu quả",
-      "Không ảnh hưởng"
+      "Không ảnh hưởng",
+      "Thường có hại"
      ],
-     0,
+     2,
      "Bài đọc nói cách hiểu này có hại về dài hạn."
     ],
     [
@@ -38433,21 +38433,21 @@
     [
      "Phương án thay thế quyết định điều gì?",
      [
-      "Thế đứng của bạn",
       "Thái độ đối phương",
+      "Thế đứng của bạn",
       "Độ dài hợp đồng"
      ],
-     0,
+     1,
      "Bài đọc: câu trả lời “không đàm phán được thì sao” quyết định thế đứng."
     ],
     [
      "Tác giả chủ trương dùng con bài thế nào?",
      [
-      "Giải phóng theo từng bước",
       "Tung hết một lần",
-      "Không dùng"
+      "Không dùng",
+      "Giải phóng theo từng bước"
      ],
-     0,
+     2,
      "Bài đọc khuyên chia bước và giữ không gian hợp tác."
     ],
     [
@@ -38595,13 +38595,13 @@
      "8824",
      "任期",
      "rènqī",
-     "nhiệm kỳ; LT: 屆|届[jie4]; nhiệm kỳ (toàn bộ thời gian tại chức)"
+     "nhiệm kỳ"
     ],
     [
      "5426",
      "案件",
      "ànjiàn",
-     "vụ án; trường hợp; LT:宗[zong1],樁|桩[zhuang1],起[qi3]"
+     "vụ án; vụ việc"
     ],
     [
      "7032",
@@ -38655,7 +38655,7 @@
      "8861",
      "入手",
      "rùshǒu",
-     "bắt đầu (với ...) (thường dùng trong cấu trúc như 從|从[cong2] + {danh từ} + 入手[ru4 shou3]: \"bắt đầu với {danh từ}; lấy {danh từ} làm điểm bắt đầu\"); nhận được; có được; mua"
+     "bắt đầu từ; bắt tay vào"
     ],
     [
      "9652",
@@ -38853,7 +38853,7 @@
      "8823",
      "任命",
      "rènmìng",
-     "bổ nhiệm; việc bổ nhiệm; LT:紙|纸[zhi3]"
+     "bổ nhiệm"
     ],
     [
      "9320",
@@ -38877,7 +38877,7 @@
      "7953",
      "立功",
      "lìgōng",
-     "lập công (một trong ba điều bất hủ 三不朽[san1 bu4 xiu3]); đóng góp xứng đáng; xuất sắc"
+     "lập công"
     ],
     [
      "8849",
@@ -38889,7 +38889,7 @@
      "8498",
      "平和",
      "pínghé",
-     "huyện Bình Hòa ở Chương Châu 漳州[Zhang1 zhou1], Phúc Kiến"
+     "hòa bình; yên ổn; ôn hòa"
     ],
     [
      "9437",
@@ -38937,7 +38937,7 @@
      "8881",
      "散落",
      "sànluò",
-     "nằm rải rác (trên một khu vực); cách phát âm Đài Loan: [san4 luo4]"
+     "rải rác; rơi vãi"
     ],
     [
      "9110",
@@ -40282,16 +40282,16 @@
     "question": "Tòa nhắc trước khi khởi kiện nên làm gì?",
     "questionPinyin": "",
     "options": [
-     "Cố định chứng cứ",
      "Tìm báo chí",
-     "Trả tiền trước"
+     "Trả tiền trước",
+     "Cố định chứng cứ"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ: cần cố định hợp đồng, chuyển khoản và ghi chép trao đổi trước khi khởi kiện.",
     "whyPinyin": ""
    },
@@ -40329,21 +40329,21 @@
     [
      "Tác giả nói thực hiện quyền cần gì?",
      [
-      "Chi phí: thời gian, tiền, chứng cứ",
       "Chỉ cần điều luật",
+      "Chi phí: thời gian, tiền, chứng cứ",
       "Chỉ cần luật sư"
      ],
-     0,
+     1,
      "Bài đọc liệt kê bốn loại chi phí, gồm cả sức chịu đựng tâm lý."
     ],
     [
      "Trợ giúp pháp lý có tác dụng gì?",
      [
-      "Giảm chi phí thực hiện quyền",
       "Thay đổi nội dung quyền",
-      "Thay thế tòa án"
+      "Thay thế tòa án",
+      "Giảm chi phí thực hiện quyền"
      ],
-     0,
+     2,
      "Bài đọc nói rõ: không đổi nội dung, chỉ giảm chi phí."
     ],
     [
@@ -40359,21 +40359,21 @@
     [
      "Mục tiêu của thiết chế tốt là gì?",
      [
-      "Quyền chính đáng đủ dễ, yêu cầu không chính đáng đủ khó",
       "Mọi vụ đều hòa giải",
+      "Quyền chính đáng đủ dễ, yêu cầu không chính đáng đủ khó",
       "Bỏ tố tụng"
      ],
-     0,
+     1,
      "Câu kết nêu rõ tiêu chí cân bằng."
     ],
     [
      "Điền từ: 权利写在法律里，不等于___。",
      [
-      "自动实现",
       "不存在",
-      "无效"
+      "无效",
+      "自动实现"
      ],
-     0,
+     2,
      "Câu mở đầu của bài đọc."
     ]
    ],
@@ -40553,7 +40553,7 @@
      "6454",
      "法人",
      "fǎrén",
-     "pháp nhân; tập đoàn; xem thêm 自然人[zi4 ran2 ren2]"
+     "pháp nhân"
     ],
     [
      "8935",
@@ -40733,7 +40733,7 @@
      "7180",
      "回避",
      "huíbì",
-     "biến thể của 迴避|回避[hui2 bi4]"
+     "né tránh; tránh né"
     ],
     [
      "9553",
@@ -40763,7 +40763,7 @@
      "6887",
      "官司",
      "guānsi",
-     "vụ kiện; LT:場|场[chang2]"
+     "vụ kiện; kiện tụng"
     ],
     [
      "8654",
@@ -42253,21 +42253,21 @@
     [
      "Vì sao số người nhận trợ cấp giảm?",
      [
-      "Thủ tục quá nhiều",
       "Trợ cấp quá ít",
+      "Thủ tục quá nhiều",
       "Tuyên truyền chưa đủ"
      ],
-     0,
+     1,
      "Tác giả nói chính sách bị thủ tục chặn lại."
     ],
     [
      "Giải thích không thống nhất gây ra gì?",
      [
-      "Người dân nhận câu trả lời khác nhau, mất niềm tin",
       "Tăng hiệu quả",
-      "Giảm chi phí"
+      "Giảm chi phí",
+      "Người dân nhận câu trả lời khác nhau, mất niềm tin"
      ],
-     0,
+     2,
      "Ví dụ cùng một tòa nhà, hai câu trả lời khác nhau."
     ],
     [
@@ -42283,11 +42283,11 @@
     [
      "Điền từ: 治理能力在于能不能把一件小事稳定地做好___。",
      [
-      "一千次",
       "一次",
+      "一千次",
       "十次"
      ],
-     0,
+     1,
      "Câu kết của bài đọc."
     ]
    ],
@@ -42420,7 +42420,7 @@
      "9331",
      "太平",
      "tàipíng",
-     "tên địa danh"
+     "thái bình; yên ổn"
     ],
     [
      "10408",
@@ -42774,7 +42774,7 @@
      "6132",
      "大街小巷",
      "dàjiē-xiǎoxiàng",
-     "phố lớn ngõ nhỏ (thành ngữ); khắp mọi nơi trong thành phố"
+     "phố lớn ngõ nhỏ; khắp nơi"
     ],
     [
      "6646",
@@ -43032,7 +43032,7 @@
      "9697",
      "污蔑",
      "wūmiè",
-     "biến thể của 污衊|污蔑[wu1 mie4]"
+     "vu khống; bôi nhọ"
     ],
     [
      "7281",
@@ -44103,8 +44103,8 @@
     "question": "Cơ quan quản lý mạng nhắc gì trước khi chuyển tiếp?",
     "questionPinyin": "",
     "options": [
-     "Xem nguồn tin",
      "Chuyển tiếp nhanh hơn",
+     "Xem nguồn tin",
      "Liên hệ luật sư"
     ],
     "optionsPinyin": [
@@ -44112,7 +44112,7 @@
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe nêu rõ: trước khi chuyển tiếp phải xem nguồn, không lan truyền tin không kiểm chứng được.",
     "whyPinyin": ""
    },
@@ -44170,21 +44170,21 @@
     [
      "Tác giả nói môi trường thông tin thưởng cho điều gì?",
      [
-      "Tốc độ",
       "Độ chính xác",
+      "Tốc độ",
       "Độ sâu"
      ],
-     0,
+     1,
      "Người chuyển tiếp nhanh được chú ý."
     ],
     [
      "Mục tiêu của kiểm chứng là gì?",
      [
-      "Đưa sự thật then chốt đến mức đủ để hành động",
       "Truy vấn vô hạn",
-      "Trì hoãn phát hành"
+      "Trì hoãn phát hành",
+      "Đưa sự thật then chốt đến mức đủ để hành động"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ tiêu chí “đủ để hành động”."
     ],
     [
@@ -44350,7 +44350,7 @@
      "7789",
      "口吃",
      "kǒuchī",
-     "nói lắp; nói cà lăm; âm Đài Loan là [kou3 ji2]"
+     "nói lắp; nói cà lăm"
     ],
     [
      "6141",
@@ -44620,7 +44620,7 @@
      "6429",
      "耳光",
      "ěrguāng",
-     "cái tát vào mặt; LT:記|记[ji4]"
+     "cái tát"
     ],
     [
      "7840",
@@ -44734,7 +44734,7 @@
      "5452",
      "霸道",
      "bàdào",
-     "con đường bá chủ; viết tắt của 霸王之道; thống trị chuyên chế; cai trị bằng sức mạnh; tà ác trái với vương đạo 王道; hách dịch; bạo ngược; (rượu, thuốc, v.v.) mạnh; công hiệu"
+     "hống hách; độc đoán; bá đạo"
     ],
     [
      "6912",
@@ -45998,16 +45998,16 @@
     "question": "Cơ quan thống kê nói chỉ số phản ánh điều gì?",
     "questionPinyin": "",
     "options": [
-     "Biến động bình quân của một rổ hàng hóa",
      "Chi tiêu thực tế của từng hộ",
-     "Nhóm thu nhập cao nhất"
+     "Nhóm thu nhập cao nhất",
+     "Biến động bình quân của một rổ hàng hóa"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ: chỉ số là biến động bình quân của “một rổ hàng hóa”, nên cảm nhận từng hộ khác nhau.",
     "whyPinyin": ""
    },
@@ -46045,21 +46045,21 @@
     [
      "Vấn đề của số bình quân là gì?",
      [
-      "Che giấu khác biệt giữa các cá thể",
       "Tính toán sai",
+      "Che giấu khác biệt giữa các cá thể",
       "Không so sánh được"
      ],
-     0,
+     1,
      "Bài đọc: nó nén nhiều cá thể thành một số."
     ],
     [
      "Chỉ số nào nhiều thông tin hơn bình quân?",
      [
-      "Trung vị và phân bố",
       "Giá trị lớn nhất",
-      "Tổng số"
+      "Tổng số",
+      "Trung vị và phân bố"
      ],
-     0,
+     2,
      "Bài đọc nêu trung vị và phân bố."
     ],
     [
@@ -46075,21 +46075,21 @@
     [
      "Ví dụ nào là biến tương quan thành nhân quả?",
      [
-      "Người uống cà phê sống lâu hơn",
       "Hút thuốc có hại",
+      "Người uống cà phê sống lâu hơn",
       "Vận động có lợi"
      ],
-     0,
+     1,
      "Bài đọc dùng ví dụ cà phê để chỉ lỗi suy luận."
     ],
     [
      "Điền từ: 问分母是多少，问和谁比，问还有哪些___。",
      [
-      "可能的原因",
       "名人",
-      "新闻"
+      "新闻",
+      "可能的原因"
      ],
-     0,
+     2,
      "Ba thói quen ở cuối bài đọc."
     ]
    ],
@@ -46480,7 +46480,7 @@
      "7271",
      "即可",
      "jíkě",
-     "tương đương với 就可以; có thể làm gì đó ngay; có thể lập tức làm gì đó; (làm gì đó) và như vậy là đủ"
+     "là đủ; chỉ cần... là được; có thể ngay"
     ],
     [
      "9096",
@@ -46588,7 +46588,7 @@
      "9123",
      "收视率",
      "shōushìlǜ",
-     "tỉ suất xem đài"
+     "tỷ suất người xem"
     ],
     [
      "8532",
@@ -46612,7 +46612,7 @@
      "6144",
      "大雁",
      "dàyàn",
-     "ngỗng trời; LT:隻|只[zhi1]"
+     "ngỗng trời"
     ],
     [
      "8273",
@@ -46918,7 +46918,7 @@
      "8470",
      "偏僻",
      "piānpì",
-     "hẻo lánh; hoang vu; xa thành phố"
+     "hẻo lánh; xa xôi"
     ],
     [
      "9628",
@@ -47954,11 +47954,11 @@
     [
      "Bài báo chuẩn mực phải viết rõ gì?",
      [
-      "Phương pháp, dữ liệu, hạn chế",
       "Chỉ kết luận",
+      "Phương pháp, dữ liệu, hạn chế",
       "Chỉ tóm tắt"
      ],
-     0,
+     1,
      "Bài đọc liệt kê ba yêu cầu."
     ],
     [
@@ -47974,21 +47974,21 @@
     [
      "Cách ứng phó nào KHÔNG được nêu?",
      [
+      "Giảm số bài công bố xuống một nửa",
       "Đăng ký trước thiết kế",
-      "Công khai dữ liệu",
-      "Giảm số bài công bố xuống một nửa"
+      "Công khai dữ liệu"
      ],
-     2,
+     0,
      "Bài đọc nêu đăng ký trước, công khai, chuyên mục tái lập, đổi cách đánh giá."
     ],
     [
      "Điền từ: 科学的诚实是留下让别人检查的___。",
      [
-      "路径",
       "印象",
+      "路径",
       "口号"
      ],
-     0,
+     1,
      "Câu kết của bài đọc."
     ]
    ],
@@ -48186,7 +48186,7 @@
      "9985",
      "行星",
      "xíngxīng",
-     "hành tinh; lượng từ: 顆|颗[ke1]"
+     "hành tinh"
     ],
     [
      "10187",
@@ -48300,7 +48300,7 @@
      "8713",
      "清新",
      "qīngxīn",
-     "huyện Thanh Tân, Thanh Viễn 清遠|清远[Qing1 yuan3], Quảng Đông"
+     "trong lành; tươi mát; mới mẻ"
     ],
     [
      "8006",
@@ -49792,8 +49792,8 @@
     "question": "Theo sở, điều gì mới là then chốt?",
     "questionPinyin": "",
     "options": [
-     "Chuyển bằng độc quyền thành sản phẩm hoặc dịch vụ",
      "Tăng số lượng đơn",
+     "Chuyển bằng độc quyền thành sản phẩm hoặc dịch vụ",
      "Giảm phí đăng ký"
     ],
     "optionsPinyin": [
@@ -49801,7 +49801,7 @@
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe nêu rõ: số lượng đơn không phải mục tiêu, chuyển hóa thành sản phẩm/dịch vụ mới là then chốt.",
     "whyPinyin": ""
    },
@@ -49839,11 +49839,11 @@
     [
      "Vì sao bản thân ý tưởng không đáng giá?",
      [
-      "Cùng lúc có thể có nhiều người nghĩ ra",
       "Vì không ai quan tâm",
-      "Vì không thể viết ra"
+      "Vì không thể viết ra",
+      "Cùng lúc có thể có nhiều người nghĩ ra"
      ],
-     0,
+     2,
      "Bài đọc: cùng một ý tưởng có thể có một trăm người nghĩ ra."
     ],
     [
@@ -49859,21 +49859,21 @@
     [
      "Mô hình “làm một lỗ một” thì quy mô lớn sẽ thế nào?",
      [
-      "Lỗ càng nhiều",
       "Lãi càng nhiều",
+      "Lỗ càng nhiều",
       "Không đổi"
      ],
-     0,
+     1,
      "Bài đọc nói rõ hệ quả của mô hình lỗ."
     ],
     [
      "Bằng độc quyền KHÔNG ngăn được điều gì?",
      [
-      "Bị thay thế bằng phương án tốt hơn",
       "Bị chép nguyên",
-      "Bị dùng thương mại"
+      "Bị dùng thương mại",
+      "Bị thay thế bằng phương án tốt hơn"
      ],
-     0,
+     2,
      "Bài đọc phân biệt chép nguyên và bị thay thế."
     ],
     [
@@ -49979,7 +49979,7 @@
      "9978",
      "星系",
      "xīngxì",
-     "xem 恆星系|恒星系[heng2 xing1 xi4]"
+     "hệ sao; thiên hà"
     ],
     [
      "10496",
@@ -51691,16 +51691,16 @@
     "question": "Khó khăn chính của điện gió là gì?",
     "questionPinyin": "",
     "options": [
-     "Truyền tải và điều phối đỉnh tải",
      "Chi phí xây dựng",
-     "Thiếu nhân lực vận hành"
+     "Thiếu nhân lực vận hành",
+     "Truyền tải và điều phối đỉnh tải"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ: khó không ở phát điện mà ở truyền tải và điều phối đỉnh tải.",
     "whyPinyin": ""
    },
@@ -51738,21 +51738,21 @@
     [
      "Tác giả nói chuyển dịch năng lượng trước hết là vấn đề gì?",
      [
-      "Phân phối chi phí và lợi ích",
       "Kỹ thuật thiết bị",
+      "Phân phối chi phí và lợi ích",
       "Truyền thông"
      ],
-     0,
+     1,
      "Bài đọc mở đầu bằng luận điểm phân phối."
     ],
     [
      "Vì sao sức cản xuất hiện?",
      [
-      "Phương án chỉ bàn phát thải, không bàn sinh kế",
       "Vì công nghệ lạc hậu",
-      "Vì thiếu vốn"
+      "Vì thiếu vốn",
+      "Phương án chỉ bàn phát thải, không bàn sinh kế"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ nguyên nhân là bỏ qua người bị ảnh hưởng."
     ],
     [
@@ -51769,20 +51769,20 @@
      "Ba biện pháp KHÔNG gồm điều nào?",
      [
       "Bù đắp trước",
-      "Lợi ích nhìn thấy được",
-      "Giữ bí mật lộ trình"
+      "Giữ bí mật lộ trình",
+      "Lợi ích nhìn thấy được"
      ],
-     2,
+     1,
      "Biện pháp thứ ba là công bố lộ trình rõ ràng."
     ],
     [
      "Điền từ: 转型不是关掉一个开关，而是重新安排一群人的___。",
      [
-      "生活",
       "设备",
-      "预算"
+      "预算",
+      "生活"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -51897,7 +51897,7 @@
      "9830",
      "先天",
      "xiāntiān",
-     "giai đoạn phôi thai (đối lập với 後天|后天 [hou4 tian1]); bẩm sinh; tự nhiên; thiên bẩm"
+     "bẩm sinh; thiên bẩm"
     ],
     [
      "8687",
@@ -52107,7 +52107,7 @@
      "8709",
      "清脆",
      "qīngcuì",
-     "rõ ràng và trong trẻo; giòn; tươi vui; rộn rã; linh lanh; âm sắc ngân vang; mong manh; yếu ớt; cũng viết 輕脆|轻脆"
+     "trong trẻo; giòn; vui tai"
     ],
     [
      "8276",
@@ -52419,7 +52419,7 @@
      "10379",
      "油漆",
      "yóuqī",
-     "sơn dầu; sơn; bôi sơn; LT:層|层[ceng2]"
+     "sơn; sơn dầu"
     ],
     [
      "7493",
@@ -53646,21 +53646,21 @@
     [
      "Vì sao đầu tư chuỗi lạnh có tỉ lệ hoàn vốn cao?",
      [
-      "Giảm hao hụt đáng kể",
       "Vì được trợ cấp",
+      "Giảm hao hụt đáng kể",
       "Vì giá rau cao"
      ],
-     0,
+     1,
      "Bài đọc nêu con số hao hụt và lợi ích."
     ],
     [
      "Giá trị của hợp tác xã là gì?",
      [
-      "Tổ chức hộ phân tán, mua/tiêu chuẩn/bán chung",
       "Tăng diện tích",
-      "Giảm thuế"
+      "Giảm thuế",
+      "Tổ chức hộ phân tán, mua/tiêu chuẩn/bán chung"
      ],
-     0,
+     2,
      "Bài đọc liệt kê ba việc “chung”."
     ],
     [
@@ -53676,11 +53676,11 @@
     [
      "Điền từ: 冷链断一小时，整批货的保质期就要___。",
      [
-      "重算",
       "延长",
+      "重算",
       "不变"
      ],
-     0,
+     1,
      "Bài đọc dùng “重算”."
     ]
    ],
@@ -53794,7 +53794,7 @@
      "6359",
      "豆子",
      "dòuzi",
-     "đậu; đỗ; LT:顆|颗[ke1]"
+     "hạt đậu; đỗ"
     ],
     [
      "8159",
@@ -53818,7 +53818,7 @@
      "9111",
      "柿子",
      "shìzi",
-     "quả hồng; LT:個|个[ge4]"
+     "quả hồng"
     ],
     [
      "9386",
@@ -53974,7 +53974,7 @@
      "5438",
      "巴掌",
      "bāzhang",
-     "lòng bàn tay; lượng từ: cái tát"
+     "bàn tay; cái tát"
     ],
     [
      "5457",
@@ -53986,7 +53986,7 @@
      "5501",
      "包扎",
      "bāozā",
-     "biến thể của 包紮|包扎[bao1 za1]"
+     "băng bó"
     ],
     [
      "7324",
@@ -54160,7 +54160,7 @@
      "6242",
      "笛子",
      "dízi",
-     "sáo trúc; LT:管[guan3]"
+     "sáo trúc"
     ],
     [
      "6286",
@@ -54178,7 +54178,7 @@
      "6643",
      "斧子",
      "fǔzi",
-     "cái rìu; rìu nhỏ; LT:把[ba3]"
+     "cái rìu"
     ],
     [
      "6732",
@@ -54214,13 +54214,13 @@
      "9167",
      "梳子",
      "shūzi",
-     "cái lược; LT:把[ba3]"
+     "cái lược"
     ],
     [
      "9350",
      "毯子",
      "tǎnzi",
-     "mền; LT:條|条[tiao2],張|张[zhang1],床[chuang2],面[mian4]"
+     "chăn; mền"
     ],
     [
      "9453",
@@ -54268,7 +54268,7 @@
      "10823",
      "柱子",
      "zhùzi",
-     "cột; LT:根[gen1]"
+     "cột"
     ],
     [
      "10828",
@@ -54406,7 +54406,7 @@
      "6534",
      "肥皂",
      "féizào",
-     "xà phòng; LT:塊|块[kuai4],條|条[tiao2]"
+     "xà phòng"
     ],
     [
      "5571",
@@ -54460,7 +54460,7 @@
      "5435",
      "八卦",
      "bāguà",
-     "bát quái của Kinh Dịch 易經|易经[Yi4 jing1]; tin đồn; nhiều chuyện"
+     "bát quái; tin đồn; chuyện phiếm"
     ],
     [
      "5532",
@@ -55224,12 +55224,12 @@
      "usage": "想X之所想，急X之所急 nghĩ điều X nghĩ, lo điều X lo (phục vụ nhân dân).",
      "error": "Không dùng cho quan hệ ngang hàng thông thường; mang sắc thái chính trị, trang trọng.",
      "zh": "领导干部不能有私心杂念，要全心全意为人民服务，想人民之所想，急人民之所急。",
-     "py": "Lǐngdǎo gànbu bùnéng yǒu sīxīn záyì, yào quánxīnquányì wèi rénmín fúwù, xiǎng rénmín zhī suǒ xiǎng, jí rénmín zhī suǒ jí.",
+     "py": "Lǐngdǎo gànbu bùnéng yǒu sīxīn zániàn, yào quánxīnquányì wèi rénmín fúwù, xiǎng rénmín zhī suǒ xiǎng, jí rénmín zhī suǒ jí.",
      "vi": "Cán bộ lãnh đạo không thể có tư tâm tạp niệm, phải toàn tâm toàn ý phục vụ nhân dân, nghĩ điều nhân dân nghĩ, lo điều nhân dân lo.",
      "examples": [
       {
        "zh": "领导干部不能有私心杂念，要全心全意为人民服务，想人民之所想，急人民之所急。",
-       "py": "Lǐngdǎo gànbu bùnéng yǒu sīxīn záyì, yào quánxīnquányì wèi rénmín fúwù, xiǎng rénmín zhī suǒ xiǎng, jí rénmín zhī suǒ jí.",
+       "py": "Lǐngdǎo gànbu bùnéng yǒu sīxīn zániàn, yào quánxīnquányì wèi rénmín fúwù, xiǎng rénmín zhī suǒ xiǎng, jí rénmín zhī suǒ jí.",
        "vi": "Cán bộ lãnh đạo không thể có tư tâm tạp niệm, phải toàn tâm toàn ý phục vụ nhân dân, nghĩ điều nhân dân nghĩ, lo điều nhân dân lo."
       },
       {
@@ -55488,8 +55488,8 @@
     "question": "Thông báo nhắc người dùng làm gì?",
     "questionPinyin": "",
     "options": [
-     "Đổi mật khẩu và bật xác thực hai yếu tố",
      "Xóa tài khoản ngay",
+     "Đổi mật khẩu và bật xác thực hai yếu tố",
      "Chuyển sang nền tảng khác"
     ],
     "optionsPinyin": [
@@ -55497,7 +55497,7 @@
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Đoạn nghe liệt kê ba việc: đổi mật khẩu, bật xác thực hai yếu tố, không dùng lại mật khẩu.",
     "whyPinyin": ""
    },
@@ -55535,11 +55535,11 @@
     [
      "Cái giá lớn nhất của rò rỉ dữ liệu là gì?",
      [
-      "Mất niềm tin",
       "Tiền phạt",
-      "Chi phí quảng cáo"
+      "Chi phí quảng cáo",
+      "Mất niềm tin"
      ],
-     0,
+     2,
      "Bài đọc nói “không nằm ở tiền phạt”."
     ],
     [
@@ -55555,21 +55555,21 @@
     [
      "Nhật ký phải đáp ứng yêu cầu gì?",
      [
-      "Lưu vết và không bị xóa tùy tiện",
       "Chỉ lưu 1 ngày",
+      "Lưu vết và không bị xóa tùy tiện",
       "Chỉ admin xem"
      ],
-     0,
+     1,
      "Bài đọc nhấn mạnh tính không thể xóa tùy tiện."
     ],
     [
      "Vì sao rủi ro dài hạn khó thấy?",
      [
-      "Vài năm sau mới bị dùng để lừa đảo",
       "Không có hậu quả",
-      "Chỉ ảnh hưởng công ty"
+      "Chỉ ảnh hưởng công ty",
+      "Vài năm sau mới bị dùng để lừa đảo"
      ],
-     0,
+     2,
      "Bài đọc nêu ví dụ số căn cước."
     ],
     [
@@ -55699,7 +55699,7 @@
      "5855",
      "唱片",
      "chàngpiàn",
-     "đĩa hát; đĩa LP; đĩa CD nhạc; album ca nhạc; Lượng từ: 張|张[zhang1]"
+     "đĩa nhạc; album"
     ],
     [
      "5997",
@@ -55723,7 +55723,7 @@
      "5772",
      "参见",
      "cānjiàn",
-     "xem thêm; yết kiến"
+     "tham khảo; yết kiến"
     ],
     [
      "5580",
@@ -55915,7 +55915,7 @@
      "5729",
      "不算",
      "bú suàn",
-     "không tính; không đếm; không được xem là; không có trọng lượng"
+     "không tính; không được coi là"
     ],
     [
      "10866",
@@ -55969,7 +55969,7 @@
      "5659",
      "冰雹",
      "bīngbáo",
-     "mưa đá; cục mưa đá; Lượng từ: 場|场[chang2], 粒[li4]"
+     "mưa đá"
     ],
     [
      "8521",
@@ -55981,7 +55981,7 @@
      "5686",
      "伯母",
      "bómǔ",
-     "vợ của anh trai của cha; thím; (cách xưng hô lịch sự với phụ nữ khoảng tuổi mẹ mình); LT:個|个[ge4]"
+     "thím; bác gái (vợ anh trai của cha)"
     ],
     [
      "5723",
@@ -56023,7 +56023,7 @@
      "5685",
      "伯父",
      "bófù",
-     "anh của cha; cách gọi kính trọng dành cho người đàn ông lớn tuổi hơn; Lượng từ: 個|个[ge4]"
+     "bác trai (anh trai của cha)"
     ],
     [
      "5783",
@@ -56371,7 +56371,7 @@
      "5607",
      "鞭炮",
      "biānpào",
-     "pháo; chuỗi pháo nhỏ; LT: 枚[mei2]"
+     "pháo"
     ],
     [
      "5683",
@@ -57405,16 +57405,16 @@
     "question": "Sở giao thông cam kết gì?",
     "questionPinyin": "",
     "options": [
-     "Trả lời từng ý kiến và công bố phương án trong một tháng",
      "Tổ chức thêm ba cuộc họp",
-     "Hoãn vô thời hạn"
+     "Hoãn vô thời hạn",
+     "Trả lời từng ý kiến và công bố phương án trong một tháng"
     ],
     "optionsPinyin": [
      "",
      "",
      ""
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Đoạn nghe nêu rõ: trả lời từng mục và công bố phương án cuối cùng trong một tháng.",
     "whyPinyin": ""
    },
@@ -57452,21 +57452,21 @@
     [
      "Thất bại phổ biến nhất của phân tích tình huống là gì?",
      [
-      "Có kết luận trước rồi chọn tài liệu",
       "Viết quá ngắn",
+      "Có kết luận trước rồi chọn tài liệu",
       "Thiếu số liệu"
      ],
-     0,
+     1,
      "Bài đọc mở đầu bằng lỗi này."
     ],
     [
      "Cửa thứ nhất yêu cầu tách điều gì?",
      [
-      "“Đã xảy ra gì” và “nên làm gì”",
       "Đúng và sai",
-      "Cũ và mới"
+      "Cũ và mới",
+      "“Đã xảy ra gì” và “nên làm gì”"
      ],
-     0,
+     2,
      "Bài đọc nêu rõ."
     ],
     [
@@ -57482,21 +57482,21 @@
     [
      "Phân tích tình huống rèn luyện điều gì?",
      [
-      "Tiết chế việc vội thắng",
       "Tốc độ viết",
+      "Tiết chế việc vội thắng",
       "Khả năng ghi nhớ"
      ],
-     0,
+     1,
      "Câu kết nêu rõ."
     ],
     [
      "Điền từ: 直到你习惯在结论后面加上那句“___”。",
      [
-      "如果……就……",
       "总之",
-      "毫无疑问"
+      "毫无疑问",
+      "如果……就……"
      ],
-     0,
+     2,
      "Câu kết của bài đọc."
     ]
    ],
@@ -57712,7 +57712,7 @@
      "6178",
      "淡季",
      "dànjì",
-     "mùa thấp điểm; mùa kinh doanh chậm; xem thêm 旺季[wang4 ji4]"
+     "mùa thấp điểm; mùa ế ẩm"
     ],
     [
      "5886",
@@ -57916,13 +57916,13 @@
      "6133",
      "大惊小怪",
      "dàjīng-xiǎoguài",
-     "to chuyện, làm quá lên"
+     "làm quá lên; chuyện bé xé ra to"
     ],
     [
      "6115",
      "打岔",
      "dǎchà",
-     "gián đoạn; ngắt lời (đặc biệt là nói chuyện); đổi chủ đề"
+     "ngắt lời; đổi chủ đề"
     ],
     [
      "6117",
@@ -59994,7 +59994,7 @@
      "10886",
      "酌情",
      "zhuóqíng",
-     "sử dụng sự thận trọng; xem xét hoàn cảnh; chiếu cố phù hợp với tình huống"
+     "tùy tình hình; chiếu cố hoàn cảnh"
     ],
     [
      "8314",
@@ -69494,7 +69494,7 @@
      "5866",
      "扯",
      "chě",
-     "kéo; xé; (vải, sợi, v.v.) mua; tán gẫu; buôn chuyện; (khẩu ngữ) (Đài Loan) nực cười; vô lý"
+     "kéo; xé; mua (vải, sợi); tán gẫu; buôn chuyện"
     ],
     [
      "5907",
@@ -69644,7 +69644,7 @@
      "9328",
      "胎",
      "tāi",
-     "bào thai; lượng từ cho lứa (chó con, v.v.); lớp lót (trong quần áo hoặc chăn đệm); dạ con mang thai; (nghĩa bóng) khởi nguồn; ngọn ngành; từ mượn lốp xe"
+     "bào thai; lốp xe"
     ],
     [
      "9343",
@@ -70464,7 +70464,7 @@
       [
        "财政官员",
        "让出去的地，地价损失谁来承担？",
-       "ràng chū qù de de， de jià sǔn shī shuí lái chéng dān？",
+       "ràng chū qù de dì， dì jià sǔn shī shuí lái chéng dān？",
        "Đất nhường ra, thiệt hại giá đất ai chịu?",
        "cái zhèng guān yuán",
        ""
@@ -75024,7 +75024,7 @@
      "9589",
      "玩弄",
      "wánnòng",
-     "chơi đùa với; đùa giỡn với; tán tỉnh với; tham gia vào; tận dụng"
+     "đùa giỡn; chơi đùa; lợi dụng"
     ],
     [
      "X39-72",
@@ -76593,7 +76593,7 @@
       },
       {
        "zh": "我在孩子的成长过程中，给予他充分的自由。我不逼他学奥数，除非他自己愿意学；不逼他音乐考级，只求培养些许乐感；不逼他学外语，只为他提供开口讲外语的机会。",
-       "py": "Wǒ zài háizi de chéngzhǎng guòchéng zhōng, jǐyǔ tā chōngfèn de zìyóu. Wǒ bù bī tā xué àoshù, chúfēi tā zìjǐ yuànyì xué; bù bī tā yīnyuè kǎojí, zhǐqiú péiyǎng xiēxǔ lè gǎn; bù bī tā xué wàiyǔ, zhǐ wèi tā tígōng kāikǒu jiǎng wàiyǔ de jīhuì.",
+       "py": "Wǒ zài háizi de chéngzhǎng guòchéng zhōng, jǐyǔ tā chōngfèn de zìyóu. Wǒ bù bī tā xué àoshù, chúfēi tā zìjǐ yuànyì xué; bù bī tā yīnyuè kǎojí, zhǐqiú péiyǎng xiēxǔ yuè gǎn; bù bī tā xué wàiyǔ, zhǐ wèi tā tígōng kāikǒu jiǎng wàiyǔ de jīhuì.",
        "vi": "Trong quá trình trưởng thành của con, tôi cho con tự do đầy đủ. Tôi không ép con học toán Olympic, trừ phi con tự nguyện học; không ép con thi cấp âm nhạc, chỉ cầu bồi dưỡng một chút cảm nhạc; không ép con học ngoại ngữ, chỉ vì con cung cấp cơ hội mở miệng nói ngoại ngữ."
       }
      ]
@@ -77545,7 +77545,7 @@
      "9243",
      "司空见惯",
      "sīkōng-jiànguàn",
-     "chuyện thường ngày"
+     "chuyện thường ngày; quá quen thuộc"
     ],
     [
      "X40-65",
@@ -83762,7 +83762,7 @@
      "8646",
      "腔",
      "qiāng",
-     "(hình thức kết hợp) khoang; giai điệu; giọng (trong lời nói); (cũ) (lượng từ cho xác gia súc bị mổ)"
+     "khoang; giọng; điệu"
     ],
     [
      "10250",

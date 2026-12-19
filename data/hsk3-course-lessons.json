@@ -214,11 +214,11 @@
         "py": "Wǒ yéyé shì lǎoshī, wǒ nǎinǎi shì yìshēng. Tāmen dōu hěn xǐhuān bāngzhù biérén.",
         "question": "Ông nội của người nói làm nghề gì?",
         "options": [
-          "Bác sĩ",
           "Giáo viên",
+          "Bác sĩ",
           "Tài xế"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Đoạn văn nói rõ 'Ông nội là giáo viên' (我爷爷是老师)."
       },
       "reading": {
@@ -1239,10 +1239,10 @@
         "question": "Vào cuối tuần, đôi khi người nói làm gì?",
         "options": [
           "Đi làm",
-          "Đi công viên",
-          "Ngủ cả ngày"
+          "Ngủ cả ngày",
+          "Đi công viên"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Đoạn văn nói 有时候去公园散步, và 一般不工作."
       },
       "reading": {
@@ -1693,11 +1693,11 @@
         "py": "Wǒ jīntiān hěn è, zài fàndiàn diǎn le yìwǎn niúròumiàn, háidiǎn le yìpán qīngcài. Fàndiàn de xīguā hěn xīnxiān, wǒ chī le liǎngkuài, jué dé hěntián.",
         "question": "Người nói ăn gì để tráng miệng?",
         "options": [
-          "Kem",
           "Dưa hấu",
+          "Kem",
           "Bánh ngọt"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Đoạn văn nói người nói ăn hai miếng 西瓜 và thấy rất ngọt."
       },
       "reading": {
@@ -2586,10 +2586,10 @@
         "question": "Xe thực tế khởi hành lúc mấy giờ?",
         "options": [
           "9 giờ",
-          "10 giờ",
-          "11 giờ"
+          "11 giờ",
+          "10 giờ"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Đoạn văn nói xe vốn 9 giờ khởi hành nhưng bị trễ, phải đợi đến 10 giờ."
       },
       "reading": {
@@ -3052,11 +3052,11 @@
         "py": "Zhège chéngshì de chūntiān hěn duǎn, xiàtiān què hěn cháng. Běifāng de qiūtiān zuì piàoliang, shùyè dōu biànchéng le huángsè.",
         "question": "Mùa nào được nhắc đến là dài?",
         "options": [
-          "Mùa xuân",
           "Mùa hè",
+          "Mùa xuân",
           "Mùa thu"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Đoạn văn nói mùa hè rất dài (夏天很长)."
       },
       "reading": {
@@ -4013,11 +4013,11 @@
         "py": "Zhāng āyí gǎnmào le, yìshēng ràng tā duōhēshuǐ, duō xiūxī. Tā de fángjiān hěn gānjìng, tā de nǚér měitiān lái zhàogù tā.",
         "question": "Ai chăm sóc Dì Trương mỗi ngày?",
         "options": [
-          "Con gái",
           "Bác sĩ",
-          "Bạn bè"
+          "Bạn bè",
+          "Con gái"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Đoạn văn nói 她的女儿每天来照顾她."
       },
       "reading": {
@@ -5460,11 +5460,11 @@
         "py": "Xiǎo Lǐ diū le yígèbāo, lǐmiàn yǒu tā de hùzhào hé yínhángkǎ. Tā hěnzháojí, péngyǒu bāng tā dǎdiànhuà gěi jǐngchá, hái bāng tā jiějué le wèntí.",
         "question": "Điều gì khiến Tiểu Lý lo lắng?",
         "options": [
-          "Mất túi",
           "Bị bệnh",
-          "Đi trễ"
+          "Đi trễ",
+          "Mất túi"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Đoạn văn nói 小李丢了一个包, 他很着急."
       },
       "reading": {
@@ -5936,11 +5936,11 @@
         "py": "Zhōumò wǒmen xuéxiào kāi yùndònghuì. Wǒ cānjiā le lánqiú hé yǔmáoqiú bǐsài, hái pāi le hěnduō zhàopiān, yòu kàn le yìcháng jīngcǎi de biǎoyǎn.",
         "question": "Người nói không tham gia môn nào?",
         "options": [
+          "Bơi lội",
           "Bóng rổ",
-          "Cầu lông",
-          "Bơi lội"
+          "Cầu lông"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Đoạn văn chỉ nói bóng rổ và cầu lông; không có bơi lội."
       },
       "reading": {
@@ -7045,10 +7045,10 @@
         "question": "Nếu trời mưa vào ngày mai thì họ làm gì?",
         "options": [
           "Leo núi",
-          "Ở nhà đọc sách",
-          "Đi thư viện"
+          "Đi thư viện",
+          "Ở nhà đọc sách"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Đoạn văn nói 如果下雨，我们就在家看书."
       },
       "reading": {

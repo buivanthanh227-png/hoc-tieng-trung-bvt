@@ -307,11 +307,11 @@
   "vi": "Ngân hàng trung ương hôm qua công bố hạ lãi suất báo giá cho vay kỳ hạn một năm mười điểm cơ bản. Giới phân tích cho rằng việc này giảm chi phí huy động vốn của doanh nghiệp, nhưng cũng ảnh hưởng đến lợi tức tiền gửi. Phía ngân hàng cho biết trong ngắn hạn sẽ không hạ mạnh lãi suất tiền gửi, để tránh dòng vốn chảy ra ngoài. Giới thị trường cho rằng hai quý tới lãi suất vẫn còn dư địa hạ, nhưng mức độ phụ thuộc diễn biến giá cả.",
   "question": "Giới phân tích nhận định việc hạ lãi suất sẽ thế nào?",
   "options": [
-   "Giảm chi phí vốn của doanh nghiệp, đồng thời ảnh hưởng lợi tức tiền gửi",
    "Chỉ ảnh hưởng thị trường chứng khoán",
-   "Không có tác động"
+   "Không có tác động",
+   "Giảm chi phí vốn của doanh nghiệp, đồng thời ảnh hưởng lợi tức tiền gửi"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu hai tác động: giảm chi phí huy động vốn và ảnh hưởng đến lợi tức tiền gửi."
  },
  "reading": {
@@ -345,11 +345,11 @@
   [
    "“Lợi suất dự kiến không đại diện lợi suất thực tế” nói lên điều gì?",
    [
-    "Lợi suất không chắc chắn",
     "Lợi suất chắc chắn đạt",
+    "Lợi suất không chắc chắn",
     "Bản mô tả vô dụng"
    ],
-   0,
+   1,
    "Câu này nhắc rằng con số chỉ là dự kiến."
   ],
   [
@@ -375,21 +375,21 @@
   [
    "Mục tiêu của quản trị rủi ro là gì?",
    [
-    "Để người gánh rủi ro biết mình gánh gì",
     "Tiêu diệt mọi rủi ro",
+    "Để người gánh rủi ro biết mình gánh gì",
     "Tăng lợi suất"
    ],
-   0,
+   1,
    "Tác giả định nghĩa rõ: không phải xóa rủi ro mà là minh bạch."
   ],
   [
    "Điền từ: 看不懂收益从哪里来的产品，就___。",
    [
-    "不要买",
     "多买",
-    "问朋友"
+    "问朋友",
+    "不要买"
    ],
-   0,
+   2,
    "Câu kết của bài đọc."
   ]
  ],

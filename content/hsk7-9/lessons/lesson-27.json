@@ -312,11 +312,11 @@
   "vi": "Sở phát triển và cải cách thành phố hôm qua công bố: dự án điện gió vùng núi phía bắc đã hòa lưới, sản lượng năm dự kiến đủ cho mười hai vạn hộ dùng điện. Người phụ trách dự án cho biết khó khăn của điện gió không nằm ở phát điện, mà ở truyền tải và điều phối đỉnh tải: lúc gió lớn thì điện dùng không hết, lúc gió nhỏ lại phải dựa vào nguồn khác bù vào. Sở cũng cho biết dự án lưu trữ sẽ được trợ cấp theo công suất, tiêu chuẩn cụ thể công bố tháng sau.",
   "question": "Khó khăn chính của điện gió là gì?",
   "options": [
-   "Truyền tải và điều phối đỉnh tải",
    "Chi phí xây dựng",
-   "Thiếu nhân lực vận hành"
+   "Thiếu nhân lực vận hành",
+   "Truyền tải và điều phối đỉnh tải"
   ],
-  "answer": 0,
+  "answer": 2,
   "why": "Đoạn nghe nêu rõ: khó không ở phát điện mà ở truyền tải và điều phối đỉnh tải."
  },
  "reading": {
@@ -350,21 +350,21 @@
   [
    "Tác giả nói chuyển dịch năng lượng trước hết là vấn đề gì?",
    [
-    "Phân phối chi phí và lợi ích",
     "Kỹ thuật thiết bị",
+    "Phân phối chi phí và lợi ích",
     "Truyền thông"
    ],
-   0,
+   1,
    "Bài đọc mở đầu bằng luận điểm phân phối."
   ],
   [
    "Vì sao sức cản xuất hiện?",
    [
-    "Phương án chỉ bàn phát thải, không bàn sinh kế",
     "Vì công nghệ lạc hậu",
-    "Vì thiếu vốn"
+    "Vì thiếu vốn",
+    "Phương án chỉ bàn phát thải, không bàn sinh kế"
    ],
-   0,
+   2,
    "Bài đọc nêu rõ nguyên nhân là bỏ qua người bị ảnh hưởng."
   ],
   [
@@ -381,20 +381,20 @@
    "Ba biện pháp KHÔNG gồm điều nào?",
    [
     "Bù đắp trước",
-    "Lợi ích nhìn thấy được",
-    "Giữ bí mật lộ trình"
+    "Giữ bí mật lộ trình",
+    "Lợi ích nhìn thấy được"
    ],
-   2,
+   1,
    "Biện pháp thứ ba là công bố lộ trình rõ ràng."
   ],
   [
    "Điền từ: 转型不是关掉一个开关，而是重新安排一群人的___。",
    [
-    "生活",
     "设备",
-    "预算"
+    "预算",
+    "生活"
    ],
-   0,
+   2,
    "Câu kết của bài đọc."
   ]
  ],

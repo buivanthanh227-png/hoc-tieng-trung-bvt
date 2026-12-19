@@ -307,11 +307,11 @@
   "vi": "Viện trọng tài tranh chấp lao động thành phố công bố: năm ngoái tiếp nhận ba nghìn hai trăm vụ, trong đó sáu mươi phần trăm được giải quyết bằng hòa giải trước khi mở phiên. Trọng tài viên cho biết khâu có tỉ lệ hòa giải thành công cao nhất không phải lần gặp đầu tiên, mà là sau khi hai bên nộp chứng cứ. Vì chứng cứ vừa đưa ra, nhiều tranh cãi biến thành bài tính. Viện trọng tài nhắc người lao động trước khi yêu cầu trọng tài nên giữ phiếu lương, hợp đồng và ghi chép trao đổi.",
   "question": "Khâu nào có tỉ lệ hòa giải thành công cao nhất?",
   "options": [
-   "Sau khi hai bên nộp chứng cứ",
    "Lần gặp đầu tiên",
+   "Sau khi hai bên nộp chứng cứ",
    "Ngày mở phiên"
   ],
-  "answer": 0,
+  "answer": 1,
   "why": "Đoạn nghe nêu rõ: sau khi chứng cứ được đưa ra, tranh cãi biến thành bài tính nên dễ hòa giải hơn."
  },
  "reading": {
@@ -345,11 +345,11 @@
   [
    "Tác giả nói cách hiểu “đàm phán là thuyết phục” trong hợp tác dài hạn thế nào?",
    [
-    "Thường có hại",
     "Luôn hiệu quả",
-    "Không ảnh hưởng"
+    "Không ảnh hưởng",
+    "Thường có hại"
    ],
-   0,
+   2,
    "Bài đọc nói cách hiểu này có hại về dài hạn."
   ],
   [
@@ -365,21 +365,21 @@
   [
    "Phương án thay thế quyết định điều gì?",
    [
-    "Thế đứng của bạn",
     "Thái độ đối phương",
+    "Thế đứng của bạn",
     "Độ dài hợp đồng"
    ],
-   0,
+   1,
    "Bài đọc: câu trả lời “không đàm phán được thì sao” quyết định thế đứng."
   ],
   [
    "Tác giả chủ trương dùng con bài thế nào?",
    [
-    "Giải phóng theo từng bước",
     "Tung hết một lần",
-    "Không dùng"
+    "Không dùng",
+    "Giải phóng theo từng bước"
    ],
-   0,
+   2,
    "Bài đọc khuyên chia bước và giữ không gian hợp tác."
   ],
   [

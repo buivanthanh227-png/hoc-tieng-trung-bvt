@@ -73,12 +73,12 @@ test('HSK 7-9 vocabulary keeps CTI and supplemental words distinguishable', () =
 
 test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-6 totals', () => {
   for (const [level, start, end, total, code] of [[7, 1, 15, 1868, 'C1'], [8, 16, 30, 1867, 'C2'], [9, 31, 45, 1865, 'C3']]) {
-    const entry = "'" + level + "':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-audit-fix-a',total:" + total
+    const entry = "'" + level + "':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a',total:" + total
       + ",totalLessons:15,range:[" + start + ',' + end + "],code:'" + code + "',sourceLevel:'7-9'}";
     assert.ok(script.includes(entry), 'missing HSK 7-9 group config ' + level);
   }
   assert.ok(!script.includes("'7-9':{url:"), 'the single 45-lesson HSK 7-9 entry must be gone');
-  for (const [level, total, suffix] of [[3, 500, '20261219-audit-fix-a'], [4, 1000, '20261219-audit-remediation-a'], [5, 1600, '20261219-audit-fix-a'], [6, 1800, '20261219-audit-fix-a']]) {
+  for (const [level, total, suffix] of [[3, 500, '20261219-editorial-a'], [4, 1000, '20261219-editorial-a'], [5, 1600, '20261219-editorial-a'], [6, 1800, '20261219-editorial-a']]) {
     assert.ok(script.includes("'" + level + "':{url:'./data/hsk" + level + "-course-lessons.json?v=hsk" + level + "-course-" + suffix + "',total:" + total + '}'));
   }
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
@@ -157,9 +157,9 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk6-9-audit-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk6-9-audit-a'));
-  assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-audit-fix-a'"));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
+  assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));

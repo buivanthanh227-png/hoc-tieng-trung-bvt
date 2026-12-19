@@ -1002,16 +1002,16 @@
         "question": "Người nói học ngôn ngữ nào?",
         "options": [
           "英语",
-          "汉语",
-          "日语"
+          "日语",
+          "汉语"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "我学习汉语 nghĩa là tôi học tiếng Trung.",
         "py": "Wǒ shì Zhōngguó rén. Wǒ xuéxí Hànyǔ, wǒ de péngyou yě xuéxí Zhōngwén.",
         "optionsPinyin": [
           "yīng yǔ",
-          "Hànyǔ",
-          "rì yǔ"
+          "rì yǔ",
+          "Hànyǔ"
         ],
         "whyPinyin": "wǒ xuéxí Hànyǔ",
         "questionPinyin": ""
@@ -1122,7 +1122,7 @@
             "我们都是学生。"
           ],
           2,
-          "我们 + 都 + 是 + 学生.",
+          "Câu đúng dùng cấu trúc “我们 + 都 + 是 + 学生”, nghĩa là “chúng tôi đều là học sinh”; 都 đứng sau chủ ngữ để nhấn mạnh “đều”.",
           "",
           [
             "wǒmen bù xuésheng",
@@ -1440,11 +1440,11 @@
         "zh": "我家有四口人：爸爸、妈妈、哥哥和我。",
         "question": "Gia đình người nói có bao nhiêu người?",
         "options": [
+          "Bốn người",
           "Hai người",
-          "Ba người",
-          "Bốn người"
+          "Ba người"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "四口人 nghĩa là bốn người trong gia đình.",
         "py": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.",
         "optionsPinyin": [
@@ -2289,11 +2289,11 @@
         "zh": "我的手机号是一三八一二三四五六七八。",
         "question": "Dãy số được đọc là gì?",
         "options": [
-          "13812345678",
           "13812345687",
-          "13812345679"
+          "13812345679",
+          "13812345678"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "一三八一二三四五六七八 nghĩa là 13812345678.",
         "py": "Wǒ de shǒujī hào shì yāo sān bā yāo èr sān sì wǔ liù qī bā.",
         "optionsPinyin": [
@@ -2715,11 +2715,11 @@
         "zh": "小安早上八点上班，晚上六点半下班。",
         "question": "Tiểu An tan làm lúc mấy giờ?",
         "options": [
-          "6 giờ",
           "6 giờ rưỡi",
+          "6 giờ",
           "8 giờ"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "晚上六点半 là 6 giờ 30 phút tối.",
         "py": "Xiǎo Ān zǎoshang bā diǎn shàngbān, wǎnshang liù diǎn bàn xiàbān.",
         "optionsPinyin": [
@@ -2785,7 +2785,7 @@
             "小安晚上八点上班。"
           ],
           0,
-          "小安 + 早上八点 + 上班.",
+          "Câu đúng sắp xếp theo trật tự “小安 + 早上八点 + 上班”, nghĩa là “Tiểu An đi làm lúc 8 giờ sáng”; trạng ngữ thời gian đứng trước động từ.",
           "",
           [
             "Xiǎo Ān zǎoshang bā diǎn shàngbān",
@@ -3563,11 +3563,11 @@
         "zh": "我明天上午在学校学习汉语，下午在家写汉字。",
         "question": "Buổi chiều người nói làm gì?",
         "options": [
-          "Ở nhà viết chữ Hán",
           "Ở trường học",
-          "Đi làm"
+          "Đi làm",
+          "Ở nhà viết chữ Hán"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "下午在家写汉字 nghĩa là buổi chiều ở nhà viết chữ Hán.",
         "py": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí Hànyǔ, xiàwǔ zài jiā xiě Hànzì.",
         "optionsPinyin": [
@@ -4422,11 +4422,11 @@
         "zh": "我会说汉语，也会写汉字。我想做老师。",
         "question": "Người nói biết làm được những việc gì?",
         "options": [
-          "Nói tiếng Trung và viết chữ Hán",
           "Lái xe và nấu ăn",
+          "Nói tiếng Trung và viết chữ Hán",
           "Đọc tiếng Anh"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "我会说汉语，也会写汉字。 nghĩa là tôi biết nói tiếng Trung và cũng biết viết chữ Hán.",
         "py": "Wǒ huì shuō Hànyǔ, yě huì xiě Hànzì. Wǒ xiǎng zuò lǎoshī.",
         "optionsPinyin": [
@@ -4839,10 +4839,10 @@
         "question": "Hôm nay ngoài trời đang có hiện tượng gì?",
         "options": [
           "Tuyết rơi",
-          "Mưa",
-          "Trời nắng"
+          "Trời nắng",
+          "Mưa"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "正在下雨 nghĩa là đang mưa.",
         "py": "Zuótiān xià xuě le, jīntiān bú xià xuě, wàibian zhèngzài xià yǔ.",
         "optionsPinyin": [
@@ -4908,7 +4908,7 @@
             "昨天下雪了。"
           ],
           2,
-          "昨天 + 下雪 + 了.",
+          "Câu đúng dùng “昨天 + 下雪 + 了”, nghĩa là “hôm qua tuyết rơi”; 了 đánh dấu sự việc đã xảy ra.",
           "",
           [
             "zuótiān xuě xià ma",
@@ -6095,10 +6095,10 @@
         "question": "Người nói đến sân bay bằng phương tiện nào?",
         "options": [
           "Tàu hỏa",
-          "Taxi",
-          "Máy bay"
+          "Máy bay",
+          "Taxi"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "坐出租车 nghĩa là đi taxi.",
         "py": "Wǒ zuò chūzūchē qù jīchǎng, shàngwǔ jiǔ diǎn zài jīchǎng jiàn péngyou.",
         "optionsPinyin": [
