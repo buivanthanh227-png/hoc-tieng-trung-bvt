@@ -54,7 +54,7 @@
       ],
       "grammar": [
         {
-          "id": 8,
+          "id": 9,
           "title": "您 – kính xưng",
           "titlePinyin": "nín",
           "note": "Dùng 您 khi nói với người lớn tuổi, thầy cô hoặc người cần thể hiện sự kính trọng.",
@@ -65,7 +65,7 @@
           "viPinyin": ""
         },
         {
-          "id": 11,
+          "id": 2,
           "title": "们 – hậu tố số nhiều",
           "titlePinyin": "men",
           "note": "们 thường đứng sau đại từ hoặc danh từ chỉ người để biểu thị số nhiều.",
@@ -76,7 +76,6 @@
           "viPinyin": ""
         },
         {
-          "id": 47,
           "title": "Lời chào và đáp lời",
           "titlePinyin": "",
           "note": "你好 dùng để chào hỏi; 谢谢 dùng để cảm ơn và 不客气 dùng để đáp lời cảm ơn.",
@@ -747,7 +746,7 @@
           "182",
           "什么",
           "shénme",
-          "gì?"
+          "gì; cái gì"
         ],
         [
           "181",
@@ -759,7 +758,7 @@
           "171",
           "认识",
           "rènshi",
-          "biết"
+          "quen biết; làm quen; nhận ra"
         ],
         [
           "156",
@@ -801,7 +800,7 @@
           "115",
           "吗",
           "ma",
-          "(trợ từ nghi vấn cho câu hỏi \"có-không\")"
+          "không? (trợ từ cuối câu hỏi có/không)"
         ],
         [
           "219",
@@ -819,7 +818,7 @@
           "166",
           "请问",
           "qǐngwèn",
-          "xin lỗi, cho tôi hỏi...?"
+          "xin hỏi; cho tôi hỏi"
         ],
         [
           "231",
@@ -846,7 +845,7 @@
           "yêu"
         ]
       ],
-      "titlePinyin": "wǒ jiào Lǐ Wén",
+      "titlePinyin": "Wǒ jiào Lǐ Wén",
       "goalsPinyin": [
         "wǒ jiào",
         "shénme shéi",
@@ -897,7 +896,7 @@
           "Wǒ bú shì lǎoshī.",
           "Tôi không phải giáo viên.",
           "Wǒ bú shì lǎoshī.",
-          "bù shì",
+          "bú shì",
           ""
         ]
       ],
@@ -1073,13 +1072,13 @@
           ],
           2,
           "不 đổi thành bú trước thanh 4.",
-          "bù shì",
+          "",
           [
             "",
             "",
             ""
           ],
-          "bù"
+          "bú shì"
         ],
         [
           "也 có nghĩa gì?",
@@ -1180,13 +1179,13 @@
           "201",
           "他们",
           "tāmen",
-          "họ"
+          "họ (nam hoặc nhóm có cả nam)"
         ],
         [
           "205",
           "她们",
           "tāmen",
-          "họ"
+          "họ (nữ)"
         ],
         [
           "202",
@@ -1222,7 +1221,7 @@
           "4",
           "吧",
           "ba",
-          "(trợ từ ngữ khí chỉ gợi ý hoặc phỏng đoán)"
+          "nhé; đi; thôi (trợ từ ngữ khí, tùy ngữ cảnh)"
         ],
         [
           "10",
@@ -1267,7 +1266,7 @@
           "tiền tố tạo số thứ tự"
         ]
       ],
-      "titlePinyin": "wǒ shì Zhōngguó rén",
+      "titlePinyin": "Wǒ shì Zhōngguó rén",
       "goalsPinyin": [
         "",
         "shì",
@@ -1298,7 +1297,7 @@
           "Wǒ yǒu liǎng ge háizi.",
           "Tôi có hai người con.",
           "Wǒ yǒu liǎng ge háizi.",
-          "gè liǎng",
+          "liǎng ge",
           ""
         ],
         [
@@ -1739,7 +1738,7 @@
           "Jīntiān wǒ xiūxi.",
           "Hôm nay tôi nghỉ.",
           "Jīntiān wǒ xiūxi.",
-          "xiū xí",
+          "xiūxi",
           ""
         ],
         [
@@ -1759,7 +1758,7 @@
           "Wǎnshang wǒ kàn diànshì.",
           "Buổi tối tôi xem tivi.",
           "Wǎnshang wǒ kàn diànshì.",
-          "shàng wǎnshang",
+          "wǎnshang",
           ""
         ]
       ],
@@ -1769,7 +1768,7 @@
           "title": "不 – phủ định thói quen/lịch trình",
           "note": "不 đứng trước động từ để nói không làm việc gì ở hiện tại hoặc theo lịch.",
           "zh": "我今天不上班。",
-          "py": "Wǒ jīntiān bù shàngbān.",
+          "py": "Wǒ jīntiān bú shàngbān.",
           "vi": "Hôm nay tôi không đi làm.",
           "titlePinyin": "bù",
           "notePinyin": "bù"
@@ -1906,7 +1905,7 @@
         [
           "Tôi không đi làm.",
           "我不上班。",
-          "Wǒ bù shàngbān."
+          "Wǒ bú shàngbān."
         ],
         [
           "Buổi tối tôi xem tivi.",
@@ -1943,11 +1942,11 @@
           "不上班 là không đi làm.",
           "",
           [
-            "jīntiān wǒ bù shàngbān",
+            "jīntiān wǒ bú shàngbān",
             "jīntiān wǒ bù gōngzuò",
             "jīntiān wǒ méi shàngbān ma"
           ],
-          "bù shàngbān"
+          "bú shàngbān"
         ],
         [
           "起床 nghĩa là gì?",
@@ -2135,7 +2134,7 @@
           "cửa hàng; tiệm"
         ]
       ],
-      "titlePinyin": "jīntiān wǒ xiūxi",
+      "titlePinyin": "Jīntiān wǒ xiūxi",
       "goalsPinyin": [
         "",
         "",
@@ -2143,7 +2142,7 @@
       ],
       "writingPinyin": [
         "xiū",
-        "xí",
+        "xī",
         "zǎo",
         "wǎn"
       ]
@@ -2176,7 +2175,7 @@
           "Nǐ de shǒujī hào shì duōshao?",
           "Số điện thoại của bạn là bao nhiêu?",
           "Nǐ de shǒujī hào shì duōshao?",
-          "shǎo duōshao",
+          "duōshao",
           ""
         ],
         [
@@ -2204,7 +2203,7 @@
         {
           "id": 11,
           "title": "Đọc số",
-          "note": "Đọc từng chữ số khi đọc số điện thoại; số 0 đọc 零, số 2 trong dãy số đọc 二.",
+          "note": "Đọc từng chữ số khi đọc số điện thoại; số 0 đọc 零, số 2 trong dãy số đọc 二. Trong số điện thoại, số 1 thường đọc yāo.",
           "zh": "我的手机号是一三八一二三四五六七八。",
           "py": "Wǒ de shǒujī hào shì yāo sān bā yāo èr sān sì wǔ liù qī bā.",
           "vi": "Số điện thoại của tôi là 13812345678.",
@@ -2308,7 +2307,7 @@
       "reading": {
         "title": "TRAO ĐỔI SỐ ĐIỆN THOẠI",
         "zh": "李文有一个新手机。他问朋友的手机号是多少。朋友说：“我的号码是一三八一二三四五六七八。”李文写下来。",
-        "py": "Lǐ Wén yǒu yí ge xīn shǒujī. Tā wèn péngyou de shǒujī hào shì duōshao. Péngyou shuō: “wǒ de hàomǎ shì yāo sān bā yāo èr sān sì wǔ liù qī bā. ”Lǐ Wén xiě xiàlái.",
+        "py": "Lǐ Wén yǒu yí ge xīn shǒujī. Tā wèn péngyou de shǒujī hào shì duōshao. Péngyou shuō: “Wǒ de hàomǎ shì yāo sān bā yāo èr sān sì wǔ liù qī bā.” Lǐ Wén xiě xiàlái.",
         "vi": "Lý Văn có điện thoại mới. Cậu hỏi số điện thoại của bạn. Người bạn đọc số, Lý Văn ghi lại.",
         "titlePinyin": ""
       },
@@ -2555,7 +2554,7 @@
           "chó"
         ]
       ],
-      "titlePinyin": "nǐ de shǒujī hào shì duōshao",
+      "titlePinyin": "Nǐ de shǒujī hào shì duōshao",
       "goalsPinyin": [
         "",
         "duōshao",
@@ -2586,7 +2585,7 @@
           "Wǒ wǎnshang liù diǎn bàn xiàbān.",
           "Tôi tan làm lúc 6 giờ rưỡi tối.",
           "Wǒ wǎnshang liù diǎn bàn xiàbān.",
-          "shàng wǎnshang",
+          "wǎnshang",
           ""
         ],
         [
@@ -2595,8 +2594,8 @@
           "我工作三十分钟。",
           "Wǒ gōngzuò sānshí fēnzhōng.",
           "Tôi làm việc 30 phút.",
-          "Wǒ gōngzuò sān shífēn zhōng.",
-          "fēn zhōng",
+          "Wǒ gōngzuò sānshí fēnzhōng.",
+          "fēnzhōng",
           ""
         ],
         [
@@ -2606,7 +2605,7 @@
           "Wǒ liù diǎn xiàbān.",
           "Tôi tan làm lúc 6 giờ.",
           "Wǒ liù diǎn xiàbān.",
-          "xià bān shàngbān",
+          "xiàbān",
           ""
         ]
       ],
@@ -2752,7 +2751,7 @@
         [
           "Tiểu An mấy giờ về nhà?",
           "小安几点回家？",
-          "Xiǎo Ān jǐ diǎn huí jiā."
+          "Xiǎo Ān jǐ diǎn huí jiā?"
         ],
         [
           "Tiểu An làm việc ở công ty.",
@@ -3395,22 +3394,22 @@
           "134",
           "哪儿",
           "nǎr",
-          "ở đâu?"
+          "ở đâu"
         ],
         [
           "135",
           "哪些",
           "nǎxiē",
-          "những cái nào?"
+          "những cái nào"
         ],
         [
           "136",
           "那",
           "nà",
-          "(chỉ định) đó"
+          "đó; kia"
         ]
       ],
-      "titlePinyin": "wǒ bàba yě zài yīyuàn gōngzuò",
+      "titlePinyin": "Wǒ bàba yě zài yīyuàn gōngzuò",
       "goalsPinyin": [
         "",
         "yě dōu",
@@ -3829,7 +3828,7 @@
           "bạn trai"
         ]
       ],
-      "titlePinyin": "wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
+      "titlePinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
       "goalsPinyin": [
         "",
         "zài",
@@ -3870,7 +3869,7 @@
           "Píngguǒ hěn piányi.",
           "Táo rất rẻ.",
           "Píngguǒ hěn piányi.",
-          "yí",
+          "piányi",
           ""
         ],
         [
@@ -3880,7 +3879,7 @@
           "Zhège duōshao qián?",
           "Cái này bao nhiêu tiền?",
           "Zhège duōshao qián?",
-          "shǎo duōshao",
+          "duōshao",
           ""
         ]
       ],
@@ -4032,7 +4031,7 @@
       },
       "recall": [
         [
-          "Táo ở đây thật rẻ！",
+          "Táo ở đây thật rẻ!",
           "这儿的苹果真便宜！",
           "Zhèr de píngguǒ zhēn piányi!"
         ],
@@ -4049,7 +4048,7 @@
         [
           "Trái cây không đắt.",
           "水果不贵。",
-          "Shuǐguǒ bù guì."
+          "Shuǐguǒ bú guì."
         ]
       ],
       "quiz": [
@@ -4186,7 +4185,7 @@
           "105",
           "块",
           "kuài",
-          "đồng (đơn vị tiền tệ); miếng/cục"
+          "tệ (khẩu ngữ; đơn vị tiền tệ); miếng; cục"
         ],
         [
           "268",
@@ -4222,7 +4221,7 @@
           "233",
           "想",
           "xiǎng",
-          "nghĩ (về)"
+          "muốn; nghĩ"
         ],
         [
           "252",
@@ -4267,7 +4266,7 @@
           "sữa bò"
         ]
       ],
-      "titlePinyin": "zhèr de píngguǒ zhēn piányi",
+      "titlePinyin": "Zhèr de píngguǒ zhēn piányi",
       "goalsPinyin": [
         "",
         "zhèr nàr",
@@ -4318,7 +4317,7 @@
           "Wǒ huì xiě Hànzì.",
           "Tôi biết viết chữ Hán.",
           "Wǒ huì xiě Hànzì.",
-          "huì huí",
+          "huì",
           ""
         ]
       ],
@@ -4428,7 +4427,7 @@
           "Đọc tiếng Anh"
         ],
         "answer": 0,
-        "why": "我想做老师 nghĩa là tôi muốn làm giáo viên.",
+        "why": "我会说汉语，也会写汉字。 nghĩa là tôi biết nói tiếng Trung và cũng biết viết chữ Hán.",
         "py": "Wǒ huì shuō Hànyǔ, yě huì xiě Hànzì. Wǒ xiǎng zuò lǎoshī.",
         "optionsPinyin": [
           "",
@@ -4683,7 +4682,7 @@
           "buổi tối"
         ]
       ],
-      "titlePinyin": "wǒ dú dàxué ne",
+      "titlePinyin": "Wǒ dú dàxué ne",
       "goalsPinyin": [
         "",
         "huì néng",
@@ -5098,7 +5097,7 @@
           "Chủ nhật"
         ]
       ],
-      "titlePinyin": "zuótiān xià xuě le",
+      "titlePinyin": "Zuótiān xià xuě le",
       "goalsPinyin": [
         "",
         "le",
@@ -5149,7 +5148,7 @@
           "Wǒ xiǎng hē chá.",
           "Tôi muốn uống trà.",
           "Wǒ xiǎng hē chá.",
-          "hē hé",
+          "hē",
           ""
         ]
       ],
@@ -5513,7 +5512,7 @@
           "một vài; một ít"
         ]
       ],
-      "titlePinyin": "qǐng gěi wǒ yì bēi chá",
+      "titlePinyin": "Qǐng gěi wǒ yì bēi chá",
       "goalsPinyin": [
         "",
         "qǐng",
@@ -5554,7 +5553,7 @@
           "Wǒ juéde diànyǐng hěn hǎokàn.",
           "Tôi thấy bộ phim rất hay.",
           "Wǒ juéde diànyǐng hěn hǎokàn.",
-          "de juéde",
+          "juéde",
           ""
         ],
         [
@@ -5836,7 +5835,7 @@
           "108",
           "了",
           "le",
-          "(trợ từ chỉ hành động đã hoàn thành)"
+          "rồi (trợ từ biểu thị sự hoàn thành hoặc thay đổi trạng thái)"
         ],
         [
           "73",
@@ -5902,13 +5901,13 @@
           "276",
           "怎么",
           "zěnme",
-          "như thế nào?"
+          "thế nào; bằng cách nào"
         ],
         [
           "277",
           "怎么样",
           "zěnmeyàng",
-          "như thế nào?"
+          "thế nào; ra sao"
         ],
         [
           "278",
@@ -5920,7 +5919,7 @@
           "279",
           "这",
           "zhè",
-          "(đại từ) này"
+          "này; cái này"
         ],
         [
           "280",
@@ -5932,10 +5931,10 @@
           "281",
           "这个",
           "zhège",
-          "(đại từ) này"
+          "cái này"
         ]
       ],
-      "titlePinyin": "wǒ kàn le yí bù diànyǐng",
+      "titlePinyin": "Wǒ kàn le yí bù diànyǐng",
       "goalsPinyin": [
         "",
         "le",
@@ -6273,7 +6272,7 @@
           "133",
           "哪里",
           "nǎlǐ",
-          "ở đâu?"
+          "ở đâu"
         ],
         [
           "137",
@@ -6354,7 +6353,7 @@
           "nấu ăn; nấu cơm"
         ]
       ],
-      "titlePinyin": "Dàxīng Jīchǎng jiàn",
+      "titlePinyin": "Dàxīng Jīchǎng jiàn!",
       "goalsPinyin": [
         "",
         "",
