@@ -190,7 +190,7 @@ test('Menu 18 loads the repaired HSK 5 data and packages it for Pages and offlin
   assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
   assert.ok(sw.includes('data/hsk5-course-lessons.json?v=hsk5-course-20261219-editorial-a'));
   assert.ok(deploy.includes('data/hsk5-course-lessons.json'));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219a'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b'));
 });
 
 test('HSK 1-4 protected course data keeps its audited counts', () => {

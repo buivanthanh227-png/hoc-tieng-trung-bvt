@@ -89,6 +89,20 @@ class BuildPinyinTest(unittest.TestCase):
         self.assertEqual(BUILDER.build_pinyin('不一样'), 'bù yí yàng')
         self.assertEqual(BUILDER.build_pinyin('划一条专用道'), 'huà yì tiáo zhuān yòng dào')
 
+    def test_fixed_yi_guard_does_not_cross_word_boundaries(self):
+        cases = {
+            '合同一经签署': 'hé tong yì jīng qiān shǔ',
+            '系统一改': 'xì tǒng yì gǎi',
+            '共同一致': 'gòng tóng yí zhì',
+            '菜单一张': 'cài dān yì zhāng',
+            '订单一张': 'dìng dān yì zhāng',
+            '简单一点': 'jiǎn dān yì diǎn',
+            '单单一个': 'dān dān yí gè',
+            '传统一脉': 'chuán tǒng yí mài',
+        }
+        for text, expected in cases.items():
+            self.assertEqual(BUILDER.build_pinyin(text), expected, text)
+
     def test_empty_input(self):
         self.assertEqual(BUILDER.build_pinyin(''), '')
         self.assertEqual(BUILDER.build_pinyin(None), '')

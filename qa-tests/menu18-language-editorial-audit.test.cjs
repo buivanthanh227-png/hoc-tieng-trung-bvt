@@ -98,6 +98,16 @@ test('HSK 7-9 fixed-yi words keep first tone', () => {
   assert.ok(lesson(hsk79, 40).reading.py.includes('dān yī yì fǎ'));
 });
 
+test('HSK 7-9 cross-word 一 takes sandhi instead of fixed-yi protection', () => {
+  assert.ok(lesson(hsk79, 19).pronunciation[1][3].includes('xì tǒng yì gǎi'));
+  assert.ok(lesson(hsk79, 39).pronunciation[2][3].includes('hé tong yì jīng'));
+  const grammar462 = lesson(hsk79, 6).grammar.find(item => item.id === 462);
+  const grammar467 = lesson(hsk79, 8).grammar.find(item => item.id === 467);
+  assert.ok(grammar462.examples[1].py.includes('yí bù kuà jìn'));
+  assert.ok(grammar462.examples[2].py.includes('yícù ér jiù'));
+  assert.ok(grammar467.examples[2].py.includes('yì jié mùtou'));
+});
+
 test('HSK 4 adverbial 地 is de while noun 地 stays dì', () => {
   const patient = lesson(hsk4, 3).grammar.find(item => item.zh === '他认真而耐心地解释。');
   const focused = lesson(hsk4, 4).grammar.find(item => item.zh === '他一心一意地准备考试。');

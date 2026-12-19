@@ -205,7 +205,7 @@ Metadata của kho ghi `completedItems: 592` trên `totalItems: 593`. Cần xác
 - Công cụ tạo và kiểm tra dữ liệu HSK 7–9: `scripts/build_hsk7_9_course.py`, `scripts/validate_hsk7_9_lessons.py`.
 - Dữ liệu HSK 7–9 được kiểm tra theo 45 bài, 5.600 vị trí từ vựng và 134 ID ngữ pháp. Báo cáo hiệu đính ngày 19/12/2026: [content/hsk7-9/QA-REPORT-2026-12-19.md](content/hsk7-9/QA-REPORT-2026-12-19.md).
 - Đợt kiểm toán ngôn ngữ và biên soạn HSK 1–9 ngày 19/12/2026: [QA-REPORTS/MENU18-HSK1-9-LANGUAGE-EDITORIAL-AUDIT.md](QA-REPORTS/MENU18-HSK1-9-LANGUAGE-EDITORIAL-AUDIT.md). Đợt này giữ nguyên V43.0 và ID dữ liệu CTI; chỉ sửa Pinyin, bản dịch, giải thích bài tập, gloss từ vựng và thứ tự phương án đáp án đã xác minh.
-- Sau review PR #139, đã chuẩn hóa 180 trường Pinyin (221 âm tiết `一`) ở HSK 2/4/5/7–9 và 24 ví dụ ngân hàng ngữ pháp, thêm kiểm thử hồi quy; xem mục 13 của báo cáo kiểm toán và [QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md](QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md).
+- Sau review PR #139, đã chuẩn hóa 181 trường Pinyin (223 token chứa `一`) ở HSK 2/4/5/7–9 và 24 ví dụ ngân hàng ngữ pháp, sửa cache Menu 1.3 sang revision `20261219-editorial-b`, thêm kiểm thử hồi quy; xem mục 13 của báo cáo kiểm toán và [QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md](QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md).
 
 ---
 

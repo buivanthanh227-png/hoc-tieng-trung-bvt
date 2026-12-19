@@ -303,12 +303,27 @@ def is_adverbial_de(text, index):
 # tone sandhi before the following syllable (第一, 同一, 统一, 唯一, 单一, 一般).
 YI_FIXED_PREV = set('第同统唯单逐纯归合均专一')
 YI_FIXED_NEXT = set('一般斑')
+# 同/统/单 also end common words, so only treat the following 一 as fixed when
+# the two-character sequence is not a cross-word boundary (合同一经, 共同一致,
+# 传统一脉, 菜单一张).
+TONG_WORD_PREFIX = set('合共相不赞认会偕雷如连随陪大等异')
+TONGYI_WORD_PREFIX = set('传系正法道血体笼')
+DAN_WORD_PREFIX = set('菜账名清单订买床被传简孤单')
 
 
 def is_fixed_yi(chars, index):
     previous = chars[index - 1] if index else ''
     following = chars[index + 1] if index + 1 < len(chars) else ''
-    return previous in YI_FIXED_PREV or following in YI_FIXED_NEXT
+    before_previous = chars[index - 2] if index >= 2 else ''
+    if following in YI_FIXED_NEXT:
+        return True
+    if previous == '同':
+        return before_previous not in TONG_WORD_PREFIX
+    if previous == '统':
+        return before_previous not in TONGYI_WORD_PREFIX
+    if previous == '单':
+        return before_previous not in DAN_WORD_PREFIX
+    return previous in YI_FIXED_PREV
 
 
 NEUTRAL_WORDS = {
