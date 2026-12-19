@@ -1,0 +1,428 @@
+{
+ "n": 39,
+ "phase": 3,
+ "title": "读懂法律文本与契约精神",
+ "vi": "Đọc hiểu văn bản pháp lý và tinh thần hợp đồng",
+ "theme": "Hợp đồng · nghĩa vụ và quyền lợi · hiệu lực · vi phạm · bồi thường · tranh chấp",
+ "domains": [
+  "法律",
+  "政策",
+  "商务"
+ ],
+ "keyWords": [
+  "契约精神",
+  "合同条款",
+  "违约责任",
+  "不可抗力",
+  "举证责任",
+  "格式条款"
+ ],
+ "grammarIds": [
+  581,
+  557,
+  558
+ ],
+ "vocabularyIds": [
+  "8733",
+  "8660",
+  "8543",
+  "10978",
+  "10537",
+  "9925",
+  "9911",
+  "9787",
+  "9746",
+  "9600",
+  "9599",
+  "9589",
+  "9549",
+  "9425",
+  "9366",
+  "9150",
+  "9049",
+  "8963",
+  "8950",
+  "8908",
+  "8854",
+  "8818",
+  "8781",
+  "8700",
+  "8672",
+  "8661",
+  "8563",
+  "8550",
+  "8432",
+  "8430",
+  "8420",
+  "10992",
+  "10904",
+  "10888",
+  "10783",
+  "10761",
+  "10717",
+  "10638",
+  "10595",
+  "10593",
+  "10457",
+  "10437",
+  "10400",
+  "10246",
+  "10236",
+  "10169",
+  "10156",
+  "10042",
+  "10027",
+  "10011",
+  "10004",
+  "9912",
+  "9901",
+  "9900",
+  "9800",
+  "9731",
+  "9522",
+  "9491",
+  "9444",
+  "9376",
+  "9338",
+  "9284",
+  "9229",
+  "9210",
+  "9203",
+  "9174",
+  "9030",
+  "8952",
+  "8909",
+  "8800",
+  "8783",
+  "8705",
+  "8657",
+  "8656",
+  "8562",
+  "8453",
+  "8410",
+  "8398",
+  "8313",
+  "8257",
+  "8046",
+  "8015",
+  "7922",
+  "7604",
+  "7553"
+ ],
+ "goals": [
+  "Đọc hiểu cấu trúc cơ bản của một hợp đồng: chủ thể, nghĩa vụ, thời hạn, vi phạm và giải quyết tranh chấp.",
+  "Phân biệt 权利/义务, 违约/解除 và 赔偿/补偿 qua ngữ cảnh cụ thể.",
+  "Dùng 一来……，二来……，三来…… để trình bày nhiều lý do trong văn bản pháp lý.",
+  "Viết 240–290 chữ phần điều khoản trọng yếu cho hợp đồng thuê mặt bằng.",
+  "Thảo luận về giới hạn của tinh thần hợp đồng khi hoàn cảnh thay đổi; không đưa ra kết luận tư vấn pháp lý cá nhân."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“重”",
+   "note": "重 đọc zhòng trong 重大、重要 (trọng đại, quan trọng); đọc chóng trong 重复 (lặp lại). Câu dưới đây dùng cả hai âm.",
+   "zh": "重大违约和重复违约，处理方式并不相同。",
+   "vi": "Vi phạm nghiêm trọng và vi phạm lặp lại có cách xử lý không giống nhau."
+  },
+  {
+   "term": "多音字“担”",
+   "note": "担 đọc dān khi là động từ (承担, 担保); đọc dàn khi là danh từ (重担, 担子). Câu dưới đây dùng dān rồi dàn.",
+   "zh": "违约责任由违约方承担，不能把担子推给守约方。",
+   "vi": "Trách nhiệm vi phạm do bên vi phạm gánh chịu, không thể đẩy gánh nặng cho bên giữ đúng hợp đồng."
+  },
+  {
+   "term": "轻声“合同”",
+   "note": "合同 đọc hétong, chữ 同 đọc âm nhẹ; không đọc hétóng. Tương tự: 合同书, 合同法.",
+   "zh": "合同一经签署，双方都要按条款履行。",
+   "vi": "Hợp đồng một khi đã ký, hai bên đều phải thực hiện theo điều khoản."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "签合同前：这条到底什么意思",
+   "lines": [
+    [
+     "甲方代表",
+     "合同里写“不可抗力”，范围到底包括什么？",
+     "Hợp đồng ghi “bất khả kháng”, phạm vi rốt cuộc gồm những gì?"
+    ],
+    [
+     "律师",
+     "通常指不能预见、不能避免、不能克服的客观情况。",
+     "Thường chỉ tình huống khách quan không thể lường trước, không thể tránh, không thể khắc phục."
+    ],
+    [
+     "甲方代表",
+     "那疫情算不算？",
+     "Vậy dịch bệnh có tính không?"
+    ],
+    [
+     "律师",
+     "要看合同有没有约定。任谁也不能凭一句话扩大解释。",
+     "Phải xem hợp đồng có quy định hay không. Bất kể ai cũng không thể chỉ dựa một câu mà mở rộng cách hiểu."
+    ],
+    [
+     "乙方代表",
+     "我们希望对双方都公平。",
+     "Chúng tôi mong công bằng cho cả hai bên."
+    ],
+    [
+     "律师",
+     "那就把情形列出来，一来清楚，二来可执行，三来减少争议。",
+     "Vậy liệt kê các tình huống ra, một là rõ ràng, hai là thực hiện được, ba là giảm tranh chấp."
+    ],
+    [
+     "甲方代表",
+     "好，列清单，写进附件。",
+     "Được, lập danh mục, ghi vào phụ lục."
+    ]
+   ]
+  },
+  {
+   "title": "交房延迟：要不要解约",
+   "lines": [
+    [
+     "租户",
+     "房东晚交房两个月，我想解约。",
+     "Chủ nhà giao nhà muộn hai tháng, tôi muốn chấm dứt hợp đồng."
+    ],
+    [
+     "房东",
+     "我已经赔了一个月租金。",
+     "Tôi đã đền một tháng tiền thuê rồi."
+    ],
+    [
+     "租户",
+     "合同写的是逾期三十天可以解除。",
+     "Hợp đồng ghi quá hạn ba mươi ngày thì được chấm dứt."
+    ],
+    [
+     "房东",
+     "任你也不愿意房子空着，我也是没办法。",
+     "Bất kể ai cũng không muốn nhà bỏ trống, tôi cũng bất đắc dĩ."
+    ],
+    [
+     "租户",
+     "我理解，但条款是双方签的。",
+     "Tôi hiểu, nhưng điều khoản là hai bên đã ký."
+    ],
+    [
+     "调解员",
+     "建议这样：一则继续履行，二则减免两个月租金，三则设一个最后期限。",
+     "Đề nghị thế này: một là tiếp tục thực hiện, hai là giảm hai tháng tiền thuê, ba là đặt một thời hạn cuối."
+    ],
+    [
+     "房东",
+     "我接受，但希望写清楚以后不再追究。",
+     "Tôi chấp nhận, nhưng mong ghi rõ sau này không truy cứu nữa."
+    ]
+   ]
+  },
+  {
+   "title": "公司合规培训：格式条款的风险",
+   "lines": [
+    [
+     "讲师",
+     "这份用户协议有十七条免责条款。",
+     "Thỏa thuận người dùng này có mười bảy điều khoản miễn trách."
+    ],
+    [
+     "员工",
+     "客户点了同意，不就生效了吗？",
+     "Khách bấm đồng ý thì chẳng phải có hiệu lực rồi sao?"
+    ],
+    [
+     "讲师",
+     "不一定。格式条款如果免除己方主要责任，可能被认定无效。",
+     "Không hẳn. Điều khoản mẫu nếu miễn trừ trách nhiệm chính của bên mình có thể bị xác định vô hiệu."
+    ],
+    [
+     "员工",
+     "那怎么写才安全？",
+     "Vậy viết thế nào mới an toàn?"
+    ],
+    [
+     "讲师",
+     "任谁也不能靠小字躲责任，关键是把重要条款提示出来。",
+     "Bất kể ai cũng không thể dựa vào chữ nhỏ để trốn trách nhiệm, then chốt là phải nhắc rõ điều khoản quan trọng."
+    ],
+    [
+     "员工",
+     "比如加粗、单独确认？",
+     "Ví dụ in đậm, xác nhận riêng?"
+    ],
+    [
+     "讲师",
+     "对，一则提示，二则留痕，三则给客户合理选择。",
+     "Đúng, một là nhắc rõ, hai là lưu dấu vết, ba là cho khách lựa chọn hợp lý."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市中级人民法院通报，去年受理合同纠纷案件一万二千件，其中近四成涉及条款约定不清。法院提醒，签订合同时应明确履行期限、违约责任和争议解决方式；对免除一方主要责任的格式条款，提供方有提示和说明义务。",
+  "vi": "Tòa án nhân dân trung cấp thành phố thông báo: năm ngoái thụ lý mười hai nghìn vụ tranh chấp hợp đồng, gần bốn phần mười trong đó liên quan đến điều khoản quy định không rõ. Tòa nhắc nhở, khi ký hợp đồng cần nêu rõ thời hạn thực hiện, trách nhiệm vi phạm và cách giải quyết tranh chấp; với điều khoản mẫu miễn trừ trách nhiệm chính của một bên, bên cung cấp có nghĩa vụ nhắc rõ và giải thích.",
+  "question": "Gần bốn phần mười vụ tranh chấp hợp đồng liên quan đến nguyên nhân chính nào?",
+  "options": [
+   "Điều khoản quy định không rõ",
+   "Không có hợp đồng",
+   "Tòa án quá tải"
+  ],
+  "answer": 0,
+  "why": "Bản tin nêu rõ: gần bốn phần mười vụ việc liên quan đến điều khoản quy định không rõ."
+ },
+ "reading": {
+  "title": "合同不是一张纸",
+  "zh": "很多人以为，合同签了字就万事大吉；真出了事才发现，关键条款写得含糊，等于没写。合同的价值不在厚，而在清楚：谁做什么、什么时候做、做不到怎么办。这三点写明白，纠纷就少一半。契约精神也不只是“守约”，还包括签约前的诚实说明。一方明知对方误解却不澄清，即使字面上没违约，也很难说符合诚信原则。当然，合同不是万能的。语言有边界，现实会变化，所以法律才设置不可抗力、情势变更等制度，给僵硬的条款留出调整空间。任谁也不能把合同当成推卸责任的工具，反过来，也不能因为一次意外就否定全部约定。读合同的正确姿势，是先看义务，再看例外，最后看救济：出了问题是赔钱、补做，还是解约。把这三层看清，才算真正读懂了合同，也才谈得上契约精神。",
+  "vi": "Nhiều người tưởng hợp đồng ký xong là xong mọi việc; đến khi thật sự xảy ra chuyện mới thấy điều khoản then chốt viết mơ hồ thì coi như không viết. Giá trị của hợp đồng không ở chỗ dày, mà ở chỗ rõ: ai làm gì, khi nào làm, không làm được thì sao. Ba điểm này viết rõ, tranh chấp giảm một nửa. Tinh thần hợp đồng cũng không chỉ là “giữ đúng lời hứa”, mà còn gồm việc giải thích trung thực trước khi ký. Một bên biết rõ bên kia hiểu nhầm mà không làm rõ, dù trên mặt chữ không vi phạm, cũng khó nói là phù hợp nguyên tắc thiện chí. Dĩ nhiên hợp đồng không vạn năng. Ngôn ngữ có biên giới, thực tế sẽ thay đổi, nên pháp luật mới đặt ra chế định bất khả kháng, thay đổi hoàn cảnh để chừa khoảng điều chỉnh cho điều khoản cứng nhắc. Bất kể ai cũng không thể coi hợp đồng là công cụ đẩy trách nhiệm, ngược lại, cũng không thể vì một lần bất ngờ mà phủ định toàn bộ thỏa thuận. Tư thế đúng khi đọc hợp đồng là xem nghĩa vụ trước, rồi xem ngoại lệ, cuối cùng xem cứu trợ: có chuyện thì đền tiền, làm bù, hay chấm dứt. Nhìn rõ ba lớp này mới thật sự hiểu hợp đồng, cũng mới nói được đến tinh thần hợp đồng."
+ },
+ "recall": [
+  [
+   "tinh thần hợp đồng",
+   "契约精神"
+  ],
+  [
+   "điều khoản hợp đồng",
+   "合同条款"
+  ],
+  [
+   "trách nhiệm do vi phạm",
+   "违约责任"
+  ],
+  [
+   "bất khả kháng",
+   "不可抗力"
+  ],
+  [
+   "nghĩa vụ chứng minh",
+   "举证责任"
+  ]
+ ],
+ "quiz": [
+  [
+   "Theo bài, giá trị của hợp đồng nằm ở đâu?",
+   [
+    "Ở chỗ rõ ràng",
+    "Ở độ dày",
+    "Ở số trang phụ lục"
+   ],
+   0,
+   "Bài đọc nói rõ: không ở chỗ dày, mà ở chỗ rõ."
+  ],
+  [
+   "Ba điểm cần viết rõ là gì?",
+   [
+    "Ai làm gì, khi nào, không làm được thì sao",
+    "Giá, màu, kích thước",
+    "Tên, tuổi, địa chỉ"
+   ],
+   0,
+   "Bài đọc liệt kê đúng ba điểm này."
+  ],
+  [
+   "Vì sao pháp luật có chế định bất khả kháng?",
+   [
+    "Vì ngôn ngữ có biên giới và thực tế thay đổi",
+    "Vì muốn kéo dài vụ kiện",
+    "Vì bên yếu luôn đúng"
+   ],
+   0,
+   "Bài đọc giải thích ngay sau câu “合同不是万能的”."
+  ],
+  [
+   "Điền từ: 先看义务，再看例外，最后看___。",
+   [
+    "救济",
+    "价格",
+    "签名"
+   ],
+   0,
+   "Đây là trình tự đọc hợp đồng trong bài."
+  ],
+  [
+   "Bài đọc KHÔNG khẳng định điều nào?",
+   [
+    "Ký hợp đồng là xong mọi việc",
+    "Cần giải thích trung thực trước khi ký",
+    "Cần xem cả ngoại lệ"
+   ],
+   0,
+   "Bài đọc phản bác chính quan niệm này."
+  ]
+ ],
+ "writing": [
+  "合",
+  "同",
+  "条",
+  "款",
+  "责",
+  "任"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为一份商铺租赁合同写“重要条款说明”：租期与租金、维修责任、违约责任、解除条件、争议解决。",
+  "requirements": [
+   "Có thời hạn và cách trả tiền",
+   "Phân rõ ai sửa gì",
+   "Có hai mức trách nhiệm vi phạm",
+   "Có điều kiện chấm dứt và cách giải quyết tranh chấp"
+  ],
+  "outline": [
+   "Thời hạn: 3 năm, trả trước mỗi quý",
+   "Sửa chữa: kết cấu do chủ nhà, nội thất do bên thuê",
+   "Vi phạm: chậm trả 0,05%/ngày; chậm giao nhà bồi thường 2 tháng",
+   "Chấm dứt: quá 30 ngày chưa giao hoặc chưa trả",
+   "Tranh chấp: thương lượng trước, sau đó trọng tài"
+  ],
+  "modelZh": "本合同租期为三年，租金按季度预付，逾期支付按日万分之五计违约金。房屋主体结构和公共设施由出租方维修，室内装修及日常损耗由承租方负责。出租方逾期交房超过三十日，承租方有权解除合同，并要求赔偿两个月租金；承租方欠租超过三十日，出租方同样有权解除。发生争议时，双方先协商；协商不成，提交合同约定的仲裁机构。说明条款时，出租方应就免责和解除条款单独提示，并保留书面记录。以上内容不构成法律意见，具体纠纷请咨询执业律师。",
+  "modelVi": "Hợp đồng này có thời hạn ba năm, tiền thuê trả trước theo quý, trả muộn tính phạt vi phạm 0,05% mỗi ngày. Kết cấu chính và công trình công cộng do bên cho thuê sửa chữa, nội thất và hao mòn thường ngày do bên thuê chịu. Bên cho thuê giao nhà muộn quá ba mươi ngày, bên thuê có quyền chấm dứt hợp đồng và yêu cầu bồi thường hai tháng tiền thuê; bên thuê nợ tiền thuê quá ba mươi ngày, bên cho thuê cũng có quyền chấm dứt. Khi phát sinh tranh chấp, hai bên thương lượng trước; không thành thì đưa ra tổ chức trọng tài đã thỏa thuận. Khi giải thích điều khoản, bên cho thuê phải nhắc riêng các điều miễn trách và chấm dứt, đồng thời lưu hồ sơ bằng văn bản. Nội dung trên không phải ý kiến pháp lý; tranh chấp cụ thể xin hỏi luật sư hành nghề.",
+  "criteria": [
+   "Có thời hạn và kỳ trả tiền",
+   "Phân rõ trách nhiệm sửa chữa",
+   "Hai chiều vi phạm đều có hệ quả",
+   "Có trình tự giải quyết tranh chấp",
+   "Có câu miễn trừ tư vấn pháp lý",
+   "Dùng đúng 一则……二则……三则……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "合同写的是底线，不是全部；真正的契约精神，写在底线之上。",
+   "vi": "Hợp đồng ghi giới hạn cuối, không phải toàn bộ; tinh thần hợp đồng thật sự nằm phía trên giới hạn ấy.",
+   "notes": [
+    "“写的是……不是……” giữ đối lập “ghi… không phải…”.",
+    "“底线” dịch “giới hạn cuối”.",
+    "“写在底线之上” dịch “nằm phía trên giới hạn ấy”, không dịch “viết ở trên”.",
+    "Giữ dấu chấm phẩy giữa hai vế."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một hợp đồng tốt không phải hợp đồng dài nhất, mà là hợp đồng mà hai bên hiểu giống nhau.",
+   "zh": "好的合同不是最长的合同，而是双方理解一致的合同。",
+   "notes": [
+    "“không phải… mà là…” dịch 不是……而是…….",
+    "“dài nhất” dịch 最长.",
+    "“hiểu giống nhau” dịch 理解一致.",
+    "Lặp 合同 hai lần để giữ nhịp, có thể lược lần hai trong khẩu ngữ."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“情况变了，应该严守合同还是重新谈判”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "履行",
+   "变更",
+   "诚信",
+   "风险",
+   "协商"
+  ],
+  "modelZh": "我的立场是：原则上先履行，确有重大变化再谈变更。第一，合同之所以有用，就在于它让双方能预期风险；任谁也不能一遇困难就推翻约定。第二，法律本身也留了调整空间，不可抗力和情势变更就是为极端情况准备的。反过来看，如果一有波动就重谈，合同就退化成一张草稿纸。所以我提出一个条件：重谈必须满足三点——变化不可预见、损失有据可查、方案对双方都可承受。",
+  "modelVi": "Lập trường của tôi là: về nguyên tắc thực hiện trước, chỉ khi có thay đổi lớn thật sự mới bàn thay đổi. Thứ nhất, hợp đồng có ích chính vì nó giúp hai bên dự liệu rủi ro; bất kể ai cũng không thể hễ gặp khó là lật bỏ thỏa thuận. Thứ hai, pháp luật cũng chừa khoảng điều chỉnh, bất khả kháng và thay đổi hoàn cảnh chính là để dành cho tình huống cực đoan. Nhìn ngược lại, nếu hễ có biến động là đàm phán lại, hợp đồng sẽ thoái hóa thành tờ giấy nháp. Vì vậy tôi nêu một điều kiện: đàm phán lại phải đáp ứng ba điểm — thay đổi không lường trước, thiệt hại có căn cứ, phương án chịu được với cả hai bên.",
+  "criteria": [
+   "Có lập trường theo nguyên tắc",
+   "Hai lý do độc lập",
+   "Có phản ví dụ đàm phán lại tùy tiện",
+   "Có ba điều kiện cụ thể",
+   "Dùng đúng 任……也…… hoặc 一来……二来……三来……"
+  ]
+ }
+}

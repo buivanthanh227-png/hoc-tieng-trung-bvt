@@ -1,0 +1,387 @@
+{
+ "n": 41,
+ "phase": 3,
+ "title": "从资料整理到研究报告",
+ "vi": "Từ tư liệu đến báo cáo nghiên cứu",
+ "theme": "Thu thập và phân loại tư liệu · nguồn sơ cấp và thứ cấp · kiểm chứng · trích dẫn · cấu trúc báo cáo",
+ "domains": [
+  "学术",
+  "数据",
+  "教育"
+ ],
+ "keyWords": [
+  "文献综述",
+  "数据采集",
+  "一手资料",
+  "内容提要",
+  "引用格式",
+  "同行评议"
+ ],
+ "grammarIds": [
+  584,
+  585
+ ],
+ "vocabularyIds": [
+  "8867",
+  "8406",
+  "10957",
+  "9921",
+  "8464",
+  "8400",
+  "9272",
+  "9281",
+  "9319",
+  "9330",
+  "9345",
+  "9358",
+  "9368",
+  "9427",
+  "9428",
+  "9430",
+  "9432",
+  "9445",
+  "9492",
+  "9537",
+  "9567",
+  "9571",
+  "9588",
+  "9590",
+  "9596",
+  "9597",
+  "9603",
+  "9605",
+  "9612",
+  "9615",
+  "9618",
+  "9621",
+  "9634",
+  "9649",
+  "9654",
+  "9660",
+  "9662",
+  "9670",
+  "9680",
+  "9702",
+  "9732",
+  "9750",
+  "9769",
+  "9773"
+ ],
+ "goals": [
+  "Phân biệt nguồn sơ cấp và nguồn thứ cấp và đánh giá độ tin cậy của từng loại.",
+  "Trình bày quy trình từ thu thập dữ liệu đến báo cáo nghiên cứu.",
+  "Dùng câu giả định nhiều tầng và câu nhân quả nhiều tầng trong văn học thuật.",
+  "Viết 240–290 chữ phần phương pháp cho một báo cáo nghiên cứu nhỏ.",
+  "Thảo luận về đạo văn, trích dẫn và giới hạn của dữ liệu."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“数”",
+   "note": "数 đọc shù trong 数据、数量、数字 (dữ liệu, số lượng, con số); đọc shǔ khi là động từ đếm (数一数). Câu dưới đây dùng shù.",
+   "zh": "数据要数清楚，不能凭印象。",
+   "vi": "Dữ liệu phải đếm rõ, không thể dựa vào cảm giác."
+  },
+  {
+   "term": "多音字“分”",
+   "note": "分 đọc fēn trong 分析、分类、分工 (phân tích, phân loại, phân công); đọc fèn trong 成分、部分、水分 (thành phần, bộ phận, độ ẩm). Câu dưới đây dùng cả hai âm.",
+   "zh": "先分析成分，再分类整理。",
+   "vi": "Trước hết phân tích thành phần, rồi phân loại sắp xếp."
+  },
+  {
+   "term": "轻声“资料”",
+   "note": "资料 đọc zīliào, chữ 料 âm nhẹ. Tương tự 材料 cáiliào, 饮料 yǐnliào.",
+   "zh": "资料要分类归档，方便以后检索。",
+   "vi": "Tư liệu phải phân loại lưu trữ, thuận tiện tra cứu sau này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "导师办公室：题目太大怎么办",
+   "lines": [
+    [
+     "学生",
+     "我想研究“城市青年为什么不愿生孩子”。",
+     "Em muốn nghiên cứu “vì sao thanh niên thành thị không muốn sinh con”."
+    ],
+    [
+     "导师",
+     "题目太大，一年做不完。",
+     "Đề tài quá lớn, một năm không làm xong."
+    ],
+    [
+     "学生",
+     "那缩小到一座城市？",
+     "Vậy thu hẹp còn một thành phố?"
+    ],
+    [
+     "导师",
+     "还不够。如果只做一座城市，而且只访谈二十人，再加上公开数据，才做得完。",
+     "Vẫn chưa đủ. Nếu chỉ làm một thành phố, và chỉ phỏng vấn hai mươi người, cộng thêm dữ liệu công khai, mới làm xong được."
+    ],
+    [
+     "学生",
+     "二十人够吗？",
+     "Hai mươi người có đủ không?"
+    ],
+    [
+     "导师",
+     "定性研究看的是信息饱和度，不是人数。",
+     "Nghiên cứu định tính xem độ bão hòa thông tin, không phải số người."
+    ],
+    [
+     "学生",
+     "那我先做预访谈。",
+     "Vậy em làm phỏng vấn sơ bộ trước."
+    ]
+   ]
+  },
+  {
+   "title": "资料室：这条数据能信吗",
+   "lines": [
+    [
+     "学生",
+     "这个网站说，本市平均通勤时间九十分钟。",
+     "Trang web này nói thời gian đi làm trung bình của thành phố là chín mươi phút."
+    ],
+    [
+     "馆员",
+     "来源呢？",
+     "Nguồn đâu?"
+    ],
+    [
+     "学生",
+     "没写。",
+     "Không ghi."
+    ],
+    [
+     "馆员",
+     "没有来源的数据，只能当线索，不能当证据。",
+     "Dữ liệu không có nguồn chỉ có thể coi là manh mối, không thể coi là chứng cứ."
+    ],
+    [
+     "学生",
+     "那我去找统计年鉴？",
+     "Vậy em đi tìm niên giám thống kê?"
+    ],
+    [
+     "馆员",
+     "对。由于年鉴口径统一，因此可以横向比较；于是你还要核对年份和统计范围。",
+     "Đúng. Vì niên giám có khẩu độ thống nhất, nên có thể so sánh ngang; vì thế bạn còn phải đối chiếu năm và phạm vi thống kê."
+    ],
+    [
+     "学生",
+     "明白了，先查口径。",
+     "Hiểu rồi, tra khẩu độ trước."
+    ]
+   ]
+  },
+  {
+   "title": "组会：引用还是抄袭",
+   "lines": [
+    [
+     "学生",
+     "这段话我改了词，应该不算抄吧？",
+     "Đoạn này em đổi từ rồi, chắc không tính là đạo văn chứ?"
+    ],
+    [
+     "导师",
+     "改词不改结构，还是抄。",
+     "Đổi từ mà không đổi cấu trúc thì vẫn là đạo văn."
+    ],
+    [
+     "学生",
+     "那怎么引？",
+     "Vậy trích thế nào?"
+    ],
+    [
+     "导师",
+     "直接引用加引号，间接引用标出处。",
+     "Trích trực tiếp thêm ngoặc kép, trích gián tiếp ghi nguồn."
+    ],
+    [
+     "学生",
+     "如果忘了出处呢？",
+     "Nếu quên nguồn thì sao?"
+    ],
+    [
+     "导师",
+     "那就别用。学术规范不是形式，是让别人能查到你站在谁肩上。",
+     "Vậy thì đừng dùng. Quy phạm học thuật không phải hình thức, mà để người khác tra được bạn đứng trên vai ai."
+    ],
+    [
+     "学生",
+     "我把笔记里的出处补全。",
+     "Em bổ sung nguồn trong ghi chép."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "校图书馆公布，上学期文献传递服务共处理请求四千三百件，平均响应时间缩短到两天。图书馆提醒，研究生在使用数据库时，应记录检索词、检索日期和数据库名称，以便在论文中准确标注来源。凡直接引用原文，必须加引号并注明页码。",
+  "vi": "Thư viện trường công bố: học kỳ trước dịch vụ chuyển giao tài liệu xử lý bốn nghìn ba trăm yêu cầu, thời gian phản hồi trung bình rút ngắn còn hai ngày. Thư viện nhắc nhở, nghiên cứu sinh khi dùng cơ sở dữ liệu cần ghi lại từ khóa tra cứu, ngày tra cứu và tên cơ sở dữ liệu, để ghi nguồn chính xác trong luận văn. Hễ trích trực tiếp nguyên văn đều phải thêm ngoặc kép và ghi số trang.",
+  "question": "Nghiên cứu sinh nên ghi lại gì khi dùng cơ sở dữ liệu?",
+  "options": [
+   "Từ khóa tra cứu, ngày tra cứu và tên cơ sở dữ liệu",
+   "Chỉ ghi tên tác giả",
+   "Không cần ghi gì"
+  ],
+  "answer": 0,
+  "why": "Thư viện nêu rõ ba thứ cần ghi: từ khóa, ngày tra cứu và tên cơ sở dữ liệu."
+ },
+ "reading": {
+  "title": "从一堆资料到一份报告",
+  "zh": "做研究的人常有一种错觉：资料越多，报告越好写。实际情况往往相反。资料堆在桌上，没有分类，没有核实，写的时候只会更乱。整理的第一步不是抄，而是问：这条资料回答哪个问题？回答不了问题的资料，再精彩也要放下。第二步是分层：一手资料（访谈、原始数据、档案）和二手资料（论文、报道、综述）的可信度不同，用法也不同。第三步是核实：同一件事，至少找两个独立来源；如果两个来源其实抄自同一篇报道，那只能算一个。假设你只有三个月、一个人、没有经费，那么题目就必须缩到能完成的范围；而且方法要写清楚，让别人能重复。因果也要小心：两个数字一起上升，不等于一个导致另一个。报告的价值，不在于堆了多少材料，而在于每一步都能被追问，也都能回答。",
+  "vi": "Người làm nghiên cứu thường có ảo giác: tư liệu càng nhiều, báo cáo càng dễ viết. Thực tế thường ngược lại. Tư liệu chất đống trên bàn, không phân loại, không kiểm chứng, lúc viết chỉ càng rối. Bước đầu của sắp xếp không phải chép, mà là hỏi: tư liệu này trả lời câu hỏi nào? Tư liệu không trả lời được câu hỏi, dù hay đến đâu cũng phải gác lại. Bước thứ hai là phân tầng: tư liệu sơ cấp (phỏng vấn, dữ liệu gốc, hồ sơ lưu trữ) và tư liệu thứ cấp (luận văn, bài báo, tổng quan) có độ tin cậy khác nhau, cách dùng cũng khác. Bước thứ ba là kiểm chứng: cùng một việc, tìm ít nhất hai nguồn độc lập; nếu hai nguồn thực ra chép từ cùng một bài báo thì chỉ tính là một. Giả sử bạn chỉ có ba tháng, một người, không có kinh phí, thì đề tài phải thu hẹp đến mức làm xong được; và phương pháp phải viết rõ để người khác lặp lại được. Nhân quả cũng phải cẩn thận: hai con số cùng tăng không có nghĩa một cái gây ra cái kia. Giá trị của báo cáo không ở chỗ chất bao nhiêu tài liệu, mà ở chỗ từng bước đều có thể bị hỏi vặn và đều có thể trả lời."
+ },
+ "recall": [
+  [
+   "tổng quan tài liệu",
+   "文献综述"
+  ],
+  [
+   "thu thập dữ liệu",
+   "数据采集"
+  ],
+  [
+   "tư liệu sơ cấp",
+   "一手资料"
+  ],
+  [
+   "tóm tắt nội dung",
+   "内容提要"
+  ],
+  [
+   "định dạng trích dẫn",
+   "引用格式"
+  ]
+ ],
+ "quiz": [
+  [
+   "Bài đọc phản bác quan niệm nào?",
+   [
+    "Tư liệu càng nhiều càng dễ viết",
+    "Cần kiểm chứng dữ liệu",
+    "Cần ghi nguồn"
+   ],
+   0,
+   "Bài đọc mở đầu bằng quan niệm này rồi phản bác."
+  ],
+  [
+   "Bước đầu tiên khi sắp xếp tư liệu là gì?",
+   [
+    "Hỏi tư liệu trả lời câu hỏi nào",
+    "Chép lại thật nhanh",
+    "Dịch sang tiếng Anh"
+   ],
+   0,
+   "Bài đọc nói rõ: bước đầu không phải chép mà là hỏi."
+  ],
+  [
+   "Hai nguồn cùng chép từ một bài báo thì tính là mấy nguồn?",
+   [
+    "Một",
+    "Hai",
+    "Ba"
+   ],
+   0,
+   "Bài đọc nêu rõ chỉ tính một."
+  ],
+  [
+   "Điền từ: 两个数字一起上升，不等于一个___另一个。",
+   [
+    "导致",
+    "超过",
+    "代替"
+   ],
+   0,
+   "Câu cảnh báo về nhân quả trong bài."
+  ],
+  [
+   "Theo bài, giá trị báo cáo nằm ở đâu?",
+   [
+    "Ở chỗ từng bước có thể bị hỏi và trả lời",
+    "Ở độ dày tài liệu",
+    "Ở số biểu đồ"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "研",
+  "究",
+  "资",
+  "料",
+  "引",
+  "用"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为一个“大学生短视频使用与睡眠”的研究写方法部分：对象、抽样、工具、步骤、局限。",
+  "requirements": [
+   "Nêu đối tượng và cỡ mẫu",
+   "Nêu cách chọn mẫu",
+   "Có công cụ thu thập",
+   "Có ba bước tiến hành",
+   "Có một hạn chế"
+  ],
+  "outline": [
+   "Đối tượng: sinh viên năm 1–4, n=300",
+   "Chọn mẫu: ngẫu nhiên theo lớp",
+   "Công cụ: bảng hỏi + nhật ký ngủ 7 ngày",
+   "Các bước: tiền khảo sát, thu dữ liệu, làm sạch",
+   "Hạn chế: tự báo cáo, mùa thi"
+  ],
+  "modelZh": "本研究以本市三所高校一至四年级学生为对象，计划样本三百人。抽样采用分层整群随机：先按年级分层，再随机抽取班级，班内全员参与。工具包括两部分：一份短视频使用问卷，以及连续七天的睡眠日志。步骤分三步：第一，先做三十人的预调查，修改表述不清的题目；第二，正式发放问卷并回收日志；第三，清洗无效样本并编码。如果问卷回收率低于七成，而且日志缺失超过三天，则该样本剔除。研究局限有三：使用时长依赖自我报告，可能与实际不符；调查期接近考试周，睡眠数据可能偏差；样本限于本市，结论不宜外推。",
+  "modelVi": "Nghiên cứu này lấy sinh viên năm một đến năm bốn của ba trường đại học trong thành phố làm đối tượng, dự kiến mẫu ba trăm người. Chọn mẫu theo phân tầng cụm ngẫu nhiên: phân tầng theo năm học trước, rồi chọn ngẫu nhiên lớp, cả lớp cùng tham gia. Công cụ gồm hai phần: một bảng hỏi về sử dụng video ngắn, và nhật ký giấc ngủ bảy ngày liên tục. Tiến hành ba bước: thứ nhất, khảo sát sơ bộ ba mươi người để sửa câu hỏi diễn đạt chưa rõ; thứ hai, phát bảng hỏi chính thức và thu nhật ký; thứ ba, làm sạch mẫu không hợp lệ và mã hóa. Nếu tỉ lệ thu hồi dưới bảy phần mười, và nhật ký thiếu quá ba ngày, mẫu đó bị loại. Nghiên cứu có ba hạn chế: thời lượng sử dụng dựa vào tự báo cáo, có thể không khớp thực tế; thời gian khảo sát gần tuần thi, dữ liệu giấc ngủ có thể lệch; mẫu giới hạn trong thành phố, kết luận không nên suy rộng.",
+  "criteria": [
+   "Có cỡ mẫu cụ thể",
+   "Có cách chọn mẫu",
+   "Có hai công cụ",
+   "Có ba bước rõ",
+   "Có hạn chế trung thực",
+   "Dùng đúng 如果……而且……再加上……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "资料不会自己变成结论；从资料到结论之间，隔着分类、核实和推理。",
+   "vi": "Tư liệu không tự biến thành kết luận; giữa tư liệu và kết luận là phân loại, kiểm chứng và suy luận.",
+   "notes": [
+    "“不会自己变成” dịch “không tự biến thành”.",
+    "“隔着” dịch “là”, giữ ý khoảng cách.",
+    "Ba danh từ cuối giữ đúng thứ tự.",
+    "Dấu chấm phẩy giữ nhịp đối lập."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một báo cáo tốt không phải báo cáo dài nhất, mà là báo cáo mà người khác có thể kiểm tra lại từng bước.",
+   "zh": "好的报告不是最长的报告，而是别人能逐步复核的报告。",
+   "notes": [
+    "“không phải… mà là…” dịch 不是……而是…….",
+    "“người khác” dịch 别人, không dùng 其他人 cho gọn.",
+    "“kiểm tra lại từng bước” dịch 逐步复核.",
+    "Giữ lặp 报告 hai lần như bản gốc."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“当数据和假设冲突时该怎么办”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu nguyên tắc, hai bước xử lý, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "假设",
+   "数据",
+   "核实",
+   "修正",
+   "透明"
+  ],
+  "modelZh": "我的原则是：先信数据，再查自己。第一，先复核数据来源和计算，排除录入错误。第二，如果数据可靠，就修正假设，并在报告里写明修正过程。反过来看，如果为了保住假设而删掉不合意的样本，研究就变成了自我证明。所以我提出一个条件：任何删除或调整都必须记录理由，并让同行能够复核。最后，修正后的假设要写进报告，而不是悄悄换掉，读者才有机会判断结论是否可靠。",
+  "modelVi": "Nguyên tắc của tôi là: tin dữ liệu trước, rồi xem lại mình. Thứ nhất, phúc tra nguồn dữ liệu và phép tính, loại trừ lỗi nhập liệu. Thứ hai, nếu dữ liệu đáng tin thì sửa giả thuyết, và ghi rõ quá trình sửa trong báo cáo. Nhìn ngược lại, nếu để giữ giả thuyết mà xóa mẫu không vừa ý, nghiên cứu biến thành tự chứng minh. Vì vậy tôi nêu một điều kiện: mọi việc xóa hay điều chỉnh đều phải ghi lý do và để đồng nghiệp có thể phúc tra. Cuối cùng, giả thuyết sau khi sửa phải được ghi vào báo cáo, chứ không lặng lẽ thay đi, để người đọc có cơ hội phán đoán kết luận có đáng tin không.",
+  "criteria": [
+   "Có nguyên tắc thứ tự",
+   "Hai bước khác loại",
+   "Có phản ví dụ xóa mẫu",
+   "Có điều kiện ghi lý do",
+   "Dùng đúng 如果……而且……再加上…… hoặc 由于……因此……"
+  ]
+ }
+}

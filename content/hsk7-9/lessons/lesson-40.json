@@ -1,0 +1,426 @@
+{
+ "n": 40,
+ "phase": 3,
+ "title": "翻译不只是转换语言",
+ "vi": "Biên dịch không chỉ là chuyển đổi ngôn ngữ",
+ "theme": "Tương đương ngữ nghĩa · ngữ cảnh · sắc thái · thuật ngữ · chiến lược dịch",
+ "domains": [
+  "翻译",
+  "语言",
+  "文学"
+ ],
+ "keyWords": [
+  "直译",
+  "意译",
+  "归化",
+  "异化",
+  "术语表",
+  "翻译腔"
+ ],
+ "grammarIds": [
+  582,
+  583
+ ],
+ "vocabularyIds": [
+  "9955",
+  "9913",
+  "9833",
+  "9812",
+  "9779",
+  "9140",
+  "8992",
+  "8477",
+  "8476",
+  "8411",
+  "8372",
+  "10605",
+  "10512",
+  "9642",
+  "9594",
+  "8369",
+  "7820",
+  "7730",
+  "7571",
+  "7313",
+  "7270",
+  "6839",
+  "6787",
+  "10984",
+  "10647",
+  "9333",
+  "8190",
+  "6460",
+  "6244",
+  "6238",
+  "10623",
+  "6229",
+  "8517",
+  "8519",
+  "8520",
+  "8546",
+  "8549",
+  "8554",
+  "8567",
+  "8569",
+  "8572",
+  "8586",
+  "8599",
+  "8603",
+  "8610",
+  "8611",
+  "8616",
+  "8624",
+  "8667",
+  "8676",
+  "8694",
+  "8702",
+  "8819",
+  "8851",
+  "8856",
+  "8877",
+  "8882",
+  "8899",
+  "8906",
+  "8917",
+  "8931",
+  "8932",
+  "8941",
+  "8944",
+  "8945",
+  "8949",
+  "8953",
+  "8954",
+  "8962",
+  "8970",
+  "8981",
+  "9026",
+  "9040",
+  "9050",
+  "9088",
+  "9112",
+  "9116",
+  "9144",
+  "9148",
+  "9164",
+  "9199",
+  "9211",
+  "9243",
+  "9244",
+  "9267"
+ ],
+ "goals": [
+  "Phân tích vì sao dịch là chuyển nghĩa chứ không phải chuyển chữ.",
+  "So sánh 直译/意译 và 归化/异化 qua ví dụ Trung–Việt cụ thể.",
+  "Dùng câu ghép song song và câu chuyển ngoặt nhiều tầng trong văn phân tích.",
+  "Viết 240–290 chữ ghi chú dịch cho một đoạn văn ngắn.",
+  "Thảo luận về giới hạn của khái niệm “tương đương” trong dịch thuật."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“传”",
+   "note": "传 đọc chuán trong 传达、传译 (truyền đạt, phiên dịch); đọc zhuàn trong 传记、自传 (tiểu sử, tự truyện). Câu dưới đây dùng cả hai âm.",
+   "zh": "同声传译要求边听边译，和写传记完全是两回事。",
+   "vi": "Phiên dịch đồng thời đòi hỏi vừa nghe vừa dịch, hoàn toàn khác việc viết tiểu sử."
+  },
+  {
+   "term": "多音字“调”",
+   "note": "调 đọc diào trong 语调、声调 (ngữ điệu, thanh điệu); đọc tiáo trong 调整、调节 (điều chỉnh, điều tiết). Câu dưới đây dùng cả hai âm.",
+   "zh": "语调要调整，不能照搬原文的声调。",
+   "vi": "Ngữ điệu phải điều chỉnh, không thể bê nguyên thanh điệu của nguyên văn."
+  },
+  {
+   "term": "轻声“意思”",
+   "note": "意思 đọc yìsi, chữ 思 âm nhẹ. Cụm 意思意思 (khẩu ngữ) nghĩa khác hẳn, cần phân biệt theo ngữ cảnh.",
+   "zh": "翻译要传达意思，而不是逐字对应。",
+   "vi": "Dịch phải truyền đạt ý, chứ không phải đối chiếu từng chữ."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "译稿讨论：这句要不要改",
+   "lines": [
+    [
+     "编辑",
+     "原文说“他走了”，译成“他离开了”是不是太重？",
+     "Nguyên văn nói “ông ấy đi rồi”, dịch thành “ông ấy rời đi” có quá nặng không?"
+    ],
+    [
+     "译者",
+     "看语境。这里其实是“他去世了”，直译会误导。",
+     "Phải xem ngữ cảnh. Ở đây thực ra là “ông ấy qua đời”, dịch thẳng sẽ gây hiểu nhầm."
+    ],
+    [
+     "编辑",
+     "那算不算不忠实？",
+     "Vậy có tính là không trung thành không?"
+    ],
+    [
+     "译者",
+     "忠实的是意思，不是字面。既保留含蓄，又让读者明白，才是难点。",
+     "Trung thành với ý, không phải mặt chữ. Vừa giữ được sự kín đáo, vừa để người đọc hiểu, mới là chỗ khó."
+    ],
+    [
+     "编辑",
+     "读者能接受这么绕吗？",
+     "Người đọc có chấp nhận được cách nói vòng vậy không?"
+    ],
+    [
+     "译者",
+     "所以加一条注：原文有避讳，译文保留暗示。",
+     "Nên thêm một chú thích: nguyên văn có kiêng kỵ, bản dịch giữ lại ẩn ý."
+    ],
+    [
+     "编辑",
+     "好，注释比硬译更诚实。",
+     "Được, chú thích trung thực hơn dịch cứng."
+    ]
+   ]
+  },
+  {
+   "title": "术语表会议：一个词三种译法",
+   "lines": [
+    [
+     "项目经理",
+     "同一个术语，三位译者译成了三个说法。",
+     "Cùng một thuật ngữ, ba dịch giả dịch thành ba cách."
+    ],
+    [
+     "译者甲",
+     "我按行业标准译。",
+     "Tôi dịch theo tiêu chuẩn ngành."
+    ],
+    [
+     "译者乙",
+     "我按读者习惯译。",
+     "Tôi dịch theo thói quen người đọc."
+    ],
+    [
+     "译者丙",
+     "我保留了原文缩写。",
+     "Tôi giữ nguyên chữ viết tắt của nguyên văn."
+    ],
+    [
+     "项目经理",
+     "这样读者会以为是三个概念。",
+     "Như vậy người đọc sẽ tưởng là ba khái niệm."
+    ],
+    [
+     "术语专家",
+     "那就定一个主译法，其余作为参见；一来统一，二来可检索，三来方便再版。",
+     "Vậy định một cách dịch chính, các cách khác làm mục xem thêm; một là thống nhất, hai là tra cứu được, ba là thuận tiện tái bản."
+    ],
+    [
+     "项目经理",
+     "术语表今天定稿。",
+     "Hôm nay chốt bảng thuật ngữ."
+    ]
+   ]
+  },
+  {
+   "title": "字幕组夜谈：时间不够怎么办",
+   "lines": [
+    [
+     "新人",
+     "一句台词只有两秒，原文二十个字，塞不下。",
+     "Một câu thoại chỉ có hai giây, nguyên văn hai mươi chữ, không nhét nổi."
+    ],
+    [
+     "老手",
+     "字幕不是翻译全文，是翻译信息。",
+     "Phụ đề không phải dịch toàn văn, mà là dịch thông tin."
+    ],
+    [
+     "新人",
+     "删掉会不会不忠实？",
+     "Cắt bớt có bị coi là không trung thành không?"
+    ],
+    [
+     "老手",
+     "删的是重复，不是意义。",
+     "Cắt là cắt chỗ lặp, không phải cắt ý."
+    ],
+    [
+     "新人",
+     "那笑话怎么办？",
+     "Vậy chỗ gây cười thì sao?"
+    ],
+    [
+     "老手",
+     "双关常常译不过去，可以用注释，也可以换成功能相近的本地笑话。",
+     "Chơi chữ thường không dịch được, có thể dùng chú thích, cũng có thể đổi thành câu đùa bản địa có chức năng tương tự."
+    ],
+    [
+     "新人",
+     "原来本地化不是偷懒。",
+     "Hóa ra bản địa hóa không phải làm biếng."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "本届翻译大赛共收到稿件三千二百份。评委指出，最常见的失分点不是词汇量，而是语境判断：不少译者把成语逐字译出，读者看不懂；也有译者过度改写，偏离原意。评委建议，先读懂整段，再决定直译还是意译。",
+  "vi": "Cuộc thi dịch năm nay nhận được ba nghìn hai trăm bài dự thi. Ban giám khảo chỉ ra điểm mất điểm phổ biến nhất không phải vốn từ, mà là phán đoán ngữ cảnh: nhiều dịch giả dịch thành ngữ từng chữ, người đọc không hiểu; cũng có dịch giả viết lại quá mức, lệch ý gốc. Ban giám khảo khuyên nên đọc hiểu cả đoạn trước, rồi mới quyết định dịch thẳng hay dịch thoát ý.",
+  "question": "Điểm mất điểm phổ biến nhất trong cuộc thi là gì?",
+  "options": [
+   "Phán đoán ngữ cảnh sai",
+   "Vốn từ ít",
+   "Gõ lỗi chính tả"
+  ],
+  "answer": 0,
+  "why": "Ban giám khảo nêu rõ: điểm mất điểm phổ biến nhất không phải vốn từ, mà là phán đoán ngữ cảnh."
+ },
+ "reading": {
+  "title": "翻译是第二次写作",
+  "zh": "有人把翻译想成换词：把中文词换成外文词，一一对应，就算完成。真做起来才知道，语言不是标签，词与词之间很少完全等值。一个“缘”字，包含机遇、关系、命运，任何单一译法都只取一角。于是译者要判断：这里该直译保留陌生感，还是意译让读者顺畅？该把原文拉向读者（归化），还是把读者推向原文（异化）？两种选择都有代价。归化读起来舒服，却可能抹平文化差异；异化保留了异质感，却可能让读者停在门外。好的译者在两者之间来回移动，而不是死守一端。更麻烦的是语气：同一句“随你”，可以是宽容，也可以是不耐烦，译文若只译字面，就把态度丢了。所以翻译不是转换语言，而是重建语境。译者既要对作者负责，也要对读者负责；这两份责任常常冲突，而翻译的艺术，就长在冲突的缝隙里。",
+  "vi": "Có người nghĩ dịch là đổi từ: đổi từ tiếng Trung sang từ tiếng nước ngoài, đối chiếu một một là xong. Làm thật mới biết, ngôn ngữ không phải nhãn dán, giữa các từ hiếm khi hoàn toàn tương đương. Một chữ “duyên” gồm cơ hội, quan hệ, vận mệnh, mọi cách dịch đơn lẻ chỉ lấy một góc. Vì thế dịch giả phải phán đoán: chỗ này nên dịch thẳng để giữ sự lạ, hay dịch thoát ý để người đọc trôi chảy? Nên kéo nguyên văn về phía người đọc (quy hóa), hay đẩy người đọc về phía nguyên văn (dị hóa)? Cả hai lựa chọn đều có giá. Quy hóa đọc dễ chịu, nhưng có thể san phẳng khác biệt văn hóa; dị hóa giữ được cảm giác lạ, nhưng có thể khiến người đọc đứng ngoài cửa. Dịch giả giỏi di chuyển qua lại giữa hai bên, chứ không cố thủ một đầu. Rắc rối hơn là ngữ khí: cùng một câu “tùy anh”, có thể là bao dung, cũng có thể là sốt ruột, bản dịch nếu chỉ dịch mặt chữ thì đánh mất thái độ. Vì vậy dịch không phải chuyển đổi ngôn ngữ, mà là tái dựng ngữ cảnh. Dịch giả vừa phải chịu trách nhiệm với tác giả, vừa phải chịu trách nhiệm với người đọc; hai trách nhiệm này thường xung đột, và nghệ thuật dịch nằm ngay trong khe hở của xung đột ấy."
+ },
+ "recall": [
+  [
+   "dịch thẳng",
+   "直译"
+  ],
+  [
+   "dịch thoát ý",
+   "意译"
+  ],
+  [
+   "quy hóa",
+   "归化"
+  ],
+  [
+   "dị hóa",
+   "异化"
+  ],
+  [
+   "bảng thuật ngữ",
+   "术语表"
+  ]
+ ],
+ "quiz": [
+  [
+   "Theo bài, vì sao dịch không thể đổi từ một một?",
+   [
+    "Vì từ giữa hai ngôn ngữ hiếm khi hoàn toàn tương đương",
+    "Vì từ điển không đủ",
+    "Vì người đọc lười"
+   ],
+   0,
+   "Bài đọc nêu rõ ngay đoạn đầu."
+  ],
+  [
+   "Ví dụ “缘” cho thấy điều gì?",
+   [
+    "Một từ có thể gồm nhiều tầng nghĩa",
+    "Tiếng Trung khó hơn",
+    "Không nên dịch"
+   ],
+   0,
+   "Bài đọc phân tích các tầng nghĩa của “duyên”."
+  ],
+  [
+   "“归化” có lợi và hại gì?",
+   [
+    "Dễ đọc nhưng có thể san phẳng khác biệt",
+    "Khó đọc nhưng chính xác",
+    "Không có hại gì"
+   ],
+   0,
+   "Bài đọc nêu rõ hai mặt."
+  ],
+  [
+   "Điền từ: 翻译不是转换语言，而是重建___。",
+   [
+    "语境",
+    "语法",
+    "词汇"
+   ],
+   0,
+   "Đây là câu kết luận của bài."
+  ],
+  [
+   "Theo bài, nghệ thuật dịch nằm ở đâu?",
+   [
+    "Trong khe hở giữa hai trách nhiệm",
+    "Trong từ điển lớn",
+    "Trong việc dịch thật nhanh"
+   ],
+   0,
+   "Câu cuối của bài đọc."
+  ]
+ ],
+ "writing": [
+  "翻",
+  "译",
+  "语",
+  "境",
+  "忠",
+  "实"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为下面这句话写翻译说明：“他走了，屋里一下子空了。”要求给出两个译法、说明取舍、确定最终译文。",
+  "requirements": [
+   "Có hai phương án dịch",
+   "Chỉ rõ mất gì ở mỗi phương án",
+   "Chọn một bản cuối và giải thích",
+   "Có ghi chú về sắc thái"
+  ],
+  "outline": [
+   "Phương án A: dịch thẳng, giữ mơ hồ",
+   "Phương án B: dịch rõ “qua đời”, mất hàm ý",
+   "Chọn A + chú thích",
+   "Ghi chú: nguyên văn tránh nói thẳng",
+   "Kết luận: trung thành với ý"
+  ],
+  "modelZh": "这句话有两个译法。第一种直译，保留“走”的模糊：他走了，屋里一下子空了。第二种意译，点明去世：他去世了，屋子顿时空了。第一种保留了原文的回避和含蓄，读者要读下去才明白；第二种清楚，却把暗示变成了结论，失去了人物不愿直说的心情。我选择第一种，并加一条脚注，说明原文用“走”代替“去世”。这样既不欺骗读者，也不替人物说出他不想说的话。需要提醒的是，若上下文已经交代病情，第二种也可以接受；翻译没有唯一答案，关键是说明为什么这样选。",
+  "modelVi": "Câu này có hai cách dịch. Cách thứ nhất dịch thẳng, giữ sự mơ hồ của “đi”: Ông ấy đi rồi, căn phòng bỗng trống trơn. Cách thứ hai dịch thoát, nói rõ là qua đời: Ông ấy qua đời rồi, căn phòng bỗng trống hoác. Cách thứ nhất giữ được sự né tránh và kín đáo của nguyên văn, người đọc phải đọc tiếp mới hiểu; cách thứ hai rõ ràng, nhưng biến ẩn ý thành kết luận, đánh mất tâm trạng không muốn nói thẳng của nhân vật. Tôi chọn cách thứ nhất và thêm chú thích chân trang, giải thích nguyên văn dùng “đi” thay cho “qua đời”. Như vậy không lừa người đọc, cũng không nói hộ nhân vật điều ông ấy không muốn nói. Cần lưu ý, nếu ngữ cảnh đã nêu bệnh tình, cách thứ hai cũng chấp nhận được; dịch không có đáp án duy nhất, then chốt là giải thích vì sao chọn như vậy.",
+  "criteria": [
+   "Hai phương án khác nhau thật",
+   "Nêu rõ cái mất của từng bản",
+   "Có chọn bản cuối",
+   "Có ghi chú sắc thái",
+   "Dùng đúng câu ghép song song hoặc chuyển ngoặt nhiều tầng"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "翻译不是把一种语言搬到另一种语言，而是把一种经验重新安放在另一种语言里。",
+   "vi": "Dịch không phải là bê một ngôn ngữ sang ngôn ngữ khác, mà là đặt lại một trải nghiệm vào trong một ngôn ngữ khác.",
+   "notes": [
+    "“不是……而是……” giữ nguyên.",
+    "“搬” dịch “bê”, gợi sự thô của chuyển nguyên khối.",
+    "“重新安放” dịch “đặt lại”, không dịch “sắp xếp lại”.",
+    "“经验” dịch “trải nghiệm”, phù hợp ngữ cảnh dịch thuật."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Người dịch giỏi không phải người không bao giờ sai, mà là người biết mình đã chọn mất điều gì.",
+   "zh": "好的译者不是从不犯错的人，而是清楚自己选择了失去什么的人。",
+   "notes": [
+    "“không phải… mà là…” dịch 不是……而是…….",
+    "“biết mình” dịch 清楚自己.",
+    "“đã chọn mất” dịch 选择了失去, giữ động từ kép.",
+    "Có thể thêm 究竟 trước 失去 để nhấn, nhưng câu sẽ dài."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“翻译应更忠于作者还是更忠于读者”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "忠实",
+   "读者",
+   "语境",
+   "取舍",
+   "注释"
+  ],
+  "modelZh": "我的立场是：先忠于作者的意图，再照顾读者的理解。第一，读者读的是作者，不是译者的改写；如果原意被换掉，读得再顺也是另一本书。第二，照顾读者并不等于迁就，遇到文化隔阂，可以用注释、序言、术语表来补。反过来看，如果只求顺畅，把典故全部换成读者熟悉的说法，异质文化就被磨平了。所以我提出一个条件：凡是改动原意的地方，都必须在注释里交代，让读者有权知道译者的取舍。",
+  "modelVi": "Lập trường của tôi là: trung thành với ý định của tác giả trước, rồi mới chăm lo việc người đọc hiểu. Thứ nhất, người đọc đọc tác giả, không phải bản viết lại của dịch giả; nếu ý gốc bị thay, đọc trôi chảy đến đâu cũng là một cuốn khác. Thứ hai, chăm lo người đọc không đồng nghĩa với chiều theo, gặp cách biệt văn hóa có thể bù bằng chú thích, lời tựa, bảng thuật ngữ. Nhìn ngược lại, nếu chỉ cầu trôi chảy, đổi hết điển cố thành cách nói quen thuộc của người đọc, văn hóa dị biệt sẽ bị san phẳng. Vì vậy tôi nêu một điều kiện: chỗ nào thay đổi ý gốc đều phải ghi rõ trong chú thích, để người đọc có quyền biết sự chọn lựa của dịch giả.",
+  "criteria": [
+   "Lập trường hai tầng",
+   "Hai lý do độc lập",
+   "Có phản ví dụ chỉ cầu trôi chảy",
+   "Có điều kiện ghi chú mọi chỗ thay đổi",
+   "Dùng đúng 一来……二来……三来…… hoặc 虽然……但……"
+  ]
+ }
+}
