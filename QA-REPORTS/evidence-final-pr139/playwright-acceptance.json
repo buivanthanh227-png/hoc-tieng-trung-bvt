@@ -1,0 +1,918 @@
+{
+  "base": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/index.html",
+  "testedAt": "2026-12-19T13:36:11.565Z",
+  "viewports": [
+    {
+      "viewport": "mobile-390x844",
+      "title": "HỌC TIẾNG TRUNG BVT-V43.0",
+      "buildInfo": {
+        "git_sha": "520f11f3d84cd7c65c4069db2d1fb9b83b890ac5",
+        "version": "V43.0"
+      },
+      "swBefore": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d"
+      },
+      "swAfter": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d",
+        "cachedCount": 26,
+        "cachedGrammar": [
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+        ]
+      },
+      "resources": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+      ],
+      "requested": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a"
+      ],
+      "lesson": {
+        "level": 1,
+        "lessons": 15,
+        "title": "AI小语，你好！",
+        "headings": [
+          "HSK1.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK1.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK1 · 12 TỪ",
+          "HSK1.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK1.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK1.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK1.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK1.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK1.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK1.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK1.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK1.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 12,
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "xin chào",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 26,
+        "write": 18,
+        "askAi": 12,
+        "quizFeedback": true,
+        "listenFeedback": true,
+        "strokeWord": "你好",
+        "writingMenu7": true,
+        "writingPanel": true,
+        "nextChanged": true,
+        "prevRestored": true,
+        "backToList": true,
+        "backToLevels": true,
+        "overflow": {
+          "doc": 390,
+          "inner": 390
+        }
+      },
+      "menu12": {
+        "levelButtons": 7,
+        "cards": 10,
+        "first": {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "· yêu; thích；· tình cảm；· có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+          "lookup": true,
+          "askAi": true
+        },
+        "searchCount": 1,
+        "lookup": {
+          "tabActive": true,
+          "hanzi": "你好",
+          "list": "你好⧉nǐ hǎo⧉· xin chào；· chào⧉🔊Nghe phát âm✍️Luyện viết部Phân tích bộ thủ＋Thêm vào ghép câu🔗Liên kết từ vựng✨Hỏi AI về cách dùng",
+          "backVisible": true
+        },
+        "aiStub": true,
+        "aiPrompt": "Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:\n\n- Chữ Hán: 你好\n- Pinyin: nǐ hǎo\n- Nghĩa tiếng Việt: · xin chào；· chào\n- Cấp độ HSK: 一级\n\nHãy giải thích cách dùng từ trong thực tế, các ngữ cảnh thường gặp, vị trí và chức năng của từ trong câu, những lỗi người học sơ cấp dễ mắc phải.\n\nĐưa",
+        "launcher": [
+          {
+            "sel": "#bvt-ai-chat-widget",
+            "count": 0
+          },
+          {
+            "sel": ".bvt-ai-chat-panel",
+            "count": 0
+          },
+          {
+            "sel": "[data-bvt-ai-launcher]",
+            "count": 0
+          },
+          {
+            "sel": "[data-ai-launcher]",
+            "count": 0
+          }
+        ]
+      },
+      "menu13": {
+        "initial": {
+          "items": 10,
+          "page": "Trang 1/60",
+          "levels": 8
+        },
+        "level1": {
+          "items": 10,
+          "page": "Trang 1/7"
+        },
+        "searchItems": 0,
+        "wrongYiban": false,
+        "correctYiban": false,
+        "pageBefore": "Trang 1/60",
+        "pageAfter": "Trang 2/60",
+        "options": 1,
+        "detail": {
+          "selected": true,
+          "visible": true,
+          "text": "462HSK 7–9巴不得、并非、除外、犯不着、犯得着、恨不得、可否、可谓、免不了、所谓、有所、予以bābude、bìngfēi、chúwài、fànbuzháo、fàndézháo、hènbude、kěfǒu、kěwèi、miǎnbulǎo、suǒwèi、yǒusuǒ、yǔyǐNhóm này chủ yếu là động từ văn viết. 巴不得/恨不得: mong muốn mãnh liệt. 并非: không hẳn là (mạnh hơn không phải). 除外: ngoại trừ. 犯不着: không đáng. 犯得着: có đáng không. 可否: có thể không (trang trọng). 可谓: có thể nói là. 免不了: tránh không khỏi. 所谓: cái gọi là. 有所: có đạt được mức nào. 予以: trao/gửi tới (trang trọng).Câu ví dụ (25)1. 他巴不得早点儿退休，好能到处游山玩水。Tā bābudé zǎo diǎn",
+          "ask": 1
+        },
+        "reset": {
+          "page": "Trang 1/60",
+          "items": 10
+        },
+        "searchText": "Không có mục ngữ pháp khớp bộ lọc."
+      },
+      "overflow": {
+        "initial": {
+          "doc": 390,
+          "inner": 390
+        },
+        "final": {
+          "doc": 390,
+          "inner": 390
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    {
+      "viewport": "tablet-768x1024",
+      "title": "HỌC TIẾNG TRUNG BVT-V43.0",
+      "buildInfo": {
+        "git_sha": "520f11f3d84cd7c65c4069db2d1fb9b83b890ac5",
+        "version": "V43.0"
+      },
+      "swBefore": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d"
+      },
+      "swAfter": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d",
+        "cachedCount": 26,
+        "cachedGrammar": [
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+        ]
+      },
+      "resources": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+      ],
+      "requested": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a"
+      ],
+      "lesson": {
+        "level": 1,
+        "lessons": 15,
+        "title": "AI小语，你好！",
+        "headings": [
+          "HSK1.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK1.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK1 · 12 TỪ",
+          "HSK1.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK1.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK1.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK1.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK1.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK1.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK1.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK1.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK1.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 12,
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "xin chào",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 26,
+        "write": 18,
+        "askAi": 12,
+        "quizFeedback": true,
+        "listenFeedback": true,
+        "strokeWord": "你好",
+        "writingMenu7": true,
+        "writingPanel": true,
+        "nextChanged": true,
+        "prevRestored": true,
+        "backToList": true,
+        "backToLevels": true,
+        "overflow": {
+          "doc": 768,
+          "inner": 768
+        }
+      },
+      "menu12": {
+        "levelButtons": 7,
+        "cards": 10,
+        "first": {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "· yêu; thích；· tình cảm；· có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+          "lookup": true,
+          "askAi": true
+        },
+        "searchCount": 1,
+        "lookup": {
+          "tabActive": true,
+          "hanzi": "你好",
+          "list": "你好⧉nǐ hǎo⧉· xin chào；· chào⧉🔊Nghe phát âm✍️Luyện viết部Phân tích bộ thủ＋Thêm vào ghép câu🔗Liên kết từ vựng✨Hỏi AI về cách dùng",
+          "backVisible": true
+        },
+        "aiStub": true,
+        "aiPrompt": "Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:\n\n- Chữ Hán: 你好\n- Pinyin: nǐ hǎo\n- Nghĩa tiếng Việt: · xin chào；· chào\n- Cấp độ HSK: 一级\n\nHãy giải thích cách dùng từ trong thực tế, các ngữ cảnh thường gặp, vị trí và chức năng của từ trong câu, những lỗi người học sơ cấp dễ mắc phải.\n\nĐưa",
+        "launcher": [
+          {
+            "sel": "#bvt-ai-chat-widget",
+            "count": 0
+          },
+          {
+            "sel": ".bvt-ai-chat-panel",
+            "count": 0
+          },
+          {
+            "sel": "[data-bvt-ai-launcher]",
+            "count": 0
+          },
+          {
+            "sel": "[data-ai-launcher]",
+            "count": 0
+          }
+        ]
+      },
+      "menu13": {
+        "initial": {
+          "items": 10,
+          "page": "Trang 1/60",
+          "levels": 8
+        },
+        "level1": {
+          "items": 10,
+          "page": "Trang 1/7"
+        },
+        "searchItems": 0,
+        "wrongYiban": false,
+        "correctYiban": false,
+        "pageBefore": "Trang 1/60",
+        "pageAfter": "Trang 2/60",
+        "options": 1,
+        "detail": {
+          "selected": true,
+          "visible": true,
+          "text": "462HSK 7–9巴不得、并非、除外、犯不着、犯得着、恨不得、可否、可谓、免不了、所谓、有所、予以bābude、bìngfēi、chúwài、fànbuzháo、fàndézháo、hènbude、kěfǒu、kěwèi、miǎnbulǎo、suǒwèi、yǒusuǒ、yǔyǐNhóm này chủ yếu là động từ văn viết. 巴不得/恨不得: mong muốn mãnh liệt. 并非: không hẳn là (mạnh hơn không phải). 除外: ngoại trừ. 犯不着: không đáng. 犯得着: có đáng không. 可否: có thể không (trang trọng). 可谓: có thể nói là. 免不了: tránh không khỏi. 所谓: cái gọi là. 有所: có đạt được mức nào. 予以: trao/gửi tới (trang trọng).Câu ví dụ (25)1. 他巴不得早点儿退休，好能到处游山玩水。Tā bābudé zǎo diǎn",
+          "ask": 1
+        },
+        "reset": {
+          "page": "Trang 1/60",
+          "items": 10
+        },
+        "searchText": "Không có mục ngữ pháp khớp bộ lọc."
+      },
+      "overflow": {
+        "initial": {
+          "doc": 768,
+          "inner": 768
+        },
+        "final": {
+          "doc": 768,
+          "inner": 768
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    {
+      "viewport": "laptop-1366x768",
+      "title": "HỌC TIẾNG TRUNG BVT-V43.0",
+      "buildInfo": {
+        "git_sha": "520f11f3d84cd7c65c4069db2d1fb9b83b890ac5",
+        "version": "V43.0"
+      },
+      "swBefore": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d"
+      },
+      "swAfter": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d",
+        "cachedCount": 26,
+        "cachedGrammar": [
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+        ]
+      },
+      "resources": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+      ],
+      "requested": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a"
+      ],
+      "lesson": {
+        "level": 1,
+        "lessons": 15,
+        "title": "AI小语，你好！",
+        "headings": [
+          "HSK1.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK1.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK1 · 12 TỪ",
+          "HSK1.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK1.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK1.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK1.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK1.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK1.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK1.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK1.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK1.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 12,
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "xin chào",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 26,
+        "write": 18,
+        "askAi": 12,
+        "quizFeedback": true,
+        "listenFeedback": true,
+        "strokeWord": "你好",
+        "writingMenu7": true,
+        "writingPanel": true,
+        "nextChanged": true,
+        "prevRestored": true,
+        "backToList": true,
+        "backToLevels": true,
+        "overflow": {
+          "doc": 1366,
+          "inner": 1366
+        }
+      },
+      "menu12": {
+        "levelButtons": 7,
+        "cards": 10,
+        "first": {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "· yêu; thích；· tình cảm；· có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+          "lookup": true,
+          "askAi": true
+        },
+        "searchCount": 1,
+        "lookup": {
+          "tabActive": true,
+          "hanzi": "你好",
+          "list": "你好⧉nǐ hǎo⧉· xin chào；· chào⧉🔊Nghe phát âm✍️Luyện viết部Phân tích bộ thủ＋Thêm vào ghép câu🔗Liên kết từ vựng✨Hỏi AI về cách dùng",
+          "backVisible": true
+        },
+        "aiStub": true,
+        "aiPrompt": "Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:\n\n- Chữ Hán: 你好\n- Pinyin: nǐ hǎo\n- Nghĩa tiếng Việt: · xin chào；· chào\n- Cấp độ HSK: 一级\n\nHãy giải thích cách dùng từ trong thực tế, các ngữ cảnh thường gặp, vị trí và chức năng của từ trong câu, những lỗi người học sơ cấp dễ mắc phải.\n\nĐưa",
+        "launcher": [
+          {
+            "sel": "#bvt-ai-chat-widget",
+            "count": 0
+          },
+          {
+            "sel": ".bvt-ai-chat-panel",
+            "count": 0
+          },
+          {
+            "sel": "[data-bvt-ai-launcher]",
+            "count": 0
+          },
+          {
+            "sel": "[data-ai-launcher]",
+            "count": 0
+          }
+        ]
+      },
+      "menu13": {
+        "initial": {
+          "items": 10,
+          "page": "Trang 1/60",
+          "levels": 8
+        },
+        "level1": {
+          "items": 10,
+          "page": "Trang 1/7"
+        },
+        "searchItems": 0,
+        "wrongYiban": false,
+        "correctYiban": false,
+        "pageBefore": "Trang 1/60",
+        "pageAfter": "Trang 2/60",
+        "options": 1,
+        "detail": {
+          "selected": true,
+          "visible": true,
+          "text": "462HSK 7–9巴不得、并非、除外、犯不着、犯得着、恨不得、可否、可谓、免不了、所谓、有所、予以bābude、bìngfēi、chúwài、fànbuzháo、fàndézháo、hènbude、kěfǒu、kěwèi、miǎnbulǎo、suǒwèi、yǒusuǒ、yǔyǐNhóm này chủ yếu là động từ văn viết. 巴不得/恨不得: mong muốn mãnh liệt. 并非: không hẳn là (mạnh hơn không phải). 除外: ngoại trừ. 犯不着: không đáng. 犯得着: có đáng không. 可否: có thể không (trang trọng). 可谓: có thể nói là. 免不了: tránh không khỏi. 所谓: cái gọi là. 有所: có đạt được mức nào. 予以: trao/gửi tới (trang trọng).Câu ví dụ (25)1. 他巴不得早点儿退休，好能到处游山玩水。Tā bābudé zǎo diǎn",
+          "ask": 1
+        },
+        "reset": {
+          "page": "Trang 1/60",
+          "items": 10
+        },
+        "searchText": "Không có mục ngữ pháp khớp bộ lọc."
+      },
+      "overflow": {
+        "initial": {
+          "doc": 1366,
+          "inner": 1366
+        },
+        "final": {
+          "doc": 1366,
+          "inner": 1366
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    {
+      "viewport": "desktop-1920x1080",
+      "title": "HỌC TIẾNG TRUNG BVT-V43.0",
+      "buildInfo": {
+        "git_sha": "520f11f3d84cd7c65c4069db2d1fb9b83b890ac5",
+        "version": "V43.0"
+      },
+      "swBefore": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d"
+      },
+      "swAfter": {
+        "keys": [
+          "hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219b"
+        ],
+        "controller": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/sw.js?v=bvt-cache-20261219-colors-d",
+        "cachedCount": 26,
+        "cachedGrammar": [
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+          "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+        ]
+      },
+      "resources": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a"
+      ],
+      "requested": [
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-b",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261219-editorial-a",
+        "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a"
+      ],
+      "lesson": {
+        "level": 1,
+        "lessons": 15,
+        "title": "AI小语，你好！",
+        "headings": [
+          "HSK1.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK1.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK1 · 12 TỪ",
+          "HSK1.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK1.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK1.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK1.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK1.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK1.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK1.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK1.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK1.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 12,
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "xin chào",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 26,
+        "write": 18,
+        "askAi": 12,
+        "quizFeedback": true,
+        "listenFeedback": true,
+        "strokeWord": "你好",
+        "writingMenu7": true,
+        "writingPanel": true,
+        "nextChanged": true,
+        "prevRestored": true,
+        "backToList": true,
+        "backToLevels": true,
+        "overflow": {
+          "doc": 1920,
+          "inner": 1920
+        }
+      },
+      "menu12": {
+        "levelButtons": 7,
+        "cards": 10,
+        "first": {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "· yêu; thích；· tình cảm；· có khuynh hướng (làm gì đó); có xu hướng (xảy ra)",
+          "lookup": true,
+          "askAi": true
+        },
+        "searchCount": 1,
+        "lookup": {
+          "tabActive": true,
+          "hanzi": "你好",
+          "list": "你好⧉nǐ hǎo⧉· xin chào；· chào⧉🔊Nghe phát âm✍️Luyện viết部Phân tích bộ thủ＋Thêm vào ghép câu🔗Liên kết từ vựng✨Hỏi AI về cách dùng",
+          "backVisible": true
+        },
+        "aiStub": true,
+        "aiPrompt": "Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:\n\n- Chữ Hán: 你好\n- Pinyin: nǐ hǎo\n- Nghĩa tiếng Việt: · xin chào；· chào\n- Cấp độ HSK: 一级\n\nHãy giải thích cách dùng từ trong thực tế, các ngữ cảnh thường gặp, vị trí và chức năng của từ trong câu, những lỗi người học sơ cấp dễ mắc phải.\n\nĐưa",
+        "launcher": [
+          {
+            "sel": "#bvt-ai-chat-widget",
+            "count": 0
+          },
+          {
+            "sel": ".bvt-ai-chat-panel",
+            "count": 0
+          },
+          {
+            "sel": "[data-bvt-ai-launcher]",
+            "count": 0
+          },
+          {
+            "sel": "[data-ai-launcher]",
+            "count": 0
+          }
+        ]
+      },
+      "menu13": {
+        "initial": {
+          "items": 10,
+          "page": "Trang 1/60",
+          "levels": 8
+        },
+        "level1": {
+          "items": 10,
+          "page": "Trang 1/7"
+        },
+        "searchItems": 0,
+        "wrongYiban": false,
+        "correctYiban": false,
+        "pageBefore": "Trang 1/60",
+        "pageAfter": "Trang 2/60",
+        "options": 1,
+        "detail": {
+          "selected": true,
+          "visible": true,
+          "text": "462HSK 7–9巴不得、并非、除外、犯不着、犯得着、恨不得、可否、可谓、免不了、所谓、有所、予以bābude、bìngfēi、chúwài、fànbuzháo、fàndézháo、hènbude、kěfǒu、kěwèi、miǎnbulǎo、suǒwèi、yǒusuǒ、yǔyǐNhóm này chủ yếu là động từ văn viết. 巴不得/恨不得: mong muốn mãnh liệt. 并非: không hẳn là (mạnh hơn không phải). 除外: ngoại trừ. 犯不着: không đáng. 犯得着: có đáng không. 可否: có thể không (trang trọng). 可谓: có thể nói là. 免不了: tránh không khỏi. 所谓: cái gọi là. 有所: có đạt được mức nào. 予以: trao/gửi tới (trang trọng).Câu ví dụ (25)1. 他巴不得早点儿退休，好能到处游山玩水。Tā bābudé zǎo diǎn",
+          "ask": 1
+        },
+        "reset": {
+          "page": "Trang 1/60",
+          "items": 10
+        },
+        "searchText": "Không có mục ngữ pháp khớp bộ lọc."
+      },
+      "overflow": {
+        "initial": {
+          "doc": 1920,
+          "inner": 1920
+        },
+        "final": {
+          "doc": 1920,
+          "inner": 1920
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  ],
+  "allLevels": {
+    "levels": [
+      {
+        "level": "1",
+        "lessons": 15,
+        "title": "AI小语，你好！",
+        "headings": [
+          "HSK1.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK1.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK1 · 12 TỪ",
+          "HSK1.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK1.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK1.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK1.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK1.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK1.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK1.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK1.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK1.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 12,
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "xin chào",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 26,
+        "write": 18,
+        "askAi": 12
+      },
+      {
+        "level": "2",
+        "lessons": 15,
+        "title": "她请我们吃了北京烤鸭",
+        "headings": [
+          "HSK2.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK2.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK2 · 13 TỪ",
+          "HSK2.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK2.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK2.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK2.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK2.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK2.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK2.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK2.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK2.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 13,
+        "hanzi": "帮忙",
+        "pinyin": "bāngmáng",
+        "meaning": "giúp đỡ, giúp một tay",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 30,
+        "write": 19,
+        "askAi": 13
+      },
+      {
+        "level": "3",
+        "lessons": 15,
+        "title": "身边的人",
+        "headings": [
+          "HSK3.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK3.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK3 · 24 TỪ",
+          "HSK3.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK3.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK3.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK3.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK3.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK3.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK3.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK3.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK3.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 24,
+        "hanzi": "阿姨",
+        "pinyin": "āyí",
+        "meaning": "cô; dì; bảo mẫu",
+        "quiz": 7,
+        "answers": 18,
+        "listen": 3,
+        "dialogues": 12,
+        "speak": 50,
+        "write": 28,
+        "askAi": 24
+      },
+      {
+        "level": "4",
+        "lessons": 15,
+        "title": "制定学习计划",
+        "headings": [
+          "HSK4.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK4.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK4 · 66 TỪ",
+          "HSK4.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK4.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK4.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK4.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK4.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK4.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK4.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK4.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK4.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 66,
+        "hanzi": "啊",
+        "pinyin": "ā",
+        "meaning": "thán từ biểu thị sự ngạc nhiên",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 13,
+        "speak": 88,
+        "write": 72,
+        "askAi": 66
+      },
+      {
+        "level": "5",
+        "lessons": 15,
+        "title": "人工智能与责任",
+        "headings": [
+          "HSK5.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK5.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK5 · 106 TỪ",
+          "HSK5.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK5.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK5.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK5.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK5.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK5.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK5.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK5.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK5.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 106,
+        "hanzi": "哎",
+        "pinyin": "āi",
+        "meaning": "này!",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 11,
+        "speak": 123,
+        "write": 112,
+        "askAi": 106
+      },
+      {
+        "level": "6",
+        "lessons": 15,
+        "title": "算法偏差与公共问责",
+        "headings": [
+          "HSK6.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK6.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK6 · 120 TỪ",
+          "HSK6.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK6.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK6.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK6.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK6.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK6.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK6.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK6.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK6.Bài1-11 · NGHE – AUDIO BÀI HỌC"
+        ],
+        "words": 120,
+        "hanzi": "岸",
+        "pinyin": "àn",
+        "meaning": "bờ",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 11,
+        "speak": 137,
+        "write": 126,
+        "askAi": 120
+      },
+      {
+        "level": "7",
+        "lessons": 15,
+        "title": "语言如何塑造我们的思维",
+        "headings": [
+          "HSK 7–9.Bài1-1 · MỤC TIÊU BÀI HỌC",
+          "HSK 7–9.Bài1-2 · TỪ VỰNG TRỌNG TÂM HSK 7–9 · 125 TỪ",
+          "HSK 7–9.Bài1-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK 7–9.Bài1-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK 7–9.Bài1-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK 7–9.Bài1-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK 7–9.Bài1-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK 7–9.Bài1-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK 7–9.Bài1-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK 7–9.Bài1-10 · KIỂM TRA CUỐI BÀI",
+          "HSK 7–9.Bài1-11 · NGHE – AUDIO BÀI HỌC",
+          "HSK 7–9.Bài1-12 · BÀI VIẾT HỌC THUẬT",
+          "HSK 7–9.Bài1-13 · DỊCH HAI CHIỀU",
+          "HSK 7–9.Bài1-14 · LUYỆN NÓI"
+        ],
+        "words": 125,
+        "hanzi": "听从",
+        "pinyin": "tīngcóng",
+        "meaning": "nghe theo",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 10,
+        "speak": 157,
+        "write": 131,
+        "askAi": 125
+      },
+      {
+        "level": "8",
+        "lessons": 15,
+        "title": "增长的红利，谁分到了",
+        "headings": [
+          "HSK 7–9.Bài16-1 · MỤC TIÊU BÀI HỌC",
+          "HSK 7–9.Bài16-2 · TỪ VỰNG TRỌNG TÂM HSK 7–9 · 124 TỪ",
+          "HSK 7–9.Bài16-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK 7–9.Bài16-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK 7–9.Bài16-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK 7–9.Bài16-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK 7–9.Bài16-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK 7–9.Bài16-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK 7–9.Bài16-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK 7–9.Bài16-10 · KIỂM TRA CUỐI BÀI",
+          "HSK 7–9.Bài16-11 · NGHE – AUDIO BÀI HỌC",
+          "HSK 7–9.Bài16-12 · BÀI VIẾT HỌC THUẬT",
+          "HSK 7–9.Bài16-13 · DỊCH HAI CHIỀU",
+          "HSK 7–9.Bài16-14 · LUYỆN NÓI"
+        ],
+        "words": 124,
+        "hanzi": "票房",
+        "pinyin": "piàofáng",
+        "meaning": "phòng vé",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 154,
+        "write": 130,
+        "askAi": 124
+      },
+      {
+        "level": "9",
+        "lessons": 15,
+        "title": "读一篇小说，先读它的沉默",
+        "headings": [
+          "HSK 7–9.Bài31-1 · MỤC TIÊU BÀI HỌC",
+          "HSK 7–9.Bài31-2 · TỪ VỰNG TRỌNG TÂM HSK 7–9 · 125 TỪ",
+          "HSK 7–9.Bài31-3 · PHÁT ÂM VÀ THANH ĐIỆU",
+          "HSK 7–9.Bài31-4 · ĐIỂM NGÔN NGỮ VÀ CẤU TRÚC",
+          "HSK 7–9.Bài31-5 · BÀI KHÓA – 3 VĂN BẢN HỘI THOẠI",
+          "HSK 7–9.Bài31-6 · NGHE HIỂU – NGHE VÀ CHỌN",
+          "HSK 7–9.Bài31-7 · LUYỆN ĐỌC NHANH – ĐỌC TOÀN ĐOẠN",
+          "HSK 7–9.Bài31-8 · ÔN TẬP – VIẾT LẠI BẰNG HÁN TỰ",
+          "HSK 7–9.Bài31-9 · LUYỆN VIẾT HÁN TỰ",
+          "HSK 7–9.Bài31-10 · KIỂM TRA CUỐI BÀI",
+          "HSK 7–9.Bài31-11 · NGHE – AUDIO BÀI HỌC",
+          "HSK 7–9.Bài31-12 · BÀI VIẾT HỌC THUẬT",
+          "HSK 7–9.Bài31-13 · DỊCH HAI CHIỀU",
+          "HSK 7–9.Bài31-14 · LUYỆN NÓI"
+        ],
+        "words": 125,
+        "hanzi": "饭碗",
+        "pinyin": "fànwǎn",
+        "meaning": "bát cơm; nghề nghiệp",
+        "quiz": 6,
+        "answers": 15,
+        "listen": 3,
+        "dialogues": 9,
+        "speak": 155,
+        "write": 131,
+        "askAi": 125
+      }
+    ],
+    "totalLessons": 135,
+    "errors": []
+  }
+}

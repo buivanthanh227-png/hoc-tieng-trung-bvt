@@ -1,0 +1,51 @@
+files: 45  checks: 30400
+lesson 01: words=125 grammar=4 dialogues=3 reading=396 chars listening=149 chars
+lesson 02: words=125 grammar=4 dialogues=3 reading=335 chars listening=141 chars
+lesson 03: words=125 grammar=4 dialogues=3 reading=412 chars listening=140 chars
+lesson 04: words=125 grammar=4 dialogues=3 reading=361 chars listening=131 chars
+lesson 05: words=124 grammar=4 dialogues=3 reading=368 chars listening=147 chars
+lesson 06: words=124 grammar=3 dialogues=3 reading=312 chars listening=145 chars
+lesson 07: words=124 grammar=3 dialogues=3 reading=367 chars listening=155 chars
+lesson 08: words=124 grammar=3 dialogues=3 reading=321 chars listening=134 chars
+lesson 09: words=124 grammar=3 dialogues=3 reading=347 chars listening=160 chars
+lesson 10: words=125 grammar=3 dialogues=3 reading=377 chars listening=140 chars
+lesson 11: words=125 grammar=3 dialogues=3 reading=318 chars listening=132 chars
+lesson 12: words=125 grammar=3 dialogues=3 reading=333 chars listening=133 chars
+lesson 13: words=125 grammar=3 dialogues=3 reading=365 chars listening=134 chars
+lesson 14: words=124 grammar=3 dialogues=3 reading=375 chars listening=128 chars
+lesson 15: words=124 grammar=3 dialogues=3 reading=367 chars listening=137 chars
+lesson 16: words=124 grammar=3 dialogues=3 reading=330 chars listening=131 chars
+lesson 17: words=124 grammar=3 dialogues=3 reading=315 chars listening=117 chars
+lesson 18: words=124 grammar=3 dialogues=3 reading=319 chars listening=114 chars
+lesson 19: words=125 grammar=3 dialogues=3 reading=333 chars listening=128 chars
+lesson 20: words=125 grammar=3 dialogues=3 reading=333 chars listening=129 chars
+lesson 21: words=125 grammar=3 dialogues=3 reading=306 chars listening=128 chars
+lesson 22: words=125 grammar=3 dialogues=3 reading=324 chars listening=137 chars
+lesson 23: words=124 grammar=3 dialogues=3 reading=367 chars listening=121 chars
+lesson 24: words=124 grammar=3 dialogues=3 reading=356 chars listening=122 chars
+lesson 25: words=124 grammar=3 dialogues=3 reading=321 chars listening=117 chars
+lesson 26: words=124 grammar=3 dialogues=3 reading=318 chars listening=134 chars
+lesson 27: words=124 grammar=3 dialogues=3 reading=320 chars listening=121 chars
+lesson 28: words=125 grammar=3 dialogues=3 reading=338 chars listening=105 chars
+lesson 29: words=125 grammar=3 dialogues=3 reading=338 chars listening=110 chars
+lesson 30: words=125 grammar=3 dialogues=3 reading=357 chars listening=113 chars
+lesson 31: words=125 grammar=3 dialogues=3 reading=362 chars listening=113 chars
+lesson 32: words=124 grammar=3 dialogues=3 reading=338 chars listening=111 chars
+lesson 33: words=124 grammar=3 dialogues=3 reading=322 chars listening=110 chars
+lesson 34: words=124 grammar=3 dialogues=3 reading=336 chars listening=111 chars
+lesson 35: words=124 grammar=3 dialogues=3 reading=351 chars listening=107 chars
+lesson 36: words=124 grammar=3 dialogues=3 reading=319 chars listening=108 chars
+lesson 37: words=125 grammar=3 dialogues=3 reading=448 chars listening=113 chars
+lesson 38: words=125 grammar=3 dialogues=3 reading=438 chars listening=107 chars
+lesson 39: words=125 grammar=3 dialogues=3 reading=469 chars listening=97 chars
+lesson 40: words=125 grammar=2 dialogues=3 reading=462 chars listening=95 chars
+lesson 41: words=124 grammar=2 dialogues=3 reading=450 chars listening=106 chars
+lesson 42: words=124 grammar=2 dialogues=3 reading=497 chars listening=105 chars
+lesson 43: words=124 grammar=2 dialogues=3 reading=524 chars listening=85 chars
+lesson 44: words=124 grammar=2 dialogues=3 reading=491 chars listening=91 chars
+lesson 45: words=124 grammar=2 dialogues=3 reading=506 chars listening=95 chars
+unique vocabulary: CTI 4716 + supplemental 884  unique grammar: 134
+warnings:
+  - lesson-31.json: HSK 8-9 key word 派别 is outside the lesson vocabulary (out of HSK 7 scope)
+  - lesson-31.json: HSK 8-9 key word 格格不入 is outside the lesson vocabulary (out of HSK 7 scope)
+RESULT: PASS
