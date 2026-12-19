@@ -1,0 +1,466 @@
+{
+ "n": 36,
+ "phase": 3,
+ "title": "技术能做的，和应该做的",
+ "vi": "Điều kỹ thuật làm được, và điều nên làm",
+ "theme": "Y học hiện đại · công nghệ sinh học · đạo đức sinh học · thử nghiệm lâm sàng",
+ "domains": [
+  "医学",
+  "生物",
+  "伦理"
+ ],
+ "keyWords": [
+  "胚胎",
+  "输血",
+  "衰竭",
+  "针灸",
+  "内脏",
+  "休克"
+ ],
+ "grammarIds": [
+  572,
+  573,
+  574
+ ],
+ "vocabularyIds": [
+  "5405",
+  "5775",
+  "6681",
+  "7306",
+  "8336",
+  "8339",
+  "8429",
+  "8457",
+  "8531",
+  "8794",
+  "8862",
+  "8905",
+  "8914",
+  "9002",
+  "9175",
+  "9176",
+  "9195",
+  "9197",
+  "9263",
+  "9328",
+  "9329",
+  "9343",
+  "9346",
+  "9566",
+  "9632",
+  "9738",
+  "9741",
+  "9836",
+  "9951",
+  "9971",
+  "10002",
+  "10014",
+  "10016",
+  "10030",
+  "10031",
+  "10034",
+  "10036",
+  "10038",
+  "10039",
+  "10040",
+  "10079",
+  "10081",
+  "10089",
+  "10090",
+  "10204",
+  "10247",
+  "10449",
+  "10474",
+  "10583",
+  "10607",
+  "10608",
+  "10697",
+  "10771",
+  "10825",
+  "5402",
+  "5404",
+  "5429",
+  "5430",
+  "5431",
+  "5439",
+  "5441",
+  "5442",
+  "5447",
+  "5454",
+  "5467",
+  "5485",
+  "5486",
+  "5489",
+  "5490",
+  "5493",
+  "5495",
+  "5502",
+  "5503",
+  "5529",
+  "5543",
+  "5565",
+  "5570",
+  "5573",
+  "5610",
+  "5631",
+  "5648",
+  "5663",
+  "5674",
+  "5768",
+  "5781",
+  "5790",
+  "5811",
+  "5823",
+  "5828",
+  "5829",
+  "5830",
+  "5831",
+  "5837",
+  "5862",
+  "5866",
+  "5868",
+  "5897",
+  "5907",
+  "5934",
+  "5950",
+  "5956",
+  "5959",
+  "5962",
+  "5971",
+  "5999",
+  "6014",
+  "6017",
+  "6029",
+  "6035",
+  "6040",
+  "6042",
+  "6043",
+  "6049",
+  "6050",
+  "6072",
+  "6074",
+  "6078",
+  "6080",
+  "6090",
+  "6101",
+  "6150",
+  "6160",
+  "6174",
+  "6188"
+ ],
+ "goals": [
+  "Mô tả quy trình một thử nghiệm lâm sàng từ thiết kế đến công bố.",
+  "Đọc hiểu bài phân tích về ranh giới giữa can thiệp y tế và quyền tự quyết.",
+  "Phân tích bốn nguyên tắc đạo đức sinh học bằng tình huống cụ thể.",
+  "Viết bản giải trình đạo đức cho một đề xuất nghiên cứu.",
+  "Thảo luận có phản biện về chi phí, công bằng và đồng ý có hiểu biết."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“血”",
+   "note": "血 đọc xuè trong văn viết, thuật ngữ (输血, 血液, 血脉), đọc xiě trong khẩu ngữ (流血了). Câu dưới đây là xuè.",
+   "zh": "输血前必须核对血型，否则后果不堪设想。",
+   "vi": "Trước khi truyền máu phải đối chiếu nhóm máu, nếu không hậu quả khôn lường."
+  },
+  {
+   "term": "多音字“剂”",
+   "note": "剂 đọc jì khi chỉ thuốc, liều (药剂, 剂量), đọc jì trong 调剂; không đọc jǐ. Câu dưới đây là jì.",
+   "zh": "剂量一改，疗效和风险都会跟着变。",
+   "vi": "Liều thay đổi là hiệu quả và rủi ro đều đổi theo."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“知情同意” ngắt 2+2, trọng âm rơi vào 同意; “临床试验” ngắt 2+2, trọng âm rơi vào 试验. Đọc sai nhịp dễ nghe thành “tri tình” và “lâm sàng thí nghiệm”.",
+   "zh": "知情同意和临床试验，是医学伦理的两块基石。",
+   "vi": "Đồng ý có hiểu biết và thử nghiệm lâm sàng là hai nền tảng của đạo đức y học."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "伦理审查会：这项试验能不能开",
+   "lines": [
+    [
+     "研究者",
+     "新药二期试验计划招募八十人，对照组用现有标准治疗。",
+     "Thử nghiệm pha hai của thuốc mới dự kiến tuyển tám mươi người, nhóm đối chứng dùng điều trị chuẩn hiện có."
+    ],
+    [
+     "伦理委员",
+     "对照组用标准治疗，可以接受。但受试者知道自己是随机分组吗？",
+     "Nhóm đối chứng dùng điều trị chuẩn thì chấp nhận được. Nhưng người tham gia có biết mình được chia ngẫu nhiên không?"
+    ],
+    [
+     "研究者",
+     "知道，知情同意书写得很清楚。",
+     "Có, giấy đồng ý có hiểu biết ghi rất rõ."
+    ],
+    [
+     "伦理委员",
+     "退出机制呢？中途停药会不会导致病情恶化，以至于无法挽回？",
+     "Cơ chế rút lui thì sao? Ngừng thuốc giữa chừng có thể khiến bệnh nặng đến mức không cứu được không?"
+    ],
+    [
+     "研究者",
+     "我们设了独立的数据安全委员会，出现严重不良反应立即中止。",
+     "Chúng tôi lập ủy ban an toàn dữ liệu độc lập, có phản ứng bất lợi nghiêm trọng là dừng ngay."
+    ],
+    [
+     "伦理委员",
+     "还要加一条：受试者因参与试验受伤，治疗费用由申办方承担。",
+     "Còn phải thêm một điều: người tham gia bị thương do thử nghiệm thì chi phí điều trị do bên tài trợ chịu."
+    ],
+    [
+     "研究者",
+     "这条可以写进去。",
+     "Điều này có thể ghi vào."
+    ],
+    [
+     "伦理委员",
+     "那就不是“能不能开”的问题，而是“怎样开才负责”的问题。",
+     "Vậy thì không còn là câu hỏi “có được mở hay không”, mà là “mở thế nào mới có trách nhiệm”."
+    ]
+   ]
+  },
+  {
+   "title": "病房走廊：继续治疗还是转安宁疗护",
+   "lines": [
+    [
+     "家属",
+     "医生说继续化疗也只有两成希望，可我们不想放弃。",
+     "Bác sĩ nói tiếp tục hóa trị chỉ còn hai mươi phần trăm hy vọng, nhưng chúng tôi không muốn bỏ."
+    ],
+    [
+     "主治医生",
+     "我理解。但要说清楚：继续治疗意味着更多副作用，生活质量会明显下降。",
+     "Tôi hiểu. Nhưng phải nói rõ: tiếp tục điều trị nghĩa là thêm tác dụng phụ, chất lượng sống giảm rõ rệt."
+    ],
+    [
+     "家属",
+     "他自己还不知道。",
+     "Ông ấy còn chưa biết."
+    ],
+    [
+     "主治医生",
+     "这不行。病情告知是患者的权利，别说治疗，连检查他都有权知道。",
+     "Không được. Thông báo bệnh tình là quyền của người bệnh, không nói điều trị, đến xét nghiệm ông ấy cũng có quyền biết."
+    ],
+    [
+     "家属",
+     "怕他受不了。",
+     "Sợ ông ấy không chịu nổi."
+    ],
+    [
+     "主治医生",
+     "可以由我们一起说，说完给他时间。瞒着不说，不仅不合规，还会让他失去安排后事的机会。",
+     "Có thể cùng nhau nói, nói xong để ông ấy có thời gian. Giấu đi không những không đúng quy định, mà còn khiến ông ấy mất cơ hội sắp xếp việc sau."
+    ],
+    [
+     "家属",
+     "那……我们商量一下怎么开口。",
+     "Vậy… chúng tôi bàn cách mở lời."
+    ]
+   ]
+  },
+  {
+   "title": "研究组会议：阴性结果要不要发",
+   "lines": [
+    [
+     "研究员",
+     "试验没达到主要终点，数据不好看。",
+     "Thử nghiệm không đạt điểm cuối chính, dữ liệu không đẹp."
+    ],
+    [
+     "负责人",
+     "不好看也要发。只发阳性结果，文献就会系统性偏乐观。",
+     "Không đẹp cũng phải công bố. Chỉ công bố kết quả dương tính, tài liệu sẽ lạc quan một cách hệ thống."
+    ],
+    [
+     "研究员",
+     "可期刊可能不收。",
+     "Nhưng tạp chí có thể không nhận."
+    ],
+    [
+     "负责人",
+     "那就投预印本，同时公开方案和原始数据。发表不等于被引用，但不发表等于让后来的人重复犯错。",
+     "Vậy đăng bản in trước, đồng thời công khai đề cương và dữ liệu gốc. Công bố không đồng nghĩa được trích dẫn, nhưng không công bố nghĩa là để người sau lặp lại sai lầm."
+    ],
+    [
+     "研究员",
+     "经费怎么办？",
+     "Kinh phí thì sao?"
+    ],
+    [
+     "负责人",
+     "这笔钱已经花了，不能因为结果不好看就当作没发生。说到底，研究的责任不止于做出结果，还在于把结果交给同行。",
+     "Tiền này đã chi, không thể vì kết quả không đẹp mà coi như không xảy ra. Suy cho cùng, trách nhiệm nghiên cứu không dừng ở việc ra kết quả, mà còn ở việc giao kết quả cho đồng nghiệp."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市卫健委公布，全市三级医院已建立临床研究伦理审查制度，去年审查项目一千二百项，其中十七项因知情同意不规范被要求整改。卫健委强调，审查不是走程序，而是保护受试者的最后一道关口。去年被要求整改的项目，今年已全部完成复核。",
+  "vi": "Sở y tế thành phố công bố: các bệnh viện hạng ba toàn thành phố đã lập chế độ thẩm định đạo đức nghiên cứu lâm sàng, năm ngoái thẩm định một nghìn hai trăm đề tài, trong đó mười bảy đề tài bị yêu cầu khắc phục vì đồng ý có hiểu biết không chuẩn. Sở nhấn mạnh thẩm định không phải làm cho đủ thủ tục, mà là chốt chặn cuối bảo vệ người tham gia. Các đề tài bị yêu cầu khắc phục năm ngoái, năm nay đã hoàn tất rà soát lại.",
+  "question": "Sở y tế nhấn mạnh điều gì?",
+  "options": [
+   "Thẩm định là chốt chặn bảo vệ người tham gia",
+   "Thẩm định chỉ là thủ tục",
+   "Nên bỏ thẩm định"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: thẩm định không phải làm cho đủ thủ tục, mà là chốt chặn cuối bảo vệ người tham gia."
+ },
+ "reading": {
+  "title": "能做，不等于该做",
+  "zh": "医学进步常常先于伦理讨论。一项技术刚刚成熟，临床已经在用，规则往往要几年后才跟上。这不是因为医生不负责，而是因为技术跑得比制度快。以基因编辑为例：技术上，修改胚胎的某个基因已经可行；伦理上，问题一个接一个——修改错误怎么办？被修改的人同意了吗？这种改变会传给后代，后代同意了吗？如果只有付得起钱的人能修改，社会公平会变成什么样？这些问题没有标准答案，但有必须遵守的程序：独立审查、公开讨论、严格限制范围、长期跟踪。程序不能保证结果正确，却能保证错误被发现、被纠正。反过来说，如果只强调“技术能救人”，忽略程序，代价往往由最没有发言权的人承担。所以，医学伦理的核心不是阻止进步，而是让进步变得可以负责。这句话听起来保守，却是无数教训换来的。",
+  "vi": "Tiến bộ y học thường đi trước thảo luận đạo đức. Một kỹ thuật vừa chín muồi, lâm sàng đã dùng, quy tắc thường vài năm sau mới theo kịp. Đây không phải vì bác sĩ vô trách nhiệm, mà vì kỹ thuật chạy nhanh hơn thể chế. Lấy chỉnh sửa gen làm ví dụ: về kỹ thuật, sửa một gen của phôi đã khả thi; về đạo đức, vấn đề nối tiếp nhau — sửa sai thì sao? Người bị sửa có đồng ý không? Thay đổi này truyền cho đời sau, đời sau có đồng ý không? Nếu chỉ người có tiền mới sửa được, công bằng xã hội sẽ ra sao? Những câu hỏi này không có đáp án chuẩn, nhưng có thủ tục buộc phải tuân: thẩm định độc lập, thảo luận công khai, giới hạn phạm vi nghiêm ngặt, theo dõi dài hạn. Thủ tục không bảo đảm kết quả đúng, nhưng bảo đảm sai sót được phát hiện và sửa. Ngược lại, nếu chỉ nhấn “kỹ thuật cứu được người” mà bỏ qua thủ tục, cái giá thường do người ít tiếng nói nhất gánh. Vì thế, cốt lõi của đạo đức y học không phải ngăn tiến bộ, mà làm cho tiến bộ có thể chịu trách nhiệm. Câu này nghe có vẻ bảo thủ, nhưng đổi bằng vô số bài học."
+ },
+ "recall": [
+  [
+   "phôi",
+   "胚胎"
+  ],
+  [
+   "truyền máu",
+   "输血"
+  ],
+  [
+   "suy kiệt",
+   "衰竭"
+  ],
+  [
+   "châm cứu",
+   "针灸"
+  ],
+  [
+   "nội tạng",
+   "内脏"
+  ]
+ ],
+ "quiz": [
+  [
+   "Vì sao quy tắc thường theo sau kỹ thuật?",
+   [
+    "Kỹ thuật chạy nhanh hơn thể chế",
+    "Vì bác sĩ vô trách nhiệm",
+    "Vì thiếu tiền"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Câu hỏi đạo đức về chỉnh sửa gen KHÔNG gồm?",
+   [
+    "Sửa sai thì sao",
+    "Đời sau có đồng ý không",
+    "Chi phí máy móc bao nhiêu"
+   ],
+   2,
+   "Bài đọc nêu các câu hỏi về đồng ý và công bằng."
+  ],
+  [
+   "Thủ tục bảo đảm điều gì?",
+   [
+    "Sai sót được phát hiện và sửa",
+    "Kết quả luôn đúng",
+    "Không cần giám sát"
+   ],
+   0,
+   "Bài đọc phân biệt hai điều này."
+  ],
+  [
+   "Nếu bỏ qua thủ tục, ai gánh giá?",
+   [
+    "Người ít tiếng nói nhất",
+    "Người giàu",
+    "Bác sĩ"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Điền từ: 医学伦理的核心不是阻止进步，而是让进步变得___。",
+   [
+    "可以负责",
+    "更快",
+    "更便宜"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "医",
+  "疗",
+  "伦",
+  "理",
+  "知",
+  "情"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为一项“AI 辅助诊断研究”写伦理说明：目的、风险、知情同意、数据保护、退出机制。",
+  "requirements": [
+   "Nêu mục đích và phạm vi",
+   "Nêu hai rủi ro cụ thể",
+   "Có quy trình đồng ý",
+   "Có cơ chế rút lui"
+  ],
+  "outline": [
+   "Mục đích: hỗ trợ chẩn đoán hình ảnh",
+   "Rủi ro: sai sót mô hình, lộ dữ liệu",
+   "Đồng ý: giải thích, ký, có thể rút",
+   "Dữ liệu: ẩn danh, lưu 3 năm",
+   "Giám sát: ủy ban độc lập"
+  ],
+  "modelZh": "本研究旨在评估 AI 辅助影像诊断的准确性。风险有两类：一是模型误判可能导致延误，因此所有结果仅作参考，最终诊断由医生作出；二是影像数据存在泄露风险，我们采取去标识化处理，服务器加密存储，仅研究组成员可访问。知情同意方面，参与者将收到书面说明，包括目的、流程、风险和退出方式，签署后方可入组；任何阶段都可无条件退出，已收集数据按其要求删除。研究方案经医院伦理委员会审查，每半年提交一次进展报告。所有研究数据在论文发表五年后统一销毁，销毁记录留存备查。",
+  "modelVi": "Nghiên cứu này nhằm đánh giá độ chính xác của AI hỗ trợ chẩn đoán hình ảnh. Rủi ro có hai loại: một là mô hình đánh giá sai có thể gây chậm trễ, nên mọi kết quả chỉ để tham khảo, chẩn đoán cuối cùng do bác sĩ đưa ra; hai là dữ liệu hình ảnh có nguy cơ rò rỉ, chúng tôi xử lý ẩn danh, lưu trữ mã hóa trên máy chủ, chỉ thành viên nhóm nghiên cứu được truy cập. Về đồng ý có hiểu biết, người tham gia nhận bản giải thích bằng văn bản gồm mục đích, quy trình, rủi ro và cách rút lui, ký xong mới vào nhóm; bất kỳ giai đoạn nào cũng có thể rút vô điều kiện, dữ liệu đã thu sẽ xóa theo yêu cầu. Đề cương được hội đồng đạo đức bệnh viện thẩm định, nửa năm nộp báo cáo tiến độ một lần. Toàn bộ dữ liệu nghiên cứu được tiêu hủy thống nhất sau năm năm công bố, hồ sơ tiêu hủy lưu để tra cứu.",
+  "criteria": [
+   "Có mục đích rõ",
+   "Hai rủi ro khác loại",
+   "Có quy trình đồng ý",
+   "Có rút lui vô điều kiện",
+   "Dùng đúng 别说……都…… hoặc ……不说，还……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "医学能延长生命，却不能替人决定什么样的生活值得过。这个判断，必须留给患者自己。",
+   "vi": "Y học có thể kéo dài sự sống, nhưng không thể quyết định thay con người cuộc sống nào là đáng sống. Phán đoán này phải để cho chính người bệnh.",
+   "notes": [
+    "“能……却不能……” giữ cấu trúc tương phản.",
+    "“什么样的生活值得过” dịch “cuộc sống nào là đáng sống”.",
+    "“这个判断” dịch “phán đoán này”, giữ chủ đề câu trước.",
+    "“留给患者自己” dịch “để cho chính người bệnh”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một bác sĩ giỏi không chỉ biết kê đơn, mà còn biết khi nào nên nói: chúng ta nên bàn lại.",
+   "zh": "好医生不只懂得开药，还懂得什么时候该说：我们需要重新讨论。",
+   "notes": [
+    "“không chỉ…… mà còn……” giữ cấu trúc.",
+    "“kê đơn” dịch 开药.",
+    "“bàn lại” dịch 重新讨论.",
+    "Giữ dấu hai chấm và lời thoại trong câu."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“医疗资源有限时，应优先救治谁？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "资源",
+   "优先",
+   "公平",
+   "效果",
+   "程序"
+  ],
+  "modelZh": "我的立场是：先按医学效果排序，再用程序保证公平。第一，同样的资源给不同的人，效果差别很大，优先救治成功率高的人，能让更多人受益。第二，效果排序容易被滥用，所以必须有公开标准和复核机制。反过来看，如果只按身份或支付能力排序，医疗就变成拍卖。因此我提出一个条件：排序标准必须公开、可申诉，并且每年由独立机构复核一次。",
+  "modelVi": "Lập trường của tôi là: xếp theo hiệu quả y học trước, rồi dùng thủ tục bảo đảm công bằng. Thứ nhất, cùng nguồn lực cho người khác nhau thì hiệu quả khác nhau rõ rệt, ưu tiên người có khả năng thành công cao giúp nhiều người được lợi hơn. Thứ hai, xếp theo hiệu quả dễ bị lạm dụng, nên phải có tiêu chuẩn công khai và cơ chế rà soát. Nhìn ngược lại, nếu chỉ xếp theo thân phận hay khả năng chi trả, y tế biến thành đấu giá. Vì thế tôi nêu một điều kiện: tiêu chuẩn xếp hạng phải công khai, có thể khiếu nại, và mỗi năm một cơ quan độc lập rà soát một lần.",
+  "criteria": [
+   "Lập trường hai tầng",
+   "Hai lý do độc lập",
+   "Phản ví dụ về xếp theo khả năng chi trả",
+   "Điều kiện có rà soát độc lập",
+   "Dùng đúng ……以至…… hoặc ……不说，还……"
+  ]
+ }
+}

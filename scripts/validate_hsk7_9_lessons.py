@@ -70,7 +70,8 @@ def main():
              16: 124, 17: 124, 18: 124, 19: 125, 20: 125,
              21: 125, 22: 125, 23: 124, 24: 124, 25: 124,
              26: 124, 27: 124, 28: 125, 29: 125, 30: 125, 31: 125,
-             32: 124, 33: 124, 34: 124, 35: 124}
+             32: 124, 33: 124, 34: 124, 35: 124,
+             36: 124}
 
     snapshot = json.load(open(os.path.join(DATA, 'hsk-3.0-cti-2026-12-05.json'), encoding='utf-8'))
     words = {row['id']: row for row in snapshot['records'] if row['levelName'] == '七-九级'}
