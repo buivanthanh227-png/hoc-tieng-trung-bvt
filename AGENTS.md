@@ -36,7 +36,7 @@ Before inspecting or changing application code, read:
 
 ## Current Menu 18 display identity
 
-- Exact public-facing name: **GIÁO TRÌNH HSK 3.0**.
+- Exact public-facing name: **GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)**.
 - Menu 18 is now a course/lesson browser, replacing the older AI BOT/private knowledge-base concept. This decision dated 2026-12-17 supersedes the old sections in `docs/PROJECT_CONTEXT_MENU18.md`.
 - Keep app release **V43.0**; Menu 18 has no independent version.
 - Use deep teal `#0F766E` / `#115E59` / pale `#ECFDF5`; do not recolor the other 17 menus.
