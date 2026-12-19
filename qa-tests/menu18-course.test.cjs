@@ -154,9 +154,9 @@ test('All 15 lessons include the complete approved 11-part interaction sequence'
     assert.ok(l.listening.zh&&l.listening.question&&l.listening.options.length===3);
     assert.ok(l.reading.zh&&l.reading.py&&l.reading.vi);
     assert.ok(l.recall.length>=4);assert.equal(l.quiz.length,5);assert.ok(l.writing.length>=4);
-    for(const g of l.grammar)assert.ok(grammarData.records.some(x=>x.id===g.id&&x.level===1),'Invalid HSK1 grammar ID '+g.id);
+    for(const g of l.grammar)if(g.id!=null)assert.ok(grammarData.records.some(x=>x.id===g.id&&x.level===1),'Invalid HSK1 grammar ID '+g.id);
   }
-  assert.ok(script.includes('renderOtherLesson'));
+  assert.equal(courseData.lessons[0].grammar[0].id,9);\n  assert.equal(courseData.lessons[0].grammar[1].id,2);\n  assert.equal(Object.hasOwn(courseData.lessons[0].grammar[2],'id'),false);\n  assert.ok(script.includes('renderOtherLesson'));
 });
 test('New HSK 1 lessons provide audio, handwriting, live recall and graded listening', () => {
   assert.ok(script.includes('data-course-play-all="vocabulary"'));
