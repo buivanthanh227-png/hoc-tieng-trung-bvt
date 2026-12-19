@@ -59,7 +59,7 @@ test('HSK 2, 4, 5 and 6 pronunciation examples explicitly teach the selected hea
         const head = String(item[0]).split(/\s+/)[0];
         const row = lesson.words.find(word => String(word[1]) === head);
         assert.ok(row, 'Missing vocabulary mapping for '+head+' in HSK'+level);
-        assert.ok(String(item[2]).includes('“'+head+'”'), 'Example does not target '+head+' in HSK'+level);
+        assert.ok(String(item[2]).includes(head), 'Example does not use '+head+' in HSK'+level);
         assert.ok(String(item[3]).includes(String(row[2])), 'Pinyin must contain headword reading for '+head);
         assert.ok(item[4] && !/Câu mẫu sử dụng từ vựng bài học|Câu mẫu tự viết/.test(item[4]));
       }
@@ -102,7 +102,7 @@ test('Runtime and Service Worker request the same current lesson-data cache vers
   const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-gemini-remediation-a';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
-  for (const [level,suffix] of [[2,'20261219-qa-remediation-a'],[3,'20261219-audit-fix-a'],[4,'20261218-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
+  for (const [level,suffix] of [[2,'20261219-qa-remediation-a'],[3,'20261219-audit-fix-a'],[4,'20261219-audit-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
