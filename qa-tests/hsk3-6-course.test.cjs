@@ -9,7 +9,7 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
 const sw = read('sw.js');
 const deploy = read('.github/workflows/deploy-pages.yml');
-const expected = {3:{words:500,grammar:96,uniqueGrammar:96},4:{words:1000,grammar:105,uniqueGrammar:95},5:{words:1600,grammar:75,uniqueGrammar:70},6:{words:1800,grammar:75,uniqueGrammar:50}};
+const expected = {3:{words:500,grammar:96,uniqueGrammar:96},4:{words:1000,grammar:105,uniqueGrammar:95},5:{words:1600,grammar:70,uniqueGrammar:70},6:{words:1800,grammar:75,uniqueGrammar:75}};
 const courses = Object.fromEntries(Object.keys(expected).map(level => [level, JSON.parse(read('data/hsk'+level+'-course-lessons.json'))]));
 
 test('HSK 3–6 each has 15 lessons and the complete unique vocabulary set', () => {
@@ -66,18 +66,18 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
   const expectedAssets = [
     './data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',
     './data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',
-    './data/hsk5-course-lessons.json?v=hsk5-course-20261219a',
-    './data/hsk6-course-lessons.json?v=hsk6-course-20261219a'
+    './data/hsk5-course-lessons.json?v=hsk5-course-20261219b',
+    './data/hsk6-course-lessons.json?v=hsk6-course-20261219b'
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219b/);
 });
 
 
 test('HSK 6 titles, objectives, reading headings and assessments are level-specific', () => {
   const hsk5 = courses[5], hsk6 = courses[6];
-  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v3-independent-20261219');
+  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v4-canonical-grammar-with-hsk5-review-20261219');
   assert.equal(hsk6.lessons.length, 15);
   const unique = key => new Set(hsk6.lessons.map(lesson => key(lesson))).size;
   assert.equal(unique(lesson => lesson.title), 15, 'HSK 6 lesson titles must be distinct');
@@ -156,7 +156,7 @@ test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and qui
 
 test('HSK5 and HSK6 have independent, lesson-specific learning content', () => {
   const hsk5 = courses[5], hsk6 = courses[6];
-  assert.equal(hsk5.version, 'HSK5-15-lesson-content-v2-independent-20261219');
+  assert.equal(hsk5.version, 'HSK5-15-lesson-content-v3-canonical-grammar-20261219');
   assert.equal(hsk6.version, 'HSK6-15-lesson-content-v3-independent-20261219');
   for (const [level, course, goalCount] of [[5,hsk5,4],[6,hsk6,5]]) {
     assert.equal(new Set(course.lessons.map(x => JSON.stringify(x.goals))).size, 15);
@@ -186,5 +186,45 @@ test('HSK5 and HSK6 have independent, lesson-specific learning content', () => {
     assert.ok(!hsk6.lessons[i].title.startsWith(hsk5.lessons[i].title));
     assert.notEqual(hsk6.lessons[i].vi, hsk5.lessons[i].vi);
     assert.notEqual(hsk6.lessons[i].theme, hsk5.lessons[i].theme);
+  }
+});
+
+test('HSK5-6 grammar maps to canonical Menu 1.3 IDs with distinct level progression', () => {
+  const canonical = JSON.parse(read('data/menu1-grammar-593-vi.json')).records;
+  const byId = new Map(canonical.map(item => [item.id, item]));
+  const five = courses[5].lessons.flatMap(x => x.grammar);
+  const six = courses[6].lessons.flatMap(x => x.grammar);
+  const fiveCore = five.filter(x => x.sourceLevel === 5);
+  const sixCore = six.filter(x => x.sourceLevel === 6);
+  const sixReview = six.filter(x => x.sourceLevel === 5 && x.review === true);
+  assert.equal(fiveCore.length, 70);
+  assert.equal(new Set(fiveCore.map(x => x.id)).size, 70);
+  assert.equal(sixCore.length, 50);
+  assert.equal(new Set(sixCore.map(x => x.id)).size, 50);
+  assert.equal(sixReview.length, 25);
+  assert.equal(new Set(sixReview.map(x => x.id)).size, 25);
+  assert.ok(five.every(x => x.sourceLevel === 5), 'HSK5 may only contain HSK5 grammar');
+  assert.ok(six.every(x => [5,6].includes(x.sourceLevel)), 'HSK6 contains an unknown grammar source level');
+  assert.equal(new Set(six.map(x => x.id)).size, 75, 'HSK6 core and review points must not duplicate');
+  for (const item of [...five, ...six]) {
+    const ref = byId.get(item.id);
+    assert.ok(ref, 'Grammar ID is absent from canonical Menu 1.3: '+item.id);
+    assert.equal(item.title, ref.grammar);
+    assert.equal(item.sourceLevel, ref.level);
+    assert.equal(item.zh, ref.examples[0].zh);
+    assert.equal(item.py, ref.examples[0].pinyin);
+    assert.equal(item.note, ref.grammarVi);
+    assert.ok(item.vi);
+  }
+  for (const course of [courses[5], courses[6]]) {
+    for (const lesson of course.lessons) {
+      assert.ok(lesson.grammar.length >= 4);
+      for (let q = 1; q <= 4; q++) {
+        const question = lesson.quiz[q];
+        const correct = lesson.grammar.find(g => g.zh === question[1][question[2]]);
+        assert.ok(correct, 'Grammar quiz answer is not in lesson '+lesson.n);
+        assert.equal(question[5][question[2]], correct.py);
+      }
+    }
   }
 });
