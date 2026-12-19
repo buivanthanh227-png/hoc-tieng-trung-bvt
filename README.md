@@ -116,6 +116,58 @@ Mỗi bài HSK 7–9 có 14 phần: mục tiêu, từ vựng, phát âm, ngữ p
 
 **Nguồn và mốc kiểm toán:** Các thống kê trong phần này được đếm trực tiếp từ các JSON giáo trình và kho ngữ pháp tại commit `9d991a4db9b3761f9c8e84a27ea2af1f2e1d0161` (19/12/2026). Số HSK 5 phản ánh dữ liệu sau đợt hiệu đính HSK 5 trên `main`. README không phải nguồn tạo số liệu; các tệp JSON mới là nguồn dữ liệu gốc.
 
+
+## Ghi chú kiểm toán chất lượng dữ liệu HSK 1–9
+
+Mục này ghi nhận các điểm không đồng nhất và trường hợp cần rà soát được phát hiện khi kiểm toán trực tiếp dữ liệu JSON. **Đây là ghi chú kiểm toán, không phải chỉ thị tự động sửa dữ liệu.** Các tệp JSON gốc được giữ nguyên; không xóa, đổi ID, gộp bản ghi, bổ sung trường hoặc viết lại nội dung chỉ dựa trên thống kê. Mọi xử lý sau này phải có đối chiếu ngữ cảnh, xác định nguyên nhân, phương án được duyệt và kiểm thử hồi quy riêng.
+
+### 1. Schema bài học
+
+- `data/hsk1-course-lessons.json`: bài 1 có trường `level`; 14 bài còn lại (bài 2–15) không có key `level`.
+- Các bài vẫn có đủ những trường nội dung cốt lõi được liệt kê trong phần thống kê giáo trình. Việc thiếu `level` được ghi nhận là khác biệt schema, chưa kết luận gây lỗi runtime.
+- Chưa tự động bổ sung `level`, vì cần xác minh quy ước schema và cách runtime tiêu thụ trường này trước khi thay đổi.
+
+### 2. Từ vựng: chữ Hán trùng nhưng ID khác nhau
+
+Kiểm toán không phát hiện ID từ vựng bị thiếu hoặc trùng trong các mảng `lesson.words`. Tuy nhiên, một số chữ Hán xuất hiện ở nhiều bản ghi có ID khác nhau:
+
+| Cấp/nhóm | Chữ Hán trùng | Ghi chú |
+|---|---|---|
+| HSK 2 | `过`, `花` | 2 chữ, mỗi chữ có các ID riêng |
+| HSK 3 | `得` | 2 ID trong bài 15 |
+| HSK 4 | `重`, `空`, `生` | 3 chữ, các ID riêng |
+| HSK 5 | `称`, `处`, `调`, `系`, `批` | 5 chữ, các ID riêng |
+| HSK 6 | `卷`, `散`, `吐` | 3 chữ, các ID riêng |
+| HSK 7–9 | `粉丝`, `自负`, `制服`, `码`, `麻`, `担`, `挨`, `大意` | 8 cặp trên toàn tệp; có một cặp `大意` nằm chéo giữa C1 và C2 |
+
+Chữ Hán giống nhau không tự động có nghĩa là bản ghi trùng: có thể khác Pinyin, nghĩa, từ loại hoặc ngữ cảnh sử dụng. Cần đối chiếu đủ các trường của từng bản ghi trước khi quyết định giữ, gộp hay sửa.
+
+### 3. Ngữ pháp nhúng trong bài học
+
+- **HSK 1:** 47 bản ghi; 1 bản ghi thiếu key `id`; 14 giá trị ID xuất hiện lặp; 4 tiêu đề xuất hiện lặp. Một bản ghi thiếu ID nằm ở bài 1, index 2, tiêu đề `Lời chào và đáp lời`.
+- **HSK 2:** 45/45 bản ghi không có key `id`; 30 bản ghi có `sourceIds`, gồm 36 lượt tham chiếu và 28 ID nguồn duy nhất; 15 bản ghi không có `sourceIds`. Có 45 tiêu đề duy nhất.
+- **HSK 4:** 105/105 bản ghi không có key `id`; có 95 tiêu đề duy nhất, tức 10 tiêu đề xuất hiện lặp. Số bản ghi không đồng nghĩa số cấu trúc duy nhất.
+- **HSK 6:** 75 bản ghi gồm 50 cấu trúc có `sourceLevel: 6` và 25 cấu trúc ôn tập có `sourceLevel: 5`. Vì vậy, con số 50 trên nút Menu 18 là số cấu trúc thuộc kho chuẩn HSK 6, không phải tổng số bản ghi ngữ pháp được nhúng trong bài học.
+- **HSK 3, HSK 5 và C1–C3:** số ID/tiêu đề duy nhất khớp với số bản ghi theo thống kê tại mốc kiểm toán.
+
+Các ID hoặc tiêu đề lặp có thể phản ánh việc tái sử dụng cấu trúc ở nhiều bài, hoặc cách phân đoạn dữ liệu. Không xóa hay gộp chỉ vì phát hiện trùng; trước tiên cần so sánh nội dung giải thích, ví dụ, nguồn tham chiếu và vị trí bài học.
+
+### 4. Kho chuẩn ngữ pháp 593 cấu trúc
+
+Trong `data/menu1-grammar-593-vi.json`, kiểm toán ghi nhận 7 bản ghi có trường `grammar` rỗng hoặc chỉ chứa khoảng trắng. Các bản ghi này vẫn có thể có thông tin ở những trường khác như `detail`, `grammarPinyin`, `grammarVi` và `examples`; do đó không được diễn giải thành 7 cấu trúc mất toàn bộ nội dung.
+
+Metadata của kho ghi `completedItems: 592` trên `totalItems: 593`. Cần xác minh quy tắc xác định trạng thái hoàn thành và ý nghĩa của trường `grammar` trước khi chỉnh sửa nội dung hoặc metadata.
+
+### 5. Nguyên tắc xử lý và bảo toàn dữ liệu
+
+1. Giữ nguyên các tệp JSON nguồn trong thời gian ghi nhận và xác minh vấn đề.
+2. Không tự suy ra bản ghi trùng chỉ từ chữ Hán, ID hoặc tiêu đề; phải đối chiếu Pinyin, nghĩa, từ loại, giải thích, ví dụ, nguồn và ngữ cảnh bài học.
+3. Không tự thêm ID hoặc trường `level` khi chưa xác định quy ước dữ liệu và tác động đến runtime/validator.
+4. Với mỗi đề xuất sửa, lập danh sách bản ghi cụ thể, nêu nguyên nhân, phương án trước/sau và tác động dự kiến; yêu cầu kiểm tra độc lập trước khi áp dụng.
+5. Nếu được phê duyệt, sửa theo từng nhóm nhỏ, bảo toàn dữ liệu không liên quan, chạy validator và toàn bộ kiểm thử hồi quy; so sánh số lượng trước/sau và lưu báo cáo.
+6. Các con số thống kê trong README mô tả dữ liệu tại mốc kiểm toán được ghi ở phần trên. Khi dữ liệu thay đổi có kiểm soát, phải cập nhật lại thống kê và mốc nguồn tương ứng.
+
+
 ---
 
 ## 2. Dữ liệu và cấu trúc nội dung
