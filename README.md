@@ -51,20 +51,70 @@
 
 ### Menu 18 — Giáo trình HSK 3.0
 
-**HSK 1–6:** Mỗi cấp có 15 bài học. Số vị trí từ vựng theo dữ liệu khóa học: HSK 1 — 300; HSK 2 — 200 từ mới; HSK 3 — 500; HSK 4 — 1.000; HSK 5 — 1.600; HSK 6 — 1.800.
+Menu 18 có **9 nút lựa chọn**: HSK 1–6 và ba nhóm học C1, C2, C3 tương ứng với nội dung HSK 7–9. Mỗi cấp/nhóm có **15 bài học**, tổng cộng **135 bài**.
 
-**HSK 7–9:** Có 45 bài học, được tổ chức thành ba nhóm sư phạm trong giao diện BVT:
+#### Thống kê bài học và hoạt động
 
-| Nhóm giao diện | Phạm vi bài | Vị trí từ vựng |
-|---|---:|---:|
-| **C1** | Bài 1–15 | 1.868 |
-| **C2** | Bài 16–30 | 1.867 |
-| **C3** | Bài 31–45 | 1.865 |
-| **Tổng** | **45 bài** | **5.600** |
+| Cấp/nhóm | Bài học | Bài đọc | Bài nghe | Đoạn hội thoại | Lượt lời trong hội thoại |
+|---|---:|---:|---:|---:|---:|
+| HSK 1 | 15 | 15 | 15 | 45 | 103 |
+| HSK 2 | 15 | 15 | 15 | 45 | 165 |
+| HSK 3 | 15 | 15 | 15 | 45 | 194 |
+| HSK 4 | 15 | 15 | 15 | 45 | 180 |
+| HSK 5 | 15 | 15 | 15 | 45 | 135 |
+| HSK 6 | 15 | 15 | 15 | 45 | 135 |
+| C1 (bài 1–15) | 15 | 15 | 15 | 45 | 316 |
+| C2 (bài 16–30) | 15 | 15 | 15 | 45 | 335 |
+| C3 (bài 31–45) | 15 | 15 | 15 | 45 | 315 |
+| **Tổng** | **135** | **135** | **135** | **405** | **1.878** |
+
+**Cách hiểu các số liệu:** mỗi bài học có 1 object bài đọc (`reading`), 1 object bài nghe (`listening`) và 3 object đoạn hội thoại (`dialogues`). Vì vậy, mỗi cấp có 15 bài đọc, 15 bài nghe và 45 đoạn hội thoại. “Lượt lời” là tổng số phần tử trong `dialogue.lines`, không phải số bài học hay số đoạn hội thoại. Cả 135 bài đều có đủ các trường cấu trúc chính: `words`, `grammar`, `dialogues`, `listening` và `reading`.
+
+#### Thống kê từ vựng
+
+Các số dưới đây lần lượt là **số bản ghi từ vựng / số ID duy nhất / số chữ Hán duy nhất** trong từng cấp/nhóm. “Chữ Hán duy nhất” đếm theo chuỗi chữ Hán, không thay thế số lượng bản ghi hoặc ID.
+
+| Cấp/nhóm | Bản ghi từ vựng | ID duy nhất | Chữ Hán duy nhất |
+|---|---:|---:|---:|
+| HSK 1 | 300 | 300 | 300 |
+| HSK 2 | 200 | 200 | 198 |
+| HSK 3 | 500 | 500 | 499 |
+| HSK 4 | 1.000 | 1.000 | 997 |
+| HSK 5 | 1.600 | 1.600 | 1.595 |
+| HSK 6 | 1.800 | 1.800 | 1.797 |
+| C1 | 1.868 | 1.868 | 1.865 |
+| C2 | 1.867 | 1.867 | 1.866 |
+| C3 | 1.865 | 1.865 | 1.862 |
+| **Tổng vị trí từ vựng** | **11.000** | **11.000 ID trong từng nhóm cộng lại** | — |
+
+Giá trị từ vựng mà các nút Menu 18 hiển thị là 300, 200, 500, 1.000, 1.600, 1.800, 1.868, 1.867 và 1.865 tương ứng. HSK 2 hiển thị “200 từ mới”.
+
+#### Ngữ pháp: phân biệt nội dung bài học và kho chuẩn
+
+Có hai tập dữ liệu khác nhau, không nên cộng hoặc so sánh chúng như cùng một loại thống kê:
+
+1. **Ngữ pháp trong bài học** là số phần tử thực tế trong các mảng `lesson.grammar` của giáo trình. Toàn bộ 135 bài có tổng cộng 572 bản ghi ngữ pháp được nhúng.
+2. **Kho chuẩn HSK 3.0** là 593 bản ghi trong `data/menu1-grammar-593-vi.json`. Các nút HSK 1–6 của Menu 18 hiển thị số cấu trúc thuộc kho chuẩn này, không phải số phần tử `lesson.grammar`.
+
+| Cấp/nhóm | Bản ghi ngữ pháp trong bài học | ID / tham chiếu trong dữ liệu bài học | Tiêu đề duy nhất | Số dùng trên nút Menu 18 |
+|---|---:|---|---:|---|
+| HSK 1 | 47 | 46 bản ghi có `id`; 32 ID duy nhất | 43 | 70 cấu trúc trong kho chuẩn |
+| HSK 2 | 45 | Không có `id`; 30 bản ghi có `sourceIds`, gồm 36 lượt tham chiếu và 28 ID nguồn duy nhất | 45 | 78 cấu trúc trong kho chuẩn |
+| HSK 3 | 96 | 96 ID duy nhất | 96 | 96 cấu trúc trong kho chuẩn |
+| HSK 4 | 105 | Không có trường `id` | 95 | 95 cấu trúc trong kho chuẩn |
+| HSK 5 | 70 | 70 ID duy nhất | 70 | 70 cấu trúc trong kho chuẩn |
+| HSK 6 | 75 | 75 ID duy nhất | 75 | 50 cấu trúc trong kho chuẩn |
+| C1 | 50 | 50 ID duy nhất | 50 | 50 cấu trúc trong nhóm học |
+| C2 | 45 | 45 ID duy nhất | 45 | 45 cấu trúc trong nhóm học |
+| C3 | 39 | 39 ID duy nhất | 39 | 39 cấu trúc trong nhóm học |
+
+Kho chuẩn 593 cấu trúc được phân bố: HSK 1 — 70; HSK 2 — 78; HSK 3 — 96; HSK 4 — 95; HSK 5 — 70; HSK 6 — 50; HSK 7–9 — 134. Kho chuẩn chỉ ghi HSK 7–9 thành một nhóm chung, không phân bổ chính thức 134 cấu trúc thành C1, C2 và C3. Các số C1/C2/C3 trên nút Menu 18 là số cấu trúc được nhúng trong từng nhóm bài học.
 
 **Lưu ý về cấp độ:** Đề cương CTI trình bày HSK 7–9 như một nhóm năng lực chung. C1, C2 và C3 là cách BVT chia nội dung thành ba chặng học tập, không phải ba cấp độ HSK chính thức độc lập.
 
 Mỗi bài HSK 7–9 có 14 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết, kiểm tra, audio bài học, bài viết học thuật, dịch hai chiều và luyện nói. Từ bổ sung ngoài danh sách CTI được ghi nguồn trong dữ liệu biên soạn; không được gắn nhãn là từ chính thức của CTI.
+
+**Nguồn và mốc kiểm toán:** Các thống kê trong phần này được đếm trực tiếp từ các JSON giáo trình và kho ngữ pháp tại commit `9d991a4db9b3761f9c8e84a27ea2af1f2e1d0161` (19/12/2026). Số HSK 5 phản ánh dữ liệu sau đợt hiệu đính HSK 5 trên `main`. README không phải nguồn tạo số liệu; các tệp JSON mới là nguồn dữ liệu gốc.
 
 ---
 
@@ -95,8 +145,10 @@ Mỗi bài HSK 7–9 có 14 phần: mục tiêu, từ vựng, phát âm, ngữ p
 
 ### Dữ liệu giáo trình
 
-- HSK 1–6: `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json`.
-- HSK 7–9: dữ liệu tổng hợp `data/hsk7-9-course-lessons.json`; nội dung nguồn/biên soạn nằm trong `content/hsk7-9/`.
+- HSK 1–6: `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json`, mỗi cấp có 15 bài.
+- HSK 7–9: dữ liệu tổng hợp `data/hsk7-9-course-lessons.json` có 45 bài; giao diện chia thành C1 (bài 1–15), C2 (bài 16–30) và C3 (bài 31–45).
+- Tổng quy mô Menu 18: 135 bài học, 11.000 vị trí từ vựng, 135 bài đọc, 135 bài nghe, 405 đoạn hội thoại và 1.878 lượt lời trong hội thoại.
+- Mỗi bài có một object `reading`, một object `listening` và ba object `dialogues`; cả 135 bài đều có đủ các trường nội dung chính.
 - Runtime Menu 18: `menu18-hsk-course.js`.
 - Công cụ tạo và kiểm tra dữ liệu HSK 7–9: `scripts/build_hsk7_9_course.py`, `scripts/validate_hsk7_9_lessons.py`.
 - Dữ liệu HSK 7–9 được kiểm tra theo 45 bài, 5.600 vị trí từ vựng và 134 ID ngữ pháp. Báo cáo hiệu đính ngày 19/12/2026: [content/hsk7-9/QA-REPORT-2026-12-19.md](content/hsk7-9/QA-REPORT-2026-12-19.md).
