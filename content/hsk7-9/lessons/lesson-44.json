@@ -1,0 +1,385 @@
+{
+ "n": 44,
+ "phase": 3,
+ "title": "在研讨与谈判中解决问题",
+ "vi": "Giải quyết vấn đề trong hội thảo và đàm phán",
+ "theme": "Điều phối hội thảo · lập trường và lợi ích · nhượng bộ · điều kiện · giải quyết bất đồng",
+ "domains": [
+  "商务",
+  "辩论",
+  "职场"
+ ],
+ "keyWords": [
+  "研讨会",
+  "谈判桌",
+  "妥协方案",
+  "让步空间",
+  "共同利益",
+  "达成一致"
+ ],
+ "grammarIds": [
+  590,
+  591
+ ],
+ "vocabularyIds": [
+  "10345",
+  "9264",
+  "5625",
+  "8955",
+  "10702",
+  "10708",
+  "10716",
+  "10720",
+  "10722",
+  "10724",
+  "10727",
+  "10741",
+  "10750",
+  "10754",
+  "10755",
+  "10756",
+  "10868",
+  "10875",
+  "10884",
+  "10885",
+  "10902",
+  "10970",
+  "10977",
+  "10985",
+  "5763",
+  "6615",
+  "6650",
+  "6657",
+  "6724",
+  "6733",
+  "6794",
+  "6944",
+  "7157",
+  "7172",
+  "7214",
+  "7302",
+  "7414",
+  "7517",
+  "9152",
+  "10070",
+  "10456",
+  "10490",
+  "10492",
+  "10505"
+ ],
+ "goals": [
+  "Điều phối thảo luận: mở chủ đề, mở rộng hợp lý, chuyển chủ đề và tổng kết.",
+  "Phân biệt lập trường và lợi ích trong đàm phán qua tình huống cụ thể.",
+  "Dùng 话题延伸 và 话题转换 để giữ mạch thảo luận không bị phân tán.",
+  "Viết 240–290 chữ kịch bản đàm phán ngắn có nhượng bộ kèm điều kiện.",
+  "Mô phỏng đàm phán 3 phút và tự đánh giá theo tiêu chí."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“和”",
+   "note": "和 đọc hé trong 和平、和气 (hòa bình, hòa nhã); đọc hè trong 附和 (hùa theo); đọc huò trong 和面 (nhào bột). Câu dưới đây dùng hé và hè.",
+   "zh": "谈判要和气，但不能一味附和。",
+   "vi": "Đàm phán cần hòa nhã, nhưng không thể chỉ biết hùa theo."
+  },
+  {
+   "term": "多音字“折”",
+   "note": "折 đọc zhé trong 折中、打折 (dung hòa, giảm giá); đọc shé trong 折本 (lỗ vốn); đọc zhē trong 折腾 (quấy rầy, xoay sở). Câu dưới đây dùng zhé và zhē.",
+   "zh": "折中方案不是折腾，而是各让一步。",
+   "vi": "Phương án dung hòa không phải làm rối, mà là mỗi bên nhường một bước."
+  },
+  {
+   "term": "轻声“商量”",
+   "note": "商量 đọc shāngliang, chữ 量 âm nhẹ. Tương tự 打量 dǎliang, 掂量 diānliang.",
+   "zh": "条件可以商量，原则不能让步。",
+   "vi": "Điều kiện có thể bàn, nguyên tắc không thể nhượng bộ."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "研讨会主持：话题跑偏了",
+   "lines": [
+    [
+     "主持人",
+     "刚才讨论的是预算，现在说到人事了。",
+     "Vừa rồi thảo luận là ngân sách, giờ đã nói sang nhân sự."
+    ],
+    [
+     "发言人甲",
+     "人事问题确实相关。",
+     "Vấn đề nhân sự đúng là có liên quan."
+    ],
+    [
+     "主持人",
+     "相关，但我们先把预算这一块收尾。",
+     "Có liên quan, nhưng chúng ta kết thúc phần ngân sách trước."
+    ],
+    [
+     "发言人甲",
+     "好，那我说完这一句。",
+     "Được, vậy tôi nói nốt câu này."
+    ],
+    [
+     "主持人",
+     "至于人事，我们放到第三场，专门讨论。",
+     "Còn nhân sự, chúng ta để sang phiên thứ ba, bàn riêng."
+    ],
+    [
+     "发言人乙",
+     "同意，不然两个都谈不深。",
+     "Đồng ý, nếu không cả hai đều không bàn sâu."
+    ],
+    [
+     "主持人",
+     "那就先回到预算，刚才说到第三项。",
+     "Vậy quay lại ngân sách, vừa rồi nói đến mục thứ ba."
+    ]
+   ]
+  },
+  {
+   "title": "采购谈判：价格和账期",
+   "lines": [
+    [
+     "采购方",
+     "价格再降五个点，我们就签三年。",
+     "Giảm thêm năm điểm phần trăm, chúng tôi ký ba năm."
+    ],
+    [
+     "供应商",
+     "五个点做不到，最多两个点。",
+     "Năm điểm không làm được, tối đa hai điểm."
+    ],
+    [
+     "采购方",
+     "那账期从三十天延到六十天。",
+     "Vậy kỳ thanh toán từ ba mươi ngày kéo lên sáu mươi ngày."
+    ],
+    [
+     "供应商",
+     "账期可以谈，但价格只能让一个点。",
+     "Kỳ thanh toán có thể bàn, nhưng giá chỉ nhường một điểm."
+    ],
+    [
+     "采购方",
+     "一个点加六十天账期，我接受。",
+     "Một điểm cộng sáu mươi ngày thanh toán, tôi chấp nhận."
+    ],
+    [
+     "供应商",
+     "可以，但第三年价格随原材料指数调整。",
+     "Được, nhưng năm thứ ba giá điều chỉnh theo chỉ số nguyên liệu."
+    ],
+    [
+     "采购方",
+     "写进合同，双方都能预期。",
+     "Ghi vào hợp đồng, hai bên đều dự liệu được."
+    ]
+   ]
+  },
+  {
+   "title": "邻里调解：噪音和作息",
+   "lines": [
+    [
+     "调解员",
+     "楼上说装修到晚上十点，楼下说孩子要早睡。",
+     "Nhà trên nói sửa đến mười giờ tối, nhà dưới nói con phải ngủ sớm."
+    ],
+    [
+     "楼上",
+     "工期紧，我也是没办法。",
+     "Tiến độ gấp, tôi cũng bất đắc dĩ."
+    ],
+    [
+     "楼下",
+     "我不是不让你装，是十点太晚。",
+     "Tôi không phải không cho sửa, mà mười giờ quá muộn."
+    ],
+    [
+     "调解员",
+     "那我们把诉求分开：工期是利益，时间是条件。",
+     "Vậy tách yêu cầu ra: tiến độ là lợi ích, thời gian là điều kiện."
+    ],
+    [
+     "楼上",
+     "我可以改到八点收工。",
+     "Tôi có thể đổi thành tám giờ kết thúc."
+    ],
+    [
+     "楼下",
+     "周末能不能停一天？",
+     "Cuối tuần có thể nghỉ một ngày không?"
+    ],
+    [
+     "调解员",
+     "八点收工、周日停工，双方各让一步。",
+     "Tám giờ kết thúc, chủ nhật nghỉ, hai bên mỗi bên nhường một bước."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "在昨天的城市发展论坛上，主持人两次把话题拉回主题：第一次从交通拥堵转回预算分配，第二次从人事调整转回项目进度。会后调查显示，八成参会者认为，明确的话题边界比发言人数更能提高讨论质量。",
+  "vi": "Tại diễn đàn phát triển đô thị hôm qua, người điều hành hai lần kéo chủ đề trở lại: lần đầu từ tắc đường về phân bổ ngân sách, lần hai từ điều chỉnh nhân sự về tiến độ dự án. Khảo sát sau hội cho thấy tám phần mười người tham dự cho rằng ranh giới chủ đề rõ ràng nâng cao chất lượng thảo luận hơn số người phát biểu.",
+  "question": "Tám phần mười người tham dự cho rằng điều gì nâng cao chất lượng thảo luận hơn?",
+  "options": [
+   "Ranh giới chủ đề rõ ràng",
+   "Số người phát biểu nhiều hơn",
+   "Thời gian họp dài hơn"
+  ],
+  "answer": 0,
+  "why": "Khảo sát nêu rõ: ranh giới chủ đề rõ ràng nâng cao chất lượng hơn số người phát biểu."
+ },
+ "reading": {
+  "title": "谈判不是分蛋糕",
+  "zh": "很多人把谈判想成分蛋糕：你多一块，我就少一块。这种思路在一次性买卖里也许管用，在长期合作里却很危险。因为谈判桌上摆着两样东西：立场和利益。立场是“我要降价五个点”，利益是“我要控制成本、保证供应”。立场往往对立，利益却可能兼容。比如，买方要低价，卖方要稳定订单，两者可以交换：用更长的合同换更低的价格。所以好的谈判者先问“为什么”，再问“要什么”。另一个常见错误是把让步当成善意。没有条件的让步，只会让对方提高期待；有条件的让步，才能换来对等的东西。至于谈不下去的时候，转换话题不是逃避，而是换一个更容易达成一致的入口，比如先谈交付，再谈价格。真正解决问题的谈判，不是谁赢，而是双方都能向自己的人交代。",
+  "vi": "Nhiều người nghĩ đàm phán là chia bánh: bạn thêm một miếng thì tôi bớt một miếng. Cách nghĩ này có thể hiệu quả trong mua bán một lần, nhưng rất nguy hiểm trong hợp tác lâu dài. Vì trên bàn đàm phán có hai thứ: lập trường và lợi ích. Lập trường là “tôi muốn giảm năm điểm phần trăm”, lợi ích là “tôi muốn kiểm soát chi phí, bảo đảm nguồn cung”. Lập trường thường đối lập, lợi ích lại có thể tương thích. Ví dụ, bên mua muốn giá thấp, bên bán muốn đơn hàng ổn định, hai bên có thể trao đổi: dùng hợp đồng dài hơn đổi giá thấp hơn. Nên người đàm phán giỏi hỏi “vì sao” trước, rồi hỏi “muốn gì”. Một sai lầm phổ biến khác là coi nhượng bộ là thiện chí. Nhượng bộ không có điều kiện chỉ làm đối phương nâng kỳ vọng; nhượng bộ có điều kiện mới đổi được thứ tương xứng. Khi không nói tiếp được, chuyển chủ đề không phải trốn tránh, mà là đổi sang một cửa vào dễ đồng thuận hơn, ví dụ bàn giao hàng trước, rồi bàn giá. Đàm phán giải quyết vấn đề thật sự không phải ai thắng, mà là cả hai bên đều có thể trả lời người của mình."
+ },
+ "recall": [
+  [
+   "hội thảo",
+   "研讨会"
+  ],
+  [
+   "bàn đàm phán",
+   "谈判桌"
+  ],
+  [
+   "phương án dung hòa",
+   "妥协方案"
+  ],
+  [
+   "dư địa nhượng bộ",
+   "让步空间"
+  ],
+  [
+   "lợi ích chung",
+   "共同利益"
+  ]
+ ],
+ "quiz": [
+  [
+   "Vì sao tư duy “chia bánh” nguy hiểm?",
+   [
+    "Vì hợp tác lâu dài không phải trò chơi một lần",
+    "Vì bánh không ngon",
+    "Vì không có luật"
+   ],
+   0,
+   "Bài đọc nêu rõ ngay đoạn đầu."
+  ],
+  [
+   "Lập trường và lợi ích khác nhau thế nào?",
+   [
+    "Lập trường là điều nói ra, lợi ích là điều thật sự cần",
+    "Giống hệt nhau",
+    "Lợi ích luôn sai"
+   ],
+   0,
+   "Bài đọc phân tích qua ví dụ giảm giá."
+  ],
+  [
+   "Nhượng bộ không điều kiện dẫn đến đâu?",
+   [
+    "Đối phương nâng kỳ vọng",
+    "Đối phương biết ơn",
+    "Kết thúc nhanh"
+   ],
+   0,
+   "Bài đọc nói rõ."
+  ],
+  [
+   "Điền từ: 好的谈判者先问“为什么”，再问“___”。",
+   [
+    "要什么",
+    "谁对",
+    "多少钱"
+   ],
+   0,
+   "Câu nêu cách hỏi của người đàm phán giỏi."
+  ],
+  [
+   "Chuyển chủ đề trong đàm phán có tác dụng gì?",
+   [
+    "Đổi sang cửa vào dễ đồng thuận hơn",
+    "Trốn tránh vấn đề",
+    "Kéo dài thời gian"
+   ],
+   0,
+   "Bài đọc giải thích rõ."
+  ]
+ ],
+ "writing": [
+  "谈",
+  "判",
+  "妥",
+  "协",
+  "让",
+  "步"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，模拟一次供应商谈判：写明双方立场、各自利益、两次有条件的让步、最终方案。",
+  "requirements": [
+   "Nêu lập trường hai bên",
+   "Chỉ ra lợi ích đằng sau",
+   "Hai nhượng bộ có điều kiện",
+   "Có phương án cuối"
+  ],
+  "outline": [
+   "Lập trường: giá -5% so với giữ giá",
+   "Lợi ích: bên mua cần ổn định chi phí; bên bán cần đơn hàng dài",
+   "Nhượng bộ 1: giá -2% đổi hợp đồng 3 năm",
+   "Nhượng bộ 2: kỳ thanh toán 60 ngày đổi cam kết số lượng",
+   "Phương án: giá theo chỉ số từ năm 3"
+  ],
+  "modelZh": "买方立场是降价五个点，卖方立场是最多让一个点。表面看是价格之争，背后的利益却不同：买方要控制年度成本，卖方要稳定的订单和产能利用率。第一次让步，卖方把价格降两个点，条件是合同从一年延长到三年；第二次让步，买方接受六十天账期，条件是卖方保证季度最低供货量。谈到这里，双方都拿到了最在意的东西。最后我们约定：前两年价格固定，第三年随原材料指数调整，调整幅度设上限。至于包装和物流，另开一次专题会讨论。这样安排，既不让任何一方当场失面子，也把风险写进了可预期的条款。",
+  "modelVi": "Lập trường bên mua là giảm năm điểm, lập trường bên bán là nhường tối đa một điểm. Nhìn bề ngoài là tranh giá, nhưng lợi ích phía sau lại khác: bên mua cần kiểm soát chi phí năm, bên bán cần đơn hàng ổn định và công suất sử dụng. Nhượng bộ lần một, bên bán giảm hai điểm, điều kiện là hợp đồng kéo từ một năm lên ba năm; nhượng bộ lần hai, bên mua chấp nhận kỳ thanh toán sáu mươi ngày, điều kiện bên bán bảo đảm lượng cung tối thiểu theo quý. Đến đây, hai bên đều có được thứ mình quan tâm nhất. Cuối cùng chúng tôi thống nhất: hai năm đầu giá cố định, năm thứ ba điều chỉnh theo chỉ số nguyên liệu, mức điều chỉnh có trần. Về bao bì và vận chuyển, mở một buổi chuyên đề riêng. Cách sắp xếp này không để bên nào mất mặt tại chỗ, đồng thời đưa rủi ro vào điều khoản dự liệu được.",
+  "criteria": [
+   "Tách được lập trường và lợi ích",
+   "Hai nhượng bộ đều kèm điều kiện",
+   "Có phương án cuối cụ thể",
+   "Có xử lý vấn đề chưa bàn xong",
+   "Dùng đúng 至于 hoặc 另外 để chuyển chủ đề"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "谈判的难点不在说赢对方，而在找到对方真正在意的东西。",
+   "vi": "Chỗ khó của đàm phán không phải nói thắng đối phương, mà là tìm ra điều đối phương thật sự quan tâm.",
+   "notes": [
+    "“不在……而在……” giữ nguyên.",
+    "“说赢” dịch “nói thắng”, khẩu ngữ nhưng sát nghĩa.",
+    "“在意的东西” dịch “điều… quan tâm”.",
+    "Có thể dịch “thắng lời” nhưng kém tự nhiên hơn."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Nhượng bộ không có điều kiện chỉ làm đối phương nâng kỳ vọng.",
+   "zh": "没有条件的让步，只会让对方提高期待。",
+   "notes": [
+    "“chỉ làm” dịch 只会让.",
+    "“nâng kỳ vọng” dịch 提高期待.",
+    "Thêm 的 sau 让步 để câu cân.",
+    "Không dùng 期望 vì sắc thái hơi khác."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请模拟一次 3 分钟谈判：说服合作方接受延后两周的交付时间，并给出交换条件。",
+  "requirement": "3 phút; nêu lý do, đề xuất, điều kiện trao đổi, phương án dự phòng.",
+  "keywords": [
+   "交付",
+   "延期",
+   "条件",
+   "补偿",
+   "共识"
+  ],
+  "modelZh": "先说结论：我们请求把交付延后两周，并愿意用两项条件交换。原因是关键零件到货晚了十天，强行赶工只会增加次品。第一项条件：延期的两周内，我们每周提供进度报告和现场查验。第二项条件：如果再次延期，我们承担合同金额百分之三的违约金。至于贵方的排产安排，我们愿意先交付一半货物，缓解压力。这样安排，双方的风险都写清楚了，也不至于把合作变成互相指责。",
+  "modelVi": "Nói kết luận trước: chúng tôi đề nghị lùi giao hàng hai tuần, và sẵn sàng đổi bằng hai điều kiện. Lý do là linh kiện then chốt về muộn mười ngày, ép tiến độ chỉ làm tăng hàng lỗi. Điều kiện thứ nhất: trong hai tuần lùi, mỗi tuần cung cấp báo cáo tiến độ và kiểm tra tại chỗ. Điều kiện thứ hai: nếu tiếp tục chậm, chúng tôi chịu phạt vi phạm ba phần trăm giá trị hợp đồng. Về kế hoạch sản xuất của quý bên, chúng tôi sẵn sàng giao trước một nửa hàng để giảm áp lực. Sắp xếp như vậy, rủi ro hai bên đều được ghi rõ, cũng không đến mức biến hợp tác thành đổ lỗi.",
+  "criteria": [
+   "Có kết luận mở đầu",
+   "Lý do cụ thể",
+   "Hai điều kiện trao đổi",
+   "Có phương án giảm áp lực cho đối phương",
+   "Dùng đúng 至于 hoặc 另外"
+  ]
+ }
+}

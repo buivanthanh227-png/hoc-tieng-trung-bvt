@@ -165,11 +165,34 @@ DI_WORDS = set("""地方 地区 土地 地点 地图 地址 地面 地位 地下
 地质 地盘 地皮 地头 地狱 地主 地雷 处地""".split())
 
 DE_WORDS = set("""得到 得出 获得 取得 值得 记得 觉得 晓得 懂得 舍得 难得 使得 显得 免得 懒得
-恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 取得""".split())
+恨不得 来得及 不得不 患得患失 心得 得意 得罪 得失 得分 得力 得知 得以 不得已 不得 舍不得
+巴不得 怪不得 由不得 怨不得 说不得 使不得 不见得 只得 要不得 了不得""".split())
+
+NEUTRAL_WORDS = {
+    '地方': 'dì fang', '意思': 'yì si', '合同': 'hé tong', '清楚': 'qīng chu',
+    '商量': 'shāng liang', '明白': 'míng bai', '东西': 'dōng xi', '朋友': 'péng you',
+    '时候': 'shí hou', '知道': 'zhī dao', '认识': 'rèn shi', '喜欢': 'xǐ huan',
+}
+
+TONE_MARKS = {
+    'ā': 1, 'á': 2, 'ǎ': 3, 'à': 4,
+    'ē': 1, 'é': 2, 'ě': 3, 'è': 4,
+    'ī': 1, 'í': 2, 'ǐ': 3, 'ì': 4,
+    'ō': 1, 'ó': 2, 'ǒ': 3, 'ò': 4,
+    'ū': 1, 'ú': 2, 'ǔ': 3, 'ù': 4,
+    'ǖ': 1, 'ǘ': 2, 'ǚ': 3, 'ǜ': 4,
+}
+
+
+def syllable_tone(syllable):
+    for char in syllable:
+        if char in TONE_MARKS:
+            return TONE_MARKS[char]
+    return 0
 
 
 def build_pinyin(text):
-    """Phrase-aware Pinyin; adds 不/一 tone sandhi and tightens punctuation spacing."""
+    """Phrase-aware Pinyin; adds 不/一 tone sandhi, neutral-tone words and tightens punctuation spacing."""
     if not text:
         return ''
     syllables = pinyin(text, style=Style.TONE, errors=lambda chars: list(chars))
@@ -179,13 +202,11 @@ def build_pinyin(text):
         if index + 1 >= len(chars):
             continue
         following = flat[index + 1] or ''
-        if char == '不' and following and following[-1] in 'àèìòùǜ':
+        tone = syllable_tone(following)
+        if char == '不' and tone == 4:
             flat[index] = 'bú'
-        if char == '一' and flat[index] == 'yī' and following:
-            if following[-1] in 'àèìòùǜ':
-                flat[index] = 'yí'
-            elif following[-1] in 'āēīōūǖ':
-                flat[index] = 'yì'
+        if char == '一' and flat[index] == 'yī' and tone:
+            flat[index] = 'yí' if tone == 4 else 'yì'
     for index, char in enumerate(chars):
         before = ''.join(chars[max(0, index - 1):index + 1])
         after = ''.join(chars[index:index + 2])
@@ -196,6 +217,11 @@ def build_pinyin(text):
         if char == '东' and after == '东西' and ''.join(chars[index:index + 3]) not in ('东西方', '东西南', '东西北'):
             flat[index] = 'dōng'
             flat[index + 1] = 'xi'
+    for index in range(len(chars) - 1):
+        pair = ''.join(chars[index:index + 2])
+        if pair in NEUTRAL_WORDS and pair != '东西':
+            parts = NEUTRAL_WORDS[pair].split()
+            flat[index], flat[index + 1] = parts[0], parts[1]
 
     out = []
     for char, syllable in zip(chars, flat):
@@ -363,6 +389,7 @@ def main():
         lesson['_words'] = sorted(chosen, key=lambda item: (item['difficulty'], int(item['id']) if item['id'].isdigit() else 10 ** 9))
 
     leftover = [entry for bucket in buckets.values() for entry in bucket]
+    auto_filled = any(not lesson.get('vocabularyIds') for lesson in lessons)
     if full_course:
         unused_path = os.path.join(CONTENT, 'vocabulary-unused-cti.json')
         unused = read_json(unused_path)
@@ -373,7 +400,7 @@ def main():
             raise SystemExit(f'unused CTI list overlaps assigned words: {sorted(unused_ids & used)[:5]}')
         if used | unused_ids != set(entries):
             raise SystemExit(f'vocabulary accounting {len(used)} used + {len(unused_ids)} unused != {TOTAL_WORDS}')
-        if leftover:
+        if auto_filled and leftover:
             raise SystemExit(f'{len(leftover)} vocabulary entries were not assigned to a lesson')
 
     allocation = {item['lessonNumber']: item['grammarIds'] for item in read_json(os.path.join(CONTENT, 'grammar-allocation.json'))['allocations']}

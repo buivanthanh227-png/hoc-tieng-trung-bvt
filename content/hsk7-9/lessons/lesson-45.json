@@ -1,0 +1,387 @@
+{
+ "n": 45,
+ "phase": 3,
+ "title": "综合项目：研究、表达与答辩",
+ "vi": "Dự án tổng hợp: nghiên cứu, trình bày và bảo vệ",
+ "theme": "Tích hợp nghiên cứu · lập luận · báo cáo · thuyết trình · bảo vệ trước hội đồng · tổng kết năng lực",
+ "domains": [
+  "学术",
+  "表达",
+  "研究"
+ ],
+ "keyWords": [
+  "综合项目",
+  "开题报告",
+  "答辩委员会",
+  "评审意见",
+  "研究不足",
+  "改进方向"
+ ],
+ "grammarIds": [
+  592,
+  593
+ ],
+ "vocabularyIds": [
+  "9966",
+  "9448",
+  "9362",
+  "8566",
+  "8303",
+  "9360",
+  "8493",
+  "8099",
+  "7468",
+  "7366",
+  "6853",
+  "5922",
+  "10493",
+  "10507",
+  "10509",
+  "10545",
+  "10757",
+  "10768",
+  "10860",
+  "10863",
+  "10864",
+  "10959",
+  "10973",
+  "10979",
+  "10998",
+  "6206",
+  "6370",
+  "6416",
+  "7061",
+  "8018",
+  "8179",
+  "8361",
+  "8460",
+  "8595",
+  "9547",
+  "9740",
+  "9861",
+  "10001",
+  "10138",
+  "10214",
+  "10526",
+  "7490",
+  "10596",
+  "9627"
+ ],
+ "goals": [
+  "Tích hợp nghiên cứu, lập luận, báo cáo và thuyết trình trong một dự án hoàn chỉnh.",
+  "Trình bày đề tài, mục tiêu, phương pháp, kết quả, kết luận và hạn chế trước hội đồng.",
+  "Dùng 承前省略 và 蒙后省略 đúng trong văn trang trọng.",
+  "Viết 240–290 chữ tóm tắt dự án có đủ sáu thành phần.",
+  "Bảo vệ quan điểm 3 phút và trả lời câu hỏi phản biện một cách trung thực."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“省”",
+   "note": "省 đọc shěng trong 省略、省份 (lược bớt, tỉnh); đọc xǐng trong 反省、省察 (tự kiểm điểm). Câu dưới đây dùng cả hai âm.",
+   "zh": "省略不是省事，答辩要经得起反省。",
+   "vi": "Lược bớt không phải làm cho nhàn, bảo vệ phải chịu được tự kiểm điểm."
+  },
+  {
+   "term": "多音字“答”",
+   "note": "答 đọc dá trong 回答、答辩、答案 (trả lời, bảo vệ, đáp án); đọc dā trong 答应 (nhận lời). Câu dưới đây dùng cả hai âm.",
+   "zh": "答应的事要做到，答辩时要如实回答。",
+   "vi": "Điều đã nhận lời phải làm được, khi bảo vệ phải trả lời đúng sự thật."
+  },
+  {
+   "term": "轻声“项目”",
+   "note": "项目 đọc xiàngmù, cả hai âm đều giữ thanh; 目 không đọc nhẹ. Tương tự 题目 tímù, 目录 mùlù.",
+   "zh": "项目做完要归档，不能只留在电脑里。",
+   "vi": "Dự án làm xong phải lưu trữ, không thể chỉ để trong máy tính."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "开题会：题目、方法和时间",
+   "lines": [
+    [
+     "学生",
+     "我的题目是“社区图书馆的使用率”。",
+     "Đề tài của em là “tỉ lệ sử dụng thư viện cộng đồng”."
+    ],
+    [
+     "导师",
+     "目标是什么？",
+     "Mục tiêu là gì?"
+    ],
+    [
+     "学生",
+     "找出使用率低的原因，提出三条改进建议。",
+     "Tìm ra nguyên nhân tỉ lệ sử dụng thấp, đề xuất ba kiến nghị cải thiện."
+    ],
+    [
+     "导师",
+     "方法呢？",
+     "Phương pháp thì sao?"
+    ],
+    [
+     "学生",
+     "问卷加访谈，再对照借阅数据。",
+     "Bảng hỏi cộng phỏng vấn, rồi đối chiếu dữ liệu mượn sách."
+    ],
+    [
+     "导师",
+     "如果数据拿不到呢？",
+     "Nếu không lấy được dữ liệu thì sao?"
+    ],
+    [
+     "学生",
+     "那就改用观察法，先做两个社区。",
+     "Vậy đổi sang phương pháp quan sát, làm hai cộng đồng trước."
+    ]
+   ]
+  },
+  {
+   "title": "预答辩：结论说得太满",
+   "lines": [
+    [
+     "评审",
+     "你写“证明短视频必然导致睡眠不足”，这个结论太强。",
+     "Bạn viết “chứng minh video ngắn tất yếu gây thiếu ngủ”, kết luận này quá mạnh."
+    ],
+    [
+     "学生",
+     "数据显示相关性很强。",
+     "Dữ liệu cho thấy tương quan rất mạnh."
+    ],
+    [
+     "评审",
+     "相关不等于因果，而且你的样本只有一所学校。",
+     "Tương quan không bằng nhân quả, và mẫu của bạn chỉ có một trường."
+    ],
+    [
+     "学生",
+     "那我改成“在本样本中呈显著相关”。",
+     "Vậy em sửa thành “trong mẫu này có tương quan rõ rệt”."
+    ],
+    [
+     "评审",
+     "对，还要写清局限。",
+     "Đúng, còn phải viết rõ hạn chế."
+    ],
+    [
+     "学生",
+     "我补一节“研究局限”。",
+     "Em bổ sung một mục “hạn chế nghiên cứu”."
+    ],
+    [
+     "评审",
+     "结论留有余地，反而更可信。",
+     "Kết luận chừa chỗ, ngược lại đáng tin hơn."
+    ]
+   ]
+  },
+  {
+   "title": "答辩现场：不会的问题怎么答",
+   "lines": [
+    [
+     "评委",
+     "你有没有考虑家庭收入这个变量？",
+     "Bạn có xét đến biến thu nhập gia đình không?"
+    ],
+    [
+     "学生",
+     "这次没有收集，是设计上的遗漏。",
+     "Lần này chưa thu thập, là thiếu sót trong thiết kế."
+    ],
+    [
+     "评委",
+     "那你的结论会不会受影响？",
+     "Vậy kết luận của bạn có bị ảnh hưởng không?"
+    ],
+    [
+     "学生",
+     "会影响外推，所以我在结论里只谈了校内差异。",
+     "Có ảnh hưởng đến suy rộng, nên trong kết luận em chỉ bàn khác biệt trong trường."
+    ],
+    [
+     "评委",
+     "下一步怎么补？",
+     "Bước tiếp theo bổ sung thế nào?"
+    ],
+    [
+     "学生",
+     "下一轮加收入题项，并扩大样本。",
+     "Vòng sau thêm mục thu nhập và mở rộng mẫu."
+    ],
+    [
+     "评委",
+     "回答得诚实，可以。",
+     "Trả lời trung thực, được."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "研究生院通知：本届毕业论文答辩定于六月十日至十二日举行，每人陈述十分钟，问答十五分钟。答辩前三天须提交论文定稿和查重报告。评审重点包括：研究问题是否清楚、方法是否匹配、结论是否超出证据范围。",
+  "vi": "Phòng đào tạo sau đại học thông báo: đợt bảo vệ luận văn tốt nghiệp năm nay diễn ra từ ngày mười đến mười hai tháng sáu, mỗi người trình bày mười phút, hỏi đáp mười lăm phút. Ba ngày trước khi bảo vệ phải nộp bản cuối và báo cáo kiểm tra trùng lặp. Trọng tâm đánh giá gồm: câu hỏi nghiên cứu có rõ không, phương pháp có phù hợp không, kết luận có vượt phạm vi chứng cứ không.",
+  "question": "Mỗi người trình bày và hỏi đáp bao lâu?",
+  "options": [
+   "Trình bày mười phút, hỏi đáp mười lăm phút",
+   "Trình bày mười lăm phút, hỏi đáp mười phút",
+   "Mỗi phần hai mươi phút"
+  ],
+  "answer": 0,
+  "why": "Thông báo ghi rõ: trình bày mười phút, hỏi đáp mười lăm phút."
+ },
+ "reading": {
+  "title": "最后一课：把项目讲成一个故事",
+  "zh": "一个完整的学术项目，包含五件事：问题、方法、证据、结论、局限。很多人只重视结论，忽略了另外四件。其实评审最先看的是问题：这个问题值得研究吗？范围清楚吗？然后是方法：用的工具能不能回答问题？接着是证据：数据够不够、来源可不可靠？最后才是结论：它有没有超出证据能支持的范围？答辩不是背稿，而是接受检验。评委追问，不是为难你，而是在帮你找漏洞。遇到不会的，承认不会，比硬答安全；遇到不同意见，先复述对方的观点，再说明自己的理由。项目结束也不是终点：数据要归档，代码要说明，访谈记录要脱敏保存。学术规范不是束缚，它让后来的人能站在你的结果上继续走。四十五课学到这里，真正的收获不是记住多少术语，而是养成一种习惯：说话有依据，结论有边界，错误敢承认。",
+  "vi": "Một dự án học thuật hoàn chỉnh gồm năm việc: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế. Nhiều người chỉ coi trọng kết luận, bỏ qua bốn việc còn lại. Thật ra hội đồng xem vấn đề trước tiên: vấn đề này có đáng nghiên cứu không? Phạm vi có rõ không? Rồi đến phương pháp: công cụ dùng có trả lời được câu hỏi không? Tiếp đó là chứng cứ: dữ liệu có đủ, nguồn có đáng tin? Cuối cùng mới là kết luận: nó có vượt phạm vi chứng cứ ủng hộ được không? Bảo vệ không phải đọc thuộc, mà là chịu kiểm nghiệm. Giám khảo hỏi vặn không phải làm khó bạn, mà giúp bạn tìm lỗ hổng. Gặp điều không biết, thừa nhận không biết an toàn hơn trả lời liều; gặp ý kiến khác, nhắc lại quan điểm của đối phương trước, rồi nói lý do của mình. Dự án kết thúc cũng không phải điểm dừng: dữ liệu phải lưu trữ, mã phải có thuyết minh, biên bản phỏng vấn phải khử định danh để lưu giữ. Quy phạm học thuật không phải ràng buộc, nó để người đến sau đứng trên kết quả của bạn mà đi tiếp. Học đến bài bốn mươi lăm, thu hoạch thật sự không phải nhớ bao nhiêu thuật ngữ, mà là hình thành một thói quen: nói có căn cứ, kết luận có biên giới, sai thì dám nhận."
+ },
+ "recall": [
+  [
+   "dự án tổng hợp",
+   "综合项目"
+  ],
+  [
+   "báo cáo mở đề",
+   "开题报告"
+  ],
+  [
+   "hội đồng bảo vệ",
+   "答辩委员会"
+  ],
+  [
+   "ý kiến đánh giá",
+   "评审意见"
+  ],
+  [
+   "hạn chế nghiên cứu",
+   "研究不足"
+  ]
+ ],
+ "quiz": [
+  [
+   "Dự án học thuật hoàn chỉnh gồm mấy việc?",
+   [
+    "Năm",
+    "Ba",
+    "Bảy"
+   ],
+   0,
+   "Bài đọc liệt kê năm: vấn đề, phương pháp, chứng cứ, kết luận, hạn chế."
+  ],
+  [
+   "Hội đồng xem gì trước tiên?",
+   [
+    "Vấn đề nghiên cứu",
+    "Kết luận",
+    "Số trang"
+   ],
+   0,
+   "Bài đọc nói rõ: xem vấn đề trước tiên."
+  ],
+  [
+   "Gặp câu không biết nên làm gì?",
+   [
+    "Thừa nhận không biết",
+    "Trả lời liều",
+    "Im lặng"
+   ],
+   0,
+   "Bài đọc so sánh hai cách."
+  ],
+  [
+   "Điền từ: 结论有没有超出证据能___的范围。",
+   [
+    "支持",
+    "否定",
+    "忽略"
+   ],
+   0,
+   "Câu nêu tiêu chí đánh giá kết luận."
+  ],
+  [
+   "Thu hoạch thật sự của khóa học là gì?",
+   [
+    "Một thói quen làm việc có căn cứ",
+    "Nhớ nhiều thuật ngữ",
+    "Thi đỗ"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "项",
+  "目",
+  "答",
+  "辩",
+  "结",
+  "论"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字的项目摘要，包含：题目、目标、方法、主要结果、结论、局限与下一步。",
+  "requirements": [
+   "Có đủ sáu thành phần",
+   "Kết quả có số liệu",
+   "Hạn chế trung thực",
+   "Có bước tiếp theo"
+  ],
+  "outline": [
+   "Đề tài: thư viện cộng đồng",
+   "Mục tiêu: tìm nguyên nhân sử dụng thấp",
+   "Phương pháp: quan sát + 12 phỏng vấn",
+   "Kết quả: 68% không biết giờ mở cửa",
+   "Kết luận: vấn đề thông tin, không phải nhu cầu",
+   "Hạn chế: hai cộng đồng",
+   "Tiếp: mở rộng 5 cộng đồng"
+  ],
+  "modelZh": "本项目题为“社区图书馆使用率偏低的原因”，目标是在两个社区找出主要障碍并提出改进建议。方法采用非参与观察与十二次半结构访谈，并对照三个月的借阅记录。主要结果是：受访者中百分之六十八不知道图书馆的具体开放时间，百分之四十一认为入口不明显；借阅数据则显示，周末使用量是工作日的两倍。据此得出结论：低使用率主要不是阅读需求不足，而是信息传达和开放时间不匹配。研究的局限在于样本仅两个社区，且访谈对象以老年人为主，结论不宜外推。下一步计划扩大到五个社区，并加入青年群体的线上问卷。",
+  "modelVi": "Dự án này có tên “Nguyên nhân tỉ lệ sử dụng thư viện cộng đồng thấp”, mục tiêu là tìm trở ngại chính ở hai cộng đồng và đề xuất cải thiện. Phương pháp dùng quan sát không tham gia và mười hai cuộc phỏng vấn bán cấu trúc, đối chiếu dữ liệu mượn sách ba tháng. Kết quả chính: sáu mươi tám phần trăm người được hỏi không biết giờ mở cửa cụ thể, bốn mươi mốt phần trăm cho rằng lối vào không rõ; dữ liệu mượn sách cho thấy lượng dùng cuối tuần gấp đôi ngày thường. Từ đó kết luận: tỉ lệ thấp chủ yếu không phải do nhu cầu đọc thiếu, mà do truyền đạt thông tin và giờ mở cửa chưa khớp. Hạn chế của nghiên cứu là mẫu chỉ hai cộng đồng, đối tượng phỏng vấn chủ yếu là người cao tuổi, kết luận không nên suy rộng. Bước tiếp theo dự kiến mở rộng ra năm cộng đồng và thêm bảng hỏi trực tuyến cho nhóm trẻ.",
+  "criteria": [
+   "Đủ sáu thành phần",
+   "Kết quả có số liệu cụ thể",
+   "Hạn chế được nêu thật",
+   "Bước tiếp theo khả thi",
+   "Dùng đúng 承前省略 hoặc 蒙后省略 ít nhất một lần"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "答辩不是证明自己全对，而是让别人看清你的每一步。",
+   "vi": "Bảo vệ không phải chứng minh mình đúng hết, mà là để người khác nhìn rõ từng bước của bạn.",
+   "notes": [
+    "“不是……而是……” giữ nguyên.",
+    "“全对” dịch “đúng hết”.",
+    "“看清” dịch “nhìn rõ”.",
+    "“每一步” dịch “từng bước”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một dự án kết thúc đúng cách khi dữ liệu được lưu trữ và người khác có thể làm tiếp.",
+   "zh": "项目结束得当，是指数据被归档、别人能接着做下去。",
+   "notes": [
+    "“kết thúc đúng cách” dịch 结束得当.",
+    "“是指” dùng để định nghĩa, tương đương “nghĩa là”.",
+    "“được lưu trữ” dịch 被归档.",
+    "“làm tiếp” dịch 接着做下去."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请做 3 分钟项目答辩陈述：问题、方法、结果、结论、局限、下一步。",
+  "requirement": "3 phút; sáu thành phần; có một câu thừa nhận hạn chế; kết thúc bằng bước tiếp theo.",
+  "keywords": [
+   "问题",
+   "方法",
+   "结果",
+   "局限",
+   "下一步"
+  ],
+  "modelZh": "我的项目研究社区图书馆使用率偏低的原因。方法是观察加访谈，共十二人。结果发现，百分之六十八的受访者不知道开放时间，周末使用量是工作日的两倍。结论是：问题不在需求，而在信息传达。必须承认，样本只有两个社区，访谈对象偏老年，所以结论只适用于同类社区。下一步，我计划扩大到五个社区，并增加青年线上问卷。如果时间允许，还想测试一次“延长周末开放”的小实验。",
+  "modelVi": "Dự án của tôi nghiên cứu nguyên nhân tỉ lệ sử dụng thư viện cộng đồng thấp. Phương pháp là quan sát cộng phỏng vấn, tổng cộng mười hai người. Kết quả cho thấy sáu mươi tám phần trăm người được hỏi không biết giờ mở cửa, lượng dùng cuối tuần gấp đôi ngày thường. Kết luận là: vấn đề không nằm ở nhu cầu, mà ở truyền đạt thông tin. Phải thừa nhận, mẫu chỉ có hai cộng đồng, đối tượng phỏng vấn thiên về người cao tuổi, nên kết luận chỉ áp dụng cho cộng đồng cùng loại. Bước tiếp theo, tôi dự kiến mở rộng ra năm cộng đồng và thêm bảng hỏi trực tuyến cho người trẻ. Nếu thời gian cho phép, còn muốn thử một thực nghiệm nhỏ “kéo dài mở cửa cuối tuần”.",
+  "criteria": [
+   "Đủ sáu thành phần",
+   "Có số liệu",
+   "Thừa nhận hạn chế rõ",
+   "Có bước tiếp theo cụ thể",
+   "Dùng đúng 承前省略 hoặc 蒙后省略"
+  ]
+ }
+}
