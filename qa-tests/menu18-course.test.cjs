@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-compact-level-nav-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-level-content-stats-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-compact-level-nav-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-level-content-stats-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -45,6 +45,21 @@ test('Nine HSK level buttons (1-6 plus three HSK 7-9 groups) and HSK 1 Lesson 01
   assert.ok(script.includes('AI小语，你好！'));
   assert.ok(script.includes('Xin chào, AI Tiểu Ngữ'));
   assert.ok(script.includes('Cấp độ này đang được chuẩn bị.'));
+});
+
+test('Menu 18 level buttons show verified vocabulary, grammar, reading and listening totals', () => {
+  const officialGrammar = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50 };
+  for (const [level, count] of Object.entries(officialGrammar)) {
+    assert.equal(grammarData.records.filter(row => String(row.level) === level).length, count, 'HSK ' + level + ' grammar bank count');
+    assert.ok(script.includes("'" + level + "':{grammar:'" + count + " cấu trúc HSK 3.0',reading:15,listening:15,dialogues:45}"));
+    const course = JSON.parse(read('data/hsk' + level + '-course-lessons.json'));
+    assert.equal(course.lessons.length, 15);
+    assert.equal(course.lessons.filter(row => row.reading).length, 15, 'HSK ' + level + ' reading lessons');
+    assert.equal(course.lessons.filter(row => row.listening).length, 15, 'HSK ' + level + ' listening lessons');
+    assert.equal(course.lessons.reduce((total, row) => total + row.dialogues.length, 0), 45, 'HSK ' + level + ' dialogue count');
+  }
+  assert.ok(script.includes('function levelMeta(n){'));
+  assert.ok(script.includes("return ['15 bài',vocabulary,stats.grammar,stats.reading+' bài đọc',stats.listening+' bài nghe',stats.dialogues+' hội thoại'].filter(Boolean).join(' · ');"));
 });
 
 test('Menu 18 keeps a compact vertical selector and opens a separate lesson-list screen', () => {
@@ -96,7 +111,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-compact-level-nav-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-level-content-stats-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
