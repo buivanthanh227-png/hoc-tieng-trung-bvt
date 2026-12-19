@@ -1,0 +1,42 @@
+# MANIFEST — QA/HSK1 audit handoff
+# Branch: qa/hsk1-audit-handoff
+# Base: origin/main 5a86b22 (Move HSK 7-9 pedagogical note to the global footer (#118))
+# Audited commit: dc53cd2 (V43.0)
+# Generated: 2026-12-19
+# Files: 33 (images: 25), total bytes: 5971081
+# MANIFEST.txt itself is not listed (cannot self-hash).
+#
+# SHA-256                                                           SIZE      PATH
+d21cc876d2871a5aa864f5666c5f344d06cfa176c127634b157f0ebf97fa50de      48488  QA/HSK1/QA_HSK1_FULL_AUDIT.md
+c0b1104d34ceaf420c42a152fd8d4643f362fae2b08c72ca2858c6897d267a9e       5012  QA/HSK1/README.md
+0309112aaecb49af779fc80119e53bcf18ef890d411f611597b15cad2c523d67       3625  QA/HSK1/all-lessons-render-check.json
+59b0e0e66b15a39c5ee4ab482223e139ffd38976b2bf85431a174d3a1cb4a4f6      26179  QA/HSK1/data-issues.csv
+80cf4bd9417a77767a74f48ab60fe220f158d2daf7924cabe08b79a17d5c255e      41039  QA/HSK1/data-issues.json
+c94a5be50b284e74df9d42c5f36cf50c7b2766454326c1c3bb435d96eff7d787       1295  QA/HSK1/functional-test-log.txt
+e3099ae42879194f8bc8baed7789b317691d2bf6983a6ed84421e8a96919c745       4286  QA/HSK1/mobile-test-log.txt
+a8bf7afa8049c2813f91c7d144322f163779ef1b1729147bfb478e78133d90c2     804087  QA/HSK1/screenshots/desktop-1920-lesson1.png
+60f7c5d9d6d41b76433c69ebfd62b7a9ac8404d7187fda20b725c17155ca8ba6     248610  QA/HSK1/screenshots/desktop-dict-hsk1.png
+9181bb61e23db53fb816ab83441465348880c84120ee7e97b7d107e94cf2dbd7     779565  QA/HSK1/screenshots/laptop-1366-lesson1.png
+604c10ae387b269701c9478852e3f4e85c213834d6ae6d65d80c80b483e5e4ec     232432  QA/HSK1/screenshots/lesson-list-1366.png
+5136295a8feb1d9219bdd4a0bb30783592b9b483e0302e07513d8b6cfc1e4c65     108799  QA/HSK1/screenshots/mobile-390-dict-hsk1.png
+7f224470ec435b5ee6170cf97d51da8b38f2212dab034e7682577350781bcb28     110142  QA/HSK1/screenshots/mobile-390-lesson1-top.png
+7f88d278b6a58bf01e35ae2e829879147718354df07cd475f57ddca2853fd3ef     651131  QA/HSK1/screenshots/mobile-390-lesson1.png
+ffeaff3a256b3efa2d06616c543c710e3e35a0dfbddb9e55d2eaf99df0824d72     248306  QA/HSK1/screenshots/mobile-390-lessonlist.png
+b07f04f2ac8e3ce7bc187a5436bfdc370a29025505d5e385747b0400d557d31a     175638  QA/HSK1/screenshots/partnav-laptop.png
+d8a3bc72baf10b8a236bfb4b1cc34b51770bd0323e3118039824687ffe600d6a      90853  QA/HSK1/screenshots/partnav-mobile.png
+76dc444f0f7a9657a2f321884e8247fefe899c5f8c234c29e81a5c5a4c537d73     177731  QA/HSK1/screenshots/partnav-tablet.png
+5971f99aa7bf53ec37a94e3de2b1ea3544bda7d948998d8e73172b59f695d8e7      19720  QA/HSK1/screenshots/section-goals-1366.png
+53fd86c497fd40c301638db1afe122ea0cc947ff2e6d9fcbd601e4d51883f37c      71706  QA/HSK1/screenshots/section-header-1366.png
+3a66d39592fb20d8d6cf02c947db41786021ab7fbe3a7f1ab2784b55e5bebb6b      40087  QA/HSK1/screenshots/section-header-mobile.png
+b9fd78830e5b3c460a3ca3fa7366f029e95afdf4375392dd7d9293854e24c6db      45305  QA/HSK1/screenshots/section-quiz-1366.png
+344f2e67bcfeb3a589537da69ea4ec82e87af8813da704dfd4b6463a26f5560f      44924  QA/HSK1/screenshots/section-quiz-mobile.png
+963365194d39a41f0f5b9a1b97e201bbb1eee7b358264bb3c380b9e24fc7c953      93038  QA/HSK1/screenshots/section-words-1366.png
+3a76af5bed4ef781d33e3c4bda0880914351100efdf30851c0d6736a927e0884     119154  QA/HSK1/screenshots/section-words-mobile.png
+9b0c5c1a69e86d6dad19b983db003c6091223d0f6a87157eab704a6eb5d1cd5b     118947  QA/HSK1/screenshots/section-words-tablet.png
+ba9c7139325ac862796411b0250272560b521395bad37b18074c0c2ddd272403     253235  QA/HSK1/screenshots/sticky-desktop.png
+5637c4f5ab7f3ab353533f5195b9b9a78900dded26efc29448677fd1d872a4c6     160325  QA/HSK1/screenshots/sticky-laptop.png
+f060a307ff54e5bf7275544131bb78399222ee389f60b09c6124c4dbdce66482     189530  QA/HSK1/screenshots/sticky-tablet.png
+fb18423c875a0fee0ff5abffc1dd82edb20d4562bee21d867937610fa34c0475     744831  QA/HSK1/screenshots/tablet-768-lesson1.png
+8133ec41d7b48d01b4e61dfc70d7617f46f88f50e06eee8b422cfb225355eedc     202528  QA/HSK1/screenshots/writing-modal-desktop.png
+58714cf1cee4f2fa06c60c3183df89bcd81b9e560ced093aa8fd3f5833f9ccbb      97907  QA/HSK1/screenshots/writing-modal-mobile.png
+83c28e446a4d52dbb4d275aa768c155231a4edff3183c6698460d0d5207160b0      12626  QA/HSK1/writing-chars-test.json

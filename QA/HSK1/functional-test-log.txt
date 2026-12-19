@@ -1,0 +1,30 @@
+TITLE: HỌC TIẾNG TRUNG BVT-V43.0
+MENU18 PRESENT: 1
+HSK1 LESSON BUTTONS: 15
+HanziWriter typeof: function
+speechSynthesis present: True
+TTS voices: 0
+LESSON1 TITLE: AI小语，你好！
+PARTS: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
+WORDS: 12
+WORD SPEAK: [{'text': '你好', 'lang': 'zh-CN'}]
+PLAY-ALL VOCAB: 你好。大家。好。学生。们。老师。您。你们。谢谢。不客气。同学。再见
+JUMP ACTIVE: ['10']
+QUIZ CORRECT CLASS: right
+QUIZ FEEDBACK: Chính xác. 您好 dùng đại từ kính trọng 您.  nín hǎo dùng cách xưng hô kính trọng.
+QUIZ WRONG CLASS: wrong
+LISTEN FEEDBACK: Chính xác. Đoạn nghe lần lượt có lời chào, lời cảm ơn và lời tạm biệt.
+RECALL CORRECT CLASS: correct
+RECALL WRONG CLASS: wrong
+RECALL RESULT: Đã nhập 2/6 câu · đúng 1 câu.
+AFTER NEXT TITLE: 我叫李文
+BACK: list visible= True lesson hidden= True
+L15 TITLE: 大兴机场见！
+L15 NEXT DISABLED: True
+WRITE MODAL OPEN: True
+STROKE COUNT: Tổng số nét: 6. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.
+STROKE RADICAL: #75 · 木 mù cây; gỗ
+WRITE MODAL CLOSED BY ESC: True
+TAB SWITCH AFTER CLOSE WORKS: True
+5 RAPID SPEAK -> utterances: 5 cancels: 0
+CONSOLE ERRORS: []
