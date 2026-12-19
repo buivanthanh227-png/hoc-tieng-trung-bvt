@@ -66,18 +66,18 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
   const expectedAssets = [
     './data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',
     './data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',
-    './data/hsk5-course-lessons.json?v=hsk5-course-20261217g',
-    './data/hsk6-course-lessons.json?v=hsk6-course-20261218b'
+    './data/hsk5-course-lessons.json?v=hsk5-course-20261219a',
+    './data/hsk6-course-lessons.json?v=hsk6-course-20261219a'
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk6-content-20261218b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219a/);
 });
 
 
 test('HSK 6 titles, objectives, reading headings and assessments are level-specific', () => {
   const hsk5 = courses[5], hsk6 = courses[6];
-  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v2');
+  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v3-independent-20261219');
   assert.equal(hsk6.lessons.length, 15);
   const unique = key => new Set(hsk6.lessons.map(lesson => key(lesson))).size;
   assert.equal(unique(lesson => lesson.title), 15, 'HSK 6 lesson titles must be distinct');
@@ -151,4 +151,40 @@ test('HSK 4 readings are independent texts, Pinyin matches Chinese lines and qui
   assert.match(course.lessons[0].quiz[1][1].join(' '),/因为时间紧，所以我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/虽然时间紧，但是我们先确认重点。/);
   assert.match(course.lessons[0].quiz[1][1].join(' '),/如果时间紧，我们就先确认重点。/);
+});
+
+
+test('HSK5 and HSK6 have independent, lesson-specific learning content', () => {
+  const hsk5 = courses[5], hsk6 = courses[6];
+  assert.equal(hsk5.version, 'HSK5-15-lesson-content-v2-independent-20261219');
+  assert.equal(hsk6.version, 'HSK6-15-lesson-content-v3-independent-20261219');
+  for (const [level, course, goalCount] of [[5,hsk5,4],[6,hsk6,5]]) {
+    assert.equal(new Set(course.lessons.map(x => JSON.stringify(x.goals))).size, 15);
+    assert.ok(course.lessons.every(x => x.goals.length === goalCount));
+    assert.equal(new Set(course.lessons.map(x => x.reading.zh)).size, 15);
+    assert.equal(new Set(course.lessons.map(x => x.listening.zh)).size, 15);
+    for (let slot = 0; slot < 3; slot++) {
+      const texts = course.lessons.map(x => x.dialogues[slot].lines.map(line => line[1]).join(' '));
+      assert.equal(new Set(texts).size, 15, 'HSK '+level+' dialogue '+(slot+1)+' must be unique');
+    }
+    const positions = [0,0,0];
+    for (const lesson of course.lessons) {
+      assert.ok(lesson.reading.py && lesson.reading.titlePinyin && lesson.listening.py);
+      for (const q of lesson.quiz) {
+        assert.equal(q[1].length, 3);
+        assert.ok(q[2] >= 0 && q[2] < 3);
+        positions[q[2]]++;
+      }
+    }
+    assert.deepEqual(positions, [25,25,25], 'HSK '+level+' answer positions must be balanced');
+    if (level === 5) {
+      assert.equal(new Set(course.lessons.map(x => JSON.stringify(x.quiz))).size, 15);
+    }
+  }
+  for (let i = 0; i < 15; i++) {
+    assert.notEqual(hsk6.lessons[i].title, hsk5.lessons[i].title);
+    assert.ok(!hsk6.lessons[i].title.startsWith(hsk5.lessons[i].title));
+    assert.notEqual(hsk6.lessons[i].vi, hsk5.lessons[i].vi);
+    assert.notEqual(hsk6.lessons[i].theme, hsk5.lessons[i].theme);
+  }
 });
