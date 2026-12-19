@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Regression tests for V2 banner/footer and external dictionary integrity."""
 from pathlib import Path
-import json,sys,subprocess,tempfile
+import json,re,sys,subprocess,tempfile
 if len(sys.argv)!=2: raise SystemExit("Usage: test_requested_ui_20261123_v2.py <site/index.html>")
 h=Path(sys.argv[1]).read_text(encoding="utf-8")
 required=[
  "BVT_REQUESTED_UI_20261123_V2",
  'id="bvt-banner-footer-layout-v2"',
+ 'id="app-footer-meta"',
+ 'CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH',
  'grid-column:1!important;grid-row:2!important',
  '.topbar .brand-copy>h1{',
  'grid-column:2!important;grid-row:1!important',
@@ -20,10 +22,6 @@ required=[
  'max-width:100%!important',
  'text-align:left!important',
  'text-align:right!important',
- 'id="bvt-footer-meta-move-v2"',
- "querySelector('.credit-line')",
- "getElementById('bvt-header-clock')",
- 'bvt-footer-version-row-v2',
  "#dict-status:not([hidden]){display:block!important",
  "function mergeRows(rows){const out=Array.isArray(rows)?rows:[];",
  "window.dictionary=dictionary;",
@@ -42,6 +40,16 @@ required=[
 ]
 for marker in required:
  if marker not in h: raise SystemExit("Missing V2 regression marker: "+marker)
+footer_match=re.search(r'<footer class="app-footer-meta" id="app-footer-meta">([\s\S]*?)</footer>',h)
+if not footer_match: raise SystemExit("Main app footer is missing")
+footer=footer_match.group(1)
+if len(re.findall(r'<div\b',footer))!=1: raise SystemExit("Footer must contain exactly one author-credit line")
+if footer.count("CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH")!=1: raise SystemExit("Footer author credit is missing or duplicated")
+for marker in ("Phiên bản V43.0","bvt-clock-time","local-visit-stats","Nguồn: CVDICT","HSK 7–9 — HSK 3.0"):
+ if marker in footer: raise SystemExit("Unexpected footer content: "+marker)
+for marker in ('id="bvt-footer-meta-move-v1"','id="bvt-footer-meta-move-v2"','id="bvt-v4273-header-clock"','initLocalVisitStats'):
+ if marker in h: raise SystemExit("Obsolete footer runtime remains: "+marker)
+
 site_data=Path(sys.argv[1]).resolve().parent/'data/cvdict-vi-2024-tones-122523.json'
 source_data=Path(__file__).resolve().parents[1]/'data/cvdict-vi-2024-tones-122523.json'
 dataset=site_data if site_data.exists() else source_data

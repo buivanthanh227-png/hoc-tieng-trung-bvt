@@ -28,7 +28,12 @@ test('visible app version remains synchronized with the manifest and README', ()
   assert.equal(html.match(/<title>([^<]+)<\/title>/)?.[1], expectedTitle);
   assert.equal(metaValue('og:title', 'property'), expectedTitle);
   assert.equal(metaValue('twitter:title'), expectedTitle);
-  assert.ok(html.includes(`<div class="bvt-footer-version-row-v2"><strong>HỌC TIẾNG TRUNG · Phiên bản ${expected}</strong></div>`));
+  const footer = html.split('<footer class="app-footer-meta" id="app-footer-meta">')[1]?.split('</footer>')[0] || '';
+  assert.ok(footer.includes('CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH'));
+  assert.equal((footer.match(/<div\b/g) || []).length, 1, 'footer contains only the author-credit line');
+  assert.doesNotMatch(footer, /Phiên bản|bvt-clock|local-visit-stats|Nguồn:|HSK 7–9 —/i);
+  assert.ok(html.includes('<title>HỌC TIẾNG TRUNG BVT-V43.0</title>'), 'release version remains in the website title');
+  assert.doesNotMatch(html, /bvt-footer-meta-move-v[12]|bvt-v4273-header-clock/);
   const readme = read('README.md');
   assert.ok(readme.includes(`# ${expectedTitle}`));
   assert.ok(readme.includes(`Phiên bản phát hành hiện tại:** **${expected}`));

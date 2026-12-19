@@ -131,13 +131,13 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-c3-palette-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-c3-palette-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-footer-compact-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-footer-compact-a'));
   assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-c3-palette-20261219a'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-footer-compact-20261219a'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
@@ -258,7 +258,7 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
     assert.equal(nums.length, 15, 'group ' + level + ' must list 15 lessons');
     assert.deepEqual(nums, Array.from({ length: 15 }, (_, i) => start + i), 'group ' + level + ' must list global lessons ' + start + '-' + end);
     assert.ok(!ui.list.innerHTML.includes('course-group-note'), 'the note is not repeated under each group');
-    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 1, 'the pedagogical note appears once in the footer');
+    assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 0, 'the global footer must not contain the pedagogical note');
     assert.ok(!ui.list.innerHTML.includes('course-phase'), 'group ' + level + ' must not reuse phase headings');
     assert.match(ui.list.innerHTML, new RegExp('HSK 7–9\\.Bài' + end));
   }

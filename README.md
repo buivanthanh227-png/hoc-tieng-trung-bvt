@@ -1,93 +1,151 @@
 # HỌC TIẾNG TRUNG BVT-V43.0
 
-Ứng dụng web/PWA tiếng Việt hỗ trợ tự học tiếng Trung qua từ điển, từ vựng HSK 3.0, ngữ pháp HSK 3.0, luyện Pinyin, thực hành chữ Hán, dịch và một số công cụ nhận diện giọng nói/hình ảnh. Giao diện dùng được trên điện thoại, máy tính bảng và máy tính; các tính năng cốt lõi không yêu cầu đăng nhập tài khoản.
+Ứng dụng web/PWA học tiếng Trung bằng tiếng Việt, phát triển theo hướng tra cứu và thực hành trực tiếp. Dự án gồm từ điển Trung–Việt, dữ liệu từ vựng và ngữ pháp HSK 3.0, giáo trình HSK 1–9 theo cấu trúc học tập của BVT, công cụ luyện Pinyin, chữ Hán, dịch thuật và nhận diện nội dung từ ảnh/giọng nói.
 
-> **Lưu ý:** Đây là công cụ cá nhân hỗ trợ học tập, tra cứu và luyện tập; không phải giáo trình chính thức, không thay thế giáo viên hoặc hệ thống đào tạo/chứng nhận HSK chính thức.
+> Đây là công cụ hỗ trợ tự học và luyện tập. Ứng dụng không phải giáo trình hoặc hệ thống thi/chứng nhận HSK chính thức; bản dịch và giải thích cần được đối chiếu theo ngữ cảnh.
 
-- **Tên ứng dụng chính thức:** **HỌC TIẾNG TRUNG BVT-V43.0**
+## Thông tin dự án
+
+- **Tên ứng dụng:** HỌC TIẾNG TRUNG BVT-V43.0
 - **Phiên bản phát hành hiện tại:** **V43.0**
-- **Website:** https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/
-- **Mã nguồn:** https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
-- **Nền tảng:** HTML/CSS/JavaScript tĩnh, GitHub Pages, GitHub Actions và PWA Service Worker
+- **Website:** <https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/>
+- **Mã nguồn:** <https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt>
+- **Nhánh triển khai:** `main`
+- **Nền tảng:** HTML, CSS và JavaScript; GitHub Pages; Service Worker/PWA
 - **Ngôn ngữ giao diện:** Tiếng Việt
+- **Yêu cầu:** Trình duyệt hiện đại; Python 3 để chạy máy chủ HTTP cục bộ; Node.js 22 trở lên để chạy bộ kiểm thử.
 
 ---
 
-## 1. Các tính năng chính
+## 1. Các khu vực chức năng
 
-Ứng dụng gồm **18 menu** độc lập, người học có thể chọn công cụ theo nhu cầu mà không bắt buộc đi theo một lộ trình tuyến tính:
+Ứng dụng có 18 menu học tập. Menu 18 là trình duyệt giáo trình HSK 3.0, được nạp vào giao diện chính bằng `menu18-hsk-course.js`.
 
-1. **Từ điển tiếng Trung (Menu 1):**
-   - **1.1 Tra cứu từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt từ bộ dữ liệu CVDICT; hỗ trợ phát âm, xem nét viết và phân tích bộ thủ/thành phần chữ. Mỗi thẻ từ có nút **`Hỏi AI về cách dùng`** bên cạnh **`Liên kết từ vựng`**, tự mở và gửi câu hỏi kèm ngữ cảnh từ đang chọn đến AI chat đa năng.
-   - **1.2 Từ vựng HSK 3.0:** Duyệt và lọc từ vựng theo cấp độ HSK, xem Pinyin và nghĩa tiếng Việt; mỗi từ đều có nút **`TRA TRONG TỪ ĐIỂN`** và nút **`Hỏi AI về cách dùng`** để mở nhanh AI chat đa năng kèm ngữ cảnh của từ đang chọn.
-   - **1.3 Ngữ pháp HSK 3.0:** Tra cứu 593 cấu trúc ngữ pháp theo đề cương CTI, lọc theo cấp độ/nhóm, xem ví dụ kèm Pinyin và bản dịch tiếng Việt, đồng thời có nút **`Hỏi AI về cách dùng`**.
-2. **Nhận diện chữ Hán bằng hình ảnh:** Trích xuất chữ Trung từ ảnh bằng OCR, tách từ gợi ý kèm Pinyin/nghĩa và hỗ trợ luyện viết/nghe phát âm.
-3. **Dịch nhanh Việt ⇄ Trung:** Tra cứu hai chiều, đối chiếu Pinyin/thanh điệu và xem chi tiết chữ Hán – Pinyin – nghĩa.
-4. **Dịch nhanh bằng giọng nói:** Nhận diện lời nói để hỗ trợ dịch Việt/Trung.
-5. **Luyện viết Việt → Trung:** Thực hành diễn đạt câu tiếng Việt sang tiếng Trung.
-6. **Luyện viết Trung → Việt:** Luyện đọc hiểu và chuyển nghĩa câu tiếng Trung.
-7. **Luyện viết Hán tự:** Thực hành viết chữ theo hướng dẫn nét trên màn hình.
-8. **Luyện đọc chữ Hán:** Hỗ trợ đọc và nghe phát âm chữ/câu tiếng Trung.
-9. **Ghép câu luyện phản xạ:** Sắp xếp thành phần để luyện tạo câu.
-10. **Luyện tập từ vựng:** Ôn và thực hành từ tiếng Trung.
-11. **Luyện số tiếng Trung:** Học và luyện cách đọc số (kèm trang độc lập tại `/luyen-so/`).
-12. **Danh sách 214 bộ thủ:** Xem chữ bộ thủ, Pinyin, nghĩa tiếng Việt, hình gợi nhớ và điều hướng lần lượt qua 214 bộ thủ.
-13. **Tài liệu lưu trữ của riêng bạn:** Khu vực quản lý tài liệu cá nhân lưu cục bộ trên trình duyệt (IndexedDB).
-14. **Dịch hình ảnh đa ngôn ngữ:** Nhận diện và hỗ trợ dịch nội dung từ ảnh.
-15. **Dịch giọng nói đa ngôn ngữ:** Hỗ trợ nhận diện lời nói và dịch.
-16. **Luyện nghe Pinyin:** Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu từ corpus âm thanh Pinyin.
-17. **Thử thách nhớ mặt chữ Hán:** Luyện ghi nhớ và nhận diện chữ Hán.
-18. **GIÁO TRÌNH HSK 3.0:** Chọn HSK 1–6 hoặc HSK 7–9. HSK 1–6 có đủ 15 bài mỗi cấp; HSK 7–9 có 45 bài. HSK 1 và HSK 2 bám thứ tự New HSK Course 1 và 2. Mỗi bài dùng chung cấu trúc 11 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết qua Menu 7, kiểm tra cuối bài và khu vực hoạt hình. HSK 1 có 300 từ; HSK 2 có 200 từ mới (ID 301–500), được đối chiếu với dữ liệu HSK 3.0 BVT. HSK 7–9 dùng 5.600 vị trí từ vựng (CTI và từ chuyên đề bổ sung có ghi nguồn), 134 cấu trúc ngữ pháp và 14 phần mỗi bài: thêm bài viết học thuật, dịch hai chiều và luyện nói so với 11 phần của HSK 1–6. Màu trong giáo trình đồng bộ với nút cấp độ ở Menu 1.2: HSK 1 màu tím; HSK 2 màu xanh ngọc. Mỗi bài bỏ khu vực video/hoạt hình; liên kết audio ngoài đặt ở phần cuối bài.
+| Menu | Chức năng |
+|---|---|
+| **1. Từ điển tiếng Trung** | **1.1** Tra từ điển Trung–Việt; **1.2** duyệt từ vựng HSK 3.0; **1.3** tra cứu ngữ pháp HSK 3.0. Các mục từ/điểm ngữ pháp có thể mở AI chat để hỏi cách dùng theo ngữ cảnh. |
+| **2. Nhận diện chữ Hán bằng hình ảnh** | Nhận diện chữ Trung từ ảnh, tách nội dung để tra cứu và luyện tập. |
+| **3. Dịch nhanh Việt ⇄ Trung** | Hỗ trợ dịch hai chiều, đối chiếu chữ Hán và Pinyin. |
+| **4. Dịch nhanh bằng giọng nói** | Nhận diện lời nói để hỗ trợ dịch Việt/Trung. |
+| **5. Luyện viết Việt → Trung** | Luyện chuyển câu tiếng Việt thành câu tiếng Trung. |
+| **6. Luyện viết Trung → Việt** | Luyện đọc hiểu và diễn đạt nghĩa tiếng Việt từ câu tiếng Trung. |
+| **7. Luyện viết Hán tự** | Luyện thứ tự nét và thao tác viết chữ Hán trên màn hình. |
+| **8. Luyện đọc chữ Hán** | Hỗ trợ đọc và nghe phát âm chữ/câu tiếng Trung. |
+| **9. Ghép câu luyện phản xạ** | Sắp xếp thành phần câu để rèn phản xạ tạo câu. |
+| **10. Luyện tập từ vựng** | Ôn tập và thực hành từ tiếng Trung. |
+| **11. Luyện số tiếng Trung** | Học và luyện cách đọc số; có trang độc lập tại `/luyen-so/`. |
+| **12. Danh sách 214 bộ thủ** | Tra cứu bộ thủ, Pinyin, nghĩa và hình gợi nhớ. |
+| **13. Tài liệu cá nhân** | Lưu trữ và quản lý tài liệu học tập cục bộ trên trình duyệt. |
+| **14. Dịch hình ảnh đa ngôn ngữ** | Nhận diện và hỗ trợ dịch văn bản từ ảnh. |
+| **15. Dịch giọng nói đa ngôn ngữ** | Nhận diện lời nói và hỗ trợ dịch đa ngôn ngữ. |
+| **16. Luyện nghe Pinyin** | Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu. |
+| **17. Thử thách nhớ mặt chữ Hán** | Luyện nhận diện và ghi nhớ chữ Hán. |
+| **18. GIÁO TRÌNH HSK 3.0** | Chọn cấp học HSK 1–6 hoặc nhóm học HSK 7–9; mở bài học, nghe ví dụ và luyện tập theo từng phần. |
 
----
+### Menu 1 — Từ điển, từ vựng và ngữ pháp
 
-## 2. Hệ thống dữ liệu HSK
+- **1.1 Tra từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt; hỗ trợ phát âm, xem thứ tự nét và phân tích thành phần chữ.
+- **1.2 Từ vựng HSK 3.0:** Lọc từ theo cấp độ, xem Pinyin, nghĩa tiếng Việt, từ loại và mở mục từ trong từ điển.
+- **1.3 Ngữ pháp HSK 3.0:** Tra cứu 593 cấu trúc, lọc theo cấp độ/nhóm, xem ví dụ và yêu cầu AI giải thích.
+- **Hỏi AI về cách dùng:** Các nút hỏi AI truyền mục từ hoặc cấu trúc đang chọn làm ngữ cảnh; người học không cần tự chép lại nội dung đó.
 
-- **Từ điển CVDICT (`data/cvdict-vi-2024-tones-122523.json`):** 122.523 mục từ điển tiếng Trung – Pinyin – nghĩa tiếng Việt, được tải riêng và lưu cache trên thiết bị qua Service Worker/IndexedDB.
-- **Từ vựng HSK 3.0 (`data/hsk-3.0-cti-2026-12-05.json`, `hsk-dictionary.js`):** Snapshot đề cương HSK 3.0 của CTI gồm 11.000 mục, phân loại theo cấp độ HSK và đối chiếu nghĩa chính xác với CVDICT. Xem chi tiết tại [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
-- **Giáo trình HSK 7–9 (`data/hsk7-9-course-lessons.json`, `content/hsk7-9/`, `menu18-hsk-course.js`):** 45 bài, 5.600 vị trí từ vựng, 134 cấu trúc ngữ pháp; dữ liệu sinh từ `content/hsk7-9/lessons/lesson-01..45.json` bằng `scripts/build_hsk7_9_course.py` và kiểm tra bằng `scripts/validate_hsk7_9_lessons.py`. Aggregate được cache lười (runtime cache) để mở bài khi offline sau lần tải đầu.
-- **Giáo trình HSK 3.0 (`data/hsk1-course-lessons.json`, `data/hsk2-course-lessons.json`, `menu18-hsk-course.js`):** HSK 1 gồm 15 bài/300 từ; HSK 2 gồm 15 bài/200 từ mới, 45 điểm ngôn ngữ được triển khai theo bài, giao diện xanh ngọc đồng bộ với màu HSK 2 ở Menu 1.2, audio phát âm và luyện viết qua Menu 7. Dữ liệu HSK 2 được precache để mở bài khi offline.
-- **Ngữ pháp HSK 3.0 (`data/hsk-grammar-3.0-cti-2026-12-10.json`, `data/menu1-grammar-593-vi.json`, `hsk-grammar-browser.js`):** Bộ dữ liệu 593 cấu trúc ngữ pháp HSK 3.0 kèm giải thích tiếng Việt, Pinyin và câu ví dụ. Xem chi tiết tại [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
+### Menu 18 — Giáo trình HSK 3.0
 
----
+**HSK 1–6:** Mỗi cấp có 15 bài học. Số vị trí từ vựng theo dữ liệu khóa học: HSK 1 — 300; HSK 2 — 200 từ mới; HSK 3 — 500; HSK 4 — 1.000; HSK 5 — 1.600; HSK 6 — 1.800.
 
-## 3. Chức năng AI
+**HSK 7–9:** Có 45 bài học, được tổ chức thành ba nhóm sư phạm trong giao diện BVT:
 
-Ứng dụng tích hợp **AI chat đa năng** (`bvt-ai-chat-widget.js`) dưới dạng khung chat nổi:
+| Nhóm giao diện | Phạm vi bài | Vị trí từ vựng |
+|---|---:|---:|
+| **C1** | Bài 1–15 | 1.868 |
+| **C2** | Bài 16–30 | 1.867 |
+| **C3** | Bài 31–45 | 1.865 |
+| **Tổng** | **45 bài** | **5.600** |
 
-- **AI chat đa năng:** Trả lời các câu hỏi tự do về tiếng Trung, từ vựng, ngữ pháp và cách diễn đạt; hỗ trợ đính kèm ảnh/tệp (tối đa 3 tệp). Lịch sử hội thoại được lưu cục bộ trên trình duyệt (`localStorage`).
-- **Hỏi AI về ngữ pháp (Menu 1.3):** Khi bấm nút `Hỏi AI về cách dùng` ở một cấu trúc ngữ pháp, ứng dụng tự động mở AI chat đa năng và điền sẵn câu hỏi kèm cấu trúc, Pinyin, nghĩa và cấp độ HSK.
-- **Hỏi AI về cách dùng từ điển (Menu 1.1):** Khi bấm nút `Hỏi AI về cách dùng` trên một thẻ từ điển, ứng dụng tự động mở AI chat đa năng và gửi ngay câu hỏi kèm chữ Hán giản thể/phồn thể, Pinyin, nghĩa và thông tin HSK của đúng mục từ đang chọn.
-- **Hỏi AI về cách dùng từ vựng (Menu 1.2):** Khi bấm nút `Hỏi AI về cách dùng` ở một từ vựng HSK, ứng dụng tự động mở AI chat đa năng và điền sẵn yêu cầu giải thích cách dùng, ngữ cảnh thực tế, lỗi thường gặp, câu ví dụ kèm Pinyin/nghĩa và phân biệt từ gần nghĩa (nếu có) dựa trên đúng bản ghi từ vựng đang chọn.
+**Lưu ý về cấp độ:** Đề cương CTI trình bày HSK 7–9 như một nhóm năng lực chung. C1, C2 và C3 là cách BVT chia nội dung thành ba chặng học tập, không phải ba cấp độ HSK chính thức độc lập.
 
-**Cấu hình & bảo mật AI:**
-- Yêu cầu AI được gửi qua Cloudflare Worker (`bvt-ai-chat-worker.js`) để giữ API key ở phía máy chủ, tuyệt đối không đưa API key, token hay mật khẩu xuống mã nguồn trình duyệt.
-- Không gửi thông tin nhạy cảm hoặc dữ liệu cá nhân quan trọng vào khung chat AI.
+Mỗi bài HSK 7–9 có 14 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết, kiểm tra, audio bài học, bài viết học thuật, dịch hai chiều và luyện nói. Từ bổ sung ngoài danh sách CTI được ghi nguồn trong dữ liệu biên soạn; không được gắn nhãn là từ chính thức của CTI.
 
 ---
 
-## 4. Hướng dẫn sử dụng
+## 2. Dữ liệu và cấu trúc nội dung
 
-1. Mở website [https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/](https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/) bằng trình duyệt trên máy tính, máy tính bảng hoặc điện thoại.
-2. **Cài đặt PWA (tùy chọn):**
-   - Trên iPhone/iPad (Safari): chọn **Chia sẻ → Thêm vào Màn hình chính**.
-   - Trên Android (Chrome): chọn **Cài đặt ứng dụng** hoặc **Thêm vào màn hình chính**.
-3. **Tra cứu & học tập:**
-   - Chọn **Menu 1** để tra từ điển (1.1), duyệt từ vựng HSK 3.0 (1.2) hoặc tra 593 cấu trúc ngữ pháp HSK 3.0 (1.3).
-   - Tại Menu 1.1, bấm **`Hỏi AI về cách dùng`** ngay cạnh **`Liên kết từ vựng`** trên thẻ từ để gửi câu hỏi trực tiếp đến AI chat đa năng.
-   - Tại Menu 1.2, bấm **`TRA TRONG TỪ ĐIỂN`** để xem chi tiết từ trong từ điển, hoặc bấm **`Hỏi AI về cách dùng`** để mở AI chat đa năng với ngữ cảnh của từ đó.
-   - Tại Menu 1.3, bấm **`Hỏi AI về cách dùng`** để hỏi AI về cấu trúc ngữ pháp đang xem.
-   - Chọn các menu 2–17 để nhận diện ảnh OCR, dịch nhanh, luyện viết, luyện đọc, nghe Pinyin hoặc quản lý tài liệu cá nhân.
+### Từ điển CVDICT
+
+- Tệp: `data/cvdict-vi-2024-tones-122523.json`
+- Quy mô đóng gói: 122.523 mục từ Trung–Việt.
+- Dùng để tra cứu và đối chiếu nghĩa tiếng Việt cho từ vựng HSK.
+- Nghĩa chỉ được ghép khi chữ Hán và Pinyin đạt điều kiện đối chiếu; không tự suy đoán nghĩa cho mục không khớp chắc chắn.
+
+### Từ vựng HSK 3.0
+
+- Tệp nguồn: `data/hsk-3.0-cti-2026-12-05.json`.
+- Snapshot đề cương CTI gồm 11.000 mục: HSK 1 — 300; HSK 2 — 200; HSK 3 — 500; HSK 4 — 1.000; HSK 5 — 1.600; HSK 6 — 1.800; HSK 7–9 — 5.600.
+- Runtime tra cứu: `hsk-dictionary.js`.
+- Quy tắc thu thập và đối chiếu: [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
+
+### Ngữ pháp HSK 3.0
+
+- Dữ liệu CTI: `data/hsk-grammar-3.0-cti-2026-12-10.json`.
+- Bản hiển thị/giải thích tiếng Việt: `data/menu1-grammar-593-vi.json`.
+- Runtime: `hsk-grammar-browser.js`; CSS: `hsk-grammar-browser.css`.
+- Tổng cộng 593 cấu trúc: HSK 1 — 70; HSK 2 — 78; HSK 3 — 96; HSK 4 — 95; HSK 5 — 70; HSK 6 — 50; HSK 7–9 — 134.
+- CTI không cung cấp bản dịch tiếng Việt cho các cấu trúc này trong dữ liệu nguồn; phần giải thích tiếng Việt là nội dung biên soạn bổ sung, không phải nguyên văn của CTI.
+- Chi tiết nguồn và quy tắc phân nhóm: [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
+
+### Dữ liệu giáo trình
+
+- HSK 1–6: `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json`.
+- HSK 7–9: dữ liệu tổng hợp `data/hsk7-9-course-lessons.json`; nội dung nguồn/biên soạn nằm trong `content/hsk7-9/`.
+- Runtime Menu 18: `menu18-hsk-course.js`.
+- Công cụ tạo và kiểm tra dữ liệu HSK 7–9: `scripts/build_hsk7_9_course.py`, `scripts/validate_hsk7_9_lessons.py`.
+- Dữ liệu HSK 7–9 được kiểm tra theo 45 bài, 5.600 vị trí từ vựng và 134 ID ngữ pháp. Báo cáo hiệu đính ngày 19/12/2026: [content/hsk7-9/QA-REPORT-2026-12-19.md](content/hsk7-9/QA-REPORT-2026-12-19.md).
 
 ---
 
-## 5. Hướng dẫn chạy dự án cục bộ & kiểm thử
+## 3. AI và xử lý nội dung
 
-Dự án là ứng dụng web tĩnh thuần HTML/CSS/JavaScript, **không có `package.json`, không sử dụng `npm install` hay bundler build riêng**.
+- Giao diện AI chat: `bvt-ai-chat-widget.js`.
+- Worker xử lý yêu cầu AI: `bvt-ai-chat-worker.js`.
+- Cấu hình triển khai Worker: `wrangler.toml`.
+- Khóa API và bí mật dịch vụ phải được lưu ở môi trường máy chủ, không đưa vào JavaScript chạy trên trình duyệt.
+- Các tính năng nhận diện ảnh/giọng nói sử dụng worker hoặc API được cấu hình riêng, gồm `ocr-worker.js`, `asr-worker.js`, `asr-voice-worker.js` và các biến thể Cloudflare Worker tương ứng.
 
-### Chạy cục bộ
+Không gửi mật khẩu, token, khóa API hoặc dữ liệu cá nhân nhạy cảm vào nội dung học tập/AI chat. Khi thay đổi cấu hình dịch vụ, cần giữ nguyên giới hạn bảo mật và quyền truy cập hiện có.
 
-Cần **Python 3** để phục vụ ứng dụng qua HTTP (Service Worker/PWA không hoạt động nếu mở trực tiếp bằng `file://`):
+---
+
+## 4. Nguồn dữ liệu, tài liệu tham khảo và ghi công
+
+Thông tin nguồn và giấy phép được lưu trong repository thay vì hiển thị thành một khối dài ở chân trang website.
+
+### Từ điển và dữ liệu ngôn ngữ
+
+- **CVDICT Chinese–Vietnamese:** Dữ liệu từ điển được ghi nhận từ các đóng góp CVDICT/CC-CEDICT; repository tham chiếu: <https://github.com/ph0ngp/CVDICT>. Bộ dữ liệu đóng gói sử dụng các mục trong term bank của kho yomilens-dictionaries. Giấy phép dữ liệu: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+- **HSK 3.0 — Chinese Testing International (CTI):** Trang đề cương chính thức <https://www.chinesetest.cn/syllabus>. Snapshot từ vựng ngày 05/12/2026 được lấy qua API `POST https://www.chinesetest.cn/api/hsk/outline/glossaryPage`. Dữ liệu ngữ pháp tham chiếu đề cương HSK 3.0 công bố tháng 11/2025, có hiệu lực từ tháng 07/2026.
+- **Đối chiếu ngữ pháp:** Bảng CSV tham chiếu <https://raw.githubusercontent.com/ofou/hsk/main/语法.csv>; được dùng để đối chiếu cấu trúc, không thay thế đề cương CTI.
+- **Từ bổ sung HSK 7–9:** Nguồn được ghi trong `content/hsk7-9/extra-vocabulary.json`, gồm 《现代汉语词典》第 7 版 (商务印书馆, 2016), 《现代汉语规范词典》第 3 版 (外语教学与研究出版社, 2014) và [术语在线 — TERMONLINE](https://www.termonline.cn). CVDICT được dùng để đối chiếu nghĩa tiếng Việt, không phải nguồn xác nhận cấp độ CTI.
+- **Tham khảo giáo trình HSK 1–2:** New HSK Course 1 và New HSK Course 2 trên Bdemy; trang tham khảo <https://bdemy.co/library/new-hsk-course-1-textbook/read>. Nội dung giải thích tiếng Việt, ví dụ, hội thoại và hoạt động luyện tập trong ứng dụng được biên soạn cho BVT. Ứng dụng không rehost hoặc sao chép toàn bộ sách có bản quyền.
+
+### Thư viện, dữ liệu âm thanh và công cụ chữ Hán
+
+- **Hanzi Writer:** <https://github.com/chanind/hanzi-writer>.
+- **Hanzi Writer Data:** <https://github.com/chanind/hanzi-writer-data>.
+- **Make Me a Hanzi:** <https://github.com/skishore/makemeahanzi>; dữ liệu có liên quan đến Arphic Public License. Một số chữ hiếm có thể không có dữ liệu nét; website có liên kết dự phòng tới <https://bishun.net/>.
+- **Âm thanh Pinyin:** Bộ dữ liệu <https://github.com/hugolpz/audio-cmn>, khóa nguồn `f759a0f18f27690742957619e1248ed91e9b3f2c`, thư mục nhập `24k-abr/syllabs`; ghi công người đọc Chen Wang. Giấy phép: Creative Commons Attribution-ShareAlike (CC BY-SA). Chi tiết được lưu trong [audio/pinyin/ATTRIBUTION.txt](audio/pinyin/ATTRIBUTION.txt).
+- **Thư viện JavaScript bên thứ ba:** Một số thư viện được tải từ CDN; giấy phép phụ thuộc từng dự án và phiên bản. Xem [LICENSES.txt](LICENSES.txt) cùng thông báo trong repository nguồn.
+
+Các thông báo ghi công và giấy phép của dữ liệu/thư viện bên thứ ba phải được giữ khi cập nhật hoặc đóng gói lại tài nguyên.
+
+---
+
+## 5. Chạy dự án cục bộ
+
+Dự án là ứng dụng HTML/CSS/JavaScript tĩnh, không sử dụng bundler build riêng và không cần `npm install`.
+
+### Khởi chạy
+
+Cần Python 3 để chạy qua HTTP; Service Worker/PWA không hoạt động đầy đủ khi mở trực tiếp bằng `file://`.
 
 ```bash
 git clone https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt.git
@@ -95,57 +153,85 @@ cd hoc-tieng-trung-bvt
 python3 -m http.server 8000
 ```
 
-Sau đó mở trình duyệt tại: <http://localhost:8000/>
+Mở <http://localhost:8000/>.
 
 ### Kiểm thử
 
-Cần **Node.js 22 trở lên** (sử dụng module `node:test` tích hợp sẵn):
+Cần Node.js 22 trở lên:
 
 ```bash
 node --test qa-tests/*.test.cjs
 ```
 
-Kiểm tra cú pháp các file JavaScript và script Python:
+Kiểm tra cú pháp JavaScript và script Python:
 
 ```bash
-node --check hsk-dictionary.js hsk-grammar-browser.js sw.js bvt-ai-chat-widget.js
-python3 -m py_compile tools/*.py
+node --check hsk-dictionary.js
+node --check hsk-grammar-browser.js
+node --check menu18-hsk-course.js
+node --check bvt-ai-chat-widget.js
+node --check sw.js
+python3 -m py_compile scripts/*.py tools/*.py
+git diff --check
 ```
+
+Kiểm tra riêng dữ liệu khóa học HSK 7–9:
+
+```bash
+python3 scripts/validate_hsk7_9_lessons.py
+```
+
+Workflow triển khai cài `pypinyin` và chạy `scripts/build_hsk_grammar.py` để bổ sung Pinyin cho dữ liệu ngữ pháp trước khi đóng gói.
 
 ---
 
-## 6. Cấu trúc thư mục
+## 6. Cấu trúc repository
 
 | Đường dẫn | Vai trò |
 |---|---|
-| `index.html` | Điểm vào chính của ứng dụng (giao diện 18 menu và logic trình duyệt). |
-| `hsk-dictionary.js` | Bộ duyệt, lọc và hiển thị từ vựng HSK 3.0 tại Menu 1.2 (kèm nút tra từ điển và Hỏi AI). |
-| `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Bộ duyệt và lọc 593 cấu trúc ngữ pháp HSK 3.0 tại Menu 1.3. |
-| `menu18-hsk-course.js` | Runtime cho giao diện cấp độ HSK 1–2 và các bài học Menu 18 – GIÁO TRÌNH HSK 3.0. |
-| `menu3-pinyin-fix-v42.10.24.js` | Runtime hỗ trợ Menu 3 (dịch nhanh và Pinyin; giữ nguyên mã định danh tệp riêng). |
-| `bvt-ai-chat-widget.js` | Widget AI chat đa năng trên trình duyệt. |
-| `bvt-ai-chat-worker.js`, `wrangler.toml` | Cloudflare Worker xử lý yêu cầu AI ở phía máy chủ. |
-| `data/` | Chứa các bộ dữ liệu JSON (CVDICT, từ vựng HSK 3.0, ngữ pháp HSK 3.0). |
-| `audio/pinyin/` | Corpus âm thanh Pinyin (kèm `ATTRIBUTION.txt`). |
-| `luyen-so/index.html` | Trang luyện số tiếng Trung độc lập xuất bản tại `/luyen-so/`. |
-| `sw.js`, `manifest.webmanifest` | Service Worker và cấu hình PWA. |
-| `qa-tests/` | Bộ kiểm thử hồi quy Node.js (`*.test.cjs`). |
-| `tools/`, `scripts/` | Các script Python hỗ trợ kiểm tra, đóng gói và xử lý dữ liệu. |
-| `.github/workflows/` | Cấu hình GitHub Actions kiểm thử và triển khai GitHub Pages. |
+| `index.html` | Trang chính, giao diện và các runtime nội tuyến của ứng dụng. |
+| `hsk-dictionary.js` | Tra cứu, lọc và hiển thị từ vựng HSK 3.0 tại Menu 1.2. |
+| `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Trình duyệt 593 cấu trúc ngữ pháp HSK 3.0 tại Menu 1.3. |
+| `menu18-hsk-course.js` | Runtime cho Menu 18 — GIÁO TRÌNH HSK 3.0. |
+| `data/` | Dữ liệu từ điển, từ vựng HSK, ngữ pháp và các bộ JSON bài học. |
+| `content/hsk7-9/` | Dữ liệu nguồn, phân bổ từ/grammar, nguồn từ bổ sung, ghi chú Pinyin và các bài HSK 7–9. |
+| `audio/pinyin/` | Corpus âm thanh Pinyin và tệp ghi công nguồn. |
+| `luyen-so/` | Trang luyện số tiếng Trung độc lập. |
+| `bvt-ai-chat-widget.js`, `bvt-ai-chat-worker.js` | Giao diện AI chat và Worker phía máy chủ. |
+| `asr-*.js`, `ocr-worker.js` | Các worker nhận diện giọng nói và hình ảnh. |
+| `sw.js`, `manifest.webmanifest` | Service Worker, cache offline và cấu hình PWA. |
+| `qa-tests/` | Bộ kiểm thử hồi quy Node.js. |
+| `scripts/`, `tools/` | Script tạo, kiểm tra và hỗ trợ xử lý dữ liệu/mã nguồn. |
+| `.github/workflows/` | GitHub Actions kiểm thử, đóng gói và triển khai GitHub Pages. |
+| `docs/`, `QA/`, `QA-REPORTS/` | Tài liệu dữ liệu, quyết định dự án và báo cáo kiểm thử. |
+| `LICENSES.txt` | Ghi chú giấy phép và nguồn tham chiếu của tài nguyên bên thứ ba. |
 
 ---
 
-## 7. Triển khai
+## 7. Đóng gói và triển khai
 
-Ứng dụng được triển khai tự động lên **GitHub Pages** từ nhánh `main` thông qua workflow `.github/workflows/deploy-pages.yml`:
-- Tạo dữ liệu ngữ pháp HSK có chú thích Pinyin bằng `scripts/build_hsk_grammar.py`.
-- Đóng gói các tệp tĩnh (`index.html`, `*.js`, `*.css`, `data/`, `audio/`, `luyen-so/`, `manifest.webmanifest`, `sw.js`, `robots.txt`, `sitemap.xml`, biểu tượng và `assets/`) vào thư mục `site/`.
-- Upload artifact và triển khai bằng `actions/upload-pages-artifact` và `actions/deploy-pages`.
+Website được triển khai tự động lên GitHub Pages từ nhánh `main` qua workflow `.github/workflows/deploy-pages.yml`.
+
+Quy trình chính:
+
+1. Checkout mã nguồn và thiết lập Node.js 22/Python 3.12.
+2. Tạo Pinyin chú thích cho dữ liệu ngữ pháp HSK 3.0 và kiểm tra đủ 593 bản ghi.
+3. Chạy các kiểm thử hồi quy cho Menu 18, HSK 1–6 và dữ liệu khóa học.
+4. Đóng gói trang chính, JavaScript/CSS, dữ liệu JSON, âm thanh Pinyin, trang luyện số, biểu tượng và tệp PWA vào thư mục `site/`.
+5. Tạo `build-info.json` chứa commit SHA và nhãn phát hành V43.0.
+6. Upload artifact và triển khai bằng GitHub Pages.
+
+Phiên bản phát hành của ứng dụng vẫn là **V43.0**; thay đổi cache hoặc chuỗi truy vấn tài nguyên không tạo phiên bản sản phẩm mới.
 
 ---
 
-## 8. Lưu ý và đóng góp
+## 8. Quy tắc bảo trì
 
-- Không sửa đổi trực tiếp cấu trúc dữ liệu JSON trong `data/` hoặc đổi ID bản ghi nếu không có yêu cầu rõ ràng.
-- Không đưa API key, token, mật khẩu hoặc thông tin bí mật vào mã nguồn frontend hay tài liệu.
-- Trước khi gửi thay đổi, hãy chạy `node --test qa-tests/*.test.cjs` và `git diff --check` để đảm bảo không phát sinh lỗi hồi quy và không thay đổi định dạng line ending (LF).
+- Giữ nguyên nhãn phiên bản phát hành **V43.0** trừ khi có yêu cầu phát hành phiên bản mới.
+- Không đổi ID, số lượng hoặc nội dung dữ liệu JSON trong `data/` khi chưa có yêu cầu và kiểm tra đối chiếu.
+- Với dữ liệu CTI, phân biệt rõ nội dung nguồn chính thức với bản dịch/giải thích và nội dung bổ sung do BVT biên soạn.
+- Không chia HSK 7–9 thành ba cấp độ chính thức riêng; C1/C2/C3 chỉ là cách chia sư phạm của giao diện BVT.
+- Không xóa thông báo giấy phép hoặc ghi công của CVDICT, dữ liệu âm thanh Pinyin, Hanzi Writer hay tài nguyên bên thứ ba.
+- Không đưa API key, token, mật khẩu hoặc bí mật dịch vụ vào mã nguồn frontend, README, log hoặc commit.
+- Trước khi gửi thay đổi, chạy `node --test qa-tests/*.test.cjs`, các validator liên quan và `git diff --check`.
+- Khi thay đổi HTML/JavaScript được cache, cập nhật chuỗi truy vấn tài nguyên hoặc namespace cache Service Worker để trình duyệt nhận đúng bản mới.

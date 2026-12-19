@@ -109,13 +109,16 @@ test('Menu 3 uses the existing server route and preserves long-text boundaries',
  assert.ok(chunks.some(chunk=>chunk.text.includes('\n\n')||chunk.separator.includes('\n\n')));
 });
 
-test('Footer clock is centered, enlarged and red without changing release version',()=>{
- assert.ok(html.includes('bvt-footer-clock-main'));
- assert.match(html,/#app-footer-meta #bvt-clock-time[\s\S]*?font-size:clamp\(27px/);
- assert.match(html,/#app-footer-meta #bvt-clock-date[\s\S]*?font-size:clamp\(20px/);
- assert.ok(html.includes('HỌC TIẾNG TRUNG · Phiên bản V43.0'));
- assert.ok(html.includes('color:#dc2626!important'));
-});
+test('Footer contains only the author credit and no duplicate version, clock, visit counters or source notes',()=>{
+ const footer=html.split('<footer class="app-footer-meta" id="app-footer-meta">')[1]?.split('</footer>')[0]||'';
+ assert.ok(footer.includes('CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH'));
+ assert.equal((footer.match(/<div\b/g)||[]).length,1);
+ for(const marker of ['Phiên bản V43.0','bvt-clock-time','bvt-clock-date','local-visit-stats','Thống kê này chỉ đếm lượt mở','Nguồn: CVDICT','Thứ tự nét chữ:','Giáo trình HSK 1 và HSK 2']) assert.ok(!footer.includes(marker),marker+' must not appear in the footer');
+ assert.ok(!html.includes('bvt-v4273-header-clock'));
+ assert.ok(!html.includes('initLocalVisitStats'));
+ assert.ok(!html.includes('HSK 7–9 — HSK 3.0 xếp 7–9 thành một nhóm năng lực chung'));
+ assert.ok(html.includes('<title>HỌC TIẾNG TRUNG BVT-V43.0</title>'));
+});;
 
 test('The banner still has two flags and the app version is unchanged',()=>{
  assert.equal((html.match(/class="brand-flag"/g)||[]).length,2);

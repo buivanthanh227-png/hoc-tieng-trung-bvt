@@ -101,14 +101,14 @@ test('HSK 1-6 keep the Menu 1.2 palette and Menu 1.2 stays indigo for 7-9', () =
   assert.notEqual(GROUP_PALETTE['9'].main, dictColors['二级'], 'C3 must not reuse the HSK 2 teal');
 });
 
-test('Group labels stay in C1/C2/C3 while one BVT pedagogical note is placed in the global footer', () => {
+test('Group labels stay in C1/C2/C3 without explanatory copy in the global footer', () => {
   assert.ok(script.includes("'7':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a',total:1868,totalLessons:15,range:[1,15],code:'C1',sourceLevel:'7-9'}"));
   assert.ok(script.includes("'8':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a',total:1867,totalLessons:15,range:[16,30],code:'C2',sourceLevel:'7-9'}"));
   assert.ok(script.includes("'9':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219a',total:1865,totalLessons:15,range:[31,45],code:'C3',sourceLevel:'7-9'}"));
   assert.ok(script.includes("'HSK 7–9 · '+config.code"), 'group labels keep the HSK 7–9 prefix');
-  assert.ok(script.includes("hsk79Notice.textContent='HSK 7–9 — HSK 3.0 xếp 7–9 thành một nhóm năng lực chung; ba cấp này là cách chia sư phạm của BVT, không phải cấp độ chính thức.'"));
-  assert.ok(script.includes("appFooter.insertBefore(hsk79Notice,appFooter.firstChild)"), 'the single note is inserted at the top of the global footer near source/credit information');
-  assert.ok(script.includes("!appFooter.querySelector('#bvt-hsk79-pedagogical-note')"), 'the footer insertion must prevent duplicates');
-  assert.ok(script.includes("#bvt-hsk79-pedagogical-note{"), 'the footer note has responsive full-width styling');
-  assert.ok(!script.includes("list.innerHTML=(config.sourceLevel?'<p class=\"course-group-note\""), 'the notice must no longer render inside C1/C2/C3 lesson lists');
+  assert.ok(!script.includes('hsk79Notice'));
+  assert.ok(!script.includes('bvt-hsk79-pedagogical-note'));
+  assert.ok(!script.includes('không phải cấp độ chính thức'));
+  assert.ok(!script.includes('appFooter.insertBefore'));
+  assert.ok(!script.includes('#bvt-hsk79-pedagogical-note{'));
 });
