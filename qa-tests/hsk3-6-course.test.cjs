@@ -66,7 +66,7 @@ test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 d
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
   const expectedAssets = [
     './data/hsk3-course-lessons.json?v=hsk3-course-20261218-remediation-a',
-    './data/hsk4-course-lessons.json?v=hsk4-course-20261218-remediation-a',
+    './data/hsk4-course-lessons.json?v=hsk4-course-20261219-audit-remediation-a',
     './data/hsk5-course-lessons.json?v=hsk5-course-20261219b',
     './data/hsk6-course-lessons.json?v=hsk6-course-20261219b'
   ];
@@ -226,6 +226,94 @@ test('HSK5-6 grammar maps to canonical Menu 1.3 IDs with distinct level progress
         assert.ok(correct, 'Grammar quiz answer is not in lesson '+lesson.n);
         assert.equal(question[5][question[2]], correct.py);
       }
+    }
+  }
+});
+
+test('HSK 4 vocabulary is learner-facing and free of dictionary artifacts', () => {
+  const words = courses[4].lessons.flatMap(lesson => lesson.words);
+  assert.equal(words.length, 1000);
+  assert.equal(new Set(words.map(word => String(word[0]))).size, 1000);
+  for (const [id, hanzi, pinyin, meaning] of words) {
+    assert.ok(id && hanzi && pinyin && meaning, 'Incomplete HSK4 word record: '+id);
+    assert.doesNotMatch(String(hanzi), /\d$/, 'HSK4 headword contains a numeric suffix: '+hanzi);
+    assert.ok(!String(meaning).startsWith('·'), 'HSK4 meaning starts with a dictionary bullet: '+hanzi);
+    assert.ok(!/chưa có mục khớp|viết tắt của|biến thể|LT:|Lượng từ:|\||\[[a-z0-9 ]+\]/i.test(meaning),
+      'Raw dictionary artifact in HSK4 word '+hanzi+': '+meaning);
+  }
+});
+
+test('HSK 4 writing characters are clean and Pinyin matches the lesson word', () => {
+  for (const lesson of courses[4].lessons) {
+    assert.equal(lesson.writing.length, lesson.writingPinyin.length);
+    const byHanzi = new Map(lesson.words.map(word => [word[1], word[2]]));
+    for (let i = 0; i < lesson.writing.length; i++) {
+      const character = lesson.writing[i];
+      assert.doesNotMatch(String(character), /\d$/, 'HSK4 writing id has a numeric suffix in lesson '+lesson.n);
+      if (byHanzi.has(character)) assert.equal(lesson.writingPinyin[i], byHanzi.get(character),
+        'HSK4 writing Pinyin must match word Pinyin for '+character+' in lesson '+lesson.n);
+    }
+  }
+});
+
+test('HSK 4 grammar examples carry Vietnamese translations and recall mirrors them', () => {
+  const grammar = courses[4].lessons.flatMap(lesson => lesson.grammar);
+  assert.equal(grammar.length, 105);
+  assert.equal(new Set(grammar.map(item => item.zh)).size, 95);
+  const banned = ['这项工作无论大小都要认真。','我们一边走一边讨论。','你先看一看再决定。',
+    '今天也得完成，不完成也得完成。','这部电影感人极了。'];
+  for (const item of grammar) {
+    assert.ok(item.vi && item.vi.length > 8, 'HSK4 grammar needs a sentence translation: '+item.zh);
+    assert.notEqual(item.vi, item.title, 'HSK4 grammar vi must translate the example, not repeat the label');
+    assert.ok(!banned.includes(item.zh), 'HSK4 grammar example does not match its structure: '+item.title);
+  }
+  for (const lesson of courses[4].lessons) {
+    for (let i = 0; i < lesson.recall.length; i++) {
+      assert.equal(lesson.recall[i][0], lesson.grammar[i].vi, 'Recall prompt must be the Vietnamese meaning');
+      assert.equal(lesson.recall[i][1], lesson.grammar[i].zh, 'Recall answer must be the grammar example');
+    }
+  }
+});
+
+test('HSK 4 dialogues, listening and quiz questions are lesson-specific', () => {
+  const course = courses[4];
+  for (let slot = 0; slot < 3; slot++) {
+    const texts = course.lessons.map(lesson => lesson.dialogues[slot].lines.map(line => line[1]).join(' '));
+    assert.equal(new Set(texts).size, 15, 'HSK4 dialogue '+(slot+1)+' is reused across lessons');
+  }
+  const listening = course.lessons.map(lesson => lesson.listening.zh);
+  assert.equal(new Set(listening).size, 15, 'HSK4 listening passages must be lesson-specific');
+  const listenAnswers = [0,0,0];
+  for (const lesson of course.lessons) {
+    assert.equal(lesson.listening.options.length, 3);
+    assert.ok(lesson.listening.answer >= 0 && lesson.listening.answer < 3);
+    listenAnswers[lesson.listening.answer]++;
+  }
+  assert.deepEqual(listenAnswers, [5,5,5], 'HSK4 listening answers must be balanced');
+  for (const qi of [2,3,4]) {
+    const questions = course.lessons.map(lesson => JSON.stringify(lesson.quiz[qi]));
+    assert.equal(new Set(questions).size, 15, 'HSK4 quiz question '+(qi+1)+' is reused across lessons');
+  }
+  const positions = [0,0,0];
+  for (const lesson of course.lessons) {
+    assert.equal(lesson.quiz.length, 5);
+    for (const q of lesson.quiz) {
+      assert.equal(q[1].length, 3);
+      assert.ok(q[2] >= 0 && q[2] < 3);
+      positions[q[2]]++;
+    }
+  }
+  assert.deepEqual(positions, [25,25,25], 'HSK4 quiz answers must be balanced');
+});
+
+test('HSK 4 pronunciation examples are real sentences that use the headword', () => {
+  const meta = /请先读|注意.*声调和词义|学会.*以后，试着用它表达/;
+  for (const lesson of courses[4].lessons) {
+    assert.equal(lesson.pronunciation.length, 3);
+    for (const item of lesson.pronunciation) {
+      assert.ok(String(item[2]).includes(String(item[0])), 'Pronunciation example must use '+item[0]);
+      assert.doesNotMatch(String(item[2]), meta, 'Pronunciation example is still a meta instruction');
+      assert.ok(item[4] && item[4].length > 5, 'Pronunciation example needs a Vietnamese translation');
     }
   }
 });
