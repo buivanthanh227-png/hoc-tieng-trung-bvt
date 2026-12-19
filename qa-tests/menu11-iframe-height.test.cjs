@@ -60,11 +60,20 @@ test('Menu 11 uses compact mode cards and reduced workspace sizing for common vi
   assert.match(compactStyle, /@media \(max-height: 740px\) and \(max-width: 620px\)/);
   assert.match(compactStyle, /\.display-card \{ min-height: 128px/);
   assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?\.display-card \{ min-height: 100px/);
-  assert.match(compactStyle, /@media \(max-width: 620px\)[\s\S]*?\.app-header \{ min-height: 50px;[^}]*flex-direction: row/);
+  assert.doesNotMatch(compactStyle, /\.app-header|\.title-row|\.brand-logo|^\s*h1\s*\{/m);
 });
 
 
 test('Menu 11 no longer displays the author-credit line in the top-right header', () => {
   assert.doesNotMatch(embedded, /class="credit"|CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH/);
   assert.doesNotMatch(standalone, /class="credit"|CÔNG CỤ ĐƯỢC PHÁT TRIỂN TỪ Ý TƯỞNG CỦA BÙI VĂN THANH/);
+});
+
+
+test('Menu 11 removes the intro line and internal logo/title header', () => {
+  const menu11 = html.split('<section id="panel-number"')[1]?.split('</section>')[0] || '';
+  assert.ok(menu11, 'Menu 11 section exists');
+  assert.doesNotMatch(menu11, /Đọc số từ 0 đến 999\.999, luyện thứ tự, ngẫu nhiên, kiểm tra, năm sinh và số điện thoại/);
+  assert.doesNotMatch(embedded, /class="app-header"|class="title-row"|class="brand-logo"|<h1\b|>中<\/div>/);
+  assert.doesNotMatch(standalone, /class="app-header"|class="title-row"|class="brand-logo"|<h1\b|>中<\/div>/);
 });
