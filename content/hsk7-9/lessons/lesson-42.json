@@ -1,0 +1,380 @@
+{
+ "n": 42,
+ "phase": 3,
+ "title": "如何建立有说服力的学术论证",
+ "vi": "Xây dựng lập luận học thuật có sức thuyết phục",
+ "theme": "Luận điểm · luận cứ · bằng chứng · phản biện · ngụy biện · thiên kiến",
+ "domains": [
+  "学术",
+  "辩论",
+  "表达"
+ ],
+ "keyWords": [
+  "中心论点",
+  "论据",
+  "逻辑谬误",
+  "反例",
+  "归纳推理",
+  "批判性思维"
+ ],
+ "grammarIds": [
+  586,
+  587
+ ],
+ "vocabularyIds": [
+  "9774",
+  "9778",
+  "9782",
+  "9793",
+  "9795",
+  "9797",
+  "9798",
+  "9802",
+  "9806",
+  "9814",
+  "9818",
+  "9849",
+  "9850",
+  "9863",
+  "9872",
+  "9887",
+  "9896",
+  "9897",
+  "9923",
+  "9934",
+  "9977",
+  "9997",
+  "10058",
+  "10069",
+  "10077",
+  "10098",
+  "10117",
+  "10121",
+  "10176",
+  "10183",
+  "10195",
+  "10203",
+  "10207",
+  "10217",
+  "10218",
+  "10223",
+  "10226",
+  "10233",
+  "10239",
+  "10275",
+  "10278",
+  "10289",
+  "10293",
+  "10355"
+ ],
+ "goals": [
+  "Xác định luận điểm trung tâm, luận cứ và mối liên hệ giữa chúng.",
+  "Nhận diện bốn ngụy biện phổ biến trong văn học thuật.",
+  "Dùng câu đệ tiến nhiều tầng và trình tự thời gian để trình bày quy trình lập luận.",
+  "Viết 240–290 chữ đoạn lập luận có luận điểm, hai luận cứ và một phản biện.",
+  "Phản biện một lập luận mẫu và chỉ ra chỗ cần sửa."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“论”",
+   "note": "论 đọc lùn trong 论文、论证、结论 (luận văn, lập luận, kết luận); đọc lún trong 《论语》 (Luận ngữ). Câu dưới đây dùng cả hai âm.",
+   "zh": "《论语》的“论”读 lún，论文的“论”读 lùn。",
+   "vi": "Chữ “luận” trong Luận ngữ đọc lún, trong luận văn đọc lùn."
+  },
+  {
+   "term": "多音字“据”",
+   "note": "据 đọc jù trong 论据、证据、数据 (luận cứ, chứng cứ, dữ liệu); đọc jū trong 拮据 (túng thiếu). Câu dưới đây dùng jù.",
+   "zh": "论据要可靠，不能凭空编。",
+   "vi": "Luận cứ phải đáng tin, không thể bịa từ hư không."
+  },
+  {
+   "term": "轻声“东西”",
+   "note": "东西 đọc dōngxi (âm nhẹ) khi nghĩa “đồ vật”; đọc dōngxī khi chỉ hướng đông tây. Câu dưới đây dùng dōngxi.",
+   "zh": "论证不是堆东西，而是建立联系。",
+   "vi": "Lập luận không phải chất đống đồ vật, mà là thiết lập mối liên hệ."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "论文答辩预演：这个结论站得住吗",
+   "lines": [
+    [
+     "学生",
+     "我的结论是：短视频导致大学生睡眠不足。",
+     "Kết luận của em là: video ngắn gây thiếu ngủ ở sinh viên."
+    ],
+    [
+     "导师",
+     "你的证据是什么？",
+     "Bằng chứng của em là gì?"
+    ],
+    [
+     "学生",
+     "问卷显示，使用时间越长，睡眠越短。",
+     "Bảng hỏi cho thấy thời gian dùng càng dài, giấc ngủ càng ngắn."
+    ],
+    [
+     "导师",
+     "这是相关，不是因果。不但相关不等于因果，而且可能存在第三因素，甚至因果方向相反。",
+     "Đây là tương quan, không phải nhân quả. Không những tương quan không bằng nhân quả, mà còn có thể có yếu tố thứ ba, thậm chí chiều nhân quả ngược lại."
+    ],
+    [
+     "学生",
+     "那怎么补？",
+     "Vậy bổ sung thế nào?"
+    ],
+    [
+     "导师",
+     "先排除干扰变量，再找时间顺序证据。",
+     "Trước hết loại trừ biến gây nhiễu, rồi tìm chứng cứ về trình tự thời gian."
+    ],
+    [
+     "学生",
+     "我加一组纵向数据。",
+     "Em thêm một bộ dữ liệu theo chiều dọc."
+    ]
+   ]
+  },
+  {
+   "title": "读书会：这段话哪里有问题",
+   "lines": [
+    [
+     "主持人",
+     "作者说：很多成功人士都早起，所以早起能成功。",
+     "Tác giả nói: nhiều người thành công đều dậy sớm, vậy dậy sớm sẽ thành công."
+    ],
+    [
+     "成员甲",
+     "这是以偏概全。",
+     "Đây là khái quát vội vàng."
+    ],
+    [
+     "成员乙",
+     "还是幸存者偏差，失败者没人采访。",
+     "Còn là thiên lệch người sống sót, người thất bại không ai phỏng vấn."
+    ],
+    [
+     "主持人",
+     "还有吗？",
+     "Còn gì nữa không?"
+    ],
+    [
+     "成员甲",
+     "不但样本有偏，而且把相关当因果，甚至忽略了家庭背景。",
+     "Không những mẫu bị lệch, mà còn lấy tương quan làm nhân quả, thậm chí bỏ qua hoàn cảnh gia đình."
+    ],
+    [
+     "主持人",
+     "那我们怎么改写？",
+     "Vậy viết lại thế nào?"
+    ],
+    [
+     "成员乙",
+     "改成：在控制背景变量后，早起与效率呈弱相关。",
+     "Sửa thành: sau khi kiểm soát biến hoàn cảnh, dậy sớm và hiệu suất có tương quan yếu."
+    ]
+   ]
+  },
+  {
+   "title": "辩论队训练：先立论还是先反驳",
+   "lines": [
+    [
+     "新人",
+     "我怕对方反驳，所以先列一堆数据。",
+     "Em sợ đối phương phản bác nên liệt kê một đống dữ liệu trước."
+    ],
+    [
+     "队长",
+     "数据不是越多越好。先立论，再预设反驳。",
+     "Dữ liệu không phải càng nhiều càng tốt. Lập luận trước, rồi dự liệu phản bác."
+    ],
+    [
+     "新人",
+     "顺序怎么排？",
+     "Sắp thứ tự thế nào?"
+    ],
+    [
+     "队长",
+     "首先亮出中心论点，接着给两条最强论据，然后主动提出最强反例，最后说明为什么结论仍成立。",
+     "Đầu tiên nêu luận điểm trung tâm, tiếp đó đưa hai luận cứ mạnh nhất, sau đó chủ động nêu phản ví dụ mạnh nhất, cuối cùng giải thích vì sao kết luận vẫn đứng vững."
+    ],
+    [
+     "新人",
+     "主动提反例不会削弱自己吗？",
+     "Chủ động nêu phản ví dụ có làm yếu mình không?"
+    ],
+    [
+     "队长",
+     "恰恰相反。你不提，评委也会想到；你提了，才显得可信。",
+     "Ngược lại mới đúng. Bạn không nêu, giám khảo cũng nghĩ tới; bạn nêu ra mới tỏ ra đáng tin."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "在今晚的学术写作讲座上，主讲人指出，学生论证最常见的三个问题是：论据与论点无关、只举有利证据、把相关当因果。主讲人建议，写完一段论证后，先问三个问题：论据支持论点吗？有没有反例？结论是否超出了证据能支持的范围？",
+  "vi": "Trong buổi nói chuyện về viết học thuật tối nay, diễn giả chỉ ra ba vấn đề phổ biến nhất trong lập luận của sinh viên: luận cứ không liên quan đến luận điểm, chỉ nêu chứng cứ có lợi, lấy tương quan làm nhân quả. Diễn giả khuyên, viết xong một đoạn lập luận thì hỏi ba câu: luận cứ có ủng hộ luận điểm không? Có phản ví dụ không? Kết luận có vượt quá phạm vi chứng cứ có thể ủng hộ không?",
+  "question": "Diễn giả khuyên hỏi mấy câu sau khi viết xong một đoạn lập luận?",
+  "options": [
+   "Ba câu",
+   "Năm câu",
+   "Một câu"
+  ],
+  "answer": 0,
+  "why": "Diễn giả nêu ba câu hỏi: luận cứ có ủng hộ luận điểm, có phản ví dụ, kết luận có vượt phạm vi chứng cứ."
+ },
+ "reading": {
+  "title": "论证不是吵架",
+  "zh": "论证的目的不是压倒对方，而是让一个判断变得可以检验。所以第一步不是找证据，而是把话说清楚：你到底主张什么？在什么范围内主张？如果主张是“短视频一律有害”，那只需一个反例就能推翻；如果主张是“长时间使用与睡眠不足相关”，讨论才有意义。第二步才是找论据，而且要找最强的那种：能直接支持、来源可靠、可以被别人复核。第三步是自我攻击：主动找出对自己最不利的反例，看看结论还站不站得住。很多人怕这一步，其实这一步才是论证的分水岭。最后要区分三种关系：相关、因果和因果方向。两个变量一起变化，只能说明相关；要说因果，至少需要时间顺序、排除干扰、机制解释。论证的说服力，不来自音量，而来自它经得起追问：每一个前提都能摊开，每一步推理都能重走。",
+  "vi": "Mục đích của lập luận không phải đè bẹp đối phương, mà làm cho một phán đoán có thể kiểm nghiệm. Nên bước đầu không phải tìm chứng cứ, mà nói rõ: bạn rốt cuộc chủ trương gì? Trong phạm vi nào? Nếu chủ trương là “video ngắn nhất loạt có hại”, chỉ cần một phản ví dụ là lật được; nếu chủ trương là “dùng lâu có tương quan với thiếu ngủ”, thảo luận mới có nghĩa. Bước thứ hai mới là tìm luận cứ, và phải tìm loại mạnh nhất: trực tiếp ủng hộ, nguồn đáng tin, người khác phúc tra được. Bước thứ ba là tự công kích: chủ động tìm phản ví dụ bất lợi nhất cho mình, xem kết luận còn đứng vững không. Nhiều người sợ bước này, thật ra đây mới là ranh giới phân biệt. Cuối cùng phải phân biệt ba quan hệ: tương quan, nhân quả và chiều nhân quả. Hai biến cùng thay đổi chỉ nói lên tương quan; muốn nói nhân quả, ít nhất cần trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế. Sức thuyết phục của lập luận không đến từ âm lượng, mà từ chỗ nó chịu được hỏi vặn: mỗi tiền đề đều bày ra được, mỗi bước suy luận đều đi lại được."
+ },
+ "recall": [
+  [
+   "luận điểm trung tâm",
+   "中心论点"
+  ],
+  [
+   "luận cứ",
+   "论据"
+  ],
+  [
+   "phản ví dụ",
+   "反例"
+  ],
+  [
+   "ngụy biện logic",
+   "逻辑谬误"
+  ],
+  [
+   "suy luận quy nạp",
+   "归纳推理"
+  ]
+ ],
+ "quiz": [
+  [
+   "Bước đầu tiên của lập luận là gì?",
+   [
+    "Nói rõ mình chủ trương gì, trong phạm vi nào",
+    "Tìm thật nhiều số liệu",
+    "Phản bác đối phương"
+   ],
+   0,
+   "Bài đọc nói rõ: bước đầu không phải tìm chứng cứ."
+  ],
+  [
+   "Vì sao chủ trương “nhất loạt có hại” dễ bị lật?",
+   [
+    "Chỉ cần một phản ví dụ",
+    "Vì không có số liệu",
+    "Vì quá dài"
+   ],
+   0,
+   "Bài đọc nêu đúng lý do này."
+  ],
+  [
+   "“Tự công kích” nghĩa là gì?",
+   [
+    "Chủ động tìm phản ví dụ bất lợi cho mình",
+    "Chửi mình",
+    "Bỏ kết luận"
+   ],
+   0,
+   "Bài đọc giải thích ngay sau đó."
+  ],
+  [
+   "Điền từ: 两个变量一起变化，只能说明___。",
+   [
+    "相关",
+    "因果",
+    "机制"
+   ],
+   0,
+   "Câu phân biệt tương quan và nhân quả."
+  ],
+  [
+   "Muốn nói nhân quả cần ít nhất điều gì?",
+   [
+    "Trình tự thời gian, loại trừ gây nhiễu, giải thích cơ chế",
+    "Thật nhiều người đồng ý",
+    "Giọng nói to"
+   ],
+   0,
+   "Bài đọc liệt kê ba yêu cầu."
+  ]
+ ],
+ "writing": [
+  "论",
+  "证",
+  "论",
+  "据",
+  "反",
+  "例"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，就“大学课堂是否应禁止使用手机”提出一段论证：中心论点、两条论据、一个反例、有限度的结论。",
+  "requirements": [
+   "Luận điểm trung tâm rõ phạm vi",
+   "Hai luận cứ khác loại",
+   "Có một phản ví dụ",
+   "Kết luận có giới hạn"
+  ],
+  "outline": [
+   "Luận điểm: chỉ hạn chế trong giờ giảng, không cấm toàn bộ",
+   "Luận cứ 1: dữ liệu tập trung giảm khi có thông báo",
+   "Luận cứ 2: điện thoại cần cho tra cứu và hỗ trợ học tập",
+   "Phản ví dụ: lớp dùng app tương tác vẫn hiệu quả",
+   "Kết luận: cấm theo bối cảnh, có thử nghiệm"
+  ],
+  "modelZh": "我的中心论点是：大学不应一律禁止手机，而应在讲授时段限制非教学使用。第一，有研究显示，课堂上频繁查看手机会明显降低笔记质量，这一影响在长课时更明显。第二，手机也是学习工具，查词、录音、参与课堂投票都离不开它，一律禁止反而损害教学。有人会举出反例：某些课堂用手机做即时测验，效果很好。这恰恰说明问题不在手机本身，而在使用规则。因此我的结论是有限度的：只在教师明确讲授的时段限制非教学使用，并且每门课先试行四周，用出勤、测验和问卷三项指标评估后再决定是否保留。",
+  "modelVi": "Luận điểm trung tâm của tôi là: đại học không nên cấm điện thoại nhất loạt, mà nên hạn chế sử dụng ngoài mục đích học tập trong thời gian giảng. Thứ nhất, có nghiên cứu cho thấy xem điện thoại thường xuyên trong lớp làm chất lượng ghi chép giảm rõ rệt, ảnh hưởng này rõ hơn ở tiết dài. Thứ hai, điện thoại cũng là công cụ học tập, tra từ, ghi âm, tham gia bình chọn trên lớp đều cần đến nó, cấm nhất loạt lại làm hại việc dạy học. Có người nêu phản ví dụ: một số lớp dùng điện thoại làm trắc nghiệm tức thời, hiệu quả rất tốt. Điều này chính là cho thấy vấn đề không nằm ở bản thân điện thoại, mà ở quy tắc sử dụng. Vì vậy kết luận của tôi có giới hạn: chỉ hạn chế sử dụng ngoài mục đích học tập trong thời gian giáo viên giảng rõ ràng, và mỗi môn thử nghiệm bốn tuần trước, đánh giá bằng ba chỉ số điểm danh, trắc nghiệm và bảng hỏi rồi mới quyết định có giữ hay không.",
+  "criteria": [
+   "Luận điểm có phạm vi",
+   "Hai luận cứ khác loại",
+   "Phản ví dụ được xử lý, không lờ đi",
+   "Kết luận có điều kiện thử nghiệm",
+   "Dùng đúng 不但……而且……甚至……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "一个论证的力量，不在于它说服了多少人，而在于它能否被最挑剔的人检验。",
+   "vi": "Sức mạnh của một lập luận không ở chỗ nó thuyết phục được bao nhiêu người, mà ở chỗ nó có chịu được người khó tính nhất kiểm nghiệm hay không.",
+   "notes": [
+    "“不在于……而在于……” giữ nguyên.",
+    "“挑剔的人” dịch “người khó tính nhất”.",
+    "“检验” dịch “kiểm nghiệm”, không dùng “kiểm tra” cho trang trọng.",
+    "Giữ cấu trúc “có… hay không”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Kết luận càng mạnh thì bằng chứng phải càng mạnh.",
+   "zh": "结论越强，证据就必须越强。",
+   "notes": [
+    "“càng… càng…” dịch 越……越…….",
+    "“bằng chứng” dịch 证据, không dùng 证明.",
+    "Thêm 就 để câu tự nhiên hơn.",
+    "Có thể dùng 结论越强，对证据的要求就越高 như biến thể."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“如何区分严密论证与诡辩”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu ba tiêu chí, một ví dụ, một giới hạn.",
+  "keywords": [
+   "论据",
+   "相关",
+   "因果",
+   "反例",
+   "可检验"
+  ],
+  "modelZh": "我给出三个标准。第一，看论据是否相关：论据再多，如果和结论无关，也只是噪音。第二，看是否允许反例：诡辩常常回避反例，严密论证会主动处理反例。第三，看结论是否可检验：无法被任何证据推翻的主张，听起来最强，其实最空。举例来说，“早起的人都成功”既忽略反例，也把相关当因果。需要说明的是，这三条标准不能保证结论正确，只能保证论证过程诚实。",
+  "modelVi": "Tôi đưa ra ba tiêu chí. Thứ nhất, xem luận cứ có liên quan không: luận cứ nhiều đến đâu, nếu không liên quan đến kết luận thì cũng chỉ là tiếng ồn. Thứ hai, xem có cho phép phản ví dụ không: ngụy biện thường né phản ví dụ, lập luận chặt chẽ chủ động xử lý phản ví dụ. Thứ ba, xem kết luận có thể kiểm nghiệm không: chủ trương không thể bị bất kỳ chứng cứ nào lật, nghe có vẻ mạnh nhất, thật ra rỗng nhất. Ví dụ, “người dậy sớm đều thành công” vừa bỏ qua phản ví dụ, vừa lấy tương quan làm nhân quả. Cần nói rõ, ba tiêu chí này không bảo đảm kết luận đúng, chỉ bảo đảm quá trình lập luận trung thực.",
+  "criteria": [
+   "Ba tiêu chí rõ",
+   "Có ví dụ cụ thể",
+   "Có giới hạn của tiêu chí",
+   "Không lẫn tiêu chí với kết luận",
+   "Dùng đúng 不但……而且……甚至……"
+  ]
+ }
+}

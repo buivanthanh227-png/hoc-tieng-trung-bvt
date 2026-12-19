@@ -1,0 +1,385 @@
+{
+ "n": 43,
+ "phase": 3,
+ "title": "专业表达与有效沟通",
+ "vi": "Diễn đạt chuyên nghiệp và giao tiếp hiệu quả",
+ "theme": "Thuyết trình · cấu trúc · chuyển ý · nhấn mạnh · hỏi đáp · giao tiếp phi ngôn ngữ",
+ "domains": [
+  "表达",
+  "职场",
+  "教育"
+ ],
+ "keyWords": [
+  "演示文稿",
+  "开篇",
+  "过渡句",
+  "肢体语言",
+  "现场提问",
+  "重点突出"
+ ],
+ "grammarIds": [
+  588,
+  589
+ ],
+ "vocabularyIds": [
+  "9837",
+  "9717",
+  "9379",
+  "8538",
+  "8382",
+  "10714",
+  "10229",
+  "10054",
+  "9980",
+  "9831",
+  "9488",
+  "9365",
+  "9201",
+  "9153",
+  "8872",
+  "8646",
+  "8178",
+  "7162",
+  "7010",
+  "6354",
+  "10944",
+  "10461",
+  "10250",
+  "9245",
+  "8898",
+  "8092",
+  "7528",
+  "10360",
+  "10384",
+  "10388",
+  "10391",
+  "10392",
+  "10397",
+  "10404",
+  "10412",
+  "10481",
+  "10548",
+  "10584",
+  "10590",
+  "10592",
+  "10598",
+  "10604",
+  "10613",
+  "10634"
+ ],
+ "goals": [
+  "Cấu trúc bài thuyết trình thành mở đầu, thân bài và kết luận với chuyển ý rõ ràng.",
+  "Dùng 空间顺序 và 逻辑顺序 để sắp xếp nội dung cho người nghe dễ theo.",
+  "Xử lý câu hỏi khó trong phần hỏi đáp mà không phòng thủ.",
+  "Viết 240–290 chữ dàn ý và lời mở đầu cho bài thuyết trình 5 phút.",
+  "Thực hành nói 3 phút có mở đầu, chuyển ý và kết luận."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“着”",
+   "note": "着 đọc zhe (âm nhẹ) trong 接着、看着 (tiếp theo, nhìn); đọc zháo trong 着急 (sốt ruột); đọc zhuó trong 着装、着手 (trang phục, bắt tay). Câu dưới đây dùng cả ba âm.",
+   "zh": "接着讲下一个问题，别着急，着装也要得体。",
+   "vi": "Tiếp tục trình bày vấn đề tiếp theo, đừng sốt ruột, trang phục cũng phải phù hợp."
+  },
+  {
+   "term": "多音字“应”",
+   "note": "应 đọc yīng trong 应该、应当 (nên); đọc yìng trong 应对、反应、应聘 (ứng phó, phản ứng, ứng tuyển). Câu dưới đây dùng cả hai âm.",
+   "zh": "应该提前准备，才能应对现场提问。",
+   "vi": "Nên chuẩn bị trước mới ứng phó được câu hỏi tại chỗ."
+  },
+  {
+   "term": "轻声“清楚”",
+   "note": "清楚 đọc qīngchu, chữ 楚 âm nhẹ. Tương tự 明白 míngbai, 舒服 shūfu.",
+   "zh": "表达要清楚，语速要慢一点。",
+   "vi": "Diễn đạt phải rõ ràng, tốc độ nói chậm một chút."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "彩排：开头三十秒",
+   "lines": [
+    [
+     "同事",
+     "你开头先说公司历史，会不会太慢？",
+     "Bạn mở đầu bằng lịch sử công ty, có chậm quá không?"
+    ],
+    [
+     "讲者",
+     "我怕直接进主题太突然。",
+     "Tôi sợ vào thẳng chủ đề thì đột ngột."
+    ],
+    [
+     "教练",
+     "听众只给你三十秒。先给结论，再给理由。",
+     "Người nghe chỉ cho bạn ba mươi giây. Đưa kết luận trước, rồi đưa lý do."
+    ],
+    [
+     "讲者",
+     "那背景放哪儿？",
+     "Vậy bối cảnh để đâu?"
+    ],
+    [
+     "教练",
+     "放在第二部分。从整体到局部，由远及近，听众才跟得上。",
+     "Đặt ở phần hai. Từ tổng thể đến cục bộ, từ xa đến gần, người nghe mới theo kịp."
+    ],
+    [
+     "讲者",
+     "好，我改成先讲结论。",
+     "Được, tôi đổi thành nói kết luận trước."
+    ],
+    [
+     "教练",
+     "结尾再回到开头的问题，首尾呼应。",
+     "Kết bài quay lại câu hỏi mở đầu, đầu cuối hô ứng."
+    ]
+   ]
+  },
+  {
+   "title": "提问环节：被追问数据来源",
+   "lines": [
+    [
+     "听众",
+     "你这个增长率是怎么算的？",
+     "Tốc độ tăng trưởng này anh tính thế nào?"
+    ],
+    [
+     "讲者",
+     "按季度同比计算。",
+     "Tính theo cùng kỳ quý."
+    ],
+    [
+     "听众",
+     "为什么不用环比？",
+     "Sao không dùng so với quý trước?"
+    ],
+    [
+     "讲者",
+     "因为行业季节性很强，同比更能反映趋势。",
+     "Vì ngành có tính mùa vụ mạnh, cùng kỳ phản ánh xu hướng tốt hơn."
+    ],
+    [
+     "听众",
+     "可是去年的基数很低。",
+     "Nhưng nền năm ngoái rất thấp."
+    ],
+    [
+     "讲者",
+     "您说得对，这是局限。我会后把两种口径都发给您。",
+     "Anh nói đúng, đây là hạn chế. Sau buổi tôi sẽ gửi anh cả hai cách tính."
+    ],
+    [
+     "主持人",
+     "感谢，下一个问题。",
+     "Cảm ơn, câu hỏi tiếp theo."
+    ]
+   ]
+  },
+  {
+   "title": "团队会议：怎么打断又不失礼",
+   "lines": [
+    [
+     "新人",
+     "同事讲得太长，我不敢打断。",
+     "Đồng nghiệp nói quá dài, em không dám ngắt."
+    ],
+    [
+     "主管",
+     "打断不是抢话，是帮会议回到主题。",
+     "Ngắt lời không phải tranh nói, mà giúp cuộc họp quay về chủ đề."
+    ],
+    [
+     "新人",
+     "那怎么说？",
+     "Vậy nói thế nào?"
+    ],
+    [
+     "主管",
+     "先肯定，再提问：这一点很重要，能不能用一句话说说结论？",
+     "Khẳng định trước, rồi hỏi: điểm này rất quan trọng, anh có thể nói kết luận trong một câu không?"
+    ],
+    [
+     "新人",
+     "如果对方生气呢？",
+     "Nếu đối phương nổi giận thì sao?"
+    ],
+    [
+     "主管",
+     "语气放慢，看着对方，别用“但是”。",
+     "Chậm giọng lại, nhìn đối phương, đừng dùng chữ “nhưng”."
+    ],
+    [
+     "新人",
+     "我试试。",
+     "Em thử xem."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "本周五下午两点，图书馆报告厅将举办表达工作坊。内容包括：三分钟开场设计、图表讲解、现场问答应对。工作坊限三十人，需提前报名。参加者请准备一段两分钟的发言，现场将互相点评。",
+  "vi": "Hai giờ chiều thứ Sáu tuần này, hội trường thư viện sẽ tổ chức xưởng thực hành diễn đạt. Nội dung gồm: thiết kế phần mở đầu ba phút, thuyết minh biểu đồ, ứng phó hỏi đáp tại chỗ. Xưởng giới hạn ba mươi người, cần đăng ký trước. Người tham gia chuẩn bị một đoạn phát biểu hai phút, tại chỗ sẽ nhận xét lẫn nhau.",
+  "question": "Người tham gia xưởng cần chuẩn bị gì?",
+  "options": [
+   "Một đoạn phát biểu hai phút",
+   "Một bản lý lịch",
+   "Một máy tính"
+  ],
+  "answer": 0,
+  "why": "Thông báo nêu rõ: người tham gia chuẩn bị một đoạn phát biểu hai phút."
+ },
+ "reading": {
+  "title": "讲清楚，比讲得多重要",
+  "zh": "很多人以为，专业表达就是把知道的都说出来。结果幻灯片塞满文字，听众记住了零。真正有效的表达，先做减法：一场二十分钟的汇报，只留一个中心结论，三条支撑理由。结构上，可以用空间顺序——从整体到局部，从外部到内部；也可以用逻辑顺序——问题、原因、方案、风险。两种顺序不能混着用，否则听众会迷路。开场三十秒决定听众要不要听下去，所以先说结论，再说“我为什么这样判断”。中间每换一个部分，用一句话过渡：“说完背景，我们看数据。”这句话看似多余，其实是给听众一个落脚点。问答环节最忌防御。遇到不知道的，直接说“这一点我还没查清楚，会后补给您”，比编一个答案安全得多。表达的目标不是显得聪明，而是让对方做出判断，并且知道下一步该做什么。",
+  "vi": "Nhiều người tưởng diễn đạt chuyên nghiệp là nói ra hết những gì mình biết. Kết quả là slide nhồi đầy chữ, người nghe nhớ được con số không. Diễn đạt thật sự hiệu quả phải làm phép trừ trước: một buổi báo cáo hai mươi phút chỉ giữ một kết luận trung tâm, ba lý do chống đỡ. Về cấu trúc, có thể dùng trình tự không gian — từ tổng thể đến cục bộ, từ ngoài vào trong; cũng có thể dùng trình tự logic — vấn đề, nguyên nhân, phương án, rủi ro. Hai trình tự không được trộn lẫn, nếu không người nghe sẽ lạc. Ba mươi giây mở đầu quyết định người nghe có nghe tiếp hay không, nên nói kết luận trước, rồi nói “vì sao tôi đánh giá như vậy”. Giữa bài, mỗi lần chuyển phần, dùng một câu chuyển ý: “Nói xong bối cảnh, chúng ta xem dữ liệu.” Câu này trông thừa, thật ra là điểm tựa cho người nghe. Phần hỏi đáp kỵ nhất là phòng thủ. Gặp điều chưa biết, nói thẳng “điểm này tôi chưa tra rõ, sau buổi sẽ bổ sung cho anh”, an toàn hơn nhiều so với bịa một câu trả lời. Mục tiêu của diễn đạt không phải tỏ ra thông minh, mà để đối phương đưa ra phán đoán và biết bước tiếp theo phải làm gì."
+ },
+ "recall": [
+  [
+   "bản trình chiếu",
+   "演示文稿"
+  ],
+  [
+   "lời mở đầu",
+   "开场白"
+  ],
+  [
+   "câu chuyển ý",
+   "过渡句"
+  ],
+  [
+   "ngôn ngữ cơ thể",
+   "肢体语言"
+  ],
+  [
+   "hỏi đáp tại chỗ",
+   "现场问答"
+  ]
+ ],
+ "quiz": [
+  [
+   "Bài đọc khuyên làm gì trước khi thiết kế bài nói?",
+   [
+    "Làm phép trừ, giữ một kết luận và ba lý do",
+    "Thu thập thêm dữ liệu",
+    "Viết thật nhiều slide"
+   ],
+   0,
+   "Bài đọc nói rõ: hiệu quả phải làm phép trừ trước."
+  ],
+  [
+   "Vì sao không nên trộn hai trình tự?",
+   [
+    "Người nghe sẽ lạc",
+    "Vì mất thời gian",
+    "Vì slide khó làm"
+   ],
+   0,
+   "Bài đọc nêu rõ hậu quả này."
+  ],
+  [
+   "Câu chuyển ý có tác dụng gì?",
+   [
+    "Cho người nghe điểm tựa",
+    "Kéo dài thời gian",
+    "Che giấu thiếu dữ liệu"
+   ],
+   0,
+   "Bài đọc giải thích ngay sau ví dụ."
+  ],
+  [
+   "Điền từ: 遇到不知道的，直接说“这一点我还没查清楚”，比___一个答案安全。",
+   [
+    "编",
+    "抄",
+    "忘"
+   ],
+   0,
+   "Câu so sánh trong bài."
+  ],
+  [
+   "Mục tiêu của diễn đạt là gì?",
+   [
+    "Để đối phương đưa ra phán đoán",
+    "Để tỏ ra thông minh",
+    "Để nói hết mọi thứ"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "表",
+  "达",
+  "结",
+  "构",
+  "过",
+  "渡"
+ ],
+ "writingTask": {
+  "prompt": "请写 240–290 字，为一次 5 分钟汇报写“结构说明 + 开场白”：一个中心结论、三条理由、两处过渡句、一个收尾。",
+  "requirements": [
+   "Có một kết luận trung tâm",
+   "Ba lý do không trùng",
+   "Hai câu chuyển ý",
+   "Có câu kết quay lại mở đầu"
+  ],
+  "outline": [
+   "Kết luận: nên gộp ba quy trình thành một",
+   "Lý do: giảm thời gian, giảm lỗi, dễ đào tạo",
+   "Chuyển ý 1: từ vấn đề sang dữ liệu",
+   "Chuyển ý 2: từ dữ liệu sang rủi ro",
+   "Kết: quay lại chi phí ban đầu"
+  ],
+  "modelZh": "本次汇报的中心结论是：建议把三条审批流程合并为一条。理由有三：第一，平均处理时间可从九天缩短到四天；第二，重复录入减少，出错率随之下降；第三，新员工只需学一套系统，培训成本更低。开场白这样设计：“如果一份合同要在三个部门之间走九天，我们损失的不只是时间，还有客户的耐心。今天我提出一个方案，把九天的流程压到四天。”说完背景，我们看数据。看完数据，我们再谈风险：合并初期可能出现权限混乱，因此需要三个月的并行期。最后回到开头：九天的等待，值不值得用三个月的调整去换？我的判断是值得。",
+  "modelVi": "Kết luận trung tâm của buổi báo cáo này là: đề nghị gộp ba quy trình phê duyệt thành một. Có ba lý do: thứ nhất, thời gian xử lý trung bình có thể rút từ chín ngày xuống bốn ngày; thứ hai, nhập liệu trùng lặp giảm, tỉ lệ lỗi theo đó giảm; thứ ba, nhân viên mới chỉ cần học một hệ thống, chi phí đào tạo thấp hơn. Lời mở đầu thiết kế như sau: “Nếu một hợp đồng phải đi chín ngày qua ba phòng ban, chúng ta mất không chỉ thời gian, mà cả sự kiên nhẫn của khách hàng. Hôm nay tôi đề xuất một phương án, ép quy trình chín ngày xuống còn bốn ngày.” Nói xong bối cảnh, chúng ta xem dữ liệu. Xem xong dữ liệu, chúng ta bàn rủi ro: giai đoạn đầu gộp có thể loạn phân quyền, nên cần ba tháng chạy song song. Cuối cùng quay lại mở đầu: chín ngày chờ đợi có đáng đổi bằng ba tháng điều chỉnh không? Đánh giá của tôi là đáng.",
+  "criteria": [
+   "Kết luận trung tâm rõ",
+   "Ba lý do có số liệu hoặc hệ quả",
+   "Hai câu chuyển ý đúng chỗ",
+   "Kết bài quay lại mở đầu",
+   "Dùng đúng 从……到…… hoặc 首先……接着……最后……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "好的表达不是把所有知道的都说出来，而是让对方在最短时间里抓住最重要的那一点。",
+   "vi": "Diễn đạt tốt không phải nói ra tất cả những gì mình biết, mà là để đối phương nắm được điểm quan trọng nhất trong thời gian ngắn nhất.",
+   "notes": [
+    "“不是……而是……” giữ nguyên.",
+    "“把所有知道的” dịch “tất cả những gì mình biết”.",
+    "“抓住” dịch “nắm được”, không dùng “bắt lấy”.",
+    "“那一点” dịch “điểm… nhất” cho tự nhiên."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Khi bị hỏi câu khó, thừa nhận chưa biết an toàn hơn bịa ra câu trả lời.",
+   "zh": "被问到难题时，承认还不知道，比编一个答案更安全。",
+   "notes": [
+    "“khi bị hỏi” dịch 被问到……时.",
+    "“thừa nhận chưa biết” dịch 承认还不知道.",
+    "“bịa ra” dịch 编, khẩu ngữ nhưng phù hợp.",
+    "Giữ cấu trúc so sánh 比……更……."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请做 3 分钟发言：一个问题、一个建议、一个请求。要求有开场白、两处过渡句和收尾。",
+  "requirement": "3 phút; một vấn đề, một đề xuất, một lời kêu gọi; có mở, chuyển, kết.",
+  "keywords": [
+   "问题",
+   "建议",
+   "数据",
+   "风险",
+   "行动"
+  ],
+  "modelZh": "先说结论：我们系的打印浪费，一个月约一万张纸。第一，问题在默认双面打印没有打开；第二，建议把系统默认改成双面，单面需手动选择；第三，预计可省四成纸张。说完问题，我们看数据：过去三个月，单面打印占七成。看完数据，我们谈风险：双面打印可能影响少数正式文件，因此保留手动选项。最后请大家做一件事：本周五前，在你的办公室试一次双面打印，把感受告诉我。",
+  "modelVi": "Nói kết luận trước: việc lãng phí giấy in của khoa chúng ta khoảng mười nghìn tờ một tháng. Thứ nhất, vấn đề nằm ở chỗ in hai mặt mặc định chưa được bật; thứ hai, đề nghị đổi mặc định hệ thống sang in hai mặt, in một mặt phải chọn thủ công; thứ ba, dự kiến tiết kiệm bốn phần mười giấy. Nói xong vấn đề, chúng ta xem dữ liệu: ba tháng qua, in một mặt chiếm bảy phần mười. Xem xong dữ liệu, chúng ta bàn rủi ro: in hai mặt có thể ảnh hưởng một số văn bản trang trọng, nên giữ tùy chọn thủ công. Cuối cùng mời mọi người làm một việc: trước thứ Sáu tuần này, thử in hai mặt một lần ở văn phòng và cho tôi biết cảm nhận.",
+  "criteria": [
+   "Có kết luận mở đầu",
+   "Có số liệu",
+   "Hai câu chuyển ý rõ",
+   "Có lời kêu gọi cụ thể",
+   "Dùng đúng 从……到…… hoặc 首先……接着……最后……"
+  ]
+ }
+}
