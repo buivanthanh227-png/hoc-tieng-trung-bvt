@@ -99,7 +99,7 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-qa-complete-b';
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-gemini-remediation-a';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
   for (const [level,suffix] of [[2,'20261219-qa-remediation-a'],[3,'20261218-remediation-a'],[4,'20261218-remediation-a'],[5,'20261219b'],[6,'20261219b']]) {
@@ -214,5 +214,51 @@ test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and 
   assert.ok(html.includes('aria-modal="true"'));
   assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
   assert.ok(html.includes('Noto Sans SC'));
-  assert.ok(sw.includes('hsk1-course-20261219-qa-complete-b'));
+  assert.ok(sw.includes('hsk1-course-20261219-gemini-remediation-a'));
+});
+
+
+test('HSK 1 Pinyin tone sandhi, standalone characters and pronunciation focus fields are correct', () => {
+  const l = courses[1].lessons;
+  assert.equal(l[2].pronunciation[2][6], 'bú shì');
+  assert.equal(l[2].quiz[1][4], '', 'The question must not reveal the incorrect base-tone hint');
+  assert.equal(l[2].quiz[1][6], 'bú shì');
+  assert.equal(l[4].writingPinyin[1], 'xī');
+  assert.equal(l[4].pronunciation[0][6], 'xiūxi');
+  assert.equal(l[4].grammar[0].py, 'Wǒ jīntiān bú shàngbān.');
+  assert.equal(l[4].recall[2][2], 'Wǒ bú shàngbān.');
+  assert.equal(l[4].quiz[1][5][0], 'jīntiān wǒ bú shàngbān');
+  assert.equal(l[4].quiz[1][6], 'bú shàngbān');
+  assert.equal(l[9].recall[3][2], 'Shuǐguǒ bú guì.');
+  const focusPinyin = [
+    [1,1,'míngzi'], [2,2,'bú shì'], [3,0,'liǎng ge'], [4,0,'xiūxi'],
+    [4,2,'wǎnshang'], [5,1,'duōshao'], [6,0,'wǎnshang'], [6,1,'fēnzhōng'],
+    [6,2,'xiàbān'], [9,1,'piányi'], [9,2,'duōshao'], [10,2,'huì'],
+    [12,2,'hē'], [13,1,'juéde']
+  ];
+  for (const [lessonIndex, itemIndex, expected] of focusPinyin) {
+    assert.equal(l[lessonIndex].pronunciation[itemIndex][6], expected,
+      'Wrong pronunciation focus Pinyin in lesson '+(lessonIndex+1)+', item '+(itemIndex+1));
+  }
+  assert.equal(l[6].pronunciation[1][5], l[6].pronunciation[1][3]);
+});
+
+test('HSK 1 listening explanation, grammar references, titles and learner-facing glosses are accurate', () => {
+  const l = courses[1].lessons;
+  assert.equal(l[10].listening.why, '我会说汉语，也会写汉字。 nghĩa là tôi biết nói tiếng Trung và cũng biết viết chữ Hán.');
+  assert.match(l[5].grammar[1].note, /số 1 thường đọc yāo/);
+  assert.equal(l[0].grammar[0].id, 9);
+  assert.equal(l[0].grammar[1].id, 2);
+  assert.equal(Object.hasOwn(l[0].grammar[2], 'id'), false);
+  for (const lesson of l) assert.match(lesson.titlePinyin, /^[A-Z]/);
+  assert.equal(l[5].reading.py, 'Lǐ Wén yǒu yí ge xīn shǒujī. Tā wèn péngyou de shǒujī hào shì duōshao. Péngyou shuō: “Wǒ de hàomǎ shì yāo sān bā yāo èr sān sì wǔ liù qī bā.” Lǐ Wén xiě xiàlái.');
+  assert.equal(l[6].recall[2][2], 'Xiǎo Ān jǐ diǎn huí jiā?');
+  assert.equal(l[9].recall[0][0], 'Táo ở đây thật rẻ!');
+  assert.equal(l[14].titlePinyin, 'Dàxīng Jīchǎng jiàn!');
+  const words = l.flatMap(x => x.words);
+  const meaning = id => words.find(x => x[0] === id)?.[3];
+  assert.equal(meaning('233'), 'muốn; nghĩ');
+  assert.equal(meaning('201'), 'họ (nam hoặc nhóm có cả nam)');
+  assert.equal(meaning('205'), 'họ (nữ)');
+  assert.equal(meaning('105'), 'tệ (khẩu ngữ; đơn vị tiền tệ); miếng; cục');
 });

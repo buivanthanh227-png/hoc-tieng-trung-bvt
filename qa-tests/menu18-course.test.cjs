@@ -154,8 +154,11 @@ test('All 15 lessons include the complete approved 11-part interaction sequence'
     assert.ok(l.listening.zh&&l.listening.question&&l.listening.options.length===3);
     assert.ok(l.reading.zh&&l.reading.py&&l.reading.vi);
     assert.ok(l.recall.length>=4);assert.equal(l.quiz.length,5);assert.ok(l.writing.length>=4);
-    for(const g of l.grammar)assert.ok(grammarData.records.some(x=>x.id===g.id&&x.level===1),'Invalid HSK1 grammar ID '+g.id);
+    for(const g of l.grammar)if(g.id!=null)assert.ok(grammarData.records.some(x=>x.id===g.id&&x.level===1),'Invalid HSK1 grammar ID '+g.id);
   }
+  assert.equal(courseData.lessons[0].grammar[0].id,9);
+  assert.equal(courseData.lessons[0].grammar[1].id,2);
+  assert.equal(Object.hasOwn(courseData.lessons[0].grammar[2],'id'),false);
   assert.ok(script.includes('renderOtherLesson'));
 });
 test('New HSK 1 lessons provide audio, handwriting, live recall and graded listening', () => {
@@ -166,7 +169,7 @@ test('New HSK 1 lessons provide audio, handwriting, live recall and graded liste
   assert.ok(script.includes('currentRecall[Number(input.dataset.recall)][1]'));
   assert.ok(script.includes('currentQuiz[Number(a.closest'));
   assert.ok(script.includes('data-open-lesson'));
-  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261219-qa-complete-b'"));
+  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261219-gemini-remediation-a'"));
 });
 test('All lesson data is stored separately from protected HSK source snapshots', () => {
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
@@ -221,8 +224,11 @@ test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
       if (/[\u3400-\u9fff]/.test(item[0] || '')) assert.ok(item[3]);
       if (/[\u3400-\u9fff]/.test(item[1] || '')) assert.ok(item[2]);
     }
-    for (const q of lesson.quiz) {
-      if (/[\u3400-\u9fff]/.test(q[0] || '')) assert.ok(q[4]);
+    for (let qi=0;qi<lesson.quiz.length;qi++) {
+      const q=lesson.quiz[qi];
+      // Lesson 3 asks learners to infer 不 sandhi; hide the answer Pinyin hint.
+      const intentionallyHiddenToneHint=lesson.n===3&&qi===1;
+      if (/[\u3400-\u9fff]/.test(q[0] || '')&&!intentionallyHiddenToneHint) assert.ok(q[4]);
       for (let i=0;i<q[1].length;i++) if (/[\u3400-\u9fff]/.test(q[1][i] || '')) assert.ok(q[5][i]);
       if (/[\u3400-\u9fff]/.test(q[3] || '')) assert.ok(q[6]);
     }
