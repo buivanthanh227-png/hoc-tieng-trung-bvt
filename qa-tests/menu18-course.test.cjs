@@ -228,9 +228,9 @@ test('HSK 1 learner-facing Chinese in course material includes Pinyin', () => {
       const q=lesson.quiz[qi];
       // Lesson 3 asks learners to infer 不 sandhi; hide the answer Pinyin hint.
       const intentionallyHiddenToneHint=lesson.n===3&&qi===1;
-      if (/[\\u3400-\\u9fff]/.test(q[0] || '')&&!intentionallyHiddenToneHint) assert.ok(q[4]);
-      for (let i=0;i<q[1].length;i++) if (/[\\u3400-\\u9fff]/.test(q[1][i] || '')) assert.ok(q[5][i]);
-      if (/[\\u3400-\\u9fff]/.test(q[3] || '')) assert.ok(q[6]);
+      if (/[\u3400-\u9fff]/.test(q[0] || '')&&!intentionallyHiddenToneHint) assert.ok(q[4]);
+      for (let i=0;i<q[1].length;i++) if (/[\u3400-\u9fff]/.test(q[1][i] || '')) assert.ok(q[5][i]);
+      if (/[\u3400-\u9fff]/.test(q[3] || '')) assert.ok(q[6]);
     }
     for (let i=0;i<lesson.writing.length;i++) assert.ok(lesson.writingPinyin[i]);
   }
