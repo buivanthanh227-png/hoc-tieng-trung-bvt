@@ -108,7 +108,7 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
 });
 
 test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', () => {
-  const groupPalette = { '7': '#3730a3', '8': '#c2410c', '9': '#0f766e' };
+  const groupPalette = { '7': '#3730a3', '8': '#c2410c', '9': '#334155' };
   const dictColors = {};
   for (const m of html.matchAll(/#panel-dict \.hsk-level-button\[data-hsk-level="([^"]+)"\]\{background:(#[0-9a-f]{6})\}/g)) dictColors[m[1]] = m[2];
   const map = { '一级': '1', '二级': '2', '三级': '3', '四级': '4', '五级': '5', '六级': '6', '七-九级': '7' };
@@ -117,6 +117,7 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
     assert.ok(script.includes("'" + level + "':{main:'" + dictColors[vi] + "'"), 'Menu 18 level ' + level + ' must reuse Menu 1.2 colour ' + dictColors[vi]);
   }
   assert.equal(dictColors['七-九级'], groupPalette['7'], 'C1 keeps the HSK 7-9 indigo from Menu 1.2');
+  assert.notEqual(groupPalette['9'], dictColors['二级'], 'C3 must not reuse HSK 2 teal');
   for (const level of ['8', '9']) assert.ok(script.includes("'" + level + "':{main:'" + groupPalette[level] + "'"), 'HSK 7-9 group ' + level + ' must use its own identity colour');
   assert.ok(script.includes("const LEVEL_BUTTON_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#course-levels [data-level=\"'+level+'\"]{background:'+t.main+'}').join('');"));
   assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE+HSK1_QA_STYLE'));
