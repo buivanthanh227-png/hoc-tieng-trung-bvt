@@ -266,6 +266,21 @@ test('Menu 18 starts on the HSK selector and returns there from a level lesson l
   assert.equal(ui.list.hidden, true, 'back control hides the lesson list');
 });
 
+test('HSK 2 opens a separate fifteen-lesson list and returns to the level selector', async () => {
+  const ui = await bootRuntime();
+  ui.click({ level: '2' });
+  assert.equal(ui.levelBox.hidden, true);
+  assert.equal(ui.list.hidden, false);
+  assert.match(ui.list.innerHTML, /data-back-levels/);
+  await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="15"'), 'HSK 2 lesson list');
+  assert.equal((ui.list.innerHTML.match(/data-open-lesson=/g) || []).length, 15);
+  assert.match(ui.list.innerHTML, /HSK2\.Bài15/);
+
+  ui.click({ backLevels: true });
+  assert.equal(ui.levelBox.hidden, false);
+  assert.equal(ui.list.hidden, true);
+});
+
 test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', async () => {
   const ui = await bootRuntime();
   assert.deepEqual(Array.from(ui.window.BVT_HSK_COURSE.levels), ['1', '2', '3', '4', '5', '6', '7', '8', '9']);
