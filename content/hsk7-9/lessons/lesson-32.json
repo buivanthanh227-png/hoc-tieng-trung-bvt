@@ -1,0 +1,465 @@
+{
+ "n": 32,
+ "phase": 3,
+ "title": "一部电影的账本",
+ "vi": "Sổ sách của một bộ phim",
+ "theme": "Điện ảnh · nghệ thuật · thị trường · bản quyền · công nghiệp sáng tạo",
+ "domains": [
+  "电影",
+  "艺术",
+  "产业"
+ ],
+ "keyWords": [
+  "配音",
+  "片段",
+  "嗓音",
+  "乐此不疲",
+  "乐园",
+  "望远镜"
+ ],
+ "grammarIds": [
+  560,
+  561,
+  562
+ ],
+ "vocabularyIds": [
+  "8435",
+  "8475",
+  "8883",
+  "7178",
+  "7903",
+  "7905",
+  "9619",
+  "9953",
+  "8380",
+  "8773",
+  "10235",
+  "10588",
+  "10718",
+  "10106",
+  "8613",
+  "6614",
+  "6619",
+  "6624",
+  "6627",
+  "6630",
+  "6633",
+  "6637",
+  "6638",
+  "6653",
+  "6667",
+  "6673",
+  "6685",
+  "6686",
+  "6687",
+  "6691",
+  "6699",
+  "6703",
+  "6707",
+  "6708",
+  "6709",
+  "6710",
+  "6712",
+  "6713",
+  "6718",
+  "6720",
+  "6722",
+  "6723",
+  "6730",
+  "6731",
+  "6734",
+  "6752",
+  "6758",
+  "6762",
+  "6763",
+  "6775",
+  "6806",
+  "6807",
+  "6808",
+  "6819",
+  "6824",
+  "6827",
+  "6831",
+  "6834",
+  "6843",
+  "6844",
+  "6847",
+  "6851",
+  "6859",
+  "6865",
+  "6866",
+  "6870",
+  "6871",
+  "6872",
+  "6888",
+  "6893",
+  "6894",
+  "6900",
+  "6901",
+  "6902",
+  "6926",
+  "6927",
+  "6931",
+  "6933",
+  "6946",
+  "6950",
+  "6960",
+  "6963",
+  "6964",
+  "6965",
+  "6967",
+  "6968",
+  "6969",
+  "6972",
+  "6974",
+  "6976",
+  "6977",
+  "6979",
+  "6980",
+  "6984",
+  "6985",
+  "6986",
+  "6988",
+  "6998",
+  "6999",
+  "7001",
+  "7002",
+  "7004",
+  "7007",
+  "7009",
+  "7013",
+  "7014",
+  "7017",
+  "7025",
+  "7026",
+  "7027",
+  "7028",
+  "7029",
+  "7030",
+  "7037",
+  "7038",
+  "7039",
+  "7046",
+  "7047",
+  "7050",
+  "7056",
+  "7058",
+  "7063",
+  "7066",
+  "7067"
+ ],
+ "goals": [
+  "Mô tả các khâu của một dự án phim: kịch bản, sản xuất, hậu kỳ, phát hành.",
+  "Đọc hiểu bài phân tích về quan hệ giữa giá trị nghệ thuật và doanh thu.",
+  "Phân tích vai trò của đạo diễn, biên kịch, diễn viên, nhà sản xuất và khán giả.",
+  "Viết bài phê bình ngắn có dẫn chứng từ một cảnh phim.",
+  "Thảo luận có phản biện về bản quyền và nền tảng số trong công nghiệp sáng tạo."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“片”",
+   "note": "片 đọc piàn khi chỉ phim, mảnh (片段, 影片), đọc piān trong 片子 (khẩu ngữ: cuộn phim, đĩa). Câu dưới đây là piàn.",
+   "zh": "这一段片段只有四十秒，却决定了整部影片的基调。",
+   "vi": "Đoạn phim này chỉ bốn mươi giây, nhưng quyết định tông điệu của cả bộ phim."
+  },
+  {
+   "term": "多音字“角”",
+   "note": "角 đọc jiǎo khi nghĩa “góc, sừng” (角度, 三角), đọc jué khi chỉ vai diễn, tranh đấu (角色, 角逐). Câu dưới đây là jué.",
+   "zh": "角色的转变，比情节的反转更难演。",
+   "vi": "Chuyển biến của nhân vật khó diễn hơn cả cú lật của cốt truyện."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“票房收入” ngắt 2+2, trọng âm rơi vào 收入; “版权保护” ngắt 2+2, trọng âm rơi vào 保护. Đọc sai nhịp dễ nghe thành “phiếu phòng” và “bản quyền bảo hộ” lẫn nhau.",
+   "zh": "票房收入和版权保护，是同一枚硬币的两面。",
+   "vi": "Doanh thu phòng vé và bảo hộ bản quyền là hai mặt của một đồng xu."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "制片会议：钱该花在哪个镜头",
+   "lines": [
+    [
+     "制片人",
+     "预算只剩两成，结尾那场戏要么删，要么改到室内拍。",
+     "Ngân sách chỉ còn hai mươi phần trăm, cảnh cuối hoặc cắt, hoặc đổi sang quay trong nhà."
+    ],
+    [
+     "导演",
+     "那场戏必须在海边，人物只有站在那里，沉默才有意义。",
+     "Cảnh đó phải ở bờ biển, nhân vật chỉ đứng đó thì sự im lặng mới có nghĩa."
+    ],
+    [
+     "制片人",
+     "海边一天的成本，等于室内一周。",
+     "Một ngày ở bờ biển tốn bằng một tuần trong nhà."
+    ],
+    [
+     "导演",
+     "宁可少拍两个次要镜头，也不删结尾。",
+     "Thà bớt hai cảnh phụ, cũng không cắt cảnh cuối."
+    ],
+    [
+     "编剧",
+     "次要镜头里有一场是人物关系的伏笔，删了后面会突兀。",
+     "Trong cảnh phụ có một cảnh là phục bút quan hệ nhân vật, cắt đi phần sau sẽ gượng."
+    ],
+    [
+     "导演",
+     "那就改伏笔：用一句台词代替一个镜头。",
+     "Vậy đổi phục bút: dùng một câu thoại thay một cảnh."
+    ],
+    [
+     "制片人",
+     "可以试。与其两头都舍不得，不如先保结尾。",
+     "Có thể thử. Thay vì tiếc cả hai đầu, hãy giữ cảnh cuối trước."
+    ]
+   ]
+  },
+  {
+   "title": "映后谈：好电影为什么卖不好",
+   "lines": [
+    [
+     "观众",
+     "这部片子我看了两遍，可票房只有三千万。",
+     "Phim này tôi xem hai lần, nhưng doanh thu chỉ ba mươi triệu."
+    ],
+    [
+     "导演",
+     "宣传费不够，排片又少，观众根本没机会看到。",
+     "Kinh phí quảng bá không đủ, suất chiếu lại ít, khán giả không có cơ hội xem."
+    ],
+    [
+     "影评人",
+     "还有一个原因：它不给答案。很多人进影院是想被安慰，不是被追问。",
+     "Còn một lý do: phim không cho đáp án. Nhiều người vào rạp muốn được an ủi, không phải bị chất vấn."
+    ],
+    [
+     "导演",
+     "我不认为这是缺点。观众也需要被当作成年人。",
+     "Tôi không cho đây là khuyết điểm. Khán giả cũng cần được coi là người lớn."
+    ],
+    [
+     "影评人",
+     "同意，但市场不为“应该”付钱，只为“想要”付钱。",
+     "Đồng ý, nhưng thị trường không trả tiền cho “nên”, chỉ trả tiền cho “muốn”."
+    ],
+    [
+     "导演",
+     "所以我们才需要艺术院线和小成本基金。",
+     "Nên chúng ta mới cần hệ thống rạp nghệ thuật và quỹ phim kinh phí thấp."
+    ],
+    [
+     "观众",
+     "或许多一点这样的渠道，好片子就不会只活在三千万里。",
+     "Có lẽ thêm chút kênh như vậy, phim hay sẽ không chỉ sống trong ba mươi triệu."
+    ]
+   ]
+  },
+  {
+   "title": "平台谈判：版权怎么授权",
+   "lines": [
+    [
+     "平台代表",
+     "我们想买三年独家，价格按点击分成。",
+     "Chúng tôi muốn mua độc quyền ba năm, giá chia theo lượt xem."
+    ],
+    [
+     "版权方",
+     "独家可以，但要有保底。点击分成太不确定。",
+     "Độc quyền được, nhưng phải có mức bảo đảm. Chia theo lượt xem quá bấp bênh."
+    ],
+    [
+     "平台代表",
+     "保底可以谈，但独家期内不能再上别的平台。",
+     "Mức bảo đảm có thể bàn, nhưng trong thời gian độc quyền không được lên nền tảng khác."
+    ],
+    [
+     "版权方",
+     "那第二窗口期呢？影院下映后三个月，我们想自己发行。",
+     "Vậy cửa sổ thứ hai thì sao? Ba tháng sau khi rạp ngừng chiếu, chúng tôi muốn tự phát hành."
+    ],
+    [
+     "平台代表",
+     "可以，写进合同：独家只覆盖线上首轮。",
+     "Được, ghi vào hợp đồng: độc quyền chỉ bao vòng đầu trực tuyến."
+    ],
+    [
+     "版权方",
+     "还有盗版问题，平台要承担监测责任。",
+     "Còn vấn đề lậu, nền tảng phải chịu trách nhiệm giám sát."
+    ],
+    [
+     "平台代表",
+     "我们会做指纹识别和下架流程，但需要你们提供母版。",
+     "Chúng tôi sẽ làm nhận dạng vân tay và quy trình gỡ bỏ, nhưng cần các anh cung cấp bản gốc."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市电影局公布，去年本市电影票房增长百分之七，但国产艺术片平均排片占比不足百分之三。电影局表示，将试点艺术影院补贴，按放映场次给予支持，并鼓励平台开设经典影片专区。电影局同时表示，补贴申请每半年受理一次，评审结果将对外公示。",
+  "vi": "Sở điện ảnh thành phố công bố: năm ngoái doanh thu phòng vé thành phố tăng bảy phần trăm, nhưng tỉ lệ suất chiếu trung bình của phim nghệ thuật nội địa chưa đầy ba phần trăm. Sở cho biết sẽ thí điểm trợ cấp rạp nghệ thuật, hỗ trợ theo số suất chiếu, và khuyến khích nền tảng mở chuyên mục phim kinh điển. Sở cũng cho biết đơn xin trợ cấp tiếp nhận nửa năm một lần, kết quả xét duyệt sẽ công khai.",
+  "question": "Sở điện ảnh sẽ làm gì để hỗ trợ phim nghệ thuật?",
+  "options": [
+   "Thí điểm trợ cấp rạp nghệ thuật theo suất chiếu",
+   "Cấm phim thương mại",
+   "Tăng giá vé"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: thí điểm trợ cấp rạp nghệ thuật, hỗ trợ theo số suất chiếu."
+ },
+ "reading": {
+  "title": "艺术价值和票房不是一回事",
+  "zh": "评价一部电影，常有两套标准：一套看它卖了多少票，一套看它留下了什么。两套标准都合理，但混在一起用，就会得出奇怪的结论。票房高的片子，未必经得起十年后重看；艺术上被反复讨论的片子，也未必能让投资方回本。这不是谁对谁错，而是两种不同的目标。问题出在产业只承认一种目标。当排片、宣传、评奖都按同一套数字分配，创作者就只能在一个方向上竞争。结果是题材越来越像，节奏越来越快，观众也越来越疲惫。成熟的产业通常会给不同的作品留不同的通道：商业片进主流院线，艺术片进艺术影院和影展，实验作品靠基金和平台分账。三条通道各有各的评价标准，也各有各的观众。这样做不保证每部好片都被看见，但至少让“好”不止一种形状。或许多年以后，人们记住的不是当年的票房冠军，而是那些在深夜小厅里被反复放映的片段。",
+  "vi": "Đánh giá một bộ phim thường có hai bộ tiêu chuẩn: một xem nó bán được bao nhiêu vé, một xem nó để lại điều gì. Hai bộ tiêu chuẩn đều hợp lý, nhưng trộn vào nhau sẽ ra kết luận kỳ lạ. Phim doanh thu cao chưa chắc chịu được xem lại sau mười năm; phim được bàn luận nhiều về nghệ thuật cũng chưa chắc giúp nhà đầu tư hoàn vốn. Đây không phải đúng sai, mà là hai mục tiêu khác nhau. Vấn đề nằm ở chỗ ngành chỉ thừa nhận một mục tiêu. Khi suất chiếu, quảng bá, giải thưởng đều phân bổ theo cùng một bộ số, người sáng tạo chỉ có thể cạnh tranh trên một hướng. Kết quả là đề tài ngày càng giống nhau, nhịp phim ngày càng nhanh, khán giả ngày càng mệt. Một ngành trưởng thành thường để các tác phẩm khác nhau đi các kênh khác nhau: phim thương mại vào rạp chính, phim nghệ thuật vào rạp nghệ thuật và liên hoan, tác phẩm thử nghiệm dựa vào quỹ và chia doanh thu nền tảng. Ba kênh có tiêu chuẩn riêng, khán giả riêng. Cách này không bảo đảm mọi phim hay đều được thấy, nhưng ít nhất để “hay” không chỉ có một hình dạng. Có lẽ nhiều năm sau, người ta nhớ không phải quán quân phòng vé năm ấy, mà là những đoạn phim được chiếu đi chiếu lại trong phòng nhỏ lúc đêm khuya."
+ },
+ "recall": [
+  [
+   "lồng tiếng",
+   "配音"
+  ],
+  [
+   "đoạn, trích đoạn",
+   "片段"
+  ],
+  [
+   "giọng (nói/hát)",
+   "嗓音"
+  ],
+  [
+   "say mê không mệt",
+   "乐此不疲"
+  ],
+  [
+   "thiên đường, khu vui chơi",
+   "乐园"
+  ]
+ ],
+ "quiz": [
+  [
+   "Hai bộ tiêu chuẩn đánh giá phim là gì?",
+   [
+    "Doanh thu và giá trị để lại",
+    "Màu sắc và âm thanh",
+    "Dài và ngắn"
+   ],
+   0,
+   "Bài đọc mở đầu bằng hai tiêu chuẩn."
+  ],
+  [
+   "Vấn đề nằm ở đâu?",
+   [
+    "Ngành chỉ thừa nhận một mục tiêu",
+    "Khán giả không hiểu phim",
+    "Phim quá dài"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Hệ quả của việc chỉ có một thước đo là gì?",
+   [
+    "Đề tài giống nhau, nhịp nhanh, khán giả mệt",
+    "Phim hay hơn",
+    "Chi phí giảm"
+   ],
+   0,
+   "Bài đọc liệt kê ba hệ quả."
+  ],
+  [
+   "Bài đọc đề xuất gì?",
+   [
+    "Ba kênh với tiêu chuẩn riêng",
+    "Bỏ giải thưởng",
+    "Tăng giá vé"
+   ],
+   0,
+   "Bài đọc nêu ba kênh."
+  ],
+  [
+   "Điền từ: 让“好”不止一种___。",
+   [
+    "形状",
+    "价格",
+    "颜色"
+   ],
+   0,
+   "Câu gần kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "影",
+  "片",
+  "票",
+  "房",
+  "版",
+  "权"
+ ],
+ "writingTask": {
+  "prompt": "请写 220–280 字的短评：评一个你熟悉的电影片段，说明它为什么有效，并指出一处不足。",
+  "requirements": [
+   "Mô tả cảnh cụ thể",
+   "Có một lý do kỹ thuật hoặc nghệ thuật",
+   "Nêu một hạn chế",
+   "Không kể lại toàn bộ phim"
+  ],
+  "outline": [
+   "Cảnh được chọn",
+   "Điều gì làm nó hiệu quả",
+   "Một hạn chế",
+   "Kết: giá trị của cảnh trong tổng thể"
+  ],
+  "modelZh": "我选的片段是片尾的站台告别：镜头没有推近，人物也没有拥抱，只有列车进站的噪音和两秒钟的沉默。这个处理之所以有效，是因为它把情绪交给了环境，而不是台词。观众听见噪音，就知道时间在走，人物必须做决定。不足在于，前面的铺垫稍弱，观众对两人的关系了解不够，沉默的重量打了折扣。如果在中段多一个共同经历的小场景，这个结尾会更有力。总体而言，这个片段值得反复看，因为它把“说”换成了“等”。另外，演员的嗓音压得很低，反而比哭喊更让人难受，这也是导演的克制之处。",
+  "modelVi": "Đoạn tôi chọn là cảnh từ biệt ở sân ga cuối phim: máy quay không đẩy gần, nhân vật không ôm nhau, chỉ có tiếng tàu vào ga và hai giây im lặng. Cách xử lý này hiệu quả vì nó giao cảm xúc cho môi trường, không giao cho lời thoại. Khán giả nghe tiếng ồn là biết thời gian đang trôi, nhân vật buộc phải quyết định. Hạn chế là phần dẫn trước hơi yếu, khán giả chưa hiểu đủ quan hệ hai người, sức nặng của im lặng bị giảm. Nếu giữa phim có thêm một cảnh trải nghiệm chung, cái kết sẽ mạnh hơn. Nhìn chung, đoạn phim này đáng xem lại, vì nó đổi “nói” thành “đợi”. Ngoài ra, giọng diễn viên nén rất thấp, khó chịu hơn cả gào khóc, đó cũng là chỗ tiết chế của đạo diễn.",
+  "criteria": [
+   "Có cảnh cụ thể",
+   "Có lý do kỹ thuật",
+   "Có hạn chế",
+   "Không kể lại toàn bộ",
+   "Dùng đúng 宁可……也不…… hoặc 与其……不如……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "观众买票，买的不只是两个小时，而是一次被允许的感受。创作者要做的，是别让这份信任落空。",
+   "vi": "Khán giả mua vé không chỉ mua hai giờ đồng hồ, mà mua một lần được phép cảm xúc. Việc người sáng tạo phải làm là đừng để niềm tin đó rơi vào khoảng không.",
+   "notes": [
+    "“买的不只是……而是……” giữ cấu trúc nhấn mạnh.",
+    "“被允许的感受” dịch sát, giữ sắc thái tâm lý.",
+    "“别让这份信任落空” dịch “đừng để niềm tin đó rơi vào khoảng không”.",
+    "Câu hai giữ chủ thể “người sáng tạo”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một bộ phim hay không cần khán giả phải hiểu hết. Nó chỉ cần khiến người ta muốn xem lại.",
+   "zh": "一部好电影不需要观众全部看懂。它只需要让人想再看一遍。",
+   "notes": [
+    "“không cần…… chỉ cần……” giữ cấu trúc tương phản.",
+    "“hiểu hết” dịch 全部看懂.",
+    "“muốn xem lại” dịch 想再看一遍.",
+    "Câu ngắn, giữ nhịp dứt khoát."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“艺术电影该不该靠补贴生存？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "补贴",
+   "艺术",
+   "市场",
+   "观众",
+   "评价"
+  ],
+  "modelZh": "我的立场是：可以补贴，但补贴要补“通道”，不要补“结论”。第一，艺术片的问题不是没人看，而是看不到：排片少、宣传贵、观众不知道。补通道能解决这个。第二，补贴不该用来判定哪部片子“应该”被喜欢，那是评委和观众的事。反过来看，如果补贴直接给某部作品保票房，市场信号就被扭曲，创作者会去猜评审口味。因此我提出一个条件：补贴只用于降低放映和发行的门槛，并且公开申请标准和放映数据。",
+  "modelVi": "Lập trường của tôi là: có thể trợ cấp, nhưng trợ cấp phải trợ “kênh”, không trợ “kết luận”. Thứ nhất, vấn đề của phim nghệ thuật không phải không ai xem, mà là không xem được: suất chiếu ít, quảng bá đắt, khán giả không biết. Trợ kênh giải quyết được điều này. Thứ hai, trợ cấp không nên dùng để phán bộ phim nào “nên” được thích, đó là việc của giám khảo và khán giả. Nhìn ngược lại, nếu trợ cấp bảo đảm doanh thu cho một tác phẩm, tín hiệu thị trường bị bóp méo, người sáng tạo sẽ đi đoán khẩu vị giám khảo. Vì thế tôi nêu một điều kiện: trợ cấp chỉ dùng để hạ ngưỡng chiếu và phát hành, đồng thời công khai tiêu chuẩn xét duyệt và dữ liệu chiếu.",
+  "criteria": [
+   "Lập trường phân biệt kênh và kết luận",
+   "Hai lý do độc lập",
+   "Phản ví dụ về bảo đảm doanh thu",
+   "Điều kiện có cơ chế công khai",
+   "Dùng đúng 或……或…… hoặc 与其……宁可……"
+  ]
+ }
+}

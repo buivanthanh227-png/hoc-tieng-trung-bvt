@@ -1,0 +1,471 @@
+{
+ "n": 33,
+ "phase": 3,
+ "title": "该不该按下那个按钮",
+ "vi": "Có nên bấm nút đó không",
+ "theme": "Triết học · đạo đức · xung đột giá trị · quyết định xã hội",
+ "domains": [
+  "哲学",
+  "伦理",
+  "政策"
+ ],
+ "keyWords": [
+  "邪恶",
+  "凶恶",
+  "厌恶",
+  "严谨",
+  "严峻",
+  "困惑"
+ ],
+ "grammarIds": [
+  563,
+  564,
+  565
+ ],
+ "vocabularyIds": [
+  "9922",
+  "10003",
+  "10157",
+  "10125",
+  "10126",
+  "7851",
+  "10373",
+  "10854",
+  "7068",
+  "7069",
+  "7072",
+  "7073",
+  "7074",
+  "7076",
+  "7077",
+  "7079",
+  "7094",
+  "7095",
+  "7097",
+  "7099",
+  "7101",
+  "7102",
+  "7103",
+  "7104",
+  "7107",
+  "7109",
+  "7113",
+  "7114",
+  "7115",
+  "7116",
+  "7121",
+  "7124",
+  "7126",
+  "7138",
+  "7139",
+  "7140",
+  "7141",
+  "7142",
+  "7143",
+  "7150",
+  "7153",
+  "7154",
+  "7166",
+  "7168",
+  "7169",
+  "7170",
+  "7176",
+  "7177",
+  "7179",
+  "7191",
+  "7193",
+  "7194",
+  "7206",
+  "7208",
+  "7211",
+  "7216",
+  "7218",
+  "7220",
+  "7221",
+  "7222",
+  "7223",
+  "7225",
+  "7226",
+  "7227",
+  "7228",
+  "7230",
+  "7235",
+  "7242",
+  "7246",
+  "7258",
+  "7259",
+  "7261",
+  "7263",
+  "7289",
+  "7292",
+  "7303",
+  "7304",
+  "7305",
+  "7310",
+  "7316",
+  "7317",
+  "7323",
+  "7326",
+  "7336",
+  "7344",
+  "7347",
+  "7349",
+  "7350",
+  "7351",
+  "7353",
+  "7358",
+  "7367",
+  "7369",
+  "7371",
+  "7378",
+  "7385",
+  "7393",
+  "7398",
+  "7406",
+  "7409",
+  "7410",
+  "7411",
+  "7417",
+  "7419",
+  "7420",
+  "7440",
+  "7442",
+  "7448",
+  "7449",
+  "7454",
+  "7458",
+  "7466",
+  "7470",
+  "7472",
+  "7473",
+  "7475",
+  "7491",
+  "7527",
+  "7529",
+  "7531",
+  "7533",
+  "7535",
+  "7536",
+  "7537"
+ ],
+ "goals": [
+  "Phân biệt bốn khái niệm: nguyên tắc, lợi ích, trách nhiệm, hậu quả.",
+  "Đọc hiểu bài phân tích một xung đột đạo đức không có đáp án trọn vẹn.",
+  "Trình bày hai lập trường đối lập với lý lẽ riêng của từng bên.",
+  "Viết bài lập luận đa chiều, kết luận có điều kiện và nêu điều kiện đổi ý.",
+  "Thảo luận có phản biện, không quy kết động cơ cá nhân."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“恶”",
+   "note": "恶 đọc è khi nghĩa “xấu, ác” (邪恶, 恶劣), đọc wù khi nghĩa “ghét” (厌恶, 可恶), đọc ě khi nghĩa “buồn nôn”. Câu dưới đây là è.",
+   "zh": "把对方说成邪恶，往往是为了省掉论证。",
+   "vi": "Gọi đối phương là tà ác thường là để khỏi phải lập luận."
+  },
+  {
+   "term": "多音字“难”",
+   "note": "难 đọc nán khi nghĩa “khó” (难题, 困难), đọc nàn khi nghĩa “tai nạn, trách phạt” (灾难, 责难). Câu dưới đây là nán.",
+   "zh": "这个选择难在没有人能替你承担后果。",
+   "vi": "Lựa chọn này khó ở chỗ không ai gánh hậu quả thay bạn."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“伦理困境” ngắt 2+2, trọng âm rơi vào 困境; “知情同意” ngắt 2+2. Đọc sai nhịp dễ nghe thành “luân lý” và “tri tình”.",
+   "zh": "伦理困境和知情同意，是这门课的两个关键词。",
+   "vi": "Tình huống khó xử đạo đức và sự đồng ý có hiểu biết là hai từ khóa của môn này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "伦理委员会：自动驾驶的两难设定",
+   "lines": [
+    [
+     "工程师",
+     "系统在无法避免碰撞时，需要在“保护车内”与“减少总伤亡”之间选一个默认值。",
+     "Khi không tránh được va chạm, hệ thống phải chọn mặc định giữa “bảo vệ người trong xe” và “giảm tổng thương vong”."
+    ],
+    [
+     "伦理学家",
+     "这个默认值由谁定？工程师、监管者，还是车主？",
+     "Giá trị mặc định này do ai định? Kỹ sư, cơ quan quản lý, hay chủ xe?"
+    ],
+    [
+     "工程师",
+     "技术上谁都能设，问题是责任。",
+     "Về kỹ thuật ai cũng đặt được, vấn đề là trách nhiệm."
+    ],
+    [
+     "法学家",
+     "那就把选择权交给监管：统一默认值，公开说明理由，出事故按统一规则判定。",
+     "Vậy giao quyền chọn cho cơ quan quản lý: giá trị mặc định thống nhất, công khai lý do, tai nạn xảy ra phán theo quy tắc chung."
+    ],
+    [
+     "伦理学家",
+     "统一倒是统一了，可它把道德判断变成了行政条文。",
+     "Thống nhất thì thống nhất, nhưng nó biến phán đoán đạo đức thành điều khoản hành chính."
+    ],
+    [
+     "工程师",
+     "分散设定更糟：不同车有不同规则，路上就没人知道别人会怎么反应。",
+     "Đặt phân tán còn tệ hơn: mỗi xe một quy tắc, trên đường không ai biết xe khác sẽ phản ứng thế nào."
+    ],
+    [
+     "主持人",
+     "看来分歧不在技术，而在“由谁承担道德责任”。",
+     "Có vẻ khác biệt không ở kỹ thuật, mà ở chỗ “ai gánh trách nhiệm đạo đức”."
+    ]
+   ]
+  },
+  {
+   "title": "课堂讨论：救人还是守规则",
+   "lines": [
+    [
+     "学生甲",
+     "医生为了救一个急症病人，闯了红灯，这算不算错？",
+     "Bác sĩ vì cứu một bệnh nhân cấp cứu mà vượt đèn đỏ, có tính là sai không?"
+    ],
+    [
+     "学生乙",
+     "从规则看是错的，从后果看是对的。",
+     "Theo quy tắc là sai, theo hậu quả là đúng."
+    ],
+    [
+     "学生甲",
+     "那到底按哪个判？",
+     "Vậy rốt cuộc phán theo cái nào?"
+    ],
+    [
+     "教师",
+     "先问三个问题：有没有更好的办法？后果是否可预见？如果人人都这样做，会怎样？",
+     "Hỏi ba câu trước: có cách tốt hơn không? Hậu quả có lường trước được không? Nếu ai cũng làm vậy thì sao?"
+    ],
+    [
+     "学生乙",
+     "第三个问题最难。一个人闯红灯能救人，所有人都闯就没人敢过马路。",
+     "Câu thứ ba khó nhất. Một người vượt đèn cứu được người, tất cả cùng vượt thì không ai dám qua đường."
+    ],
+    [
+     "教师",
+     "所以说，规则的存在不是为了惩罚好人，而是为了防止“人人都特殊”。",
+     "Nên quy tắc tồn tại không phải để phạt người tốt, mà để ngăn “ai cũng là ngoại lệ”."
+    ],
+    [
+     "学生甲",
+     "那这位医生该不该被罚？",
+     "Vậy bác sĩ đó có nên bị phạt không?"
+    ],
+    [
+     "教师",
+     "可以减轻，但不宜完全免除。承认特殊，又不让特殊变成常态，这就是制度要处理的事。",
+     "Có thể giảm nhẹ, nhưng không nên miễn hoàn toàn. Thừa nhận ngoại lệ mà không để ngoại lệ thành bình thường, đó là việc thể chế phải xử lý."
+    ]
+   ]
+  },
+  {
+   "title": "采访：你愿意把决定交给算法吗",
+   "lines": [
+    [
+     "记者",
+     "如果医疗系统用算法分配稀缺资源，你能接受吗？",
+     "Nếu hệ thống y tế dùng thuật toán phân bổ nguồn lực khan hiếm, anh chấp nhận được không?"
+    ],
+    [
+     "市民",
+     "规则透明我就接受，最怕的是暗箱。",
+     "Quy tắc minh bạch thì tôi nhận, sợ nhất là hộp đen."
+    ],
+    [
+     "记者",
+     "可算法也可能有偏见。",
+     "Nhưng thuật toán cũng có thể thiên lệch."
+    ],
+    [
+     "研究者",
+     "对，所以要有三层约束：数据审计、结果复核、人工申诉。",
+     "Đúng, nên cần ba tầng ràng buộc: kiểm toán dữ liệu, rà soát kết quả, khiếu nại do người xử lý."
+    ],
+    [
+     "市民",
+     "申诉有用吗？",
+     "Khiếu nại có tác dụng không?"
+    ],
+    [
+     "研究者",
+     "有，但必须有时限和责任人。没有时限的申诉，等于没有。",
+     "Có, nhưng phải có thời hạn và người chịu trách nhiệm. Khiếu nại không thời hạn thì coi như không có."
+    ],
+    [
+     "记者",
+     "说到底，人们要的不是完美的算法，而是可追问的算法。",
+     "Suy cho cùng, người ta không cần thuật toán hoàn hảo, mà cần thuật toán có thể bị chất vấn."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市伦理委员会就医院资源分配规则公开征求意见。争议集中在“年龄是否可以作为优先标准”。委员会表示，任何标准都必须公开、可解释，并保留个案申诉渠道，避免规则变成冷冰冰的门槛。征求意见期为三十天，市民可通过官网或电话提交意见。",
+  "vi": "Ủy ban đạo đức thành phố lấy ý kiến công khai về quy tắc phân bổ nguồn lực bệnh viện. Tranh cãi tập trung ở “tuổi tác có thể làm tiêu chí ưu tiên hay không”. Ủy ban cho biết mọi tiêu chí đều phải công khai, giải thích được, và giữ kênh khiếu nại từng trường hợp, tránh để quy tắc thành ngưỡng lạnh lùng. Thời gian lấy ý kiến là ba mươi ngày, người dân có thể gửi ý kiến qua trang chính thức hoặc điện thoại.",
+  "question": "Ủy ban yêu cầu gì với mọi tiêu chí?",
+  "options": [
+   "Công khai, giải thích được, có kênh khiếu nại",
+   "Chỉ dùng tuổi tác",
+   "Giữ bí mật để tránh tranh cãi"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ ba yêu cầu: công khai, giải thích được, có kênh khiếu nại."
+ },
+ "reading": {
+  "title": "没有完美答案，只有说得清的理由",
+  "zh": "伦理讨论常被误解成“选好人还是选坏人”。真正困难的情况，往往两边都有道理：一边强调原则，另一边强调后果；一边说不能把人当工具，另一边说不能让更多人受苦。这时候，最没用的做法是给对方扣帽子。说别人“冷血”或“虚伪”，只是省掉了论证。有用的做法是把理由摊开：你依据什么原则？你预计什么后果？如果情况变化，你会不会改？三个问题问下来，很多分歧会缩小，剩下的分歧也更清楚。哲学在这里的作用，不是给出标准答案，而是提供一套追问的方法。它教人区分“我不同意”和“你错了”，也教人承认：有些选择无论怎么做，都要承担代价。正因为如此，制度才需要留出申诉和复核的空间，让具体的人在具体情境里被听见。说到底，伦理讨论的价值不在于消除分歧，而在于让分歧变得可以讨论。",
+  "vi": "Thảo luận đạo đức thường bị hiểu nhầm thành “chọn người tốt hay người xấu”. Những tình huống thực sự khó thường hai bên đều có lý: một bên nhấn nguyên tắc, bên kia nhấn hậu quả; một bên nói không được coi người là công cụ, bên kia nói không thể để nhiều người chịu khổ hơn. Lúc đó, cách vô ích nhất là dán nhãn cho đối phương. Nói người khác “lạnh lùng” hay “giả dối” chỉ là bỏ qua lập luận. Cách hữu ích là mở lý lẽ ra: bạn dựa trên nguyên tắc nào? Bạn dự đoán hậu quả gì? Nếu tình huống thay đổi, bạn có đổi ý không? Hỏi xong ba câu, nhiều khác biệt thu hẹp lại, phần còn lại cũng rõ hơn. Triết học ở đây không cho đáp án chuẩn, mà cung cấp một bộ cách truy vấn. Nó dạy phân biệt “tôi không đồng ý” với “bạn sai”, và dạy thừa nhận: có những lựa chọn dù làm thế nào cũng phải trả giá. Chính vì thế, thể chế cần để lại không gian khiếu nại và rà soát, để con người cụ thể trong hoàn cảnh cụ thể được lắng nghe. Suy cho cùng, giá trị của thảo luận đạo đức không nằm ở xóa bỏ khác biệt, mà ở chỗ làm cho khác biệt có thể bàn được."
+ },
+ "recall": [
+  [
+   "tà ác",
+   "邪恶"
+  ],
+  [
+   "hung ác",
+   "凶恶"
+  ],
+  [
+   "ghê tởm, chán ghét",
+   "厌恶"
+  ],
+  [
+   "nghiêm ngặt, chặt chẽ",
+   "严谨"
+  ],
+  [
+   "khắc nghiệt, gay go",
+   "严峻"
+  ]
+ ],
+ "quiz": [
+  [
+   "Cách vô ích nhất trong thảo luận đạo đức là gì?",
+   [
+    "Dán nhãn đối phương",
+    "Nêu nguyên tắc",
+    "Nêu hậu quả"
+   ],
+   0,
+   "Bài đọc nói rõ."
+  ],
+  [
+   "Ba câu hỏi hữu ích KHÔNG gồm câu nào?",
+   [
+    "Dựa trên nguyên tắc nào",
+    "Dự đoán hậu quả gì",
+    "Đối phương là người thế nào"
+   ],
+   2,
+   "Ba câu là nguyên tắc, hậu quả, điều kiện đổi ý."
+  ],
+  [
+   "Triết học ở đây làm gì?",
+   [
+    "Cung cấp cách truy vấn",
+    "Đưa đáp án chuẩn",
+    "Kết thúc tranh luận"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Vì sao thể chế cần kênh khiếu nại?",
+   [
+    "Để con người cụ thể được lắng nghe",
+    "Để giảm chi phí",
+    "Để tăng tốc"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ],
+  [
+   "Điền từ: 有些选择无论怎么做，都要___。",
+   [
+    "承担代价",
+    "得到奖励",
+    "避免争议"
+   ],
+   0,
+   "Bài đọc nói “phải trả giá”."
+  ]
+ ],
+ "writing": [
+  "伦",
+  "理",
+  "原",
+  "则",
+  "后",
+  "果"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字，就“医院在资源紧张时是否应按年龄优先”展开两方论证，并给出有条件的结论。",
+  "requirements": [
+   "Trình bày hai lập trường có lý lẽ",
+   "Phân biệt nguyên tắc và hậu quả",
+   "Kết luận kèm điều kiện",
+   "Không quy kết động cơ"
+  ],
+  "outline": [
+   "Tình huống",
+   "Lập trường A: ưu tiên tuổi trẻ vì số năm sống",
+   "Lập trường B: không phân biệt tuổi vì giá trị sinh mệnh",
+   "Điểm chung: minh bạch, có khiếu nại",
+   "Kết luận có điều kiện"
+  ],
+  "modelZh": "支持按年龄优先的人通常这样论证：资源有限时，优先救治预期寿命更长的人，能让总收益最大。这是一种后果论思路。反对者则强调原则：生命价值不能按年龄排序，否则老人会被系统性边缘化。两种说法都成立，只是依据不同。若只看后果，年龄标准会滑向“有用性”判断；若只看原则，资源分配可能失去可操作的尺度。我的结论是条件式的：如果分配规则公开、由多方共同制定、并保留个案申诉，那么可以在严格限定的范围内使用年龄作为参考；如果缺少这三项保障，就不应引入年龄标准。",
+  "modelVi": "Người ủng hộ ưu tiên theo tuổi thường lập luận: khi nguồn lực hạn chế, ưu tiên cứu người có tuổi thọ dự kiến dài hơn sẽ tối đa tổng lợi ích. Đây là cách nghĩ hệ quả luận. Phía phản đối nhấn nguyên tắc: giá trị sinh mệnh không thể xếp theo tuổi, nếu không người già sẽ bị gạt ra rìa một cách hệ thống. Hai cách nói đều đứng được, chỉ khác căn cứ. Nếu chỉ nhìn hậu quả, tiêu chí tuổi sẽ trượt sang phán đoán “hữu dụng”; nếu chỉ nhìn nguyên tắc, phân bổ có thể mất thước đo khả thi. Kết luận của tôi là có điều kiện: nếu quy tắc phân bổ công khai, do nhiều bên cùng xây dựng, và giữ khiếu nại từng trường hợp, thì có thể dùng tuổi làm tham chiếu trong phạm vi hẹp; nếu thiếu ba bảo đảm này, không nên đưa tiêu chí tuổi vào.",
+  "criteria": [
+   "Hai lập trường có lý lẽ riêng",
+   "Phân biệt nguyên tắc/hậu quả",
+   "Kết luận có điều kiện",
+   "Không quy kết động cơ",
+   "Dùng đúng 虽说……但…… hoặc 别看……"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "道德争论最难的地方，不是说服对方，而是承认对方可能也有道理。承认这一点，讨论才能继续。",
+   "vi": "Chỗ khó nhất của tranh luận đạo đức không phải thuyết phục đối phương, mà là thừa nhận đối phương có thể cũng có lý. Thừa nhận điều này, cuộc thảo luận mới tiếp tục được.",
+   "notes": [
+    "“不是……而是……” giữ cấu trúc đối lập.",
+    "“承认对方可能也有道理” dịch sát, giữ “có thể”.",
+    "“讨论才能继续” dịch “cuộc thảo luận mới tiếp tục được”.",
+    "Câu hai ngắn, giữ nhịp."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Không có quyết định nào miễn phí. Điều chúng ta có thể làm là nói rõ: ai trả giá, trả bao nhiêu, và vì sao.",
+   "zh": "没有哪个决定是免费的。我们能做的，是说清楚：谁付代价、付多少、为什么。",
+   "notes": [
+    "“miễn phí” dịch 免费, giữ ẩn dụ chi phí.",
+    "“nói rõ” dịch 说清楚.",
+    "Ba vế “ai / bao nhiêu / vì sao” giữ song song.",
+    "Câu hai dùng 我们能做的，是……, giữ cấu trúc."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“为了多数人的利益，可以牺牲少数人的权利吗？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một điều kiện.",
+  "keywords": [
+   "多数",
+   "少数",
+   "权利",
+   "代价",
+   "程序"
+  ],
+  "modelZh": "我的立场是：不能简单说可以或不可以，必须先看程序。第一，多数人的利益是真实的，回避它只会让问题更糟。第二，少数人的权利也是真实的，一旦可以被随意牺牲，今天被牺牲的是别人，明天可能就是自己。反过来看，如果任何政策只要有人说“我受影响”就停下，公共事务将无法推进。因此我提出一个条件：只有当受影响者被提前告知、有申辩机会、并获得实质补偿时，才可以在有限范围内牺牲少数人的便利，而不是牺牲他们的基本权利。",
+  "modelVi": "Lập trường của tôi là: không thể nói đơn giản là được hay không, phải xem thủ tục trước. Thứ nhất, lợi ích của số đông là thật, né tránh nó chỉ làm vấn đề tệ hơn. Thứ hai, quyền của số ít cũng là thật, một khi có thể bị hy sinh tùy tiện, hôm nay hy sinh người khác, mai có thể là chính mình. Nhìn ngược lại, nếu chính sách nào hễ có người nói “tôi bị ảnh hưởng” là dừng, công việc công sẽ không thể triển khai. Vì thế tôi nêu một điều kiện: chỉ khi người bị ảnh hưởng được thông báo trước, có cơ hội biện hộ, và được bù đắp thực chất, mới có thể hy sinh sự tiện lợi của số ít trong phạm vi hạn chế, chứ không phải quyền cơ bản của họ.",
+  "criteria": [
+   "Lập trường gắn với thủ tục",
+   "Hai lý do độc lập",
+   "Phản ví dụ về phủ quyết mọi chính sách",
+   "Điều kiện ba yếu tố",
+   "Dùng đúng X倒是X了 hoặc 虽说……但……"
+  ]
+ }
+}
