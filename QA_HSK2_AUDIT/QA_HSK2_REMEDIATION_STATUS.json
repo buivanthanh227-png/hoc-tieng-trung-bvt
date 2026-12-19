@@ -379,7 +379,7 @@
       "lessons": "1-15",
       "title": "Nút “Trợ lý AI đa năng” nổi che nội dung bài học trên mobile",
       "status": "FIXED",
-      "fix": "Host nhận hsk2-lesson-open khi mở bài; launcher display:none, hiện lại khi về danh sách.",
+      "fix": "Trên mobile ≤700px, host nhận hsk2-lesson-open khi mở bài; launcher display:none, hiện lại khi về danh sách. Desktop vẫn giữ launcher.",
       "evidence": [
         "QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md",
         "qa-tests/hsk2-course.test.cjs"

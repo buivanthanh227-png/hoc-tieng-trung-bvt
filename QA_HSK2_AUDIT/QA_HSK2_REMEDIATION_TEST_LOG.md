@@ -101,6 +101,7 @@ Server: `python3 -m http.server 12000` tại thư mục dự án.
 | Tìm kiếm `7` | 1 kết quả: Bài 7 |
 | Xóa từ khóa | 15 kết quả |
 | HSK 1 audio | `你好！` (không đổi) |
+| Launcher AI desktop khi mở bài | `display:block` (giữ nguyên) |
 | Lỗi console | 0 |
 
 ### Mobile 390×844
@@ -112,8 +113,8 @@ Server: `python3 -m http.server 12000` tại thư mục dự án.
 | Body | 13px |
 | Tràn ngang | 0px |
 | “不好意思” | 100×32px, một dòng |
-| Launcher AI khi mở bài | `display:none`, host class `hsk2-lesson-open` |
-| Launcher AI khi về danh sách | `display:block`, host class rỗng |
+| Launcher AI mobile khi mở bài | `display:none`, host class `hsk2-lesson-open` |
+| Launcher AI mobile khi về danh sách | `display:block`, host class rỗng |
 
 ## 5. Ảnh bằng chứng
 

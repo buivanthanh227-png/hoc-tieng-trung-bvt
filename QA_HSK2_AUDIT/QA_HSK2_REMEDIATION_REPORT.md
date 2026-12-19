@@ -77,7 +77,7 @@
 | HSK2-025 | P3 | FIXED | Thay placeholder “xem nghĩa trong phần từ vựng” bằng hướng dẫn đọc từ trọng tâm cụ thể. |
 | HSK2-026 | P3 | FIXED | `writingPinyin` của 过 Bài 4 = `guo`, khớp trợ từ trong từ vựng; không còn `Guò`/hậu tố số. |
 | HSK2-027 | P3 | FIXED | Sửa bản dịch ví dụ ngữ pháp Bài 4 thành câu hỏi “Màu xanh có đẹp hơn màu đen không?”. |
-| HSK2-028 | P3 | FIXED | Khi mở bài HSK 2, host nhận lớp `hsk2-lesson-open` và ẩn launcher AI; khi về danh sách hoặc đổi tab, launcher hiện lại. Đã kiểm tra `display:none`/`block`. |
+| HSK2-028 | P3 | FIXED | Trên mobile ≤700px, khi mở bài HSK 2 host nhận lớp `hsk2-lesson-open` và ẩn launcher AI; khi về danh sách hoặc đổi tab, launcher hiện lại. Desktop vẫn giữ launcher. Đã kiểm tra `display:none`/`block`. |
 | HSK2-029 | P3 | FIXED | Bài 9: D2 gọi cà phê khớp D1; Bài 14: D2 nói “có thể ở nhà một mình”, khớp D1. |
 | HSK2-030 | P3 | FIXED | Thêm ô “Tìm bài HSK 2” lọc 15 bài theo số/từ khóa; đã kiểm tra “西安” → Bài 3, “7” → Bài 7, xóa từ khóa → 15 bài. |
 | HSK2-031 | P3 | FIXED | Hiển thị “Đang tải danh sách bài HSK 2…” trước khi dữ liệu về; có test assertion và trạng thái `role="status"`. |
