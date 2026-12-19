@@ -279,6 +279,8 @@ def main():
     cvdict = load_cvdict()
     gloss_by_word, gloss_by_id = load_glosses()
     grammar_notes = read_json(os.path.join(CONTENT, 'grammar-notes.json'))
+    grammar_overrides_path = os.path.join(CONTENT, 'grammar-overrides.json')
+    grammar_overrides = read_json(grammar_overrides_path) if os.path.exists(grammar_overrides_path) else {}
     supplemental, supplemental_sources, supplemental_words = load_supplemental()
 
     entries, unresolved = {}, []
@@ -448,18 +450,21 @@ def main():
             note = grammar_notes.get(str(item['id']))
             if not note or not note.get('usage') or not note.get('error'):
                 raise SystemExit(f"Missing BVT grammar note for CTI #{item['id']}")
+            override = grammar_overrides.get(str(item['id']), {})
+            examples = override.get('examples') or item['examples'][:3]
+            first = examples[0]
             grammar_block.append({
                 'id': item['id'],
                 'title': item['grammar'],
                 'category': item['category'],
                 'subcategory': item.get('subcategory', ''),
-                'note': item['grammarVi'],
-                'usage': note['usage'],
-                'error': note['error'],
-                'zh': item['examples'][0]['zh'],
-                'py': item['examples'][0]['pinyin'],
-                'vi': item['examples'][0]['vi'],
-                'examples': [{'zh': ex['zh'], 'py': ex['pinyin'], 'vi': ex['vi']} for ex in item['examples'][:3]],
+                'note': override.get('note', item['grammarVi']),
+                'usage': override.get('usage', note['usage']),
+                'error': override.get('error', note['error']),
+                'zh': first['zh'],
+                'py': first.get('pinyin', first.get('py', '')),
+                'vi': first['vi'],
+                'examples': [{'zh': ex['zh'], 'py': ex.get('pinyin', ex.get('py', '')), 'vi': ex['vi']} for ex in examples],
             })
         words = [[entry['id'], entry['headword'], entry['pinyin'], entry['vi']] for entry in lesson['_words']]
         word_sources = [{
