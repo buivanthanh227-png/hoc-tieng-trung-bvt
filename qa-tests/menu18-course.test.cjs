@@ -16,8 +16,28 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk2-remediation-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-ask-ai-vocab-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
+});
+
+
+test('Every lesson vocabulary term can send a contextual usage question to the general AI chat', () => {
+  const vocabularyRenderer = script.slice(script.indexOf("const words=part(2"), script.indexOf("const pron=part(3"));
+  assert.ok(vocabularyRenderer.includes('data-course-ask-ai="1"'));
+  assert.ok(vocabularyRenderer.includes('Hỏi AI về cách dùng'));
+  assert.ok(script.includes("target.closest('[data-course-ask-ai]')"));
+  assert.ok(script.includes('askAiAboutCourseWord(askAiButton)'));
+  assert.ok(script.includes("target.BVTAiChat.ask(prompt)"));
+  assert.ok(script.includes("target.BVTAiChat.open(prompt)"));
+  assert.ok(script.includes("'- Chữ Hán: '+word[1]"));
+  assert.ok(script.includes("'- Pinyin: '+word[2]"));
+  assert.ok(script.includes("'- Nghĩa tiếng Việt: '+word[3]"));
+  assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
+  assert.ok(script.includes('+COURSE_AI_STYLE'));
+  assert.ok(script.includes('grid-column:1/-1'));
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-ask-ai-vocab-a';
+  assert.ok(html.includes(runtimeUrl));
+  assert.ok(sw.includes(runtimeUrl));
 });
 
 test('Nine HSK level buttons (1-6 plus three HSK 7-9 groups) and HSK 1 Lesson 01 are present', () => {
@@ -57,7 +77,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk2-remediation-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-ask-ai-vocab-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
