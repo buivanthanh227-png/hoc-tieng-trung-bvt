@@ -22,23 +22,23 @@
         [
           "岸",
           "Từ trọng tâm: bờ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“岸”，再把它放进自己的句子里。",
-          "qǐng xiān dú àn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "我们沿着河岸慢慢散步。",
+          "wǒ men yán zhe hé àn màn màn sàn bù 。",
+          "Chúng tôi đi dạo chậm rãi dọc bờ sông."
         ],
         [
           "按摩",
-          "Từ trọng tâm: mát-xa. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“按摩”的声调和词义，不要只记住字形。",
-          "zhù yì ànmó de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: mát-xa; xoa bóp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "他每天睡前都会按摩肩膀。",
+          "tā měi tiān shuì qián dōu huì ànmó jiān bǎng 。",
+          "Mỗi ngày trước khi ngủ anh ấy đều mát-xa vai."
         ],
         [
           "案例",
-          "Từ trọng tâm: vụ việc (lừa đảo, viêm gan, hợp tác quốc tế, v.v.). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“案例”以后，试着用它表达一个完整的意思。",
-          "xué huì ànlì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: vụ việc; trường hợp; ví dụ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "老师用真实案例讲解法律原则。",
+          "lǎo shī yòng zhēn shí ànlì jiǎng jiě fǎ lǜ yuán zé 。",
+          "Giáo viên dùng vụ việc thật để giảng giải nguyên tắc pháp luật."
         ]
       ],
       "grammar": [
@@ -190,7 +190,7 @@
         "zh": "政策研究员：有关《算法偏差与公共问责》的争论，表面上围绕技术效率与基本权利之间的取舍，实质上涉及自动化决策中的偏差如何被识别、解释并纠正。 调查记者：若仅以整体准确率衡量成效，缺少数字服务渠道的老年人与残障人士的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合分群体错误率、模型变更记录和申诉处理数据，并交代资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《算法偏差与公共问责》的制度难点？",
         "options": [
-          "既要处理sai lệch trong quyết định tự động được nhận diện, giải thích và sửa ra sao，也要保障người cao tuổi và người khuyết tật thiếu kênh dịch vụ số的权利。",
+          "既要处理自动化决策中的偏差如何被识别、解释并纠正，也要保障缺少数字服务渠道的老年人与残障人士的权利。",
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
@@ -213,23 +213,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《算法偏差与公共问责》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Sai lệch thuật toán và trách nhiệm giải trình công” từ góc độ thể chế.",
           "分析《算法偏差与公共问责》时，必须识别自动化决策中的偏差如何被识别、解释并纠正，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应缺少数字服务渠道的老年人与残障人士的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略高风险决定缺乏人工复核，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过独立算法审查与人工申诉，并结合分群体错误率、模型变更记录和申诉处理数据持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -328,13 +328,13 @@
           "3602",
           "按摩",
           "ànmó",
-          "mát-xa"
+          "mát-xa; xoa bóp"
         ],
         [
           "3603",
           "案例",
           "ànlì",
-          "vụ việc (lừa đảo, viêm gan, hợp tác quốc tế, v.v.)"
+          "vụ việc; trường hợp; ví dụ"
         ],
         [
           "3604",
@@ -370,7 +370,7 @@
           "3609",
           "百货",
           "bǎihuò",
-          "hàng hóa tổng hợp"
+          "bách hóa; hàng tổng hợp"
         ],
         [
           "3610",
@@ -394,7 +394,7 @@
           "3613",
           "败",
           "bài",
-          "đánh bại"
+          "thua; thất bại; làm hỏng"
         ],
         [
           "3614",
@@ -412,7 +412,7 @@
           "3616",
           "版",
           "bǎn",
-          "một đăng ký"
+          "bản in; phiên bản; trang"
         ],
         [
           "3617",
@@ -466,7 +466,7 @@
           "3625",
           "保修",
           "bǎoxiū",
-          "bảo đảm giữ đối tượng trong tình trạng tốt"
+          "bảo hành"
         ],
         [
           "3626",
@@ -556,7 +556,7 @@
           "3640",
           "背心",
           "bèixīn",
-          "áo không tay (áo vest, áo ghi lê, áo ba lỗ, áo tank top, v.v.)"
+          "áo không tay; áo ba lỗ"
         ],
         [
           "3641",
@@ -598,7 +598,7 @@
           "3647",
           "本土",
           "běntǔ",
-          "quốc gia quê hương"
+          "bản địa; quê nhà"
         ],
         [
           "3648",
@@ -610,7 +610,7 @@
           "3649",
           "比方",
           "bǐfang",
-          "phép loại suy"
+          "ví dụ; so sánh"
         ],
         [
           "3650",
@@ -868,7 +868,7 @@
           "3692",
           "部位",
           "bùwèi",
-          "phần (đặc biệt là của cơ thể, nhưng cũng có thể là của rau củ, ví dụ: rễ, hoặc của trang phục, ví dụ: tay áo, v.v.)"
+          "phần; bộ phận"
         ],
         [
           "3693",
@@ -922,7 +922,7 @@
           "3701",
           "采购",
           "cǎigòu",
-          "mua sắm (cho doanh nghiệp, v.v.)"
+          "mua sắm; thu mua"
         ],
         [
           "3702",
@@ -958,7 +958,7 @@
           "3707",
           "参展",
           "cānzhǎn",
-          "triển lãm hoặc tham gia hội chợ thương mại, v.v."
+          "tham gia triển lãm; tham gia hội chợ"
         ],
         [
           "3708",
@@ -988,7 +988,7 @@
           "3712",
           "测量",
           "cèliáng",
-          "khảo sát"
+          "đo lường; đo đạc"
         ],
         [
           "3713",
@@ -1036,7 +1036,7 @@
           "3720",
           "查询",
           "cháxún",
-          "kiểm tra"
+          "tra cứu; truy vấn"
         ]
       ],
       "writingPinyin": [
@@ -1073,23 +1073,23 @@
         [
           "拆除",
           "Từ trọng tâm: phá dỡ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“拆除”，再把它放进自己的句子里。",
-          "qǐng xiān dú chāichú ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "工人正在拆除旧厂房。",
+          "gōng rén zhèng zài chāichú jiù chǎng fáng 。",
+          "Công nhân đang phá dỡ nhà xưởng cũ."
         ],
         [
           "产出",
-          "Từ trọng tâm: sản xuất (sinh viên tốt nghiệp, sữa mẹ, chất thải độc hại, ý tưởng sáng tạo, v.v.). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“产出”的声调和词义，不要只记住字形。",
-          "zhù yì chǎnchū de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: sản xuất ra; tạo ra; đầu ra. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "这项研究产出了重要成果。",
+          "zhè xiàng yán jiū chǎnchū le zhòng yào chéng guǒ 。",
+          "Nghiên cứu này đã tạo ra thành quả quan trọng."
         ],
         [
           "产地",
-          "Từ trọng tâm: nguồn gốc (của sản phẩm). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“产地”以后，试着用它表达一个完整的意思。",
-          "xué huì chǎndì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: nơi sản xuất; xuất xứ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "这种水果的产地是南方。",
+          "zhè zhǒng shuǐ guǒ de chǎndì shì nán fāng 。",
+          "Nơi sản xuất của loại trái cây này là miền Nam."
         ]
       ],
       "grammar": [
@@ -1242,7 +1242,7 @@
         "question": "根据听力内容，哪一项最能说明《教育资源配置与区域均衡》的制度难点？",
         "options": [
           "只追求单一数字的改善，不必公开资料。",
-          "既要处理cách phân bổ ngân sách giáo dục hữu hạn giữa địa phương, trường và nhóm học sinh，也要保障học sinh vùng xa và người học cần hỗ trợ bổ sung的权利。",
+          "既要处理有限教育预算在地方、学校和不同学生群体之间的分配，也要保障偏远地区学生和需要额外支持的学习者的权利。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
         "answer": 1,
@@ -1264,23 +1264,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《教育资源配置与区域均衡》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Phân bổ nguồn lực giáo dục và cân bằng vùng miền” từ góc độ thể chế.",
           "分析《教育资源配置与区域均衡》时，必须识别有限教育经费如何在地区、学校和学生群体之间分配，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应偏远地区学生及需要额外支持的学习者的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略资源配置规则忽略小规模学校的实际成本，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过按需求分配经费并建立跨地区师资支持，并结合生均经费、教师稳定率、课程可及性和学习进步数据持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -1379,13 +1379,13 @@
           "3722",
           "产出",
           "chǎnchū",
-          "sản xuất (sinh viên tốt nghiệp, sữa mẹ, chất thải độc hại, ý tưởng sáng tạo, v.v.)"
+          "sản xuất ra; tạo ra; đầu ra"
         ],
         [
           "3723",
           "产地",
           "chǎndì",
-          "nguồn gốc (của sản phẩm)"
+          "nơi sản xuất; xuất xứ"
         ],
         [
           "3724",
@@ -1403,13 +1403,13 @@
           "3726",
           "肠",
           "cháng",
-          "biến thể cũ của 腸|肠[chang2]"
+          "ruột"
         ],
         [
           "3727",
           "常规",
           "chángguī",
-          "quy tắc ứng xử"
+          "thông lệ; quy ước"
         ],
         [
           "3728",
@@ -1439,25 +1439,25 @@
           "3732",
           "场次",
           "chǎngcì",
-          "số lần chiếu của một bộ phim, vở kịch, v.v."
+          "số suất chiếu; số buổi diễn"
         ],
         [
           "3733",
           "场地",
           "chǎngdì",
-          "không gian"
+          "sân bãi; địa điểm"
         ],
         [
           "3734",
           "场馆",
           "chǎngguǎn",
-          "địa điểm thể thao"
+          "nhà thi đấu; địa điểm"
         ],
         [
           "3735",
           "场合",
           "chǎnghé",
-          "tình huống"
+          "dịp; hoàn cảnh"
         ],
         [
           "3736",
@@ -1511,7 +1511,7 @@
           "3744",
           "潮流",
           "cháoliú",
-          "thủy triều"
+          "xu hướng; trào lưu"
         ],
         [
           "3745",
@@ -1553,7 +1553,7 @@
           "3751",
           "趁",
           "chèn",
-          "biến thể cũ của 趁[chen4]"
+          "nhân lúc; tranh thủ"
         ],
         [
           "3752",
@@ -1577,13 +1577,13 @@
           "3755",
           "撑",
           "chēng",
-          "hỗ trợ"
+          "chống; đỡ; căng"
         ],
         [
           "3756",
           "成",
           "chéng",
-          "thành công"
+          "thành; trở thành; xong"
         ],
         [
           "3757",
@@ -1595,7 +1595,7 @@
           "3758",
           "成千上万",
           "chéngqiān-shàngwàn",
-          "nghĩa đen: hàng ngàn và hàng chục ngàn (thành ngữ)"
+          "hàng nghìn hàng vạn"
         ],
         [
           "3759",
@@ -1607,7 +1607,7 @@
           "3760",
           "成语",
           "chéngyǔ",
-          "Thành ngữ tiếng Trung, thường gồm 4 chữ, thường ám chỉ một câu chuyện hoặc trích dẫn lịch sử"
+          "thành ngữ"
         ],
         [
           "3761",
@@ -1641,9 +1641,9 @@
         ],
         [
           "3766",
-          "乘2",
+          "乘",
           "chéng",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "nhân (phép nhân); lợi dụng"
         ],
         [
           "3767",
@@ -1667,7 +1667,7 @@
           "3770",
           "持有",
           "chíyǒu",
-          "nắm giữ (hộ chiếu, quan điểm, v.v.)"
+          "nắm giữ; sở hữu"
         ],
         [
           "3771",
@@ -1685,13 +1685,13 @@
           "3773",
           "冲动",
           "chōngdòng",
-          "có sự thôi thúc"
+          "bốc đồng; xúc động"
         ],
         [
           "3774",
           "冲击",
           "chōngjī",
-          "tấn công"
+          "xung kích; tác động"
         ],
         [
           "3775",
@@ -1715,7 +1715,7 @@
           "3778",
           "崇拜",
           "chóngbài",
-          "thờ cúng"
+          "sùng bái"
         ],
         [
           "3779",
@@ -2123,24 +2123,24 @@
       "pronunciation": [
         [
           "打雷",
-          "Từ trọng tâm: sấm rền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“打雷”，再把它放进自己的句子里。",
-          "qǐng xiān dú dǎléi ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "Từ trọng tâm: sấm sét; trời nổi sấm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "外面正在打雷，别站在树下。",
+          "wài miàn zhèng zài dǎléi ， bié zhàn zài shù xià 。",
+          "Bên ngoài đang sấm sét, đừng đứng dưới gốc cây."
         ],
         [
           "打造",
           "Từ trọng tâm: tạo ra. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“打造”的声调和词义，不要只记住字形。",
-          "zhù yì dǎzào de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "公司希望打造自己的品牌。",
+          "gōng sī xī wàng dǎzào zì jǐ de pǐn pái 。",
+          "Công ty hy vọng tạo dựng thương hiệu của riêng mình."
         ],
         [
           "打仗",
           "Từ trọng tâm: đánh trận. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“打仗”以后，试着用它表达一个完整的意思。",
-          "xué huì dǎzhàng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "那个国家已经多年没有打仗了。",
+          "nà ge guó jiā yǐ jīng duō nián méi yǒu dǎzhàng le 。",
+          "Đất nước đó đã nhiều năm không có chiến tranh."
         ]
       ],
       "grammar": [
@@ -2294,7 +2294,7 @@
         "options": [
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。",
-          "既要处理cách đồng thời bảo tồn diện mạo lịch sử và cải thiện điều kiện sống，也要保障cư dân lâu năm, người thuê nhà và hộ kinh doanh nhỏ的权利。"
+          "既要处理在保护历史风貌的同时改善居住条件，也要保障长期居民、租户和小经营者的权利。"
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh cách đồng thời bảo tồn diện mạo lịch sử và cải thiện điều kiện sống và yêu cầu dựa vào bằng chứng.",
@@ -2315,23 +2315,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《历史街区更新中的权利协调》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Điều hòa quyền lợi trong cải tạo khu phố lịch sử” từ góc độ thể chế.",
           "分析《历史街区更新中的权利协调》时，必须识别历史风貌保护与改善居民居住条件如何同步推进，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应长期居民、租户和小型地方经营者的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略更新收益上升而原社区却失去居住能力，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过分阶段修缮并设置居民安置与租金监测机制，并结合建筑价值评估、居民迁移数据和租金变化持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -2424,7 +2424,7 @@
           "3841",
           "打雷",
           "dǎléi",
-          "sấm rền"
+          "sấm sét; trời nổi sấm"
         ],
         [
           "3842",
@@ -2478,7 +2478,7 @@
           "3850",
           "大伙儿",
           "dàhuǒr",
-          "biến thể er hoá của 大伙[da4 huo3]"
+          "mọi người"
         ],
         [
           "3851",
@@ -2520,7 +2520,7 @@
           "3857",
           "代理",
           "dàilǐ",
-          "đại diện cho ai đó trong một vị trí trách nhiệm"
+          "đại lý; đại diện"
         ],
         [
           "3858",
@@ -2652,7 +2652,7 @@
           "3879",
           "倒车",
           "dǎochē",
-          "đổi xe buýt, xe lửa, v.v."
+          "lùi xe"
         ],
         [
           "3880",
@@ -2940,7 +2940,7 @@
           "3927",
           "端",
           "duān",
-          "biến thể cũ của 端[duan1]"
+          "đầu; mút; bưng"
         ],
         [
           "3928",
@@ -3042,7 +3042,7 @@
           "3944",
           "恶心",
           "ěxin",
-          "biến thể của 惡心|恶心[e3 xin1]"
+          "buồn nôn; ghê tởm"
         ],
         [
           "3945",
@@ -3175,23 +3175,23 @@
         [
           "法规",
           "Từ trọng tâm: luật pháp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“法规”，再把它放进自己的句子里。",
-          "qǐng xiān dú fǎguī ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "新的法规将于下月生效。",
+          "xīn de fǎguī jiāng yú xià yuè shēng xiào 。",
+          "Quy định pháp luật mới sẽ có hiệu lực vào tháng sau."
         ],
         [
           "番",
-          "Từ trọng tâm: (hình thức kết hợp) ngoại (không phải Trung Quốc). Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“番”的声调和词义，不要只记住字形。",
-          "zhù yì fān de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: lần; đợt; phen. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "这一番话让我想了很久。",
+          "zhè yì fān huà ràng wǒ xiǎng le hěn jiǔ 。",
+          "Những lời này khiến tôi suy nghĩ rất lâu."
         ],
         [
           "凡是",
-          "Từ trọng tâm: mỗi và mọi. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“凡是”以后，试着用它表达一个完整的意思。",
-          "xué huì fánshì yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: phàm là; mọi; tất cả. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "凡是参加比赛的人都要登记。",
+          "fánshì cān jiā bǐ sài de rén dōu yào dēng jì 。",
+          "Mọi người tham gia cuộc thi đều phải đăng ký."
         ]
       ],
       "grammar": [
@@ -3343,7 +3343,7 @@
         "zh": "政策研究员：有关《气候韧性与基础设施治理》的争论，表面上围绕前期防灾投入与灾后恢复支出的优先次序，实质上涉及基础设施投资如何降低极端气候对脆弱地区的系统性影响。 调查记者：若仅以年度平均损失衡量成效，低洼社区、户外劳动者与关键公共服务使用者的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合气候情景、基础设施脆弱性评估和服务中断记录，并交代资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《气候韧性与基础设施治理》的制度难点？",
         "options": [
-          "既要处理cách đầu tư hạ tầng giảm tác động khí hậu cực đoan lên vùng dễ tổn thương，也要保障cộng đồng vùng trũng, lao động ngoài trời và người dùng dịch vụ thiết yếu的权利。",
+          "既要处理投资基础设施以降低极端气候对脆弱地区的影响，也要保障低洼社区、户外劳动者和基本服务使用者的权利。",
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
@@ -3366,23 +3366,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《气候韧性与基础设施治理》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Khả năng chống chịu khí hậu và quản trị hạ tầng” từ góc độ thể chế.",
           "分析《气候韧性与基础设施治理》时，必须识别基础设施投资如何降低极端气候对脆弱地区的系统性影响，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应低洼社区、户外劳动者与关键公共服务使用者的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略工程标准未能覆盖复合型极端事件，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过跨部门风险地图与关键节点加固，并结合气候情景、基础设施脆弱性评估和服务中断记录持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -3481,13 +3481,13 @@
           "3962",
           "番",
           "fān",
-          "(hình thức kết hợp) ngoại (không phải Trung Quốc)"
+          "lần; đợt; phen"
         ],
         [
           "3963",
           "凡是",
           "fánshì",
-          "mỗi và mọi"
+          "phàm là; mọi; tất cả"
         ],
         [
           "3964",
@@ -3761,9 +3761,9 @@
         ],
         [
           "4009",
-          "副2",
+          "副",
           "fù",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "phó; phụ (cấp dưới)"
         ],
         [
           "4010",
@@ -3785,9 +3785,9 @@
         ],
         [
           "4013",
-          "该2",
+          "该",
           "gāi",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "đó; ấy (chỉ người/vật đã nhắc)"
         ],
         [
           "4014",
@@ -3967,7 +3967,7 @@
           "4043",
           "革命",
           "gémìng",
-          "rút bỏ mệnh trời (và chuyển sang triều đại mới) (nghĩa gốc)"
+          "cách mạng"
         ],
         [
           "4044",
@@ -4226,23 +4226,23 @@
         [
           "固体",
           "Từ trọng tâm: chất rắn. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“固体”，再把它放进自己的句子里。",
-          "qǐng xiān dú gùtǐ ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "水冷却后会变成固体。",
+          "shuǐ lěng què hòu huì biàn chéng gùtǐ 。",
+          "Nước sau khi nguội sẽ biến thành chất rắn."
         ],
         [
           "故障",
-          "Từ trọng tâm: trục trặc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“故障”的声调和词义，不要只记住字形。",
-          "zhù yì gùzhàng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: trục trặc; hỏng hóc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "电梯发生了故障，只能走楼梯。",
+          "diàn tī fā shēng le gùzhàng ， zhǐ néng zǒu lóu tī 。",
+          "Thang máy bị trục trặc, chỉ có thể đi cầu thang."
         ],
         [
           "顾",
-          "Từ trọng tâm: chăm sóc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“顾”以后，试着用它表达一个完整的意思。",
-          "xué huì gù yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: quan tâm; chăm sóc; để ý. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "他忙着工作，顾不上吃饭。",
+          "tā máng zhe gōng zuò ， gù bú shàng chī fàn 。",
+          "Anh ấy bận làm việc, không lo nổi việc ăn cơm."
         ]
       ],
       "grammar": [
@@ -4395,7 +4395,7 @@
         "question": "根据听力内容，哪一项最能说明《新闻框架与证据边界》的制度难点？",
         "options": [
           "只追求单一数字的改善，不必公开资料。",
-          "既要处理cách khung đưa tin ảnh hưởng nhận định nhân quả của công chúng，也要保障độc giả thiếu chuyên môn nhưng cần dựa vào tin tức để quyết định的权利。",
+          "既要处理新闻框架如何影响公众的因果判断，也要保障缺乏专业知识却需要依据新闻作决定的读者的权利。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
         "answer": 1,
@@ -4417,23 +4417,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《新闻框架与证据边界》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Khung diễn giải tin tức và giới hạn bằng chứng” từ góc độ thể chế.",
           "分析《新闻框架与证据边界》时，必须识别报道框架如何影响公众对同一事件的因果判断，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应缺乏专业背景但需要据此作决定的读者的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略选择性呈现证据导致公众形成错误归因，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过公开证据链并区分事实、推断与评论，并结合原始材料、采访来源和更正记录持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -4532,13 +4532,13 @@
           "4082",
           "故障",
           "gùzhàng",
-          "trục trặc"
+          "trục trặc; hỏng hóc"
         ],
         [
           "4083",
           "顾",
           "gù",
-          "chăm sóc"
+          "quan tâm; chăm sóc; để ý"
         ],
         [
           "4084",
@@ -4550,7 +4550,7 @@
           "4085",
           "拐",
           "guǎi",
-          "biến thể của 枴|拐[guai3]"
+          "gậy; rẽ; bắt cóc"
         ],
         [
           "4086",
@@ -4616,7 +4616,7 @@
           "4096",
           "罐",
           "guàn",
-          "biến thể của 罐[guan4]"
+          "lọ; hũ; bình"
         ],
         [
           "4097",
@@ -5162,7 +5162,7 @@
           "4187",
           "汇",
           "huì",
-          "biến thể của 匯|汇[hui4]"
+          "chuyển tiền; hội tụ"
         ],
         [
           "4188",
@@ -5277,23 +5277,23 @@
         [
           "货车",
           "Từ trọng tâm: xe tải. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“货车”，再把它放进自己的句子里。",
-          "qǐng xiān dú huòchē ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "一辆货车停在仓库门口。",
+          "yí liàng huòchē tíng zài cāng kù mén kǒu 。",
+          "Một chiếc xe tải đỗ ở cửa kho."
         ],
         [
           "击败",
           "Từ trọng tâm: đánh bại. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“击败”的声调和词义，不要只记住字形。",
-          "zhù yì jībài de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "主队最终击败了对手。",
+          "zhǔ duì zuì zhōng jībài le duì shǒu 。",
+          "Đội chủ nhà cuối cùng đã đánh bại đối thủ."
         ],
         [
           "饥饿",
           "Từ trọng tâm: đói. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“饥饿”以后，试着用它表达一个完整的意思。",
-          "xué huì jī’è yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "长期饥饿会损害健康。",
+          "cháng qī jī’è huì sǔn hài jiàn kāng 。",
+          "Đói kéo dài sẽ gây hại cho sức khỏe."
         ]
       ],
       "grammar": [
@@ -5448,7 +5448,7 @@
         "options": [
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。",
-          "既要处理cách hệ thống hiệu suất tránh giản lược hợp tác phức tạp thành một con số，也要保障nhân viên liên phòng ban, quản lý tuyến đầu và người làm công việc khó thấy的权利。"
+          "既要处理绩效制度如何避免把复杂协作简化为一个数字，也要保障跨部门员工、一线管理者和从事不易被看见的工作者的权利。"
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh cách hệ thống hiệu suất tránh giản lược hợp tác phức tạp thành một con số và yêu cầu dựa vào bằng chứng.",
@@ -5469,23 +5469,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《绩效制度与组织信任》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Chế độ hiệu suất và niềm tin tổ chức” từ góc độ thể chế.",
           "分析《绩效制度与组织信任》时，必须识别绩效制度如何避免把复杂协作简化为单一数字，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应跨部门员工、基层管理者与承担隐性劳动的人的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略指标竞争诱发隐瞒问题与部门间推诿，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过引入团队结果、工作质量和员工反馈的复合评价，并结合项目交付记录、客户反馈和人员流动趋势持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -5932,7 +5932,7 @@
           "4260",
           "剑",
           "jiàn",
-          "biến thể của 劍|剑[jian4]"
+          "kiếm"
         ],
         [
           "4261",
@@ -6329,23 +6329,23 @@
         [
           "精准",
           "Từ trọng tâm: chính xác. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“精准”，再把它放进自己的句子里。",
-          "qǐng xiān dú jīngzhǔn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "这台仪器能精准测量温度。",
+          "zhè tái yí qì néng jīngzhǔn cè liáng wēn dù 。",
+          "Thiết bị này có thể đo nhiệt độ chính xác."
         ],
         [
           "井",
           "Từ trọng tâm: cái giếng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“井”的声调和词义，不要只记住字形。",
-          "zhù yì jǐng de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "村里有一口很深的井。",
+          "cūn lǐ yǒu yì kǒu hěn shēn de jǐng 。",
+          "Trong làng có một cái giếng rất sâu."
         ],
         [
           "颈椎",
           "Từ trọng tâm: đốt sống cổ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“颈椎”以后，试着用它表达一个完整的意思。",
-          "xué huì jǐngzhuī yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "长时间低头会伤害颈椎。",
+          "cháng shí jiān dī tóu huì shāng hài jǐngzhuī 。",
+          "Cúi đầu lâu sẽ gây hại cho đốt sống cổ."
         ]
       ],
       "grammar": [
@@ -6498,7 +6498,7 @@
         "zh": "政策研究员：有关《老龄化社会的照护体系》的争论，表面上围绕家庭照护传统与专业公共服务的责任边界，实质上涉及长期照护责任如何在家庭、社区与公共财政之间分担。 调查记者：若仅以机构床位数量衡量成效，失能老人、低收入照护家庭与基层护理人员的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合照护需求调查、护理人员供给和家庭负担数据，并交代资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《老龄化社会的照护体系》的制度难点？",
         "options": [
-          "既要处理cách chia sẻ trách nhiệm chăm sóc dài hạn giữa gia đình, cộng đồng và ngân sách công，也要保障người cao tuổi mất khả năng tự chăm sóc, gia đình thu nhập thấp và nhân viên chăm sóc的权利。",
+          "既要处理在家庭、社区和公共预算之间分担长期照护责任，也要保障失能老人、低收入家庭和照护人员的权利。",
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
@@ -6521,23 +6521,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《老龄化社会的照护体系》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Hệ thống chăm sóc trong xã hội già hóa” từ góc độ thể chế.",
           "分析《老龄化社会的照护体系》时，必须识别长期照护责任如何在家庭、社区与公共财政之间分担，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应失能老人、低收入照护家庭与基层护理人员的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略公共服务缺口转化为家庭成员的无偿劳动，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过整合社区护理、喘息服务和长期照护评估，并结合照护需求调查、护理人员供给和家庭负担数据持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -6748,15 +6748,15 @@
         ],
         [
           "4341",
-          "局1",
+          "局",
           "jú",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "ván; hiệp; trận (lượng từ)"
         ],
         [
           "4342",
-          "局2",
+          "局",
           "jú",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "cục; sở; văn phòng"
         ],
         [
           "4343",
@@ -7176,7 +7176,7 @@
           "4412",
           "啦",
           "la",
-          "thán từ ở cuối câu, viết gọn của 了啊, biểu thị cảm thán"
+          "trợ từ cuối câu (nhấn mạnh, thân mật)"
         ],
         [
           "4413",
@@ -7194,7 +7194,7 @@
           "4415",
           "赖",
           "lài",
-          "biến thể của 賴|赖[lai4]"
+          "dựa vào; phủ nhận; xấu"
         ],
         [
           "4416",
@@ -7254,7 +7254,7 @@
           "4425",
           "老鼠",
           "lǎoshǔ",
-          "chuột (LT:隻|只[zhi1])"
+          "con chuột"
         ],
         [
           "4426",
@@ -7296,7 +7296,7 @@
           "4432",
           "理科",
           "lǐkē",
-          "khoa học tự nhiên (đối lập với nhân văn 文科[wen2 ke1])"
+          "khoa học tự nhiên"
         ],
         [
           "4433",
@@ -7381,23 +7381,23 @@
         [
           "例外",
           "Từ trọng tâm: ngoại lệ. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“例外”，再把它放进自己的句子里。",
-          "qǐng xiān dú lìwài ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "这个规定没有例外。",
+          "zhè ge guī dìng méi yǒu lìwài 。",
+          "Quy định này không có ngoại lệ."
         ],
         [
           "粒",
           "Từ trọng tâm: hạt. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“粒”的声调和词义，不要只记住字形。",
-          "zhù yì lì de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "他吃了几粒药。",
+          "tā chī le jǐ lì yào 。",
+          "Anh ấy đã uống mấy viên thuốc."
         ],
         [
           "联合国",
           "Từ trọng tâm: Liên Hợp Quốc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“联合国”以后，试着用它表达一个完整的意思。",
-          "xué huì Liánhéguó yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "联合国总部设在纽约。",
+          "Liánhéguó zǒng bù shè zài Niǔ Yuē 。",
+          "Trụ sở Liên Hợp Quốc đặt tại New York."
         ]
       ],
       "grammar": [
@@ -7551,7 +7551,7 @@
         "question": "根据听力内容，哪一项最能说明《供应链碳责任与消费透明度》的制度难点？",
         "options": [
           "只追求单一数字的改善，不必公开资料。",
-          "既要处理cách truy xuất trách nhiệm môi trường dọc chuỗi cung ứng và giải thích cho người tiêu dùng，也要保障nhà cung cấp nhỏ, người nhạy cảm về giá và cộng đồng chịu ô nhiễm的权利。",
+          "既要处理沿供应链追溯环境责任并向消费者解释，也要保障小供应商、价格敏感消费者和受污染社区的权利。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
         "answer": 1,
@@ -7573,23 +7573,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《供应链碳责任与消费透明度》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Trách nhiệm carbon chuỗi cung ứng và minh bạch tiêu dùng” từ góc độ thể chế.",
           "分析《供应链碳责任与消费透明度》时，必须识别企业环境责任如何沿供应链追踪并向消费者说明，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应小型供应商、价格敏感消费者与受污染影响的社区的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略企业把高排放环节转移到披露范围之外，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过统一披露口径并为小型供应商提供核算支持，并结合生命周期评估、供应商审计和排放边界说明持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -7734,15 +7734,15 @@
         ],
         [
           "4450",
-          "料1",
+          "料",
           "liào",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "nguyên liệu; vật liệu"
         ],
         [
           "4451",
-          "料2",
+          "料",
           "liào",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "dự đoán; liệu tưởng"
         ],
         [
           "4452",
@@ -7838,7 +7838,7 @@
           "4467",
           "路况",
           "lùkuàng",
-          "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)"
+          "tình trạng đường sá"
         ],
         [
           "4468",
@@ -7848,9 +7848,9 @@
         ],
         [
           "4469",
-          "露1",
+          "露",
           "lù",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "lộ ra; để lộ"
         ],
         [
           "4470",
@@ -8084,7 +8084,7 @@
           "4508",
           "免税",
           "miǎnshuì",
-          "không chịu thuế (của chùa, hoàng gia, v.v.)"
+          "miễn thuế"
         ],
         [
           "4509",
@@ -8132,7 +8132,7 @@
           "4516",
           "妙",
           "miào",
-          "biến thể của 妙[miao4]"
+          "tuyệt; hay"
         ],
         [
           "4517",
@@ -8162,7 +8162,7 @@
           "4521",
           "民宿",
           "mínsù",
-          "(vay mượn chính tả từ tiếng Nhật 民宿 \"minshuku\") bất động sản cho thuê qua Airbnb hoặc nền tảng tương tự"
+          "nhà nghỉ homestay; chỗ ở cho thuê"
         ],
         [
           "4522",
@@ -8192,7 +8192,7 @@
           "4526",
           "名胜",
           "míngshèng",
-          "nơi nổi tiếng về cảnh đẹp hoặc di tích lịch sử"
+          "thắng cảnh; danh lam thắng cảnh"
         ],
         [
           "4527",
@@ -8433,23 +8433,23 @@
         [
           "农田",
           "Từ trọng tâm: đất nông nghiệp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“农田”，再把它放进自己的句子里。",
-          "qǐng xiān dú nóngtián ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "这片农田种满了水稻。",
+          "zhè piàn nóngtián zhòng mǎn le shuǐ dào 。",
+          "Cánh đồng này trồng đầy lúa nước."
         ],
         [
           "浓厚",
-          "Từ trọng tâm: dày. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“浓厚”的声调和词义，不要只记住字形。",
-          "zhù yì nónghòu de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: sâu đậm; nồng hậu; dày. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "他对历史有浓厚的兴趣。",
+          "tā duì lì shǐ yǒu nónghòu de xìng qù 。",
+          "Anh ấy có hứng thú sâu đậm với lịch sử."
         ],
         [
           "暖",
-          "Từ trọng tâm: biến thể của 暖[nuan3], ấm áp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“暖”以后，试着用它表达一个完整的意思。",
-          "xué huì nuǎn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: ấm; sưởi ấm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "春天来了，天气渐渐暖起来。",
+          "chūn tiān lái le ， tiān qì jiàn jiàn nuǎn qǐ lái 。",
+          "Mùa xuân đến, thời tiết dần ấm lên."
         ]
       ],
       "grammar": [
@@ -8604,7 +8604,7 @@
         "options": [
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。",
-          "既要处理cách duy trì truyền nghề và quyền kiểm soát cộng đồng sau khai thác thương mại，也要保障nghệ nhân, học viên trẻ và cư dân địa phương的权利。"
+          "既要处理在商业化开发后维持技艺传承和社区控制权，也要保障传承人、年轻学徒和当地居民的权利。"
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh cách duy trì truyền nghề và quyền kiểm soát cộng đồng sau khai thác thương mại và yêu cầu dựa vào bằng chứng.",
@@ -8625,23 +8625,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《非遗传承与商业化边界》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Di sản phi vật thể và giới hạn thương mại hóa” từ góc độ thể chế.",
           "分析《非遗传承与商业化边界》时，必须识别传统技艺商业开发后如何维持知识传承和社区控制权，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应技艺传承人、青年学徒与当地居民的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略商业品牌获利而传承群体失去议价能力，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过建立社区参与的授权、收益分配与传承评估机制，并结合传承谱系、学徒培养记录和社区授权文件持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -8740,13 +8740,13 @@
           "4562",
           "浓厚",
           "nónghòu",
-          "dày"
+          "sâu đậm; nồng hậu; dày"
         ],
         [
           "4563",
           "暖",
           "nuǎn",
-          "biến thể của 暖[nuan3], ấm áp"
+          "ấm; sưởi ấm"
         ],
         [
           "4564",
@@ -8962,7 +8962,7 @@
           "4599",
           "平方",
           "píngfāng",
-          "vuông (như trong: foot vuông, dặm vuông, căn bậc hai)"
+          "bình phương; vuông"
         ],
         [
           "4600",
@@ -8986,7 +8986,7 @@
           "4603",
           "评选",
           "píngxuǎn",
-          "bình chọn hoặc tuyển chọn theo phiếu bầu hoặc đồng thuận"
+          "bình chọn; tuyển chọn"
         ],
         [
           "4604",
@@ -9094,7 +9094,7 @@
           "4621",
           "启事",
           "qǐshì",
-          "thông báo (bằng văn bản, trên bảng tin, thư, báo hoặc trang web)"
+          "thông báo; cáo thị"
         ],
         [
           "4622",
@@ -9208,7 +9208,7 @@
           "4640",
           "枪",
           "qiāng",
-          "biến thể của 槍|枪[qiang1]"
+          "súng"
         ],
         [
           "4641",
@@ -9304,7 +9304,7 @@
           "4656",
           "清",
           "qīng",
-          "(nước, v.v.) trong"
+          "trong (nước); thanh khiết"
         ],
         [
           "4657",
@@ -9484,24 +9484,24 @@
       "pronunciation": [
         [
           "全程",
-          "Từ trọng tâm: toàn bộ quãng đường. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“全程”，再把它放进自己的句子里。",
-          "qǐng xiān dú quánchéng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "Từ trọng tâm: toàn bộ quá trình; suốt chặng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "他全程参加了这次会议。",
+          "tā quánchéng cān jiā le zhè cì huì yì 。",
+          "Anh ấy đã tham gia toàn bộ cuộc họp này."
         ],
         [
           "券",
-          "Từ trọng tâm: biến thể của 券[quan4]. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“券”的声调和词义，不要只记住字形。",
-          "zhù yì quàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: vé; phiếu; phiếu giảm giá. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "这张优惠券月底到期。",
+          "zhè zhāng yōu huì quàn yuè dǐ dào qī 。",
+          "Phiếu giảm giá này hết hạn vào cuối tháng."
         ],
         [
           "缺陷",
           "Từ trọng tâm: khuyết điểm. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“缺陷”以后，试着用它表达一个完整的意思。",
-          "xué huì quēxiàn yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "这个设计存在明显缺陷。",
+          "zhè ge shè jì cún zài míng xiǎn quēxiàn 。",
+          "Thiết kế này có khuyết điểm rõ ràng."
         ]
       ],
       "grammar": [
@@ -9654,7 +9654,7 @@
         "zh": "政策研究员：有关《科研传播中的不确定性》的争论，表面上围绕简化表达的可理解性与科学结论的准确性，实质上涉及如何向公众解释研究发现的适用范围和不确定性。 调查记者：若仅以标题中的确定性措辞衡量成效，非专业读者、教师与公共决策人员的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合研究设计、同行评审意见和数据可重复性说明，并交代资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《科研传播中的不确定性》的制度难点？",
         "options": [
-          "既要处理cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu，也要保障độc giả không chuyên, giáo viên và người quyết định công的权利。",
+          "既要处理解释研究发现的适用范围和不确定性，也要保障非专业读者、教师和公共决策者的权利。",
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
@@ -9677,23 +9677,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《科研传播中的不确定性》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Tính bất định trong truyền thông khoa học” từ góc độ thể chế.",
           "分析《科研传播中的不确定性》时，必须识别如何向公众解释研究发现的适用范围和不确定性，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应非专业读者、教师与公共决策人员的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略相关性被误读为因果关系并形成错误判断，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过同步发布通俗说明、研究限制和可重复资料，并结合研究设计、同行评审意见和数据可重复性说明持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -9786,13 +9786,13 @@
           "4681",
           "全程",
           "quánchéng",
-          "toàn bộ quãng đường"
+          "toàn bộ quá trình; suốt chặng"
         ],
         [
           "4682",
           "券",
           "quàn",
-          "biến thể của 券[quan4]"
+          "vé; phiếu; phiếu giảm giá"
         ],
         [
           "4683",
@@ -10026,7 +10026,7 @@
           "4721",
           "入选",
           "rùxuǎn",
-          "được chọn vào trong số những người được tuyển chọn"
+          "được chọn; trúng tuyển"
         ],
         [
           "4722",
@@ -10312,9 +10312,9 @@
         ],
         [
           "4769",
-          "升2",
+          "升",
           "shēng",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "lít (đơn vị thể tích)"
         ],
         [
           "4770",
@@ -10356,7 +10356,7 @@
           "4776",
           "师父",
           "shīfu",
-          "dùng cho 師傅|师傅 (ở Đài Loan)"
+          "sư phụ; thầy"
         ],
         [
           "4777",
@@ -10537,23 +10537,23 @@
         [
           "事项",
           "Từ trọng tâm: sự việc. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“事项”，再把它放进自己的句子里。",
-          "qǐng xiān dú shìxiàng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "请确认会议的各项事项。",
+          "qǐng què rèn huì yì de gè xiàng shìxiàng 。",
+          "Hãy xác nhận các hạng mục của cuộc họp."
         ],
         [
           "试图",
           "Từ trọng tâm: cố gắng. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“试图”的声调和词义，不要只记住字形。",
-          "zhù yì shìtú de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "他试图解释自己的想法。",
+          "tā shìtú jiě shì zì jǐ de xiǎng fǎ 。",
+          "Anh ấy cố gắng giải thích ý tưởng của mình."
         ],
         [
           "视觉",
           "Từ trọng tâm: thị giác. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“视觉”以后，试着用它表达一个完整的意思。",
-          "xué huì shìjué yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "这部电影的视觉效果很出色。",
+          "zhè bù diàn yǐng de shìjué xiào guǒ hěn chū sè 。",
+          "Hiệu ứng thị giác của bộ phim này rất xuất sắc."
         ]
       ],
       "grammar": [
@@ -10707,7 +10707,7 @@
         "question": "根据听力内容，哪一项最能说明《平台算法与公共空间治理》的制度难点？",
         "options": [
           "只追求单一数字的改善，不必公开资料。",
-          "既要处理cách hệ thống đề xuất ảnh hưởng hiển thị vấn đề công và ranh giới thảo luận，也要保障người có ý kiến thiểu số, thanh thiếu niên và người dùng ít nguồn tin的权利。",
+          "既要处理推荐系统如何影响公共议题的可见性和讨论边界，也要保障少数意见者、青少年和信息来源较少的用户的权利。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
         "answer": 1,
@@ -10729,23 +10729,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《平台算法与公共空间治理》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Thuật toán nền tảng và quản trị không gian công” từ góc độ thể chế.",
           "分析《平台算法与公共空间治理》时，必须识别推荐系统如何影响公共议题的可见度和讨论边界，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应少数意见表达者、青少年与信息来源单一的用户的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略同质化推荐加剧群体隔离与错误信息传播，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过评估推荐透明度并提供非个性化信息入口，并结合内容曝光分布、用户申诉和推荐结果审计持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -10880,7 +10880,7 @@
           "4808",
           "收藏",
           "shōucáng",
-          "sưu tầm (tác phẩm nghệ thuật, búp bê, đồ cổ, v.v.)"
+          "sưu tầm; thu thập"
         ],
         [
           "4809",
@@ -11154,9 +11154,9 @@
         ],
         [
           "4854",
-          "所2",
+          "所",
           "suǒ",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "trợ từ kết cấu “cái mà” (đứng trước động từ)"
         ],
         [
           "4855",
@@ -11168,7 +11168,7 @@
           "4856",
           "塔",
           "tǎ",
-          "biến thể cũ của 塔[ta3]"
+          "tháp"
         ],
         [
           "4857",
@@ -11228,7 +11228,7 @@
           "4866",
           "汤圆",
           "tāngyuán",
-          "viên bột nếp nấu hoặc chiên, thường ăn trong Tết Nguyên Tiêu"
+          "bánh trôi; viên chè"
         ],
         [
           "4867",
@@ -11246,7 +11246,7 @@
           "4869",
           "掏",
           "tāo",
-          "biến thể của 掏[tao1]"
+          "móc; lấy ra"
         ],
         [
           "4870",
@@ -11480,7 +11480,7 @@
           "4908",
           "通用",
           "tōngyòng",
-          "sử dụng mọi nơi, mọi lúc (thẻ, vé, v.v.)"
+          "thông dụng; dùng chung"
         ],
         [
           "4909",
@@ -11589,23 +11589,23 @@
         [
           "投资",
           "Từ trọng tâm: đầu tư. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“投资”，再把它放进自己的句子里。",
-          "qǐng xiān dú tóuzī ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "政府增加了教育投资。",
+          "zhèng fǔ zēng jiā le jiào yù tóuzī 。",
+          "Chính phủ đã tăng đầu tư cho giáo dục."
         ],
         [
           "透",
-          "Từ trọng tâm: (hình thức kết hợp) thâm nhập. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“透”的声调和词义，不要只记住字形。",
-          "zhù yì tòu de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "Từ trọng tâm: thấm; xuyên qua; triệt để. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "雨水透过了薄薄的屋顶。",
+          "yǔ shuǐ tòu guò le báo báo de wū dǐng 。",
+          "Nước mưa thấm qua mái nhà mỏng."
         ],
         [
           "透过",
           "Từ trọng tâm: đi qua. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“透过”以后，试着用它表达一个完整的意思。",
-          "xué huì tòuguò yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "透过窗户可以看到大海。",
+          "tòuguò chuāng hu kě yǐ kàn dào dà hǎi 。",
+          "Qua cửa sổ có thể nhìn thấy biển."
         ]
       ],
       "grammar": [
@@ -11760,7 +11760,7 @@
         "options": [
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。",
-          "既要处理cách kết nối tư cách liên vùng với dịch vụ giáo dục, y tế và lao động，也要保障lao động xuyên biên giới, gia đình di chuyển theo và người thiếu giấy tờ的权利。"
+          "既要处理把跨区域资格与教育、医疗和就业服务衔接起来，也要保障跨境劳动者、随迁家庭和缺少证件者的权利。"
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh cách kết nối tư cách liên vùng với dịch vụ giáo dục, y tế và lao động và yêu cầu dựa vào bằng chứng.",
@@ -11781,23 +11781,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《跨境流动与社会融入机制》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Di chuyển xuyên biên giới và cơ chế hòa nhập” từ góc độ thể chế.",
           "分析《跨境流动与社会融入机制》时，必须识别跨地区身份和资格如何衔接到教育、医疗与劳动服务，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应跨境劳动者、随迁家庭和缺少正式文件的人的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略文件衔接失败使弱势家庭长期处于服务空档，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过建立跨地区信息核验与基本服务转介机制，并结合服务申请去向、等待时长和资格拒绝原因持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -11896,7 +11896,7 @@
           "4922",
           "透",
           "tòu",
-          "(hình thức kết hợp) thâm nhập"
+          "thấm; xuyên qua; triệt để"
         ],
         [
           "4923",
@@ -12448,7 +12448,7 @@
           "5014",
           "下功夫",
           "xià gōngfu",
-          "xem 下工夫[xia4 gong1 fu5]"
+          "bỏ công sức; nỗ lực"
         ],
         [
           "5015",
@@ -12526,7 +12526,7 @@
           "5027",
           "现货",
           "xiànhuò",
-          "hàng hóa hoặc sản phẩm có sẵn ngay sau khi bán"
+          "hàng có sẵn"
         ],
         [
           "5028",
@@ -12641,23 +12641,23 @@
         [
           "向往",
           "Từ trọng tâm: khao khát. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“向往”，再把它放进自己的句子里。",
-          "qǐng xiān dú xiàngwǎng ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "他一直向往自由的生活。",
+          "tā yì zhí xiàngwǎng zì yóu de shēng huó 。",
+          "Anh ấy luôn khao khát cuộc sống tự do."
         ],
         [
           "项链",
           "Từ trọng tâm: dây chuyền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“项链”的声调和词义，不要只记住字形。",
-          "zhù yì xiàngliàn de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "这条项链是妈妈送给我的。",
+          "zhè tiáo xiàngliàn shì mā ma sòng gěi wǒ de 。",
+          "Sợi dây chuyền này là mẹ tặng tôi."
         ],
         [
           "相声",
-          "Từ trọng tâm: đối thoại hài. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“相声”以后，试着用它表达一个完整的意思。",
-          "xué huì xiàngsheng yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "Từ trọng tâm: hài kịch đối thoại. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "他们表演了一段相声。",
+          "tā men biǎo yǎn le yí duàn xiàngsheng 。",
+          "Họ đã biểu diễn một đoạn hài kịch đối thoại."
         ]
       ],
       "grammar": [
@@ -12810,7 +12810,7 @@
         "zh": "政策研究员：有关《复合风险下的危机协同》的争论，表面上围绕统一指挥效率与地方信息及时性，实质上涉及多种风险同时发生时如何确定指挥权和资源优先顺序。 调查记者：若仅以单项任务完成速度衡量成效，风险交叠区域居民与一线应急人员的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合演练评估、资源调度记录和现场信息更新时间，并交代资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《复合风险下的危机协同》的制度难点？",
         "options": [
-          "既要处理cách xác định quyền chỉ huy và ưu tiên nguồn lực khi nhiều rủi ro cùng xảy ra，也要保障cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu的权利。",
+          "既要处理在多种风险同时发生时确定指挥权和资源优先顺序，也要保障风险叠加地区居民和一线应急力量的权利。",
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
@@ -12833,23 +12833,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《复合风险下的危机协同》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Phối hợp khủng hoảng trước rủi ro kép” từ góc độ thể chế.",
           "分析《复合风险下的危机协同》时，必须识别多种风险同时发生时如何确定指挥权和资源优先顺序，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应风险交叠区域居民与一线应急人员的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略信息版本不一致造成响应延误或重复调度，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过预先约定联合指挥规则并共享态势信息，并结合演练评估、资源调度记录和现场信息更新时间持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -12954,7 +12954,7 @@
           "5043",
           "相声",
           "xiàngsheng",
-          "đối thoại hài"
+          "hài kịch đối thoại"
         ],
         [
           "5044",
@@ -12978,19 +12978,19 @@
           "5047",
           "消防",
           "xiāofáng",
-          "cứu hoả"
+          "cứu hỏa; phòng cháy chữa cháy"
         ],
         [
           "5048",
           "消耗",
           "xiāohào",
-          "tiêu thụ"
+          "tiêu hao; tiêu thụ"
         ],
         [
           "5049",
           "消灭",
           "xiāomiè",
-          "chấm dứt"
+          "tiêu diệt; xóa bỏ"
         ],
         [
           "5050",
@@ -13008,7 +13008,7 @@
           "5052",
           "小偷儿",
           "xiǎotōur",
-          "biến thể er hoá của 小偷|小偷[xiao3 tou1]"
+          "kẻ trộm nhỏ; kẻ cắp"
         ],
         [
           "5053",
@@ -13020,7 +13020,7 @@
           "5054",
           "效应",
           "xiàoyìng",
-          "hiệu ứng (hiện tượng khoa học)"
+          "hiệu ứng"
         ],
         [
           "5055",
@@ -13032,7 +13032,7 @@
           "5056",
           "协会",
           "xiéhuì",
-          "một hiệp hội"
+          "hiệp hội"
         ],
         [
           "5057",
@@ -13050,13 +13050,13 @@
           "5059",
           "携带",
           "xiédài",
-          "mang theo (trên người)"
+          "mang theo"
         ],
         [
           "5060",
           "心爱",
           "xīn’ài",
-          "người yêu quý"
+          "yêu quý; thân yêu"
         ],
         [
           "5061",
@@ -13068,7 +13068,7 @@
           "5062",
           "心灵",
           "xīnlíng",
-          "sáng dạ"
+          "tâm hồn; tinh thần"
         ],
         [
           "5063",
@@ -13080,13 +13080,13 @@
           "5064",
           "心疼",
           "xīnténg",
-          "rất yêu thương"
+          "xót xa; thương xót"
         ],
         [
           "5065",
           "心愿",
           "xīnyuàn",
-          "mong ước được ấp ủ"
+          "tâm nguyện; ước nguyện"
         ],
         [
           "5066",
@@ -13104,25 +13104,25 @@
           "5068",
           "新媒体",
           "xīnméitǐ",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "truyền thông mới"
         ],
         [
           "5069",
           "新能源",
           "xīnnéngyuán",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "năng lượng mới"
         ],
         [
           "5070",
           "新兴",
           "xīnxīng",
-          "(về thị trường, ngành công nghiệp, bệnh truyền nhiễm, v.v.) đang lên"
+          "mới nổi; đang lên"
         ],
         [
           "5071",
           "新颖",
           "xīnyǐng",
-          "nghĩa đen: chồi mới"
+          "mới lạ; độc đáo"
         ],
         [
           "5072",
@@ -13158,19 +13158,19 @@
           "5077",
           "型号",
           "xínghào",
-          "mẫu (phiên bản cụ thể của một sản phẩm sản xuất)"
+          "kiểu; mẫu; model"
         ],
         [
           "5078",
           "性价比",
           "xìngjiàbǐ",
-          "tỉ lệ chi phí-hiệu quả"
+          "hiệu quả trên giá"
         ],
         [
           "5079",
           "性能",
           "xìngnéng",
-          "chức năng"
+          "hiệu năng; tính năng"
         ],
         [
           "5080",
@@ -13206,7 +13206,7 @@
           "5085",
           "叙述",
           "xùshù",
-          "kể (một câu chuyện hoặc thông tin)"
+          "tường thuật; kể"
         ],
         [
           "5086",
@@ -13218,13 +13218,13 @@
           "5087",
           "选拔",
           "xuǎnbá",
-          "tuyển chọn người xuất sắc nhất"
+          "tuyển chọn"
         ],
         [
           "5088",
           "选修",
           "xuǎnxiū",
-          "(ở trường) học tự chọn"
+          "môn tự chọn; học tự chọn"
         ],
         [
           "5089",
@@ -13236,7 +13236,7 @@
           "5090",
           "学位",
           "xuéwèi",
-          "bằng cấp học thuật"
+          "học vị; bằng cấp"
         ],
         [
           "5091",
@@ -13254,7 +13254,7 @@
           "5093",
           "血管",
           "xuèguǎn",
-          "tĩnh mạch"
+          "mạch máu"
         ],
         [
           "5094",
@@ -13296,7 +13296,7 @@
           "5100",
           "亚军",
           "yàjūn",
-          "vị trí thứ hai (trong một cuộc thi thể thao)"
+          "á quân"
         ],
         [
           "5101",
@@ -13308,7 +13308,7 @@
           "5102",
           "淹没",
           "yānmò",
-          "bị nhấn chìm"
+          "nhấn chìm; ngập"
         ],
         [
           "5103",
@@ -13320,7 +13320,7 @@
           "5104",
           "延伸",
           "yánshēn",
-          "mở rộng"
+          "kéo dài; mở rộng"
         ],
         [
           "5105",
@@ -13332,7 +13332,7 @@
           "5106",
           "严",
           "yán",
-          "chặt (được niêm phong kín)"
+          "nghiêm; chặt; nghiêm khắc"
         ],
         [
           "5107",
@@ -13356,7 +13356,7 @@
           "5110",
           "言语",
           "yányǔ",
-          "từ ngữ"
+          "lời nói; ngôn ngữ"
         ],
         [
           "5111",
@@ -13368,7 +13368,7 @@
           "5112",
           "炎症",
           "yánzhèng",
-          "viêm nhiễm"
+          "viêm"
         ],
         [
           "5113",
@@ -13380,13 +13380,13 @@
           "5114",
           "研讨",
           "yántǎo",
-          "thảo luận"
+          "thảo luận; nghiên cứu thảo luận"
         ],
         [
           "5115",
           "眼光",
           "yǎnguāng",
-          "ánh nhìn"
+          "ánh mắt; tầm nhìn"
         ],
         [
           "5116",
@@ -13416,13 +13416,13 @@
           "5120",
           "仰",
           "yǎng",
-          "ngửa mặt"
+          "ngẩng; ngửa"
         ],
         [
           "5121",
           "养老",
           "yǎnglǎo",
-          "chu cấp cho người cao tuổi (thành viên gia đình)"
+          "chăm sóc người già; dưỡng lão"
         ],
         [
           "5122",
@@ -13446,7 +13446,7 @@
           "5125",
           "样",
           "yàng",
-          "cách"
+          "kiểu; cách; mẫu"
         ],
         [
           "5126",
@@ -13482,7 +13482,7 @@
           "5131",
           "野",
           "yě",
-          "cánh đồng"
+          "hoang dã; đồng nội"
         ],
         [
           "5132",
@@ -13494,13 +13494,13 @@
           "5133",
           "野外",
           "yěwài",
-          "nông thôn"
+          "ngoài trời; hoang dã"
         ],
         [
           "5134",
           "业",
           "yè",
-          "ngành kinh doanh"
+          "nghề; ngành"
         ],
         [
           "5135",
@@ -13512,7 +13512,7 @@
           "5136",
           "一辈子",
           "yíbèizi",
-          "(trong) cả một đời"
+          "cả đời; suốt đời"
         ],
         [
           "5137",
@@ -13548,13 +13548,13 @@
           "5142",
           "一流",
           "yīliú",
-          "chất lượng hàng đầu"
+          "hạng nhất; hàng đầu"
         ],
         [
           "5143",
           "一律",
           "yílǜ",
-          "giống nhau"
+          "nhất loạt; đều"
         ],
         [
           "5144",
@@ -13572,7 +13572,7 @@
           "5146",
           "一时",
           "yìshí",
-          "một khoảng thời gian"
+          "nhất thời; trong chốc lát"
         ],
         [
           "5147",
@@ -13590,7 +13590,7 @@
           "5149",
           "一向",
           "yíxiàng",
-          "một khoảng thời gian trong quá khứ gần đây"
+          "vốn; từ trước đến nay"
         ],
         [
           "5150",
@@ -13620,7 +13620,7 @@
           "5154",
           "医药",
           "yīyào",
-          "chăm sóc y tế và thuốc men"
+          "y dược; thuốc men"
         ],
         [
           "5155",
@@ -13638,7 +13638,7 @@
           "5157",
           "仪器",
           "yíqì",
-          "dụng cụ"
+          "máy móc; dụng cụ"
         ],
         [
           "5158",
@@ -13650,7 +13650,7 @@
           "5159",
           "姨",
           "yí",
-          "chị em của mẹ"
+          "dì (chị/em của mẹ)"
         ],
         [
           "5160",
@@ -13693,23 +13693,23 @@
         [
           "遗产",
           "Từ trọng tâm: di sản. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“遗产”，再把它放进自己的句子里。",
-          "qǐng xiān dú yíchǎn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "这座古城是世界文化遗产。",
+          "zhè zuò gǔ chéng shì shì jiè wén huà yíchǎn 。",
+          "Thành cổ này là di sản văn hóa thế giới."
         ],
         [
           "遗传",
           "Từ trọng tâm: di truyền. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“遗传”的声调和词义，不要只记住字形。",
-          "zhù yì yíchuán de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "这种病可能会遗传给下一代。",
+          "zhè zhǒng bìng kě néng huì yíchuán gěi xià yí dài 。",
+          "Căn bệnh này có thể di truyền cho thế hệ sau."
         ],
         [
           "遗址",
           "Từ trọng tâm: di tích. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“遗址”以后，试着用它表达一个完整的意思。",
-          "xué huì yízhǐ yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "考古队发现了古代遗址。",
+          "kǎo gǔ duì fā xiàn le gǔ dài yízhǐ 。",
+          "Đội khảo cổ đã phát hiện di tích cổ đại."
         ]
       ],
       "grammar": [
@@ -13863,7 +13863,7 @@
         "question": "根据听力内容，哪一项最能说明《代际公平与公共资源配置》的制度难点？",
         "options": [
           "只追求单一数字的改善，不必公开资料。",
-          "既要处理cách chi tiêu hiện tại cân bằng nhu cầu hôm nay và chi phí thế hệ sau，也要保障gia đình trẻ, người nộp thuế tương lai và người cao tuổi phụ thuộc dịch vụ công的权利。",
+          "既要处理当前支出在当下需求与后代成本之间取得平衡，也要保障年轻家庭、未来纳税人和依赖公共服务的老年人的权利。",
           "把问题完全交给个人处理，不需要制度协调。"
         ],
         "answer": 1,
@@ -13885,23 +13885,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《代际公平与公共资源配置》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Công bằng liên thế hệ và phân bổ nguồn lực công” từ góc độ thể chế.",
           "分析《代际公平与公共资源配置》时，必须识别当前公共支出如何兼顾当代需求与未来世代承担的成本，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应年轻家庭、未来纳税人与依赖公共服务的老人的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略短期项目挤压必要维护与未来公共投资，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过公开代际影响评估并设置长期预算情景，并结合人口预测、资产维护成本和长期财政承诺持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -14042,7 +14042,7 @@
           "5169",
           "议论",
           "yìlùn",
-          "bình luận"
+          "bàn luận; bình luận"
         ],
         [
           "5170",
@@ -14054,7 +14054,7 @@
           "5171",
           "抑制",
           "yìzhì",
-          "ức chế"
+          "ức chế; kiềm chế"
         ],
         [
           "5172",
@@ -14072,7 +14072,7 @@
           "5174",
           "因",
           "yīn",
-          "nguyên nhân"
+          "nguyên nhân; vì"
         ],
         [
           "5175",
@@ -14096,7 +14096,7 @@
           "5178",
           "引",
           "yǐn",
-          "kéo (ví dụ: dây cung)"
+          "kéo; dẫn; gây ra"
         ],
         [
           "5179",
@@ -14174,7 +14174,7 @@
           "5191",
           "涌现",
           "yǒngxiàn",
-          "xuất hiện số lượng lớn"
+          "xuất hiện hàng loạt"
         ],
         [
           "5192",
@@ -14186,7 +14186,7 @@
           "5193",
           "用处",
           "yòngchù",
-          "tính hữu ích"
+          "công dụng; ích lợi"
         ],
         [
           "5194",
@@ -14198,13 +14198,13 @@
           "5195",
           "用人",
           "yòngrén",
-          "người hầu"
+          "dùng người; người giúp việc"
         ],
         [
           "5196",
           "用心",
           "yòngxīn",
-          "động cơ"
+          "chú tâm; dụng tâm; động cơ"
         ],
         [
           "5197",
@@ -14216,7 +14216,7 @@
           "5198",
           "优先",
           "yōuxiān",
-          "có ưu tiên"
+          "ưu tiên"
         ],
         [
           "5199",
@@ -14234,7 +14234,7 @@
           "5201",
           "犹如",
           "yóurú",
-          "tương tự"
+          "giống như"
         ],
         [
           "5202",
@@ -14252,7 +14252,7 @@
           "5204",
           "有劲",
           "yǒujìn",
-          "mạnh mẽ"
+          "khỏe; có sức"
         ],
         [
           "5205",
@@ -14270,31 +14270,31 @@
           "5207",
           "余额",
           "yú’é",
-          "số dư (của tài khoản, hoá đơn, v.v.)"
+          "số dư"
         ],
         [
           "5208",
           "与其",
           "yǔqí",
-          "thay vì... (dùng trong cấu trúc dạng 與其|与其[yu3qi2] + {động từ 1} + 不如[bu4ru2] + {động từ 2} \"thay vì {động từ 1}, tốt hơn nên {động từ 2}\")"
+          "thay vì; chi bằng"
         ],
         [
           "5209",
           "羽绒服",
           "yǔróngfú",
-          "trang phục nhồi lông vũ"
+          "áo lông vũ; áo phao"
         ],
         [
           "5210",
           "浴室",
           "yùshì",
-          "phòng tắm (phòng dùng để tắm)"
+          "phòng tắm"
         ],
         [
           "5211",
           "预定",
           "yùdìng",
-          "lên lịch trước"
+          "đặt trước; định trước"
         ],
         [
           "5212",
@@ -14306,25 +14306,25 @@
           "5213",
           "预期",
           "yùqī",
-          "mong đợi"
+          "dự kiến; kỳ vọng"
         ],
         [
           "5214",
           "欲望",
           "yùwàng",
-          "khát khao"
+          "dục vọng; mong muốn"
         ],
         [
           "5215",
           "元素",
           "yuánsù",
-          "thành phần cơ bản của cái gì đó"
+          "nguyên tố; yếu tố"
         ],
         [
           "5216",
           "元宵",
           "yuánxiāo",
-          "Lễ Hội Đèn Lồng"
+          "Tết Nguyên Tiêu; bánh trôi"
         ],
         [
           "5217",
@@ -14342,7 +14342,7 @@
           "5219",
           "原材料",
           "yuáncáiliào",
-          "nguyên liệu và vật liệu bán thành phẩm"
+          "nguyên liệu thô"
         ],
         [
           "5220",
@@ -14360,7 +14360,7 @@
           "5222",
           "原始",
           "yuánshǐ",
-          "đầu tiên"
+          "nguyên thủy; ban đầu"
         ],
         [
           "5223",
@@ -14372,7 +14372,7 @@
           "5224",
           "圆满",
           "yuánmǎn",
-          "hài lòng"
+          "viên mãn; trọn vẹn"
         ],
         [
           "5225",
@@ -14384,7 +14384,7 @@
           "5226",
           "远程",
           "yuǎnchéng",
-          "từ xa"
+          "từ xa; đường dài"
         ],
         [
           "5227",
@@ -14396,7 +14396,7 @@
           "5228",
           "约束",
           "yuēshù",
-          "hạn chế"
+          "ràng buộc; hạn chế"
         ],
         [
           "5229",
@@ -14438,13 +14438,13 @@
           "5235",
           "运行",
           "yùnxíng",
-          "(thiên thể, v.v.) di chuyển trên quỹ đạo"
+          "vận hành; chạy"
         ],
         [
           "5236",
           "运营",
           "yùnyíng",
-          "hoạt động"
+          "vận hành; kinh doanh"
         ],
         [
           "5237",
@@ -14462,7 +14462,7 @@
           "5239",
           "灾",
           "zāi",
-          "biến thể cũ của 災|灾[zai1]"
+          "tai họa; thảm họa"
         ],
         [
           "5240",
@@ -14504,7 +14504,7 @@
           "5246",
           "赞赏",
           "zànshǎng",
-          "ngưỡng mộ"
+          "tán thưởng; khen ngợi"
         ],
         [
           "5247",
@@ -14522,7 +14522,7 @@
           "5249",
           "遭受",
           "zāoshòu",
-          "chịu"
+          "chịu; bị"
         ],
         [
           "5250",
@@ -14544,15 +14544,15 @@
         ],
         [
           "5253",
-          "则1",
+          "则",
           "zé",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "thì; vậy thì"
         ],
         [
           "5254",
           "扎",
           "zhā",
-          "(quân đội) đóng quân"
+          "đóng quân; châm; cắm"
         ],
         [
           "5255",
@@ -14588,7 +14588,7 @@
           "5260",
           "占据",
           "zhànjù",
-          "chiếm đóng"
+          "chiếm; chiếm giữ"
         ],
         [
           "5261",
@@ -14624,7 +14624,7 @@
           "5266",
           "长辈",
           "zhǎngbèi",
-          "người lớn tuổi"
+          "bậc trưởng bối; người lớn tuổi"
         ],
         [
           "5267",
@@ -14642,13 +14642,13 @@
           "5269",
           "招",
           "zhāo",
-          "tuyển dụng"
+          "tuyển; vẫy; gây"
         ],
         [
           "5270",
           "招待",
           "zhāodài",
-          "tổ chức tiệc"
+          "tiếp đãi; chiêu đãi"
         ],
         [
           "5271",
@@ -14660,7 +14660,7 @@
           "5272",
           "招收",
           "zhāoshōu",
-          "thuê"
+          "tuyển; thu nhận"
         ],
         [
           "5273",
@@ -14678,13 +14678,13 @@
           "5275",
           "折",
           "zhé",
-          "biến thể của 折[zhe2]"
+          "gãy; bẻ; chiết khấu"
         ],
         [
           "5276",
           "针",
           "zhēn",
-          "biến thể của 針|针[zhen1], kim"
+          "kim; mũi kim"
         ],
         [
           "5277",
@@ -14696,7 +14696,7 @@
           "5278",
           "真相",
           "zhēnxiàng",
-          "sự thật về cái gì"
+          "sự thật"
         ],
         [
           "5279",
@@ -14744,24 +14744,24 @@
       "pronunciation": [
         [
           "镇",
-          "Từ trọng tâm: đè xuống. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "请先读“镇”，再把它放进自己的句子里。",
-          "qǐng xiān dú zhèn ， zài bǎ tā fàng jìn zì jǐ de jù zi lǐ 。",
-          "Hãy đọc từ trọng tâm trước, sau đó đặt từ này vào câu của chính bạn."
+          "Từ trọng tâm: thị trấn; đè xuống; trấn áp. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
+          "这个小镇非常安静。",
+          "zhè ge xiǎo zhèn fēi cháng ān jìng 。",
+          "Thị trấn nhỏ này rất yên tĩnh."
         ],
         [
           "争吵",
           "Từ trọng tâm: cãi nhau. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "注意“争吵”的声调和词义，不要只记住字形。",
-          "zhù yì zhēngchǎo de shēng diào hé cí yì ， bú yào zhǐ jì zhù zì xíng 。",
-          "Chú ý thanh điệu và nghĩa của từ trọng tâm; không chỉ ghi nhớ mặt chữ."
+          "他们为一点小事争吵起来。",
+          "tā men wèi yì diǎn xiǎo shì zhēngchǎo qǐ lái 。",
+          "Họ cãi nhau vì một chuyện nhỏ."
         ],
         [
           "争夺",
           "Từ trọng tâm: tranh giành. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
-          "学会“争夺”以后，试着用它表达一个完整的意思。",
-          "xué huì zhēngduó yǐ hòu ， shì zhe yòng tā biǎo dá yí ge wán zhěng de yì si 。",
-          "Sau khi học từ trọng tâm, hãy thử dùng từ này để diễn đạt một ý hoàn chỉnh."
+          "两支球队正在争夺冠军。",
+          "liǎng zhī qiú duì zhèng zài zhēngduó guàn jūn 。",
+          "Hai đội bóng đang tranh giành chức vô địch."
         ]
       ],
       "grammar": [
@@ -14916,7 +14916,7 @@
         "options": [
           "只追求单一数字的改善，不必公开资料。",
           "把问题完全交给个人处理，不需要制度协调。",
-          "既要处理cách các nhóm khác giá trị hình thành phương án có thể chấp nhận khi phải đánh đổi，也要保障thành viên cộng đồng gánh chi phí chính sách nhưng thiếu kênh phát biểu的权利。"
+          "既要处理不同价值群体在必须权衡时形成可接受的方案，也要保障承担政策成本却缺少表达渠道的社区成员的权利。"
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh cách các nhóm khác giá trị hình thành phương án có thể chấp nhận khi phải đánh đổi và yêu cầu dựa vào bằng chứng.",
@@ -14937,23 +14937,23 @@
       },
       "recall": [
         [
-          "从制度角度概括《多元价值冲突与协商机制》的核心议题。",
+          "Tóm tắt vấn đề cốt lõi của “Xung đột đa giá trị và cơ chế tham vấn” từ góc độ thể chế.",
           "分析《多元价值冲突与协商机制》时，必须识别价值立场不同的群体如何在取舍中形成可接受方案，并说明制度安排如何影响不同群体。"
         ],
         [
-          "指出需要优先考虑的群体。",
+          "Nêu nhóm cần được ưu tiên xem xét.",
           "政策设计应回应承担政策成本但缺乏正式表达渠道的社区成员的实际处境，而不能只依据总体平均数据。"
         ],
         [
-          "说明一项制度性风险。",
+          "Nêu một rủi ro mang tính thể chế.",
           "如果忽略程序表面开放却无法改变既定决策，即使政策目标合理，也可能削弱公众信任。"
         ],
         [
-          "提出可审查的治理措施。",
+          "Đề xuất một biện pháp quản trị có thể kiểm tra, đánh giá.",
           "可以通过采用分阶段协商、影响评估和独立申诉程序，并结合参与者意见、利益分布和方案修改轨迹持续检查执行效果。"
         ],
         [
-          "说明长期评估的原则。",
+          "Nêu nguyên tắc đánh giá dài hạn.",
           "长期评估既要检验程序正当性，也要追踪资源分配和实际效果。"
         ]
       ],
@@ -15046,7 +15046,7 @@
           "5281",
           "镇",
           "zhèn",
-          "đè xuống"
+          "thị trấn; đè xuống; trấn áp"
         ],
         [
           "5282",
@@ -15076,7 +15076,7 @@
           "5286",
           "征求",
           "zhēngqiú",
-          "thu thập"
+          "thu thập; trưng cầu"
         ],
         [
           "5287",
@@ -15094,7 +15094,7 @@
           "5289",
           "正面",
           "zhèngmiàn",
-          "mặt trước"
+          "mặt trước; mặt tích cực"
         ],
         [
           "5290",
@@ -15124,19 +15124,19 @@
           "5294",
           "之所以",
           "zhīsuǒyǐ",
-          "(sau danh từ N và trước vị ngữ P) lý do mà N P"
+          "lý do mà; vì thế"
         ],
         [
           "5295",
-          "支2",
+          "支",
           "zhī",
-          "chưa có mục khớp chắc chắn trong CVDICT; cần duyệt"
+          "ủng hộ; chi trả; chống đỡ"
         ],
         [
           "5296",
           "支撑",
           "zhīchēng",
-          "chống đỡ"
+          "chống đỡ; hỗ trợ"
         ],
         [
           "5297",
@@ -15154,7 +15154,7 @@
           "5299",
           "脂肪",
           "zhīfáng",
-          "chất béo (trong cơ thể, thực vật, hoặc thực phẩm)"
+          "chất béo"
         ],
         [
           "5300",
@@ -15202,7 +15202,7 @@
           "5307",
           "只顾",
           "zhǐgù",
-          "chỉ mải mê (một việc)"
+          "chỉ chăm chăm; chỉ lo"
         ],
         [
           "5308",
@@ -15220,7 +15220,7 @@
           "5310",
           "指示",
           "zhǐshì",
-          "chỉ ra"
+          "chỉ thị; hướng dẫn"
         ],
         [
           "5311",
@@ -15286,7 +15286,7 @@
           "5321",
           "中断",
           "zhōngduàn",
-          "cắt ngắn"
+          "gián đoạn; ngắt"
         ],
         [
           "5322",
@@ -15304,7 +15304,7 @@
           "5324",
           "终点",
           "zhōngdiǎn",
-          "kết thúc"
+          "điểm cuối; đích"
         ],
         [
           "5325",
@@ -15316,7 +15316,7 @@
           "5326",
           "钟头",
           "zhōngtóu",
-          "giờ"
+          "giờ; tiếng đồng hồ"
         ],
         [
           "5327",
@@ -15340,7 +15340,7 @@
           "5330",
           "中奖",
           "zhòngjiǎng",
-          "trúng thưởng (trong xổ số, v.v.)"
+          "trúng thưởng"
         ],
         [
           "5331",
@@ -15358,7 +15358,7 @@
           "5333",
           "众所周知",
           "zhòngsuǒzhōuzhī",
-          "xem 眾所周知|众所周知[zhong4 suo3 zhou1 zhi1]"
+          "ai cũng biết; nổi tiếng"
         ],
         [
           "5334",
@@ -15376,7 +15376,7 @@
           "5336",
           "州",
           "zhōu",
-          "châu"
+          "bang; châu"
         ],
         [
           "5337",
@@ -15412,13 +15412,13 @@
           "5342",
           "株",
           "zhū",
-          "thân cây"
+          "cây; gốc cây"
         ],
         [
           "5343",
           "诸多",
           "zhūduō",
-          "(dùng cho những thứ trừu tượng) rất nhiều, nhiều"
+          "nhiều; rất nhiều"
         ],
         [
           "5344",
@@ -15454,7 +15454,7 @@
           "5349",
           "主流",
           "zhǔliú",
-          "dòng chính (của một con sông)"
+          "dòng chính; xu hướng chính"
         ],
         [
           "5350",
@@ -15502,7 +15502,7 @@
           "5357",
           "著作",
           "zhùzuò",
-          "viết"
+          "tác phẩm; trước tác"
         ],
         [
           "5358",
@@ -15520,7 +15520,7 @@
           "5360",
           "专题",
           "zhuāntí",
-          "chủ đề cụ thể (được đề cập trong sách, bài giảng, chương trình TV, v.v.)"
+          "chuyên đề"
         ],
         [
           "5361",
@@ -15556,13 +15556,13 @@
           "5366",
           "转让",
           "zhuǎnràng",
-          "chuyển nhượng (quyền sở hữu, quyền lợi, v.v.)"
+          "chuyển nhượng"
         ],
         [
           "5367",
           "转身",
           "zhuǎnshēn",
-          "(người) quay lại"
+          "quay người; quay lại"
         ],
         [
           "5368",
@@ -15610,7 +15610,7 @@
           "5375",
           "资本",
           "zīběn",
-          "vốn (kinh tế)"
+          "vốn; tư bản"
         ],
         [
           "5376",
@@ -15622,7 +15622,7 @@
           "5377",
           "自豪",
           "zìháo",
-          "tự hào (về thành tựu, v.v.)"
+          "tự hào"
         ],
         [
           "5378",
@@ -15670,7 +15670,7 @@
           "5385",
           "字幕",
           "zìmù",
-          "chú thích"
+          "phụ đề"
         ],
         [
           "5386",
@@ -15688,7 +15688,7 @@
           "5388",
           "总计",
           "zǒngjì",
-          "tổng (toàn bộ)"
+          "tổng cộng"
         ],
         [
           "5389",
@@ -15700,13 +15700,13 @@
           "5390",
           "总算",
           "zǒngsuàn",
-          "cuối cùng"
+          "cuối cùng; rốt cuộc"
         ],
         [
           "5391",
           "粽子",
           "zòngzi",
-          "gạo nếp và nhân lựa chọn gói trong lá và hấp hoặc luộc"
+          "bánh ú; bánh chưng"
         ],
         [
           "5392",
@@ -15718,7 +15718,7 @@
           "5393",
           "足",
           "zú",
-          "(dạng kết hợp) bàn chân"
+          "bàn chân; đủ"
         ],
         [
           "5394",
@@ -15760,7 +15760,7 @@
           "5400",
           "罪",
           "zuì",
-          "biến thể của 罪[zui4], tội phạm"
+          "tội; tội ác"
         ]
       ],
       "writingPinyin": [
