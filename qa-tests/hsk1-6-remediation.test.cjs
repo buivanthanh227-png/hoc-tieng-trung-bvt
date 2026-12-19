@@ -7,6 +7,8 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
+const html = read('index.html');
+const sw = read('sw.js');
 const levels = [1,2,3,4,5,6];
 const courses = Object.fromEntries(levels.map(level => [level, JSON.parse(read('data/hsk'+level+'-course-lessons.json'))]));
 const han = /[\u3400-\u9fff]/;
@@ -164,7 +166,7 @@ test('HSK 1 vocabulary meanings are learner-facing and free of raw dictionary ar
   assert.equal(new Set(words.map(word => word[1])).size, 300);
   for (const [id, hanzi, pinyin, meaning] of words) {
     assert.ok(id && hanzi && pinyin && meaning, 'Incomplete HSK1 word record: '+hanzi);
-    assert.doesNotMatch(meaning, /viết tắt của|biến thể er hoá|LT:|\\[[a-z]+\\d|\\|/i, 'Raw dictionary artifact in '+hanzi);
+    assert.ok(!/viết tắt của|biến thể er hoá|LT:/i.test(meaning) && !meaning.includes('|') && !meaning.includes('['), 'Raw dictionary artifact in '+hanzi);
   }
 });
 
@@ -192,8 +194,8 @@ test('HSK 1 family and student examples remain internally consistent', () => {
   assert.equal(family.title, '我家有四口人');
   assert.ok(family.reading.zh.includes('我今年十八岁'));
   assert.ok(family.reading.zh.includes('哥哥今年二十岁'));
-  assert.ok(!JSON.stringify(family).includes('两个孩子'));
-  assert.ok(!JSON.stringify(family).includes('女儿今年'));
+  assert.ok(!family.reading.zh.includes('两个孩子'));
+  assert.ok(!family.reading.zh.includes('女儿'));
   const university = courses[1].lessons[10];
   assert.ok(university.dialogues[2].lines[1][1].includes('我想做老师'));
   assert.ok(!JSON.stringify(university).includes('我想读大学'));

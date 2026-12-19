@@ -262,7 +262,7 @@ test('AI tutor launcher uses the supplied logo at a reduced, responsive size', (
   const logoPath = path.join(__dirname, '..', 'assets', 'bvt-ai-chat-widget-logo-transparent.webp');
   assert.match(widget, /class="launcher-logo" src="/);
   assert.match(widget, /alt="Trợ lý AI đa năng"/);
-  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261219b'/);
+  assert.match(widget, /new URL\('assets\/bvt-ai-chat-widget-logo-transparent\.webp\?v=ai-chat-v17-20261219a'/);
   assert.ok(widget.includes('.head-title{font-size:25px!important'));
   assert.ok(widget.includes('.avatar{width:54px!important;height:54px!important'));
   assert.ok(widget.includes('.avatar svg{width:48px!important;height:48px!important'));

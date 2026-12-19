@@ -82,7 +82,7 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
   assert.ok(script.includes('function lessonRange(){const config=HSK_COURSE_CONFIG[active];return config&&config.range?config.range:[1,lessonTotal()];}'));
   assert.ok(script.includes('function isLastLesson(){return activeLessonNumber>=lessonRange()[1];}'));
-  assert.ok(script.includes('function navActions(){const last=isLastLesson();'));
+  assert.ok(script.includes('function navActions(){const range=lessonRange(),first=activeLessonNumber<=range[0],last=activeLessonNumber>=range[1];'));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(!isLastLesson())open(activeLessonNumber+1);return;}"));
   assert.ok(script.includes("async function open(n=1){if(!LEVELS.includes(active))return;const range=lessonRange(),requested=Number(n)||range[0];if(requested<range[0]||requested>range[1])return;"));
   assert.ok(script.includes('if(config.sourceLevel)return loadHsk79Level(config);'));
@@ -119,7 +119,7 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
   assert.equal(dictColors['七-九级'], groupPalette['7'], 'C1 keeps the HSK 7-9 indigo from Menu 1.2');
   for (const level of ['8', '9']) assert.ok(script.includes("'" + level + "':{main:'" + groupPalette[level] + "'"), 'HSK 7-9 group ' + level + ' must use its own identity colour');
   assert.ok(script.includes("const LEVEL_BUTTON_STYLE=Object.entries(LEVEL_THEMES).map(([level,t])=>'#course-levels [data-level=\"'+level+'\"]{background:'+t.main+'}').join('');"));
-  assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE'));
+  assert.ok(script.includes('style.textContent=STYLE+LEVEL_THEME_STYLE+LEVEL_BUTTON_STYLE+HSK1_QA_STYLE'));
   assert.ok(script.includes('#course-levels button{display:flex;flex-direction:column;gap:5px;min-height:60px;padding:10px;border:1px solid transparent;border-radius:10px;background:#475569;color:#fff;'));
   assert.ok(script.includes('#course-levels small{color:#fff;'));
   assert.ok(script.includes('#course-levels button[aria-pressed=true]{outline:3px solid rgba(15,23,42,.25);'));
@@ -200,6 +200,7 @@ async function bootRuntime() {
       return null;
     },
     querySelectorAll: () => [],
+    getElementById: () => null,
   };
   const window = {
     addEventListener(type, handler) { if (type === 'click') listeners.push(handler); },
