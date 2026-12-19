@@ -174,9 +174,9 @@ test('HSK 3 repairs keep dialogue, reading and listening Pinyin usable and consi
         assert.match(line[2], /^[A-ZÀ-Ỹ]/, 'Dialogue Pinyin must start with an uppercase initial: ' + line[1]);
       }
     }
-    for (const section of ['reading', 'listening']) {
-      assert.ok(lesson[section].zh && lesson[section].py && lesson[section].vi);
-    }
+    assert.ok(lesson.reading.zh && lesson.reading.py && lesson.reading.vi, 'Reading must have Hanzi, Pinyin and Vietnamese');
+    assert.ok(lesson.listening.zh && lesson.listening.py && lesson.listening.question, 'Listening must have Hanzi, Pinyin and a question');
+    assert.equal(lesson.listening.options.length, 3, 'Listening must have three answer options');
   }
   assert.equal(course.lessons[0].dialogues[2].lines[2][1], '他们是什么时候开始交往的？');
   assert.equal(course.lessons[0].dialogues[2].lines[3][1], '他们去年春天开始交往的。');
