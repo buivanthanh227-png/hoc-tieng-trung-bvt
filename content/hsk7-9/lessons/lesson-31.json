@@ -1,0 +1,462 @@
+{
+ "n": 31,
+ "phase": 3,
+ "title": "读一篇小说，先读它的沉默",
+ "vi": "Đọc một truyện ngắn, hãy đọc cái im lặng của nó trước",
+ "theme": "Văn học · phê bình · diễn giải · phong cách · tiếp nhận",
+ "domains": [
+  "文学",
+  "批评",
+  "文化"
+ ],
+ "keyWords": [
+  "歌颂",
+  "耐人寻味",
+  "派别",
+  "派遣",
+  "庆典",
+  "格格不入"
+ ],
+ "grammarIds": [
+  554,
+  555,
+  556
+ ],
+ "vocabularyIds": [
+  6737,
+  8314,
+  8409,
+  10163,
+  8729,
+  9909,
+  8892,
+  6873,
+  8056,
+  8063,
+  9729,
+  9825,
+  10019,
+  10886,
+  8478,
+  8013,
+  7544,
+  7506,
+  8576,
+  10648,
+  10677,
+  10987,
+  10988,
+  10991,
+  6181,
+  6187,
+  6189,
+  6191,
+  6193,
+  6195,
+  6197,
+  6198,
+  6199,
+  6200,
+  6208,
+  6210,
+  6211,
+  6212,
+  6214,
+  6223,
+  6225,
+  6227,
+  6228,
+  6232,
+  6239,
+  6243,
+  6269,
+  6270,
+  6285,
+  6287,
+  6291,
+  6293,
+  6298,
+  6299,
+  6305,
+  6312,
+  6314,
+  6320,
+  6326,
+  6327,
+  6329,
+  6343,
+  6344,
+  6356,
+  6358,
+  6360,
+  6371,
+  6372,
+  6374,
+  6383,
+  6398,
+  6400,
+  6401,
+  6403,
+  6404,
+  6407,
+  6408,
+  6409,
+  6411,
+  6422,
+  6423,
+  6424,
+  6427,
+  6428,
+  6453,
+  6461,
+  6462,
+  6464,
+  6469,
+  6470,
+  6471,
+  6472,
+  6473,
+  6489,
+  6490,
+  6492,
+  6493,
+  6494,
+  6522,
+  6523,
+  6524,
+  6525,
+  6526,
+  6528,
+  6529,
+  6531,
+  6540,
+  6541,
+  6543,
+  6544,
+  6545,
+  6562,
+  6563,
+  6565,
+  6566,
+  6567,
+  6570,
+  6575,
+  6577,
+  6578,
+  6579,
+  6580,
+  6581,
+  6605,
+  6608
+ ],
+ "goals": [
+  "Phân biệt “tóm tắt”, “phân tích” và “đánh giá” trong một bài phê bình văn học.",
+  "Đọc hiểu bài phân tích về vai trò của khoảng trống trong văn bản tự sự.",
+  "Nhận diện ba yếu tố: người kể, điểm nhìn, khoảng lặng.",
+  "Viết đoạn phê bình ngắn có luận điểm và dẫn chứng từ văn bản.",
+  "Thảo luận có phản biện về việc tác phẩm có “ý nghĩa đúng” hay không."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“似”",
+   "note": "似 đọc sì khi nghĩa “giống như” (似乎, 相似), đọc shì trong 似的 (giống như, khẩu ngữ). Câu dưới đây là sì.",
+   "zh": "小说里的沉默，似乎比对话更有力量。",
+   "vi": "Sự im lặng trong truyện dường như có sức mạnh hơn lời thoại."
+  },
+  {
+   "term": "多音字“曲”",
+   "note": "曲 đọc qū khi nghĩa “cong, khúc khuỷu” (曲折, 曲线), đọc qǔ khi chỉ bài hát (歌曲, 戏曲). Câu dưới đây là qū.",
+   "zh": "情节越曲折，读者越容易忽略细节。",
+   "vi": "Cốt truyện càng quanh co, người đọc càng dễ bỏ qua chi tiết."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“叙事视角” ngắt 2+2, trọng âm rơi vào 视角; “文本细读” ngắt 2+2. Đọc sai nhịp dễ nghe thành “tự sự” và “tế đọc”.",
+   "zh": "叙事视角和文本细读，是这门课的基本功。",
+   "vi": "Điểm nhìn tự sự và đọc kỹ văn bản là kỹ năng cơ bản của môn học này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "文学课：结尾为什么不写下去",
+   "lines": [
+    [
+     "学生",
+     "小说结尾停在主人公站在门口，什么都没说，是不是没写完？",
+     "Truyện dừng ở chỗ nhân vật đứng trước cửa, không nói gì, có phải chưa viết xong?"
+    ],
+    [
+     "教师",
+     "不是没写完，是作者选择不写。这个空白要你来填。",
+     "Không phải chưa viết xong, mà là tác giả chọn không viết. Khoảng trống này để bạn lấp."
+    ],
+    [
+     "学生",
+     "那我怎么知道他本来想说什么？",
+     "Vậy làm sao biết ông ấy định nói gì?"
+    ],
+    [
+     "教师",
+     "你不需要知道。你需要的是：文中哪些细节支持你的读法。",
+     "Bạn không cần biết. Bạn cần là: chi tiết nào trong văn bản ủng hộ cách đọc của bạn."
+    ],
+    [
+     "学生",
+     "那不就变成随便解释了？",
+     "Vậy chẳng phải thích diễn giải thế nào cũng được?"
+    ],
+    [
+     "教师",
+     "不是随便，是有约束的自由。约束就是文本本身。",
+     "Không phải tùy tiện, mà là tự do có ràng buộc. Ràng buộc chính là văn bản."
+    ],
+    [
+     "学生",
+     "明白了，我回去把三处细节找出来。",
+     "Hiểu rồi, em về tìm ba chi tiết."
+    ]
+   ]
+  },
+  {
+   "title": "编辑部：这篇书评能不能发",
+   "lines": [
+    [
+     "编辑",
+     "你写了三千字，但引文只有一句。",
+     "Bạn viết ba nghìn chữ, nhưng chỉ trích dẫn một câu."
+    ],
+    [
+     "作者",
+     "我怕引多了像凑字数。",
+     "Tôi sợ trích nhiều giống kéo dài."
+    ],
+    [
+     "编辑",
+     "书评的力量在证据。观点可以大胆，证据必须具体。",
+     "Sức mạnh của bài bình nằm ở chứng cứ. Quan điểm có thể táo bạo, chứng cứ phải cụ thể."
+    ],
+    [
+     "作者",
+     "那我补五处原文。",
+     "Vậy tôi bổ sung năm chỗ nguyên văn."
+    ],
+    [
+     "编辑",
+     "还要注明版本和页码，读者要能查。",
+     "Còn phải ghi bản in và số trang, người đọc phải tra được."
+    ],
+    [
+     "作者",
+     "这样会不会太学术？",
+     "Vậy có quá hàn lâm không?"
+    ],
+    [
+     "编辑",
+     "值此新书出版之际，读者最需要的是可信的导读，不是漂亮的话。",
+     "Nhân dịp sách mới xuất bản, người đọc cần nhất là bài dẫn đọc đáng tin, không phải lời đẹp."
+    ]
+   ]
+  },
+  {
+   "title": "读书会：小说和电影哪个更好",
+   "lines": [
+    [
+     "读者甲",
+     "电影改掉了结尾，我觉得更好，小说太闷。",
+     "Phim đổi kết, tôi thấy hay hơn, truyện quá buồn tẻ."
+    ],
+    [
+     "读者乙",
+     "电影给了答案，小说留了问题。两种体验不一样。",
+     "Phim cho đáp án, truyện để lại câu hỏi. Hai trải nghiệm khác nhau."
+    ],
+    [
+     "读者甲",
+     "那小说是不是不如电影？",
+     "Vậy truyện kém phim à?"
+    ],
+    [
+     "读者乙",
+     "不能这么比。小说用语言让你自己想，电影用画面替你想。",
+     "Không thể so thế. Truyện dùng ngôn ngữ để bạn tự nghĩ, phim dùng hình ảnh nghĩ hộ bạn."
+    ],
+    [
+     "读者甲",
+     "可我看电影时哭得更厉害。",
+     "Nhưng tôi xem phim khóc dữ hơn."
+    ],
+    [
+     "读者乙",
+     "哭得厉害不等于理解得深。有些东西，要合上书以后才慢慢长出来。",
+     "Khóc dữ không bằng hiểu sâu. Có những thứ phải gấp sách lại rồi mới lớn dần."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市图书馆公布，去年文学类图书借阅量增长一成二，其中短篇小说集增长最快。馆方分析，读者时间碎片化，短篇更符合通勤阅读习惯。今年将增加朗读活动，让读者在声音中重新体会文本的节奏。馆方同时表示，朗读活动每月两场，读者可现场报名参加。",
+  "vi": "Thư viện thành phố công bố: năm ngoái lượng mượn sách văn học tăng mười hai phần trăm, trong đó tập truyện ngắn tăng nhanh nhất. Thư viện phân tích thời gian của người đọc bị phân mảnh, truyện ngắn phù hợp thói quen đọc khi đi lại hơn. Năm nay sẽ tăng hoạt động đọc thành tiếng, để người đọc cảm nhận lại nhịp điệu của văn bản qua âm thanh. Thư viện cũng cho biết hoạt động đọc thành tiếng diễn ra hai buổi mỗi tháng, người đọc có thể đăng ký tại chỗ.",
+  "question": "Vì sao truyện ngắn tăng nhanh nhất?",
+  "options": [
+   "Phù hợp thói quen đọc khi đi lại",
+   "Giá sách rẻ hơn",
+   "Được quảng cáo nhiều"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: thời gian người đọc bị phân mảnh, truyện ngắn hợp với đọc khi đi lại."
+ },
+ "reading": {
+  "title": "空白也是文本的一部分",
+  "zh": "初读小说的人，常把注意力放在“发生了什么”上：谁爱谁、谁离开、谁死了。这些当然重要，但小说真正的力量，往往藏在没有写出来的地方。作者不写主人公为什么沉默，不写那封信里写了什么，不写门关上以后发生了什么。这些空白不是遗漏，而是邀请。读者被请进来，用自己的经验把缺口补上，于是同一篇小说在不同人心里长成不同的样子。批评的任务，不是替作者把话说完，而是说明“为什么这里要留白”。这需要证据：前面的伏笔、反复出现的意象、叙述者的语气。没有证据的解读，只是读后感；有证据的解读，才叫批评。当然，证据也不是万能的。文本之外，还有时代、语言、读者自身的处境。一部作品在三十岁时读和五十岁时读，感受会不一样，这不是误读，而是文学的正常生命。所以说，读小说不必急着找标准答案。更重要的是，在读完之后，你能否说清楚：是哪一处细节让你改变了看法。",
+  "vi": "Người mới đọc truyện thường chú ý đến “đã xảy ra chuyện gì”: ai yêu ai, ai rời đi, ai chết. Những điều đó đương nhiên quan trọng, nhưng sức mạnh thật của truyện thường nằm ở chỗ không viết ra. Tác giả không viết vì sao nhân vật im lặng, không viết trong lá thư có gì, không viết sau khi cánh cửa đóng lại thì xảy ra chuyện gì. Những khoảng trống này không phải thiếu sót, mà là lời mời. Người đọc được mời vào, dùng trải nghiệm của mình lấp chỗ trống, nên cùng một truyện lớn lên thành hình dạng khác nhau trong lòng mỗi người. Nhiệm vụ của phê bình không phải nói nốt hộ tác giả, mà là giải thích “vì sao chỗ này phải để trống”. Việc này cần chứng cứ: phục bút phía trước, hình ảnh lặp lại, giọng điệu của người kể. Cách đọc không có chứng cứ chỉ là cảm tưởng; có chứng cứ mới gọi là phê bình. Đương nhiên, chứng cứ cũng không vạn năng. Ngoài văn bản còn có thời đại, ngôn ngữ, hoàn cảnh của chính người đọc. Một tác phẩm đọc ở tuổi ba mươi và tuổi năm mươi sẽ khác, đây không phải đọc sai, mà là sự sống bình thường của văn học. Vì thế, đọc truyện không cần vội tìm đáp án chuẩn. Quan trọng hơn là, sau khi đọc xong, bạn có nói rõ được: chi tiết nào đã khiến bạn đổi cách nhìn."
+ },
+ "recall": [
+  [
+   "ca ngợi, tán tụng",
+   "歌颂"
+  ],
+  [
+   "đáng để suy ngẫm",
+   "耐人寻味"
+  ],
+  [
+   "phái, dòng",
+   "派别"
+  ],
+  [
+   "cử phái",
+   "派遣"
+  ],
+  [
+   "lễ kỷ niệm",
+   "庆典"
+  ]
+ ],
+ "quiz": [
+  [
+   "Người mới đọc truyện thường chú ý điều gì?",
+   [
+    "Đã xảy ra chuyện gì",
+    "Nhịp điệu câu",
+    "Bản in"
+   ],
+   0,
+   "Bài đọc mở đầu bằng điều này."
+  ],
+  [
+   "Khoảng trống trong truyện là gì?",
+   [
+    "Lời mời người đọc lấp",
+    "Thiếu sót của tác giả",
+    "Lỗi in ấn"
+   ],
+   0,
+   "Bài đọc nói rõ: không phải thiếu sót mà là lời mời."
+  ],
+  [
+   "Phê bình cần gì để không chỉ là cảm tưởng?",
+   [
+    "Chứng cứ từ văn bản",
+    "Cảm xúc mạnh",
+    "Trích dẫn dài"
+   ],
+   0,
+   "Bài đọc phân biệt cảm tưởng và phê bình."
+  ],
+  [
+   "Vì sao đọc ở hai độ tuổi khác nhau?",
+   [
+    "Không phải đọc sai mà là sự sống của văn học",
+    "Vì bản dịch khác",
+    "Vì trí nhớ giảm"
+   ],
+   0,
+   "Bài đọc giải thích."
+  ],
+  [
+   "Điền từ: 是哪一处细节让你___了看法。",
+   [
+    "改变",
+    "坚持",
+    "忘记"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "文",
+  "本",
+  "细",
+  "读",
+  "视",
+  "角"
+ ],
+ "writingTask": {
+  "prompt": "请写 230–280 字的短篇书评：一个核心判断、两处文本证据、一处反方回应。",
+  "requirements": [
+   "Có luận điểm rõ",
+   "Có hai dẫn chứng cụ thể",
+   "Có phản hồi một cách đọc khác",
+   "Không kể lại toàn bộ cốt truyện"
+  ],
+  "outline": [
+   "Luận điểm: sức mạnh ở khoảng lặng",
+   "Dẫn chứng 1: chi tiết lặp lại",
+   "Dẫn chứng 2: lời thoại bị cắt",
+   "Phản hồi: người đọc cho là thiếu",
+   "Kết: giá trị của việc để trống"
+  ],
+  "modelZh": "这篇小说最动人的地方，不是结尾那句告别，而是之前三次没有说出口的沉默。第一次，母亲把碗推到儿子面前，什么都没问；第二次，儿子在门口停了很久，最终没有回头；第三次，邻居问起，母亲只说“他忙”。三次沉默层层递进，把人物的克制写到了极处。有人批评作者“回避冲突”，我认为恰恰相反：冲突被压在水面之下，读者才感到重量。如果说这篇小说有什么不足，那就是中段节奏稍慢，但这也让最后的空白更有力。总体而言，这是一篇懂得节制的作品，值得在安静的时候重读一遍。",
+  "modelVi": "Chỗ lay động nhất của truyện này không phải câu từ biệt ở cuối, mà là ba lần im lặng không nói ra trước đó. Lần thứ nhất, người mẹ đẩy bát về phía con trai, không hỏi gì; lần thứ hai, người con đứng rất lâu ở cửa, cuối cùng không quay đầu; lần thứ ba, hàng xóm hỏi, người mẹ chỉ nói “nó bận”. Ba lần im lặng tăng dần, viết sự tiết chế của nhân vật đến mức tận cùng. Có người phê bình tác giả “né tránh xung đột”, tôi cho là ngược lại: xung đột bị nén dưới mặt nước, người đọc mới cảm được sức nặng. Nếu truyện có điểm yếu, đó là nhịp giữa hơi chậm, nhưng điều đó cũng làm khoảng trống cuối mạnh hơn. Nhìn chung, đây là tác phẩm biết tiết chế, đáng đọc lại một lần trong yên tĩnh.",
+  "criteria": [
+   "Luận điểm một câu rõ",
+   "Hai dẫn chứng khác loại",
+   "Có phản hồi cách đọc khác",
+   "Không kể lại toàn bộ",
+   "Dùng đúng ……之余 hoặc 值此……之际"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "好的批评不是判决书，而是邀请函：它不告诉你该喜欢什么，而是让你看见自己为什么喜欢。",
+   "vi": "Phê bình hay không phải bản án, mà là thiệp mời: nó không nói bạn nên thích gì, mà giúp bạn thấy vì sao mình thích.",
+   "notes": [
+    "“不是……而是……” giữ cấu trúc định nghĩa.",
+    "“判决书 / 邀请函” giữ cặp ẩn dụ pháp lý – xã giao.",
+    "“让你看见自己为什么喜欢” dịch sát, giữ chủ thể “bạn”.",
+    "Câu dài nhưng một mạch, giữ nguyên dấu hai chấm."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một tác phẩm không cần phải dễ hiểu mới là hay. Cái khó hiểu đôi khi chính là chỗ nó tôn trọng người đọc.",
+   "zh": "一部作品不必易懂才算好。难懂的地方，有时正是它尊重读者的地方。",
+   "notes": [
+    "“không cần…… mới……” dịch 不必……才算……",
+    "“tôn trọng người đọc” dịch 尊重读者.",
+    "Câu hai dùng 正是……的地方, giữ nhấn mạnh.",
+    "Giữ nhịp ngắn, hai câu đối xứng."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“文学作品有没有‘正确的读法’？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một tiêu chí.",
+  "keywords": [
+   "文本",
+   "解读",
+   "证据",
+   "作者",
+   "读者"
+  ],
+  "modelZh": "我的立场是：没有唯一的正确读法，但有更好的和更差的读法。第一，文本提供约束。任何解读都要能指出文中的证据，否则只是借题发挥。第二，读者带来差异。同一段文字，不同经历的人看到的东西不同，这种差异不是错误。反过来看，如果承认“怎么读都行”，批评就失去了意义，读者也无法从别人的解读里学到东西。因此我提出一个标准：好的解读能解释更多细节，能回应最强的反方，并且承认自己的局限。满足这三条，就算好读法。",
+  "modelVi": "Lập trường của tôi là: không có cách đọc đúng duy nhất, nhưng có cách đọc tốt hơn và kém hơn. Thứ nhất, văn bản tạo ràng buộc. Mọi cách đọc đều phải chỉ ra được chứng cứ trong văn bản, nếu không chỉ là mượn đề tài phát biểu. Thứ hai, người đọc mang đến khác biệt. Cùng một đoạn chữ, người có trải nghiệm khác nhau thấy điều khác nhau, khác biệt này không phải sai. Nhìn ngược lại, nếu thừa nhận “đọc thế nào cũng được”, phê bình mất ý nghĩa, người đọc cũng không học được gì từ cách đọc của người khác. Vì thế tôi nêu một tiêu chuẩn: cách đọc tốt giải thích được nhiều chi tiết hơn, phản hồi được phía phản biện mạnh nhất, và thừa nhận hạn chế của mình. Đủ ba điều thì là cách đọc tốt.",
+  "criteria": [
+   "Lập trường phân biệt đúng/tốt",
+   "Hai lý do độc lập",
+   "Phản ví dụ về “đọc gì cũng được”",
+   "Ba tiêu chí cụ thể",
+   "Dùng đúng 耐人寻味 hoặc 格格不入"
+  ]
+ }
+}
