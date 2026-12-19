@@ -1,0 +1,467 @@
+{
+ "n": 29,
+ "phase": 3,
+ "title": "你的数据，谁的资产",
+ "vi": "Dữ liệu của bạn, tài sản của ai",
+ "theme": "An ninh mạng · dữ liệu cá nhân · rò rỉ · xác thực · quyền riêng tư",
+ "domains": [
+  "网络安全",
+  "法律",
+  "科技"
+ ],
+ "keyWords": [
+  "备份",
+  "备忘录",
+  "弊病",
+  "披露",
+  "泄漏",
+  "杀毒"
+ ],
+ "grammarIds": [
+  548,
+  549,
+  550
+ ],
+ "vocabularyIds": [
+  5587,
+  5997,
+  6030,
+  6051,
+  6271,
+  6797,
+  7008,
+  7054,
+  7082,
+  7518,
+  7541,
+  7800,
+  7858,
+  8137,
+  8151,
+  8439,
+  8452,
+  8521,
+  8545,
+  8666,
+  8755,
+  8772,
+  8887,
+  8893,
+  9083,
+  9385,
+  9493,
+  9586,
+  9764,
+  9927,
+  9928,
+  10059,
+  10744,
+  10866,
+  5576,
+  5577,
+  5580,
+  5584,
+  5591,
+  5593,
+  5594,
+  5598,
+  5607,
+  5608,
+  5620,
+  5651,
+  5653,
+  5654,
+  5656,
+  5657,
+  5658,
+  5659,
+  5660,
+  5665,
+  5682,
+  5683,
+  5684,
+  5685,
+  5686,
+  5690,
+  5691,
+  5696,
+  5698,
+  5701,
+  5702,
+  5704,
+  5707,
+  5709,
+  5711,
+  5712,
+  5714,
+  5718,
+  5721,
+  5723,
+  5724,
+  5725,
+  5727,
+  5728,
+  5729,
+  5730,
+  5731,
+  5734,
+  5735,
+  5736,
+  5737,
+  5741,
+  5742,
+  5743,
+  5744,
+  5745,
+  5747,
+  5756,
+  5765,
+  5770,
+  5771,
+  5772,
+  5776,
+  5779,
+  5780,
+  5782,
+  5783,
+  5785,
+  5786,
+  5787,
+  5788,
+  5789,
+  5791,
+  5795,
+  5798,
+  5799,
+  5801,
+  5802,
+  5814,
+  5817,
+  5824,
+  5832,
+  5840,
+  5841,
+  5842,
+  5845,
+  5855,
+  5860,
+  5861,
+  5863,
+  5865
+ ],
+ "goals": [
+  "Phân biệt “dữ liệu cá nhân”, “dữ liệu quan trọng” và “dữ liệu công khai”.",
+  "Đọc hiểu bài phân tích về chi phí thật của một vụ rò rỉ dữ liệu.",
+  "Phân tích ba lớp phòng thủ: xác thực, phân quyền, giám sát.",
+  "Viết quy trình ứng cứu sự cố rò rỉ có mốc thời gian.",
+  "Thảo luận có phản biện về đánh đổi giữa tiện lợi và bảo vệ quyền riêng tư."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“露”",
+   "note": "露 đọc lù khi nghĩa “lộ ra, để lộ” trong văn viết (泄露, 暴露), đọc lòu khi nghĩa “lộ” trong khẩu ngữ (露馅儿, 露一手). Câu dưới đây là lù.",
+   "zh": "数据一旦泄露，补救的成本远高于预防。",
+   "vi": "Dữ liệu một khi bị lộ, chi phí khắc phục cao hơn phòng ngừa rất nhiều."
+  },
+  {
+   "term": "多音字“屏”",
+   "note": "屏 đọc píng khi chỉ màn hình, bình phong (屏幕, 屏风), đọc bǐng trong 屏息 (nín thở). Câu dưới đây là píng.",
+   "zh": "屏幕上跳出一条提示，说账号在异地登录。",
+   "vi": "Màn hình hiện một thông báo, nói tài khoản đăng nhập ở nơi khác."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“双因素认证” ngắt 2+2+2, trọng âm rơi vào 认证; “数据泄露” ngắt 2+2. Đọc sai nhịp dễ bị hiểu thành “hai yếu tố” rời rạc.",
+   "zh": "双因素认证和数据加密，是最基本的两道防线。",
+   "vi": "Xác thực hai yếu tố và mã hóa dữ liệu là hai tuyến phòng thủ cơ bản nhất."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "应急会议：用户数据被拖库了",
+   "lines": [
+    [
+     "安全负责人",
+     "昨晚发现异常查询，初步判断有三十万条用户记录被导出。",
+     "Đêm qua phát hiện truy vấn bất thường, bước đầu xác định ba trăm nghìn bản ghi người dùng bị xuất ra."
+    ],
+    [
+     "总经理",
+     "先报警还是先发公告？",
+     "Báo cảnh sát trước hay công bố trước?"
+    ],
+    [
+     "安全负责人",
+     "同时做。公告要写清楚三件事：泄露了什么、可能的影响、用户该做什么。",
+     "Làm cùng lúc. Thông báo phải rõ ba việc: lộ cái gì, ảnh hưởng có thể ra sao, người dùng nên làm gì."
+    ],
+    [
+     "法务",
+     "披露要准确，不能夸大也不能含糊。含糊会被认定为隐瞒。",
+     "Công bố phải chính xác, không phóng đại cũng không mập mờ. Mập mờ sẽ bị coi là che giấu."
+    ],
+    [
+     "总经理",
+     "用户要改密码吗？",
+     "Người dùng có phải đổi mật khẩu không?"
+    ],
+    [
+     "安全负责人",
+     "要。而且要强制下线所有会话，开启双因素认证。",
+     "Có. Và buộc đăng xuất mọi phiên, bật xác thực hai yếu tố."
+    ],
+    [
+     "总经理",
+     "损失能追回来吗？",
+     "Thiệt hại có lấy lại được không?"
+    ],
+    [
+     "安全负责人",
+     "钱未必，信任更未必。想用户之所想，急用户之所急，先把人护住。",
+     "Tiền chưa chắc, niềm tin càng chưa chắc. Nghĩ điều người dùng nghĩ, lo điều người dùng lo, bảo vệ người ta trước."
+    ]
+   ]
+  },
+  {
+   "title": "手机设置：这个权限该不该给",
+   "lines": [
+    [
+     "用户",
+     "这个修图软件要读取通讯录，不给就用不了。",
+     "App chỉnh ảnh này đòi đọc danh bạ, không cho thì không dùng được."
+    ],
+    [
+     "朋友",
+     "修图要通讯录干什么？",
+     "Chỉnh ảnh thì cần danh bạ làm gì?"
+    ],
+    [
+     "用户",
+     "说是为了推荐好友。",
+     "Nói là để gợi ý bạn bè."
+    ],
+    [
+     "朋友",
+     "那就别给。要X有X，要Y有Y，什么都想要的应用，通常什么都不该给。",
+     "Vậy đừng cho. Đòi X có X, đòi Y có Y, ứng dụng gì cũng muốn thì thường không nên cho gì cả."
+    ],
+    [
+     "用户",
+     "可我真的需要修图。",
+     "Nhưng tôi thật sự cần chỉnh ảnh."
+    ],
+    [
+     "朋友",
+     "找替代品，或者用网页版。你的通讯录不是它的资产。",
+     "Tìm ứng dụng thay thế, hoặc dùng bản web. Danh bạ của bạn không phải tài sản của nó."
+    ],
+    [
+     "用户",
+     "有道理，我卸载了。",
+     "Có lý, tôi gỡ rồi."
+    ]
+   ]
+  },
+  {
+   "title": "监管约谈：整改报告怎么写",
+   "lines": [
+    [
+     "监管人员",
+     "这次事件暴露出三个问题：权限过大、日志缺失、应急预案形同虚设。",
+     "Sự việc này lộ ra ba vấn đề: phân quyền quá rộng, thiếu nhật ký, phương án ứng cứu chỉ có hình thức."
+    ],
+    [
+     "企业代表",
+     "我们接受。整改分三步：先收回超权账号，再补日志，最后演练。",
+     "Chúng tôi tiếp nhận. Khắc phục chia ba bước: thu hồi tài khoản vượt quyền trước, bổ sung nhật ký, cuối cùng diễn tập."
+    ],
+    [
+     "监管人员",
+     "期限呢？",
+     "Thời hạn?"
+    ],
+    [
+     "企业代表",
+     "三十天、六十天、九十天，每步都有负责人。",
+     "Ba mươi ngày, sáu mươi ngày, chín mươi ngày, mỗi bước có người phụ trách."
+    ],
+    [
+     "监管人员",
+     "向各位用户致以歉意，这句话要写进报告，不要只写给监管看。",
+     "Xin lỗi tới các bạn người dùng, câu này phải viết vào báo cáo, đừng chỉ viết cho cơ quan quản lý xem."
+    ],
+    [
+     "企业代表",
+     "明白，我们会同时发布在官网。",
+     "Hiểu rồi, chúng tôi sẽ đăng đồng thời trên trang chính thức."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市网信办通报，某平台因未及时修复漏洞导致用户信息泄露，被罚款并要求限期整改。通报提醒用户：尽快修改密码，开启双因素认证，不要在不同网站使用同一个密码。网信办同时要求平台在十五个工作日内提交整改报告，并向社会公开整改进度。",
+  "vi": "Phòng quản lý mạng thành phố thông báo: một nền tảng do không kịp vá lỗ hổng dẫn đến rò rỉ thông tin người dùng, bị phạt và yêu cầu khắc phục trong thời hạn. Thông báo nhắc người dùng: đổi mật khẩu sớm, bật xác thực hai yếu tố, không dùng cùng một mật khẩu ở nhiều trang. Cơ quan quản lý mạng đồng thời yêu cầu nền tảng nộp báo cáo khắc phục trong mười lăm ngày làm việc và công khai tiến độ.",
+  "question": "Thông báo nhắc người dùng làm gì?",
+  "options": [
+   "Đổi mật khẩu và bật xác thực hai yếu tố",
+   "Xóa tài khoản ngay",
+   "Chuyển sang nền tảng khác"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe liệt kê ba việc: đổi mật khẩu, bật xác thực hai yếu tố, không dùng lại mật khẩu."
+ },
+ "reading": {
+  "title": "泄露的代价不在罚款",
+  "zh": "一起数据泄露事件的代价，往往不在罚款，而在三件看不见的事。第一是信任。用户不会因为你发了道歉信就回来，他们只会在下一次注册时多想三秒。第二是内部成本。排查、修复、通知、客服，每一项都要人，而这些人本来在做别的事。第三是长期风险。被泄露的身份证号、手机号可能几年后才被用来诈骗，到那时没人记得源头在哪里。所以，安全投入的逻辑和保险一样：平时看不见价值，出事时才知道便宜。具体到操作，有三道最基本的防线。第一道是身份：强密码、双因素认证、定期清理长期不用的账号。第二道是权限：谁能看什么，写清楚，按季度复核。第三道是日志：谁在什么时候访问了什么，必须留痕，且日志本身不能被随手删除。这三道防线都不新，但很多事故就发生在其中一道上。要X有X，要Y有Y，样样都想省，最后往往样样都缺。",
+  "vi": "Cái giá của một vụ rò rỉ dữ liệu thường không nằm ở tiền phạt, mà ở ba thứ không nhìn thấy. Thứ nhất là niềm tin. Người dùng không quay lại chỉ vì bạn gửi thư xin lỗi, họ chỉ nghĩ thêm ba giây ở lần đăng ký sau. Thứ hai là chi phí nội bộ. Rà soát, khắc phục, thông báo, chăm sóc khách hàng, mỗi việc đều cần người, mà những người đó lẽ ra đang làm việc khác. Thứ ba là rủi ro dài hạn. Số căn cước, số điện thoại bị lộ có thể vài năm sau mới bị dùng để lừa đảo, đến lúc đó không ai nhớ nguồn ở đâu. Vì thế, logic đầu tư an ninh giống bảo hiểm: bình thường không thấy giá trị, xảy ra chuyện mới biết là rẻ. Cụ thể, có ba tuyến phòng thủ cơ bản. Tuyến thứ nhất là danh tính: mật khẩu mạnh, xác thực hai yếu tố, định kỳ dọn tài khoản lâu không dùng. Tuyến thứ hai là phân quyền: ai được xem gì, ghi rõ, rà soát theo quý. Tuyến thứ ba là nhật ký: ai truy cập gì lúc nào phải lưu vết, và bản thân nhật ký không được xóa tùy tiện. Ba tuyến này đều không mới, nhưng nhiều sự cố xảy ra đúng ở một trong ba."
+ },
+ "recall": [
+  [
+   "sao lưu",
+   "备份"
+  ],
+  [
+   "bản ghi nhớ",
+   "备忘录"
+  ],
+  [
+   "tệ nạn, khuyết điểm",
+   "弊病"
+  ],
+  [
+   "công bố, tiết lộ",
+   "披露"
+  ],
+  [
+   "rò rỉ",
+   "泄漏"
+  ]
+ ],
+ "quiz": [
+  [
+   "Cái giá lớn nhất của rò rỉ dữ liệu là gì?",
+   [
+    "Mất niềm tin",
+    "Tiền phạt",
+    "Chi phí quảng cáo"
+   ],
+   0,
+   "Bài đọc nói “không nằm ở tiền phạt”."
+  ],
+  [
+   "Tuyến phòng thủ thứ nhất là gì?",
+   [
+    "Danh tính: mật khẩu mạnh, xác thực hai yếu tố",
+    "Tường lửa",
+    "Sao lưu"
+   ],
+   0,
+   "Bài đọc liệt kê danh tính – phân quyền – nhật ký."
+  ],
+  [
+   "Nhật ký phải đáp ứng yêu cầu gì?",
+   [
+    "Lưu vết và không bị xóa tùy tiện",
+    "Chỉ lưu 1 ngày",
+    "Chỉ admin xem"
+   ],
+   0,
+   "Bài đọc nhấn mạnh tính không thể xóa tùy tiện."
+  ],
+  [
+   "Vì sao rủi ro dài hạn khó thấy?",
+   [
+    "Vài năm sau mới bị dùng để lừa đảo",
+    "Không có hậu quả",
+    "Chỉ ảnh hưởng công ty"
+   ],
+   0,
+   "Bài đọc nêu ví dụ số căn cước."
+  ],
+  [
+   "Điền từ: 样样都想省，最后往往样样都___。",
+   [
+    "缺",
+    "够",
+    "多"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "数",
+  "据",
+  "泄",
+  "露",
+  "验",
+  "证"
+ ],
+ "writingTask": {
+  "prompt": "请写 230–280 字，为企业制定数据泄露应急流程：发现、通报、处置、复盘。",
+  "requirements": [
+   "Có bốn bước và mốc thời gian",
+   "Có đối tượng phải thông báo",
+   "Có biện pháp giảm thiệt hại",
+   "Có nội dung báo cáo"
+  ],
+  "outline": [
+   "Phát hiện trong 1 giờ",
+   "Đánh giá phạm vi trong 24 giờ",
+   "Thông báo người dùng và cơ quan",
+   "Thu hồi quyền, đổi mật khẩu",
+   "Báo cáo công khai"
+  ],
+  "modelZh": "第一步，发现后一小时内启动应急小组，隔离受影响系统，保留现场日志。第二步，二十四小时内评估范围：泄露了哪些字段、涉及多少用户、是否包含敏感信息。第三步，四十八小时内完成对外通报，内容包括事实、影响、已采取措施和用户应对建议，同时报告监管部门。第四步，两周内提交复盘报告，写明根因、责任人和改进时间表。全程由法务审核措辞，由客服准备统一答复口径。评估指标有两个：从发现到通报的时长，以及整改项按期完成率。",
+  "modelVi": "Bước một, trong một giờ sau khi phát hiện phải khởi động tổ ứng cứu, cô lập hệ thống bị ảnh hưởng, giữ nguyên nhật ký hiện trường. Bước hai, trong hai mươi bốn giờ đánh giá phạm vi: lộ trường dữ liệu nào, liên quan bao nhiêu người dùng, có thông tin nhạy cảm không. Bước ba, trong bốn mươi tám giờ hoàn thành thông báo ra ngoài, gồm sự thật, ảnh hưởng, biện pháp đã áp dụng và khuyến nghị cho người dùng, đồng thời báo cơ quan quản lý. Bước bốn, trong hai tuần nộp báo cáo rà soát, ghi rõ nguyên nhân gốc, người chịu trách nhiệm và lộ trình cải thiện. Toàn bộ do pháp chế duyệt cách diễn đạt, chăm sóc khách hàng chuẩn bị khẩu hiệu trả lời thống nhất. Chỉ số đánh giá có hai: thời gian từ phát hiện đến thông báo, và tỉ lệ hạng mục khắc phục hoàn thành đúng hạn.",
+  "criteria": [
+   "Bốn bước có mốc thời gian",
+   "Có đối tượng thông báo",
+   "Có biện pháp giảm thiệt hại",
+   "Có hai chỉ số",
+   "Dùng đúng 向……致以 hoặc 要X有X"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "隐私不是秘密，而是控制权：你知道谁在收集，知道用来做什么，并且随时可以收回。",
+   "vi": "Quyền riêng tư không phải bí mật, mà là quyền kiểm soát: bạn biết ai đang thu thập, biết dùng để làm gì, và có thể thu hồi bất cứ lúc nào.",
+   "notes": [
+    "“不是……而是……” giữ cấu trúc định nghĩa.",
+    "“控制权” dịch “quyền kiểm soát”.",
+    "Ba vế “biết / biết / thu hồi” giữ song song.",
+    "“随时可以收回” dịch “có thể thu hồi bất cứ lúc nào”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Không có hệ thống nào an toàn tuyệt đối. Mục tiêu thực tế là giảm thiệt hại khi sự cố xảy ra, chứ không phải cam kết không bao giờ xảy ra.",
+   "zh": "没有哪个系统是绝对安全的。现实的目标是出事时减少损失，而不是承诺永远不出事。",
+   "notes": [
+    "“an toàn tuyệt đối” dịch 绝对安全.",
+    "“mục tiêu thực tế” dịch 现实的目标.",
+    "“khi sự cố xảy ra” dịch 出事时, khẩu ngữ.",
+    "Hai vế “giảm thiệt hại / không cam kết” giữ đối lập."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“为了方便，我们应该让渡多少个人数据？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một nguyên tắc.",
+  "keywords": [
+   "便利",
+   "数据",
+   "授权",
+   "边界",
+   "风险"
+  ],
+  "modelZh": "我的立场是：让渡必要的数据，拒绝与功能无关的索取。第一，必要让渡换来真实便利，比如定位换导航、支付信息换一键付款，这类交换用户看得懂。第二，无关索取只会累积风险，通讯录、相册、麦克风与修图无关，给出去只会增加泄露面。反过来看，如果一律拒绝，很多服务无法使用，成本还是落在用户身上。因此我提出一个原则：一问一答。每次授权前，应用必须用一句话说明用途；说不清楚的，就不该给。",
+  "modelVi": "Lập trường của tôi là: nhượng dữ liệu cần thiết, từ chối đòi hỏi không liên quan chức năng. Thứ nhất, nhượng cần thiết đổi lấy tiện lợi thật, như vị trí đổi lấy dẫn đường, thông tin thanh toán đổi lấy thanh toán một chạm, kiểu trao đổi này người dùng hiểu được. Thứ hai, đòi hỏi không liên quan chỉ tích lũy rủi ro, danh bạ, album, micro không liên quan chỉnh ảnh, cho đi chỉ tăng bề mặt rò rỉ. Nhìn ngược lại, nếu từ chối tất cả, nhiều dịch vụ không dùng được, chi phí vẫn rơi vào người dùng. Vì thế tôi nêu một nguyên tắc: một hỏi một đáp. Trước mỗi lần ủy quyền, ứng dụng phải nói rõ mục đích bằng một câu; không nói rõ thì không nên cho.",
+  "criteria": [
+   "Lập trường phân loại",
+   "Hai lý do độc lập",
+   "Phản ví dụ về từ chối tất cả",
+   "Nguyên tắc “một hỏi một đáp”",
+   "Dùng đúng 想X之所想 hoặc 要X有X"
+  ]
+ }
+}

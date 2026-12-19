@@ -1,0 +1,476 @@
+{
+ "n": 26,
+ "phase": 3,
+ "title": "从想法到专利，中间隔着什么",
+ "vi": "Từ ý tưởng đến bằng sáng chế, ở giữa là gì",
+ "theme": "Khởi nghiệp · đổi mới sáng tạo · R&D · sở hữu trí tuệ · bảo mật",
+ "domains": [
+  "创新",
+  "经济",
+  "法律"
+ ],
+ "keyWords": [
+  "抄袭",
+  "泄密",
+  "秘诀",
+  "严密",
+  "野心",
+  "别具匠心"
+ ],
+ "grammarIds": [
+  537,
+  538,
+  539
+ ],
+ "vocabularyIds": [
+  5856,
+  9929,
+  8201,
+  10127,
+  8203,
+  10198,
+  9310,
+  5649,
+  9943,
+  5433,
+  7603,
+  9501,
+  9785,
+  10642,
+  10240,
+  6744,
+  6780,
+  9497,
+  9504,
+  10556,
+  10879,
+  5640,
+  6226,
+  6689,
+  8820,
+  9259,
+  9235,
+  7005,
+  9907,
+  8858,
+  8859,
+  5425,
+  5595,
+  5623,
+  5650,
+  5652,
+  6015,
+  7408,
+  7673,
+  7674,
+  6945,
+  6954,
+  8628,
+  8641,
+  8779,
+  9354,
+  9387,
+  9392,
+  9517,
+  9641,
+  9699,
+  9828,
+  9859,
+  9860,
+  10047,
+  10048,
+  10133,
+  10251,
+  10253,
+  10254,
+  10256,
+  10361,
+  10365,
+  10366,
+  10367,
+  10422,
+  10444,
+  10471,
+  10496,
+  10612,
+  10662,
+  10666,
+  10667,
+  10668,
+  10696,
+  10699,
+  10706,
+  10791,
+  10880,
+  10881,
+  10943,
+  10945,
+  10953,
+  5621,
+  5778,
+  5930,
+  6809,
+  6947,
+  6953,
+  6957,
+  7265,
+  7451,
+  7460,
+  7534,
+  7912,
+  7991,
+  8100,
+  8304,
+  8408,
+  8619,
+  8626,
+  8688,
+  8754,
+  8878,
+  8879,
+  8928,
+  9130,
+  9169,
+  9234,
+  9238,
+  9316,
+  9883,
+  9933,
+  9978,
+  10071,
+  10100,
+  10231,
+  10255,
+  10311,
+  10340,
+  10348,
+  10421,
+  10423,
+  10752
+ ],
+ "goals": [
+  "Phân biệt “ý tưởng”, “nguyên mẫu” và “sản phẩm” trong một dự án khởi nghiệp.",
+  "Đọc hiểu bài phân tích về vì sao ý tưởng tốt chưa đủ để tạo ra doanh nghiệp.",
+  "Phân tích các cơ chế bảo vệ sở hữu trí tuệ: bí mật thương mại, bằng độc quyền, nhãn hiệu.",
+  "Viết đoạn đề xuất quy trình bảo mật nội bộ có phân quyền.",
+  "Thảo luận có phản biện về đánh đổi giữa chia sẻ ý tưởng và bảo vệ lợi thế cạnh tranh."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“削”",
+   "note": "削 đọc xuē trong nghĩa trừu tượng “cắt giảm” (削减, 削弱), đọc xiāo khi nghĩa “gọt, bào” (削苹果, 削铅笔). Câu dưới đây là xuē.",
+   "zh": "预算一削减，最先被砍的往往是研发。",
+   "vi": "Ngân sách vừa bị cắt giảm, thứ bị cắt trước tiên thường là R&D."
+  },
+  {
+   "term": "多音字“更”",
+   "note": "更 đọc gēng khi nghĩa “thay đổi, canh” (更新, 三更), đọc gèng khi nghĩa “càng” (更加, 更好). Câu dưới đây là gēng.",
+   "zh": "产品更新得太快，用户反而来不及适应。",
+   "vi": "Sản phẩm cập nhật quá nhanh, người dùng lại không kịp thích nghi."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“知识产权” ngắt 2+2, trọng âm rơi vào 产权; “尽职调查” ngắt 2+2, trọng âm rơi vào 调查. Đọc liền dễ nghe thành “tri thức sản quyền”.",
+   "zh": "知识产权和尽职调查，是融资前必须过的两关。",
+   "vi": "Sở hữu trí tuệ và thẩm định pháp lý là hai cửa ải phải qua trước khi gọi vốn."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "孵化器路演：投资人问的三个问题",
+   "lines": [
+    [
+     "创业者",
+     "我们的产品已经上线，三个月有一万用户。",
+     "Sản phẩm của chúng tôi đã lên sóng, ba tháng có mười nghìn người dùng."
+    ],
+    [
+     "投资人",
+     "第一个问题：别人复制你需要多久？",
+     "Câu hỏi thứ nhất: người khác sao chép bạn mất bao lâu?"
+    ],
+    [
+     "创业者",
+     "技术上大概半年。",
+     "Về kỹ thuật khoảng nửa năm."
+    ],
+    [
+     "投资人",
+     "半年不算壁垒。第二个问题：这半年你在做什么？",
+     "Nửa năm không phải rào cản. Câu thứ hai: nửa năm đó bạn làm gì?"
+    ],
+    [
+     "创业者",
+     "积累数据和用户口碑。",
+     "Tích lũy dữ liệu và uy tín người dùng."
+    ],
+    [
+     "投资人",
+     "第三个问题：团队里谁能把技术变成收入？",
+     "Câu thứ ba: trong đội ai chuyển được công nghệ thành doanh thu?"
+    ],
+    [
+     "创业者",
+     "目前是我一个人。",
+     "Hiện chỉ có tôi."
+    ],
+    [
+     "投资人",
+     "何至于这么急？先把这三件事想清楚，再来谈估值。",
+     "Đâu cần gấp thế? Nghĩ rõ ba việc này rồi hãy bàn định giá."
+    ]
+   ]
+  },
+  {
+   "title": "法务会议：这项技术申请专利还是保密",
+   "lines": [
+    [
+     "技术负责人",
+     "配方是我们的核心竞争力，能不能直接申请专利？",
+     "Công thức là năng lực cạnh tranh cốt lõi, có thể đăng ký bằng độc quyền luôn không?"
+    ],
+    [
+     "法务",
+     "申请就要公开。公开之后，别人照着做，只差一点改进就能绕开。",
+     "Đăng ký là phải công khai. Công khai rồi, người khác làm theo, chỉ cần cải tiến một chút là lách được."
+    ],
+    [
+     "技术负责人",
+     "那就不申请，全靠保密？",
+     "Vậy không đăng ký, dựa hoàn toàn vào bảo mật?"
+    ],
+    [
+     "法务",
+     "也不稳妥。保密一旦泄密，你什么都没有。建议分开：工艺参数保密，外围结构申请专利。",
+     "Cũng không chắc. Bảo mật mà rò rỉ thì mất trắng. Đề nghị tách: thông số công nghệ giữ bí mật, kết cấu ngoại vi đăng ký bằng."
+    ],
+    [
+     "技术负责人",
+     "谁能接触参数？",
+     "Ai được tiếp xúc thông số?"
+    ],
+    [
+     "法务",
+     "严格分级：三个人可见，签保密协议，离职后两年内不得进入同类企业。",
+     "Phân cấp nghiêm: ba người được xem, ký thỏa thuận bảo mật, hai năm sau nghỉ không được vào doanh nghiệp cùng loại."
+    ],
+    [
+     "技术负责人",
+     "这样会不会影响招聘？",
+     "Vậy có ảnh hưởng tuyển người không?"
+    ],
+    [
+     "法务",
+     "会，但比技术被抄走便宜得多。",
+     "Có, nhưng rẻ hơn nhiều so với bị sao chép công nghệ."
+    ]
+   ]
+  },
+  {
+   "title": "团队复盘：产品被抄了之后",
+   "lines": [
+    [
+     "产品经理",
+     "对方几乎照搬了我们的界面，连文案都一样。",
+     "Đối phương gần như bê nguyên giao diện, cả câu chữ cũng giống."
+    ],
+    [
+     "创始人",
+     "能起诉吗？",
+     "Kiện được không?"
+    ],
+    [
+     "法务",
+     "界面可以主张著作权，但取证慢。先把证据固定：截图、时间戳、发布记录。",
+     "Giao diện có thể yêu cầu quyền tác giả, nhưng thu thập chứng cứ chậm. Trước hết cố định chứng cứ: ảnh chụp, dấu thời gian, ghi nhận phát hành."
+    ],
+    [
+     "产品经理",
+     "那这几个月就白干了？",
+     "Vậy mấy tháng nay công cốc à?"
+    ],
+    [
+     "创始人",
+     "不白干。他们抄的是界面，抄不了我们的供应链。",
+     "Không công cốc. Họ chép giao diện, không chép được chuỗi cung ứng của ta."
+    ],
+    [
+     "法务",
+     "看在这次的面子上，我建议同时做两件事：法律上固定证据，产品上加快迭代。",
+     "Nể tình lần này, tôi đề nghị làm hai việc cùng lúc: pháp lý cố định chứng cứ, sản phẩm tăng tốc lặp."
+    ],
+    [
+     "创始人",
+     "同意。野心要有，但节奏要稳。",
+     "Đồng ý. Phải có tham vọng, nhưng nhịp phải vững."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市知识产权局昨天公布，去年全市专利申请量同比增长百分之九，但转化率只有百分之十八。负责人表示，申请数量不是目标，能否变成产品或服务才是关键。今年将试点“专利开放许可”，降低中小企业使用专利的门槛。知识产权局同时提醒，企业在合作前应签署书面协议，明确成果归属和使用范围。",
+  "vi": "Sở sở hữu trí tuệ thành phố hôm qua công bố: năm ngoái lượng đơn xin bằng độc quyền toàn thành phố tăng chín phần trăm so với cùng kỳ, nhưng tỉ lệ chuyển hóa chỉ mười tám phần trăm. Người phụ trách cho biết số lượng đơn không phải mục tiêu, chuyển được thành sản phẩm hay dịch vụ mới là then chốt. Năm nay sẽ thí điểm “cấp phép mở bằng độc quyền”, hạ ngưỡng để doanh nghiệp nhỏ và vừa sử dụng bằng. Sở cũng nhắc doanh nghiệp trước khi hợp tác nên ký thỏa thuận bằng văn bản, làm rõ quyền sở hữu và phạm vi sử dụng kết quả.",
+  "question": "Theo sở, điều gì mới là then chốt?",
+  "options": [
+   "Chuyển bằng độc quyền thành sản phẩm hoặc dịch vụ",
+   "Tăng số lượng đơn",
+   "Giảm phí đăng ký"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: số lượng đơn không phải mục tiêu, chuyển hóa thành sản phẩm/dịch vụ mới là then chốt."
+ },
+ "reading": {
+  "title": "想法不值钱，验证才值钱",
+  "zh": "创业者最常犯的错误，是把“我有一个想法”当成“我有一个生意”。想法本身不值钱，因为同一个想法，可能有一百个人同时想到。真正稀缺的是把它验证出来的能力。验证分三步。第一步，确认有人愿意为它付钱，而不是说“听起来不错”。第二步，确认成本可以控制，做一件亏一件的模式，规模越大亏得越多。第三步，确认别人难以复制。复制门槛可能来自技术，也可能来自渠道、品牌、数据积累，甚至来自一张长期合同。这三步都不浪漫，却决定了公司能不能活过第三年。知识产权是其中一环，但不是全部。专利能阻止别人照抄，却阻止不了别人用更好的方案取代你。真正稳固的优势，往往藏在组织能力里：招得到人、留得住人、犯得起错。野心可以有，但要把野心放在验证之后，而不是放在融资之前。",
+  "vi": "Sai lầm phổ biến nhất của người khởi nghiệp là coi “tôi có một ý tưởng” thành “tôi có một mô hình kinh doanh”. Bản thân ý tưởng không đáng giá, vì cùng một ý tưởng có thể có một trăm người nghĩ ra cùng lúc. Thứ thực sự khan hiếm là năng lực kiểm chứng nó. Kiểm chứng gồm ba bước. Bước một, xác nhận có người sẵn sàng trả tiền, chứ không phải nói “nghe hay đấy”. Bước hai, xác nhận chi phí kiểm soát được, mô hình làm một lỗ một thì quy mô càng lớn lỗ càng nhiều. Bước ba, xác nhận người khác khó sao chép. Ngưỡng sao chép có thể đến từ công nghệ, cũng có thể từ kênh phân phối, thương hiệu, tích lũy dữ liệu, thậm chí một hợp đồng dài hạn. Ba bước này đều không lãng mạn, nhưng quyết định công ty có sống qua năm thứ ba hay không. Sở hữu trí tuệ là một mắt xích, không phải tất cả. Bằng độc quyền ngăn được người khác chép nguyên, nhưng không ngăn được người khác thay thế bạn bằng phương án tốt hơn. Lợi thế vững chắc thường nằm trong năng lực tổ chức: tuyển được người, giữ được người, chịu được sai lầm. Tham vọng có thể có, nhưng phải đặt sau kiểm chứng, không phải trước gọi vốn."
+ },
+ "recall": [
+  [
+   "sao chép, đạo văn",
+   "抄袭"
+  ],
+  [
+   "rò rỉ bí mật",
+   "泄密"
+  ],
+  [
+   "bí quyết",
+   "秘诀"
+  ],
+  [
+   "nghiêm ngặt, kín",
+   "严密"
+  ],
+  [
+   "tham vọng",
+   "野心"
+  ]
+ ],
+ "quiz": [
+  [
+   "Vì sao bản thân ý tưởng không đáng giá?",
+   [
+    "Cùng lúc có thể có nhiều người nghĩ ra",
+    "Vì không ai quan tâm",
+    "Vì không thể viết ra"
+   ],
+   0,
+   "Bài đọc: cùng một ý tưởng có thể có một trăm người nghĩ ra."
+  ],
+  [
+   "Kiểm chứng gồm mấy bước?",
+   [
+    "Ba",
+    "Năm",
+    "Một"
+   ],
+   0,
+   "Bài đọc nêu ba bước."
+  ],
+  [
+   "Mô hình “làm một lỗ một” thì quy mô lớn sẽ thế nào?",
+   [
+    "Lỗ càng nhiều",
+    "Lãi càng nhiều",
+    "Không đổi"
+   ],
+   0,
+   "Bài đọc nói rõ hệ quả của mô hình lỗ."
+  ],
+  [
+   "Bằng độc quyền KHÔNG ngăn được điều gì?",
+   [
+    "Bị thay thế bằng phương án tốt hơn",
+    "Bị chép nguyên",
+    "Bị dùng thương mại"
+   ],
+   0,
+   "Bài đọc phân biệt chép nguyên và bị thay thế."
+  ],
+  [
+   "Điền từ: 野心要放在验证___，而不是放在融资之前。",
+   [
+    "之后",
+    "之前",
+    "中间"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "创",
+  "专",
+  "利",
+  "密",
+  "抄",
+  "野"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字，为一家有核心配方的初创公司设计内部保密流程：分级、权限、留痕、离职管理。",
+  "requirements": [
+   "Có ít nhất ba mức phân quyền",
+   "Có biện pháp kỹ thuật và biện pháp tổ chức",
+   "Có quy định khi nhân sự rời đi",
+   "Có chỉ số kiểm tra hiệu quả"
+  ],
+  "outline": [
+   "Nguyên tắc: cần mới biết",
+   "Ba mức: toàn quyền / một phần / không",
+   "Kỹ thuật: mã hóa, nhật ký truy cập",
+   "Tổ chức: thỏa thuận, đào tạo, kiểm tra",
+   "Nghỉ việc: thu hồi quyền trong 24 giờ"
+  ],
+  "modelZh": "保密不是把人当贼，而是把“谁知道什么”写清楚。第一，按需分级：配方参数只对三个人开放，生产工艺对车间主管开放，销售只能看到成品指标。第二，技术手段要跟上：文件加密、访问留痕、外发审批，任何一次下载都能追到人。第三，组织手段要配套：入职签保密协议，每季度一次合规培训，关键岗位轮岗。第四，离职管理要具体：办理离职当天收回账号和门禁，二十四小时内确认权限全部失效，两年内不得进入直接竞争的岗位。第五，效果要有指标：每季度统计异常访问次数、外发审批通过率、协议签署覆盖率。真正的秘诀不是防住所有人，而是让泄密的成本高于收益。",
+  "modelVi": "Bảo mật không phải coi người ta là kẻ trộm, mà là ghi rõ “ai biết cái gì”. Thứ nhất, phân cấp theo nhu cầu: thông số công thức chỉ mở cho ba người, quy trình sản xuất mở cho quản đốc xưởng, kinh doanh chỉ thấy chỉ tiêu thành phẩm. Thứ hai, biện pháp kỹ thuật phải theo kịp: mã hóa tệp, lưu vết truy cập, phê duyệt gửi ra ngoài, mọi lần tải đều truy được người. Thứ ba, biện pháp tổ chức phải đồng bộ: ký thỏa thuận bảo mật khi vào, đào tạo tuân thủ mỗi quý một lần, luân chuyển vị trí then chốt. Thứ tư, quản lý nghỉ việc phải cụ thể: thu hồi tài khoản và thẻ ra vào ngay ngày làm thủ tục, trong hai mươi bốn giờ xác nhận mọi quyền đã vô hiệu, hai năm không được vào vị trí cạnh tranh trực tiếp. Thứ năm, hiệu quả phải có chỉ số: mỗi quý thống kê số lần truy cập bất thường, tỉ lệ phê duyệt gửi ra ngoài, độ phủ ký thỏa thuận. Bí quyết thật sự không phải chặn được tất cả, mà là làm chi phí rò rỉ cao hơn lợi ích.",
+  "criteria": [
+   "Ba mức phân quyền rõ ràng",
+   "Có cả biện pháp kỹ thuật và tổ chức",
+   "Có mốc thời gian khi nghỉ việc",
+   "Có chỉ số đo hiệu quả",
+   "Dùng đúng 何至于 hoặc 仅次于"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "专利保护的是“已经写下来的东西”，保护不了“还没想到的东西”。所以真正领先的公司，从来不靠一份文件赢，而靠持续做出下一份文件。",
+   "vi": "Bằng độc quyền bảo vệ “thứ đã được viết ra”, không bảo vệ được “thứ chưa nghĩ tới”. Vì thế công ty thực sự dẫn đầu không bao giờ thắng bằng một văn bản, mà bằng việc liên tục tạo ra văn bản tiếp theo.",
+   "notes": [
+    "“已经写下来的东西” giữ ngoặc kép, đối lập với “还没想到的东西”.",
+    "“保护不了” dịch “không bảo vệ được”, giữ nghĩa giới hạn.",
+    "“从来不靠……而靠……” giữ cấu trúc phủ định – khẳng định.",
+    "“下一份文件” dịch “văn bản tiếp theo”, giữ ẩn dụ hồ sơ."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một ý tưởng chỉ có giá trị khi có người sẵn sàng trả tiền cho nó. Trước đó, nó chỉ là một giả thuyết.",
+   "zh": "一个想法只有在有人愿意为它付钱时才有价值。在那之前，它只是一个假设。",
+   "notes": [
+    "“chỉ có giá trị khi” dịch 只有在……时才有价值, giữ cấu trúc điều kiện.",
+    "“sẵn sàng trả tiền” dịch 愿意为它付钱, giữ nghĩa ý chí.",
+    "“giả thuyết” dịch 假设, thuật ngữ nghiên cứu.",
+    "Câu hai ngắn, giữ nhịp dứt khoát."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“初创公司应该先保护知识产权还是先抢占市场？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện cụ thể.",
+  "keywords": [
+   "专利",
+   "市场",
+   "速度",
+   "壁垒",
+   "风险"
+  ],
+  "modelZh": "我的立场是：先抢市场，同时用最低成本把关键权利固定下来，两者不冲突。第一，市场验证比文件更紧急。没有用户，专利只是一张纸；有了用户，专利才有谈判价值。第二，固定权利的成本可以很低：先申请核心专利，其余用商业秘密保护，不必一次铺满。反过来看，如果一开始就追求完整布局，律师费和年费会拖垮现金流，等布局完成，市场已经被别人占了。因此我提出一个条件：只要核心技术的申请日早于公开演示，就应先申请再发布；非核心技术用保密和合同解决。顺序是“先活下来，再守住”。",
+  "modelVi": "Lập trường của tôi là: chiếm thị trường trước, đồng thời cố định quyền cốt lõi với chi phí thấp nhất, hai việc không xung đột. Thứ nhất, kiểm chứng thị trường cấp bách hơn văn bản. Không có người dùng, bằng độc quyền chỉ là tờ giấy; có người dùng, bằng mới có giá trị đàm phán. Thứ hai, chi phí cố định quyền có thể rất thấp: đăng ký trước bằng cốt lõi, phần còn lại bảo vệ bằng bí mật thương mại, không cần trải đủ một lần. Nhìn ngược lại, nếu ngay từ đầu theo đuổi bố cục đầy đủ, phí luật sư và phí duy trì sẽ kéo sụp dòng tiền, đến khi xong thì thị trường đã bị chiếm. Vì thế tôi nêu một điều kiện: chỉ cần ngày nộp đơn cho công nghệ cốt lõi sớm hơn buổi công diễn công khai, thì nên nộp trước rồi công bố; công nghệ không cốt lõi giải quyết bằng bảo mật và hợp đồng. Thứ tự là “sống được trước, giữ được sau”.",
+  "criteria": [
+   "Lập trường kết hợp hai hướng",
+   "Hai lý do độc lập",
+   "Phản ví dụ về bố cục đầy đủ quá sớm",
+   "Điều kiện gắn với thời điểm nộp đơn",
+   "Dùng đúng 何至于 hoặc 看在……的面子上"
+  ]
+ }
+}

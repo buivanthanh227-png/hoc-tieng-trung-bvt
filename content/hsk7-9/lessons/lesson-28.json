@@ -1,0 +1,467 @@
+{
+ "n": 28,
+ "phase": 3,
+ "title": "一碗饭背后的链条",
+ "vi": "Chuỗi phía sau một bát cơm",
+ "theme": "Nông nghiệp · chuỗi thực phẩm · tiêu chuẩn chất lượng · an ninh lương thực",
+ "domains": [
+  "农业",
+  "食品",
+  "政策"
+ ],
+ "keyWords": [
+  "肥料",
+  "伙食",
+  "膳食",
+  "素食",
+  "添加剂",
+  "加紧"
+ ],
+ "grammarIds": [
+  543,
+  545,
+  546
+ ],
+ "vocabularyIds": [
+  6533,
+  6534,
+  7229,
+  8912,
+  9081,
+  9297,
+  9423,
+  9453,
+  9456,
+  6537,
+  6655,
+  7232,
+  7233,
+  7320,
+  7321,
+  7322,
+  7324,
+  8834,
+  9121,
+  9452,
+  9606,
+  10088,
+  10434,
+  10539,
+  10566,
+  10905,
+  5446,
+  5630,
+  6230,
+  6242,
+  6263,
+  6286,
+  6311,
+  6359,
+  6363,
+  6610,
+  6632,
+  6643,
+  6732,
+  6742,
+  6745,
+  6863,
+  7972,
+  7973,
+  7992,
+  8070,
+  8077,
+  8159,
+  8332,
+  8384,
+  8448,
+  8463,
+  9027,
+  9111,
+  9126,
+  9167,
+  9350,
+  9386,
+  9585,
+  9681,
+  10080,
+  10162,
+  10194,
+  10401,
+  10823,
+  10828,
+  5435,
+  5436,
+  5437,
+  5438,
+  5440,
+  5443,
+  5445,
+  5449,
+  5451,
+  5453,
+  5455,
+  5457,
+  5459,
+  5460,
+  5461,
+  5462,
+  5463,
+  5464,
+  5465,
+  5466,
+  5471,
+  5479,
+  5480,
+  5481,
+  5483,
+  5488,
+  5492,
+  5494,
+  5496,
+  5497,
+  5501,
+  5504,
+  5505,
+  5507,
+  5522,
+  5528,
+  5532,
+  5534,
+  5535,
+  5536,
+  5537,
+  5538,
+  5544,
+  5546,
+  5548,
+  5549,
+  5551,
+  5553,
+  5555,
+  5556,
+  5557,
+  5558,
+  5560,
+  5566,
+  5568,
+  5569,
+  5571,
+  5574,
+  5575
+ ],
+ "goals": [
+  "Mô tả chuỗi từ đồng ruộng đến bàn ăn bằng thuật ngữ chính xác.",
+  "Đọc hiểu bài phân tích về các điểm đứt gãy trong chuỗi thực phẩm.",
+  "Phân tích vai trò của tiêu chuẩn, kiểm nghiệm và truy xuất nguồn gốc.",
+  "Viết đề xuất nâng cao an toàn thực phẩm ở cấp địa phương.",
+  "Thảo luận có phản biện về đánh đổi giữa giá rẻ và chất lượng."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“种”",
+   "note": "种 đọc zhǒng khi chỉ giống, loại (种子, 品种), đọc zhòng khi nghĩa “trồng” (种植, 种地). Câu dưới đây là zhǒng.",
+   "zh": "种子一换，产量和口感都会变。",
+   "vi": "Đổi giống là năng suất và vị đều đổi."
+  },
+  {
+   "term": "多音字“铺”",
+   "note": "铺 đọc pū khi nghĩa “trải, rải” (铺开, 铺设), đọc pù khi chỉ cửa hàng (店铺, 杂货铺). Câu dưới đây là pū.",
+   "zh": "冷链铺开之后，蔬菜的损耗降了一半。",
+   "vi": "Sau khi trải rộng chuỗi lạnh, hao hụt rau giảm một nửa."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“粮食安全” ngắt 2+2, trọng âm rơi vào 安全; “供应链” ngắt 2+1, trọng âm rơi vào 链. Đọc sai nhịp dễ bị hiểu thành “an toàn lương thực” và “an ninh nguồn cung” lẫn nhau.",
+   "zh": "粮食安全和供应链稳定，是两个不同的问题。",
+   "vi": "An ninh lương thực và ổn định chuỗi cung ứng là hai vấn đề khác nhau."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "合作社：肥料涨价的这一年",
+   "lines": [
+    [
+     "理事长",
+     "肥料比去年贵了四成，种一亩地的成本多了两百块。",
+     "Phân bón đắt hơn năm ngoái bốn mươi phần trăm, chi phí một mẫu tăng hai trăm tệ."
+    ],
+    [
+     "技术员",
+     "可以测土配方，缺什么补什么，能省两成。",
+     "Có thể đo đất rồi pha chế, thiếu gì bổ nấy, tiết kiệm được hai mươi phần trăm."
+    ],
+    [
+     "理事长",
+     "测土要钱吗？",
+     "Đo đất có tốn tiền không?"
+    ],
+    [
+     "技术员",
+     "县里免费，一个村一年两次。",
+     "Huyện làm miễn phí, một xã hai lần một năm."
+    ],
+    [
+     "理事长",
+     "那为什么大家不用？",
+     "Vậy sao mọi người không dùng?"
+    ],
+    [
+     "技术员",
+     "因为结果要等一周，农户等不了。你说你一个技术员，光讲道理不行，得把报告送到地头。",
+     "Vì kết quả phải đợi một tuần, nông hộ không đợi được. Anh là kỹ thuật viên, chỉ nói lý không được, phải mang báo cáo ra tận ruộng."
+    ],
+    [
+     "理事长",
+     "行，我们合作社先试一个村。",
+     "Được, hợp tác xã chúng tôi thử một xã trước."
+    ]
+   ]
+  },
+  {
+   "title": "超市：这批菜凭什么上架",
+   "lines": [
+    [
+     "采购员",
+     "供应商说这批菜没有检测报告，能不能先上架？",
+     "Nhà cung cấp nói lô rau này chưa có báo cáo kiểm nghiệm, có thể lên kệ trước không?"
+    ],
+    [
+     "质检主管",
+     "不行。没有报告，出了问题谁负责？",
+     "Không được. Không có báo cáo, xảy ra chuyện ai chịu?"
+    ],
+    [
+     "采购员",
+     "他说报告明天就到。",
+     "Anh ấy nói mai có báo cáo."
+    ],
+    [
+     "质检主管",
+     "那就明天上架。损失一天的销量，比一次召回便宜。",
+     "Vậy mai lên kệ. Mất một ngày bán, rẻ hơn một lần thu hồi."
+    ],
+    [
+     "采购员",
+     "那抽检比例呢？",
+     "Vậy tỉ lệ lấy mẫu thế nào?"
+    ],
+    [
+     "质检主管",
+     "视品类而定：叶菜每批抽，根茎类每周抽一次，包装食品看保质期。",
+     "Tùy loại: rau lá lấy mẫu mỗi lô, củ quả mỗi tuần một lần, thực phẩm đóng gói xem hạn dùng."
+    ],
+    [
+     "采购员",
+     "明白，我把要求发给供应商。",
+     "Hiểu rồi, tôi gửi yêu cầu cho nhà cung cấp."
+    ]
+   ]
+  },
+  {
+   "title": "家庭餐桌：孩子不爱吃菜",
+   "lines": [
+    [
+     "母亲",
+     "孩子只吃肉，蔬菜一口不动。",
+     "Con chỉ ăn thịt, rau không động đũa."
+    ],
+    [
+     "营养师",
+     "别硬逼。先把蔬菜切小，混在他爱吃的饭里。",
+     "Đừng ép. Cắt nhỏ rau trộn vào món nó thích trước."
+    ],
+    [
+     "母亲",
+     "这样营养够吗？",
+     "Vậy dinh dưỡng có đủ không?"
+    ],
+    [
+     "营养师",
+     "膳食结构要看一周，不是看一顿。肉类、蛋奶、蔬菜、主食各占一部分就行。",
+     "Cơ cấu bữa ăn phải nhìn cả tuần, không nhìn một bữa. Thịt, trứng sữa, rau, tinh bột mỗi thứ một phần là được."
+    ],
+    [
+     "母亲",
+     "那零食呢？",
+     "Vậy đồ ăn vặt thì sao?"
+    ],
+    [
+     "营养师",
+     "看配料表。添加剂不是毒药，但糖和油超标的零食，吃多了肯定不行。",
+     "Xem bảng thành phần. Phụ gia không phải thuốc độc, nhưng đồ ăn vặt vượt chuẩn đường và dầu thì ăn nhiều chắc chắn không ổn."
+    ],
+    [
+     "母亲",
+     "行，我先改早餐。",
+     "Được, tôi đổi bữa sáng trước."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "县农业局公布，今年小麦收购价每斤提高五分钱，但化肥和柴油成本上涨更多。农业局建议农户参加合作社统一采购，降低单户成本，同时推广节水灌溉，减少用水支出。农业局同时提醒，购买农资要保留发票，出现质量问题可凭票索赔。",
+  "vi": "Phòng nông nghiệp huyện công bố: năm nay giá thu mua lúa mì tăng năm xu mỗi cân, nhưng chi phí phân bón và dầu diesel tăng nhiều hơn. Phòng đề nghị nông hộ tham gia hợp tác xã mua chung để giảm chi phí từng hộ, đồng thời phổ biến tưới tiết kiệm nước, giảm chi phí nước. Phòng cũng nhắc khi mua vật tư nông nghiệp phải giữ hóa đơn, có vấn đề chất lượng có thể đòi bồi thường theo hóa đơn.",
+  "question": "Phòng nông nghiệp đề nghị nông hộ làm gì?",
+  "options": [
+   "Tham gia hợp tác xã mua chung",
+   "Tăng diện tích trồng",
+   "Chuyển sang trồng cây khác"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: tham gia hợp tác xã mua chung để giảm chi phí từng hộ."
+ },
+ "reading": {
+  "title": "链条上最脆弱的一环",
+  "zh": "从田里到餐桌，一碗饭要经过种植、收购、运输、加工、零售五个环节。任何一个环节出问题，最后都可能变成餐桌上的风险。最脆弱的一环，往往不是种植，而是运输和储存。蔬菜在常温下放两天，损耗可以超过三成；冷链断一小时，整批货的保质期就要重算。这也是为什么产地预冷、冷藏车、周转筐这些不起眼的投入，回报率反而最高。第二个脆弱点是小规模分散经营。一户种三亩地，很难承担检测费用，也很难建立追溯记录。合作社的价值就在这里：把分散的农户组织起来，统一采购、统一标准、统一销售。第三个脆弱点是信息。消费者不知道菜从哪里来，农户不知道市场要什么，中间商赚走了大部分差价。要修好这条链，靠的不是一句“加强监管”，而是三件具体的事：冷链补短板、合作社做实、追溯信息可查。谈何容易，但每一步都能算出收益。",
+  "vi": "Từ ruộng đến bàn ăn, một bát cơm phải qua năm khâu: trồng, thu mua, vận chuyển, chế biến, bán lẻ. Bất kỳ khâu nào có vấn đề đều có thể thành rủi ro trên bàn ăn. Khâu mong manh nhất thường không phải trồng, mà là vận chuyển và bảo quản. Rau để hai ngày ở nhiệt độ thường, hao hụt có thể vượt ba mươi phần trăm; chuỗi lạnh đứt một giờ, hạn dùng cả lô phải tính lại. Đó là lý do các khoản đầu tư trông nhỏ như làm lạnh sơ bộ tại nơi sản xuất, xe lạnh, sọt quay vòng lại có tỉ lệ hoàn vốn cao nhất. Điểm mong manh thứ hai là sản xuất nhỏ lẻ phân tán. Một hộ trồng ba mẫu rất khó chịu chi phí kiểm nghiệm, cũng khó lập hồ sơ truy xuất. Giá trị của hợp tác xã nằm ở đây: tổ chức nông hộ phân tán lại, mua chung, tiêu chuẩn chung, bán chung. Điểm mong manh thứ ba là thông tin. Người tiêu dùng không biết rau từ đâu, nông hộ không biết thị trường cần gì, thương lái ăn phần lớn chênh lệch. Muốn sửa chuỗi này, không thể dựa vào một câu “tăng cường giám sát”, mà cần ba việc cụ thể: bù chỗ hổng chuỗi lạnh, làm thật hợp tác xã, thông tin truy xuất tra được. Nói thì dễ, nhưng mỗi bước đều tính ra được lợi ích."
+ },
+ "recall": [
+  [
+   "phân bón",
+   "肥料"
+  ],
+  [
+   "khẩu phần ăn (tập thể)",
+   "伙食"
+  ],
+  [
+   "chế độ ăn, dinh dưỡng",
+   "膳食"
+  ],
+  [
+   "ăn chay",
+   "素食"
+  ],
+  [
+   "phụ gia",
+   "添加剂"
+  ]
+ ],
+ "quiz": [
+  [
+   "Khâu mong manh nhất thường là gì?",
+   [
+    "Vận chuyển và bảo quản",
+    "Trồng trọt",
+    "Bán lẻ"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Vì sao đầu tư chuỗi lạnh có tỉ lệ hoàn vốn cao?",
+   [
+    "Giảm hao hụt đáng kể",
+    "Vì được trợ cấp",
+    "Vì giá rau cao"
+   ],
+   0,
+   "Bài đọc nêu con số hao hụt và lợi ích."
+  ],
+  [
+   "Giá trị của hợp tác xã là gì?",
+   [
+    "Tổ chức hộ phân tán, mua/tiêu chuẩn/bán chung",
+    "Tăng diện tích",
+    "Giảm thuế"
+   ],
+   0,
+   "Bài đọc liệt kê ba việc “chung”."
+  ],
+  [
+   "Điểm mong manh thứ ba là gì?",
+   [
+    "Thông tin không minh bạch",
+    "Thiếu đất",
+    "Thiếu lao động"
+   ],
+   0,
+   "Bài đọc nói về thông tin."
+  ],
+  [
+   "Điền từ: 冷链断一小时，整批货的保质期就要___。",
+   [
+    "重算",
+    "延长",
+    "不变"
+   ],
+   0,
+   "Bài đọc dùng “重算”."
+  ]
+ ],
+ "writing": [
+  "粮",
+  "食",
+  "肥",
+  "检",
+  "溯",
+  "链"
+ ],
+ "writingTask": {
+  "prompt": "请写 230–280 字，为县级政府提出提升农产品安全的方案：三个措施、成本、评估指标。",
+  "requirements": [
+   "Ba biện pháp khác loại",
+   "Có chi phí ước tính",
+   "Có chỉ số đánh giá",
+   "Có thời hạn"
+  ],
+  "outline": [
+   "Vấn đề: hao hụt và thiếu truy xuất",
+   "Biện pháp 1: làm lạnh sơ bộ tại chỗ",
+   "Biện pháp 2: hợp tác xã đứng ra kiểm nghiệm",
+   "Biện pháp 3: mã truy xuất trên bao bì",
+   "Chi phí và thời hạn"
+  ],
+  "modelZh": "目标：两年内把主要蔬菜的采后损耗从三成降到一成五。第一，在三个主产乡镇建预冷库，农户采摘后两小时内入库，设备由县财政和合作社各出一半。第二，由合作社统一送检，每批菜出具检测单，单户不再单独承担费用。第三，包装上加印追溯码，扫码可查产地、采收日期和检测结果。评估指标有两个：损耗率和追溯码覆盖率。每季度公布一次，连续两个季度不达标的乡镇，暂停下一年度补贴。另外，每季度公布一次各村的检测合格率，让农户看到自己与邻村的差距，比开会更有效。",
+  "modelVi": "Mục tiêu: trong hai năm giảm hao hụt sau thu hoạch của rau chủ lực từ ba mươi phần trăm xuống mười lăm phần trăm. Thứ nhất, xây kho lạnh sơ bộ ở ba xã sản xuất chính, nông hộ sau khi hái trong hai giờ phải nhập kho, thiết bị do ngân sách huyện và hợp tác xã mỗi bên một nửa. Thứ hai, hợp tác xã gửi kiểm nghiệm chung, mỗi lô rau có phiếu kiểm nghiệm, hộ đơn lẻ không phải tự chịu phí. Thứ ba, in mã truy xuất trên bao bì, quét mã tra được nơi sản xuất, ngày thu hoạch và kết quả kiểm nghiệm. Chỉ số đánh giá có hai: tỉ lệ hao hụt và độ phủ mã truy xuất. Công bố mỗi quý một lần, xã nào hai quý liền không đạt thì tạm dừng trợ cấp năm sau. Ngoài ra, công bố mỗi quý một lần tỉ lệ đạt kiểm nghiệm của từng xã, để nông hộ thấy khoảng cách với xã bên cạnh, hiệu quả hơn họp hành.",
+  "criteria": [
+   "Ba biện pháp độc lập",
+   "Chi phí chia rõ",
+   "Chỉ số đo được",
+   "Có chế tài khi không đạt",
+   "Dùng đúng 视……而定 hoặc 谈何"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "食品安全不是检测出来的，是生产出来的。检测只能发现问题，不能代替规范的过程。",
+   "vi": "An toàn thực phẩm không phải do kiểm nghiệm mà có, mà do sản xuất mà có. Kiểm nghiệm chỉ phát hiện vấn đề, không thay thế được quy trình chuẩn.",
+   "notes": [
+    "“不是……是……” giữ cấu trúc đối lập.",
+    "“检测出来的” dịch “do kiểm nghiệm mà có”, giữ nghĩa nguồn gốc.",
+    "“规范的过程” dịch “quy trình chuẩn”.",
+    "Câu hai giữ quan hệ “chỉ…… không thay thế được……”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Người nông dân không sợ lao động vất vả, chỉ sợ công sức một năm bị một trận mưa phá hỏng.",
+   "zh": "农民不怕辛苦，只怕一年的辛苦被一场雨毁掉。",
+   "notes": [
+    "“không sợ…… chỉ sợ……” giữ cấu trúc tương phản.",
+    "“công sức một năm” dịch 一年的辛苦.",
+    "“bị một trận mưa phá hỏng” dịch 被一场雨毁掉, giữ bị động.",
+    "Giữ nhịp ngắn, đối xứng."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“食品安全应该靠更严的标准还是更透明的信息？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một cơ chế.",
+  "keywords": [
+   "标准",
+   "透明",
+   "追溯",
+   "检测",
+   "成本"
+  ],
+  "modelZh": "我的立场是：两者都要，但顺序是先透明、再提高标准。第一，透明能立刻起作用。消费者看得见产地和检测结果，就会用脚投票，这比事后处罚更快。第二，标准提高需要成本，如果供应链还没准备好，标准只会变成纸面数字。反过来看，只提高标准而不公开信息，企业会想办法应付检查，问题反而更隐蔽。因此我提出一个机制：先要求所有预包装食品标注追溯码，运行一年后再提高限量标准，并公布不达标企业名单。",
+  "modelVi": "Lập trường của tôi là: cần cả hai, nhưng thứ tự là minh bạch trước, nâng chuẩn sau. Thứ nhất, minh bạch có tác dụng ngay. Người tiêu dùng thấy được nơi sản xuất và kết quả kiểm nghiệm sẽ dùng chân bỏ phiếu, nhanh hơn xử phạt sau. Thứ hai, nâng chuẩn cần chi phí, nếu chuỗi cung ứng chưa chuẩn bị thì chuẩn chỉ thành con số trên giấy. Nhìn ngược lại, chỉ nâng chuẩn mà không công khai thông tin, doanh nghiệp sẽ tìm cách đối phó kiểm tra, vấn đề càng kín đáo hơn. Vì thế tôi đề nghị một cơ chế: trước hết buộc mọi thực phẩm đóng gói sẵn ghi mã truy xuất, sau một năm vận hành mới nâng chuẩn giới hạn, đồng thời công bố danh sách doanh nghiệp không đạt.",
+  "criteria": [
+   "Lập trường có thứ tự",
+   "Hai lý do độc lập",
+   "Phản ví dụ về chỉ nâng chuẩn",
+   "Cơ chế có lộ trình hai bước",
+   "Dùng đúng 你说你一个X hoặc 视……而定"
+  ]
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "n": 30,
+ "phase": 3,
+ "title": "一个案例，四种立场",
+ "vi": "Một tình huống, bốn lập trường",
+ "theme": "Tổng hợp tình huống · phân tích nhiều chiều · phản biện · ra quyết định",
+ "domains": [
+  "分析",
+  "辩论",
+  "治理"
+ ],
+ "keyWords": [
+  "纵观",
+  "探险",
+  "照例",
+  "走过场",
+  "鹤立鸡群",
+  "登场"
+ ],
+ "grammarIds": [
+  551,
+  552,
+  553
+ ],
+ "vocabularyIds": [
+  9359,
+  10591,
+  10946,
+  10951,
+  7052,
+  6013,
+  6275,
+  6617,
+  8447,
+  9808,
+  9809,
+  8926,
+  8929,
+  10339,
+  10433,
+  5867,
+  5871,
+  5872,
+  5873,
+  5875,
+  5876,
+  5879,
+  5880,
+  5883,
+  5886,
+  5898,
+  5900,
+  5906,
+  5908,
+  5909,
+  5912,
+  5913,
+  5914,
+  5915,
+  5917,
+  5918,
+  5919,
+  5921,
+  5926,
+  5927,
+  5928,
+  5931,
+  5932,
+  5933,
+  5935,
+  5936,
+  5937,
+  5938,
+  5939,
+  5947,
+  5949,
+  5951,
+  5957,
+  5961,
+  5968,
+  5969,
+  5973,
+  5974,
+  5977,
+  5981,
+  5986,
+  5990,
+  5992,
+  5996,
+  6000,
+  6001,
+  6010,
+  6011,
+  6019,
+  6020,
+  6021,
+  6028,
+  6031,
+  6033,
+  6034,
+  6038,
+  6039,
+  6044,
+  6046,
+  6047,
+  6048,
+  6056,
+  6057,
+  6058,
+  6059,
+  6060,
+  6062,
+  6068,
+  6069,
+  6071,
+  6075,
+  6076,
+  6082,
+  6083,
+  6084,
+  6085,
+  6091,
+  6093,
+  6094,
+  6095,
+  6106,
+  6109,
+  6110,
+  6114,
+  6115,
+  6116,
+  6117,
+  6118,
+  6120,
+  6121,
+  6123,
+  6124,
+  6125,
+  6129,
+  6133,
+  6136,
+  6137,
+  6155,
+  6158,
+  6169,
+  6171,
+  6172,
+  6173,
+  6176,
+  6178
+ ],
+ "goals": [
+  "Tóm tắt một tình huống phức hợp trong 150 chữ, tách dữ kiện khỏi đánh giá.",
+  "Phân tích cùng một vấn đề từ bốn góc nhìn: kinh tế, pháp lý, xã hội, kỹ thuật.",
+  "Nhận diện ba lỗi lập luận: đánh tráo khái niệm, lấy ngoại lệ làm quy tắc, tấn công cá nhân.",
+  "Viết bài phân tích tình huống có luận điểm, phản luận điểm và kết luận có điều kiện.",
+  "Tranh biện có cấu trúc, phản hồi trực tiếp vào luận cứ của đối phương."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“结”",
+   "note": "结 đọc jié khi nghĩa “kết, thắt, kết luận” (结论, 结构), đọc jiē khi nghĩa “kết trái, rắn chắc” (结实, 结果子). Câu dưới đây là jié.",
+   "zh": "结论要跟着证据走，不能跟着立场走。",
+   "vi": "Kết luận phải đi theo chứng cứ, không thể đi theo lập trường."
+  },
+  {
+   "term": "多音字“正”",
+   "note": "正 đọc zhèng khi nghĩa “đúng, chính” (正确, 正在), đọc zhēng trong 正月 (tháng Giêng âm lịch). Câu dưới đây là zhèng.",
+   "zh": "正确的判断，需要先承认自己可能错。",
+   "vi": "Phán đoán đúng cần trước hết thừa nhận mình có thể sai."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“案例复盘” ngắt 2+2, trọng âm rơi vào 复盘; “辩论赛” ngắt 2+1, trọng âm rơi vào 赛. Đọc sai nhịp dễ nghe thành “án lệ” và “biện luận”.",
+   "zh": "案例复盘和辩论赛，是这门课的两个环节。",
+   "vi": "Rà soát tình huống và thi tranh biện là hai khâu của môn học này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "辩论赛：市中心该不该禁摩",
+   "lines": [
+    [
+     "正方一辩",
+     "摩托车事故率高、排放高，禁摩是因安全而必须采取的措施。",
+     "Tỉ lệ tai nạn xe máy cao, phát thải cao, cấm xe máy là biện pháp bắt buộc vì an toàn."
+    ],
+    [
+     "反方一辩",
+     "禁摩影响的是低收入通勤者，他们未必有替代方案。",
+     "Cấm xe máy ảnh hưởng đến người đi làm thu nhập thấp, họ chưa chắc có phương án thay thế."
+    ],
+    [
+     "正方二辩",
+     "可以同步增加公交班次，三个月内覆盖主要线路。",
+     "Có thể tăng chuyến xe buýt đồng thời, trong ba tháng phủ các tuyến chính."
+    ],
+    [
+     "反方二辩",
+     "三个月够吗？有何依据说公交能承接三成通勤量？",
+     "Ba tháng có đủ không? Có căn cứ gì nói xe buýt tiếp nhận được ba mươi phần trăm lưu lượng đi làm?"
+    ],
+    [
+     "正方二辩",
+     "参考同类城市数据，公交分担率在六个月内提升了两成。",
+     "Tham khảo dữ liệu thành phố tương tự, tỉ lệ chia sẻ xe buýt tăng hai mươi phần trăm trong sáu tháng."
+    ],
+    [
+     "反方三辩",
+     "那是六年持续投入的结果，不是三个月。",
+     "Đó là kết quả đầu tư liên tục sáu năm, không phải ba tháng."
+    ],
+    [
+     "主持人",
+     "双方都同意目标是安全和效率，分歧在路径和节奏。",
+     "Hai bên đều đồng ý mục tiêu là an toàn và hiệu quả, khác nhau ở đường đi và nhịp độ."
+    ],
+    [
+     "评委",
+     "请双方各用一句话总结：如果只能改一个条件，改什么？",
+     "Mời hai bên mỗi bên một câu: nếu chỉ đổi một điều kiện, đổi gì?"
+    ]
+   ]
+  },
+  {
+   "title": "案例研讨课：四个人看同一份数据",
+   "lines": [
+    [
+     "教师",
+     "这份材料显示，禁摩后事故下降两成，公交客流上升一成五。请分四组分析。",
+     "Tài liệu này cho thấy sau khi cấm, tai nạn giảm hai mươi phần trăm, lưu lượng xe buýt tăng mười lăm phần trăm. Chia bốn nhóm phân tích."
+    ],
+    [
+     "经济组",
+     "我们要看替代成本：通勤时间增加多少，折算成工资是多少。",
+     "Nhóm kinh tế: phải xem chi phí thay thế: thời gian đi lại tăng bao nhiêu, quy ra lương là bao nhiêu."
+    ],
+    [
+     "法律组",
+     "我们要看程序：禁摩依据哪一条，是否经过听证，救济渠道是什么。",
+     "Nhóm pháp lý: xem thủ tục: căn cứ điều nào, có qua điều trần không, kênh cứu济 là gì."
+    ],
+    [
+     "社会组",
+     "我们要看分布：受影响最大的是哪一类人，他们有没有发言机会。",
+     "Nhóm xã hội: xem phân bố: nhóm nào bị ảnh hưởng nhất, họ có cơ hội phát biểu không."
+    ],
+    [
+     "技术组",
+     "我们要看数据质量：事故统计口径变没变，公交客流怎么算的。",
+     "Nhóm kỹ thuật: xem chất lượng dữ liệu: cách thống kê tai nạn có đổi không, lưu lượng xe buýt tính thế nào."
+    ],
+    [
+     "教师",
+     "四组都成立，但结论会不一样。这就是为什么案例不能只有一个答案。",
+     "Bốn nhóm đều có lý, nhưng kết luận sẽ khác nhau. Đó là lý do tình huống không thể chỉ có một đáp án."
+    ],
+    [
+     "学生",
+     "那最后怎么决策？",
+     "Vậy cuối cùng quyết thế nào?"
+    ],
+    [
+     "教师",
+     "把所有维度放进同一张表，逐项打分，再讨论权重。纵观全局，权重比分数更重要。",
+     "Đưa mọi chiều vào cùng một bảng, chấm điểm từng mục, rồi bàn trọng số. Nhìn toàn cục, trọng số quan trọng hơn điểm số."
+    ]
+   ]
+  },
+  {
+   "title": "评审会：这份报告有没有走过场",
+   "lines": [
+    [
+     "评审专家",
+     "报告写了四十页，但没有一处给出反方观点。",
+     "Báo cáo bốn mươi trang, nhưng không có chỗ nào nêu quan điểm phản biện."
+    ],
+    [
+     "项目负责人",
+     "我们照例按模板写的，模板里没有这一项。",
+     "Chúng tôi viết theo mẫu như thường lệ, mẫu không có mục này."
+    ],
+    [
+     "评审专家",
+     "模板是底线，不是上限。没有反方观点，评审就成了走过场。",
+     "Mẫu là mức tối thiểu, không phải tối đa. Không có phản biện, thẩm định thành hình thức."
+    ],
+    [
+     "项目负责人",
+     "那要补什么？",
+     "Vậy phải bổ sung gì?"
+    ],
+    [
+     "评审专家",
+     "补三页：最可能反对的三条理由，你们的回应，以及什么情况下你们会改变结论。",
+     "Bổ sung ba trang: ba lý do phản đối khả dĩ nhất, phản hồi của các anh, và trong trường hợp nào các anh sẽ đổi kết luận."
+    ],
+    [
+     "项目负责人",
+     "第三条最难写。",
+     "Mục thứ ba khó viết nhất."
+    ],
+    [
+     "评审专家",
+     "难写才值钱。写不出放弃条件，说明结论不是研究出来的，是想要出来的。",
+     "Khó mới đáng giá. Không viết được điều kiện từ bỏ nghĩa là kết luận không phải do nghiên cứu ra, mà do mong muốn ra."
+    ],
+    [
+     "项目负责人",
+     "明白，我们重写。",
+     "Hiểu rồi, chúng tôi viết lại."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市交通委就中心城区摩托车管理举行听证会，参会者包括通勤者代表、配送企业、交通安全专家和残障人士组织。交通委表示，听证意见将逐条回应，并在一个月内公布最终方案。交通委同时表示，听证记录将全文公开，市民可在官网查询并继续提交意见。",
+  "vi": "Sở giao thông thành phố tổ chức điều trần về quản lý xe máy ở khu trung tâm, người tham dự gồm đại diện người đi làm, doanh nghiệp giao hàng, chuyên gia an toàn giao thông và tổ chức người khuyết tật. Sở cho biết ý kiến điều trần sẽ được trả lời từng mục, và công bố phương án cuối cùng trong một tháng. Sở cũng cho biết biên bản điều trần sẽ công khai toàn văn, người dân có thể tra trên trang chính thức và tiếp tục gửi ý kiến.",
+  "question": "Sở giao thông cam kết gì?",
+  "options": [
+   "Trả lời từng ý kiến và công bố phương án trong một tháng",
+   "Tổ chức thêm ba cuộc họp",
+   "Hoãn vô thời hạn"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: trả lời từng mục và công bố phương án cuối cùng trong một tháng."
+ },
+ "reading": {
+  "title": "案例不是用来证明你早就想好的结论",
+  "zh": "案例分析最常见的失败，是把案例当成例证：先有结论，再挑材料。这样的分析看起来很顺，其实经不起追问。好的案例分析，至少要过三关。第一关是事实关：把“发生了什么”和“应该怎么办”分开。前者只能有证据，后者可以有立场。第二关是角度关：同一件事，从经济、法律、社会、技术四个角度分别看，结论往往不同。把四个结论放在一起，你才会发现，所谓的“最优方案”其实是一组取舍。第三关是反方关：替对方把话说到最强，再回应。如果只能回应一个弱版本的反方，说明你还没有真正理解问题。这三关都不容易，因为它们都要求人先怀疑自己。而人天生喜欢证明自己。所以说，案例分析训练的与其说是写作，不如说是克制：克制自己不要急着赢。有何捷径？没有。有什么速成的方法？也没有。唯一的办法是一次一次地复盘，直到你习惯在结论后面加上那句“如果……就……” 。",
+  "vi": "Thất bại phổ biến nhất của phân tích tình huống là biến tình huống thành dẫn chứng: có kết luận trước, rồi chọn tài liệu sau. Cách phân tích như vậy trông rất trôi chảy, thực ra không chịu được truy vấn. Phân tích tốt tối thiểu phải qua ba cửa. Cửa thứ nhất là cửa sự thật: tách “đã xảy ra gì” khỏi “nên làm gì”. Cái trước chỉ có thể có chứng cứ, cái sau có thể có lập trường. Cửa thứ hai là cửa góc nhìn: cùng một việc, nhìn từ kinh tế, pháp lý, xã hội, kỹ thuật, kết luận thường khác nhau. Đặt bốn kết luận cạnh nhau, bạn mới thấy cái gọi là “phương án tối ưu” thực ra là một nhóm đánh đổi. Cửa thứ ba là cửa phản biện: nói hộ đối phương đến mức mạnh nhất, rồi mới phản hồi. Nếu chỉ phản hồi được một phiên bản yếu của phía đối lập, nghĩa là bạn chưa thực sự hiểu vấn đề. Ba cửa này đều không dễ, vì chúng đều đòi người ta nghi ngờ chính mình. Mà con người vốn thích chứng minh mình đúng. Vì thế, phân tích tình huống rèn luyện, nói cho cùng, không phải viết lách mà là tiết chế: tiết chế việc vội thắng. Có đường tắt nào không? Không. Có cách học nhanh nào không? Cũng không. Cách duy nhất là rà soát hết lần này đến lần khác, cho đến khi bạn quen thêm vào sau kết luận câu “nếu…… thì……”."
+ },
+ "recall": [
+  [
+   "nhìn bao quát",
+   "纵观"
+  ],
+  [
+   "thám hiểm",
+   "探险"
+  ],
+  [
+   "theo lệ, như thường lệ",
+   "照例"
+  ],
+  [
+   "làm hình thức, chiếu lệ",
+   "走过场"
+  ],
+  [
+   "nổi bật hơn cả đám",
+   "鹤立鸡群"
+  ]
+ ],
+ "quiz": [
+  [
+   "Thất bại phổ biến nhất của phân tích tình huống là gì?",
+   [
+    "Có kết luận trước rồi chọn tài liệu",
+    "Viết quá ngắn",
+    "Thiếu số liệu"
+   ],
+   0,
+   "Bài đọc mở đầu bằng lỗi này."
+  ],
+  [
+   "Cửa thứ nhất yêu cầu tách điều gì?",
+   [
+    "“Đã xảy ra gì” và “nên làm gì”",
+    "Đúng và sai",
+    "Cũ và mới"
+   ],
+   0,
+   "Bài đọc nêu rõ."
+  ],
+  [
+   "Vì sao phải nói hộ đối phương đến mức mạnh nhất?",
+   [
+    "Để thực sự hiểu vấn đề",
+    "Để tỏ ra công bằng",
+    "Để kết thúc nhanh"
+   ],
+   0,
+   "Bài đọc: nếu chỉ phản hồi bản yếu thì chưa hiểu vấn đề."
+  ],
+  [
+   "Phân tích tình huống rèn luyện điều gì?",
+   [
+    "Tiết chế việc vội thắng",
+    "Tốc độ viết",
+    "Khả năng ghi nhớ"
+   ],
+   0,
+   "Câu kết nêu rõ."
+  ],
+  [
+   "Điền từ: 直到你习惯在结论后面加上那句“___”。",
+   [
+    "如果……就……",
+    "总之",
+    "毫无疑问"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "案",
+  "例",
+  "辩",
+  "证",
+  "权",
+  "衡"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字，就“某市拟在三年内全面禁摩”做四维分析（经济、法律、社会、技术），并给出有条件的结论。",
+  "requirements": [
+   "Bốn góc nhìn, mỗi góc một luận cứ",
+   "Có ít nhất một đánh đổi được nêu",
+   "Kết luận kèm điều kiện",
+   "Không dùng lập luận tấn công cá nhân"
+  ],
+  "outline": [
+   "Kinh tế: chi phí thay thế",
+   "Pháp lý: căn cứ và thủ tục",
+   "Xã hội: nhóm bị ảnh hưởng",
+   "Kỹ thuật: dữ liệu và năng lực",
+   "Kết luận có điều kiện"
+  ],
+  "modelZh": "经济上，禁摩能减少事故和医疗支出，但通勤成本会转移到低收入群体，替代成本必须量化。法律上，限制使用需有明确依据、经过公开程序，并保留申诉渠道，否则执行会遇到阻力。社会上，受影响最大的是配送员和跨区通勤者，他们组织能力弱，最容易在政策讨论中缺席。技术上，事故数据口径、公交承载能力、执法成本都要核实，否则结论建立在假设上。四个维度放在一起，结论只能是条件式的：如果公交运力在两年内提升三成、配送行业完成车型替换、并对低收入通勤者提供补贴，那么全面禁摩可以推进；否则，应先分区限行，再逐步扩大。",
+  "modelVi": "Về kinh tế, cấm xe máy giảm tai nạn và chi phí y tế, nhưng chi phí đi lại chuyển sang nhóm thu nhập thấp, chi phí thay thế phải được định lượng. Về pháp lý, hạn chế sử dụng cần căn cứ rõ ràng, qua thủ tục công khai, giữ kênh khiếu nại, nếu không thực thi sẽ gặp sức cản. Về xã hội, nhóm bị ảnh hưởng nhất là nhân viên giao hàng và người đi làm liên quận, họ ít năng lực tổ chức, dễ vắng mặt nhất trong thảo luận chính sách. Về kỹ thuật, cách thống kê tai nạn, năng lực chuyên chở của xe buýt, chi phí thực thi đều phải kiểm chứng, nếu không kết luận đứng trên giả định. Bốn chiều đặt cạnh nhau, kết luận chỉ có thể là có điều kiện: nếu trong hai năm năng lực xe buýt tăng ba mươi phần trăm, ngành giao hàng hoàn tất đổi loại xe, và có trợ cấp cho người đi làm thu nhập thấp, thì cấm toàn diện có thể đẩy; nếu không, nên hạn chế theo khu vực trước rồi mở rộng dần.",
+  "criteria": [
+   "Đủ bốn chiều",
+   "Có đánh đổi định lượng",
+   "Kết luận kèm điều kiện “nếu…… thì……”",
+   "Không công kích cá nhân",
+   "Dùng đúng 因……而…… hoặc 有何X"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "辩论的目的不是让对方闭嘴，而是让问题变得更清楚。如果一场辩论结束后，双方都只会重复开场的三句话，那这场辩论就白办了。",
+   "vi": "Mục đích của tranh biện không phải làm đối phương im miệng, mà là làm vấn đề rõ hơn. Nếu sau một cuộc tranh biện, hai bên chỉ biết lặp lại ba câu mở đầu, thì cuộc tranh biện đó tổ chức vô ích.",
+   "notes": [
+    "“不是……而是……” giữ cấu trúc đối lập.",
+    "“让对方闭嘴” dịch “làm đối phương im miệng”, giữ khẩu ngữ.",
+    "“白办了” dịch “tổ chức vô ích”, giữ sắc thái phí công.",
+    "Câu điều kiện giữ nguyên dạng “nếu…… thì……”."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Một kết luận không nêu điều kiện thì không phải kết luận khoa học, mà là một niềm tin.",
+   "zh": "一个不附带条件的结论，不是科学结论，而是一种信念。",
+   "notes": [
+    "“không nêu điều kiện” dịch 不附带条件.",
+    "“không phải…… mà là……” giữ cấu trúc.",
+    "“niềm tin” dịch 信念, phân biệt với 信心 (tự tin).",
+    "Câu ngắn, giữ nhịp dứt khoát."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“案例分析中，立场和证据哪个更重要？”做 3 分钟陈述。",
+  "requirement": "3 phút; lập trường, hai lý do, một phản ví dụ, một quy trình cụ thể.",
+  "keywords": [
+   "立场",
+   "证据",
+   "结论",
+   "反方",
+   "条件"
+  ],
+  "modelZh": "我的立场是：证据优先，立场只用来提出问题。第一，证据决定结论能不能站住。没有证据的立场，只是偏好。第二，立场决定你去看什么。完全中立的人往往什么都看不见，带着问题去查，反而更容易发现关键事实。反过来看，如果立场优先、证据服从，分析就退化成宣传，短期有力，长期没人信。因此我提出一个流程：先写问题，再列证据，再写反方最强版本，最后才写结论，并且必须附条件。四步顺序不能换。",
+  "modelVi": "Lập trường của tôi là: chứng cứ ưu tiên, lập trường chỉ dùng để đặt câu hỏi. Thứ nhất, chứng cứ quyết định kết luận có đứng được không. Lập trường không có chứng cứ chỉ là sở thích. Thứ hai, lập trường quyết định bạn đi xem cái gì. Người hoàn toàn trung lập thường không thấy gì, mang câu hỏi đi tra lại dễ phát hiện sự thật then chốt hơn. Nhìn ngược lại, nếu lập trường ưu tiên, chứng cứ phục tùng, phân tích thoái hóa thành tuyên truyền, ngắn hạn có sức, dài hạn không ai tin. Vì thế tôi đề nghị một quy trình: viết câu hỏi trước, liệt kê chứng cứ, viết phiên bản mạnh nhất của phía phản biện, cuối cùng mới viết kết luận và phải kèm điều kiện. Bốn bước không được đổi thứ tự.",
+  "criteria": [
+   "Lập trường tách vai trò của hai thứ",
+   "Hai lý do độc lập",
+   "Phản ví dụ về lập trường ưu tiên",
+   "Quy trình bốn bước cố định",
+   "Dùng đúng 有何X hoặc 因……而……"
+  ]
+ }
+}

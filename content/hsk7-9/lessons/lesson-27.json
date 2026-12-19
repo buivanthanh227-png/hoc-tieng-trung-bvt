@@ -1,0 +1,477 @@
+{
+ "n": 27,
+ "phase": 3,
+ "title": "转型不是关掉开关",
+ "vi": "Chuyển dịch không phải tắt công tắc",
+ "theme": "Năng lượng · phát thải · hiệu suất · chuyển dịch xanh · khí hậu",
+ "domains": [
+  "能源",
+  "环境",
+  "政策"
+ ],
+ "keyWords": [
+  "煤炭",
+  "燃油",
+  "供暖",
+  "洁净",
+  "常态",
+  "节俭"
+ ],
+ "grammarIds": [
+  540,
+  541,
+  542
+ ],
+ "vocabularyIds": [
+  8164,
+  5827,
+  8787,
+  6801,
+  8752,
+  5849,
+  6045,
+  7492,
+  7493,
+  8707,
+  8709,
+  8711,
+  8712,
+  7486,
+  7488,
+  5740,
+  6850,
+  5478,
+  5491,
+  5662,
+  6582,
+  6586,
+  6589,
+  6591,
+  6592,
+  6593,
+  6594,
+  6596,
+  6597,
+  6598,
+  6599,
+  6601,
+  6602,
+  6603,
+  6604,
+  6629,
+  6639,
+  6846,
+  6994,
+  6995,
+  7048,
+  7051,
+  7125,
+  7446,
+  7565,
+  7629,
+  8095,
+  8132,
+  8149,
+  8187,
+  8276,
+  8394,
+  8568,
+  8574,
+  8577,
+  8578,
+  8579,
+  8580,
+  8581,
+  8583,
+  8585,
+  8631,
+  8687,
+  8988,
+  8991,
+  9038,
+  9087,
+  9103,
+  9181,
+  9213,
+  9232,
+  9347,
+  9351,
+  9407,
+  9408,
+  9410,
+  9412,
+  9417,
+  9419,
+  9420,
+  9421,
+  9622,
+  9830,
+  9875,
+  9930,
+  9987,
+  10105,
+  10144,
+  10258,
+  10304,
+  10341,
+  10378,
+  10379,
+  10386,
+  10458,
+  10495,
+  10547,
+  10658,
+  10789,
+  10948,
+  5500,
+  5661,
+  6620,
+  6788,
+  6790,
+  6987,
+  8621,
+  8625,
+  5530,
+  6061,
+  6067,
+  6279,
+  6518,
+  6519,
+  5406,
+  5408,
+  5409,
+  5410,
+  5411,
+  5413,
+  5424,
+  5427,
+  5428,
+  5432
+ ],
+ "goals": [
+  "Phân biệt “cắt giảm”, “thay thế” và “nâng hiệu suất” trong chuyển dịch năng lượng.",
+  "Đọc hiểu bài phân tích về phân bổ chi phí chuyển dịch giữa các nhóm xã hội.",
+  "Phân tích ba đòn bẩy: cơ cấu nguồn, hiệu suất sử dụng, hành vi tiêu dùng.",
+  "Viết kế hoạch giảm phát thải có mốc thời gian và nguồn lực.",
+  "Thảo luận có phản biện về đánh đổi giữa tốc độ chuyển dịch và ổn định sinh kế."
+ ],
+ "pronunciation": [
+  {
+   "term": "多音字“埋”",
+   "note": "埋 đọc mái khi nghĩa “chôn, lắp ngầm” (埋设, 埋藏), đọc mán trong 埋怨 (oán trách). Câu dưới đây là mái.",
+   "zh": "电缆埋在地下，检修时反而更麻烦。",
+   "vi": "Cáp điện chôn dưới đất, lúc sửa chữa lại phiền hơn."
+  },
+  {
+   "term": "多音字“落”",
+   "note": "落 đọc luò khi nghĩa “rơi, tụt lại” (落后, 落实), đọc là khi nghĩa “bỏ sót, quên” (落东西), đọc lào trong 落枕. Câu dưới đây là luò.",
+   "zh": "技术落后不要紧，怕的是不肯改。",
+   "vi": "Công nghệ tụt lại không sao, sợ là không chịu đổi."
+  },
+  {
+   "term": "术语的重音",
+   "note": "“碳排放” ngắt 2+2, trọng âm rơi vào 排放; “可再生能源” ngắt 2+3, trọng âm rơi vào 再生. Đọc liền dễ nghe thành “các-bon bài phóng”.",
+   "zh": "碳排放和可再生能源，是这份报告的两个关键词。",
+   "vi": "Phát thải carbon và năng lượng tái tạo là hai từ khóa của báo cáo này."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "能源公司会议：煤电什么时候退出",
+   "lines": [
+    [
+     "总经理",
+     "上面要求五年内把煤电占比降到三成，我们现在的计划是八年。",
+     "Cấp trên yêu cầu năm năm giảm tỉ trọng điện than xuống ba mươi phần trăm, kế hoạch của ta là tám năm."
+    ],
+    [
+     "技术总监",
+     "五年不是不行，但要同时上储能和调峰，投资翻倍。",
+     "Năm năm không phải không được, nhưng phải làm cả lưu trữ và điều phối đỉnh tải, đầu tư gấp đôi."
+    ],
+    [
+     "总经理",
+     "钱从哪来？",
+     "Tiền từ đâu?"
+    ],
+    [
+     "财务总监",
+     "绿色债券可以覆盖一部分，但利率再低也是债。",
+     "Trái phiếu xanh bù được một phần, nhưng lãi thấp mấy cũng là nợ."
+    ],
+    [
+     "技术总监",
+     "还有一条路：先把现有机组改造，效率提上去，排放自然下来。",
+     "Còn một đường: cải tạo tổ máy hiện có trước, hiệu suất lên thì phát thải tự giảm."
+    ],
+    [
+     "总经理",
+     "改造能省多少？",
+     "Cải tạo tiết kiệm bao nhiêu?"
+    ],
+    [
+     "技术总监",
+     "按同类案例，煤耗能降百分之六到八。",
+     "Theo ca tương tự, tiêu hao than giảm sáu đến tám phần trăm."
+    ],
+    [
+     "总经理",
+     "那就先改造，再谈关停。没什么好犹豫的。",
+     "Vậy cải tạo trước, rồi bàn đóng cửa. Không có gì phải do dự."
+    ]
+   ]
+  },
+  {
+   "title": "小区议事会：供暖方式换不换",
+   "lines": [
+    [
+     "居民甲",
+     "集中供暖要改成电采暖，费用会不会涨？",
+     "Sưởi tập trung đổi sang sưởi điện, chi phí có tăng không?"
+    ],
+    [
+     "供热公司",
+     "初装费有补贴，运行费要看电价。按现在的电价，大约高三成。",
+     "Phí lắp đặt có trợ cấp, phí vận hành phụ thuộc giá điện. Theo giá hiện nay, cao hơn khoảng ba mươi phần trăm."
+    ],
+    [
+     "居民乙",
+     "高三成太多了，老人承担不起。",
+     "Cao ba mươi phần trăm thì nhiều quá, người già không kham nổi."
+    ],
+    [
+     "供热公司",
+     "可以分两步：先换保温门窗，把热损耗降下来，再考虑换热源。",
+     "Có thể chia hai bước: đổi cửa kính cách nhiệt trước, giảm thất thoát nhiệt, rồi mới tính đổi nguồn nhiệt."
+    ],
+    [
+     "居民甲",
+     "保温改造谁出钱？",
+     "Cải tạo cách nhiệt ai trả tiền?"
+    ],
+    [
+     "供热公司",
+     "政府补一半，居民出一半，按面积摊。",
+     "Chính phủ bù một nửa, dân trả một nửa, chia theo diện tích."
+    ],
+    [
+     "居民乙",
+     "那还行。说实话，冬天屋里冷，问题也不全在热源。",
+     "Vậy được. Nói thật, mùa đông nhà lạnh, vấn đề không hoàn toàn ở nguồn nhiệt."
+    ],
+    [
+     "居民甲",
+     "对，先把漏风的地方堵上。",
+     "Đúng, bịt chỗ gió lùa trước đã."
+    ]
+   ]
+  },
+  {
+   "title": "听证会：工厂排放怎么管",
+   "lines": [
+    [
+     "居民代表",
+     "厂子夜里排的气味很大，白天却闻不到。",
+     "Xưởng ban đêm xả mùi rất nặng, ban ngày lại không ngửi thấy."
+    ],
+    [
+     "工厂负责人",
+     "我们的排放一直在标准以内，监测数据每月上报。",
+     "Phát thải của chúng tôi luôn trong tiêu chuẩn, dữ liệu quan trắc báo cáo hằng tháng."
+    ],
+    [
+     "居民代表",
+     "标准以内，不等于没有影响。",
+     "Trong tiêu chuẩn không có nghĩa là không ảnh hưởng."
+    ],
+    [
+     "环保部门",
+     "建议加装在线监测，数据实时公开。这样标准是多少、实际是多少，大家都能看见。",
+     "Đề nghị lắp quan trắc trực tuyến, dữ liệu công khai thời gian thực. Như vậy tiêu chuẩn bao nhiêu, thực tế bao nhiêu, mọi người đều thấy."
+    ],
+    [
+     "工厂负责人",
+     "设备我们出，但公开数据会不会被误解？",
+     "Thiết bị chúng tôi chịu, nhưng công khai dữ liệu có bị hiểu nhầm không?"
+    ],
+    [
+     "环保部门",
+     "误解总比猜测好。数据旁边附上解释，谁都能看懂。",
+     "Hiểu nhầm vẫn hơn phỏng đoán. Bên cạnh dữ liệu kèm giải thích, ai cũng đọc được."
+    ],
+    [
+     "居民代表",
+     "同意。空气的事，莫过于大家都能看见。",
+     "Đồng ý. Chuyện không khí, không gì bằng ai cũng nhìn thấy được."
+    ]
+   ]
+  }
+ ],
+ "listening": {
+  "zh": "市发改委昨天公布，北部山区风电项目并网发电，年发电量预计可满足十二万户家庭用电。项目负责人表示，风电的难点不在发电，而在输送和调峰：风大的时候电用不完，风小的时候又要靠其他电源补上。发改委同时表示，储能项目将按容量给予补贴，具体标准下月公布。",
+  "vi": "Sở phát triển và cải cách thành phố hôm qua công bố: dự án điện gió vùng núi phía bắc đã hòa lưới, sản lượng năm dự kiến đủ cho mười hai vạn hộ dùng điện. Người phụ trách dự án cho biết khó khăn của điện gió không nằm ở phát điện, mà ở truyền tải và điều phối đỉnh tải: lúc gió lớn thì điện dùng không hết, lúc gió nhỏ lại phải dựa vào nguồn khác bù vào. Sở cũng cho biết dự án lưu trữ sẽ được trợ cấp theo công suất, tiêu chuẩn cụ thể công bố tháng sau.",
+  "question": "Khó khăn chính của điện gió là gì?",
+  "options": [
+   "Truyền tải và điều phối đỉnh tải",
+   "Chi phí xây dựng",
+   "Thiếu nhân lực vận hành"
+  ],
+  "answer": 0,
+  "why": "Đoạn nghe nêu rõ: khó không ở phát điện mà ở truyền tải và điều phối đỉnh tải."
+ },
+ "reading": {
+  "title": "转型的成本由谁承担",
+  "zh": "能源转型常被描述成技术问题：换设备、上电网、改工艺。但它首先是分配问题——成本落在谁头上，收益归谁所有。一座煤电厂关停，空气质量改善由全城分享，失业却集中在少数几个社区。如果转型方案只谈排放曲线，不谈这些人怎么办，阻力就会来自最直接受影响的地方。可行的做法通常有三条。第一，把补偿前置：在关停之前完成转岗培训和社保衔接，而不是事后补救。第二，让收益可见：把部分碳收入用于当地供暖改造、公交补贴，让居民感到转型与自己有关。第三，节奏可预期：公布五年、十年的路线图，企业才敢投资，工人才能安排。这三条都不新鲜，难的是执行。因为补偿要花钱，收益要分配，节奏要承诺，而这三件事都比买设备麻烦。说到底，转型不是关掉一个开关，而是重新安排一群人的生活。",
+  "vi": "Chuyển dịch năng lượng thường được mô tả như vấn đề kỹ thuật: đổi thiết bị, lên lưới, cải tiến quy trình. Nhưng trước hết nó là vấn đề phân phối — chi phí rơi vào ai, lợi ích về tay ai. Một nhà máy điện than đóng cửa, chất lượng không khí cải thiện được cả thành phố chia sẻ, nhưng thất nghiệp lại tập trung ở vài cộng đồng. Nếu phương án chuyển dịch chỉ bàn đường cong phát thải, không bàn những người này sống thế nào, sức cản sẽ đến từ nơi bị ảnh hưởng trực tiếp nhất. Cách làm khả thi thường có ba. Thứ nhất, bù đắp trước: hoàn thành đào tạo chuyển nghề và nối an sinh trước khi đóng cửa, không phải cứu chữa sau. Thứ hai, để lợi ích nhìn thấy được: dùng một phần thu nhập carbon cho cải tạo sưởi, trợ giá xe buýt, để người dân thấy chuyển dịch liên quan đến mình. Thứ ba, nhịp độ dự đoán được: công bố lộ trình năm năm, mười năm, doanh nghiệp mới dám đầu tư, công nhân mới sắp xếp được. Ba điều này đều không mới, khó là thực thi. Vì bù đắp phải tốn tiền, lợi ích phải phân chia, nhịp độ phải cam kết, mà ba việc này đều phiền hơn mua thiết bị. Suy cho cùng, chuyển dịch không phải tắt một công tắc, mà là sắp xếp lại cuộc sống của một nhóm người."
+ },
+ "recall": [
+  [
+   "than đá",
+   "煤炭"
+  ],
+  [
+   "dầu diesel",
+   "柴油"
+  ],
+  [
+   "cấp sưởi",
+   "供暖"
+  ],
+  [
+   "sạch, trong",
+   "洁净"
+  ],
+  [
+   "trạng thái bình thường",
+   "常态"
+  ]
+ ],
+ "quiz": [
+  [
+   "Tác giả nói chuyển dịch năng lượng trước hết là vấn đề gì?",
+   [
+    "Phân phối chi phí và lợi ích",
+    "Kỹ thuật thiết bị",
+    "Truyền thông"
+   ],
+   0,
+   "Bài đọc mở đầu bằng luận điểm phân phối."
+  ],
+  [
+   "Vì sao sức cản xuất hiện?",
+   [
+    "Phương án chỉ bàn phát thải, không bàn sinh kế",
+    "Vì công nghệ lạc hậu",
+    "Vì thiếu vốn"
+   ],
+   0,
+   "Bài đọc nêu rõ nguyên nhân là bỏ qua người bị ảnh hưởng."
+  ],
+  [
+   "Biện pháp “bù đắp trước” nghĩa là gì?",
+   [
+    "Đào tạo và nối an sinh trước khi đóng cửa",
+    "Trả tiền sau khi thất nghiệp",
+    "Không cần bù đắp"
+   ],
+   0,
+   "Bài đọc nhấn mạnh “trước, không phải sau”."
+  ],
+  [
+   "Ba biện pháp KHÔNG gồm điều nào?",
+   [
+    "Bù đắp trước",
+    "Lợi ích nhìn thấy được",
+    "Giữ bí mật lộ trình"
+   ],
+   2,
+   "Biện pháp thứ ba là công bố lộ trình rõ ràng."
+  ],
+  [
+   "Điền từ: 转型不是关掉一个开关，而是重新安排一群人的___。",
+   [
+    "生活",
+    "设备",
+    "预算"
+   ],
+   0,
+   "Câu kết của bài đọc."
+  ]
+ ],
+ "writing": [
+  "能",
+  "源",
+  "碳",
+  "排",
+  "效",
+  "率"
+ ],
+ "writingTask": {
+  "prompt": "请写 250–300 字，为一座以煤电为主的城市制定五年减排计划：目标、三项措施、成本来源、评估指标。",
+  "requirements": [
+   "Mục tiêu có con số và mốc năm",
+   "Ba biện pháp khác loại",
+   "Nêu nguồn chi phí và cách chia sẻ",
+   "Có chỉ số đánh giá và cơ chế công bố"
+  ],
+  "outline": [
+   "Mục tiêu: giảm 25% phát thải trong 5 năm",
+   "Biện pháp 1: cải tạo tổ máy",
+   "Biện pháp 2: cách nhiệt công trình",
+   "Biện pháp 3: điện gió + lưu trữ",
+   "Chi phí: trái phiếu xanh + ngân sách + phí carbon",
+   "Đánh giá: công bố dữ liệu hằng quý"
+  ],
+  "modelZh": "目标：五年内单位发电碳排放下降百分之二十五。第一，改造现有煤电机组，把煤耗降到每千瓦时三百克以下；这是最便宜的一步，先做。第二，对城区老旧建筑做保温改造，覆盖两万户，把供暖能耗降两成。第三，新建风电和储能，装机占比达到三成。成本来源分三块：绿色债券覆盖四成，市财政出三成，剩余部分由碳配额拍卖收入补充。居民承担的部分通过分五年摊入供暖费，每年涨幅不超过百分之五。评估指标有两个：单位发电碳排放，以及低收入家庭的能源支出占收入比例。数据每季度在官网公布，并附解释。说到底，减排计划要让人看得懂、算得清，才推得动。",
+  "modelVi": "Mục tiêu: trong năm năm giảm hai mươi lăm phần trăm phát thải carbon trên mỗi đơn vị điện phát. Thứ nhất, cải tạo tổ máy điện than hiện có, đưa tiêu hao than xuống dưới ba trăm gam mỗi kilowatt giờ; đây là bước rẻ nhất, làm trước. Thứ hai, cải tạo cách nhiệt công trình cũ nội thành, bao phủ hai vạn hộ, giảm hai mươi phần trăm năng lượng sưởi. Thứ ba, xây mới điện gió và lưu trữ, tỉ trọng công suất đạt ba mươi phần trăm. Nguồn chi phí chia ba: trái phiếu xanh bốn mươi phần trăm, ngân sách thành phố ba mươi phần trăm, phần còn lại bù từ đấu giá hạn ngạch carbon. Phần dân chịu được chia năm năm vào phí sưởi, mức tăng mỗi năm không quá năm phần trăm. Chỉ số đánh giá có hai: phát thải trên mỗi đơn vị điện, và tỉ lệ chi năng lượng trên thu nhập của hộ thu nhập thấp. Dữ liệu công bố hằng quý trên trang chính thức, kèm giải thích. Suy cho cùng, kế hoạch giảm phát thải phải để người ta hiểu được, tính được, mới đẩy được.",
+  "criteria": [
+   "Mục tiêu có số và thời hạn",
+   "Ba biện pháp khác loại, có thứ tự ưu tiên",
+   "Chi phí có ba nguồn và phần dân chịu",
+   "Chỉ số gồm cả công bằng xã hội",
+   "Dùng đúng 没什么好……的 hoặc 莫过于"
+  ]
+ },
+ "translation": {
+  "zh2vi": {
+   "zh": "节能最便宜，也最容易被忽略。因为它不需要新设备，只需要改习惯：把温度调低一度，把待机设备关掉，把货车装满再出发。",
+   "vi": "Tiết kiệm năng lượng là rẻ nhất, cũng dễ bị bỏ qua nhất. Vì nó không cần thiết bị mới, chỉ cần đổi thói quen: hạ nhiệt độ một độ, tắt thiết bị chờ, xếp đầy xe tải rồi mới xuất phát.",
+   "notes": [
+    "“最便宜，也最容易被忽略” giữ hai vế đối lập về mức độ.",
+    "“待机设备” dịch “thiết bị chờ”, thuật ngữ kỹ thuật thông dụng.",
+    "“把货车装满再出发” giữ cấu trúc 把 + động từ, dịch thành “xếp đầy… rồi mới…”.",
+    "Ba ví dụ giữ nhịp song song như bản gốc."
+   ]
+  },
+  "vi2zh": {
+   "vi": "Không ai phản đối việc bảo vệ môi trường, nhưng ai cũng muốn người khác trả tiền trước. Đó là lý do chuyển dịch luôn chậm hơn kế hoạch.",
+   "zh": "没有人反对保护环境，但每个人都希望别人先付钱。这就是转型总是慢于计划的原因。",
+   "notes": [
+    "“không ai phản đối…… nhưng ai cũng……” giữ cấu trúc tương phản.",
+    "“trả tiền trước” dịch 先付钱, giữ nghĩa thứ tự.",
+    "“chậm hơn kế hoạch” dịch 慢于计划, dùng 于 so sánh văn viết.",
+    "Câu hai dùng 这就是……的原因, giữ mạch giải thích."
+   ]
+  }
+ },
+ "speaking": {
+  "prompt": "请就“减排目标应该更激进还是更稳健？”做 3 分钟陈述。",
+  "requirement": "3 phút; nêu lập trường, hai lý do, một phản ví dụ và một điều kiện cụ thể.",
+  "keywords": [
+   "减排",
+   "速度",
+   "成本",
+   "就业",
+   "公平"
+  ],
+  "modelZh": "我的立场是：目标要激进，路径要稳健。第一，目标激进是必要的。气候问题有累积效应，晚五年减排，后面要付出的成本更高。第二，路径必须稳健。企业需要时间换设备，工人需要时间学新技能，电网需要时间升级。目标定得再高，路径跟不上，最后只会变成数字游戏。反过来看，如果目标也稳健、路径也稳健，结果就是什么都不发生。因此我提出一个条件：每年公布一次进度，如果连续两年落后于路径，就自动收紧下一年的配额。这样既有压力，也有调整空间。",
+  "modelVi": "Lập trường của tôi là: mục tiêu phải quyết liệt, lộ trình phải vững. Thứ nhất, mục tiêu quyết liệt là cần thiết. Vấn đề khí hậu có hiệu ứng tích lũy, chậm năm năm giảm phát thải thì chi phí sau này còn cao hơn. Thứ hai, lộ trình phải vững. Doanh nghiệp cần thời gian đổi thiết bị, công nhân cần thời gian học kỹ năng mới, lưới điện cần thời gian nâng cấp. Mục tiêu cao đến đâu mà lộ trình không theo kịp thì cuối cùng chỉ thành trò chơi con số. Nhìn ngược lại, nếu mục tiêu cũng vững, lộ trình cũng vững, kết quả là không có gì xảy ra. Vì thế tôi nêu một điều kiện: mỗi năm công bố tiến độ một lần, nếu hai năm liền chậm hơn lộ trình thì tự động siết hạn ngạch năm sau. Như vậy vừa có áp lực, vừa có dư địa điều chỉnh.",
+  "criteria": [
+   "Lập trường tách mục tiêu và lộ trình",
+   "Hai lý do độc lập",
+   "Phản ví dụ về cả hai đều “vững”",
+   "Điều kiện có cơ chế tự động siết",
+   "Dùng đúng 没什么……头儿 hoặc 莫过于"
+  ]
+ }
+}
