@@ -269,6 +269,8 @@ def main():
               "why":("Đoạn nghe nhấn mạnh " + (t["issue_vi"] if level==5 else t["issue_vi"]) + " và yêu cầu dựa vào bằng chứng."),
               "py":listen_py,"vi":listen_vi,"optionsPinyin":["","",""],
             }
+            # HSK 6 title replacement creates a fresh nested object; persist it into the lessons array.
+            lessons[i]=lesson
         data["version"]="HSK5-15-lesson-content-v2-independent-20261219" if level==5 else "HSK6-15-lesson-content-v3-independent-20261219"
         path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
