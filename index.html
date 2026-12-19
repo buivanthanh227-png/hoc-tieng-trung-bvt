@@ -8126,7 +8126,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261219-hsk5-6-content-c').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261219-hsk5-6-content-d').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10539,7 +10539,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261211l" defer></script>
-<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261211c" defer></script>
+<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219a" defer></script>
 
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 <script id="bvt-hsk-mobile-placeholder-runtime">
@@ -10560,6 +10560,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  else if(typeof media.addListener==='function')media.addListener(syncPlaceholders);
 })();
 </script>
-<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk7-9-a" defer></script>
+<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261219-hsk789-a" defer></script>
 </body>
 </html>

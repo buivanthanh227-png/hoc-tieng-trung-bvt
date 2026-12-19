@@ -307,7 +307,10 @@ When product decisions change:
 ## Current verified Menu 18 course status (2026-12-19)
 
 - Release label remains **V43.0**. Menu 18 contains data-backed HSK 1–6 courses (15 lessons each) and HSK 7–9 with 45 lessons loaded from `data/hsk7-9-course-lessons.json`.
-- HSK 7–9 shows as level `7-9` next to HSK 1–6: 45 lessons grouped in three phase blocks (1–15, 16–30, 31–45), 5.600 vocabulary slots and 134 grammar IDs. Lessons render 14 parts: the 11 shared parts plus academic writing, two-way translation and speaking practice.
+- HSK 7–9 is split into three selectable groups of 15 lessons (`7` = 1–15, `8` = 16–30, `9` = 31–45) sharing the single aggregate `data/hsk7-9-course-lessons.json`: 5.600 vocabulary slots and 134 grammar IDs. Lessons render 14 parts: the 11 shared parts plus academic writing, two-way translation and speaking practice.
+- The three HSK 7–9 groups carry neutral labels (`HSK 7–9 · C1/C2/C3`) because CTI and the grammar bank record every one of these words and structures as `七-九级`; there is no official HSK 7 / 8 / 9 subdivision to justify those names. Renaming to `HSK 7/8/9` needs repo-owner sign-off, not just 15 lessons per group.
+- Previous/next navigation stays inside the selected group; lesson 15/30/45 disables the next button and returning to the list keeps the same group selected.
+- Menu 18 level buttons reuse the Menu 1.2 palette as solid fills with white text; the three HSK 7–9 groups all use the HSK 7–9 indigo `#3730a3`.
 - HSK 7–9 vocabulary labels distinguish CTI entries (`ID kho HSK BVT`) from sourced supplemental terms (`Từ chuyên đề bổ sung · ngoài kho CTI`). Never present supplemental terms as CTI records.
 - Menu 18 has no progress persistence; do not claim saved lesson progress for any level until a storage mechanism is designed and tested.
 - HSK 1–6 data, tests, runtime cache URLs and Service Worker entries must stay in sync when course files change. The HSK 7–9 aggregate is runtime-cached lazily, not pre-cached at install.

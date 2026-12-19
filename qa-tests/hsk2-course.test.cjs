@@ -67,7 +67,7 @@ test('Every HSK 2 lesson contains all eleven sections and working-practice data'
 });
 
 test('HSK lessons use the exact Menu 1.2 palette for all levels', () => {
-  const expected = {'1':'#6b21a8','2':'#0f766e','3':'#be185d','4':'#4d7c0f','5':'#a21caf','6':'#854d0e','7-9':'#3730a3'};
+  const expected = {'1':'#6b21a8','2':'#0f766e','3':'#be185d','4':'#4d7c0f','5':'#a21caf','6':'#854d0e','7':'#3730a3','8':'#3730a3','9':'#3730a3'};
   for (const [level, color] of Object.entries(expected)) {
     assert.match(script, new RegExp("'"+level+"':\\{main:'"+color.replace('#','\\#')+"'"), 'Wrong Menu 1.2 color for HSK '+level);
   }
@@ -186,7 +186,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219c/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261218-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);

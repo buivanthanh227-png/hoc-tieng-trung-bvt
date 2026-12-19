@@ -34,7 +34,7 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
   assert.match(script, /const HSK_COURSE_CONFIG=\{'3':\{url:'\.\/data\/hsk3-course-lessons\.json/);
   assert.match(script, /function loadHskLevel\(level\)/);
   assert.match(script, /if\(!LEVELS\.includes\(active\)\)return/);
-  assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7-9']"));
+  assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
   assert.match(script, /active==='1'\?await loadLessonData\(\):await loadHskLevel\(active\)/);
   assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
@@ -72,7 +72,7 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219b/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-hsk5-6-content-20261219c/);
 });
 
 
