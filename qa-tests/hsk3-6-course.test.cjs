@@ -72,7 +72,7 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk2-remediation-20261219a/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu11-compact-ui-20261219c/);
 });
 
 
