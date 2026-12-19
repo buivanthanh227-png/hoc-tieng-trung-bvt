@@ -299,7 +299,7 @@ test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note ng
   assert.equal(byId(475).examples.length, 12, '475 ghep vi du 1+2 thanh mot cau');
   assert.equal(byId(476).examples.length, 68, '476 ghep vi du 14+15 thanh mot cau');
   assert.match(byId(475).examples[0].zh, /不见得不高雅，不见得不严肃，而那些所谓的非通俗小说，也并非都是精品。$/);
-  assert.match(byId(475).examples[0].pinyin, /bú jiàn dé bù gāoyǎ, bú jiàn dé bù yánsù, ér nàxiē/);
+  assert.match(byId(475).examples[0].pinyin, /bú jiàn de bù gāoyǎ, bú jiàn de bù yánsù, ér nàxiē/);
   assert.match(byId(475).examples[0].vi, /tiểu thuyết bình dân cũng không nhất thiết thiếu thanh nhã hay nghiêm túc/);
   assert.match(byId(476).examples[13].zh, /这哪里还是一个贫穷落后的小村庄，分明是一个世外桃源！$/);
   assert.match(byId(476).examples[13].pinyin, /Zhè nǎlǐ háishi yí gè pínqióng luòhòu de xiǎo cūnzhuāng, fēnmíng shì/);

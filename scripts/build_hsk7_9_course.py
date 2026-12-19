@@ -287,16 +287,14 @@ def build_pinyin(text, overrides=None):
                 break
             flat[index:index + len(phrase)] = reading.split()
             start = index + len(phrase)
-    latin = re.compile(r'[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]')
+    ascii_run = re.compile(r'[A-Za-z0-9āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+(?:[.,][0-9]+)*%?')
     index = 0
     while index < len(chars):
-        if latin.match(chars[index]):
-            end = index
-            while end < len(chars) and latin.match(chars[end]):
-                end += 1
-            if end - index > 1:
-                flat[index] = ''.join(flat[index:end])
-                flat[index + 1:end] = [''] * (end - index - 1)
+        match = ascii_run.match(text, index)
+        if match and match.end() > index:
+            end = match.end()
+            flat[index] = ''.join(flat[index:end])
+            flat[index + 1:end] = [''] * (end - index - 1)
             index = end
         else:
             index += 1

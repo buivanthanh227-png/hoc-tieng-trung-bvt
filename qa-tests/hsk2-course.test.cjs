@@ -96,6 +96,16 @@ test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', ()
 });
 
 test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
+  const posStart = script.indexOf('const COURSE_POS_MAP');
+  const posFn = script.indexOf('function coursePosVi(', posStart);
+  const posEnd = script.indexOf('\n', posFn);
+  const nestedHelpers = ['function pyLine(', 'function grammarExamples(', 'function grammarAudioText('].map(marker => {
+    const from = script.indexOf(marker);
+    assert.ok(from >= 0, 'Missing renderer helper ' + marker);
+    return script.slice(from, script.indexOf('\n', from));
+  });
+  assert.ok(posStart >= 0 && posFn > posStart && posEnd > posFn, 'Missing POS helper');
+  const helpers = script.slice(posStart, posEnd) + '\n' + nestedHelpers.join('\n') + '\n';
   const start = script.indexOf('function renderOtherLesson()');
   const end = script.indexOf('function render()', start);
   assert.ok(start >= 0 && end > start, 'Missing generic lesson renderer');
@@ -109,7 +119,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
     active: '2',
     navActions() { return '<div class="course-nav-actions"><button data-back>← Danh sách bài</button><button data-next-lesson>Bài tiếp theo →</button></div>'; }
   };
-  vm.runInNewContext(script.slice(start, end) + 'renderOtherLesson();', sandbox);
+  vm.runInNewContext(helpers + script.slice(start, end) + 'renderOtherLesson();', sandbox);
   for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
     assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
   }
@@ -187,7 +197,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-level-content-stats-20261219c/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219a/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261219-qa-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);

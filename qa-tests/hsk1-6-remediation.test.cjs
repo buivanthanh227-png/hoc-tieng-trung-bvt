@@ -115,10 +115,20 @@ test('The shared renderer provides section playback and a complete lesson audio 
   assert.ok(script.includes('const lessonAudioText='));
   assert.ok(script.includes('Nghe toàn bộ bài học'));
   assert.ok(script.includes('window.__BVTMenu18Speak(playText.dataset.coursePlayText,playText)'));
-  const start = script.indexOf('function renderOtherLesson(){');
+    const posStart = script.indexOf('const COURSE_POS_MAP');
+  const posFn = script.indexOf('function coursePosVi(', posStart);
+  const posEnd = script.indexOf('\n', posFn);
+  const nestedHelpers = ['function pyLine(', 'function grammarExamples(', 'function grammarAudioText('].map(marker => {
+    const from = script.indexOf(marker);
+    assert.ok(from >= 0, 'Missing renderer helper ' + marker);
+    return script.slice(from, script.indexOf('\n', from));
+  });
+  assert.ok(posStart >= 0 && posFn > posStart && posEnd > posFn, 'Missing POS helper');
+  const helpers = script.slice(posStart, posEnd) + '\n' + nestedHelpers.join('\n') + '\n';
+const start = script.indexOf('function renderOtherLesson(){');
   const end = script.indexOf('\nfunction render(){', start);
   assert.ok(start >= 0 && end > start);
-  const renderer = script.slice(start, end) + '\nrenderOtherLesson();';
+  const renderer = helpers + script.slice(start, end) + '\nrenderOtherLesson();';
   for (const level of [2,3,4,5,6]) {
     const target = {innerHTML:''};
     const sandbox = {

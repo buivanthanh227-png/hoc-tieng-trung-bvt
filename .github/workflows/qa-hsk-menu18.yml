@@ -1,4 +1,4 @@
-name: Menu 18 HSK 1-6 QA
+name: Menu 18 HSK 1-9 QA
 on:
   pull_request:
     branches: [main]
@@ -14,7 +14,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Validate Menu 18 runtime syntax
         run: node --check menu18-hsk-course.js
-      - name: Run HSK 1-6 regression, remediation and HSK 8 audit tests
-        run: node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs qa-tests/hsk5-course-audit.test.cjs qa-tests/hsk6-course-audit.test.cjs qa-tests/menu18-hsk8-audit.test.cjs
+      - name: Run HSK 1-9 regression, remediation and audit tests
+        run: node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs qa-tests/hsk5-course-audit.test.cjs qa-tests/hsk6-course-audit.test.cjs qa-tests/menu18-hsk79-course.test.cjs qa-tests/menu18-hsk8-audit.test.cjs qa-tests/menu18-hsk9-audit.test.cjs qa-tests/menu18-grammar-examples.test.cjs
+      - name: Run course builder Pinyin regression tests
+        run: |
+          python -m pip install --quiet pypinyin
+          python -m unittest scripts/test_build_pinyin.py
