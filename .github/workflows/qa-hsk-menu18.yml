@@ -17,4 +17,4 @@ jobs:
       - name: Validate Menu 18 runtime syntax
         run: node --check menu18-hsk-course.js
       - name: Run HSK 1-6 regression and remediation tests
-        run: node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs
+        run: node --test qa-tests/menu18-course.test.cjs qa-tests/hsk2-course.test.cjs qa-tests/hsk3-6-course.test.cjs qa-tests/hsk1-6-remediation.test.cjs qa-tests/hsk5-course-audit.test.cjs
