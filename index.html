@@ -36,7 +36,7 @@
 
 .credit-line{font-size:9px;line-height:1.35;font-weight:800;letter-spacing:.12px;max-width:calc(100vw - 125px);margin:4px 0 0;color:#fff;overflow-wrap:anywhere}.topbar{min-height:76px}.tabs{top:calc(76px + env(safe-area-inset-top))}
 .combine-suggestions{margin-top:7px;max-height:220px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fff;padding:5px}.combine-suggestions[hidden]{display:none}.combine-suggestion{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:#fff;border:0;border-bottom:1px solid #eef0f3;padding:9px 7px;min-height:48px}.combine-suggestion:last-child{border-bottom:0}.combine-suggestion:active{background:#fff1f2}.suggestion-hanzi{font-size:19px;font-weight:850;white-space:nowrap;min-width:42px}.suggestion-meta{min-width:0;flex:1}.suggestion-pinyin{font-size:11px;color:var(--red);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.suggestion-meaning{font-size:11px;color:#667085;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.suggestion-add{border-radius:8px;background:#fef2f2;color:var(--red);font-size:11px;font-weight:800;padding:6px 8px;white-space:nowrap}.selected-chips{display:flex;flex-wrap:wrap;gap:7px;min-height:38px}.selected-chip{display:inline-flex;align-items:center;gap:7px;max-width:100%;border:1px solid #fecaca;background:#fff7f7;color:#991b1b;padding:7px 8px;border-radius:10px}.selected-chip b{font-size:18px}.selected-chip small{font-size:10px;color:#6b7280;max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.selected-chip button{border:0;background:transparent;color:#991b1b;font-weight:900;font-size:16px;padding:0 2px}.stroke-modal[hidden]{display:none}.stroke-modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:12px;padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}.stroke-backdrop{position:absolute;inset:0;background:rgba(15,23,42,.58)}.stroke-dialog{position:relative;z-index:1;width:min(760px,100%);max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;background:#fff;border-radius:18px;padding:15px;box-shadow:0 22px 70px #0004}.stroke-char-picker{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}.stroke-char-button{min-width:39px;min-height:39px;border:1px solid var(--line);background:#f8fafc;border-radius:9px;font-size:21px;font-weight:800}.stroke-char-button.active{background:#fef2f2;border-color:#ef4444;color:#b91c1c}.stroke-content-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stroke-panel{border:1px solid var(--line);border-radius:13px;padding:10px;min-width:0}.stroke-panel h3{font-size:13px;margin:0 0 8px}.stroke-stage{width:100%;max-width:235px;aspect-ratio:1/1;margin:0 auto 7px;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;background-color:white;background-image:linear-gradient(45deg,transparent calc(50% - .5px),#e5e7eb 50%,transparent calc(50% + .5px)),linear-gradient(-45deg,transparent calc(50% - .5px),#e5e7eb 50%,transparent calc(50% + .5px)),linear-gradient(90deg,transparent calc(50% - .5px),#f0f1f3 50%,transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#f0f1f3 50%,transparent calc(50% + .5px));position:relative;display:grid;place-items:center}.stroke-stage svg{max-width:100%;max-height:100%}.stroke-fallback-char{font-size:120px;color:#cbd5e1;font-weight:300;line-height:1}.stroke-panel .smallprint{min-height:32px;margin:4px 0 8px}.stroke-panel .btn{font-size:12px;padding:9px 8px;min-height:38px}
-@media(max-width:520px){.topbar{min-height:86px}.tabs{top:calc(86px + env(safe-area-inset-top))}.credit-line{font-size:8px;max-width:calc(100vw - 135px)}.stroke-content-grid{grid-template-columns:1fr;gap:10px}.stroke-dialog{padding:12px}.stroke-panel{padding:7px}.stroke-stage{max-width:100%;}.stroke-panel h3{font-size:12px}.stroke-fallback-char{font-size:82px}.stroke-panel .btn{font-size:11px}}
+@media(max-width:520px){.topbar{min-height:86px}.tabs{top:calc(86px + env(safe-area-inset-top))}.credit-line{font-size:8px;max-width:calc(100vw - 135px)}.stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.stroke-dialog{padding:12px}.stroke-panel{padding:7px}.stroke-stage{max-width:100%;}.stroke-panel h3{font-size:12px}.stroke-fallback-char{font-size:82px}.stroke-panel .btn{font-size:11px}}
 
 .practice-write-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:10px}
 .practice-write-card{border:1px solid var(--line);border-radius:12px;padding:8px;min-width:0;background:#fff}
@@ -47,7 +47,7 @@
 .practice-write-card .writing-canvas{height:auto;aspect-ratio:1/1}
 .practice-write-char-picker{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 10px}
 .practice-write-char-picker .stroke-char-button{min-width:34px;min-height:34px;font-size:18px}
-@media(max-width:370px){.credit-line{font-size:7px}.stroke-content-grid{grid-template-columns:1fr}.stroke-stage{max-width:210px}.practice-write-grid{gap:6px}.practice-write-card{padding:6px}.practice-write-card .btn{font-size:10px;padding:7px 5px}.practice-write-card .smallprint{font-size:9px}}
+@media(max-width:370px){.credit-line{font-size:7px}.stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stroke-stage{max-width:210px}.practice-write-grid{gap:6px}.practice-write-card{padding:6px}.practice-write-card .btn{font-size:10px;padding:7px 5px}.practice-write-card .smallprint{font-size:9px}}
 
 
 
@@ -2694,6 +2694,9 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 }
 </style>
 
+<style id="bvt-mobile-writing-alignment-fix">#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none;overscroll-behavior:contain}
+@media(max-width:520px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#stroke-modal .stroke-panel{min-width:0;padding:7px}#stroke-modal .stroke-panel h3{font-size:11px;line-height:1.25}}
+@media(max-width:370px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#stroke-modal .stroke-panel{padding:5px}#stroke-modal .stroke-panel h3{font-size:10px}}</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -4165,10 +4168,13 @@ document.querySelectorAll('[data-close-stroke]').forEach(el=>el.addEventListener
 function updateStrokePicker(ch){$('stroke-char-picker').querySelectorAll('.stroke-char-button').forEach(b=>b.classList.toggle('active',b.textContent===ch));}
 function strokeWriterOptions(stageId){
  const el=$(stageId),rect=el?.getBoundingClientRect();
- const measured=Math.min(Number(rect?.width)||210,Number(rect?.height)||210);
- // Leave an inset inside the stage; on narrow iPhones the previous fixed 210px SVG was being scaled into a smaller box.
- const size=Math.max(90,Math.min(230,Math.floor(measured-30)));
- return {width:size,height:size,padding:Math.max(3,Math.min(8,Math.round(size*.035))),renderer:'canvas'};
+ // Match HanziWriter's internal drawing surface to the stage's actual CSS content box.
+ // Do not subtract an inset: on touch devices that makes the interactive surface smaller
+ // than its hit area and shifts the stroke position relative to the finger.
+ const width=Math.max(80,Math.floor(Number(el?.clientWidth)||Number(rect?.width)||210));
+ const height=Math.max(80,Math.floor(Number(el?.clientHeight)||Number(rect?.height)||width));
+ const size=Math.min(width,height);
+ return {width,height,padding:Math.max(3,Math.min(8,Math.round(size*.035))),renderer:'canvas'};
 }
 function loadStrokeCharacter(ch){activeStrokeChar=ch;updateStrokePicker(ch);window.updateStrokeRadicalInfo?.(ch);try{strokeModelWriter?.pauseAnimation?.();strokeQuizWriter?.cancelQuiz?.();}catch(_){}strokeModelWriter=null;strokeQuizWriter=null;$('stroke-model').innerHTML='';$('stroke-quiz').innerHTML='<span class="stroke-fallback-char">✍</span>';$('stroke-count').textContent='Đang tải dữ liệu thứ tự nét…';$('stroke-feedback').textContent='Bấm “Bắt đầu luyện” rồi viết theo thứ tự nét.';$('stroke-start-quiz').disabled=false;$('stroke-replay').disabled=false;
  if(typeof HanziWriter==='undefined'){$('stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('stroke-count').textContent='Không tải được thư viện nét. Hãy kiểm tra Internet hoặc mở Bishun.net.';$('stroke-feedback').innerHTML='Nguồn dự phòng: <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>';$('stroke-start-quiz').disabled=true;$('stroke-replay').disabled=true;return;}
