@@ -280,16 +280,16 @@ test('HSK 1 listening explanation, grammar references, titles and learner-facing
 
 test('HanziWriter drawing surface exactly matches the rendered stage on touch devices', () => {
   const start = html.indexOf('function strokeWriterOptions(stageId){');
-  const end = html.indexOf('\\nfunction loadStrokeCharacter', start);
+  const end = html.indexOf('function loadStrokeCharacter', start);
   assert.ok(start >= 0 && end > start, 'HanziWriter sizing helper must exist');
   const helper = html.slice(start, end);
   assert.ok(helper.includes('el?.clientWidth'));
   assert.ok(helper.includes('el?.clientHeight'));
   assert.ok(!helper.includes('measured-30'), 'Writer canvas must not be smaller than its interactive hit area');
   const stage = {clientWidth: 126, clientHeight: 124, getBoundingClientRect(){return {width:128,height:126};}};
-  const options = vm.runInNewContext(helper + '\\nstrokeWriterOptions("stage");', {$(){return stage;}});
+  const options = vm.runInNewContext(helper + ';strokeWriterOptions("stage");', {$(){return stage;}});
   assert.equal(options.width, 126);
   assert.equal(options.height, 124);
   assert.equal(options.renderer, 'canvas');
   assert.ok(html.includes('#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none'));
-});
+});;
