@@ -291,5 +291,9 @@ test('HanziWriter drawing surface exactly matches the rendered stage on touch de
   assert.equal(options.width, 126);
   assert.equal(options.height, 124);
   assert.equal(options.renderer, 'canvas');
+  const stageRule = html.match(/\\.stroke-stage>svg,\\.stroke-stage>canvas\\{([^}]+)\\}/)?.[1] || '';
+  assert.ok(stageRule.includes('width:100%!important'), 'HanziWriter canvas must fill the stage width');
+  assert.ok(stageRule.includes('height:100%!important'), 'HanziWriter canvas must fill the stage height');
+  assert.ok(!stageRule.includes('calc(100% - 28px)'), 'Canvas must not be shrunk inside the pointer hit area');
   assert.ok(html.includes('#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none'));
 });;
