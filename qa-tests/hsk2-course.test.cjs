@@ -19,7 +19,7 @@ test('HSK 2 lesson runtime parses and uses the New HSK Course 2 source', () => {
   assert.match(script, /const HSK2_URL='\.\/data\/hsk2-course-lessons\.json/);
   assert.match(script, /function loadHsk2Data\(/);
   assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
-  assert.match(script, /active==='2'\?await loadHsk2Data\(\)/);
+  assert.match(script, /withTimeout\(active==='2'\?loadHsk2Data\(\)/);
 });
 
 test('HSK 2 has all 15 textbook lessons in the approved printed order', () => {
@@ -83,7 +83,7 @@ test('HSK 1-6 use the exact Menu 1.2 palette and HSK 7-9 groups keep distinct id
   assert.match(script, /window\.__BVTMenu18Speak\(/);
   assert.match(script, /window\.__BVTMenu18OpenWriting\(/);
   assert.match(script, /data-listen-answer/);
-  assert.match(script, /currentRecall\[Number\(input\.dataset\.recall\)\]\[1\]/);
+  assert.match(script, /currentRecall\[Number\(input\.dataset\.recall\)\]\?\.\[1\]/);
   assert.match(script, /currentQuiz\[Number\(a\.closest/);
 });
 
@@ -117,13 +117,16 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
     esc(value) { return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); },
     lesson: target,
     active: '2',
+    COURSE_SECTIONS: {1:'Mục tiêu',2:'Từ vựng',3:'Phát âm',4:'Ngữ pháp',5:'Hội thoại',6:'Nghe',7:'Đọc',8:'Ôn tập',9:'Luyện viết',10:'Quiz',11:'Audio',12:'Viết luận',13:'Dịch',14:'Nói'},
+    courseGroupLabel() { return 'HSK 2'; },
+    lessonDisplay() { return 'HSK 2 · Bài 1/15'; },
     navActions() { return '<div class="course-nav-actions"><button data-back>← Danh sách bài</button><button data-next-lesson>Bài tiếp theo →</button></div>'; }
   };
   vm.runInNewContext(helpers + script.slice(start, end) + 'renderOtherLesson();', sandbox);
   for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
     assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
   }
-  assert.ok(target.innerHTML.includes('HSK2.Bài1'));
+  assert.ok(target.innerHTML.includes('HSK 2 · Bài 1/15'));
   assert.ok(target.innerHTML.includes('Tā qǐng wǒmen chī le Běijīng kǎoyā'));
   assert.ok(target.innerHTML.includes('Wáng lǎoshī'));
   assert.ok(target.innerHTML.includes('Bài tiếp theo →'));
@@ -172,6 +175,7 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
    esc(value){return String(value??'');},
    list,lesson,active:'2',activeLessonNumber:1,activeLessonData:{words:[['301','你好']],listening:{answer:0,why:'Đúng'}},
    writingReturnButton:{textContent:''},currentRecall:[],currentQuiz:[],
+   lessonDisplay(){return 'HSK 2 · Bài 1/15';},saveCoursePosition(){},
    document:{querySelector(){return null;}},choose(){},open(){}
   };
   vm.runInNewContext(runner,{...sandbox,event});
@@ -197,8 +201,8 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219c/);
-  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261219-editorial-a'/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-remediation-20261220a/);
+  assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);
 });

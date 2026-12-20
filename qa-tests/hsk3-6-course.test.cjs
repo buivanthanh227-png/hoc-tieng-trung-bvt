@@ -35,7 +35,7 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
   assert.match(script, /function loadHskLevel\(level\)/);
   assert.match(script, /if\(!LEVELS\.includes\(active\)\)return/);
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
-  assert.match(script, /active==='1'\?await loadLessonData\(\):await loadHskLevel\(active\)/);
+  assert.match(script, /withTimeout\(active==='2'\?loadHsk2Data\(\):active==='1'\?loadLessonData\(\):loadHskLevel\(active\)\)/);
   assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
 
@@ -63,26 +63,29 @@ const start = script.indexOf('function renderOtherLesson(){');
       SOURCE: 'https://example.test/hsk1',
       SOURCE2: 'https://example.test/hsk2',
       lesson: target,
+      COURSE_SECTIONS: {1:'Mục tiêu',2:'Từ vựng',3:'Phát âm',4:'Ngữ pháp',5:'Hội thoại',6:'Nghe',7:'Đọc',8:'Ôn tập',9:'Luyện viết',10:'Quiz',11:'Audio',12:'Viết luận',13:'Dịch',14:'Nói'},
+      courseGroupLabel: () => 'HSK ' + level,
+      lessonDisplay: () => 'HSK ' + level + ' · Bài 1/15',
       navActions: () => '<div class="course-nav-actions"><button data-next-lesson>Bài tiếp theo →</button></div>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
     vm.runInNewContext(renderer, sandbox);
     for (let part=1;part<=11;part++) assert.ok(target.innerHTML.includes('data-course-part="'+part+'"'), 'HSK '+level+' missing part '+part);
-    assert.ok(target.innerHTML.includes('HSK'+level+'.Bài1'));
+    assert.ok(target.innerHTML.includes('HSK ' + level + ' · Bài 1/15'));
     assert.ok(target.innerHTML.includes('data-next-lesson'));
   }
 });
 
 test('HSK 3–6 assets are included in Pages packaging and the offline shell', () => {
   const expectedAssets = [
-    './data/hsk3-course-lessons.json?v=hsk3-course-20261219-editorial-a',
-    './data/hsk4-course-lessons.json?v=hsk4-course-20261219-editorial-a',
-    './data/hsk5-course-lessons.json?v=hsk5-course-20261219-editorial-a',
-    './data/hsk6-course-lessons.json?v=hsk6-course-20261219-editorial-a'
+    './data/hsk3-course-lessons.json?v=hsk3-course-20261220-remediation-a',
+    './data/hsk4-course-lessons.json?v=hsk4-course-20261220-remediation-a',
+    './data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a',
+    './data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219c/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-menu18-remediation-20261220a/);
 });
 
 

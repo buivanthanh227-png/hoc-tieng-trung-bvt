@@ -131,7 +131,7 @@
               "你们到北京以后先去哪儿？",
               "Nǐmen dào Běijīng yǐhòu xiān qù nǎr?",
               "Các bạn đến Bắc Kinh rồi thì định đi đâu trước?",
-              "Xiǎo Ān",
+              "Wáng lǎoshī",
               ""
             ],
             [
@@ -139,7 +139,7 @@
               "我们想先去看看天安门。",
               "Wǒmen xiǎng xiān qù kàn kàn Tiān'ānmén.",
               "Chúng tôi muốn đi xem Quảng trường Thiên An Môn trước.",
-              "Wáng lǎoshī",
+              "Xiǎo Ān",
               ""
             ],
             [
@@ -147,7 +147,7 @@
               "路上需要我帮忙吗？",
               "Lùshang xūyào wǒ bāngmáng ma?",
               "Trên đường đi có cần tôi giúp gì không?",
-              "Xiǎo Ān",
+              "Wáng lǎoshī",
               ""
             ],
             [
@@ -155,7 +155,7 @@
               "不用，谢谢您让姐姐来接我们。",
               "Búyòng, xièxie nín ràng jiějie lái jiē wǒmen.",
               "Không cần, cảm ơn cô đã để chị gái đến đón chúng tôi.",
-              "Wáng lǎoshī",
+              "Xiǎo Ān",
               ""
             ]
           ]
@@ -277,7 +277,7 @@
           [
             "tā yǐjīng dào Běijīng le.",
             "tā qǐng wǒmen chī le Běijīng kǎo yā.",
-            "wǒ yǒushí bù tài dǒng tā de yìsi."
+            "wǒ yǒushí bú tài dǒng tā de yìsi."
           ],
           "le"
         ],
@@ -567,7 +567,7 @@
             [
               "李文",
               "不太近，坐公交车要换一次车。",
-              "Bù tài jìn, zuò gōngjiāochē yào huàn yí cì chē.",
+              "bú tài jìn, zuò gōngjiāochē yào huàn yí cì chē.",
               "Không gần lắm, đi xe buýt phải đổi xe một lần.",
               "Lǐ Wén",
               ""
@@ -638,7 +638,7 @@
         ],
         "answer": 1,
         "why": "Đoạn nghe nói trong tiệm có vài học sinh nước ngoài; họ không đủ tiền và quyết định đi taxi.",
-        "py": "Chē zhàn páng biān yǒu yì jiān xiǎo diàn ， diàn lǐ yǒu jǐ míng wài guó xué shēng 。 tā men xiǎng mǎi yí wàn kuài qián de lǐ wù ， dàn qián bù gòu 。 Lǐ Wén ràng tā men guò lái ， yì qǐ dǎ chē qù Běidà 。",
+        "py": "Chē zhàn páng biān yǒu yì jiān xiǎo diàn ， diàn lǐ yǒu jǐ míng wài guó xué shēng 。 tā men xiǎng mǎi yí wàn kuài qián de lǐ wù ， dàn qián bú gòu 。 Lǐ Wén ràng tā men guò lái ， yì qǐ dǎ chē qù Běidà 。",
         "optionsPinyin": [
           "",
           "",
@@ -650,7 +650,7 @@
       "reading": {
         "title": "ĐỌC HIỂU · 还是打车去北大吧",
         "zh": "我们准备去北京大学参观。公交车站离学校有点儿远，所以我们决定打车。上车以前，我先在网上查看路线，也把门票放进书包里。这样就不会忘记重要的东西了。",
-        "py": "Wǒmen zhǔnbèi qù Běijīng dàxué cānguān. gōngjiāochē zhàn lí xuéxiào yǒudiǎnr yuǎn, suǒyǐ wǒmen juédìng dǎchē. shàng chē yǐqián, wǒ xiān zài wǎngshang chákàn lùxiàn, yě bǎ ménpiào fàng jìn shūbāo lǐ. zhèyàng jiù bù huì wàngjì zhòngyào de dōngxi le.",
+        "py": "Wǒmen zhǔnbèi qù Běijīng dàxué cānguān. gōngjiāochē zhàn lí xuéxiào yǒudiǎnr yuǎn, suǒyǐ wǒmen juédìng dǎchē. shàng chē yǐqián, wǒ xiān zài wǎngshang chákàn lùxiàn, yě bǎ ménpiào fàng jìn shūbāo lǐ. zhèyàng jiù bú huì wàngjì zhòngyào de dōngxi le.",
         "vi": "Chúng tôi chuẩn bị đến Đại học Bắc Kinh tham quan. Bến xe buýt cách trường hơi xa nên chúng tôi quyết định đi taxi. Trước khi lên xe, tôi xem lộ trình trên mạng và cất vé vào cặp. Như vậy sẽ không quên những thứ quan trọng.",
         "titlePinyin": "Háishi dǎchē qù Běidà ba"
       },
@@ -1862,7 +1862,7 @@
               "你第一次来我家，快进来吧。",
               "Nǐ dì yī cì lái wǒ jiā, kuài jìnlái ba.",
               "Bạn lần đầu đến nhà tôi, mau vào đi.",
-              "Xiǎo Ān",
+              "Lǐ Wén",
               ""
             ],
             [
@@ -1870,7 +1870,7 @@
               "谢谢，我给爷爷奶奶带了礼物。",
               "Xièxie, wǒ gěi yéye nǎinai dài le lǐwù.",
               "Cảm ơn, tôi có mang quà cho ông bà.",
-              "Lǐ Wén",
+              "Xiǎo Ān",
               ""
             ],
             [
@@ -1878,7 +1878,7 @@
               "他们在楼上等我们。",
               "Tāmen zài lóu shàng děng wǒmen.",
               "Ông bà đang đợi chúng ta trên tầng.",
-              "Xiǎo Ān",
+              "Lǐ Wén",
               ""
             ],
             [
@@ -1886,7 +1886,7 @@
               "我先把礼物拿上去。",
               "Wǒ xiān bǎ lǐwù ná shàngqù.",
               "Tôi mang quà lên trước nhé.",
-              "Lǐ Wén",
+              "Xiǎo Ān",
               ""
             ]
           ]
@@ -1899,7 +1899,7 @@
               "你喜欢喝什么？",
               "Nǐ xǐhuan hē shénme?",
               "Bạn thích uống gì?",
-              "Xiǎo Ān",
+              "Lǐ Wén",
               ""
             ],
             [
@@ -1907,7 +1907,7 @@
               "我喜欢红茶，也想尝尝奶茶。",
               "Wǒ xǐhuan hóngchá, yě xiǎng cháng cháng nǎichá.",
               "Tôi thích trà đen, cũng muốn thử trà sữa.",
-              "Lǐ Wén",
+              "Xiǎo Ān",
               ""
             ],
             [
@@ -1915,7 +1915,7 @@
               "我去给你准备，你先坐一会儿。",
               "Wǒ qù gěi nǐ zhǔnbèi, nǐ xiān zuò yíhuìr.",
               "Tôi đi chuẩn bị cho bạn, bạn ngồi nghỉ một lát.",
-              "Xiǎo Ān",
+              "Lǐ Wén",
               ""
             ],
             [
@@ -1923,7 +1923,7 @@
               "好，谢谢你。",
               "Hǎo, xièxie nǐ.",
               "Được, cảm ơn bạn.",
-              "Lǐ Wén",
+              "Xiǎo Ān",
               ""
             ]
           ]
@@ -4917,7 +4917,7 @@
             [
               "李文",
               "不是，我从小住在南方。",
-              "Bù shì, wǒ cóngxiǎo zhù zài nánfāng.",
+              "bú shì, wǒ cóngxiǎo zhù zài nánfāng.",
               "Không, tôi sống ở miền Nam từ nhỏ.",
               "Lǐ Wén",
               ""
@@ -5352,7 +5352,7 @@
               "老师，洗手间在教室里面吗？",
               "Lǎoshī, xǐshǒujiān zài jiàoshì lǐmiàn ma?",
               "Thưa thầy/cô, nhà vệ sinh ở trong lớp học ạ?",
-              "lǎoshī",
+              "Xiǎo Ān",
               ""
             ],
             [
@@ -5360,7 +5360,7 @@
               "不在，在走廊那边。",
               "Bú zài, zài zǒuláng nàbiān.",
               "Không, ở phía hành lang kia.",
-              "Xiǎo Ān",
+              "lǎoshī",
               ""
             ],
             [
@@ -5368,7 +5368,7 @@
               "出来以后往左走就看见了吗？",
               "Chūlái yǐhòu wǎng zuǒ zǒu jiù kànjiàn le ma?",
               "Sau khi ra ngoài, đi sang trái là thấy phải không ạ?",
-              "lǎoshī",
+              "Xiǎo Ān",
               ""
             ],
             [
@@ -5376,7 +5376,7 @@
               "对，往左走就看见了。",
               "Duì, wǎng zuǒ zǒu jiù kànjiàn le.",
               "Đúng, đi sang trái là thấy.",
-              "Xiǎo Ān",
+              "lǎoshī",
               ""
             ]
           ]

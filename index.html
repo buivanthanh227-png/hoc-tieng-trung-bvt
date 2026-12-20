@@ -4056,9 +4056,10 @@ function bvtSpeakLocale(text,language='vi',button=null,onFinished=null){
 function markSpeechButton(button,title){
  if(!button)return;
  const icon=button.querySelector?.('.dict-action-icon');
- if(icon)icon.textContent='🔊';else button.textContent='🔊';
- button.title=title;
- button.setAttribute('aria-label','Phát âm nội dung này');
+ if(icon)icon.textContent='🔊';
+ else if(!String(button.textContent||'').trim())button.textContent='🔊';
+ if(title&&!button.title)button.title=title;
+ if(!button.getAttribute('aria-label'))button.setAttribute('aria-label',title||'Phát âm nội dung này');
 }
 function speak(text,button=null,onFinished=null){
  const value=String(text||'').trim();
@@ -4173,7 +4174,7 @@ $('stroke-replay').addEventListener('click',()=>{const writer=strokeModelWriter,
 $('stroke-start-quiz').addEventListener('click',()=>{if(typeof HanziWriter==='undefined')return;$('stroke-quiz').innerHTML='';$('stroke-feedback').textContent='Đang chờ bạn viết nét…';try{strokeQuizWriter=HanziWriter.create('stroke-quiz',activeStrokeChar,{...strokeWriterOptions('stroke-quiz'),showCharacter:false,showOutline:false,showHintAfterMisses:2,strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,onLoadCharDataError:()=>{$('stroke-feedback').textContent='Không có dữ liệu luyện viết cho chữ này. Hãy thử Bishun.net.';$('stroke-start-quiz').disabled=true;}});strokeQuizWriter.quiz({showHintAfterMisses:2,onCorrectStroke:data=>{$('stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét.';},onMistake:data=>{$('stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Xem lại hoạt ảnh mẫu.';},onComplete:data=>{$('stroke-feedback').textContent='Hoàn thành chữ '+activeStrokeChar+'! Số lần viết sai: '+data.totalMistakes+'. Bấm Bắt đầu luyện để thử lại.';$('stroke-start-quiz').textContent='↻ Luyện lại';}});}catch(e){$('stroke-feedback').textContent='Không thể bắt đầu bài luyện cho chữ này.';}});
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400);}
 function entryForWord(word){return dictionary.find(r=>r[0]===word||r[1]===word)||null;}
-window.__BVTMenu18OpenWriting=function(word){const value=String(word||'').trim();if(!value)return;const row=entryForWord(value)||[value,value,'','',''];openStrokeModal(row);};
+window.__BVTMenu18OpenWriting=function(word){const value=String(word||'').trim();if(!value)return;const row=entryForWord(value)||[value,value,'','',''];if(typeof startPracticeForWord==='function')startPracticeForWord(row,'write');openStrokeModal(row);};
 function defaultRole(simp){return roleHints[simp]||'auto';}
 function addToCombine(index){const row=dictionary[index];if(!row)return;addCombineRow(row);}
 function addCombineRow(row){const simp=row[0];if(selectedCombine.has(simp)){toast('Từ này đã được chọn.');return;}selectedCombine.set(simp,{row:row,role:defaultRole(simp)});saveSelectedCombine();invalidateGeneratedSentences();$('combine-search').value='';renderSelected();renderCombineChoices();toast('Đã thêm '+simp+' vào danh sách ghép câu.');}
@@ -8054,7 +8055,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261219-colors-e').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261220-menu18-remediation-a').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10353,8 +10354,8 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 })();
 </script>
 <script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e" defer></script>
-<script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261219-editorial-c" defer></script>
-<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261219c" defer></script>
+<script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
+<script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 
 <script id="bvt-v421024-menu3-runtime" src="./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204" defer></script>
 <script id="bvt-hsk-mobile-placeholder-runtime">
@@ -10375,7 +10376,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  else if(typeof media.addListener==='function')media.addListener(syncPlaceholders);
 })();
 </script>
-<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a" defer></script>
+<script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
 </body>
 </html>

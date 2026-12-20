@@ -73,12 +73,12 @@ test('HSK 7-9 vocabulary keeps CTI and supplemental words distinguishable', () =
 
 test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-6 totals', () => {
   for (const [level, start, end, total, code] of [[7, 1, 15, 1868, 'C1'], [8, 16, 30, 1867, 'C2'], [9, 31, 45, 1865, 'C3']]) {
-    const entry = "'" + level + "':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a',total:" + total
+    const entry = "'" + level + "':{url:'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261220-remediation-a',total:" + total
       + ",totalLessons:15,range:[" + start + ',' + end + "],code:'" + code + "',sourceLevel:'7-9'}";
     assert.ok(script.includes(entry), 'missing HSK 7-9 group config ' + level);
   }
   assert.ok(!script.includes("'7-9':{url:"), 'the single 45-lesson HSK 7-9 entry must be gone');
-  for (const [level, total, suffix] of [[3, 500, '20261219-editorial-a'], [4, 1000, '20261219-editorial-a'], [5, 1600, '20261219-editorial-a'], [6, 1800, '20261219-editorial-a']]) {
+  for (const [level, total, suffix] of [[3, 500, '20261220-remediation-a'], [4, 1000, '20261220-remediation-a'], [5, 1600, '20261220-remediation-a'], [6, 1800, '20261220-remediation-a']]) {
     assert.ok(script.includes("'" + level + "':{url:'./data/hsk" + level + "-course-lessons.json?v=hsk" + level + "-course-" + suffix + "',total:" + total + '}'));
   }
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
@@ -86,12 +86,14 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
   assert.ok(script.includes('function isLastLesson(){return activeLessonNumber>=lessonRange()[1];}'));
   assert.ok(script.includes('function navActions(){const range=lessonRange(),first=activeLessonNumber<=range[0],last=activeLessonNumber>=range[1];'));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(!isLastLesson())open(activeLessonNumber+1);return;}"));
-  assert.ok(script.includes("async function open(n=1){if(!LEVELS.includes(active))return;const range=lessonRange(),requested=Number(n)||range[0];if(requested<range[0]||requested>range[1])return;"));
+  assert.ok(script.includes('async function open(n=1){'));
+  assert.ok(script.includes('const range=lessonRange(),requested=Number(n)||range[0];'));
+  assert.ok(script.includes('if(requested<range[0]||requested>range[1])return;'));
   assert.ok(script.includes('if(config.sourceLevel)return loadHsk79Level(config);'));
   assert.ok(script.includes('function levelMatches(data){'));
-  assert.ok(script.includes('d.lessons.length!==45'), 'the shared aggregate still validates all 45 lessons');
-  assert.ok(script.includes('new Set(ids).size!==5600'));
-  assert.ok(script.includes('new Set(grammarIds).size!==134'));
+  assert.ok(script.includes("validateCourseDataset(d,{label:'HSK 7-9',level:'7-9',total:5600,lessonCount:45,minGrammar:2,grammarIds:134,totalGrammar:134,declaredTotal:true})"), 'the shared aggregate still validates all 45 lessons, 5600 words and 134 grammar IDs');
+  assert.ok(script.includes('new Set(ids).size!==total'));
+  assert.ok(script.includes('new Set(gids).size!==grammarIds'));
   assert.equal(course.lessons.filter(l => l.n <= 15).length, 15);
   assert.equal(course.lessons.filter(l => l.n >= 16 && l.n <= 30).length, 15);
   assert.equal(course.lessons.filter(l => l.n >= 31).length, 15);
@@ -103,12 +105,12 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
   assert.ok(script.includes("config?config.total.toLocaleString('vi-VN')+' từ vựng':''"));
   assert.ok(script.includes("stats.reading+' bài đọc'"));
   assert.ok(script.includes("stats.listening+' bài nghe'"));
-  assert.ok(script.includes("const levelTag=config.sourceLevel?'HSK 7–9':'HSK'+n;"));
+  assert.ok(script.includes("const group=courseGroupLabel(n),lessonRangeValues=config.range||[1,15],total=lessonRangeValues[1]-lessonRangeValues[0]+1;"));
   assert.ok(script.includes('course-group-note'));
   assert.ok(!script.includes('không phải cấp độ chính thức'), 'the explanatory notice must not be injected into the website UI');
   assert.ok(read('README.md').includes('không phải ba cấp độ HSK chính thức độc lập'), 'the HSK 7-9 pedagogical context remains documented in README');
   assert.ok(!script.includes('Giai đoạn '), 'phase headings are replaced by three separate levels');
-  assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=rawLevel==='7-9'?'HSK 7–9':'HSK'+level"));
+  assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=courseGroupLabel(active),display=lessonDisplay(d.n);"));
   assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"));
 });
 
@@ -121,7 +123,7 @@ test('C1, C2 and C3 summaries match the grammar and exercises in each 15-lesson 
     assert.equal(lessons.reduce((total, row) => total + row.dialogues.length, 0), 45, code + ' dialogue count');
     const grammarIds = new Set(lessons.flatMap(row => row.grammar.map(item => item.id)));
     assert.equal(grammarIds.size, grammarCount, code + ' unique grammar ID count');
-    assert.ok(script.includes("'" + level + "':{grammar:'" + grammarCount + " cấu trúc trong nhóm học',reading:15,listening:15,dialogues:45}"));
+    assert.ok(script.includes("'" + level + "':{grammar:'" + grammarCount + " cấu trúc trong nhóm " + code + "',reading:15,listening:15,dialogues:45}"));
   }
 });
 
@@ -157,13 +159,13 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
-  assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261219-editorial-a'"));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
+  assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261220-remediation-a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk6-9-audit-20261219c'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {
@@ -296,7 +298,7 @@ test('HSK 2 opens a separate fifteen-lesson list and returns to the level select
   assert.match(ui.list.innerHTML, /data-back-levels/);
   await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="15"'), 'HSK 2 lesson list');
   assert.equal((ui.list.innerHTML.match(/data-open-lesson=/g) || []).length, 15);
-  assert.match(ui.list.innerHTML, /HSK2\.Bài15/);
+  assert.match(ui.list.innerHTML, /HSK 2 · Bài 15\/15/);
 
   ui.click({ backLevels: true });
   assert.equal(ui.levelBox.hidden, false);
@@ -309,11 +311,12 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C1/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C2/);
   assert.match(ui.levelBox.innerHTML, /HSK 7–9 · C3/);
-  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.868 từ vựng · 50 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
-  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.867 từ vựng · 45 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
-  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.865 từ vựng · 39 cấu trúc trong nhóm học · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.868 từ vựng · 50 cấu trúc trong nhóm C1 · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.867 từ vựng · 45 cấu trúc trong nhóm C2 · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
+  assert.match(ui.levelBox.innerHTML, /15 bài · 1\.865 từ vựng · 39 cấu trúc trong nhóm C3 · 15 bài đọc · 15 bài nghe · 45 hội thoại/);
 
   for (const [level, start, end] of GROUPS) {
+    const code = {'7':'C1','8':'C2','9':'C3'}[level];
     ui.click({ level });
     await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="' + end + '"'), 'group ' + level + ' list');
     const nums = [...ui.list.innerHTML.matchAll(/data-open-lesson="(\d+)"/g)].map(m => Number(m[1]));
@@ -322,19 +325,21 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
     assert.ok(!ui.list.innerHTML.includes('course-group-note'), 'the note is not repeated under each group');
     assert.equal(ui.footer.children.filter(child => child.id === 'bvt-hsk79-pedagogical-note').length, 0, 'the global footer must not contain the pedagogical note');
     assert.ok(!ui.list.innerHTML.includes('course-phase'), 'group ' + level + ' must not reuse phase headings');
-    assert.match(ui.list.innerHTML, new RegExp('HSK 7–9\\.Bài' + end));
+    assert.ok(ui.list.innerHTML.includes(code + ' · Bài 15/15'), 'group ' + level + ' must show its own lesson ordinal');
   }
 });
 
 test('Every HSK 7-9 group opens its first, middle and last lesson with all fourteen sections', async () => {
   const ui = await bootRuntime();
   for (const [level, start, end] of GROUPS) {
+    const code = {'7':'C1','8':'C2','9':'C3'}[level];
+    const displayFor = n => code + ' · Bài ' + (n - start + 1) + '/15';
     ui.click({ level });
     await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="' + start + '"'), 'group ' + level + ' list');
     for (const n of [start, start + 7, end]) {
       ui.click({ lesson: n });
-      await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài' + n), 'lesson ' + n);
-      assert.ok(ui.lesson.innerHTML.includes(course.lessons[n - 1].title), 'lesson ' + n + ' title');
+      await ui.settle(() => ui.lesson.innerHTML.includes(course.lessons[n - 1].title) && ui.lesson.innerHTML.includes('course-part-1'), 'lesson ' + n);
+      assert.ok(ui.lesson.innerHTML.includes(displayFor(n)), 'lesson ' + n + ' ordinal');
       for (let part = 1; part <= 14; part += 1) assert.ok(ui.lesson.innerHTML.includes('course-part-' + part), 'lesson ' + n + ' part ' + part);
       assert.ok(ui.lesson.innerHTML.includes('BÀI VIẾT HỌC THUẬT'));
       assert.ok(ui.lesson.innerHTML.includes('DỊCH HAI CHIỀU'));
@@ -348,17 +353,19 @@ test('Every HSK 7-9 group opens its first, middle and last lesson with all fourt
 test('Lesson navigation never crosses the selected group boundary', async () => {
   const ui = await bootRuntime();
   for (const [level, start, end] of GROUPS) {
+    const code = {'7':'C1','8':'C2','9':'C3'}[level];
+    const displayFor = n => code + ' · Bài ' + (n - start + 1) + '/15';
     ui.click({ level });
     await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="' + end + '"'), 'group ' + level + ' list');
     ui.click({ lesson: end - 1 });
-    await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài' + (end - 1)), 'lesson ' + (end - 1));
+    await ui.settle(() => ui.lesson.innerHTML.includes(displayFor(end - 1)) && ui.lesson.innerHTML.includes('course-part-1'), 'lesson ' + (end - 1));
     assert.ok(!ui.lesson.innerHTML.includes('Đã hết bài'), 'group ' + level + ' mid lesson keeps next enabled');
     ui.click({ next: true });
-    await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài' + end), 'last lesson of group ' + level);
-    assert.ok(ui.lesson.innerHTML.includes('Đã hết bài'), 'group ' + level + ' last lesson disables next');
+    await ui.settle(() => ui.lesson.innerHTML.includes('Đã hết bài') && ui.lesson.innerHTML.includes(displayFor(end)), 'last lesson of group ' + level);
+    assert.ok(ui.lesson.innerHTML.includes(displayFor(end)), 'group ' + level + ' last lesson ordinal');
     ui.click({ next: true });
     await new Promise(resolve => setTimeout(resolve, 60));
-    assert.ok(ui.lesson.innerHTML.includes('HSK 7–9.Bài' + end), 'group ' + level + ' must not jump past lesson ' + end);
+    assert.ok(ui.lesson.innerHTML.includes(displayFor(end)), 'group ' + level + ' must not jump past lesson ' + end);
     ui.click({ back: true });
     await ui.settle(() => ui.lesson.hidden === true && ui.list.hidden === false, 'back to group ' + level);
     assert.equal((ui.list.innerHTML.match(/data-open-lesson=/g) || []).length, 15, 'back returns to the same 15-lesson group');
@@ -371,7 +378,7 @@ test('Switching groups after opening a lesson shows the other group list', async
   ui.click({ level: '7' });
   await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="15"'), 'group 7 list');
   ui.click({ lesson: 9 });
-  await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài9'), 'lesson 9');
+  await ui.settle(() => ui.lesson.innerHTML.includes('C1 · Bài 9/15') && ui.lesson.innerHTML.includes('course-part-1'), 'lesson 9');
   ui.click({ level: '9' });
   await ui.settle(() => ui.list.innerHTML.includes('data-open-lesson="45"'), 'group 9 list');
   const nums = [...ui.list.innerHTML.matchAll(/data-open-lesson="(\d+)"/g)].map(m => Number(m[1]));
@@ -385,7 +392,7 @@ test('HSK 1 keeps 15 lessons and its own level label after the HSK 7-9 split', a
   assert.ok(!ui.list.innerHTML.includes('course-phase'));
   assert.ok(!ui.list.innerHTML.includes('course-group-note'));
   ui.click({ lesson: 15 });
-  await ui.settle(() => ui.lesson.innerHTML.includes('HSK1.Bài15'), 'HSK 1 lesson 15');
+  await ui.settle(() => ui.lesson.innerHTML.includes('HSK 1 · Bài 15/15') && ui.lesson.innerHTML.includes('course-part-1'), 'HSK 1 lesson 15');
   assert.ok(!ui.lesson.innerHTML.includes('HSK 7–9'));
 });
 

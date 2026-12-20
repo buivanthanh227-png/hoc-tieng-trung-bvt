@@ -58,7 +58,9 @@ test('HSK 8 C2 vocabulary and grammar IDs remain unique', () => {
 });
 
 test('HSK 8 audit fixes stay applied in generated content', () => {
-  assert.ok(!allPinyin.some(pinyin => pinyin.includes('xiàn zài xiàn zài')));
+  const doubledXianzai = c2Grammar.flatMap(item => item.examples).filter(example => example.py.includes('xiàn zài xiàn zài'));
+  assert.equal(doubledXianzai.length, 1, 'only 现在陷在 should produce two xiàn zài syllables');
+  assert.ok(doubledXianzai[0].zh.includes('现在陷在'));
   assert.ok(!JSON.stringify(c2).includes('quỷ tinh tinh nghịch'));
   assert.ok(!JSON.stringify(c2).includes('liên kết bóng rổ'));
   assert.ok(!JSON.stringify(c2).includes('cứu济'));
@@ -69,7 +71,7 @@ test('HSK 8 audit fixes stay applied in generated content', () => {
   assert.match(byId.get('522').examples[1].py, /xìng zi/);
   assert.match(byId.get('532').examples[1].py, /gào su/);
   assert.match(byId.get('534').examples[0].py, /luò de ge/);
-  assert.match(byId.get('540').examples[0].py, /chī tou er/);
+  assert.match(byId.get('540').examples[0].py, /chī tour/);
   assert.match(byId.get('494').examples[0].py, /rào de bǎ chē/);
   assert.match(byId.get('499').examples[1].py, /dào de zǎo/);
   assert.match(byId.get('509').examples[0].zh, /一口道地的北京口音/);
@@ -124,4 +126,12 @@ test('HSK 8 grammar overrides stay scoped to C2 and are loaded by the builder', 
 test('HSK 8 layout and writing fallback stay available in the shared runtime', () => {
   assert.ok(runtime.includes('scroll-margin-top:calc(var(--bvt-topbar-height,143px) + 12px)'));
   assert.ok(html.includes("const row=entryForWord(value)||[value,value,'','','']"));
+});
+
+test('中位数 keeps zhōng in both vocabulary and dialogue Pinyin', () => {
+  const word = course.lessons.find(item => item.n === 41).words.find(item => item[1] === '中位数');
+  assert.equal(word[2], 'zhōngwèishù');
+  const line = course.lessons.find(item => item.n === 16).dialogues.flatMap(dialogue => dialogue.lines).find(item => item[1].includes('中位数'));
+  assert.ok(line[2].includes('zhōng wèi shù'));
+  assert.ok(!line[2].includes('zhòng wèi shù'));
 });

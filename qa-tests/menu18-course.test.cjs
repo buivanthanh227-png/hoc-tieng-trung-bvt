@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -51,8 +51,9 @@ test('Menu 18 level buttons show verified vocabulary, grammar, reading and liste
   const officialGrammar = { '1': 70, '2': 78, '3': 96, '4': 95, '5': 70, '6': 50 };
   for (const [level, count] of Object.entries(officialGrammar)) {
     assert.equal(grammarData.records.filter(row => String(row.level) === level).length, count, 'HSK ' + level + ' grammar bank count');
-    assert.ok(script.includes("'" + level + "':{grammar:'" + count + " cấu trúc HSK 3.0',reading:15,listening:15,dialogues:45}"));
     const course = JSON.parse(read('data/hsk' + level + '-course-lessons.json'));
+    const courseGrammar = course.lessons.reduce((total, row) => total + row.grammar.length, 0);
+    assert.ok(script.includes("'" + level + "':{grammar:'" + courseGrammar + " cấu trúc trong bài · " + count + " mục CTI',reading:15,listening:15,dialogues:45}"), 'HSK ' + level + ' grammar label separates in-lesson structures from CTI entries');
     assert.equal(course.lessons.length, 15);
     assert.equal(course.lessons.filter(row => row.reading).length, 15, 'HSK ' + level + ' reading lessons');
     assert.equal(course.lessons.filter(row => row.listening).length, 15, 'HSK ' + level + ' listening lessons');
@@ -75,7 +76,8 @@ test('Menu 18 keeps a compact vertical selector and opens a separate lesson-list
   assert.ok(script.includes('function renderLevelLessonList(title,rows)'));
   assert.ok(script.includes('data-back-levels'));
   assert.ok(script.includes('levelBox.hidden=true;list.hidden=false;'));
-  assert.ok(script.includes("if(target.closest('[data-back-levels]')){list.hidden=true;levelBox.hidden=false;syncAiLauncher();return;}"));
+  assert.ok(script.includes("if(target.closest('[data-back-levels]')){list.hidden=true;levelBox.hidden=false;"));
+  assert.ok(script.includes("requestAnimationFrame(()=>levelBox.scrollIntoView({behavior:'smooth',block:'start'}))"));
   assert.ok(script.includes('Chọn cấp HSK'));
   assert.ok(script.includes('@keyframes course-list-enter'));
   assert.ok(script.includes('@media(prefers-reduced-motion:reduce)'));
@@ -105,18 +107,18 @@ test('HSK 1 lesson 1 is data-driven and keeps all eleven sections with audio las
 
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
   assert.ok(script.includes('course-return-btn'));
-  assert.ok(script.includes('← Quay lại bài học'));
+  assert.ok(script.includes("writingReturnButton.textContent='← Quay lại '+lessonDisplay(activeLessonNumber)"));
   assert.ok(script.includes("tab.click();lesson.hidden=false"));
-  assert.ok(script.includes("if(writingReturnButton)writingReturnButton.hidden=false"));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(firstWriting)'));
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261219-editorial-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk1-course-lessons.json'));
-  for (const [level,suffix] of [[3,'20261219-editorial-a'],[4,'20261219-editorial-a'],[5,'20261219-editorial-a'],[6,'20261219-editorial-a']]) {
+  for (const [level,suffix] of [[3,'20261220-remediation-a'],[4,'20261220-remediation-a'],[5,'20261220-remediation-a'],[6,'20261220-remediation-a']]) {
     assert.ok(sw.includes('data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix));
     assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
   }
@@ -124,7 +126,7 @@ test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
 
 
 test('Lesson vocabulary handwriting uses the shared Menu 1.1 writing modal without duplicate speech handlers', () => {
-  assert.ok(script.includes('data-write-word="\'+w[1]+\'"'));
+  assert.ok(script.includes('data-write-word="\'+esc(w[1])+\'"'));
   assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
   assert.ok(!script.includes('new SpeechSynthesisUtterance(s.dataset.speak)'));
 });
@@ -147,7 +149,7 @@ test('Lesson header is compact and part navigation is a two-row grid without hor
   assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
   assert.ok(script.includes('overflow-wrap:anywhere'));
   assert.ok(script.includes('Array.from({length:11}'));
-  assert.ok(script.includes("d.n+'-'+(i+1)"));
+  assert.ok(script.includes("COURSE_SECTIONS[i+1]"));
   assert.ok(!script.includes('overflow-x:auto'));
 });
 
@@ -169,7 +171,9 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-part-code{color:var(--course-main)}'));
   assert.ok(script.includes('.course-part-nav button{border-color:var(--course-border);background:var(--course-light);color:var(--course-ink)}'));
   assert.ok(script.includes('.course-word>div small{color:var(--course-main)}'));
-  assert.ok(script.includes('.course-recall input.correct{border-color:var(--course-main);background:var(--course-light)}'));
+  assert.ok(script.includes('.course-recall input.correct{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
+  assert.ok(script.includes('.course-question button.right,#panel-hsk-course [data-listen-answer].right{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
+  assert.ok(script.includes('.course-question button.wrong,#panel-hsk-course [data-listen-answer].wrong{border-color:#dc2626!important;background:#fff1f2!important;color:#991b1b!important}'));
 });
 
 test('Menu 18 tab uses the approved fixed violet palette without changing HSK level palettes', () => {
@@ -220,10 +224,10 @@ test('New HSK 1 lessons provide audio, handwriting, live recall and graded liste
   assert.ok(script.includes('data-course-play-text'));
   assert.ok(script.includes('data-write-word'));
   assert.ok(script.includes('data-listen-answer'));
-  assert.ok(script.includes('currentRecall[Number(input.dataset.recall)][1]'));
+  assert.ok(script.includes('currentRecall[Number(input.dataset.recall)]?.[1]'));
   assert.ok(script.includes('currentQuiz[Number(a.closest'));
   assert.ok(script.includes('data-open-lesson'));
-  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a'"));
+  assert.ok(script.includes("const LESSONS_URL='./data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a'"));
 });
 test('All lesson data is stored separately from protected HSK source snapshots', () => {
   assert.ok(courseData.lessons.every(x=>x.words.every(w=>w.length===4&&w[0]&&w[1]&&w[2]&&w[3])));
@@ -345,4 +349,35 @@ test('HSK 1 lessons 10, 11 and 14 use natural, internally consistent Chinese', (
   assert.ok(lesson14Text.includes('一部电影'));
   assert.ok(!lesson14Text.includes('一个电影'));
   assert.ok(lesson14Text.includes('yí bù diànyǐng'));
+});
+
+test('HSK 2 lesson audio reads focus words and example sentences, not Vietnamese instructions', () => {
+  const audioLine = script.match(/const lessonAudioText=[\s\S]*?;\n/)[0];
+  assert.ok(audioLine.includes('isHsk2?[x[0],x[2]]:[x[2]]'), 'HSK 2 audio must include both the focus word and its example sentence');
+  assert.ok(!audioLine.includes('x[1]'), 'Vietnamese pronunciation instructions must never be spoken as lesson audio');
+  const pronunciationLine = script.match(/const pron=part\(3[\s\S]*?;\n/)[0];
+  assert.ok(pronunciationLine.includes('d.pronunciation.flatMap(x=>[x[0],x[2]])'));
+});
+
+test('Pinyin quiz questions hide the question Pinyin until after the learner answers', () => {
+  const quizLine = script.match(/const quiz=part\(10[\s\S]*?;\n/)[0];
+  assert.ok(quizLine.includes('hideQuestionPinyin'));
+  assert.ok(quizLine.includes("py(hideQuestionPinyin?'':q[4])"));
+  const hsk2 = JSON.parse(read('data/hsk2-course-lessons.json'));
+  const pinyinQuestions = hsk2.lessons.flatMap(lesson => lesson.quiz).filter(question => /Pinyin nào/.test(question[0]));
+  assert.ok(pinyinQuestions.length >= 15, 'every HSK 2 lesson keeps its Pinyin identification question');
+  assert.ok(pinyinQuestions.every(question => question[4]), 'question Pinyin data remains available for post-answer feedback');
+});
+
+test('All HSK course loaders share one dataset validator', () => {
+  assert.ok(script.includes('function validateCourseDataset('));
+  assert.ok(script.includes("validateCourseDataset(d,{label:'HSK 1',total:300,minGrammar:3})"));
+  assert.ok(script.includes("validateCourseDataset(d,{label:'HSK 2',level:2,total:200,minGrammar:3,declaredTotal:true})"));
+  assert.ok(script.includes("validateCourseDataset(d,{label:'HSK '+key,level:key,total:config.total,minGrammar:1,declaredTotal:true})"));
+  assert.ok(script.includes("validateCourseDataset(d,{label:'HSK 7-9',level:'7-9',total:5600,lessonCount:45,minGrammar:2,grammarIds:134,totalGrammar:134,declaredTotal:true})"));
+});
+
+test('Service worker registration version matches the current cache release', () => {
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-remediation-a'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'"));
 });
