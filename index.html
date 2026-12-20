@@ -114,9 +114,9 @@
 .ocr-candidate-button.active{border-color:#2563eb;background:#dbeafe;box-shadow:0 0 0 1px #2563eb inset}
 .ocr-candidate-button b{display:block;margin-bottom:4px}
 @media(max-width:400px){.ocr-candidate-buttons{grid-template-columns:1fr}}
-/* iPhone Safari: make the Hanzi Writer drawing smaller than the frame and measure its real visible size. */
+/* Keep Hanzi Writer's drawing surface at the full measured stage size for accurate pointer alignment. */
 .stroke-stage{display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;position:relative!important;min-width:0!important;overflow:hidden!important;}
-.stroke-stage>svg,.stroke-stage>canvas{display:block!important;position:relative!important;inset:auto!important;flex:0 0 auto!important;width:calc(100% - 28px)!important;height:calc(100% - 28px)!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;margin:0 auto!important;left:0!important;right:0!important;top:0!important;bottom:0!important;transform:none!important;overflow:visible!important;}
+.stroke-stage>svg,.stroke-stage>canvas{display:block!important;position:relative!important;inset:auto!important;flex:0 0 auto!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;margin:0 auto!important;left:0!important;right:0!important;top:0!important;bottom:0!important;transform:none!important;overflow:visible!important;}
 .stroke-stage>canvas{image-rendering:auto!important;touch-action:none!important;}
 
 /* Sentence builder: paginate long combinatorial results without a long single column. */
@@ -8061,7 +8061,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261220-menu18-exit-reset-a').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261220-stroke-alignment-a').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
