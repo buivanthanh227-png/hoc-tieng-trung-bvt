@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -113,7 +113,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -385,8 +385,8 @@ test('All HSK course loaders share one dataset validator', () => {
 });
 
 test('Service worker registration version matches the current cache release', () => {
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-remediation-a'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-exit-reset-a'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-exit-reset-20261220a'"));
 });
 
 
@@ -400,7 +400,8 @@ test('Menu 18 shows no more than ten vocabulary words per page', () => {
   assert.ok(words.includes('data-vocab-page="-1"'));
   assert.ok(words.includes('data-vocab-page="1"'));
   assert.ok(words.includes('Math.ceil(d.words.length/10)'));
-  assert.ok(words.includes('Mỗi trang hiển thị tối đa 10 từ'));
+  assert.ok(!words.includes('Mỗi trang hiển thị tối đa 10 từ'),'The removed explanatory sentence must stay absent');
+  assert.ok(!words.includes('Danh sách được đối chiếu theo ID từ vựng HSK 3.0 BVT'));
   assert.ok(script.includes("const vocabPageButton=target.closest('[data-vocab-page]')"));
   assert.ok(script.includes('Math.ceil(total/10)'));
   assert.ok(script.includes("card.hidden=index<first||index>=last"));
@@ -458,4 +459,49 @@ test('Menu 18 vocabulary pagination advances and returns in ten-word steps', () 
   click(-1);
   assert.equal(context.vocabularyPage,1);
   assert.equal(status.textContent,'Trang 2 / 3 · Từ 11–20 / 23');
+});
+
+test('Menu 18 resets to the HSK level picker when leaving the menu', () => {
+  const start = script.indexOf('function resetCourseView(){');
+  const end = script.indexOf('levelBox.innerHTML=LEVELS.map', start);
+  assert.ok(start >= 0 && end > start, 'Missing Menu 18 view reset function');
+  const buttons = [{},{},{}];
+  const removedKeys = [];
+  const context = vm.createContext({
+    lessonRequestToken:4,active:'6',activeLessonNumber:18,activeLessonData:{words:[['1']]},
+    vocabularyPage:2,currentRecall:['old'],currentQuiz:['old'],RECALL:['fresh-recall'],QUIZ:['fresh-quiz'],
+    panel:{dataset:{level:'6'}},
+    levelBox:{hidden:true,querySelectorAll(){return buttons.map(b=>({setAttribute(name,value){b[name]=value;}}));}},
+    list:{hidden:false,innerHTML:'old list'},
+    lesson:{hidden:false,innerHTML:'old lesson'},
+    writingReturnButton:{hidden:false},
+    window:{localStorage:{removeItem(key){removedKeys.push(key);}}},
+    syncAiLauncher(){}
+  });
+  vm.runInContext(script.slice(start,end)+';resetCourseView();',context);
+  assert.equal(context.active,'1');
+  assert.equal(context.activeLessonNumber,1);
+  assert.equal(context.activeLessonData,null);
+  assert.equal(context.vocabularyPage,0);
+  assert.deepEqual(Array.from(context.currentRecall),['fresh-recall']);
+  assert.deepEqual(Array.from(context.currentQuiz),['fresh-quiz']);
+  assert.equal(context.panel.dataset.level,'1');
+  assert.equal(context.levelBox.hidden,false);
+  assert.equal(context.list.hidden,true);
+  assert.equal(context.list.innerHTML,'');
+  assert.equal(context.lesson.hidden,true);
+  assert.equal(context.lesson.innerHTML,'');
+  assert.equal(context.writingReturnButton.hidden,true);
+  assert.equal(context.lessonRequestToken,5);
+  assert.deepEqual(removedKeys,['bvt-menu18-last-position-v1']);
+  assert.deepEqual(buttons.map(b=>b['aria-pressed']),['false','false','false']);
+  assert.ok(!script.includes('function saveCoursePosition'));
+  assert.ok(!script.includes('function readCoursePosition'));
+  assert.ok(!script.includes('savedPosition'));
+  const navStart = script.indexOf("document.querySelector('#main-tabs')?.addEventListener");
+  const navEnd = script.indexOf("panel.dataset.level=active",navStart);
+  const navHandler = script.slice(navStart,navEnd);
+  assert.ok(navHandler.includes("tabButton.dataset.tab!=='hsk-course'"));
+  assert.ok(navHandler.includes("tabButton.dataset.tab==='write'&&writingReturnButton&&!writingReturnButton.hidden"),
+    'In-lesson writing must preserve the lesson so the return button can restore it');
 });
