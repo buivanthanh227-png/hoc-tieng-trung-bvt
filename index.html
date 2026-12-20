@@ -3994,6 +3994,8 @@ function bvtSpeakQueue(parts,button=null,onFinished=null){
  }
  const synth=window.speechSynthesis;
  const token=++speechPlaybackToken;
+ const clearSpeaking=()=>{if(typeof document==='undefined'||!document||typeof document.querySelectorAll!=='function')return;document.querySelectorAll('[data-speaking]').forEach(node=>{node.removeAttribute('data-speaking');node.removeAttribute('aria-busy');});};
+ clearSpeaking();
  try{
   // Cancel only an active queue. Do not require voices to have loaded before speaking.
   synth.cancel();
@@ -4003,6 +4005,7 @@ function bvtSpeakQueue(parts,button=null,onFinished=null){
  const finish=()=>{
   if(finished||token!==speechPlaybackToken)return;
   finished=true;speechPlaybackActive=false;reflexLastSpeechEndedAt=Date.now();
+  if(button){button.removeAttribute('data-speaking');button.removeAttribute('aria-busy');}
   if(typeof onFinished==='function'){try{onFinished();}catch(error){console.warn('Speech completion callback:',error);}}
  };
  const playCurrent=()=>{
@@ -4045,6 +4048,7 @@ function bvtSpeakQueue(parts,button=null,onFinished=null){
   launch(part.lang);
  };
  markSpeechButton(button,'Phát âm bằng bộ đọc văn bản của thiết bị.');
+ if(button){button.dataset.speaking='1';button.setAttribute('aria-busy','true');}
  playCurrent();
  return firstUtterance;
 }
@@ -4174,7 +4178,7 @@ $('stroke-replay').addEventListener('click',()=>{const writer=strokeModelWriter,
 $('stroke-start-quiz').addEventListener('click',()=>{if(typeof HanziWriter==='undefined')return;$('stroke-quiz').innerHTML='';$('stroke-feedback').textContent='Đang chờ bạn viết nét…';try{strokeQuizWriter=HanziWriter.create('stroke-quiz',activeStrokeChar,{...strokeWriterOptions('stroke-quiz'),showCharacter:false,showOutline:false,showHintAfterMisses:2,strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,onLoadCharDataError:()=>{$('stroke-feedback').textContent='Không có dữ liệu luyện viết cho chữ này. Hãy thử Bishun.net.';$('stroke-start-quiz').disabled=true;}});strokeQuizWriter.quiz({showHintAfterMisses:2,onCorrectStroke:data=>{$('stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét.';},onMistake:data=>{$('stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Xem lại hoạt ảnh mẫu.';},onComplete:data=>{$('stroke-feedback').textContent='Hoàn thành chữ '+activeStrokeChar+'! Số lần viết sai: '+data.totalMistakes+'. Bấm Bắt đầu luyện để thử lại.';$('stroke-start-quiz').textContent='↻ Luyện lại';}});}catch(e){$('stroke-feedback').textContent='Không thể bắt đầu bài luyện cho chữ này.';}});
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400);}
 function entryForWord(word){return dictionary.find(r=>r[0]===word||r[1]===word)||null;}
-window.__BVTMenu18OpenWriting=function(word){const value=String(word||'').trim();if(!value)return;const row=entryForWord(value)||[value,value,'','',''];openStrokeModal(row);};
+window.__BVTMenu18OpenWriting=function(word){const values=Array.isArray(word)?word:[word];const raw=values.map(value=>String(value||'').trim()).filter(Boolean);const chars=[...new Set([...raw.join('')].filter(ch=>/[\u3400-\u9fff]/.test(ch)))];if(!chars.length){if(typeof toast==='function')toast('Không tìm thấy chữ Hán để luyện viết.');return;}const joined=chars.join('');const row=(raw.length===1?entryForWord(raw[0]):null)||[joined,joined,'Luyện viết',raw.length>1?'Các chữ cần luyện trong bài':'',''];openStrokeModal(row);if(raw.length>1){const title=document.getElementById('stroke-word-title');if(title)title.textContent='Luyện viết '+chars.length+' chữ của bài';}};
 function defaultRole(simp){return roleHints[simp]||'auto';}
 function addToCombine(index){const row=dictionary[index];if(!row)return;addCombineRow(row);}
 function addCombineRow(row){const simp=row[0];if(selectedCombine.has(simp)){toast('Từ này đã được chọn.');return;}selectedCombine.set(simp,{row:row,role:defaultRole(simp)});saveSelectedCombine();invalidateGeneratedSentences();$('combine-search').value='';renderSelected();renderCombineChoices();toast('Đã thêm '+simp+' vào danh sách ghép câu.');}

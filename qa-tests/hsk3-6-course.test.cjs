@@ -35,7 +35,7 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
   assert.match(script, /function loadHskLevel\(level\)/);
   assert.match(script, /if\(!LEVELS\.includes\(active\)\)return/);
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
-  assert.match(script, /withTimeout\(active==='2'\?loadHsk2Data\(\):active==='1'\?loadLessonData\(\):loadHskLevel\(active\)\)/);
+  assert.match(script, /withTimeout\(active==='2'\?loadHsk2Data\(\):active==='1'\?loadLessonData\(\):loadHskLevel\(active\),courseTimeout\(active\)\)/);
   assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
 

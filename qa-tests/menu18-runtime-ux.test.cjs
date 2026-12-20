@@ -98,8 +98,8 @@ test('HSK 7-9 is precached as an optional asset so first offline open works', ()
   assert.ok(!required.includes('hsk7-9-course-lessons.json'));
 });
 
-test('writing CTA switches to Menu 7 and opens the first lesson character with a return button', () => {
-  assert.ok(script.includes("document.querySelector('.tab[data-tab=\"write\"]')?.click();window.setTimeout(()=>window.__BVTMenu18OpenWriting(firstWriting),0);"));
+test('writing CTA switches to Menu 7 and opens the whole lesson writing list with a return button', () => {
+  assert.ok(script.includes("document.querySelector('.tab[data-tab=\"write\"]')?.click();window.setTimeout(()=>window.__BVTMenu18OpenWriting(writingWords),0);"));
   assert.ok(script.includes("writingReturnButton.textContent='← Quay lại '+lessonDisplay(activeLessonNumber);writingReturnButton.hidden=false;"));
 });
 
