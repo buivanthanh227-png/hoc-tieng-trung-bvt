@@ -315,7 +315,7 @@ test('Menu 18 title replaces the level picker heading and does not show count/st
   assert.ok(script.includes('<span class="tab-label-line">GIÁO TRÌNH HSK 3.0</span><span class="tab-label-line">(1 ĐẾN 9)</span>'));
   assert.ok(!script.includes('CHỌN CẤP ĐỘ'));
   assert.ok(!script.includes('id="course-status"'));
-  assert.doesNotMatch(script, /status\.textContent/);
+  // Pagination has a live page-status label inside the vocabulary section; the old global course-status banner remains absent.
   assert.ok(!script.includes('Đang tải danh sách 15 bài HSK'));
   assert.ok(!script.includes('Tham chiếu New HSK Course 1 và 2 trên Bdemy'));
 });
@@ -439,6 +439,7 @@ test('Menu 18 vocabulary pagination advances and returns in ten-word steps', () 
     const button = {dataset:{vocabPage:String(delta)}};
     const target = {closest(selector) { return selector === '[data-vocab-page]' ? button : null; }};
     const event = {target,stopPropagation(){}};
+    context.event = event;
     vm.runInContext(script.slice(start,end)+'handleCourseClick(event);',context);
   };
   click(1);
