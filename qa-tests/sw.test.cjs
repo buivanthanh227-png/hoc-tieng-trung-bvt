@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-alignment-20261220a';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220a';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -25,19 +25,25 @@ function createHarness(options = {}) {
     ? new URL(input, WORKER_URL).href
     : input.url;
 
+  const networkCalls = new Map();
+  let strokeBody = options.strokeBody || '{"strokes":["M 0 0 L 1 1"],"medians":[[[0,0],[1,1]]]}';
   const networkFetch = async input => {
     const url = toUrl(input);
+    networkCalls.set(url, (networkCalls.get(url) || 0) + 1);
     if (offline) throw new TypeError('Network unavailable');
     if (failedAssets.has(url)) return new Response('Not Found', { status: 404 });
     const isDictionary = url.includes('/data/cvdict-vi-2024-tones-122523.json');
     const isHsk = url.includes('/data/hsk-3.0-cti-2026-12-05.json');
     const isGrammar = url.includes('/data/hsk-grammar-3.0-cti-2026-12-10.json');
-    const body = isDictionary
-      ? dictionaryBody
-      : (isHsk ? hskBody : (isGrammar ? grammarBody : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT'))));
+    const isStroke = url.includes('/data/stroke-data/');
+    const body = isStroke
+      ? strokeBody
+      : (isDictionary
+        ? dictionaryBody
+        : (isHsk ? hskBody : (isGrammar ? grammarBody : (url.includes('/luyen-so/') ? 'LUYEN_SO_DOCUMENT' : (options.homeHtml || 'HOME_DOCUMENT')))));
     return new Response(body, {
       status: 200,
-      headers: { 'Content-Type': (isDictionary || isHsk || isGrammar) ? 'application/json' : 'text/html; charset=utf-8' }
+      headers: { 'Content-Type': (isDictionary || isHsk || isGrammar || isStroke) ? 'application/json' : 'text/html; charset=utf-8' }
     });
   };
 
@@ -105,7 +111,9 @@ function createHarness(options = {}) {
   return {
     entries,
     warnings,
+    networkCalls,
     setOffline(value) { offline = Boolean(value); },
+    setStrokeBody(value) { strokeBody = value; },
     setDictionaryBody(value) { dictionaryBody = value; },
     async install() {
       let pending;
@@ -233,7 +241,7 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-alignment-20261220a/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220a/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261220-remediation-a'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
@@ -246,7 +254,7 @@ test('Application assets are versioned and cache update is controlled', () => {
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-alignment-20261220a/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220a/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
@@ -282,4 +290,66 @@ test('AI tutor is declared directly by HTML and no longer injected by the Servic
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.match(html, /<script id="bvt-ai-chat-widget-runtime" src="\.\/bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261220-remediation-a" defer><\/script>/);
   assert.doesNotMatch(SOURCE, /injectMenu3RuntimeFix|aiWidgetTag|bvt-ai-chat-widget-runtime/);
+});
+
+test('local HanziWriter and stroke loader are precached while stroke data stays lazy', async () => {
+  const harness = createHarness();
+  await harness.install();
+  assert.ok(harness.entries.has(new URL('vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a', SCOPE).href));
+  assert.ok(harness.entries.has(new URL('stroke-data-loader.js?v=stroke-local-v2-0-1-20261220a', SCOPE).href));
+  assert.equal([...harness.entries.keys()].some(key => key.includes('/data/stroke-data/')), false,
+    'stroke data must not be downloaded during service-worker installation');
+});
+
+test('local stroke data is cached on first use and remains available offline', async () => {
+  const strokeUrl = new URL('data/stroke-data/v2.0.1/4F60.json', SCOPE).href;
+  const harness = createHarness({ strokeBody: '{"strokes":["M 0 0 L 1 1"],"medians":[[[0,0],[1,1]]]}' });
+  await harness.install();
+  assert.equal(harness.entries.has(strokeUrl), false);
+
+  const first = await harness.requestAsset(strokeUrl);
+  assert.equal(first.status, 200);
+  assert.match(await first.text(), /"strokes"/);
+  assert.equal(harness.entries.has(strokeUrl), true);
+
+  harness.setOffline(true);
+  const offline = await harness.requestAsset(strokeUrl);
+  assert.equal(offline.status, 200);
+  assert.match(await offline.text(), /"strokes"/);
+});
+
+test('cached stroke data is served cache-first without another network request', async () => {
+  const strokeUrl = new URL('data/stroke-data/v2.0.1/4F60.json', SCOPE).href;
+  const harness = createHarness();
+  await harness.install();
+  await harness.requestAsset(strokeUrl);
+  const callsAfterFirst = harness.networkCalls.get(strokeUrl);
+  assert.equal(callsAfterFirst, 1);
+
+  harness.setOffline(true);
+  const second = await harness.requestAsset(strokeUrl);
+  assert.equal(second.status, 200);
+  assert.equal(harness.networkCalls.get(strokeUrl), callsAfterFirst, 'cache hit must not touch the network');
+});
+
+test('cache reload bypasses cached stroke data and refreshes the entry', async () => {
+  const strokeUrl = new URL('data/stroke-data/v2.0.1/4F60.json', SCOPE).href;
+  const harness = createHarness({ strokeBody: '{"strokes":["M 0 0 L 1 1"],"medians":[[[0,0],[1,1]]]}' });
+  await harness.install();
+  await harness.requestAsset(strokeUrl);
+  const callsAfterFirst = harness.networkCalls.get(strokeUrl);
+
+  harness.setStrokeBody('{"strokes":["M 0 0 L 2 2"],"medians":[[[0,0],[2,2]]]}');
+  const refreshed = await harness.requestAsset(strokeUrl, 'reload');
+  assert.equal(refreshed.status, 200);
+  assert.match(await refreshed.text(), /L 2 2/);
+  assert.equal(harness.networkCalls.get(strokeUrl), callsAfterFirst + 1);
+});
+
+test('service worker stroke data version matches the vendored manifest', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/stroke-data/v2.0.1/manifest.json'), 'utf8'));
+  assert.match(SOURCE, new RegExp(`const STROKE_DATA_VERSION = '${manifest.dataVersion.replace(/\./g, '\\.')}'`));
+  assert.match(SOURCE, /const STROKE_DATA_PATH = '\/data\/stroke-data\/'/);
+  assert.match(SOURCE, /vendor\/hanzi-writer-3\.5\.0\.min\.js\?v=hw-3-5-0-20261220a/);
+  assert.match(SOURCE, /stroke-data-loader\.js\?v=stroke-local-v2-0-1-20261220a/);
 });
