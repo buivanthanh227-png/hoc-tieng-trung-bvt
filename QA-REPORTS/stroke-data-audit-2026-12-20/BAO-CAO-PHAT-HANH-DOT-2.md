@@ -17,11 +17,12 @@
 
 ## 2. Pull Request
 
-- Số PR: **#149**
+- Số PR phát hành: **#149**
 - URL: https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/pull/149
 - Trạng thái: **MERGED**
 - Thời điểm merge: `2026-12-20T08:11:46Z`
 - Phương thức: **Squash and merge**
+- PR báo cáo phát hành: **#150** — https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/pull/150
 
 ## 3. Commit trên main
 
@@ -84,12 +85,13 @@ Workflow deploy đã chạy thành công các bước:
 
 ## 5. Deployment production
 
-- Deployment ID: **8701307088**
+- Deployment phát hành chính: **8701307088**
 - Environment: `github-pages`
 - Commit được deploy: `9bf17a04ac4af3dd90e72a925ce99cfbac5aec47`
 - Trạng thái: `success`
 - URL: https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/
 - Workflow run: https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/actions/runs/50600393195
+- Deployment báo cáo: **8701368111**, commit `ca64a532c369fdc9e0244d004b946813faffd117`, trạng thái `success`
 
 ## 6. Phiên bản production
 
@@ -211,7 +213,7 @@ OK
 - 3.088 chữ HSK dùng dữ liệu nội bộ; 7.872 chữ Hán khác trong CVDICT (Menu 1.1) vẫn dùng CDN nếu mở mẫu nét. Trong đó 3.641 chữ không có dữ liệu nét trong gói nguồn.
 - `pinyin-pro` vẫn tải từ CDN; nếu CDN bị chặn, phần phiên âm có thể lỗi nhưng luyện viết HSK vẫn hoạt động.
 - Không kiểm tra SHA-256 từng tệp lúc chạy; tính toàn vẹn được xác minh trong CI và bước deploy.
-- Báo cáo này được commit trong một PR riêng sau khi deploy; PR báo cáo sẽ kích hoạt thêm một lần deploy Pages và cần được xác nhận riêng.
+- Báo cáo này được commit qua PR #150; deploy từ `main` sau PR báo cáo đã thành công (deployment 8701368111).
 
 ## 13. Xác nhận phạm vi V43.0
 
