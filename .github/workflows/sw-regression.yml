@@ -5,11 +5,17 @@ on:
     branches: [main, "fix/**"]
     paths:
       - "sw.js"
+      - "stroke-data-loader.js"
+      - "data/stroke-data/**"
+      - "vendor/**"
       - "qa-tests/**"
       - ".github/workflows/sw-regression.yml"
   pull_request:
     paths:
       - "sw.js"
+      - "stroke-data-loader.js"
+      - "data/stroke-data/**"
+      - "vendor/**"
       - "qa-tests/**"
       - ".github/workflows/sw-regression.yml"
   workflow_dispatch:

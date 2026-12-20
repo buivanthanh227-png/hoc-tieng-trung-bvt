@@ -1,0 +1,82 @@
+{
+  "auditDate": "2026-12-20",
+  "repositoryCommit": "6ac353a992dafe5ae7cd76aa5f99df92fa4f2185",
+  "dictionaryFile": "data/hsk-3.0-cti-2026-12-05.json",
+  "dictionaryRecords": 11000,
+  "uniqueCharacters": 3090,
+  "uniqueHanzi": 3088,
+  "nonHanziCharacters": [
+    "1",
+    "2"
+  ],
+  "categories": {
+    "valid": 3088,
+    "missing": 0,
+    "error": 0,
+    "unverified": 0
+  },
+  "strokeSource": {
+    "library": "hanzi-writer@3.5 (cdn.jsdelivr.net)",
+    "dataPackage": "hanzi-writer-data@2.0 -> resolved 2.0.1",
+    "urlPattern": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0/{char}.json",
+    "localCopyInRepo": false,
+    "serviceWorkerCachesCrossOrigin": false
+  },
+  "independentReference": "cnchar@3.2.6 stroke counts (PRC standard)",
+  "renderTest": {
+    "engine": "HanziWriter 3.5 + jsdom 31.3.0",
+    "rendered": 3088,
+    "failed": 0,
+    "pathsPerStroke": 6
+  },
+  "cdnSampleChecks": {
+    "checked": 55,
+    "http200": 55,
+    "failed": 0
+  },
+  "charsWithoutRadStrokes": 262,
+  "perLevel": [
+    {
+      "level": "一级",
+      "records": 300,
+      "uniqueHanzi": 248,
+      "wordsWithDigitSuffix": 6
+    },
+    {
+      "level": "二级",
+      "records": 200,
+      "uniqueHanzi": 200,
+      "wordsWithDigitSuffix": 9
+    },
+    {
+      "level": "三级",
+      "records": 500,
+      "uniqueHanzi": 480,
+      "wordsWithDigitSuffix": 5
+    },
+    {
+      "level": "四级",
+      "records": 1000,
+      "uniqueHanzi": 803,
+      "wordsWithDigitSuffix": 10
+    },
+    {
+      "level": "五级",
+      "records": 1600,
+      "uniqueHanzi": 1130,
+      "wordsWithDigitSuffix": 19
+    },
+    {
+      "level": "六级",
+      "records": 1800,
+      "uniqueHanzi": 1342,
+      "wordsWithDigitSuffix": 12
+    },
+    {
+      "level": "七-九级",
+      "records": 5600,
+      "uniqueHanzi": 2745,
+      "wordsWithDigitSuffix": 21
+    }
+  ]
+}

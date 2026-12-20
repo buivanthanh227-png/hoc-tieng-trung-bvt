@@ -385,8 +385,8 @@ test('All HSK course loaders share one dataset validator', () => {
 });
 
 test('Service worker registration version matches the current cache release', () => {
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-stroke-alignment-a'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-alignment-20261220a'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-stroke-local-a'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220a'"));
 });
 
 
