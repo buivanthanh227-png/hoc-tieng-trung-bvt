@@ -139,6 +139,30 @@ test('HSK 5 lesson 11 title translation names the actual topic', () => {
   assert.equal(text.includes('Đưa quan điểm về tranh luận trực tuyến'), false);
 });
 
+test('potential complements use neutral bu', () => {
+  const patterns = [
+    /(?:shuō|xiě|fēn|kàn|tīng) bù qīng/,
+    /(?:shuō|mài|màibù|ná|zū|chá|zuò|xiě|xiǎng|chóng fù|kàn|tīng|zhǎo) bù chū/,
+    /(?:tīng|kàn) bù dǒng/,
+    /shuì bù zháo/,
+    /bù liǎo/,
+    /(?:jīng|duì|děng|zhí|chéng dān) bù qǐ/,
+    /gān bù wán/,
+    /zhē bù zhù/,
+    /chuǎn bù guò/,
+    /gù bù shàng/,
+    /(?:zhēng|jiě|zhōu zhuǎn|lí|dǎ) bù kāi/
+  ];
+  const strings = allStrings({ courses, grammarBank });
+  for (const value of strings) {
+    for (const pattern of patterns) assert.doesNotMatch(value, pattern);
+  }
+  assert.ok(strings.some(value => value.includes('shuō bu qīng')));
+  assert.ok(strings.some(value => value.includes('tīng bu dǒng')));
+  assert.ok(strings.some(value => value.includes('shuì bu zháo')));
+  assert.ok(strings.some(value => value.includes('bù chū mén')));
+});
+
 test('得 is de, dé or děi according to its grammatical role', () => {
   const text = allCourseText();
   for (const bad of [
