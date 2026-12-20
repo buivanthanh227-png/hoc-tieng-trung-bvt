@@ -349,4 +349,3 @@ test('All HanziWriter stages are watched once and released on teardown', () => {
   assert.ok(html.includes("window.addEventListener('resize',queueStrokeWriterSizeSync"));
   assert.ok(html.includes("window.addEventListener('orientationchange',queueStrokeWriterSizeSync"));
 });
-
