@@ -56,12 +56,23 @@ function makeLoader(handler) {
   return { loader: sandbox.BVTStrokeData, calls };
 }
 
-test('fileFor maps characters to uppercase Unicode code point paths', () => {
+test('fileFor maps simplified, traditional and astral characters to exact codepoint paths', () => {
   const { loader } = makeLoader(() => ok(VALID));
   assert.equal(loader.fileFor('你'), './data/stroke-data/v2.0.1/4F60.json');
   assert.equal(loader.fileFor('一'), './data/stroke-data/v2.0.1/4E00.json');
+  assert.equal(loader.fileFor('縣'), './data/stroke-data/v2.0.1/7E23.json');
+  assert.equal(loader.fileFor('𠈌'), './data/stroke-data/v2.0.1/2020C.json');
   assert.equal(loader.VERSION, '2.0.1');
   assert.match(loader.CDN_BASE, /hanzi-writer-data@2\.0\.1\/$/);
+});
+
+test('traditional and astral characters load their own local files without CDN fallback', async () => {
+  const { loader, calls } = makeLoader(() => ok(VALID));
+  assert.deepEqual(await loader.load('縣'), VALID);
+  assert.deepEqual(await loader.load('𠈌'), VALID);
+  assert.equal(calls.length, 2);
+  assert.match(calls[0], /7E23\.json$/);
+  assert.match(calls[1], /2020C\.json$/);
 });
 
 test('local data is used without contacting the CDN', async () => {

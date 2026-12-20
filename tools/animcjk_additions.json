@@ -1,0 +1,4609 @@
+{
+  "source": "AnimCJK",
+  "repo": "https://github.com/parsimonhi/animCJK",
+  "commit": "5bcfadee2ecdea8f87bea22fef6985017b116191",
+  "commitUrl": "https://github.com/parsimonhi/animCJK/commit/5bcfadee2ecdea8f87bea22fef6985017b116191",
+  "license": "Arphic Public License",
+  "licenseFile": "https://github.com/parsimonhi/animCJK/blob/5bcfadee2ecdea8f87bea22fef6985017b116191/licenses/COPYING.txt",
+  "files": {
+    "hans": {
+      "path": "graphicsZhHans.txt",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHans.txt",
+      "sha256": "bb8fb4e896b3148fd90d459febb8e86b0973925667e96de0d914b47989853656",
+      "characters": 8556
+    },
+    "hant": {
+      "path": "graphicsZhHant.txt",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHant.txt",
+      "sha256": "0ef2ff93d3b9724b6bb12d2d8c805bf075e911bd0c11e69b774339808e02c7c8",
+      "characters": 2185
+    }
+  },
+  "selectionCriteria": [
+    "Character is present in CVDICT (Menu 1.1) and absent from hanzi-writer-data 2.0.1.",
+    "AnimCJK record has non-empty strokes and medians with matching lengths and finite coordinates.",
+    "Stroke count matches Unihan kTotalStrokes.",
+    "Stroke count matches the independent hzbishun 13,000 reference when that character is present.",
+    "No duplicate stroke payloads across the imported set or against hanzi-writer-data.",
+    "The exact Unicode codepoint is used; no simplified/traditional substitution."
+  ],
+  "characterCount": 352,
+  "characters": [
+    {
+      "char": "㐄",
+      "codepoint": "U+3404",
+      "source": "animcjk-hans",
+      "strokes": 3,
+      "unihanTotalStrokes": [
+        3
+      ],
+      "hzbishunTotalStrokes": null,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "㐅",
+      "codepoint": "U+3405",
+      "source": "animcjk-hans",
+      "strokes": 2,
+      "unihanTotalStrokes": [
+        2
+      ],
+      "hzbishunTotalStrokes": null,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "㐫",
+      "codepoint": "U+342B",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": null,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "㝉",
+      "codepoint": "U+3749",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": null,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "丅",
+      "codepoint": "U+4E05",
+      "source": "animcjk-hans",
+      "strokes": 2,
+      "unihanTotalStrokes": [
+        2
+      ],
+      "hzbishunTotalStrokes": 2,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "丆",
+      "codepoint": "U+4E06",
+      "source": "animcjk-hans",
+      "strokes": 2,
+      "unihanTotalStrokes": [
+        2
+      ],
+      "hzbishunTotalStrokes": 2,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "乀",
+      "codepoint": "U+4E40",
+      "source": "animcjk-hans",
+      "strokes": 1,
+      "unihanTotalStrokes": [
+        1
+      ],
+      "hzbishunTotalStrokes": 1,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "亇",
+      "codepoint": "U+4E87",
+      "source": "animcjk-hans",
+      "strokes": 3,
+      "unihanTotalStrokes": [
+        3
+      ],
+      "hzbishunTotalStrokes": 3,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "亐",
+      "codepoint": "U+4E90",
+      "source": "animcjk-hans",
+      "strokes": 3,
+      "unihanTotalStrokes": [
+        3
+      ],
+      "hzbishunTotalStrokes": 3,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "亸",
+      "codepoint": "U+4EB8",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "亽",
+      "codepoint": "U+4EBD",
+      "source": "animcjk-hans",
+      "strokes": 3,
+      "unihanTotalStrokes": [
+        3
+      ],
+      "hzbishunTotalStrokes": 3,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "仒",
+      "codepoint": "U+4ED2",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "俵",
+      "codepoint": "U+4FF5",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "俶",
+      "codepoint": "U+4FF6",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "倓",
+      "codepoint": "U+5013",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "偲",
+      "codepoint": "U+5072",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "僇",
+      "codepoint": "U+50C7",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "僰",
+      "codepoint": "U+50F0",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "冃",
+      "codepoint": "U+5183",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "冐",
+      "codepoint": "U+5190",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "剅",
+      "codepoint": "U+5245",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "剕",
+      "codepoint": "U+5255",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "剟",
+      "codepoint": "U+525F",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "勍",
+      "codepoint": "U+52CD",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "勗",
+      "codepoint": "U+52D7",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "勩",
+      "codepoint": "U+52E9",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "匃",
+      "codepoint": "U+5303",
+      "source": "animcjk-hans",
+      "strokes": 5,
+      "unihanTotalStrokes": [
+        5
+      ],
+      "hzbishunTotalStrokes": 5,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "匜",
+      "codepoint": "U+531C",
+      "source": "animcjk-hans",
+      "strokes": 5,
+      "unihanTotalStrokes": [
+        5
+      ],
+      "hzbishunTotalStrokes": 5,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "卪",
+      "codepoint": "U+536A",
+      "source": "animcjk-hans",
+      "strokes": 3,
+      "unihanTotalStrokes": [
+        3
+      ],
+      "hzbishunTotalStrokes": 3,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "厾",
+      "codepoint": "U+53BE",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "収",
+      "codepoint": "U+53CE",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "吅",
+      "codepoint": "U+5405",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "吽",
+      "codepoint": "U+543D",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "呉",
+      "codepoint": "U+5449",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "喤",
+      "codepoint": "U+55A4",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "喫",
+      "codepoint": "U+55AB",
+      "source": "animcjk-hant",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "嗞",
+      "codepoint": "U+55DE",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嘡",
+      "codepoint": "U+5621",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "噀",
+      "codepoint": "U+5640",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嚐",
+      "codepoint": "U+5690",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "嚚",
+      "codepoint": "U+569A",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "囙",
+      "codepoint": "U+56D9",
+      "source": "animcjk-hans",
+      "strokes": 5,
+      "unihanTotalStrokes": [
+        5
+      ],
+      "hzbishunTotalStrokes": 5,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "囬",
+      "codepoint": "U+56EC",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "垍",
+      "codepoint": "U+578D",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "垞",
+      "codepoint": "U+579E",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "垟",
+      "codepoint": "U+579F",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "垱",
+      "codepoint": "U+57B1",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "堉",
+      "codepoint": "U+5809",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "堌",
+      "codepoint": "U+580C",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "塃",
+      "codepoint": "U+5843",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "塆",
+      "codepoint": "U+5846",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "塈",
+      "codepoint": "U+5848",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "墈",
+      "codepoint": "U+5888",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "墦",
+      "codepoint": "U+58A6",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "姞",
+      "codepoint": "U+59DE",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "姽",
+      "codepoint": "U+59FD",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "婞",
+      "codepoint": "U+5A5E",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "婳",
+      "codepoint": "U+5A73",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嬅",
+      "codepoint": "U+5B05",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "孖",
+      "codepoint": "U+5B56",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "宬",
+      "codepoint": "U+5BAC",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "峂",
+      "codepoint": "U+5CC2",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "峣",
+      "codepoint": "U+5CE3",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "峧",
+      "codepoint": "U+5CE7",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "崟",
+      "codepoint": "U+5D1F",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嵎",
+      "codepoint": "U+5D4E",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嵖",
+      "codepoint": "U+5D56",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嵗",
+      "codepoint": "U+5D57",
+      "source": "animcjk-hant",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "嵚",
+      "codepoint": "U+5D5A",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "嶓",
+      "codepoint": "U+5D93",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "巉",
+      "codepoint": "U+5DC9",
+      "source": "animcjk-hans",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "巜",
+      "codepoint": "U+5DDC",
+      "source": "animcjk-hans",
+      "strokes": 2,
+      "unihanTotalStrokes": [
+        2
+      ],
+      "hzbishunTotalStrokes": 2,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "巟",
+      "codepoint": "U+5DDF",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "帡",
+      "codepoint": "U+5E21",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "幪",
+      "codepoint": "U+5E6A",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "庤",
+      "codepoint": "U+5EA4",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "庼",
+      "codepoint": "U+5EBC",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "廙",
+      "codepoint": "U+5ED9",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "弌",
+      "codepoint": "U+5F0C",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "弍",
+      "codepoint": "U+5F0D",
+      "source": "animcjk-hans",
+      "strokes": 5,
+      "unihanTotalStrokes": [
+        5
+      ],
+      "hzbishunTotalStrokes": 5,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "弎",
+      "codepoint": "U+5F0E",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "悢",
+      "codepoint": "U+60A2",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "惇",
+      "codepoint": "U+60C7",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "愔",
+      "codepoint": "U+6114",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "慥",
+      "codepoint": "U+6165",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "慭",
+      "codepoint": "U+616D",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "扊",
+      "codepoint": "U+624A",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "抔",
+      "codepoint": "U+6294",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "拃",
+      "codepoint": "U+62C3",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "拤",
+      "codepoint": "U+62E4",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "挦",
+      "codepoint": "U+6326",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "捯",
+      "codepoint": "U+636F",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "揳",
+      "codepoint": "U+63F3",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "揾",
+      "codepoint": "U+63FE",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "敇",
+      "codepoint": "U+6547",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "敎",
+      "codepoint": "U+654E",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "斝",
+      "codepoint": "U+659D",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "旸",
+      "codepoint": "U+65F8",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "旻",
+      "codepoint": "U+65FB",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "昽",
+      "codepoint": "U+663D",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "晞",
+      "codepoint": "U+665E",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "晢",
+      "codepoint": "U+6662",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "曈",
+      "codepoint": "U+66C8",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "朩",
+      "codepoint": "U+6729",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "杧",
+      "codepoint": "U+6767",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "杻",
+      "codepoint": "U+677B",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "柈",
+      "codepoint": "U+67C8",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "栒",
+      "codepoint": "U+6812",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "栟",
+      "codepoint": "U+681F",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "棁",
+      "codepoint": "U+68C1",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "棨",
+      "codepoint": "U+68E8",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "棬",
+      "codepoint": "U+68EC",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "椑",
+      "codepoint": "U+6911",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "楯",
+      "codepoint": "U+696F",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "榖",
+      "codepoint": "U+6996",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "榦",
+      "codepoint": "U+69A6",
+      "source": "animcjk-hant",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "槚",
+      "codepoint": "U+69DA",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "櫝",
+      "codepoint": "U+6ADD",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "歮",
+      "codepoint": "U+6B6E",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "殣",
+      "codepoint": "U+6BA3",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "毐",
+      "codepoint": "U+6BD0",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "汈",
+      "codepoint": "U+6C48",
+      "source": "animcjk-hans",
+      "strokes": 5,
+      "unihanTotalStrokes": [
+        5
+      ],
+      "hzbishunTotalStrokes": 5,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "汙",
+      "codepoint": "U+6C59",
+      "source": "animcjk-hans",
+      "strokes": 6,
+      "unihanTotalStrokes": [
+        6
+      ],
+      "hzbishunTotalStrokes": 6,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "汭",
+      "codepoint": "U+6C6D",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "沄",
+      "codepoint": "U+6C84",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "沘",
+      "codepoint": "U+6C98",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "沚",
+      "codepoint": "U+6C9A",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "沨",
+      "codepoint": "U+6CA8",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "泃",
+      "codepoint": "U+6CC3",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "泚",
+      "codepoint": "U+6CDA",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "泜",
+      "codepoint": "U+6CDC",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "洑",
+      "codepoint": "U+6D11",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "洴",
+      "codepoint": "U+6D34",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "洺",
+      "codepoint": "U+6D3A",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "浕",
+      "codepoint": "U+6D55",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "浡",
+      "codepoint": "U+6D61",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "浥",
+      "codepoint": "U+6D65",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "涘",
+      "codepoint": "U+6D98",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "涢",
+      "codepoint": "U+6DA2",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "淏",
+      "codepoint": "U+6DCF",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "湜",
+      "codepoint": "U+6E5C",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "湝",
+      "codepoint": "U+6E5D",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "湲",
+      "codepoint": "U+6E72",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "溇",
+      "codepoint": "U+6E87",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "溠",
+      "codepoint": "U+6EA0",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "溼",
+      "codepoint": "U+6EBC",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "滃",
+      "codepoint": "U+6EC3",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "滍",
+      "codepoint": "U+6ECD",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "滘",
+      "codepoint": "U+6ED8",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "滪",
+      "codepoint": "U+6EEA",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "潏",
+      "codepoint": "U+6F4F",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "潵",
+      "codepoint": "U+6F75",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "澴",
+      "codepoint": "U+6FB4",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "澼",
+      "codepoint": "U+6FBC",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瀌",
+      "codepoint": "U+700C",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瀍",
+      "codepoint": "U+700D",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "炟",
+      "codepoint": "U+709F",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "烺",
+      "codepoint": "U+70FA",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "焜",
+      "codepoint": "U+711C",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "熥",
+      "codepoint": "U+71A5",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "燊",
+      "codepoint": "U+71CA",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "燏",
+      "codepoint": "U+71CF",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "牁",
+      "codepoint": "U+7241",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "牂",
+      "codepoint": "U+7242",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "牜",
+      "codepoint": "U+725C",
+      "source": "animcjk-hans",
+      "strokes": 4,
+      "unihanTotalStrokes": [
+        4
+      ],
+      "hzbishunTotalStrokes": 4,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "犨",
+      "codepoint": "U+72A8",
+      "source": "animcjk-hans",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "狝",
+      "codepoint": "U+72DD",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "獴",
+      "codepoint": "U+7374",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "玕",
+      "codepoint": "U+7395",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "玙",
+      "codepoint": "U+7399",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "玠",
+      "codepoint": "U+73A0",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "玥",
+      "codepoint": "U+73A5",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "玦",
+      "codepoint": "U+73A6",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "珣",
+      "codepoint": "U+73E3",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "珰",
+      "codepoint": "U+73F0",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "珽",
+      "codepoint": "U+73FD",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "琇",
+      "codepoint": "U+7407",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "琎",
+      "codepoint": "U+740E",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "琤",
+      "codepoint": "U+7424",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "琫",
+      "codepoint": "U+742B",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "琯",
+      "codepoint": "U+742F",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瑀",
+      "codepoint": "U+7440",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瑢",
+      "codepoint": "U+7462",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璆",
+      "codepoint": "U+7486",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璈",
+      "codepoint": "U+7488",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璘",
+      "codepoint": "U+7498",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璟",
+      "codepoint": "U+749F",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璠",
+      "codepoint": "U+74A0",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "璪",
+      "codepoint": "U+74AA",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瓘",
+      "codepoint": "U+74D8",
+      "source": "animcjk-hans",
+      "strokes": 21,
+      "unihanTotalStrokes": [
+        21
+      ],
+      "hzbishunTotalStrokes": 21,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瓻",
+      "codepoint": "U+74FB",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "畯",
+      "codepoint": "U+756F",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "疍",
+      "codepoint": "U+758D",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "疢",
+      "codepoint": "U+75A2",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "瘆",
+      "codepoint": "U+7606",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "盉",
+      "codepoint": "U+76C9",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "盦",
+      "codepoint": "U+76E6",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "眊",
+      "codepoint": "U+770A",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "眞",
+      "codepoint": "U+771E",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "砮",
+      "codepoint": "U+782E",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "砳",
+      "codepoint": "U+7833",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "硁",
+      "codepoint": "U+7841",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "硚",
+      "codepoint": "U+785A",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "礌",
+      "codepoint": "U+790C",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "祃",
+      "codepoint": "U+7943",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "祲",
+      "codepoint": "U+7972",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "祼",
+      "codepoint": "U+797C",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "禤",
+      "codepoint": "U+79A4",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "秾",
+      "codepoint": "U+79FE",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "穄",
+      "codepoint": "U+7A44",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "竑",
+      "codepoint": "U+7AD1",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "箇",
+      "codepoint": "U+7B87",
+      "source": "animcjk-hant",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "簃",
+      "codepoint": "U+7C03",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "簠",
+      "codepoint": "U+7C20",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "繄",
+      "codepoint": "U+7E44",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "纻",
+      "codepoint": "U+7EBB",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "绤",
+      "codepoint": "U+7EE4",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "绹",
+      "codepoint": "U+7EF9",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "罣",
+      "codepoint": "U+7F63",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "罽",
+      "codepoint": "U+7F7D",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "羑",
+      "codepoint": "U+7F91",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "羣",
+      "codepoint": "U+7FA3",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "翙",
+      "codepoint": "U+7FD9",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "翚",
+      "codepoint": "U+7FDA",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "翯",
+      "codepoint": "U+7FEF",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "耰",
+      "codepoint": "U+8030",
+      "source": "animcjk-hans",
+      "strokes": 21,
+      "unihanTotalStrokes": [
+        21
+      ],
+      "hzbishunTotalStrokes": 21,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "耲",
+      "codepoint": "U+8032",
+      "source": "animcjk-hans",
+      "strokes": 22,
+      "unihanTotalStrokes": [
+        22
+      ],
+      "hzbishunTotalStrokes": 22,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "脧",
+      "codepoint": "U+8127",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "腒",
+      "codepoint": "U+8152",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "膙",
+      "codepoint": "U+8199",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "臑",
+      "codepoint": "U+81D1",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "舘",
+      "codepoint": "U+8218",
+      "source": "animcjk-hant",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "艶",
+      "codepoint": "U+8276",
+      "source": "animcjk-hant",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "芼",
+      "codepoint": "U+82BC",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "茓",
+      "codepoint": "U+8313",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "茝",
+      "codepoint": "U+831D",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "荙",
+      "codepoint": "U+8359",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "莙",
+      "codepoint": "U+8399",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "菂",
+      "codepoint": "U+83C2",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "菼",
+      "codepoint": "U+83FC",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "萩",
+      "codepoint": "U+8429",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "葖",
+      "codepoint": "U+8456",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蓇",
+      "codepoint": "U+84C7",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蕰",
+      "codepoint": "U+8570",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "藠",
+      "codepoint": "U+85E0",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "螠",
+      "codepoint": "U+87A0",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "螣",
+      "codepoint": "U+87A3",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蠋",
+      "codepoint": "U+880B",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "袆",
+      "codepoint": "U+8886",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "袗",
+      "codepoint": "U+8897",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "袪",
+      "codepoint": "U+88AA",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "裈",
+      "codepoint": "U+88C8",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "襕",
+      "codepoint": "U+8955",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "訄",
+      "codepoint": "U+8A04",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "訧",
+      "codepoint": "U+8A27",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "証",
+      "codepoint": "U+8A3C",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "説",
+      "codepoint": "U+8AAC",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "诐",
+      "codepoint": "U+8BD0",
+      "source": "animcjk-hans",
+      "strokes": 7,
+      "unihanTotalStrokes": [
+        7
+      ],
+      "hzbishunTotalStrokes": 7,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "豨",
+      "codepoint": "U+8C68",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "貰",
+      "codepoint": "U+8CB0",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "赟",
+      "codepoint": "U+8D5F",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "赪",
+      "codepoint": "U+8D6A",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "跐",
+      "codepoint": "U+8DD0",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹅",
+      "codepoint": "U+8E45",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹐",
+      "codepoint": "U+8E50",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹓",
+      "codepoint": "U+8E53",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹜",
+      "codepoint": "U+8E5C",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹢",
+      "codepoint": "U+8E62",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹽",
+      "codepoint": "U+8E7D",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "蹾",
+      "codepoint": "U+8E7E",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "辀",
+      "codepoint": "U+8F80",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "邽",
+      "codepoint": "U+90BD",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "郈",
+      "codepoint": "U+90C8",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "郚",
+      "codepoint": "U+90DA",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "郿",
+      "codepoint": "U+90FF",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鄘",
+      "codepoint": "U+9118",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "醾",
+      "codepoint": "U+91BE",
+      "source": "animcjk-hans",
+      "strokes": 24,
+      "unihanTotalStrokes": [
+        24
+      ],
+      "hzbishunTotalStrokes": 24,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鋆",
+      "codepoint": "U+92C6",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "钘",
+      "codepoint": "U+9498",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "铚",
+      "codepoint": "U+94DA",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "铻",
+      "codepoint": "U+94FB",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "锜",
+      "codepoint": "U+951C",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "锧",
+      "codepoint": "U+9527",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "锽",
+      "codepoint": "U+953D",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "镃",
+      "codepoint": "U+9543",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "镋",
+      "codepoint": "U+954B",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "镠",
+      "codepoint": "U+9560",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "镵",
+      "codepoint": "U+9575",
+      "source": "animcjk-hans",
+      "strokes": 22,
+      "unihanTotalStrokes": [
+        22
+      ],
+      "hzbishunTotalStrokes": 22,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "闿",
+      "codepoint": "U+95FF",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "阘",
+      "codepoint": "U+9618",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "靰",
+      "codepoint": "U+9770",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "靸",
+      "codepoint": "U+9778",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "靺",
+      "codepoint": "U+977A",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "靿",
+      "codepoint": "U+977F",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鞁",
+      "codepoint": "U+9781",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鞡",
+      "codepoint": "U+97A1",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鞧",
+      "codepoint": "U+97A7",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鞨",
+      "codepoint": "U+97A8",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "韂",
+      "codepoint": "U+97C2",
+      "source": "animcjk-hans",
+      "strokes": 22,
+      "unihanTotalStrokes": [
+        22
+      ],
+      "hzbishunTotalStrokes": 22,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "韨",
+      "codepoint": "U+97E8",
+      "source": "animcjk-hans",
+      "strokes": 9,
+      "unihanTotalStrokes": [
+        9
+      ],
+      "hzbishunTotalStrokes": 9,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "颋",
+      "codepoint": "U+988B",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "颙",
+      "codepoint": "U+9899",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "飔",
+      "codepoint": "U+98D4",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "飗",
+      "codepoint": "U+98D7",
+      "source": "animcjk-hans",
+      "strokes": 14,
+      "unihanTotalStrokes": [
+        14
+      ],
+      "hzbishunTotalStrokes": 14,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "餽",
+      "codepoint": "U+993D",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "饳",
+      "codepoint": "U+9973",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "馃",
+      "codepoint": "U+9983",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "馉",
+      "codepoint": "U+9989",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "馌",
+      "codepoint": "U+998C",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "驃",
+      "codepoint": "U+9A43",
+      "source": "animcjk-hans",
+      "strokes": 21,
+      "unihanTotalStrokes": [
+        21
+      ],
+      "hzbishunTotalStrokes": 21,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "骍",
+      "codepoint": "U+9A8D",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "骎",
+      "codepoint": "U+9A8E",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "骙",
+      "codepoint": "U+9A99",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "髏",
+      "codepoint": "U+9ACF",
+      "source": "animcjk-hans",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "魴",
+      "codepoint": "U+9B74",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鮓",
+      "codepoint": "U+9B93",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鰒",
+      "codepoint": "U+9C12",
+      "source": "animcjk-hans",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鰕",
+      "codepoint": "U+9C15",
+      "source": "animcjk-hans",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鱽",
+      "codepoint": "U+9C7D",
+      "source": "animcjk-hans",
+      "strokes": 10,
+      "unihanTotalStrokes": [
+        10
+      ],
+      "hzbishunTotalStrokes": 10,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鱾",
+      "codepoint": "U+9C7E",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲀",
+      "codepoint": "U+9C80",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲉",
+      "codepoint": "U+9C89",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲊",
+      "codepoint": "U+9C8A",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲌",
+      "codepoint": "U+9C8C",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲏",
+      "codepoint": "U+9C8F",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲪",
+      "codepoint": "U+9CAA",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲹",
+      "codepoint": "U+9CB9",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鲾",
+      "codepoint": "U+9CBE",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鳁",
+      "codepoint": "U+9CC1",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鳈",
+      "codepoint": "U+9CC8",
+      "source": "animcjk-hans",
+      "strokes": 17,
+      "unihanTotalStrokes": [
+        17
+      ],
+      "hzbishunTotalStrokes": 17,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鳚",
+      "codepoint": "U+9CDA",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鳡",
+      "codepoint": "U+9CE1",
+      "source": "animcjk-hans",
+      "strokes": 21,
+      "unihanTotalStrokes": [
+        21
+      ],
+      "hzbishunTotalStrokes": 21,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鳤",
+      "codepoint": "U+9CE4",
+      "source": "animcjk-hans",
+      "strokes": 22,
+      "unihanTotalStrokes": [
+        22
+      ],
+      "hzbishunTotalStrokes": 22,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鶲",
+      "codepoint": "U+9DB2",
+      "source": "animcjk-hans",
+      "strokes": 21,
+      "unihanTotalStrokes": [
+        21
+      ],
+      "hzbishunTotalStrokes": 21,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鷥",
+      "codepoint": "U+9DE5",
+      "source": "animcjk-hans",
+      "strokes": 23,
+      "unihanTotalStrokes": [
+        23
+      ],
+      "hzbishunTotalStrokes": 23,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鸛",
+      "codepoint": "U+9E1B",
+      "source": "animcjk-hans",
+      "strokes": 28,
+      "unihanTotalStrokes": [
+        28
+      ],
+      "hzbishunTotalStrokes": 28,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鸤",
+      "codepoint": "U+9E24",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": 8,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鹀",
+      "codepoint": "U+9E40",
+      "source": "animcjk-hans",
+      "strokes": 12,
+      "unihanTotalStrokes": [
+        12
+      ],
+      "hzbishunTotalStrokes": 12,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鹐",
+      "codepoint": "U+9E50",
+      "source": "animcjk-hans",
+      "strokes": 13,
+      "unihanTotalStrokes": [
+        13
+      ],
+      "hzbishunTotalStrokes": 13,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鹝",
+      "codepoint": "U+9E5D",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鹟",
+      "codepoint": "U+9E5F",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鹲",
+      "codepoint": "U+9E72",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "麪",
+      "codepoint": "U+9EAA",
+      "source": "animcjk-hant",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "黇",
+      "codepoint": "U+9EC7",
+      "source": "animcjk-hans",
+      "strokes": 16,
+      "unihanTotalStrokes": [
+        16
+      ],
+      "hzbishunTotalStrokes": 16,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鼇",
+      "codepoint": "U+9F07",
+      "source": "animcjk-hans",
+      "strokes": 23,
+      "unihanTotalStrokes": [
+        23
+      ],
+      "hzbishunTotalStrokes": 23,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "鼒",
+      "codepoint": "U+9F12",
+      "source": "animcjk-hans",
+      "strokes": 15,
+      "unihanTotalStrokes": [
+        15
+      ],
+      "hzbishunTotalStrokes": 15,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "鼫",
+      "codepoint": "U+9F2B",
+      "source": "animcjk-hans",
+      "strokes": 18,
+      "unihanTotalStrokes": [
+        18
+      ],
+      "hzbishunTotalStrokes": 18,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "齁",
+      "codepoint": "U+9F41",
+      "source": "animcjk-hans",
+      "strokes": 19,
+      "unihanTotalStrokes": [
+        19
+      ],
+      "hzbishunTotalStrokes": 19,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "齉",
+      "codepoint": "U+9F49",
+      "source": "animcjk-hans",
+      "strokes": 36,
+      "unihanTotalStrokes": [
+        36
+      ],
+      "hzbishunTotalStrokes": 36,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "齣",
+      "codepoint": "U+9F63",
+      "source": "animcjk-hant",
+      "strokes": 20,
+      "unihanTotalStrokes": [
+        20
+      ],
+      "hzbishunTotalStrokes": 20,
+      "inSimplified": false,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    },
+    {
+      "char": "龁",
+      "codepoint": "U+9F81",
+      "source": "animcjk-hans",
+      "strokes": 11,
+      "unihanTotalStrokes": [
+        11
+      ],
+      "hzbishunTotalStrokes": 11,
+      "inSimplified": true,
+      "inTraditional": false,
+      "inMenu11StrokePicker": true
+    },
+    {
+      "char": "𠈌",
+      "codepoint": "U+2020C",
+      "source": "animcjk-hans",
+      "strokes": 8,
+      "unihanTotalStrokes": [
+        8
+      ],
+      "hzbishunTotalStrokes": null,
+      "inSimplified": true,
+      "inTraditional": true,
+      "inMenu11StrokePicker": false
+    }
+  ]
+}

@@ -38,7 +38,7 @@ jobs:
       - name: Stroke data regression
         run: |
           node --check stroke-data-loader.js
-          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs
+          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs qa-tests/menu11-stroke-picker.test.cjs qa-tests/sw.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
@@ -82,8 +82,9 @@ jobs:
           test -f site/data/hsk2-course-lessons.json && echo "HSK 2 lesson data OK"
           for level in 3 4 5 6; do test -f "site/data/hsk${level}-course-lessons.json" && echo "HSK ${level} lesson data OK"; done
           test -f site/data/hsk7-9-course-lessons.json && echo "HSK 7-9 lesson data OK"
-          STROKE_COUNT="$(find site/data/stroke-data/v2.0.1 -maxdepth 1 -name '*.json' ! -name 'manifest.json' | wc -l | tr -d ' ')"
-          test "$STROKE_COUNT" -eq 3088 && echo "stroke data OK: $STROKE_COUNT files"
+          STROKE_COUNT="$(find site/data/stroke-data/v2.0.1 -maxdepth 1 -type f -regextype posix-extended -regex '.*/[0-9A-F]+\.json' | wc -l | tr -d ' ')"
+          EXPECTED_STROKE_COUNT="$(python -c 'import json;print(json.load(open("site/data/stroke-data/v2.0.1/manifest.json"))["characterCount"])')"
+          test "$STROKE_COUNT" -eq "$EXPECTED_STROKE_COUNT" && echo "stroke data OK: $STROKE_COUNT files"
           (cd site/data/stroke-data/v2.0.1 && sha256sum -c --quiet SHA256SUMS)
           test -f site/vendor/hanzi-writer-3.5.0.min.js && echo "local HanziWriter OK"
           test -f site/stroke-data-loader.js && echo "stroke loader OK"
