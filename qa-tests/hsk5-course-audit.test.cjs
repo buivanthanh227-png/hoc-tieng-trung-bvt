@@ -38,14 +38,11 @@ test('HSK 5 has 15 ordered lessons, 1,600 unique vocabulary IDs and 70 unique gr
 });
 
 test('HSK 5 vocabulary matches the protected HSK 3.0 dictionary exactly', () => {
-  // 一致 is a lexicalised 一 word: the course keeps the verified yīzhì reading.
-  // The protected CTI snapshot must not be edited, so the course exception is explicit here.
-  const pinyinOverrides = new Map([['3351', 'yīzhì']]);
   for (const word of allWords) {
     const source = dictionaryById.get(String(word[0]));
     assert.ok(source, 'Missing HSK dictionary ID ' + word[0]);
     assert.equal(word[1], String(source.word).replace(/\d+$/, ''), 'Hanzi mismatch for ID ' + word[0]);
-    assert.equal(word[2], pinyinOverrides.get(String(word[0])) || source.pinyin, 'Pinyin mismatch for ID ' + word[0]);
+    assert.equal(word[2], source.pinyin, 'Pinyin mismatch for ID ' + word[0]);
     assert.match(source.levelName, /^五级/, 'Vocabulary ID ' + word[0] + ' is not primarily HSK 5');
   }
 });

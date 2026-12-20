@@ -210,7 +210,7 @@ test('Grammar bank text and pinyin stay aligned in audited examples', () => {
     [259, '放在桌上的', 'zhuō shàng', null],
     [295, '冰激凌', 'bīngjīlíng', null],
     [441, '把钱还给我', 'bǎ qián huán gěi wǒ', null],
-    [462, '免不了会遇到', 'miǎn bù liǎo', null],
+    [462, '免不了会遇到', 'miǎn bu liǎo', null],
     [467, '一幢两层高', 'yí zhuàng liǎng céng', null],
     [467, '谈一宗生意', 'tán yì zōng shēngyì', null],
     [475, '绝不会干这种傻事', 'gàn zhè zhǒng shǎ shì', null],
