@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -113,7 +113,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-remediation-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -387,4 +387,73 @@ test('All HSK course loaders share one dataset validator', () => {
 test('Service worker registration version matches the current cache release', () => {
   assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-remediation-a'));
   assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'"));
+});
+
+
+test('Menu 18 shows no more than ten vocabulary words per page', () => {
+  const start = script.indexOf(" const words=part(2");
+  const end = script.indexOf("\\n const pron=part(3", start);
+  assert.ok(start >= 0 && end > start);
+  const words = script.slice(start, end);
+  assert.ok(words.includes('id="course-word-list"'));
+  assert.ok(words.includes("(i>=10?' hidden':'')"));
+  assert.ok(words.includes('data-vocab-page="-1"'));
+  assert.ok(words.includes('data-vocab-page="1"'));
+  assert.ok(words.includes('Math.ceil(d.words.length/10)'));
+  assert.ok(words.includes('Mỗi trang hiển thị tối đa 10 từ'));
+  assert.ok(script.includes("const vocabPageButton=target.closest('[data-vocab-page]')"));
+  assert.ok(script.includes('Math.ceil(total/10)'));
+  assert.ok(script.includes("card.hidden=index<first||index>=last"));
+  assert.ok(script.includes('vocabularyPage=0'));
+});
+
+test('Menu 18 vocabulary pagination advances and returns in ten-word steps', () => {
+  const start = script.indexOf('function handleCourseClick(e){');
+  const end = script.indexOf("window.addEventListener('click',event=>{", start);
+  assert.ok(start >= 0 && end > start, 'Missing isolated course click handler');
+  const cards = Array.from({length:23}, () => ({hidden:true}));
+  const status = {textContent:''};
+  const previous = {disabled:true};
+  const next = {disabled:false};
+  const lessonMock = {
+    querySelectorAll(selector) {
+      assert.equal(selector, '#course-word-list .course-word');
+      return cards;
+    },
+    querySelector(selector) {
+      return ({
+        '[data-vocab-page-status]':status,
+        '[data-vocab-page="-1"]':previous,
+        '[data-vocab-page="1"]':next
+      })[selector] || null;
+    }
+  };
+  const context = vm.createContext({
+    lesson:lessonMock,
+    activeLessonData:{words:Array.from({length:23},(_,i)=>[String(i)])},
+    vocabularyPage:0,
+    window:{}
+  });
+  const click = delta => {
+    const button = {dataset:{vocabPage:String(delta)}};
+    const target = {closest(selector) { return selector === '[data-vocab-page]' ? button : null; }};
+    const event = {target,stopPropagation(){}};
+    vm.runInContext(script.slice(start,end)+'handleCourseClick(event);',context);
+  };
+  click(1);
+  assert.equal(context.vocabularyPage,1);
+  assert.deepEqual(cards.slice(0,10).map(x=>x.hidden),Array(10).fill(true));
+  assert.deepEqual(cards.slice(10,20).map(x=>x.hidden),Array(10).fill(false));
+  assert.deepEqual(cards.slice(20).map(x=>x.hidden),Array(3).fill(true));
+  assert.equal(status.textContent,'Trang 2 / 3 · Từ 11–20 / 23');
+  assert.equal(previous.disabled,false);
+  assert.equal(next.disabled,false);
+  click(1);
+  assert.equal(context.vocabularyPage,2);
+  assert.deepEqual(cards.slice(20).map(x=>x.hidden),Array(3).fill(false));
+  assert.equal(status.textContent,'Trang 3 / 3 · Từ 21–23 / 23');
+  assert.equal(next.disabled,true);
+  click(-1);
+  assert.equal(context.vocabularyPage,1);
+  assert.equal(status.textContent,'Trang 2 / 3 · Từ 11–20 / 23');
 });
