@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-exit-reset-20261220a';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-alignment-20261220a';
 const REQUIRED_APP_FILES = ['./index.html','./luyen-so/index.html','./manifest.webmanifest','./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204','./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e','./menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a','./data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a','./data/hsk2-course-lessons.json?v=hsk2-course-20261220-remediation-a','./data/hsk3-course-lessons.json?v=hsk3-course-20261220-remediation-a','./data/hsk4-course-lessons.json?v=hsk4-course-20261220-remediation-a','./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a','./data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'];
 // HSK 7-9 is a large (~2.7 MB) course file. It is precached as optional so the
 // first offline open of C1/C2/C3 works without blocking the required app shell.
