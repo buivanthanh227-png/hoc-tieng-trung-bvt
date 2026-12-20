@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220a';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220b';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -241,7 +241,7 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220a/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220b/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261220-remediation-a'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
@@ -254,7 +254,7 @@ test('Application assets are versioned and cache update is controlled', () => {
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220a/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-stroke-local-20261220b/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
   assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
@@ -296,7 +296,7 @@ test('local HanziWriter and stroke loader are precached while stroke data stays 
   const harness = createHarness();
   await harness.install();
   assert.ok(harness.entries.has(new URL('vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a', SCOPE).href));
-  assert.ok(harness.entries.has(new URL('stroke-data-loader.js?v=stroke-local-v2-0-1-20261220a', SCOPE).href));
+  assert.ok(harness.entries.has(new URL('stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b', SCOPE).href));
   assert.equal([...harness.entries.keys()].some(key => key.includes('/data/stroke-data/')), false,
     'stroke data must not be downloaded during service-worker installation');
 });
@@ -351,5 +351,5 @@ test('service worker stroke data version matches the vendored manifest', () => {
   assert.match(SOURCE, new RegExp(`const STROKE_DATA_VERSION = '${manifest.dataVersion.replace(/\./g, '\\.')}'`));
   assert.match(SOURCE, /const STROKE_DATA_PATH = '\/data\/stroke-data\/'/);
   assert.match(SOURCE, /vendor\/hanzi-writer-3\.5\.0\.min\.js\?v=hw-3-5-0-20261220a/);
-  assert.match(SOURCE, /stroke-data-loader\.js\?v=stroke-local-v2-0-1-20261220a/);
+  assert.match(SOURCE, /stroke-data-loader\.js\?v=stroke-local-v2-0-1-20261220b/);
 });

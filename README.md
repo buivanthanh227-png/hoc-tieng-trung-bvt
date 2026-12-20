@@ -237,7 +237,10 @@ Thông tin nguồn và giấy phép được lưu trong repository thay vì hi�
 
 - **Hanzi Writer:** <https://github.com/chanind/hanzi-writer>.
 - **Hanzi Writer Data:** <https://github.com/chanind/hanzi-writer-data>.
-- **Make Me a Hanzi:** <https://github.com/skishore/makemeahanzi>; dữ liệu có liên quan đến Arphic Public License. Một số chữ hiếm có thể không có dữ liệu nét; website có liên kết dự phòng tới <https://bishun.net/>.
+- **Dữ liệu nét nội bộ:** 9.796 chữ Hán trong `data/stroke-data/v2.0.1/`, gồm 9.444 chữ từ `hanzi-writer-data@2.0.1` và 352 chữ bổ sung từ AnimCJK. Độ phủ 68,04% tập 14.398 chữ CVDICT/HSK; picker giản thể Menu 1.1 đạt 7.642/10.960 = 69,73%. Chi tiết và giới hạn: [docs/STROKE-DATA.md](docs/STROKE-DATA.md).
+- **Make Me a Hanzi:** <https://github.com/skishore/makemeahanzi>; dữ liệu có liên quan đến Arphic Public License.
+- **AnimCJK:** <https://github.com/parsimonhi/animCJK>, commit `5bcfadee2ecdea8f87bea22fef6985017b116191`; 352 chữ bổ sung đã được kiểm tra số nét với Unihan và hzbishun. Giấy phép dữ liệu: Arphic Public License.
+- **Chữ hiếm chưa có dữ liệu:** 4.602 chữ CVDICT chưa có nguồn nét có giấy phép rõ ràng (3.318 chữ thuộc picker giản thể); website có liên kết dự phòng tới <https://bishun.net/>.
 - **Âm thanh Pinyin:** Bộ dữ liệu <https://github.com/hugolpz/audio-cmn>, khóa nguồn `f759a0f18f27690742957619e1248ed91e9b3f2c`, thư mục nhập `24k-abr/syllabs`; ghi công người đọc Chen Wang. Giấy phép: Creative Commons Attribution-ShareAlike (CC BY-SA). Chi tiết được lưu trong [audio/pinyin/ATTRIBUTION.txt](audio/pinyin/ATTRIBUTION.txt).
 - **Thư viện JavaScript bên thứ ba:** Một số thư viện được tải từ CDN; giấy phép phụ thuộc từng dự án và phiên bản. Xem [LICENSES.txt](LICENSES.txt) cùng thông báo trong repository nguồn.
 
@@ -321,11 +324,12 @@ Website được triển khai tự động lên GitHub Pages từ nhánh `main` 
 Quy trình chính:
 
 1. Checkout mã nguồn và thiết lập Node.js 22/Python 3.12.
-2. Tạo Pinyin chú thích cho dữ liệu ngữ pháp HSK 3.0 và kiểm tra đủ 593 bản ghi.
-3. Chạy các kiểm thử hồi quy cho Menu 18, HSK 1–6 và dữ liệu khóa học.
-4. Đóng gói trang chính, JavaScript/CSS, dữ liệu JSON, âm thanh Pinyin, trang luyện số, biểu tượng và tệp PWA vào thư mục `site/`.
-5. Tạo `build-info.json` chứa commit SHA và nhãn phát hành V43.0.
-6. Upload artifact và triển khai bằng GitHub Pages.
+2. Chạy `python3 tools/vendor_stroke_data.py --check` để xác minh 9.796 tệp nét, checksum và giấy phép.
+3. Tạo Pinyin chú thích cho dữ liệu ngữ pháp HSK 3.0 và kiểm tra đủ 593 bản ghi.
+4. Chạy các kiểm thử hồi quy cho Menu 18, HSK 1–6, Menu 1.1 và dữ liệu khóa học.
+5. Đóng gói trang chính, JavaScript/CSS, dữ liệu JSON, âm thanh Pinyin, trang luyện số, biểu tượng và tệp PWA vào thư mục `site/`.
+6. Tạo `build-info.json` chứa commit SHA và nhãn phát hành V43.0.
+7. Upload artifact và triển khai bằng GitHub Pages.
 
 Phiên bản phát hành của ứng dụng vẫn là **V43.0**; thay đổi cache hoặc chuỗi truy vấn tài nguyên không tạo phiên bản sản phẩm mới.
 

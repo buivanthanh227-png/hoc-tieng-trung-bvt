@@ -7,9 +7,13 @@ Giấy phép: https://creativecommons.org/licenses/by-sa/4.0/
 Thư viện HanziWriter 3.5.0 được lưu trong vendor/hanzi-writer-3.5.0.min.js theo giấy phép MIT;
 xem vendor/hanzi-writer-3.5.0.LICENSE.txt.
 
-Dữ liệu nét chữ Hán trong data/stroke-data/v2.0.1/ được lấy từ gói hanzi-writer-data 2.0.1,
-giấy phép Arphic Public License; xem data/stroke-data/v2.0.1/ARPHICPL.TXT và ATTRIBUTION.txt.
-Nguồn gốc dữ liệu: Make Me a Hanzi (https://github.com/skishore/makemeahanzi).
+Dữ liệu nét chữ Hán trong data/stroke-data/v2.0.1/ gồm 9.796 tệp:
+- 9.444 tệp lấy nguyên byte từ gói hanzi-writer-data 2.0.1;
+- 352 tệp bổ sung từ AnimCJK, commit 5bcfadee2ecdea8f87bea22fef6985017b116191.
+Giấy phép dữ liệu: Arphic Public License; xem data/stroke-data/v2.0.1/ARPHICPL.TXT,
+ATTRIBUTION.txt và ANIMCJK-ADDITIONS.json.
+Nguồn gốc dữ liệu: Make Me a Hanzi (https://github.com/skishore/makemeahanzi),
+AnimCJK (https://github.com/parsimonhi/animCJK) và fonts Arphic.
 
 Một số thư viện JavaScript khác (ví dụ pinyin-pro) vẫn được tải từ CDN theo cấu hình hiện tại
 và có giấy phép riêng của từng dự án.
