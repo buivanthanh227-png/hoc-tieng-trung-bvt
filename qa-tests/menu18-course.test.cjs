@@ -125,7 +125,7 @@ test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
 });
 
 
-test('Lesson vocabulary handwriting uses the shared Menu 1.1 writing modal without duplicate speech handlers', () => {
+test('Lesson vocabulary handwriting opens the shared modal without switching away from Menu 18', () => {
   assert.ok(script.includes('data-write-word="\'+esc(w[1])+\'"'));
   assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
   assert.ok(!script.includes('new SpeechSynthesisUtterance(s.dataset.speak)'));
