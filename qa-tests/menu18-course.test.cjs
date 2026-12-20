@@ -392,7 +392,7 @@ test('Service worker registration version matches the current cache release', ()
 
 test('Menu 18 shows no more than ten vocabulary words per page', () => {
   const start = script.indexOf(" const words=part(2");
-  const end = script.indexOf("\\n const pron=part(3", start);
+  const end = script.indexOf("const pron=part(3", start);
   assert.ok(start >= 0 && end > start);
   const words = script.slice(start, end);
   assert.ok(words.includes('id="course-word-list"'));
@@ -405,6 +405,7 @@ test('Menu 18 shows no more than ten vocabulary words per page', () => {
   assert.ok(script.includes('Math.ceil(total/10)'));
   assert.ok(script.includes("card.hidden=index<first||index>=last"));
   assert.ok(script.includes('vocabularyPage=0'));
+  assert.ok(script.includes("lesson.querySelector('#course-word-list')?.scrollIntoView({behavior:'smooth',block:'start'})"));
 });
 
 test('Menu 18 vocabulary pagination advances and returns in ten-word steps', () => {
