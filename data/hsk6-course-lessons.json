@@ -132,7 +132,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在责任主体分散且审计资料并不完整。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài zé rèn zhǔ tǐ fēn sàn qiě shěn jì zī liào bìng bù wán zhěng 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài zé rèn zhǔ tǐ fēn sàn qiě shěn jì zī liào bìng bù wán zhěng 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở chủ thể chịu trách nhiệm phân tán và hồ sơ kiểm toán chưa đầy đủ.",
               "diào chá jì zhě",
               ""
@@ -187,7 +187,7 @@
         }
       ],
       "listening": {
-        "zh": "政策研究员：有关《算法偏差与公共问责》的争论，表面上围绕技术效率与基本权利之间的取舍，实质上涉及自动化决策中的偏差如何被识别、解释并纠正。 调查记者：若仅以整体准确率衡量成效，缺少数字服务渠道的老年人与残障人士的处境就可能被平均数据遮蔽。 政策研究员：因此，评估时必须结合分群体错误率、模型变更记录和申诉处理数据，并交代资料来源及其局限。",
+        "zh": "围绕算法偏差与公共问责的讨论，不能只看技术效率。研究者指出，如果只用整体准确率衡量成效，缺少数字服务渠道的老年人和残障人士可能被平均数据遮蔽。因此，评估应结合分群体错误率、模型变更记录与申诉处理数据，并公开资料来源及其局限。",
         "question": "根据听力内容，哪一项最能说明《算法偏差与公共问责》的制度难点？",
         "options": [
           "既要处理自动化决策中的偏差如何被识别、解释并纠正，也要保障缺少数字服务渠道的老年人与残障人士的权利。",
@@ -196,8 +196,8 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh sai lệch trong quyết định tự động được nhận diện, giải thích và sửa ra sao và yêu cầu dựa vào bằng chứng.",
-        "py": "zhèng cè yán jiū yuán：yǒu guān 《 suàn fǎ piān chā yǔ gōng gòng wèn zé 》 de zhēng lùn ， biǎo miàn shàng wéi rào jì shù xiào lǜ yǔ jī běn quán lì zhī jiān de qǔ shě ， shí zhì shàng shè jí zì dòng huà jué cè zhōng de piān chā rú hé bèi shí bié 、 jiě shì bìng jiū zhèng 。 diào chá jì zhě：ruò jǐn yǐ zhěng tǐ zhǔn què lǜ héng liáng chéng xiào ， quē shǎo shù zì fú wù qú dào de lǎo nián rén yǔ cán zhàng rén shì de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。 zhèng cè yán jiū yuán：yīn cǐ ， píng gū shí bì xū jié hé fēn qún tǐ cuò wù lǜ 、 mó xíng biàn gēng jì lù hé shēn sù chǔ lǐ shù jù ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
-        "vi": "Tranh luận về “Sai lệch thuật toán và trách nhiệm giải trình công” bề ngoài xoay quanh đánh đổi giữa hiệu suất công nghệ và quyền cơ bản, nhưng thực chất liên quan đến sai lệch trong quyết định tự động được nhận diện, giải thích và sửa ra sao. Nếu chỉ dùng tỷ lệ chính xác tổng thể để đo hiệu quả, hoàn cảnh của người cao tuổi và người khuyết tật thiếu kênh dịch vụ số có thể bị che khuất bởi số liệu trung bình. Vì vậy, đánh giá phải kết hợp tỷ lệ lỗi theo nhóm, lịch sử thay đổi mô hình và dữ liệu khiếu nại và nêu rõ nguồn dữ liệu cùng giới hạn của chúng.",
+        "py": "wéi rào suàn fǎ piān chā yǔ gōng gòng wèn zé de tǎo lùn ， bù néng zhǐ kàn jì shù xiào lǜ 。 yán jiū zhě zhǐ chū ， rú guǒ zhǐ yòng zhěng tǐ zhǔn què lǜ héng liáng chéng xiào ， quē shǎo shù zì fú wù qú dào de lǎo nián rén hé cán zhàng rén shì kě néng bèi píng jūn shù jù zhē bì 。 yīn cǐ ， píng gū yīng jié hé fēn qún tǐ cuò wù lǜ 、 mó xíng biàn gēng jì lù yǔ shēn sù chǔ lǐ shù jù ， bìng gōng kāi zī liào lái yuán jí qí jú xiàn 。",
+        "vi": "Cuộc thảo luận về sai lệch thuật toán và trách nhiệm giải trình công không thể chỉ nhìn vào hiệu suất kỹ thuật. Nhà nghiên cứu chỉ ra rằng nếu chỉ dùng tỷ lệ chính xác tổng thể để đo hiệu quả, người cao tuổi và người khuyết tật thiếu kênh dịch vụ số có thể bị che khuất bởi dữ liệu trung bình. Vì vậy, đánh giá cần kết hợp tỷ lệ lỗi theo nhóm, lịch sử thay đổi mô hình và dữ liệu xử lý khiếu nại, đồng thời công khai nguồn dữ liệu và giới hạn của chúng.",
         "optionsPinyin": [
           "",
           "",
@@ -263,32 +263,32 @@
         [
           "Trong bài “Sai lệch thuật toán và trách nhiệm giải trình công”, câu nào minh họa cấu trúc “—化、—式、—型、—性”?",
           [
-            "没想到他竟然超水平发挥，最终赢得了这场比赛。",
+            "这册历史书讲述了古代中国的发展过程。",
             "随着科技的发展，人们迎来了数字化时代。",
-            "这是人家的东西，咱们不能随便拿。"
+            "除特殊情况外，不得随意离开工作岗位。"
           ],
           1,
           "—化、—式、—型、—性 là các hậu tố đứng sau gốc từ: —化 (hóa, chuyển thành), —式 (kiểu, dạng), —型 (loại, mẫu), —性 (tính chất). Ví dụ 数字化 là số hóa, 专题式 là theo dạng chuyên đề, 观赏型 là loại để ngắm, 便捷性 là tính tiện lợi.",
           "",
           [
-            "Méi xiǎngdào tā jìngrán chāo shuǐpíng fāhuī, zuìzhōng yíngdé le zhè chǎng bǐsài.",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。",
             "Suízhe kējì de fāzhǎn, rénmen yínglái le shùzìhuà shídài.",
-            "Zhè shì rénjia de dōngxi, zánmen bù néng suíbiàn ná."
+            "Chú tèshū qíngkuàng wài, bùdé suíyì líkāi gōngzuò gangwèi."
           ]
         ],
         [
           "Trong bài “Sai lệch thuật toán và trách nhiệm giải trình công”, câu nào minh họa cấu trúc “人家”?",
           [
-            "没想到他竟然超水平发挥，最终赢得了这场比赛。",
-            "随着科技的发展，人们迎来了数字化时代。",
+            "我们净忙着说话，甚至忘了给客人倒茶。",
+            "这册历史书讲述了古代中国的发展过程。",
             "这是人家的东西，咱们不能随便拿。"
           ],
           2,
           "人家 trong ngữ cảnh này là đại từ nhân xưng ngôi thứ ba, chỉ người khác hoặc người được nhắc đến (người ta, họ, anh ấy, chị ấy). Cần dựa vào ngữ cảnh để dịch cho tự nhiên, không nhầm với nghĩa “nhà người ta” thông thường.",
           "",
           [
-            "Méi xiǎngdào tā jìngrán chāo shuǐpíng fāhuī, zuìzhōng yíngdé le zhè chǎng bǐsài.",
-            "Suízhe kējì de fāzhǎn, rénmen yínglái le shùzìhuà shídài.",
+            "Wǒmen jìng máng zhe shuōhuà, shènzhì wàng le gěi kèrén dào chá.",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。",
             "Zhè shì rénjia de dōngxi, zánmen bù néng suíbiàn ná."
           ]
         ],
@@ -484,7 +484,7 @@
           "3628",
           "报社",
           "bàoshè",
-          "tòa soạn báo (tức là một công ty)"
+          "tòa soạn báo; cơ quan báo chí"
         ],
         [
           "3629",
@@ -832,7 +832,7 @@
           "3686",
           "不止",
           "bùzhǐ",
-          "không ngừng"
+          "không chỉ; chẳng những; hơn nữa"
         ],
         [
           "3687",
@@ -892,7 +892,7 @@
           "3696",
           "材质",
           "cáizhì",
-          "kết cấu gỗ"
+          "chất liệu; vật liệu"
         ],
         [
           "3697",
@@ -1183,7 +1183,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在地方财政能力、师资流动与基础设施差异。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài dì fāng cái zhèng néng lì 、 shī zī liú dòng yǔ jī chǔ shè shī chā yì 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài dì fāng cái zhèng néng lì 、 shī zī liú dòng yǔ jī chǔ shè shī chā yì 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở năng lực ngân sách, biến động giáo viên và chênh lệch hạ tầng.",
               "diào chá jì zhě",
               ""
@@ -2234,7 +2234,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在产权关系复杂且改造成本由不同主体承担。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài chǎn quán guān xì fù zá qiě gǎi zào chéng běn yóu bù tóng zhǔ tǐ chéng dān 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài chǎn quán guān xì fù zá qiě gǎi zào chéng běn yóu bù tóng zhǔ tǐ chéng dān 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở quan hệ sở hữu phức tạp và chi phí do nhiều chủ thể gánh.",
               "diào chá jì zhě",
               ""
@@ -3285,7 +3285,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在风险跨区域但财政责任按行政边界划分。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài fēng xiǎn kuà qū yù dàn cái zhèng zé rèn àn xíng zhèng biān jiè huà fēn 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài fēng xiǎn kuà qū yù dàn cái zhèng zé rèn àn xíng zhèng biān jiè huà fēn 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở rủi ro vượt ranh giới vùng nhưng ngân sách chia theo địa giới.",
               "diào chá jì zhě",
               ""
@@ -3416,32 +3416,32 @@
         [
           "Trong bài “Khả năng chống chịu khí hậu và quản trị hạ tầng”, câu nào minh họa cấu trúc “至于”?",
           [
-            "这所学校成立于1950年。",
+            "他已经是大人了，走了就走了，有什么好担心的？",
             "刚来中国时，我既听不懂也说不清楚，至于写作和阅读，就更不行了。",
-            "因天气原因，运动会延期至周六举行。"
+            "我平常要么点外卖，要么自己做，很少去食堂吃。"
           ],
           1,
           "至于 dẫn ra một đối tượng hoặc phương diện mới để bàn tiếp sau khi đã nói xong phương diện trước. Trong câu có thể dùng để chuyển chủ đề; khi nhấn mạnh mức độ nghiêm trọng hơn, thường đi kèm 就更… ở vế sau.",
           "",
           [
-            "Zhè suǒ xuéxiào chénglì yú yī jiǔ wǔ líng nián.",
+            "Tā yǐjīng shì dàrén le, zǒu le jiù zǒu le, yǒu shénme hǎo dānxīn de?",
             "Gāng lái Zhōngguó shí, wǒ jì tīng bù dǒng yě shuō bù qīngchu, zhìyú xiězuò hé yuèdú, jiù gèng bùxíng le.",
-            "Yīn tiānqì yuányīn, yùndònghuì yánqī zhì zhōuliù jǔxíng."
+            "Wǒ píngcháng yàome diǎn wàimài, yàome zìjǐ zuò, hěn shǎo qù shítáng chī."
           ]
         ],
         [
           "Trong bài “Khả năng chống chịu khí hậu và quản trị hạ tầng”, câu nào minh họa cấu trúc “因”?",
           [
-            "这所学校成立于1950年。",
-            "刚来中国时，我既听不懂也说不清楚，至于写作和阅读，就更不行了。",
+            "除非你亲自邀请，他才有可能同意参加。",
+            "越来越多的年轻人选择说走就走的旅行。",
             "因天气原因，运动会延期至周六举行。"
           ],
           2,
           "因 là giới từ văn viết dẫn ra nguyên nhân, tương đương “vì/do”. 因 đặt trước cụm nguyên nhân, phía sau có thể nối bằng 而 hoặc đi trực tiếp, ví dụ 因天气原因 (vì lý do thời tiết), 因迟到而错过 (vì đến muộn mà bỏ lỡ).",
           "",
           [
-            "Zhè suǒ xuéxiào chénglì yú yī jiǔ wǔ líng nián.",
-            "Gāng lái Zhōngguó shí, wǒ jì tīng bù dǒng yě shuō bù qīngchu, zhìyú xiězuò hé yuèdú, jiù gèng bùxíng le.",
+            "Chúfēi nǐ qīnzì yāoqǐng, tā cái yǒu kěnéng tóngyì cānjiā.",
+            "Yuèlái yuè duō de niánqīng rén xuǎnzé shuō zǒu jiù zǒu de lǚxíng.",
             "Yīn tiānqì yuányīn, yùndònghuì yánqī zhì zhōuliù jǔxíng."
           ]
         ],
@@ -4336,7 +4336,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在消息来源不对称且更正信息难以获得同等传播。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài xiāo xī lái yuán bú duì chēng qiě gēng zhèng xìn xī nán yǐ huò dé tóng děng chuán bō 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài xiāo xī lái yuán bú duì chēng qiě gēng zhèng xìn xī nán yǐ huò dé tóng děng chuán bō 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở nguồn tin bất cân xứng và đính chính khó lan truyền tương đương.",
               "diào chá jì zhě",
               ""
@@ -5388,7 +5388,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在部门目标相互依赖而评价周期却彼此分离。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài bù mén mù biāo xiāng hù yī lài ér píng jià zhōu qī què bǐ cǐ fēn lí 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài bù mén mù biāo xiāng hù yī lài ér píng jià zhōu qī què bǐ cǐ fēn lí 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở mục tiêu phòng ban phụ thuộc nhau nhưng chu kỳ đánh giá tách rời.",
               "diào chá jì zhě",
               ""
@@ -6355,7 +6355,7 @@
           "titlePinyin": "nà dào (yě) shì",
           "note": "那倒（也）是 dùng để thừa nhận hoặc khẳng định một ý vừa nêu, đồng thời mang sắc thái chuyển ý nhẹ, có thể dịch là “thì cũng đúng/thì cũng là…”. 倒 làm giảm mức khẳng định tuyệt đối; dấu ngoặc cho thấy 也 có thể thêm vào hoặc lược bỏ tùy ngữ cảnh.",
           "zh": "假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。",
-          "py": "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè bùcuò de xuǎnzé.",
+          "py": "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè búcuò de xuǎnzé.",
           "vi": "Nếu đi làm ở công ty kia có thể cung cấp cho bạn không gian phát triển lớn hơn, thì đó cũng là một lựa chọn không tồi.",
           "sourceLevel": 6
         },
@@ -6440,7 +6440,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在专业护理人员不足且需求持续增长。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài zhuān yè hù lǐ rén yuán bù zú qiě xū qiú chí xù zēng zhǎng 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài zhuān yè hù lǐ rén yuán bù zú qiě xū qiú chí xù zēng zhǎng 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở thiếu nhân viên chuyên môn trong khi nhu cầu tăng.",
               "diào chá jì zhě",
               ""
@@ -6563,7 +6563,7 @@
           "那倒（也）是 dùng để thừa nhận hoặc khẳng định một ý vừa nêu, đồng thời mang sắc thái chuyển ý nhẹ, có thể dịch là “thì cũng đúng/thì cũng là…”. 倒 làm giảm mức khẳng định tuyệt đối; dấu ngoặc cho thấy 也 có thể thêm vào hoặc lược bỏ tùy ngữ cảnh.",
           "",
           [
-            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè bùcuò de xuǎnzé.",
+            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè búcuò de xuǎnzé.",
             "Zhèxiē jiù yīfu rēngdiào suàn le, fǎnzhèng yě bú huì zài chuān le.",
             "Dé le, bié zài xiǎng le, jiéguǒ bù kěnéng gǎibiàn le."
           ]
@@ -6571,32 +6571,32 @@
         [
           "Trong bài “Hệ thống chăm sóc trong xã hội già hóa”, câu nào minh họa cấu trúc “算了”?",
           [
-            "假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。",
+            "这册历史书讲述了古代中国的发展过程。",
             "这些旧衣服扔掉算了，反正也不会再穿了。",
-            "得了，别再想了，结果不可能改变了。"
+            "除特殊情况外，不得随意离开工作岗位。"
           ],
           1,
           "算了 đặt ở cuối mệnh lệnh hoặc kết luận, biểu thị “thôi, cho xong, không làm tiếp nữa”. Đây là cách nói khẩu ngữ để gác lại việc và tránh tranh luận kéo dài.",
           "",
           [
-            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè bùcuò de xuǎnzé.",
+            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。",
             "Zhèxiē jiù yīfu rēngdiào suàn le, fǎnzhèng yě bú huì zài chuān le.",
-            "Dé le, bié zài xiǎng le, jiéguǒ bù kěnéng gǎibiàn le."
+            "Chú tèshū qíngkuàng wài, bùdé suíyì líkāi gōngzuò gangwèi."
           ]
         ],
         [
           "Trong bài “Hệ thống chăm sóc trong xã hội già hóa”, câu nào minh họa cấu trúc “得了”?",
           [
-            "假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。",
-            "这些旧衣服扔掉算了，反正也不会再穿了。",
+            "我今天太困了，写着写着作业就睡着了。",
+            "除非你亲自邀请，他才有可能同意参加。",
             "得了，别再想了，结果不可能改变了。"
           ],
           2,
           "得了 ở đầu câu dùng để bảo ai đó dừng lại (“thôi đi/đừng nghĩ nữa”); ở cuối câu biểu thị kết luận dứt khoát “cho rồi/thế là xong”. Cách dùng này mang sắc thái khẩu ngữ mạnh hơn 算了, thường kèm giọng khuyên can hoặc khẳng định.",
           "",
           [
-            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè bùcuò de xuǎnzé.",
-            "Zhèxiē jiù yīfu rēngdiào suàn le, fǎnzhèng yě bú huì zài chuān le.",
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le.",
+            "Chúfēi nǐ qīnzì yāoqǐng, tā cái yǒu kěnéng tóngyì cānjiā.",
             "Dé le, bié zài xiǎng le, jiéguǒ bù kěnéng gǎibiàn le."
           ]
         ],
@@ -6612,7 +6612,7 @@
           "",
           [
             "Dōng tiān jǐn liàng shǎo chī xuě gāo， róng yì zháo liáng。",
-            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè bùcuò de xuǎnzé.",
+            "Jiǎrú qù nà jiā gōngsī gōngzuò néng wèi nǐ tígōng gèng duō de fāzhǎn kōngjiān, nà dào yě shì gè búcuò de xuǎnzé.",
             "Zhèxiē jiù yīfu rēngdiào suàn le, fǎnzhèng yě bú huì zài chuān le."
           ]
         ]
@@ -6828,7 +6828,7 @@
           "4354",
           "卷",
           "juàn",
-          "cuộn"
+          "quyển (sách); bài thi; cuộn (lượng từ)"
         ],
         [
           "4355",
@@ -7492,7 +7492,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在供应链层级复杂且中小企业缺少核算能力。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài gōng yìng liàn céng jí fù zá qiě zhōng xiǎo qǐ yè quē shǎo hé suàn néng lì 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài gōng yìng liàn céng jí fù zá qiě zhōng xiǎo qǐ yè quē shǎo hé suàn néng lì 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở chuỗi cung ứng phức tạp và doanh nghiệp nhỏ thiếu năng lực hạch toán.",
               "diào chá jì zhě",
               ""
@@ -8544,7 +8544,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在知识产权规则难以覆盖集体知识和代际传承。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài zhī shí chǎn quán guī zé nán yǐ fù gài jí tǐ zhī shí hé dài jì chuán chéng 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài zhī shí chǎn quán guī zé nán yǐ fù gài jí tǐ zhī shí hé dài jì chuán chéng 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở sở hữu trí tuệ khó bao quát tri thức tập thể và truyền nghề liên thế hệ.",
               "diào chá jì zhě",
               ""
@@ -9566,7 +9566,7 @@
             [
               "政策研究员",
               "有关《科研传播中的不确定性》的争论，表面上围绕简化表达的可理解性与科学结论的准确性，实质上涉及如何向公众解释研究发现的适用范围和不确定性。",
-              "yǒu guān 《 kē yán chuán bō zhōng de bù què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bù què dìng xìng 。",
+              "yǒu guān 《 kē yán chuán bō zhōng de bú què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bú què dìng xìng 。",
               "Tranh luận về “Tính bất định trong truyền thông khoa học” bề ngoài xoay quanh tính dễ hiểu của diễn đạt đơn giản và độ chính xác khoa học, nhưng thực chất liên quan đến cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu.",
               "zhèng cè yán jiū yuán",
               ""
@@ -9596,7 +9596,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在研究结论受样本、方法和时间范围限制。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài yán jiū jié lùn shòu yàng běn 、 fāng fǎ hé shí jiān fàn wéi xiàn zhì 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài yán jiū jié lùn shòu yàng běn 、 fāng fǎ hé shí jiān fàn wéi xiàn zhì 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở kết luận bị giới hạn bởi mẫu, phương pháp và thời gian.",
               "diào chá jì zhě",
               ""
@@ -9660,7 +9660,7 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu và yêu cầu dựa vào bằng chứng.",
-        "py": "zhèng cè yán jiū yuán：yǒu guān 《 kē yán chuán bō zhōng de bù què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bù què dìng xìng 。 diào chá jì zhě：ruò jǐn yǐ biāo tí zhōng de què dìng xìng cuò cí héng liáng chéng xiào ， fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。 zhèng cè yán jiū yuán：yīn cǐ ， píng gū shí bì xū jié hé yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
+        "py": "zhèng cè yán jiū yuán：yǒu guān 《 kē yán chuán bō zhōng de bú què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bú què dìng xìng 。 diào chá jì zhě：ruò jǐn yǐ biāo tí zhōng de què dìng xìng cuò cí héng liáng chéng xiào ， fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。 zhèng cè yán jiū yuán：yīn cǐ ， píng gū shí bì xū jié hé yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
         "vi": "Tranh luận về “Tính bất định trong truyền thông khoa học” bề ngoài xoay quanh tính dễ hiểu của diễn đạt đơn giản và độ chính xác khoa học, nhưng thực chất liên quan đến cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu. Nếu chỉ dùng cách thể hiện mức độ chắc chắn trong tiêu đề để đo hiệu quả, hoàn cảnh của độc giả không chuyên, giáo viên và người quyết định công có thể bị che khuất bởi số liệu trung bình. Vì vậy, đánh giá phải kết hợp thiết kế nghiên cứu, phản biện học thuật và khả năng tái lập dữ liệu và nêu rõ nguồn dữ liệu cùng giới hạn của chúng.",
         "optionsPinyin": [
           "",
@@ -9671,9 +9671,9 @@
       "reading": {
         "title": "制度分析与深度阅读 · 科研传播中的不确定性",
         "zh": "分析《科研传播中的不确定性》时，不能把复杂争议简化为单一指标。关键在于界定如何向公众解释研究发现的适用范围和不确定性，并考察制度如何影响非专业读者、教师与公共决策人员。若数据仅呈现平均值，某些群体的实际负担可能被掩盖；所以研究设计、同行评审意见和数据可重复性说明必须可追溯、可复核。与此同时，政策制定者应正视研究结论受样本、方法和时间范围限制，而非把执行难题归咎于个体。可以通过同步发布通俗说明、研究限制和可重复资料建立持续监测机制，并把申诉、复核和修订纳入程序。当出现相关性被误读为因果关系并形成错误判断时，相关机构应说明依据、承担责任，并公开调整过程。最终判断不能只看短期效率，还应检验程序是否公正、资源配置是否合理以及制度能否持续运作。 访谈摘录：有关《科研传播中的不确定性》的争论，表面上围绕简化表达的可理解性与科学结论的准确性，实质上涉及如何向公众解释研究发现的适用范围和不确定性。 若仅以标题中的确定性措辞衡量成效，非专业读者、教师与公共决策人员的处境就可能被平均数据遮蔽。 因此，评估时必须结合研究设计、同行评审意见和数据可重复性说明，并交代资料来源及其局限。",
-        "py": "fēn xī 《 kē yán chuán bō zhōng de bù què dìng xìng 》 shí ， bù néng bǎ fù zá zhēng yì jiǎn huà wèi dān yī zhǐ biāo 。 guān jiàn zài yú jiè dìng rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bù què dìng xìng ， bìng kǎo chá zhì dù rú hé yǐng xiǎng fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán 。 ruò shù jù jǐn chéng xiàn píng jūn zhí ， mǒu xiē qún tǐ de shí jì fù dān kě néng bèi yǎn gài ； suǒ yǐ yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng bì xū kě zhuī sù 、 kě fù hé 。 yǔ cǐ tóng shí ， zhèng cè zhì dìng zhě yīng zhèng shì yán jiū jié lùn shòu yàng běn 、 fāng fǎ hé shí jiān fàn wéi xiàn zhì ， ér fēi bǎ zhí xíng nán tí guī jiù yú gè tǐ 。 kě yǐ tōng guò tóng bù fā bù tōng sú shuō míng 、 yán jiū xiàn zhì hé kě chóng fù zī liào jiàn lì chí xù jiān cè jī zhì ， bìng bǎ shēn sù 、 fù hé hé xiū dìng nà rù chéng xù 。 dāng chū xiàn xiāng guān xìng bèi wù dú wèi yīn guǒ guān xì bìng xíng chéng cuò wù pàn duàn shí ， xiāng guān jī gòu yīng shuō míng yī jù 、 chéng dān zé rèn ， bìng gōng kāi tiáo zhěng guò chéng 。 zuì zhōng pàn duàn bù néng zhǐ kàn duǎn qī xiào lǜ ， hái yīng jiǎn yàn chéng xù shì fǒu gōng zhèng 、 zī yuán pèi zhì shì fǒu hé lǐ yǐ jí zhì dù néng fǒu chí xù yùn zuò 。   fǎng tán zhāi lù ： yǒu guān 《 kē yán chuán bō zhōng de bù què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bù què dìng xìng 。   ruò jǐn yǐ biāo tí zhōng de què dìng xìng cuò cí héng liáng chéng xiào ， fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。   yīn cǐ ， píng gū shí bì xū jié hé yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
+        "py": "fēn xī 《 kē yán chuán bō zhōng de bú què dìng xìng 》 shí ， bù néng bǎ fù zá zhēng yì jiǎn huà wèi dān yī zhǐ biāo 。 guān jiàn zài yú jiè dìng rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bú què dìng xìng ， bìng kǎo chá zhì dù rú hé yǐng xiǎng fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán 。 ruò shù jù jǐn chéng xiàn píng jūn zhí ， mǒu xiē qún tǐ de shí jì fù dān kě néng bèi yǎn gài ； suǒ yǐ yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng bì xū kě zhuī sù 、 kě fù hé 。 yǔ cǐ tóng shí ， zhèng cè zhì dìng zhě yīng zhèng shì yán jiū jié lùn shòu yàng běn 、 fāng fǎ hé shí jiān fàn wéi xiàn zhì ， ér fēi bǎ zhí xíng nán tí guī jiù yú gè tǐ 。 kě yǐ tōng guò tóng bù fā bù tōng sú shuō míng 、 yán jiū xiàn zhì hé kě chóng fù zī liào jiàn lì chí xù jiān cè jī zhì ， bìng bǎ shēn sù 、 fù hé hé xiū dìng nà rù chéng xù 。 dāng chū xiàn xiāng guān xìng bèi wù dú wèi yīn guǒ guān xì bìng xíng chéng cuò wù pàn duàn shí ， xiāng guān jī gòu yīng shuō míng yī jù 、 chéng dān zé rèn ， bìng gōng kāi tiáo zhěng guò chéng 。 zuì zhōng pàn duàn bù néng zhǐ kàn duǎn qī xiào lǜ ， hái yīng jiǎn yàn chéng xù shì fǒu gōng zhèng 、 zī yuán pèi zhì shì fǒu hé lǐ yǐ jí zhì dù néng fǒu chí xù yùn zuò 。   fǎng tán zhāi lù ： yǒu guān 《 kē yán chuán bō zhōng de bú què dìng xìng 》 de zhēng lùn ， biǎo miàn shàng wéi rào jiǎn huà biǎo dá de kě lǐ jiě xìng yǔ kē xué jié lùn de zhǔn què xìng ， shí zhì shàng shè jí rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bú què dìng xìng 。   ruò jǐn yǐ biāo tí zhōng de què dìng xìng cuò cí héng liáng chéng xiào ， fēi zhuān yè dú zhě 、 jiào shī yǔ gōng gòng jué cè rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。   yīn cǐ ， píng gū shí bì xū jié hé yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
         "vi": "Phân tích “Tính bất định trong truyền thông khoa học” không thể giản lược tranh luận phức tạp thành một chỉ số. Trọng tâm là xác định cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu và xem xét thể chế tác động ra sao đến độc giả không chuyên, giáo viên và người quyết định công. Nếu dữ liệu chỉ trình bày giá trị trung bình, gánh nặng thực tế có thể bị che khuất; vì vậy thiết kế nghiên cứu, phản biện học thuật và khả năng tái lập dữ liệu phải truy xuất và kiểm tra lại được. Người hoạch định chính sách cần nhìn nhận kết luận bị giới hạn bởi mẫu, phương pháp và thời gian, thay vì quy mọi khó khăn cho cá nhân. Có thể thiết lập giám sát liên tục thông qua đồng thời công bố giải thích dễ hiểu, giới hạn và dữ liệu có thể lặp lại, đồng thời đưa khiếu nại, rà soát và sửa đổi vào quy trình. Khi xuất hiện tình trạng tương quan bị hiểu nhầm thành nhân quả và tạo nhận định sai, cơ quan liên quan phải nêu căn cứ, nhận trách nhiệm và công khai điều chỉnh. Đánh giá cuối cùng phải xem xét tính công bằng của quy trình, sự hợp lý trong phân bổ nguồn lực và khả năng vận hành bền vững. Phần trích phỏng vấn: Tranh luận về “Tính bất định trong truyền thông khoa học” bề ngoài xoay quanh tính dễ hiểu của diễn đạt đơn giản và độ chính xác khoa học, nhưng thực chất liên quan đến cách giải thích phạm vi áp dụng và tính bất định của phát hiện nghiên cứu. Nếu chỉ dùng cách thể hiện mức độ chắc chắn trong tiêu đề để đo hiệu quả, hoàn cảnh của độc giả không chuyên, giáo viên và người quyết định công có thể bị che khuất bởi số liệu trung bình. Vì vậy, đánh giá phải kết hợp thiết kế nghiên cứu, phản biện học thuật và khả năng tái lập dữ liệu và nêu rõ nguồn dữ liệu cùng giới hạn của chúng.",
-        "titlePinyin": "zhì dù fēn xī yǔ shēn dù yuè dú   ·   kē yán chuán bō zhōng de bù què dìng xìng"
+        "titlePinyin": "zhì dù fēn xī yǔ shēn dù yuè dú   ·   kē yán chuán bō zhōng de bú què dìng xìng"
       },
       "recall": [
         [
@@ -9727,32 +9727,32 @@
         [
           "Trong bài “Tính bất định trong truyền thông khoa học”, câu nào minh họa cấu trúc “看/瞧+把+宾语（施事）+X得”?",
           [
-            "早不来，晚不来，我正要出门你来了。",
+            "就算再累，我也要坚持完成任务。",
             "瞧把他兴奋得，简直像个孩子一样。",
-            "你为什么放着自己的车不开，跑去借别人的车？"
+            "请留下您的联系方式，以便日后联系。"
           ],
           1,
           "看/瞧+把+宾语+X得 là cấu trúc khẩu ngữ mạnh: 看/瞧 ở đầu để thu hút sự chú ý, 把 nối chủ thể chịu tác động, cụm X得 ở cuối bổ sung mức độ biểu cảm, ví dụ 瞧把他兴奋得 (nhìn anh ta phấn khích kìa), 看把你笑得腰都直不起来了 (nhìn bạn cười đến không thẳng nổi lưng). Thường mang sắc thái thân mật, trêu chọc.",
           "",
           [
-            "Zǎo bù lái, wǎn bù lái, wǒ zhèng yào chūmén nǐ lái le.",
+            "Jiùsuàn zài lèi, wǒ yě yào jiānchí wánchéng rènwu.",
             "Qiáo bǎ tā xīngfèn de, jiǎnzhí xiàng gè háizi yíyàng.",
-            "Nǐ wèishénme fàngzhe zìjǐ de chē bù kāi, pǎo qù jiè biérén de chē?"
+            "Qǐng liúxià nín de liánxì fāngshì, yǐbiàn rìhòu liánxì."
           ]
         ],
         [
           "Trong bài “Tính bất định trong truyền thông khoa học”, câu nào minh họa cấu trúc “放着X不Y”?",
           [
-            "早不来，晚不来，我正要出门你来了。",
-            "瞧把他兴奋得，简直像个孩子一样。",
+            "这些旧衣服扔掉算了，反正也不会再穿了。",
+            "到目前为止，双方已经达成了初步的合作。",
             "你为什么放着自己的车不开，跑去借别人的车？"
           ],
           2,
           "放着X不Y diễn tả việc có sẵn X ở đó mà không dùng, lại làm việc Y khác, thường mang sắc thái tiếc rẻ hoặc không hài lòng: 放着自己的车不开 (có xe của mình không lái), 放着孩子不管 (có con mà không quan tâm). X thường là vật/người sẵn có, Y là hành động đáng lẽ nên làm.",
           "",
           [
-            "Zǎo bù lái, wǎn bù lái, wǒ zhèng yào chūmén nǐ lái le.",
-            "Qiáo bǎ tā xīngfèn de, jiǎnzhí xiàng gè háizi yíyàng.",
+            "Zhèxiē jiù yīfu rēngdiào suàn le, fǎnzhèng yě bú huì zài chuān le.",
+            "Dào mùqián wéizhǐ, shuāngfāng yǐjīng dáchéng le chūbù de hézuò.",
             "Nǐ wèishénme fàngzhe zìjǐ de chē bù kāi, pǎo qù jiè biérén de chē?"
           ]
         ],
@@ -10511,9 +10511,9 @@
         "qúnzhòng",
         "ránliào"
       ],
-      "titlePinyin": "kē yán chuán bō zhōng de bù què dìng xìng",
+      "titlePinyin": "kē yán chuán bō zhōng de bú què dìng xìng",
       "goalsPinyin": [
-        "néng gòu cóng zhì dù yǔ lì yì fēn pèi jiǎo dù fēn xī rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bù què dìng xìng ， shí bié zhēng yì bèi hòu de yǐn hán qián tí 。",
+        "néng gòu cóng zhì dù yǔ lì yì fēn pèi jiǎo dù fēn xī rú hé xiàng gōng zhòng jiě shì yán jiū fā xiàn de shì yòng fàn wéi hé bú què dìng xìng ， shí bié zhēng yì bèi hòu de yǐn hán qián tí 。",
         "néng gòu píng gū yán jiū shè jì 、 tóng háng píng shěn yì jiàn hé shù jù kě chóng fù xìng shuō míng de lái yuán 、 dài biǎo xìng 、 kě fù hé xìng jí tǒng jì jú xiàn 。",
         "néng gòu bǐ jiào tóng bù fā bù tōng sú shuō míng 、 yán jiū xiàn zhì hé kě chóng fù zī liào zài bù tóng qíng jìng xià de xiào guǒ ， bìng shuō míng yán jiū jié lùn shòu yàng běn 、 fāng fǎ hé shí jiān fàn wéi xiàn zhì 。",
         "néng gòu zhēn duì xiāng guān xìng bèi wù dú wèi yīn guǒ guān xì bìng xíng chéng cuò wù pàn duàn shè jì shēn sù 、 shěn chá hé zé rèn zhuī zōng jī zhì 。",
@@ -10648,7 +10648,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在商业激励与公共讨论质量并不总是一致。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài shāng yè jī lì yǔ gōng gòng tǎo lùn zhì liàng bìng bù zǒng shì yí zhì 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài shāng yè jī lì yǔ gōng gòng tǎo lùn zhì liàng bìng bù zǒng shì yí zhì 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở động lực thương mại không luôn thống nhất với chất lượng thảo luận công.",
               "diào chá jì zhě",
               ""
@@ -11700,7 +11700,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在登记标准、数据系统和服务资格并不兼容。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài dēng jì biāo zhǔn 、 shù jù xì tǒng hé fú wù zī gé bìng bù jiān róng 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài dēng jì biāo zhǔn 、 shù jù xì tǒng hé fú wù zī gé bìng bù jiān róng 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở tiêu chuẩn đăng ký, dữ liệu và điều kiện dịch vụ chưa tương thích.",
               "diào chá jì zhě",
               ""
@@ -12730,7 +12730,7 @@
             [
               "调查记者",
               "若仅以单项任务完成速度衡量成效，风险交叠区域居民与一线应急人员的处境就可能被平均数据遮蔽。",
-              "ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。",
+              "ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。",
               "Nếu chỉ dùng tốc độ hoàn thành nhiệm vụ đơn lẻ để đo hiệu quả, hoàn cảnh của cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu có thể bị che khuất bởi số liệu trung bình.",
               "diào chá jì zhě",
               ""
@@ -12752,7 +12752,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在部门权限重叠且现场信息变化很快。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài bù mén quán xiàn chóng dié qiě xiàn chǎng xìn xī biàn huà hěn kuài 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài bù mén quán xiàn chóng dié qiě xiàn chǎng xìn xī biàn huà hěn kuài 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở thẩm quyền chồng lấn và thông tin hiện trường thay đổi nhanh.",
               "diào chá jì zhě",
               ""
@@ -12760,7 +12760,7 @@
             [
               "政策研究员",
               "即使出现信息版本不一致造成响应延误或重复调度，也不能因此取消对风险交叠区域居民与一线应急人员的基本保障。",
-              "jí shǐ chū xiàn xìn xī bǎn běn bù yī zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù ， yě bù néng yīn cǐ qǔ xiāo duì fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán de jī běn bǎo zhàng 。",
+              "jí shǐ chū xiàn xìn xī bǎn běn bù yí zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù ， yě bù néng yīn cǐ qǔ xiāo duì fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán de jī běn bǎo zhàng 。",
               "Ngay cả khi xuất hiện tình trạng thông tin không nhất quán gây chậm ứng phó hoặc điều phối trùng, cũng không thể vì thế mà xóa bỏ bảo đảm cơ bản dành cho cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu.",
               "zhèng cè yán jiū yuán",
               ""
@@ -12816,7 +12816,7 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh cách xác định quyền chỉ huy và ưu tiên nguồn lực khi nhiều rủi ro cùng xảy ra và yêu cầu dựa vào bằng chứng.",
-        "py": "zhèng cè yán jiū yuán：yǒu guān 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 de zhēng lùn ， biǎo miàn shàng wéi rào tǒng yī zhǐ huī xiào lǜ yǔ dì fāng xìn xī jí shí xìng ， shí zhì shàng shè jí duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù 。 diào chá jì zhě：ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。 zhèng cè yán jiū yuán：yīn cǐ ， píng gū shí bì xū jié hé yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
+        "py": "zhèng cè yán jiū yuán：yǒu guān 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 de zhēng lùn ， biǎo miàn shàng wéi rào tǒng yī zhǐ huī xiào lǜ yǔ dì fāng xìn xī jí shí xìng ， shí zhì shàng shè jí duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù 。 diào chá jì zhě：ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。 zhèng cè yán jiū yuán：yīn cǐ ， píng gū shí bì xū jié hé yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
         "vi": "Tranh luận về “Phối hợp khủng hoảng trước rủi ro kép” bề ngoài xoay quanh hiệu quả chỉ huy thống nhất và tính kịp thời thông tin địa phương, nhưng thực chất liên quan đến cách xác định quyền chỉ huy và ưu tiên nguồn lực khi nhiều rủi ro cùng xảy ra. Nếu chỉ dùng tốc độ hoàn thành nhiệm vụ đơn lẻ để đo hiệu quả, hoàn cảnh của cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu có thể bị che khuất bởi số liệu trung bình. Vì vậy, đánh giá phải kết hợp đánh giá diễn tập, hồ sơ điều phối và thời điểm cập nhật hiện trường và nêu rõ nguồn dữ liệu cùng giới hạn của chúng.",
         "optionsPinyin": [
           "",
@@ -12827,7 +12827,7 @@
       "reading": {
         "title": "制度分析与深度阅读 · 复合风险下的危机协同",
         "zh": "分析《复合风险下的危机协同》时，不能把复杂争议简化为单一指标。关键在于界定多种风险同时发生时如何确定指挥权和资源优先顺序，并考察制度如何影响风险交叠区域居民与一线应急人员。若数据仅呈现平均值，某些群体的实际负担可能被掩盖；所以演练评估、资源调度记录和现场信息更新时间必须可追溯、可复核。与此同时，政策制定者应正视部门权限重叠且现场信息变化很快，而非把执行难题归咎于个体。可以通过预先约定联合指挥规则并共享态势信息建立持续监测机制，并把申诉、复核和修订纳入程序。当出现信息版本不一致造成响应延误或重复调度时，相关机构应说明依据、承担责任，并公开调整过程。最终判断不能只看短期效率，还应检验程序是否公正、资源配置是否合理以及制度能否持续运作。 访谈摘录：有关《复合风险下的危机协同》的争论，表面上围绕统一指挥效率与地方信息及时性，实质上涉及多种风险同时发生时如何确定指挥权和资源优先顺序。 若仅以单项任务完成速度衡量成效，风险交叠区域居民与一线应急人员的处境就可能被平均数据遮蔽。 因此，评估时必须结合演练评估、资源调度记录和现场信息更新时间，并交代资料来源及其局限。",
-        "py": "fēn xī 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 shí ， bù néng bǎ fù zá zhēng yì jiǎn huà wèi dān yī zhǐ biāo 。 guān jiàn zài yú jiè dìng duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù ， bìng kǎo chá zhì dù rú hé yǐng xiǎng fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán 。 ruò shù jù jǐn chéng xiàn píng jūn zhí ， mǒu xiē qún tǐ de shí jì fù dān kě néng bèi yǎn gài ； suǒ yǐ yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān bì xū kě zhuī sù 、 kě fù hé 。 yǔ cǐ tóng shí ， zhèng cè zhì dìng zhě yīng zhèng shì bù mén quán xiàn chóng dié qiě xiàn chǎng xìn xī biàn huà hěn kuài ， ér fēi bǎ zhí xíng nán tí guī jiù yú gè tǐ 。 kě yǐ tōng guò yù xiān yuē dìng lián hé zhǐ huī guī zé bìng gòng xiǎng tài shì xìn xī jiàn lì chí xù jiān cè jī zhì ， bìng bǎ shēn sù 、 fù hé hé xiū dìng nà rù chéng xù 。 dāng chū xiàn xìn xī bǎn běn bù yī zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù shí ， xiāng guān jī gòu yīng shuō míng yī jù 、 chéng dān zé rèn ， bìng gōng kāi tiáo zhěng guò chéng 。 zuì zhōng pàn duàn bù néng zhǐ kàn duǎn qī xiào lǜ ， hái yīng jiǎn yàn chéng xù shì fǒu gōng zhèng 、 zī yuán pèi zhì shì fǒu hé lǐ yǐ jí zhì dù néng fǒu chí xù yùn zuò 。   fǎng tán zhāi lù ： yǒu guān 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 de zhēng lùn ， biǎo miàn shàng wéi rào tǒng yī zhǐ huī xiào lǜ yǔ dì fāng xìn xī jí shí xìng ， shí zhì shàng shè jí duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù 。   ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。   yīn cǐ ， píng gū shí bì xū jié hé yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
+        "py": "fēn xī 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 shí ， bù néng bǎ fù zá zhēng yì jiǎn huà wèi dān yī zhǐ biāo 。 guān jiàn zài yú jiè dìng duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù ， bìng kǎo chá zhì dù rú hé yǐng xiǎng fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán 。 ruò shù jù jǐn chéng xiàn píng jūn zhí ， mǒu xiē qún tǐ de shí jì fù dān kě néng bèi yǎn gài ； suǒ yǐ yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān bì xū kě zhuī sù 、 kě fù hé 。 yǔ cǐ tóng shí ， zhèng cè zhì dìng zhě yīng zhèng shì bù mén quán xiàn chóng dié qiě xiàn chǎng xìn xī biàn huà hěn kuài ， ér fēi bǎ zhí xíng nán tí guī jiù yú gè tǐ 。 kě yǐ tōng guò yù xiān yuē dìng lián hé zhǐ huī guī zé bìng gòng xiǎng tài shì xìn xī jiàn lì chí xù jiān cè jī zhì ， bìng bǎ shēn sù 、 fù hé hé xiū dìng nà rù chéng xù 。 dāng chū xiàn xìn xī bǎn běn bù yí zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù shí ， xiāng guān jī gòu yīng shuō míng yī jù 、 chéng dān zé rèn ， bìng gōng kāi tiáo zhěng guò chéng 。 zuì zhōng pàn duàn bù néng zhǐ kàn duǎn qī xiào lǜ ， hái yīng jiǎn yàn chéng xù shì fǒu gōng zhèng 、 zī yuán pèi zhì shì fǒu hé lǐ yǐ jí zhì dù néng fǒu chí xù yùn zuò 。   fǎng tán zhāi lù ： yǒu guān 《 fù hé fēng xiǎn xià de wēi jī xié tóng 》 de zhēng lùn ， biǎo miàn shàng wéi rào tǒng yī zhǐ huī xiào lǜ yǔ dì fāng xìn xī jí shí xìng ， shí zhì shàng shè jí duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù 。   ruò jǐn yǐ dān xiàng rèn wù wán chéng sù dù héng liáng chéng xiào ， fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán de chǔ jìng jiù kě néng bèi píng jūn shù jù zhē bì 。   yīn cǐ ， píng gū shí bì xū jié hé yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān ， bìng jiāo dài zī liào lái yuán jí qí jú xiàn 。",
         "vi": "Phân tích “Phối hợp khủng hoảng trước rủi ro kép” không thể giản lược tranh luận phức tạp thành một chỉ số. Trọng tâm là xác định cách xác định quyền chỉ huy và ưu tiên nguồn lực khi nhiều rủi ro cùng xảy ra và xem xét thể chế tác động ra sao đến cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu. Nếu dữ liệu chỉ trình bày giá trị trung bình, gánh nặng thực tế có thể bị che khuất; vì vậy đánh giá diễn tập, hồ sơ điều phối và thời điểm cập nhật hiện trường phải truy xuất và kiểm tra lại được. Người hoạch định chính sách cần nhìn nhận thẩm quyền chồng lấn và thông tin hiện trường thay đổi nhanh, thay vì quy mọi khó khăn cho cá nhân. Có thể thiết lập giám sát liên tục thông qua thỏa thuận quy tắc chỉ huy phối hợp và chia sẻ tình hình, đồng thời đưa khiếu nại, rà soát và sửa đổi vào quy trình. Khi xuất hiện tình trạng thông tin không nhất quán gây chậm ứng phó hoặc điều phối trùng, cơ quan liên quan phải nêu căn cứ, nhận trách nhiệm và công khai điều chỉnh. Đánh giá cuối cùng phải xem xét tính công bằng của quy trình, sự hợp lý trong phân bổ nguồn lực và khả năng vận hành bền vững. Phần trích phỏng vấn: Tranh luận về “Phối hợp khủng hoảng trước rủi ro kép” bề ngoài xoay quanh hiệu quả chỉ huy thống nhất và tính kịp thời thông tin địa phương, nhưng thực chất liên quan đến cách xác định quyền chỉ huy và ưu tiên nguồn lực khi nhiều rủi ro cùng xảy ra. Nếu chỉ dùng tốc độ hoàn thành nhiệm vụ đơn lẻ để đo hiệu quả, hoàn cảnh của cư dân vùng rủi ro chồng lấn và lực lượng ứng phó tuyến đầu có thể bị che khuất bởi số liệu trung bình. Vì vậy, đánh giá phải kết hợp đánh giá diễn tập, hồ sơ điều phối và thời điểm cập nhật hiện trường và nêu rõ nguồn dữ liệu cùng giới hạn của chúng.",
         "titlePinyin": "zhì dù fēn xī yǔ shēn dù yuè dú   ·   fù hé fēng xiǎn xià de wēi jī xié tóng"
       },
@@ -12883,32 +12883,32 @@
         [
           "Trong bài “Phối hợp khủng hoảng trước rủi ro kép”, câu nào minh họa cấu trúc “一时……一时……”?",
           [
-            "孩子把妈妈气得睡不着觉。",
+            "你为什么放着自己的车不开，跑去借别人的车？",
             "最近产品价格不太稳定，一时上升一时下降。",
-            "我平常要么点外卖，要么自己做，很少去食堂吃。"
+            "希望这次采访能替我们宣传一下公司的新产品。"
           ],
           1,
           "一时……一时…… diễn tả trạng thái thay đổi, lúc thế này lúc thế kia, thường dùng với tính từ hoặc động từ chỉ xu hướng: 价格一时上升一时下降 (giá lúc tăng lúc giảm), 天气一时冷一时热 (thời tiết lúc lạnh lúc nóng). Hai vế song song nhấn mạnh tính không ổn định.",
           "",
           [
-            "Háizi bǎ māma qì de shuì bù zháo jiào.",
+            "Nǐ wèishénme fàngzhe zìjǐ de chē bù kāi, pǎo qù jiè biérén de chē?",
             "Zuìjìn chǎnpǐn jiàgé bú tài wěndìng, yìshí shàngshēng yìshí xiàjiàng.",
-            "Wǒ píngcháng yàome diǎn wàimài, yàome zìjǐ zuò, hěn shǎo qù shítáng chī."
+            "Xī wàng zhè cì cǎi fǎng néng tì wǒ men xuān chuán yí xià gōng sī de xīn chǎn pǐn。"
           ]
         ],
         [
           "Trong bài “Phối hợp khủng hoảng trước rủi ro kép”, câu nào minh họa cấu trúc “要么……，要么……”?",
           [
-            "孩子把妈妈气得睡不着觉。",
-            "最近产品价格不太稳定，一时上升一时下降。",
+            "随着科技的发展，人们迎来了数字化时代。",
+            "他在面试时过于紧张，连话都说不清楚了。",
             "我平常要么点外卖，要么自己做，很少去食堂吃。"
           ],
           2,
           "要么……，要么…… dùng trong câu phức lựa chọn để nêu hai khả năng thay thế lẫn nhau, thường dịch là “hoặc… hoặc…”. Hai vế có thể là động tác hoặc trạng thái, nhấn mạnh một trong hai đều xảy ra.",
           "",
           [
-            "Háizi bǎ māma qì de shuì bù zháo jiào.",
-            "Zuìjìn chǎnpǐn jiàgé bú tài wěndìng, yìshí shàngshēng yìshí xiàjiàng.",
+            "Suízhe kējì de fāzhǎn, rénmen yínglái le shùzìhuà shídài.",
+            "Tā zài miàn shì shí guò yú jǐn zhāng， lián huà dōu shuō bù qīng chǔ le。",
             "Wǒ píngcháng yàome diǎn wàimài, yàome zìjǐ zuò, hěn shǎo qù shítáng chī."
           ]
         ],
@@ -13672,8 +13672,8 @@
         "néng gòu cóng zhì dù yǔ lì yì fēn pèi jiǎo dù fēn xī duō zhǒng fēng xiǎn tóng shí fā shēng shí rú hé què dìng zhǐ huī quán hé zī yuán yōu xiān shùn xù ， shí bié zhēng yì bèi hòu de yǐn hán qián tí 。",
         "néng gòu píng gū yǎn liàn píng gū 、 zī yuán diào dù jì lù hé xiàn chǎng xìn xī gēng xīn shí jiān de lái yuán 、 dài biǎo xìng 、 kě fù hé xìng jí tǒng jì jú xiàn 。",
         "néng gòu bǐ jiào yù xiān yuē dìng lián hé zhǐ huī guī zé bìng gòng xiǎng tài shì xìn xī zài bù tóng qíng jìng xià de xiào guǒ ， bìng shuō míng bù mén quán xiàn chóng dié qiě xiàn chǎng xìn xī biàn huà hěn kuài 。",
-        "néng gòu zhēn duì xìn xī bǎn běn bù yī zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù shè jì shēn sù 、 shěn chá hé zé rèn zhuī zōng jī zhì 。",
-        "néng gòu zōng hé bù tóng lì chǎng ， wèi fēng xiǎn jiāo dié qū yù jū mín yǔ yī xiàn yìng jí rén yuán tí chū jiān gù chéng xù zhèng dāng xìng yǔ cháng qī xiào guǒ de zhèng cè jiàn yì 。"
+        "néng gòu zhēn duì xìn xī bǎn běn bù yí zhì zào chéng xiǎng yìng yán wù huò chóng fù diào dù shè jì shēn sù 、 shěn chá hé zé rèn zhuī zōng jī zhì 。",
+        "néng gòu zōng hé bù tóng lì chǎng ， wèi fēng xiǎn jiāo dié qū yù jū mín yǔ yí xiàn yìng jí rén yuán tí chū jiān gù chéng xù zhèng dāng xìng yǔ cháng qī xiào guǒ de zhèng cè jiàn yì 。"
       ]
     },
     {
@@ -13804,7 +13804,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在政治决策周期短于基础设施和人口变化周期。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài zhèng zhì jué cè zhōu qī duǎn yú jī chǔ shè shī hé rén kǒu biàn huà zhōu qī 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài zhèng zhì jué cè zhōu qī duǎn yú jī chǔ shè shī hé rén kǒu biàn huà zhōu qī 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở chu kỳ chính trị ngắn hơn chu kỳ biến đổi hạ tầng và dân số.",
               "diào chá jì zhě",
               ""
@@ -14856,7 +14856,7 @@
             [
               "调查记者",
               "这项安排真正困难的地方，不在目标本身，而在各方掌握的信息和谈判资源并不对等。",
-              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bù zài mù biāo běn shēn ， ér zài gè fāng zhǎng wò de xìn xī hé tán pàn zī yuán bìng bú duì děng 。",
+              "zhè xiàng ān pái zhēn zhèng kùn nán de dì fāng ， bú zài mù biāo běn shēn ， ér zài gè fāng zhǎng wò de xìn xī hé tán pàn zī yuán bìng bú duì děng 。",
               "Khó khăn thực sự không nằm ở mục tiêu, mà ở thông tin và nguồn lực đàm phán giữa các bên không ngang nhau.",
               "diào chá jì zhě",
               ""

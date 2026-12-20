@@ -211,7 +211,7 @@ async function openGroupNine(ui) {
 
 async function openLesson(ui, number) {
   ui.click({ dataset: { openLesson: String(number) }, closest: { '[data-open-lesson]': { dataset: { openLesson: String(number) } } } });
-  await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài' + number), 'lesson ' + number);
+  await ui.settle(() => ui.lesson.innerHTML.includes(course.lessons[number - 1].title) && ui.lesson.innerHTML.includes('course-part-1'), 'lesson ' + number);
 }
 
 test('HSK 9 opens all fifteen lessons with fourteen sections and matching vocabulary counts', async () => {
@@ -303,12 +303,12 @@ test('HSK 9 navigation stays inside lessons 31-45', async () => {
   assert.ok(ui.lesson.innerHTML.includes('Đã hết bài'), 'lesson 45 disables next');
   ui.click({ dataset: {}, closest: { '[data-next-lesson]': {} } });
   await new Promise(resolve => setTimeout(resolve, 60));
-  assert.ok(ui.lesson.innerHTML.includes('HSK 7–9.Bài45'), 'next cannot leave the group');
+  assert.ok(ui.lesson.innerHTML.includes('C3 · Bài 15/15'), 'next cannot leave the group');
 
   await openLesson(ui, 31);
   ui.click({ dataset: {}, closest: { '[data-prev-lesson]': {} } });
   await new Promise(resolve => setTimeout(resolve, 60));
-  assert.ok(ui.lesson.innerHTML.includes('HSK 7–9.Bài31'), 'previous cannot leave the group');
+  assert.ok(ui.lesson.innerHTML.includes('C3 · Bài 1/15'), 'previous cannot leave the group');
   ui.click({ dataset: {}, closest: { '[data-next-lesson]': {} } });
-  await ui.settle(() => ui.lesson.innerHTML.includes('HSK 7–9.Bài32'), 'next lesson');
+  await ui.settle(() => ui.lesson.innerHTML.includes('C3 · Bài 2/15') && ui.lesson.innerHTML.includes('course-part-1'), 'next lesson');
 });

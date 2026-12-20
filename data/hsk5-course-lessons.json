@@ -44,7 +44,7 @@
         {
           "id": 340,
           "title": "—头",
-          "titlePinyin": "— tóu",
+          "titlePinyin": "— tou",
           "note": "—头 là hậu tố kết hợp với danh từ để chỉ “bên trong/bằng vật liệu/thời điểm”; ý nghĩa phụ thuộc ngữ cảnh.",
           "zh": "那块石头上刻着一些汉字。",
           "py": "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
@@ -185,7 +185,7 @@
         }
       ],
       "listening": {
-        "zh": "主持人：围绕《人工智能与责任》，当前最值得解决的具体问题是什么？ 研究员：关键在于算法偏差可能使部分使用者受到不公平对待，而且不能忽视老年用户和语言能力较弱的用户的实际需要。 主持人：要判断方案是否有效，还得核对不同年龄群体的错误率与投诉记录，不能只凭印象。",
+        "zh": "一项关于人工智能责任的调查发现，算法偏差会让部分使用者受到不公平对待。研究团队提醒，评估方案时不能只看整体准确率，还要核对不同年龄群体的错误率和投诉记录，并听取老年用户与语言能力较弱者的意见。",
         "question": "Theo đoạn nghe, vấn đề trọng tâm cần giải quyết trong chủ đề “Phân tích tác động và trách nhiệm của AI” là gì?",
         "options": [
           "Làm rõ sai lệch thuật toán có thể khiến một số người dùng bị đối xử bất công và nhu cầu của người lớn tuổi và người dùng có năng lực ngôn ngữ hạn chế.",
@@ -194,8 +194,8 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh sai lệch thuật toán có thể khiến một số người dùng bị đối xử bất công và yêu cầu dựa vào bằng chứng.",
-        "py": "zhǔ chí rén：wéi rào 《 rén gōng zhì néng yǔ zé rèn 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú suàn fǎ piān chā kě néng shǐ bù fèn shǐ yòng zhě shòu dào bù gōng píng duì dài ， ér qiě bù néng hū shì lǎo nián yòng hù hé yǔ yán néng lì jiào ruò de yòng hù de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì bù tóng nián líng qún tǐ de cuò wù lǜ yǔ tóu sù jì lù ， bù néng zhǐ píng yìn xiàng 。",
-        "vi": "Xoay quanh “Phân tích tác động và trách nhiệm của AI”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là sai lệch thuật toán có thể khiến một số người dùng bị đối xử bất công; đồng thời phải tính đến nhu cầu thực tế của người lớn tuổi và người dùng có năng lực ngôn ngữ hạn chế. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng tỷ lệ lỗi và hồ sơ khiếu nại của các nhóm tuổi, chứ không thể chỉ dựa vào cảm tính.",
+        "py": "yí xiàng guān yú rén gōng zhì néng zé rèn de diào chá fā xiàn ， suàn fǎ piān chā huì ràng bù fèn shǐ yòng zhě shòu dào bù gōng píng duì dài 。 yán jiū tuán duì tí xǐng ， píng gū fāng àn shí bù néng zhǐ kàn zhěng tǐ zhǔn què lǜ ， hái yào hé duì bù tóng nián líng qún tǐ de cuò wù lǜ hé tóu sù jì lù ， bìng tīng qǔ lǎo nián yòng hù yǔ yǔ yán néng lì jiào ruò zhě de yì jiàn 。",
+        "vi": "Một khảo sát về trách nhiệm của trí tuệ nhân tạo phát hiện sai lệch thuật toán có thể khiến một số người dùng bị đối xử bất công. Nhóm nghiên cứu lưu ý khi đánh giá phương án không thể chỉ nhìn tỷ lệ chính xác tổng thể, mà còn phải kiểm tra tỷ lệ lỗi và hồ sơ khiếu nại của các nhóm tuổi khác nhau, đồng thời lắng nghe ý kiến của người dùng lớn tuổi và người có năng lực ngôn ngữ hạn chế.",
         "optionsPinyin": [
           "",
           "",
@@ -261,32 +261,32 @@
         [
           "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “彼此、如此、本”?",
           [
-            "那块石头上刻着一些汉字。",
+            "快上课了，他跑得上气不接下气。",
             "在日常交流中，我们应该尊重彼此。",
-            "这册历史书讲述了古代中国的发展过程。"
+            "孩子把书包一扔，坐在地上哭了起来。"
           ],
           1,
           "彼此 chỉ hai phía cùng tác động hoặc quan hệ tương hỗ; 如此 nhấn mạnh mức độ đã nêu; 本 dùng ở văn viết/trang trọng.",
           "",
           [
-            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
+            "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì.",
             "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
-            "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。"
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái."
           ]
         ],
         [
           "Trong bài “Phân tích tác động và trách nhiệm của AI”, câu nào minh họa cấu trúc “册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周”?",
           [
-            "那块石头上刻着一些汉字。",
-            "在日常交流中，我们应该尊重彼此。",
+            "听来听去，都是一些差不多的意见。",
+            "吵什么吵，公共场所禁止大声说话！",
             "这册历史书讲述了古代中国的发展过程。"
           ],
           2,
           "Các danh lượng từ chỉ đơn vị vật phẩm, đàn, loài, tổ chức, phần, bộ hoặc chu kỳ cụ thể.",
           "",
           [
-            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。",
-            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
+            "Tīng lái tīng qù, dōu shì yìxiē chàbuduō de yìjiàn.",
+            "Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!",
             "Zhè cè lì shǐ shū jiǎng shù le gǔ dài zhōng guó de fā zhǎn guò chéng。"
           ]
         ],
@@ -632,7 +632,7 @@
           "2053",
           "毕竟",
           "bìjìng",
-          "sau tất cả"
+          "dù sao; rốt cuộc; xét cho cùng"
         ],
         [
           "2054",
@@ -710,7 +710,7 @@
           "2066",
           "别",
           "bié",
-          "rời khỏi; chia tay"
+          "đừng (phó từ); rời khỏi; chia tay"
         ],
         [
           "2067",
@@ -782,7 +782,7 @@
           "2078",
           "不然",
           "bùrán",
-          "không phải vậy"
+          "nếu không; bằng không"
         ],
         [
           "2079",
@@ -902,7 +902,7 @@
           "2098",
           "曾经",
           "céngjīng",
-          "một lần"
+          "đã từng"
         ],
         [
           "2099",
@@ -3012,7 +3012,7 @@
             [
               "研究员",
               "关键在于极端天气下城市社区的适应能力不足，而且不能忽视低洼地区居民、户外劳动者与行动不便者的实际需要。",
-              "guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě de shí jì xū yào 。",
+              "guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě de shí jì xū yào 。",
               "Điểm mấu chốt là khả năng thích ứng còn hạn chế của cộng đồng đô thị khi thời tiết cực đoan; đồng thời phải tính đến nhu cầu thực tế của người dân vùng trũng, lao động ngoài trời và người khó di chuyển.",
               "yán jiū yuán",
               ""
@@ -3050,7 +3050,7 @@
             [
               "记者",
               "试行后应邀请低洼地区居民、户外劳动者与行动不便者参与评估，并根据反馈修正措施。",
-              "shì xíng hòu yìng yāo qǐng dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
+              "shì xíng hòu yìng yāo qǐng dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
               "Sau đợt thí điểm, nên mời người dân vùng trũng, lao động ngoài trời và người khó di chuyển tham gia đánh giá và điều chỉnh biện pháp theo phản hồi.",
               "jì zhě",
               ""
@@ -3098,7 +3098,7 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh khả năng thích ứng còn hạn chế của cộng đồng đô thị khi thời tiết cực đoan và yêu cầu dựa vào bằng chứng.",
-        "py": "zhǔ chí rén：wéi rào 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "zhǔ chí rén：wéi rào 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Xoay quanh “Lập luận về thích ứng khí hậu”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là khả năng thích ứng còn hạn chế của cộng đồng đô thị khi thời tiết cực đoan; đồng thời phải tính đến nhu cầu thực tế của người dân vùng trũng, lao động ngoài trời và người khó di chuyển. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng hồ sơ nắng nóng, mưa lớn, mất điện và yêu cầu trợ giúp, chứ không thể chỉ dựa vào cảm tính.",
         "optionsPinyin": [
           "",
@@ -3109,7 +3109,7 @@
       "reading": {
         "title": "专题阅读 · 气候适应与个人选择",
         "zh": "讨论《气候适应与个人选择》时，首先要界定极端天气下城市社区的适应能力不足，并说明低洼地区居民、户外劳动者与行动不便者会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少高温、降雨、停电及社区求助记录，就很难区分事实与推测。一种可行思路是完善预警、避险空间和邻里互助安排，同时把预警信息无法及时传达到高风险住户纳入事前评估。实践中，可以先从曾多次发生内涝的居民片区开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《气候适应与个人选择》，当前最值得解决的具体问题是什么？ 关键在于极端天气下城市社区的适应能力不足，而且不能忽视低洼地区居民、户外劳动者与行动不便者的实际需要。 要判断方案是否有效，还得核对高温、降雨、停电及社区求助记录，不能只凭印象。",
-        "py": "tǎo lùn 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 shí ， shǒu xiān yào jiè dìng jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， bìng shuō míng dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì wán shàn yù jǐng 、 bì xiǎn kōng jiān hé lín lǐ hù zhù ān pái ， tóng shí bǎ yù jǐng xìn xī wú fǎ jí shí chuán dá dào gāo fēng xiǎn zhù hù nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng céng duō cì fā shēng nèi lào de jū mín piàn qū kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 shí ， shǒu xiān yào jiè dìng jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， bìng shuō míng dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì wán shàn yù jǐng 、 bì xiǎn kōng jiān hé lín lǐ hù zhù ān pái ， tóng shí bǎ yù jǐng xìn xī wú fǎ jí shí chuán dá dào gāo fēng xiǎn zhù hù nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng céng duō cì fā shēng nèi lào de jū mín piàn qū kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 qì hòu shì yìng yǔ gè rén xuǎn zé 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， ér qiě bù néng hū shì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Lập luận về thích ứng khí hậu”, trước hết cần xác định khả năng thích ứng còn hạn chế của cộng đồng đô thị khi thời tiết cực đoan và làm rõ tác động đối với người dân vùng trũng, lao động ngoài trời và người khó di chuyển. Nếu thiếu hồ sơ nắng nóng, mưa lớn, mất điện và yêu cầu trợ giúp, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là hoàn thiện cảnh báo sớm, nơi tránh trú và phương án hỗ trợ lẫn nhau, đồng thời đưa cảnh báo không đến kịp các hộ có nguy cơ cao vào đánh giá từ trước. Có thể bắt đầu từ khu dân cư từng nhiều lần xảy ra ngập úng, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Lập luận về thích ứng khí hậu”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là khả năng thích ứng còn hạn chế của cộng đồng đô thị khi thời tiết cực đoan; đồng thời phải tính đến nhu cầu thực tế của người dân vùng trũng, lao động ngoài trời và người khó di chuyển. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng hồ sơ nắng nóng, mưa lớn, mất điện và yêu cầu trợ giúp, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   qì hòu shì yìng yǔ gè rén xuǎn zé"
       },
@@ -3165,32 +3165,32 @@
         [
           "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “依据”?",
           [
-            "据我们掌握的数据，这个地区的石油资源十分丰富。",
+            "在日常交流中，我们应该尊重彼此。",
             "法律的修改应当依据社会现实。",
-            "他负责项目的设计、执行以及最终的总结工作。"
+            "那块石头上刻着一些汉字。"
           ],
           1,
           "依据 là danh từ hoặc động từ dùng để nói đến cơ sở, căn cứ mang tính quy định hoặc tiêu chuẩn.",
           "",
           [
-            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
+            "Zài rì cháng jiāo liú zhōng， wǒ men yīng gāi zūn zhòng bǐ cǐ。",
             "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
-            "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。"
+            "Nà kuài shí tou shàng kè zhe yì xiē hàn zì。"
           ]
         ],
         [
           "Trong bài “Lập luận về thích ứng khí hậu”, câu nào minh họa cấu trúc “以及、同2”?",
           [
-            "据我们掌握的数据，这个地区的石油资源十分丰富。",
-            "法律的修改应当依据社会现实。",
+            "他在面试时过于紧张，连话都说不清楚了。",
+            "毕竟他刚来公司一个月，还需要时间适应。",
             "他负责项目的设计、执行以及最终的总结工作。"
           ],
           2,
           "以及 dùng nối thành phần đồng loại nhưng trang trọng hơn; 同2 là giới từ/câu ghép “cùng với”.",
           "",
           [
-            "Jù wǒ men zhǎng wò de shù jù， zhè ge dì qū de shí yóu zī yuán shí fēn fēng fù。",
-            "Fǎ lǜ de xiū gǎi yīng dāng yī jù shè huì xiàn shí。",
+            "Tā zài miàn shì shí guò yú jǐn zhāng， lián huà dōu shuō bù qīng chǔ le。",
+            "Bì jìng tā gāng lái gōng sī yí gè yuè， hái xū yào shí jiān shì yìng。",
             "Tā fù zé xiàng mù dì shè jì、 zhí xíng yǐ jí zuì zhōng de zǒng jié gōng zuò。"
           ]
         ],
@@ -3866,7 +3866,7 @@
         "fǎyuàn"
       ],
       "goalsPinyin": [
-        "néng gòu jiè dìng jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， bìng gài kuò qí duì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bù biàn zhě zào chéng de zhǔ yào yǐng xiǎng 。",
+        "néng gòu jiè dìng jí duān tiān qì xià chéng shì shè qū de shì yìng néng lì bù zú ， bìng gài kuò qí duì dī wā dì qū jū mín 、 hù wài láo dòng zhě yǔ xíng dòng bú biàn zhě zào chéng de zhǔ yào yǐng xiǎng 。",
         "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng yù jǐng xìn xī wú fǎ jí shí chuán dá dào gāo fēng xiǎn zhù hù xíng chéng de yuán yīn 。",
         "néng gòu bǐ jiào wán shàn yù jǐng 、 bì xiǎn kōng jiān hé lín lǐ hù zhù ān pái yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé gāo wēn 、 jiàng yǔ 、 tíng diàn jí shè qū qiú zhù jì lù tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
@@ -4946,7 +4946,7 @@
             [
               "研究员",
               "关键在于绩效指标过于单一会削弱团队合作与员工信任，而且不能忽视承担协作任务的一线员工与基层主管的实际需要。",
-              "guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。",
+              "guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。",
               "Điểm mấu chốt là chỉ số hiệu suất quá đơn giản có thể làm suy yếu hợp tác và niềm tin; đồng thời phải tính đến nhu cầu thực tế của nhân viên làm việc nhóm và quản lý tuyến đầu.",
               "yán jiū yuán",
               ""
@@ -4984,7 +4984,7 @@
             [
               "记者",
               "试行后应邀请承担协作任务的一线员工与基层主管参与评估，并根据反馈修正措施。",
-              "shì xíng hòu yìng yāo qǐng chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
+              "shì xíng hòu yìng yāo qǐng chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
               "Sau đợt thí điểm, nên mời nhân viên làm việc nhóm và quản lý tuyến đầu tham gia đánh giá và điều chỉnh biện pháp theo phản hồi.",
               "jì zhě",
               ""
@@ -5032,7 +5032,7 @@
         ],
         "answer": 2,
         "why": "Đoạn nghe nhấn mạnh chỉ số hiệu suất quá đơn giản có thể làm suy yếu hợp tác và niềm tin và yêu cầu dựa vào bằng chứng.",
-        "py": "zhǔ chí rén：wéi rào 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "zhǔ chí rén：wéi rào 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Xoay quanh “Phân tích hiệu quả và văn hóa tổ chức”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là chỉ số hiệu suất quá đơn giản có thể làm suy yếu hợp tác và niềm tin; đồng thời phải tính đến nhu cầu thực tế của nhân viên làm việc nhóm và quản lý tuyến đầu. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng chất lượng bàn giao nhóm, tỷ lệ nghỉ việc và phản hồi ẩn danh, chứ không thể chỉ dựa vào cảm tính.",
         "optionsPinyin": [
           "",
@@ -5043,7 +5043,7 @@
       "reading": {
         "title": "专题阅读 · 工作效率与组织文化",
         "zh": "讨论《工作效率与组织文化》时，首先要界定绩效指标过于单一会削弱团队合作与员工信任，并说明承担协作任务的一线员工与基层主管会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少团队交付质量、员工流动率和匿名反馈，就很难区分事实与推测。一种可行思路是把个人指标与团队成果、工作质量结合起来，同时把员工为了数字而牺牲质量或相互协作纳入事前评估。实践中，可以先从需要跨部门合作的项目团队开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《工作效率与组织文化》，当前最值得解决的具体问题是什么？ 关键在于绩效指标过于单一会削弱团队合作与员工信任，而且不能忽视承担协作任务的一线员工与基层主管的实际需要。 要判断方案是否有效，还得核对团队交付质量、员工流动率和匿名反馈，不能只凭印象。",
-        "py": "tǎo lùn 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 shí ， shǒu xiān yào jiè dìng jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， bìng shuō míng chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì bǎ gè rén zhǐ biāo yǔ tuán duì chéng guǒ 、 gōng zuò zhì liàng jié hé qǐ lái ， tóng shí bǎ yuán gōng wèi le shù zì ér xī shēng zhì liàng huò xiāng hù xié zuò nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng xū yào kuà bù mén hé zuò de xiàng mù tuán duì kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 shí ， shǒu xiān yào jiè dìng jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， bìng shuō míng chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì bǎ gè rén zhǐ biāo yǔ tuán duì chéng guǒ 、 gōng zuò zhì liàng jié hé qǐ lái ， tóng shí bǎ yuán gōng wèi le shù zì ér xī shēng zhì liàng huò xiāng hù xié zuò nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng xū yào kuà bù mén hé zuò de xiàng mù tuán duì kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 gōng zuò xiào lǜ yǔ zǔ zhī wén huà 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， ér qiě bù néng hū shì chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Phân tích hiệu quả và văn hóa tổ chức”, trước hết cần xác định chỉ số hiệu suất quá đơn giản có thể làm suy yếu hợp tác và niềm tin và làm rõ tác động đối với nhân viên làm việc nhóm và quản lý tuyến đầu. Nếu thiếu chất lượng bàn giao nhóm, tỷ lệ nghỉ việc và phản hồi ẩn danh, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là kết hợp chỉ tiêu cá nhân với kết quả nhóm và chất lượng công việc, đồng thời đưa nhân viên chạy theo con số mà hy sinh chất lượng hoặc hợp tác vào đánh giá từ trước. Có thể bắt đầu từ nhóm dự án cần phối hợp giữa nhiều phòng ban, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Phân tích hiệu quả và văn hóa tổ chức”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là chỉ số hiệu suất quá đơn giản có thể làm suy yếu hợp tác và niềm tin; đồng thời phải tính đến nhu cầu thực tế của nhân viên làm việc nhóm và quản lý tuyến đầu. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng chất lượng bàn giao nhóm, tỷ lệ nghỉ việc và phản hồi ẩn danh, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   gōng zuò xiào lǜ yǔ zǔ zhī wén huà"
       },
@@ -5806,7 +5806,7 @@
         "jìsuàn"
       ],
       "goalsPinyin": [
-        "néng gòu jiè dìng jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， bìng gài kuò qí duì chéng dān xié zuò rèn wù de yī xiàn yuán gōng yǔ jī céng zhǔ guǎn zào chéng de zhǔ yào yǐng xiǎng 。",
+        "néng gòu jiè dìng jì xiào zhǐ biāo guò yú dān yī huì xuē ruò tuán duì hé zuò yǔ yuán gōng xìn rèn ， bìng gài kuò qí duì chéng dān xié zuò rèn wù de yí xiàn yuán gōng yǔ jī céng zhǔ guǎn zào chéng de zhǔ yào yǐng xiǎng 。",
         "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng yuán gōng wèi le shù zì ér xī shēng zhì liàng huò xiāng hù xié zuò xíng chéng de yuán yīn 。",
         "néng gòu bǐ jiào bǎ gè rén zhǐ biāo yǔ tuán duì chéng guǒ 、 gōng zuò zhì liàng jié hé qǐ lái yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé tuán duì jiāo fù zhì liàng 、 yuán gōng liú dòng lǜ hé nì míng fǎn kuì tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
@@ -6069,32 +6069,32 @@
         [
           "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X也X不得，Y也Y不得”?",
           [
-            "马上就要面试了，他紧张得坐也不是，站也不是。",
+            "本课程由理论学习和实践操作两部分内容组成。",
             "对这个孩子他实在没办法，打也打不得，说也说不得。",
-            "好是它，坏也是它，你没有别的选择。"
+            "自改革开放以来，中国社会发生了巨大的改变。"
           ],
           1,
           "X也X不得，Y也Y不得 diễn tả việc làm gì cũng không được, không thể làm theo cách nào, thường vì lo sợ hậu quả hoặc không biết xử lý ra sao. Khác với 370 (dùng 不是 để nói không hợp lý), mẫu này dùng 不得 nên nhấn mạnh sự không được phép hoặc không thể, mang cảm giác bất lực.",
           "",
           [
-            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
+            "Běn kèchéng yóu lǐlùn xuéxí hé shíjiàn cāozuò liǎng bùfen nèiróng zǔchéng.",
             "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
-            "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé."
+            "Zì gǎigé kāifàng yǐlái, Zhōngguó shèhuì fāshēng le jùdà de gǎibiàn."
           ]
         ],
         [
           "Trong bài “Thảo luận hệ quả của biến động dân số”, câu nào minh họa cấu trúc “X是它，Y也是它”?",
           [
-            "马上就要面试了，他紧张得坐也不是，站也不是。",
-            "对这个孩子他实在没办法，打也打不得，说也说不得。",
+            "门关着，墙上挂有“暂停营业”的牌子。",
+            "他每天早起锻炼，为的是保持健康。",
             "好是它，坏也是它，你没有别的选择。"
           ],
           2,
           "X是它，Y也是它 nghĩa là dù là X hay Y thì cũng đều là một kết quả duy nhất, không có lựa chọn nào khác, phải chấp nhận. Mẫu này nhấn mạnh tính không thể tránh khỏi, và thường mang sắc thái cam chịu hoặc quyết tâm đón nhận.",
           "",
           [
-            "Mǎshàng jiù yào miànshì le, tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.",
-            "Duì zhège háizi tā shízài méi bànfǎ, dǎ yě dǎ bu dé, shuō yě shuō bu dé.",
+            "Mén guān zhe, qiáng shàng guà yǒu “Zàntíng yíngyè” de páizi.",
+            "Tā měi tiān zǎo qǐ duànliàn, wèi de shì bǎochí jiànkāng.",
             "Hǎo shì tā, huài yě shì tā, nǐ méiyǒu bié de xuǎnzé."
           ]
         ],
@@ -6902,7 +6902,7 @@
             [
               "记者",
               "有人主张提供可比较的环境信息并减少不必要包装，但也有人担心绿色标签缺乏统一标准而造成误导。",
-              "yǒu rén zhǔ zhāng tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bù bì yào bāo zhuāng ， dàn yě yǒu rén dān xīn lǜ sè biāo qiān quē fá tǒng yī biāo zhǔn ér zào chéng wù dǎo 。",
+              "yǒu rén zhǔ zhāng tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bú bì yào bāo zhuāng ， dàn yě yǒu rén dān xīn lǜ sè biāo qiān quē fá tǒng yī biāo zhǔn ér zào chéng wù dǎo 。",
               "Có ý kiến đề xuất cung cấp thông tin môi trường có thể so sánh và giảm bao bì thừa, nhưng cũng có người lo ngại nhãn xanh thiếu chuẩn thống nhất và gây hiểu lầm.",
               "jì zhě",
               ""
@@ -6977,7 +6977,7 @@
       "reading": {
         "title": "专题阅读 · 消费选择与可持续性",
         "zh": "讨论《消费选择与可持续性》时，首先要界定消费者难以判断商品的环境成本与供应链责任，并说明价格敏感的家庭与关注环境的消费者会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少产品生命周期、包装材料和供应商审查资料，就很难区分事实与推测。一种可行思路是提供可比较的环境信息并减少不必要包装，同时把绿色标签缺乏统一标准而造成误导纳入事前评估。实践中，可以先从包装使用量较大的日常消费品开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《消费选择与可持续性》，当前最值得解决的具体问题是什么？ 关键在于消费者难以判断商品的环境成本与供应链责任，而且不能忽视价格敏感的家庭与关注环境的消费者的实际需要。 要判断方案是否有效，还得核对产品生命周期、包装材料和供应商审查资料，不能只凭印象。",
-        "py": "tǎo lùn 《 xiāo fèi xuǎn zé yǔ kě chí xù xìng 》 shí ， shǒu xiān yào jiè dìng xiāo fèi zhě nán yǐ pàn duàn shāng pǐn de huán jìng chéng běn yǔ gōng yìng liàn zé rèn ， bìng shuō míng jià gé mǐn gǎn de jiā tíng yǔ guān zhù huán jìng de xiāo fèi zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo chǎn pǐn shēng mìng zhōu qī 、 bāo zhuāng cái liào hé gōng yìng shāng shěn chá zī liào ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bù bì yào bāo zhuāng ， tóng shí bǎ lǜ sè biāo qiān quē fá tǒng yī biāo zhǔn ér zào chéng wù dǎo nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng bāo zhuāng shǐ yòng liàng jiào dà de rì cháng xiāo fèi pǐn kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 xiāo fèi xuǎn zé yǔ kě chí xù xìng 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú xiāo fèi zhě nán yǐ pàn duàn shāng pǐn de huán jìng chéng běn yǔ gōng yìng liàn zé rèn ， ér qiě bù néng hū shì jià gé mǐn gǎn de jiā tíng yǔ guān zhù huán jìng de xiāo fèi zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì chǎn pǐn shēng mìng zhōu qī 、 bāo zhuāng cái liào hé gōng yìng shāng shěn chá zī liào ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 xiāo fèi xuǎn zé yǔ kě chí xù xìng 》 shí ， shǒu xiān yào jiè dìng xiāo fèi zhě nán yǐ pàn duàn shāng pǐn de huán jìng chéng běn yǔ gōng yìng liàn zé rèn ， bìng shuō míng jià gé mǐn gǎn de jiā tíng yǔ guān zhù huán jìng de xiāo fèi zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo chǎn pǐn shēng mìng zhōu qī 、 bāo zhuāng cái liào hé gōng yìng shāng shěn chá zī liào ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bú bì yào bāo zhuāng ， tóng shí bǎ lǜ sè biāo qiān quē fá tǒng yī biāo zhǔn ér zào chéng wù dǎo nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng bāo zhuāng shǐ yòng liàng jiào dà de rì cháng xiāo fèi pǐn kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 xiāo fèi xuǎn zé yǔ kě chí xù xìng 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú xiāo fèi zhě nán yǐ pàn duàn shāng pǐn de huán jìng chéng běn yǔ gōng yìng liàn zé rèn ， ér qiě bù néng hū shì jià gé mǐn gǎn de jiā tíng yǔ guān zhù huán jìng de xiāo fèi zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì chǎn pǐn shēng mìng zhōu qī 、 bāo zhuāng cái liào hé gōng yìng shāng shěn chá zī liào ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Cân nhắc tiêu dùng và phát triển bền vững”, trước hết cần xác định người tiêu dùng khó đánh giá chi phí môi trường và trách nhiệm chuỗi cung ứng và làm rõ tác động đối với gia đình nhạy cảm về giá và người tiêu dùng quan tâm môi trường. Nếu thiếu dữ liệu vòng đời sản phẩm, bao bì và hồ sơ kiểm tra nhà cung cấp, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là cung cấp thông tin môi trường có thể so sánh và giảm bao bì thừa, đồng thời đưa nhãn xanh thiếu chuẩn thống nhất và gây hiểu lầm vào đánh giá từ trước. Có thể bắt đầu từ mặt hàng tiêu dùng sử dụng nhiều bao bì, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Cân nhắc tiêu dùng và phát triển bền vững”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là người tiêu dùng khó đánh giá chi phí môi trường và trách nhiệm chuỗi cung ứng; đồng thời phải tính đến nhu cầu thực tế của gia đình nhạy cảm về giá và người tiêu dùng quan tâm môi trường. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng dữ liệu vòng đời sản phẩm, bao bì và hồ sơ kiểm tra nhà cung cấp, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   xiāo fèi xuǎn zé yǔ kě chí xù xìng"
       },
@@ -7742,7 +7742,7 @@
       "goalsPinyin": [
         "néng gòu jiè dìng xiāo fèi zhě nán yǐ pàn duàn shāng pǐn de huán jìng chéng běn yǔ gōng yìng liàn zé rèn ， bìng gài kuò qí duì jià gé mǐn gǎn de jiā tíng yǔ guān zhù huán jìng de xiāo fèi zhě zào chéng de zhǔ yào yǐng xiǎng 。",
         "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng lǜ sè biāo qiān quē fá tǒng yī biāo zhǔn ér zào chéng wù dǎo xíng chéng de yuán yīn 。",
-        "néng gòu bǐ jiào tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bù bì yào bāo zhuāng yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
+        "néng gòu bǐ jiào tí gōng kě bǐ jiào de huán jìng xìn xī bìng jiǎn shǎo bú bì yào bāo zhuāng yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé chǎn pǐn shēng mìng zhōu qī 、 bāo zhuāng cái liào hé gōng yìng shāng shěn chá zī liào tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
       ],
       "titlePinyin": "xiāo fèi xuǎn zé yǔ kě chí xù xìng"
@@ -8973,32 +8973,32 @@
         [
           "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “动词/形容词+得+主谓短语”?",
           [
-            "孩子们玩儿得忘了时间，直到天黑才回家。",
+            "我今天太困了，写着写着作业就睡着了。",
             "他跑得全身是汗，终于按时到了公司。",
-            "快上课了，他跑得上气不接下气。"
+            "越来越多的年轻人选择说走就走的旅行。"
           ],
           1,
           "动词/形容词+得+主谓短语 dùng khi phần sau 得 là một mệnh đề có chủ ngữ và vị ngữ riêng, nêu kết quả hoặc mức độ của hành động hay trạng thái. Dịch thường là “đến mức… đến nỗi… ”. Khác với mẫu 385 (sau 得 là cụm động từ), mẫu này nêu cả một sự việc đầy đủ sau 得.",
           "",
           [
-            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
+            "Wǒ jīntiān tài kùn le, xiě zhe xiě zhe zuòyè jiù shuìzháo le.",
             "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
-            "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì."
+            "Yuèlái yuè duō de niánqīng rén xuǎnzé shuō zǒu jiù zǒu de lǚxíng."
           ]
         ],
         [
           "Trong bài “Giải thích chuyển giao tri thức”, câu nào minh họa cấu trúc “动词/形容词+得+固定短语”?",
           [
-            "孩子们玩儿得忘了时间，直到天黑才回家。",
-            "他跑得全身是汗，终于按时到了公司。",
+            "孩子把书包一扔，坐在地上哭了起来。",
+            "我新买的衣服被他给洗坏了。",
             "快上课了，他跑得上气不接下气。"
           ],
           2,
           "动词/形容词+得+固定短语 dùng để nêu mức độ hoặc kết quả, phần sau 得 là thành ngữ hoặc cụm cố định miêu tả trạng thái ở mức cao, như 上气不接下气 (thở không ra hơi) hay 满头大汗 (mồ hôi ướt đẫm cả đầu). Cách nói này sinh động, thường dùng trong văn nói và văn kể.",
           "",
           [
-            "Háizimen wánr de wàng le shíjiān, zhídào tiān hēi cái huí jiā.",
-            "Tā pǎo de quánshēn shì hàn, zhōngyú àn shí dào le gōngsī.",
+            "Háizi bǎ shūbāo yì rēng, zuò zài dìshang kū le qǐlái.",
+            "Wǒ xīn mǎi de yīfu bèi tā gěi xǐhuài le.",
             "Kuài shàngkè le, tā pǎo de shàngqì bù jiē xiàqì."
           ]
         ],
@@ -9796,7 +9796,7 @@
             [
               "记者",
               "有人主张完善社区规则并提供透明申诉和复核机制，但也有人担心推荐机制不断放大极端观点。",
-              "yǒu rén zhǔ zhāng wán shàn shè qū guī zé bìng tí gōng tòu míng shēn sù hé fù hé jī zhì ， dàn yě yǒu rén dān xīn tuī jiàn jī zhì bù duàn fàng dà jí duān guān diǎn 。",
+              "yǒu rén zhǔ zhāng wán shàn shè qū guī zé bìng tí gōng tòu míng shēn sù hé fù hé jī zhì ， dàn yě yǒu rén dān xīn tuī jiàn jī zhì bú duàn fàng dà jí duān guān diǎn 。",
               "Có ý kiến đề xuất hoàn thiện quy tắc và cơ chế khiếu nại, xem xét minh bạch, nhưng cũng có người lo ngại cơ chế đề xuất liên tục khuếch đại quan điểm cực đoan.",
               "jì zhě",
               ""
@@ -9871,7 +9871,7 @@
       "reading": {
         "title": "专题阅读 · 网络社区与公共讨论",
         "zh": "讨论《网络社区与公共讨论》时，首先要界定网络社区在意见分歧时容易出现标签化和情绪对立，并说明青少年用户与容易受到网络攻击的参与者会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少内容审核记录、用户申诉和讨论参与数据，就很难区分事实与推测。一种可行思路是完善社区规则并提供透明申诉和复核机制，同时把推荐机制不断放大极端观点纳入事前评估。实践中，可以先从公共议题讨论较活跃的线上社区开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《网络社区与公共讨论》，当前最值得解决的具体问题是什么？ 关键在于网络社区在意见分歧时容易出现标签化和情绪对立，而且不能忽视青少年用户与容易受到网络攻击的参与者的实际需要。 要判断方案是否有效，还得核对内容审核记录、用户申诉和讨论参与数据，不能只凭印象。",
-        "py": "tǎo lùn 《 wǎng luò shè qū yǔ gōng gòng tǎo lùn 》 shí ， shǒu xiān yào jiè dìng wǎng luò shè qū zài yì jiàn fēn qí shí róng yì chū xiàn biāo qiān huà hé qíng xù duì lì ， bìng shuō míng qīng shào nián yòng hù yǔ róng yì shòu dào wǎng luò gōng jī de cān yù zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo nèi róng shěn hé jì lù 、 yòng hù shēn sù hé tǎo lùn cān yù shù jù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì wán shàn shè qū guī zé bìng tí gōng tòu míng shēn sù hé fù hé jī zhì ， tóng shí bǎ tuī jiàn jī zhì bù duàn fàng dà jí duān guān diǎn nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng gōng gòng yì tí tǎo lùn jiào huó yuè de xiàn shàng shè qū kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 wǎng luò shè qū yǔ gōng gòng tǎo lùn 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú wǎng luò shè qū zài yì jiàn fēn qí shí róng yì chū xiàn biāo qiān huà hé qíng xù duì lì ， ér qiě bù néng hū shì qīng shào nián yòng hù yǔ róng yì shòu dào wǎng luò gōng jī de cān yù zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì nèi róng shěn hé jì lù 、 yòng hù shēn sù hé tǎo lùn cān yù shù jù ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 wǎng luò shè qū yǔ gōng gòng tǎo lùn 》 shí ， shǒu xiān yào jiè dìng wǎng luò shè qū zài yì jiàn fēn qí shí róng yì chū xiàn biāo qiān huà hé qíng xù duì lì ， bìng shuō míng qīng shào nián yòng hù yǔ róng yì shòu dào wǎng luò gōng jī de cān yù zhě huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo nèi róng shěn hé jì lù 、 yòng hù shēn sù hé tǎo lùn cān yù shù jù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì wán shàn shè qū guī zé bìng tí gōng tòu míng shēn sù hé fù hé jī zhì ， tóng shí bǎ tuī jiàn jī zhì bú duàn fàng dà jí duān guān diǎn nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng gōng gòng yì tí tǎo lùn jiào huó yuè de xiàn shàng shè qū kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 wǎng luò shè qū yǔ gōng gòng tǎo lùn 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú wǎng luò shè qū zài yì jiàn fēn qí shí róng yì chū xiàn biāo qiān huà hé qíng xù duì lì ， ér qiě bù néng hū shì qīng shào nián yòng hù yǔ róng yì shòu dào wǎng luò gōng jī de cān yù zhě de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì nèi róng shěn hé jì lù 、 yòng hù shēn sù hé tǎo lùn cān yù shù jù ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Đưa quan điểm về tranh luận trực tuyến”, trước hết cần xác định cộng đồng mạng dễ gán nhãn và đối đầu cảm xúc khi bất đồng và làm rõ tác động đối với người dùng vị thành niên và người dễ bị công kích trên mạng. Nếu thiếu hồ sơ kiểm duyệt, khiếu nại và dữ liệu tham gia thảo luận, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là hoàn thiện quy tắc và cơ chế khiếu nại, xem xét minh bạch, đồng thời đưa cơ chế đề xuất liên tục khuếch đại quan điểm cực đoan vào đánh giá từ trước. Có thể bắt đầu từ cộng đồng trực tuyến thường thảo luận vấn đề công, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Đưa quan điểm về tranh luận trực tuyến”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là cộng đồng mạng dễ gán nhãn và đối đầu cảm xúc khi bất đồng; đồng thời phải tính đến nhu cầu thực tế của người dùng vị thành niên và người dễ bị công kích trên mạng. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng hồ sơ kiểm duyệt, khiếu nại và dữ liệu tham gia thảo luận, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   wǎng luò shè qū yǔ gōng gòng tǎo lùn"
       },
@@ -10635,7 +10635,7 @@
       ],
       "goalsPinyin": [
         "néng gòu jiè dìng wǎng luò shè qū zài yì jiàn fēn qí shí róng yì chū xiàn biāo qiān huà hé qíng xù duì lì ， bìng gài kuò qí duì qīng shào nián yòng hù yǔ róng yì shòu dào wǎng luò gōng jī de cān yù zhě zào chéng de zhǔ yào yǐng xiǎng 。",
-        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng tuī jiàn jī zhì bù duàn fàng dà jí duān guān diǎn xíng chéng de yuán yīn 。",
+        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng tuī jiàn jī zhì bú duàn fàng dà jí duān guān diǎn xíng chéng de yuán yīn 。",
         "néng gòu bǐ jiào wán shàn shè qū guī zé bìng tí gōng tòu míng shēn sù hé fù hé jī zhì yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé nèi róng shěn hé jì lù 、 yòng hù shēn sù hé tǎo lùn cān yù shù jù tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
       ],
@@ -11694,7 +11694,7 @@
             [
               "研究员",
               "关键在于突发事件中风险信息不一致会影响公众判断和行动，而且不能忽视信息渠道有限的居民与一线救援人员的实际需要。",
-              "guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yī zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán de shí jì xū yào 。",
+              "guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yí zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán de shí jì xū yào 。",
               "Điểm mấu chốt là thông tin rủi ro thiếu nhất quán khi khẩn cấp ảnh hưởng đến quyết định; đồng thời phải tính đến nhu cầu thực tế của người dân ít kênh thông tin và lực lượng cứu hộ tuyến đầu.",
               "yán jiū yuán",
               ""
@@ -11716,7 +11716,7 @@
             [
               "记者",
               "有人主张统一信息发布口径并明确更新频率，但也有人担心谣言与未经核实的消息造成不必要恐慌。",
-              "yǒu rén zhǔ zhāng tǒng yī xìn xī fā bù kǒu jìng bìng míng què gēng xīn pín lǜ ， dàn yě yǒu rén dān xīn yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bù bì yào kǒng huāng 。",
+              "yǒu rén zhǔ zhāng tǒng yī xìn xī fā bù kǒu jìng bìng míng què gēng xīn pín lǜ ， dàn yě yǒu rén dān xīn yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bú bì yào kǒng huāng 。",
               "Có ý kiến đề xuất thống nhất đầu mối phát tin và xác định tần suất cập nhật, nhưng cũng có người lo ngại tin đồn và tin chưa kiểm chứng gây hoang mang.",
               "jì zhě",
               ""
@@ -11732,7 +11732,7 @@
             [
               "记者",
               "试行后应邀请信息渠道有限的居民与一线救援人员参与评估，并根据反馈修正措施。",
-              "shì xíng hòu yìng yāo qǐng xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
+              "shì xíng hòu yìng yāo qǐng xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán cān yù píng gū ， bìng gēn jù fǎn kuì xiū zhèng cuò shī 。",
               "Sau đợt thí điểm, nên mời người dân ít kênh thông tin và lực lượng cứu hộ tuyến đầu tham gia đánh giá và điều chỉnh biện pháp theo phản hồi.",
               "jì zhě",
               ""
@@ -11780,7 +11780,7 @@
         ],
         "answer": 0,
         "why": "Đoạn nghe nhấn mạnh thông tin rủi ro thiếu nhất quán khi khẩn cấp ảnh hưởng đến quyết định và yêu cầu dựa vào bằng chứng.",
-        "py": "zhǔ chí rén：wéi rào 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yī zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "zhǔ chí rén：wéi rào 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？ yán jiū yuán：guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yí zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán de shí jì xū yào 。 zhǔ chí rén：yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Xoay quanh “Thực hành truyền đạt trong khủng hoảng”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là thông tin rủi ro thiếu nhất quán khi khẩn cấp ảnh hưởng đến quyết định; đồng thời phải tính đến nhu cầu thực tế của người dân ít kênh thông tin và lực lượng cứu hộ tuyến đầu. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng thời điểm cảnh báo, hồ sơ đính chính và phản hồi hiện trường, chứ không thể chỉ dựa vào cảm tính.",
         "optionsPinyin": [
           "",
@@ -11791,7 +11791,7 @@
       "reading": {
         "title": "专题阅读 · 风险沟通与危机管理",
         "zh": "讨论《风险沟通与危机管理》时，首先要界定突发事件中风险信息不一致会影响公众判断和行动，并说明信息渠道有限的居民与一线救援人员会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少预警发布时间、信息更正记录和现场反馈，就很难区分事实与推测。一种可行思路是统一信息发布口径并明确更新频率，同时把谣言与未经核实的消息造成不必要恐慌纳入事前评估。实践中，可以先从需要多部门共同响应的社区演练开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《风险沟通与危机管理》，当前最值得解决的具体问题是什么？ 关键在于突发事件中风险信息不一致会影响公众判断和行动，而且不能忽视信息渠道有限的居民与一线救援人员的实际需要。 要判断方案是否有效，还得核对预警发布时间、信息更正记录和现场反馈，不能只凭印象。",
-        "py": "tǎo lùn 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 shí ， shǒu xiān yào jiè dìng tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yī zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， bìng shuō míng xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì tǒng yī xìn xī fā bù kǒu jìng bìng míng què gēng xīn pín lǜ ， tóng shí bǎ yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bù bì yào kǒng huāng nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng xū yào duō bù mén gòng tóng xiǎng yìng de shè qū yǎn liàn kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yī zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 shí ， shǒu xiān yào jiè dìng tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yí zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， bìng shuō míng xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì tǒng yī xìn xī fā bù kǒu jìng bìng míng què gēng xīn pín lǜ ， tóng shí bǎ yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bú bì yào kǒng huāng nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng xū yào duō bù mén gòng tóng xiǎng yìng de shè qū yǎn liàn kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yí zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， ér qiě bù néng hū shì xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Thực hành truyền đạt trong khủng hoảng”, trước hết cần xác định thông tin rủi ro thiếu nhất quán khi khẩn cấp ảnh hưởng đến quyết định và làm rõ tác động đối với người dân ít kênh thông tin và lực lượng cứu hộ tuyến đầu. Nếu thiếu thời điểm cảnh báo, hồ sơ đính chính và phản hồi hiện trường, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là thống nhất đầu mối phát tin và xác định tần suất cập nhật, đồng thời đưa tin đồn và tin chưa kiểm chứng gây hoang mang vào đánh giá từ trước. Có thể bắt đầu từ diễn tập cộng đồng cần nhiều cơ quan phối hợp, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Thực hành truyền đạt trong khủng hoảng”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là thông tin rủi ro thiếu nhất quán khi khẩn cấp ảnh hưởng đến quyết định; đồng thời phải tính đến nhu cầu thực tế của người dân ít kênh thông tin và lực lượng cứu hộ tuyến đầu. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng thời điểm cảnh báo, hồ sơ đính chính và phản hồi hiện trường, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   fēng xiǎn gōu tōng yǔ wēi jī guǎn lǐ"
       },
@@ -11847,32 +11847,32 @@
         [
           "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “万一……，（就）……”?",
           [
-            "假如他们也同意，我们就按照计划开展工作。",
+            "什么谢不谢的，我们之间不用这么客气。",
             "万一他不配合，我们就要想其他办法。",
-            "公司需要敢想敢干的年轻人，要不然就很难有发展。"
+            "听来听去，都是一些差不多的意见。"
           ],
           1,
           "万一……，（就）…… nêu một tình huống ít xảy ra nhưng không mong muốn, để chuẩn bị đối phó. Dịch là “lỡ như, nhỡ ra… thì… ”, thường dùng khi bàn kế hoạch dự phòng.",
           "",
           [
-            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
+            "Shénme xiè bu xiè de, wǒmen zhījiān bú yòng zhème kèqi.",
             "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
-            "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn."
+            "Tīng lái tīng qù, dōu shì yìxiē chàbuduō de yìjiàn."
           ]
         ],
         [
           "Trong bài “Thực hành truyền đạt trong khủng hoảng”, câu nào minh họa cấu trúc “……，要不然/不然……”?",
           [
-            "假如他们也同意，我们就按照计划开展工作。",
-            "万一他不配合，我们就要想其他办法。",
+            "听着窗外的雨声，我的心慢慢地平静下来了。",
+            "尽管是兄弟，但是他们心里有着很深的矛盾。",
             "公司需要敢想敢干的年轻人，要不然就很难有发展。"
           ],
           2,
           "……，要不然/不然…… nêu hệ quả xấu hoặc điều sẽ xảy ra nếu không có điều đã nói, tương đương “nếu không thì… ”. 要不然 và 不然 có nghĩa gần giống nhau; 不然 cũng dùng để nói về kết quả xấu đã may mắn tránh được.",
           "",
           [
-            "Jiǎrú tāmen yě tóngyì, wǒmen jiù ànzhào jìhuà kāizhǎn gōngzuò.",
-            "Wànyī tā bú pèihé, wǒmen jiù yào xiǎng qítā bànfǎ.",
+            "Tīngzhe chuāngwài de yǔshēng, wǒ de xīn mànmàn de píngjìng xiàlái le.",
+            "Jǐnguǎn shì xiōngdì, dànshì tāmen xīnli yǒu zhe hěn shēn de máodùn.",
             "Gōngsī xūyào gǎnxiǎng gǎngàn de niánqīngrén, yàoburán jiù hěn nán yǒu fāzhǎn."
           ]
         ],
@@ -12325,7 +12325,7 @@
         [
           "3351",
           "一致",
-          "yízhì",
+          "yīzhì",
           "nhất quán"
         ],
         [
@@ -12548,8 +12548,8 @@
         "xíngchéng"
       ],
       "goalsPinyin": [
-        "néng gòu jiè dìng tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yī zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， bìng gài kuò qí duì xìn xī qú dào yǒu xiàn de jū mín yǔ yī xiàn jiù yuán rén yuán zào chéng de zhǔ yào yǐng xiǎng 。",
-        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bù bì yào kǒng huāng xíng chéng de yuán yīn 。",
+        "néng gòu jiè dìng tū fā shì jiàn zhòng fēng xiǎn xìn xī bù yí zhì huì yǐng xiǎng gōng zhòng pàn duàn hé xíng dòng ， bìng gài kuò qí duì xìn xī qú dào yǒu xiàn de jū mín yǔ yí xiàn jiù yuán rén yuán zào chéng de zhǔ yào yǐng xiǎng 。",
+        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng yáo yán yǔ wèi jīng hé shí de xiāo xī zào chéng bú bì yào kǒng huāng xíng chéng de yuán yīn 。",
         "néng gòu bǐ jiào tǒng yī xìn xī fā bù kǒu jìng bìng míng què gēng xīn pín lǜ yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé yù jǐng fā bù shí jiān 、 xìn xī gēng zhèng jì lù hé xiàn chǎng fǎn kuì tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
       ],
@@ -13630,7 +13630,7 @@
             [
               "记者",
               "有人主张建立协商程序并公开说明取舍依据，但也有人担心协商过程流于形式而加深群体不信任。",
-              "yǒu rén zhǔ zhāng jiàn lì xié shāng chéng xù bìng gōng kāi shuō míng qǔ shě yī jù ， dàn yě yǒu rén dān xīn xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bù xìn rèn 。",
+              "yǒu rén zhǔ zhāng jiàn lì xié shāng chéng xù bìng gōng kāi shuō míng qǔ shě yī jù ， dàn yě yǒu rén dān xīn xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bú xìn rèn 。",
               "Có ý kiến đề xuất thiết lập tham vấn và công khai căn cứ lựa chọn, nhưng cũng có người lo ngại tham vấn hình thức làm tăng sự thiếu tin tưởng.",
               "jì zhě",
               ""
@@ -13705,7 +13705,7 @@
       "reading": {
         "title": "专题阅读 · 从争议到共识",
         "zh": "讨论《从争议到共识》时，首先要界定不同群体对公共方案的价值排序和风险判断存在分歧，并说明受方案影响但参与渠道有限的居民会受到哪些影响。过去，人们常凭直觉判断问题；如果缺少公开意见、利益影响评估和方案修订记录，就很难区分事实与推测。一种可行思路是建立协商程序并公开说明取舍依据，同时把协商过程流于形式而加深群体不信任纳入事前评估。实践中，可以先从涉及多个社区共同利益的公共项目开始，设置指标并比较措施实施前后的变化。相关部门还应公开信息，邀请不同立场的人共同参与评估。只有同时考虑公平、成本与长期效果，建议才可能真正落实。 访谈摘录：围绕《从争议到共识》，当前最值得解决的具体问题是什么？ 关键在于不同群体对公共方案的价值排序和风险判断存在分歧，而且不能忽视受方案影响但参与渠道有限的居民的实际需要。 要判断方案是否有效，还得核对公开意见、利益影响评估和方案修订记录，不能只凭印象。",
-        "py": "tǎo lùn 《 cóng zhēng yì dào gòng shí 》 shí ， shǒu xiān yào jiè dìng bù tóng qún tǐ duì gōng gòng fāng àn de jià zhí pái xù hé fēng xiǎn pàn duàn cún zài fēn qí ， bìng shuō míng shòu fāng àn yǐng xiǎng dàn cān yù qú dào yǒu xiàn de jū mín huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo gōng kāi yì jiàn 、 lì yì yǐng xiǎng píng gū hé fāng àn xiū dìng jì lù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì jiàn lì xié shāng chéng xù bìng gōng kāi shuō míng qǔ shě yī jù ， tóng shí bǎ xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bù xìn rèn nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng shè jí duō gè shè qū gòng tóng lì yì de gōng gòng xiàng mù kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 cóng zhēng yì dào gòng shí 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú bù tóng qún tǐ duì gōng gòng fāng àn de jià zhí pái xù hé fēng xiǎn pàn duàn cún zài fēn qí ， ér qiě bù néng hū shì shòu fāng àn yǐng xiǎng dàn cān yù qú dào yǒu xiàn de jū mín de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gōng kāi yì jiàn 、 lì yì yǐng xiǎng píng gū hé fāng àn xiū dìng jì lù ， bù néng zhǐ píng yìn xiàng 。",
+        "py": "tǎo lùn 《 cóng zhēng yì dào gòng shí 》 shí ， shǒu xiān yào jiè dìng bù tóng qún tǐ duì gōng gòng fāng àn de jià zhí pái xù hé fēng xiǎn pàn duàn cún zài fēn qí ， bìng shuō míng shòu fāng àn yǐng xiǎng dàn cān yù qú dào yǒu xiàn de jū mín huì shòu dào nǎ xiē yǐng xiǎng 。 guò qù ， rén men cháng píng zhí jué pàn duàn wèn tí ； rú guǒ quē shǎo gōng kāi yì jiàn 、 lì yì yǐng xiǎng píng gū hé fāng àn xiū dìng jì lù ， jiù hěn nán qū fēn shì shí yǔ tuī cè 。 yì zhǒng kě xíng sī lù shì jiàn lì xié shāng chéng xù bìng gōng kāi shuō míng qǔ shě yī jù ， tóng shí bǎ xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bú xìn rèn nà rù shì qián píng gū 。 shí jiàn zhōng ， kě yǐ xiān cóng shè jí duō gè shè qū gòng tóng lì yì de gōng gòng xiàng mù kāi shǐ ， shè zhì zhǐ biāo bìng bǐ jiào cuò shī shí shī qián hòu de biàn huà 。 xiāng guān bù mén hái yīng gōng kāi xìn xī ， yāo qǐng bù tóng lì chǎng de rén gòng tóng cān yù píng gū 。 zhǐ yǒu tóng shí kǎo lǜ gōng píng 、 chéng běn yǔ cháng qī xiào guǒ ， jiàn yì cái kě néng zhēn zhèng luò shí 。   fǎng tán zhāi lù ： wéi rào 《 cóng zhēng yì dào gòng shí 》 ， dāng qián zuì zhí de jiě jué de jù tǐ wèn tí shì shén me ？   guān jiàn zài yú bù tóng qún tǐ duì gōng gòng fāng àn de jià zhí pái xù hé fēng xiǎn pàn duàn cún zài fēn qí ， ér qiě bù néng hū shì shòu fāng àn yǐng xiǎng dàn cān yù qú dào yǒu xiàn de jū mín de shí jì xū yào 。   yào pàn duàn fāng àn shì fǒu yǒu xiào ， hái dé hé duì gōng kāi yì jiàn 、 lì yì yǐng xiǎng píng gū hé fāng àn xiū dìng jì lù ， bù néng zhǐ píng yìn xiàng 。",
         "vi": "Khi thảo luận về “Tổng hợp lập luận và đạt đồng thuận”, trước hết cần xác định các nhóm bất đồng về ưu tiên giá trị và đánh giá rủi ro của phương án công và làm rõ tác động đối với người dân chịu ảnh hưởng nhưng ít kênh tham gia. Nếu thiếu ý kiến công khai, đánh giá tác động và hồ sơ sửa phương án, sẽ khó phân biệt sự thật với suy đoán. Một hướng khả thi là thiết lập tham vấn và công khai căn cứ lựa chọn, đồng thời đưa tham vấn hình thức làm tăng sự thiếu tin tưởng vào đánh giá từ trước. Có thể bắt đầu từ dự án công ảnh hưởng nhiều cộng đồng, đặt chỉ số và so sánh thay đổi trước, sau khi thực hiện. Các cơ quan liên quan cần công khai thông tin và mời những người có quan điểm khác nhau cùng đánh giá. Chỉ khi cân nhắc tính công bằng, chi phí và hiệu quả dài hạn, đề xuất mới có thể được triển khai thực chất. Phần trích phỏng vấn: Xoay quanh “Tổng hợp lập luận và đạt đồng thuận”, vấn đề cụ thể nào cần được giải quyết trước tiên? Điểm mấu chốt là các nhóm bất đồng về ưu tiên giá trị và đánh giá rủi ro của phương án công; đồng thời phải tính đến nhu cầu thực tế của người dân chịu ảnh hưởng nhưng ít kênh tham gia. Để đánh giá phương án có hiệu quả hay không, cần kiểm chứng ý kiến công khai, đánh giá tác động và hồ sơ sửa phương án, chứ không thể chỉ dựa vào cảm tính.",
         "titlePinyin": "zhuān tí yuè dú   ·   cóng zhēng yì dào gòng shí"
       },
@@ -14469,7 +14469,7 @@
       ],
       "goalsPinyin": [
         "néng gòu jiè dìng bù tóng qún tǐ duì gōng gòng fāng àn de jià zhí pái xù hé fēng xiǎn pàn duàn cún zài fēn qí ， bìng gài kuò qí duì shòu fāng àn yǐng xiǎng dàn cān yù qú dào yǒu xiàn de jū mín zào chéng de zhǔ yào yǐng xiǎng 。",
-        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bù xìn rèn xíng chéng de yuán yīn 。",
+        "néng gòu yùn yòng yīn guǒ 、 zhuǎn zhé hé tiáo jiàn biǎo dá ， shuō míng xié shāng guò chéng liú yú xíng shì ér jiā shēn qún tǐ bú xìn rèn xíng chéng de yuán yīn 。",
         "néng gòu bǐ jiào jiàn lì xié shāng chéng xù bìng gōng kāi shuō míng qǔ shě yī jù yǔ qí tā fāng àn de chéng běn 、 zhèng jù jí kě xíng xìng 。",
         "néng gòu jié hé gōng kāi yì jiàn 、 lì yì yǐng xiǎng píng gū hé fāng àn xiū dìng jì lù tí chū fēn jiē duàn jiàn yì ， bìng shuō míng píng gū biāo zhǔn 。"
       ],

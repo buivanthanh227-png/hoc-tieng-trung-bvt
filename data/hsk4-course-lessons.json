@@ -61,7 +61,7 @@
         },
         {
           "title": "专用名量词",
-          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
+          "note": "Lượng từ chuyên dụng đi với một nhóm danh từ cụ thể theo hình dạng, loại hoặc đơn vị quen thuộc (张 cho vật mỏng, 条 cho vật dài, 本 cho sách, 打 cho tá). Không dùng tùy ý với danh từ khác.",
           "zh": "一打啤酒放在桌上。",
           "py": "yì dǎ pí jiǔ fàng zài zhuō shàng 。",
           "vi": "Một tá bia được đặt trên bàn.",
@@ -69,7 +69,7 @@
         },
         {
           "title": "借用名量词",
-          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
+          "note": "Lượng từ mượn: dùng chính danh từ chỉ vật chứa hoặc dụng cụ làm đơn vị đếm (一盒茶, 一碗饭, 一桶水). Đơn vị này gắn với cách đựng hoặc đo cụ thể.",
           "zh": "桌子上放着一盒茶。",
           "py": "zhuō zi shàng fàng zhe yì hé chá 。",
           "vi": "Trên bàn đặt một hộp trà.",
@@ -77,7 +77,7 @@
         },
         {
           "title": "动量词 场/顿/趟",
-          "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
+          "note": "Động lượng từ đếm số lần hành động hoặc trải nghiệm xảy ra (次, 回, 趟, 顿, 场). 三趟北京 đếm số lần đi Bắc Kinh, không phải số lượng vật.",
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "Chúng tôi đã đến Bắc Kinh ba lần.",
@@ -370,7 +370,7 @@
           "1009",
           "白酒",
           "báijiǔ",
-          "baijiu, một loại rượu thường được chưng cất từ cao lương"
+          "rượu trắng (rượu mạnh chưng cất truyền thống của Trung Quốc)"
         ],
         [
           "1010",
@@ -526,7 +526,7 @@
           "1035",
           "表示",
           "biǎoshì",
-          "(về ai đó) bày tỏ"
+          "biểu thị; bày tỏ; cho biết"
         ],
         [
           "1036",
@@ -604,7 +604,7 @@
           "1048",
           "不管",
           "bùguǎn",
-          "không quan tâm"
+          "bất kể; dù cho; không kể"
         ],
         [
           "1049",
@@ -904,7 +904,7 @@
             [
               "陈经理",
               "不必，发电子邮件确认就可以。",
-              "bù bì ， fā diàn zi yóu jiàn què rèn jiù kě yǐ 。",
+              "bú bì ， fā diàn zi yóu jiàn què rèn jiù kě yǐ 。",
               "Không cần, gửi email xác nhận là được."
             ]
           ],
@@ -1480,7 +1480,7 @@
           "当时",
           "Từ trọng tâm: lúc đó. Đọc đủ các âm tiết theo Pinyin và giữ rõ thanh điệu.",
           "当时我不太懂，现在明白了。",
-          "dāngshí wǒ bù tài dǒng ， xiàn zài míng bái le 。",
+          "dāngshí wǒ bú tài dǒng ， xiàn zài míng bái le 。",
           "Lúc đó tôi chưa hiểu lắm, bây giờ đã hiểu."
         ]
       ],
@@ -1537,7 +1537,7 @@
           "py": "jì rán jué dìng le ， jiù rèn zhēn zhǔn bèi 。",
           "vi": "Đã quyết định rồi thì hãy chuẩn bị nghiêm túc.",
           "notePinyin": "",
-          "titlePinyin": "cǐ wài / jì rán / shèn zhì / bù guò / bìng qiě"
+          "titlePinyin": "cǐ wài / jì rán / shèn zhì / bú guò / bìng qiě"
         },
         {
           "title": "不光/不仅/另外/要是/因此/由于/加上",
@@ -1592,7 +1592,7 @@
             [
               "小林",
               "有点紧张，不过同事们都很耐心。",
-              "yǒu diǎn jǐn zhāng ， bù guò tóng shì men dōu hěn nài xīn 。",
+              "yǒu diǎn jǐn zhāng ， bú guò tóng shì men dōu hěn nài xīn 。",
               "Hơi căng thẳng, nhưng đồng nghiệp đều rất kiên nhẫn."
             ],
             [
@@ -1616,7 +1616,7 @@
             [
               "王明",
               "经理，新来的实习生还不太熟悉流程。",
-              "jīng lǐ ， xīn lái de shí xí shēng hái bù tài shú xī liú chéng 。",
+              "jīng lǐ ， xīn lái de shí xí shēng hái bú tài shú xī liú chéng 。",
               "Giám đốc, thực tập sinh mới vẫn chưa quen quy trình."
             ],
             [
@@ -2236,7 +2236,7 @@
           "title": "数词+形容词+量词",
           "note": "Mẫu số từ + tính từ + lượng từ mô tả số lượng kèm đặc điểm của đơn vị được đếm; cần đặt đúng thứ tự trước danh từ.",
           "zh": "三大杯咖啡不够大家喝。",
-          "py": "sān dà bēi kā fēi bù gòu dà jiā hē 。",
+          "py": "sān dà bēi kā fēi bú gòu dà jiā hē 。",
           "vi": "Ba cốc lớn cà phê không đủ cho mọi người uống.",
           "notePinyin": "",
           "titlePinyin": "shù cí + xíng róng cí + liàng cí"
@@ -2950,10 +2950,10 @@
           "title": "说不定",
           "note": "说不定 biểu thị phỏng đoán không chắc chắn, tương đương có thể/biết đâu.",
           "zh": "他说明天说不定会下雪。",
-          "py": "tā shuō míng tiān shuō bù dìng huì xià xuě 。",
+          "py": "tā shuō míng tiān shuōbudìng huì xià xuě 。",
           "vi": "Anh ấy nói ngày mai có lẽ sẽ có tuyết.",
           "notePinyin": "",
-          "titlePinyin": "shuō bù dìng"
+          "titlePinyin": "shuōbudìng"
         },
         {
           "title": "不怎么",
@@ -4481,7 +4481,7 @@
             [
               "医生",
               "睡眠不够会影响健康，要按时休息。",
-              "shuì mián bù gòu huì yǐng xiǎng jiàn kāng ， yào àn shí xiū xī 。",
+              "shuì mián bú gòu huì yǐng xiǎng jiàn kāng ， yào àn shí xiū xī 。",
               "Ngủ không đủ sẽ ảnh hưởng sức khỏe, phải nghỉ ngơi đúng giờ."
             ]
           ],
@@ -4511,7 +4511,7 @@
             [
               "小林",
               "最好不要，隔一段时间就起来活动一下。",
-              "zuì hǎo bù yào ， gé yí duàn shí jiān jiù qǐ lái huó dòng yí xià 。",
+              "zuì hǎo bú yào ， gé yí duàn shí jiān jiù qǐ lái huó dòng yí xià 。",
               "Tốt nhất là không, cách một khoảng thời gian hãy đứng dậy vận động."
             ]
           ],
@@ -5235,7 +5235,7 @@
             [
               "陈经理",
               "有一点，不过大家互相帮助，应该没问题。",
-              "yǒu yì diǎn ， bù guò dà jiā hù xiāng bāng zhù ， yīng gāi méi wèn tí 。",
+              "yǒu yì diǎn ， bú guò dà jiā hù xiāng bāng zhù ， yīng gāi méi wèn tí 。",
               "Hơi dày một chút, nhưng mọi người giúp nhau thì chắc không sao."
             ]
           ],
@@ -5974,7 +5974,7 @@
             [
               "王明",
               "经理，家里最近有些误会，我状态不太好。",
-              "jīng lǐ ， jiā lǐ zuì jìn yǒu xiē wù huì ， wǒ zhuàng tài bù tài hǎo 。",
+              "jīng lǐ ， jiā lǐ zuì jìn yǒu xiē wù huì ， wǒ zhuàng tài bú tài hǎo 。",
               "Giám đốc, gần đây trong nhà có chút hiểu lầm, tâm trạng tôi không tốt."
             ],
             [
@@ -6800,7 +6800,7 @@
           "Phương án đúng minh họa cấu trúc 双重否定强调.",
           "shuāngchóng fǒudìng qiángdiào",
           [
-            "zhè bù shì jièkǒu, ér shì shìshí.",
+            "zhè bú shì jièkǒu, ér shì shìshí.",
             "méiyǒu rén bù xǐhuan qīngchu de shuōmíng.",
             "zhège fāng’àn jì shěng qián yòu yǒuxiào."
           ],
@@ -7336,7 +7336,7 @@
           "title": "即使/即便……也……",
           "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "即使很困难，我们也不放弃。",
-          "py": "jí shǐ hěn kùn nán ， wǒ men yě bù fàng qì 。",
+          "py": "jí shǐ hěn kùn nán ， wǒ men yě bú fàng qì 。",
           "vi": "Dù rất khó khăn, chúng tôi cũng không bỏ cuộc.",
           "titlePinyin": "jí shǐ / jí biàn …… yě ……"
         },
@@ -8035,10 +8035,10 @@
           "title": "不但……而且……",
           "note": "Cấu trúc tăng tiến: vế sau bổ sung thông tin mạnh hơn hoặc đáng chú ý hơn vế trước.",
           "zh": "他不但会分析，而且能清楚表达。",
-          "py": "tā bù dàn huì fēn xī ， ér qiě néng qīng chǔ biǎo dá 。",
+          "py": "tā bú dàn huì fēn xī ， ér qiě néng qīng chǔ biǎo dá 。",
           "vi": "Anh ấy không những biết phân tích mà còn diễn đạt rõ ràng.",
           "notePinyin": "",
-          "titlePinyin": "bù dàn …… ér qiě ……"
+          "titlePinyin": "bú dàn …… ér qiě ……"
         },
         {
           "title": "虽然……但是……",
@@ -8161,7 +8161,7 @@
             [
               "小林",
               "如果不确定呢？",
-              "rú guǒ bù què dìng ne ？",
+              "rú guǒ bú què dìng ne ？",
               "Nếu không chắc thì sao?"
             ],
             [
@@ -8184,14 +8184,14 @@
         ],
         "answer": 2,
         "why": "Đoạn nghe nói gặp tin chưa chắc chắn thì không nên chuyển tiếp ngay, cần xác nhận nguồn.",
-        "py": "wǎng shàng de xìn xī hěn duō ， yuè dú shí yào xiān què rèn lái yuán 。 yù dào bù què dìng de xiāo xī ， bú yào mǎ shàng zhuǎn fā 。 kě yǐ chá zhǎo qí tā zī liào ， zài bǐ jiào bù tóng shuō fǎ ， zuì hòu jué dìng shì fǒu xiāng xìn 。",
+        "py": "wǎng shàng de xìn xī hěn duō ， yuè dú shí yào xiān què rèn lái yuán 。 yù dào bú què dìng de xiāo xī ， bú yào mǎ shàng zhuǎn fā 。 kě yǐ chá zhǎo qí tā zī liào ， zài bǐ jiào bù tóng shuō fǎ ， zuì hòu jué dìng shì fǒu xiāng xìn 。",
         "vi": "Thông tin trên mạng rất nhiều, khi đọc cần xác nhận nguồn trước. Gặp tin chưa chắc chắn thì không nên chuyển tiếp ngay. Có thể tìm tài liệu khác, so sánh các cách nói rồi cuối cùng quyết định có tin hay không."
       },
       "reading": {
         "title": "判断网络信息的来源",
         "titlePinyin": "pànduàn wǎngluò xìnxī de láiyuán",
         "zh": "网上的信息很多，阅读时要先确认来源。遇到不确定的消息，不要马上转发；可以查找其他资料，再比较不同说法。经过认真判断以后，才决定是否相信这条信息。",
-        "py": "wǎngshang de xìnxī hěn duō, yuèdú shí yào xiān quèrèn láiyuán. yùdào bù quèdìng de xiāoxi, búyào mǎshàng zhuǎnfā; kěyǐ cházhǎo qítā zīliào, zài bǐjiào bù tóng shuōfǎ. jīngguò rènzhēn pànduàn yǐhòu, cái juédìng shìfǒu xiāngxìn zhè tiáo xìnxī.",
+        "py": "wǎngshang de xìnxī hěn duō, yuèdú shí yào xiān quèrèn láiyuán. yùdào bú quèdìng de xiāoxi, búyào mǎshàng zhuǎnfā; kěyǐ cházhǎo qítā zīliào, zài bǐjiào bù tóng shuōfǎ. jīngguò rènzhēn pànduàn yǐhòu, cái juédìng shìfǒu xiāngxìn zhè tiáo xìnxī.",
         "vi": "Thông tin trên mạng rất nhiều, khi đọc cần xác nhận nguồn trước. Gặp tin chưa chắc chắn thì không nên chia sẻ ngay; có thể tìm tài liệu khác rồi so sánh các cách nói. Sau khi đánh giá cẩn thận mới quyết định có nên tin thông tin đó hay không."
       },
       "recall": [
@@ -8770,10 +8770,10 @@
           "title": "只不过……",
           "note": "Dùng để bổ sung một hạn chế hoặc điều kiện nhỏ sau khi đã đồng ý về ý chính.",
           "zh": "我同意，只不过需要一点时间。",
-          "py": "wǒ tóng yì ， zhǐ bù guò xū yào yì diǎn shí jiān 。",
+          "py": "wǒ tóng yì ， zhǐ bú guò xū yào yì diǎn shí jiān 。",
           "vi": "Tôi đồng ý, chỉ có điều cần một chút thời gian.",
           "notePinyin": "",
-          "titlePinyin": "zhǐ bù guò ……"
+          "titlePinyin": "zhǐ bú guò ……"
         },
         {
           "title": "因此/所以",
@@ -10308,7 +10308,7 @@
             [
               "小林",
               "保持学习，认真行动，就能不断进步。",
-              "bǎo chí xué xí ， rèn zhēn xíng dòng ， jiù néng bù duàn jìn bù 。",
+              "bǎo chí xué xí ， rèn zhēn xíng dòng ， jiù néng bú duàn jìn bù 。",
               "Tiếp tục học hỏi, hành động nghiêm túc thì sẽ không ngừng tiến bộ."
             ]
           ],
@@ -10355,7 +10355,7 @@
         ],
         "answer": 2,
         "why": "Đoạn nghe nói sau khi hoàn thành công việc, tác giả tổng kết kinh nghiệm và tìm điểm thiếu sót.",
-        "py": "wán chéng yí gè jiē duàn de gōng zuò hòu ， wǒ huì zǒng jié jīng yàn ， zhǎo chū bù zú 。 gēn jù tóng shì hé kè hù de fǎn kuì ， wǒ tiáo zhěng fāng fǎ bìng shè dìng xīn de mù biāo 。 zhǐ yào bǎo chí xué xí ， jiù néng bù duàn jìn bù 。",
+        "py": "wán chéng yí gè jiē duàn de gōng zuò hòu ， wǒ huì zǒng jié jīng yàn ， zhǎo chū bù zú 。 gēn jù tóng shì hé kè hù de fǎn kuì ， wǒ tiáo zhěng fāng fǎ bìng shè dìng xīn de mù biāo 。 zhǐ yào bǎo chí xué xí ， jiù néng bú duàn jìn bù 。",
         "vi": "Sau khi hoàn thành một giai đoạn công việc, tôi tổng kết kinh nghiệm và tìm ra điểm thiếu sót. Dựa trên phản hồi của đồng nghiệp và khách hàng, tôi điều chỉnh phương pháp và đặt mục tiêu mới. Chỉ cần tiếp tục học hỏi là có thể không ngừng tiến bộ."
       },
       "reading": {

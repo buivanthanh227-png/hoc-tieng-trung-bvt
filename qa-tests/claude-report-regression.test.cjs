@@ -127,7 +127,8 @@ test('Pinyin answer mode has a natural visible label and an accessible group nam
 test('icon-only speech and close/remove controls have accessible names', () => {
   assert.match(html, /id="voice-play-transcript"[^>]*aria-label="Đọc nội dung nhận diện"/);
   assert.match(html, /id="voice-play-result"[^>]*aria-label="Đọc bản dịch"/);
-  assert.match(html, /button\.setAttribute\('aria-label','Phát âm nội dung này'\)/);
+  assert.match(html, /button\.setAttribute\('aria-label',title\|\|'Phát âm nội dung này'\)/);
+  assert.match(html, /else if\(!String\(button\.textContent\|\|''\)\.trim\(\)\)button\.textContent='🔊'/);
   assert.match(html, /data-hm-remove="\$\{esc\(k\)\}" aria-label="Loại bỏ \$\{esc\(v\.zh\)\} khỏi danh sách từ"/);
   assert.match(html, /class="homework3x-modal-close" aria-label="Đóng cửa sổ kết quả"/);
   assert.match(menu3Runtime, /data-detail-close aria-label="Đóng cửa sổ kết quả" title="Đóng cửa sổ kết quả"/);

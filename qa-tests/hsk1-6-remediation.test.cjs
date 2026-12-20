@@ -99,10 +99,10 @@ test('Generic placeholder explanations have been removed from HSK 2, 4, 5 and 6'
 
 test('Runtime and Service Worker request the same current lesson-data cache versions', () => {
   const sw = read('sw.js');
-  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261219-editorial-a';
+  const hsk1Url = './data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a';
   assert.ok(script.includes(hsk1Url));
   assert.ok(sw.includes(hsk1Url));
-  for (const [level,suffix] of [[2,'20261219-editorial-a'],[3,'20261219-editorial-a'],[4,'20261219-editorial-a'],[5,'20261219-editorial-a'],[6,'20261219-editorial-a']]) {
+  for (const [level,suffix] of [[2,'20261220-remediation-a'],[3,'20261220-remediation-a'],[4,'20261220-remediation-a'],[5,'20261220-remediation-a'],[6,'20261220-remediation-a']]) {
     const url = './data/hsk'+level+'-course-lessons.json?v=hsk'+level+'-course-'+suffix;
     assert.ok(script.includes(url), 'Runtime cache URL mismatch for HSK '+level);
     assert.ok(sw.includes(url), 'Service Worker cache URL mismatch for HSK '+level);
@@ -138,6 +138,9 @@ const start = script.indexOf('function renderOtherLesson(){');
       SOURCE: null,
       SOURCE2: null,
       lesson: target,
+      COURSE_SECTIONS: {1:'Mục tiêu',2:'Từ vựng',3:'Phát âm',4:'Ngữ pháp',5:'Hội thoại',6:'Nghe',7:'Đọc',8:'Ôn tập',9:'Luyện viết',10:'Quiz',11:'Audio',12:'Viết luận',13:'Dịch',14:'Nói'},
+      courseGroupLabel: () => 'HSK ' + level,
+      lessonDisplay: () => 'HSK ' + level + ' · Bài 1/15',
       navActions: () => '<button data-next-lesson>Bài tiếp theo</button>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
@@ -224,7 +227,7 @@ test('HSK 1 UI includes previous-lesson navigation, accessible stroke modal and 
   assert.ok(html.includes('aria-modal="true"'));
   assert.ok(html.includes('grid-template-columns:1fr;gap:10px'));
   assert.ok(html.includes('Noto Sans SC'));
-  assert.ok(sw.includes('hsk1-course-20261219-editorial-a'));
+  assert.ok(sw.includes('hsk1-course-20261220-remediation-a'));
 });
 
 

@@ -86,7 +86,7 @@
           "title": "Danh ngữ đồng vị",
           "note": "CTI #180 (短语/结构类型): Hai danh ngữ đặt liền nhau, cái sau giải thích cho cái trước: 我的朋友王老师.",
           "zh": "我的朋友王老师是医生。",
-          "py": "Wǒ de péngyǒu Wánglǎoshī shì yìshēng.",
+          "py": "Wǒ de péngyǒu Wánglǎoshī shì yīshēng.",
           "vi": "Bạn tôi, thầy Vương, là bác sĩ."
         }
       ],
@@ -127,7 +127,7 @@
             [
               "B",
               "不是，他是医生。",
-              "Búshì, tā shì yìshēng.",
+              "Búshì, tā shì yīshēng.",
               "Không phải, bố tôi là bác sĩ."
             ]
           ]
@@ -211,7 +211,7 @@
       ],
       "listening": {
         "zh": "我爷爷是老师，我奶奶是医生。他们都很喜欢帮助别人。",
-        "py": "Wǒ yéyé shì lǎoshī, wǒ nǎinǎi shì yìshēng. Tāmen dōu hěn xǐhuān bāngzhù biérén.",
+        "py": "Wǒ yéyé shì lǎoshī, wǒ nǎinǎi shì yīshēng. Tāmen dōu hěn xǐhuān bāngzhù biérén.",
         "question": "Ông nội của người nói làm nghề gì?",
         "options": [
           "Giáo viên",
@@ -271,7 +271,7 @@
           "爱人 là vợ hoặc chồng; 客人 là khách; 名人 là người nổi tiếng."
         ],
         [
-          "Chọn từ phù hợp: 我们______一起去图书馆吧。",
+          "Chọn từ phù hợp: ______一起去图书馆吧。",
           [
             "别人",
             "夫妻",
@@ -3944,7 +3944,7 @@
             [
               "B",
               "检查了，医生让我多休息，多喝水。",
-              "Jiǎnchá le, yìshēng ràng wǒ duō xiūxī, duōhēshuǐ.",
+              "Jiǎnchá le, yīshēng ràng wǒ duō xiūxī, duōhēshuǐ.",
               "Khám rồi, bác sĩ bảo tôi nghỉ ngơi nhiều, uống nhiều nước."
             ]
           ]
@@ -4010,7 +4010,7 @@
       ],
       "listening": {
         "zh": "张阿姨感冒了，医生让她多喝水、多休息。她的房间很干净，她的女儿每天来照顾她。",
-        "py": "Zhāng āyí gǎnmào le, yìshēng ràng tā duōhēshuǐ, duō xiūxī. Tā de fángjiān hěn gānjìng, tā de nǚér měitiān lái zhàogù tā.",
+        "py": "Zhāng āyí gǎnmào le, yīshēng ràng tā duōhēshuǐ, duō xiūxī. Tā de fángjiān hěn gānjìng, tā de nǚér měitiān lái zhàogù tā.",
         "question": "Ai chăm sóc Dì Trương mỗi ngày?",
         "options": [
           "Bác sĩ",
