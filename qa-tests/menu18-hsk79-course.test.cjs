@@ -84,7 +84,7 @@ test('Menu 18 splits HSK 7-9 into three 15-lesson groups without touching HSK 1-
   assert.ok(script.includes("const LEVELS=['1','2','3','4','5','6','7','8','9']"));
   assert.ok(script.includes('function lessonRange(){const config=HSK_COURSE_CONFIG[active];return config&&config.range?config.range:[1,lessonTotal()];}'));
   assert.ok(script.includes('function isLastLesson(){return activeLessonNumber>=lessonRange()[1];}'));
-  assert.ok(script.includes('function navActions(){const range=lessonRange(),first=activeLessonNumber<=range[0],last=activeLessonNumber>=range[1];'));
+  assert.ok(script.includes('function navActions(){const range=lessonRange(),first=activeLessonNumber<=range[0],last=activeLessonNumber>=range[1],label=courseGroupLabel(active);'));
   assert.ok(script.includes("if(target.closest('[data-next-lesson]')){if(!isLastLesson())open(activeLessonNumber+1);return;}"));
   assert.ok(script.includes('async function open(n=1){'));
   assert.ok(script.includes('const range=lessonRange(),requested=Number(n)||range[0];'));

@@ -108,8 +108,8 @@ test('HSK 1 lesson 1 is data-driven and keeps all eleven sections with audio las
 test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
   assert.ok(script.includes('course-return-btn'));
   assert.ok(script.includes("writingReturnButton.textContent='← Quay lại '+lessonDisplay(activeLessonNumber)"));
-  assert.ok(script.includes("tab.click();lesson.hidden=false"));
-  assert.ok(script.includes('window.__BVTMenu18OpenWriting(firstWriting)'));
+  assert.ok(script.includes("tab.click();list.hidden=true;lesson.hidden=false"));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writingWords)'));
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {

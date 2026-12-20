@@ -125,7 +125,8 @@ test('HSK 8 grammar overrides stay scoped to C2 and are loaded by the builder', 
 
 test('HSK 8 layout and writing fallback stay available in the shared runtime', () => {
   assert.ok(runtime.includes('scroll-margin-top:calc(var(--bvt-topbar-height,143px) + 12px)'));
-  assert.ok(html.includes("const row=entryForWord(value)||[value,value,'','','']"));
+  assert.ok(html.includes("const values=Array.isArray(word)?word:[word];"));
+  assert.ok(html.includes("const row=(raw.length===1?entryForWord(raw[0]):null)||[joined,joined,'Luyện viết',raw.length>1?'Các chữ cần luyện trong bài':'','']"));
 });
 
 test('中位数 keeps zhōng in both vocabulary and dialogue Pinyin', () => {
