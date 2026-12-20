@@ -129,6 +129,13 @@ test('Lesson vocabulary handwriting opens the shared modal without switching awa
   assert.ok(script.includes('data-write-word="\'+esc(w[1])+\'"'));
   assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
   assert.ok(!script.includes('new SpeechSynthesisUtterance(s.dataset.speak)'));
+  const bridgeStart = html.indexOf('window.__BVTMenu18OpenWriting=function(word){');
+  const bridgeEnd = html.indexOf('};', bridgeStart);
+  assert.ok(bridgeStart >= 0 && bridgeEnd > bridgeStart, 'Menu 18 writing bridge must exist');
+  const bridge = html.slice(bridgeStart, bridgeEnd);
+  assert.ok(bridge.includes('openStrokeModal(row)'), 'Use the shared Menu 1 writing modal');
+  assert.ok(!bridge.includes('startPracticeForWord'), 'Do not switch to Menu 7 before opening the modal');
+  assert.ok(!bridge.includes('switchTab'), 'Opening a vocabulary word must not change the active menu');
 });
 
 test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
