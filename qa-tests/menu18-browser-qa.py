@@ -246,9 +246,11 @@ def run_loading_retry_reload(browser):
     page.reload(wait_until='domcontentloaded')
     page.wait_for_timeout(150)
     page.evaluate("document.querySelector('#main-tabs .tab[data-tab=\"hsk-course\"]').click()")
-    page.wait_for_selector('#course-lesson .course-head', timeout=60000)
-    check('390x844 reload restores HSK 6 lesson 1',
-          'HSK 6 · Bài 1/15' in page.locator('#course-lesson .course-head').inner_text())
+    page.wait_for_selector('#course-levels [data-level]', timeout=30000)
+    check('390x844 reload returns to the HSK level picker',
+          page.evaluate("!document.querySelector('#course-levels').hidden && document.querySelector('#course-lesson').hidden"))
+    page.evaluate("document.querySelector('#course-levels [data-level=\"6\"]').click()")
+    page.wait_for_selector('#course-lessons [data-open-lesson]', timeout=60000)
     loading_back = page.evaluate("""() => {
         window.BVT_HSK_COURSE.openLesson(2);
         const lesson = document.querySelector('#course-lesson');
