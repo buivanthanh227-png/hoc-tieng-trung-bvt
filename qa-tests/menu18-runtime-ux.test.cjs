@@ -72,10 +72,12 @@ test('recall waits for blur before painting a wrong answer and handles IME compo
   assert.ok(script.includes("panel.addEventListener('focusout'"));
 });
 
-test('course position is saved and restored after reload', () => {
-  assert.ok(script.includes("const COURSE_POSITION_KEY='bvt-menu18-last-position-v1'"));
-  assert.ok(script.includes('const savedPosition=readCoursePosition();'));
-  assert.ok(script.includes('if(savedPosition){choose(savedPosition.level);if(savedPosition.open)window.setTimeout(()=>open(savedPosition.lesson),0);}'));
+test('course exits reset to the level picker instead of restoring a stale lesson', () => {
+  assert.ok(script.includes('function resetCourseView(){'));
+  assert.ok(script.includes("window.localStorage.removeItem('bvt-menu18-last-position-v1')"));
+  assert.ok(!script.includes('function saveCoursePosition'));
+  assert.ok(!script.includes('function readCoursePosition'));
+  assert.ok(!script.includes('savedPosition'));
 });
 
 test('returning to the lesson list hides the writing return button and scrolls to the top', () => {
