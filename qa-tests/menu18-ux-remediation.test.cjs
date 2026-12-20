@@ -263,31 +263,14 @@ test('part navigation uses section names, accessible labels and optional section
   assert.ok(script.includes('b.setAttribute(\'aria-pressed\',String(on));'));
 });
 
-test('returning to the list scrolls to the top and reload restores a valid saved position', () => {
+test('returning to the list scrolls to the top and leaving the menu resets to the level picker', () => {
   assert.ok(script.includes('requestAnimationFrame(()=>list.scrollIntoView({behavior:\'smooth\',block:\'start\'}))'));
   assert.ok(script.includes('requestAnimationFrame(()=>levelBox.scrollIntoView({behavior:\'smooth\',block:\'start\'}))'));
-  assert.ok(script.includes("const COURSE_POSITION_KEY='bvt-menu18-last-position-v1'"));
-  assert.ok(script.includes('const savedPosition=readCoursePosition();'));
-  assert.ok(script.includes('if(savedPosition){choose(savedPosition.level);if(savedPosition.open)window.setTimeout(()=>open(savedPosition.lesson),0);}'));
-
-  const readSource = extractBalanced(script, 'function readCoursePosition()');
-  const valid = {
-    LEVELS: ['1', '2', '3', '4', '5', '6', '7', '8', '9'],
-    HSK_COURSE_CONFIG: config,
-    COURSE_POSITION_KEY: 'bvt-menu18-last-position-v1',
-    window: { localStorage: { getItem: () => JSON.stringify({ level: '8', lesson: 30, open: true }) } }
-  };
-  vm.runInNewContext(readSource + '\nresult=readCoursePosition();', valid);
-  assert.deepEqual({ ...valid.result }, { level: '8', lesson: 30, open: true });
-
-  const invalid = {
-    LEVELS: ['1', '2', '3', '4', '5', '6', '7', '8', '9'],
-    HSK_COURSE_CONFIG: config,
-    COURSE_POSITION_KEY: 'bvt-menu18-last-position-v1',
-    window: { localStorage: { getItem: () => JSON.stringify({ level: '8', lesson: 31, open: true }) } }
-  };
-  vm.runInNewContext(readSource + '\nresult=readCoursePosition();', invalid);
-  assert.equal(invalid.result, null);
+  assert.ok(script.includes('function resetCourseView(){'));
+  assert.ok(script.includes("window.localStorage.removeItem('bvt-menu18-last-position-v1')"));
+  assert.ok(!script.includes('function saveCoursePosition'));
+  assert.ok(!script.includes('function readCoursePosition'));
+  assert.ok(!script.includes('savedPosition'));
 });
 
 test('service worker keeps HSK 1-6 required, HSK 7-9 optional and does not block activation on the large file', () => {
@@ -305,12 +288,12 @@ test('service worker keeps HSK 1-6 required, HSK 7-9 optional and does not block
 });
 
 test('HTML, runtime and service worker cache versions stay synchronized and V43.0 is preserved', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
   assert.ok(html.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
   assert.ok(sw.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-remediation-a'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-menu18-exit-reset-a'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-exit-reset-20261220a'"));
   assert.ok(html.includes('HỌC TIẾNG TRUNG BVT-V43.0'));
   assert.ok(read('manifest.webmanifest').includes('HỌC TIẾNG TRUNG BVT-V43.0'));
 });

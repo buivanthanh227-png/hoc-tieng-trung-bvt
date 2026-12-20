@@ -72,10 +72,16 @@ test('recall waits for blur before painting a wrong answer and handles IME compo
   assert.ok(script.includes("panel.addEventListener('focusout'"));
 });
 
-test('course position is saved and restored after reload', () => {
-  assert.ok(script.includes("const COURSE_POSITION_KEY='bvt-menu18-last-position-v1'"));
-  assert.ok(script.includes('const savedPosition=readCoursePosition();'));
-  assert.ok(script.includes('if(savedPosition){choose(savedPosition.level);if(savedPosition.open)window.setTimeout(()=>open(savedPosition.lesson),0);}'));
+test('Menu 18 returns to the HSK level picker when leaving the menu instead of restoring an open lesson', () => {
+  assert.ok(script.includes('function resetCourseView(){'));
+  assert.ok(script.includes("active='1';activeLessonNumber=1;activeLessonData=null;vocabularyPage=0;currentRecall=RECALL;currentQuiz=QUIZ;"));
+  assert.ok(script.includes("levelBox.hidden=false;list.hidden=true;list.innerHTML='';lesson.hidden=true;lesson.innerHTML='';"));
+  assert.ok(!script.includes('function saveCoursePosition'));
+  assert.ok(!script.includes('function readCoursePosition'));
+  assert.ok(!script.includes('savedPosition'));
+  assert.ok(script.includes("window.localStorage.removeItem('bvt-menu18-last-position-v1')"));
+  assert.ok(script.includes("if(tabButton&&tabButton.dataset.tab!=='hsk-course'&&!returningFromLessonWriting)resetCourseView();"));
+  assert.ok(script.includes("const returningFromLessonWriting=!!(tabButton&&tabButton.dataset.tab==='write'&&writingReturnButton&&!writingReturnButton.hidden);"));
 });
 
 test('returning to the lesson list hides the writing return button and scrolls to the top', () => {

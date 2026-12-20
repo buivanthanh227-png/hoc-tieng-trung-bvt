@@ -63,7 +63,7 @@
           "title": "专用名量词",
           "note": "Lượng từ chuyên dụng đi với một nhóm danh từ cụ thể theo hình dạng, loại hoặc đơn vị quen thuộc (张 cho vật mỏng, 条 cho vật dài, 本 cho sách, 打 cho tá). Không dùng tùy ý với danh từ khác.",
           "zh": "一打啤酒放在桌上。",
-          "py": "yì dǎ pí jiǔ fàng zài zhuō shàng 。",
+          "py": "yì dá pí jiǔ fàng zài zhuō shàng 。",
           "vi": "Một tá bia được đặt trên bàn.",
           "titlePinyin": "zhuān yòng míng liàng cí"
         },
@@ -81,7 +81,7 @@
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "Chúng tôi đã đến Bắc Kinh ba lần.",
-          "titlePinyin": "dòng liàng cí   chǎng / dùn / tàng"
+          "titlePinyin": "dòng liàng cí chǎng / dùn / tàng"
         },
         {
           "title": "十分/更加/稍/稍微/尤其/多么",
@@ -3048,7 +3048,7 @@
             [
               "小周",
               "如果双方说不清楚呢？",
-              "rú guǒ shuāng fāng shuō bù qīng chǔ ne ？",
+              "rú guǒ shuāng fāng shuō bu qīng chǔ ne ？",
               "Nếu hai bên nói không rõ thì sao?"
             ],
             [
@@ -4400,7 +4400,7 @@
           "zh": "完成也得完成，不完成也得完成。",
           "py": "wán chéng yě děi wán chéng ， bù wán chéng yě děi wán chéng 。",
           "vi": "Hoàn thành cũng phải hoàn thành, không hoàn thành cũng phải hoàn thành.",
-          "titlePinyin": "X yě dé X， bù X yě dé X"
+          "titlePinyin": "X yě děi X， bù X yě děi X"
         },
         {
           "title": "X就是了",
@@ -4442,9 +4442,9 @@
           "title": "说什么/怎么也得X",
           "note": "Đây là quan hệ nhượng bộ: mệnh đề đầu nêu trở ngại hoặc điều trái dự đoán, mệnh đề sau nêu kết quả không bị ngăn cản.",
           "zh": "说什么也得按时交。",
-          "py": "shuō shén me yě dé àn shí jiāo 。",
+          "py": "shuō shén me yě děi àn shí jiāo 。",
           "vi": "Nói thế nào cũng phải nộp đúng hạn.",
-          "titlePinyin": "shuō shén me / zěn me yě dé X"
+          "titlePinyin": "shuō shén me / zěn me yě děi X"
         },
         {
           "title": "X就X（点儿）吧",
@@ -5138,10 +5138,10 @@
           "title": "动词+得/不+了",
           "note": "得了/不了 đứng sau động từ để biểu thị khả năng hoặc không có khả năng hoàn thành hành động trong điều kiện nhất định.",
           "zh": "今天的工作做得完。",
-          "py": "jīn tiān de gōng zuò zuò dé wán 。",
+          "py": "jīn tiān de gōng zuò zuò de wán 。",
           "vi": "Công việc hôm nay làm xong được.",
           "notePinyin": "",
-          "titlePinyin": "dòng cí + dé / bù + le"
+          "titlePinyin": "dòng cí + de / bù + le"
         },
         {
           "title": "难道……吗/疑问代词反问",
@@ -5867,7 +5867,7 @@
           "title": "兼语句表爱憎",
           "note": "Câu kiêm ngữ có động từ biểu thị tình cảm/đánh giá; danh từ sau động từ thứ nhất đồng thời là chủ thể của động từ tiếp theo.",
           "zh": "老师表扬小李回答得好。",
-          "py": "lǎo shī biǎo yáng xiǎo lǐ huí dá dé hǎo 。",
+          "py": "lǎo shī biǎo yáng xiǎo lǐ huí dá de hǎo 。",
           "vi": "Thầy giáo khen Tiểu Lý trả lời tốt.",
           "notePinyin": "",
           "titlePinyin": "jiān yǔ jù biǎo ài zēng"
@@ -9525,7 +9525,7 @@
           "title": "专用名量词",
           "note": "Lượng từ đứng sau số từ và trước danh từ; chọn lượng từ theo hình dạng, đơn vị hoặc loại sự vật được đếm.",
           "zh": "一打啤酒放在桌上。",
-          "py": "yì dǎ pí jiǔ fàng zài zhuō shàng 。",
+          "py": "yì dá pí jiǔ fàng zài zhuō shàng 。",
           "vi": "Một tá bia được đặt trên bàn.",
           "titlePinyin": "zhuān yòng míng liàng cí"
         }
@@ -10210,7 +10210,7 @@
           "zh": "我们去过三趟北京。",
           "py": "wǒ men qù guò sān tàng běi jīng 。",
           "vi": "Chúng tôi đã đến Bắc Kinh ba lần.",
-          "titlePinyin": "dòng liàng cí   chǎng / dùn / tàng"
+          "titlePinyin": "dòng liàng cí chǎng / dùn / tàng"
         },
         {
           "title": "十分/更加/稍/稍微/尤其/多么",

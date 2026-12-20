@@ -38,14 +38,11 @@ test('HSK 5 has 15 ordered lessons, 1,600 unique vocabulary IDs and 70 unique gr
 });
 
 test('HSK 5 vocabulary matches the protected HSK 3.0 dictionary exactly', () => {
-  // 一致 is a lexicalised 一 word: the course keeps the verified yīzhì reading.
-  // The protected CTI snapshot must not be edited, so the course exception is explicit here.
-  const pinyinOverrides = new Map([['3351', 'yīzhì']]);
   for (const word of allWords) {
     const source = dictionaryById.get(String(word[0]));
     assert.ok(source, 'Missing HSK dictionary ID ' + word[0]);
     assert.equal(word[1], String(source.word).replace(/\d+$/, ''), 'Hanzi mismatch for ID ' + word[0]);
-    assert.equal(word[2], pinyinOverrides.get(String(word[0])) || source.pinyin, 'Pinyin mismatch for ID ' + word[0]);
+    assert.equal(word[2], source.pinyin, 'Pinyin mismatch for ID ' + word[0]);
     assert.match(source.levelName, /^五级/, 'Vocabulary ID ' + word[0] + ' is not primarily HSK 5');
   }
 });
@@ -189,11 +186,11 @@ test('Menu 18 loads the repaired HSK 5 data and packages it for Pages and offlin
   const deploy = read('.github/workflows/deploy-pages.yml');
   const html = read('index.html');
   assert.ok(runtime.includes("'5':{url:'./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a',total:1600}"));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-vocabulary-pagination-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
   assert.ok(sw.includes('data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a'));
   assert.ok(deploy.includes('data/hsk5-course-lessons.json'));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu18-remediation-20261220a'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu18-exit-reset-20261220a'));
 });
 
 test('HSK 1-4 protected course data keeps its audited counts', () => {
