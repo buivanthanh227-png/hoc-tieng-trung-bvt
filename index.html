@@ -4163,7 +4163,7 @@ function askDictionaryAi(row){
 }
 let strokeModalReturnFocus=null;
 function openStrokeModal(row,preferredChar=''){strokeModalReturnFocus=document.activeElement;activeStrokeRow=row;const chars=[...String(row[0]||'')].filter(ch=>/[\u3400-\u9fff]/.test(ch));activeStrokeChar=(preferredChar&&chars.includes(preferredChar)?preferredChar:chars[0])||String(row[0]||'')[0]||'汉';$('stroke-word-title').textContent=row[0]||'Luyện viết chữ Hán';$('stroke-word-detail').textContent=(row[2]?row[2]+' · ':'')+(row[3]||'');$('stroke-char-picker').innerHTML='';chars.forEach(ch=>{const b=document.createElement('button');b.type='button';b.className='stroke-char-button'+(ch===activeStrokeChar?' active':'');b.textContent=ch;b.addEventListener('click',()=>loadStrokeCharacter(ch));$('stroke-char-picker').appendChild(b);});$('stroke-modal').hidden=false;document.body.style.overflow='hidden';requestAnimationFrame(()=>document.querySelector('#stroke-modal .stroke-dialog [data-close-stroke]')?.focus());loadStrokeCharacter(activeStrokeChar);}
-function closeStrokeModal(){if(!$('stroke-modal').hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';try{strokeQuizWriter?.cancelQuiz?.();strokeModelWriter?.pauseAnimation?.();}catch(e){}strokeQuizWriter=null;strokeModelWriter=null;const restore=strokeModalReturnFocus;strokeModalReturnFocus=null;if(restore&&document.contains(restore))restore.focus({preventScroll:true});}}
+function closeStrokeModal(){if(!$('stroke-modal').hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';try{strokeQuizWriter?.cancelQuiz?.();strokeModelWriter?.pauseAnimation?.();}catch(e){}strokeQuizWriter=null;strokeModelWriter=null;unwatchStrokeWriterSize('stroke-model');unwatchStrokeWriterSize('stroke-quiz');const restore=strokeModalReturnFocus;strokeModalReturnFocus=null;if(restore&&document.contains(restore))restore.focus({preventScroll:true});}}
 document.querySelectorAll('[data-close-stroke]').forEach(el=>el.addEventListener('click',closeStrokeModal));document.addEventListener('keydown',e=>{const modal=$('stroke-modal');if(modal.hidden)return;if(e.key==='Escape'){e.preventDefault();closeStrokeModal();return;}if(e.key!=='Tab')return;const items=[...modal.querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')].filter(el=>el.getClientRects().length);const first=items[0],last=items[items.length-1];if(!first){e.preventDefault();return;}if(e.shiftKey&&(document.activeElement===first||!modal.contains(document.activeElement))){e.preventDefault();last.focus();}else if(!e.shiftKey&&(document.activeElement===last||!modal.contains(document.activeElement))){e.preventDefault();first.focus();}});
 function updateStrokePicker(ch){$('stroke-char-picker').querySelectorAll('.stroke-char-button').forEach(b=>b.classList.toggle('active',b.textContent===ch));}
 function strokeWriterOptions(stageId){
@@ -4176,12 +4176,50 @@ function strokeWriterOptions(stageId){
  const size=Math.min(width,height);
  return {width,height,padding:Math.max(3,Math.min(8,Math.round(size*.035))),renderer:'canvas'};
 }
-function loadStrokeCharacter(ch){activeStrokeChar=ch;updateStrokePicker(ch);window.updateStrokeRadicalInfo?.(ch);try{strokeModelWriter?.pauseAnimation?.();strokeQuizWriter?.cancelQuiz?.();}catch(_){}strokeModelWriter=null;strokeQuizWriter=null;$('stroke-model').innerHTML='';$('stroke-quiz').innerHTML='<span class="stroke-fallback-char">✍</span>';$('stroke-count').textContent='Đang tải dữ liệu thứ tự nét…';$('stroke-feedback').textContent='Bấm “Bắt đầu luyện” rồi viết theo thứ tự nét.';$('stroke-start-quiz').disabled=false;$('stroke-replay').disabled=false;
+// Keep HanziWriter's backing store equal to the stage's rendered size after reflow,
+// so pointer coordinates, drawn ink and stroke matching stay in one coordinate space.
+const strokeSizeWatchers=new Map();
+let strokeSizeSyncQueued=false;
+function syncStrokeWriterSize(stageId){
+ const entry=strokeSizeWatchers.get(stageId),writer=entry?.writer,el=$(stageId);
+ if(!writer||!el||!el.clientWidth||!el.clientHeight)return;
+ const options=strokeWriterOptions(stageId);
+ const canvas=el.querySelector('canvas');
+ if(canvas&&canvas.width===options.width&&canvas.height===options.height)return;
+ try{writer.updateDimensions({width:options.width,height:options.height,padding:options.padding});}catch(_){}
+}
+function queueStrokeWriterSizeSync(){
+ if(strokeSizeSyncQueued)return;
+ strokeSizeSyncQueued=true;
+ const run=()=>{strokeSizeSyncQueued=false;for(const stageId of [...strokeSizeWatchers.keys()])syncStrokeWriterSize(stageId);};
+ if(typeof requestAnimationFrame==='function')requestAnimationFrame(run);else setTimeout(run,0);
+}
+function watchStrokeWriterSize(stageId,writer){
+ unwatchStrokeWriterSize(stageId);
+ const el=$(stageId);if(!el||!writer)return;
+ let observer=null;
+ if(typeof ResizeObserver!=='undefined'){
+  observer=new ResizeObserver(queueStrokeWriterSizeSync);
+  observer.observe(el);
+ }
+ strokeSizeWatchers.set(stageId,{writer,observer});
+ queueStrokeWriterSizeSync();
+}
+function unwatchStrokeWriterSize(stageId){
+ const entry=strokeSizeWatchers.get(stageId);if(!entry)return;
+ try{entry.observer?.disconnect();}catch(_){}
+ strokeSizeWatchers.delete(stageId);
+}
+if(typeof window!=='undefined'){
+ window.addEventListener('resize',queueStrokeWriterSizeSync,{passive:true});
+ window.addEventListener('orientationchange',queueStrokeWriterSizeSync,{passive:true});
+}
+function loadStrokeCharacter(ch){activeStrokeChar=ch;updateStrokePicker(ch);window.updateStrokeRadicalInfo?.(ch);try{strokeModelWriter?.pauseAnimation?.();strokeQuizWriter?.cancelQuiz?.();}catch(_){}strokeModelWriter=null;strokeQuizWriter=null;unwatchStrokeWriterSize('stroke-model');unwatchStrokeWriterSize('stroke-quiz');$('stroke-model').innerHTML='';$('stroke-quiz').innerHTML='<span class="stroke-fallback-char">✍</span>';$('stroke-count').textContent='Đang tải dữ liệu thứ tự nét…';$('stroke-feedback').textContent='Bấm “Bắt đầu luyện” rồi viết theo thứ tự nét.';$('stroke-start-quiz').disabled=false;$('stroke-replay').disabled=false;
  if(typeof HanziWriter==='undefined'){$('stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('stroke-count').textContent='Không tải được thư viện nét. Hãy kiểm tra Internet hoặc mở Bishun.net.';$('stroke-feedback').innerHTML='Nguồn dự phòng: <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>';$('stroke-start-quiz').disabled=true;$('stroke-replay').disabled=true;return;}
- try{strokeModelWriter=HanziWriter.create('stroke-model',ch,{...strokeWriterOptions('stroke-model'),showOutline:true,strokeColor:'#b91c1c',outlineColor:'#cbd5e1',delayBetweenStrokes:360,delayBetweenLoops:3000,strokeAnimationSpeed:1.15,onLoadCharDataSuccess:data=>{$('stroke-count').textContent='Tổng số nét: '+(data.strokes?.length||'?')+'. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.';},onLoadCharDataError:()=>{$('stroke-count').textContent='Chưa có dữ liệu nét cho chữ này.';$('stroke-feedback').innerHTML='Hãy thử tra tại <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>';$('stroke-start-quiz').disabled=true;$('stroke-replay').disabled=true;}});strokeModelWriter.loopCharacterAnimation?.()||strokeModelWriter.animateCharacter();}
+ try{strokeModelWriter=HanziWriter.create('stroke-model',ch,{...strokeWriterOptions('stroke-model'),showOutline:true,strokeColor:'#b91c1c',outlineColor:'#cbd5e1',delayBetweenStrokes:360,delayBetweenLoops:3000,strokeAnimationSpeed:1.15,onLoadCharDataSuccess:data=>{$('stroke-count').textContent='Tổng số nét: '+(data.strokes?.length||'?')+'. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.';},onLoadCharDataError:()=>{$('stroke-count').textContent='Chưa có dữ liệu nét cho chữ này.';$('stroke-feedback').innerHTML='Hãy thử tra tại <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>';$('stroke-start-quiz').disabled=true;$('stroke-replay').disabled=true;}});watchStrokeWriterSize('stroke-model',strokeModelWriter);strokeModelWriter.loopCharacterAnimation?.()||strokeModelWriter.animateCharacter();}
  catch(err){$('stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('stroke-count').textContent='Không thể nạp nét cho chữ này.';$('stroke-feedback').innerHTML='Tham khảo <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>';}}
 $('stroke-replay').addEventListener('click',()=>{const writer=strokeModelWriter,ch=activeStrokeChar;if(!writer||writer._bvtRestarting)return;writer._bvtRestarting=true;writer.setCharacter(ch).then(()=>{if(strokeModelWriter===writer)writer.loopCharacterAnimation?.();}).catch(()=>{if(strokeModelWriter===writer)writer.animateCharacter?.();}).finally(()=>{writer._bvtRestarting=false;});});
-$('stroke-start-quiz').addEventListener('click',()=>{if(typeof HanziWriter==='undefined')return;$('stroke-quiz').innerHTML='';$('stroke-feedback').textContent='Đang chờ bạn viết nét…';try{strokeQuizWriter=HanziWriter.create('stroke-quiz',activeStrokeChar,{...strokeWriterOptions('stroke-quiz'),showCharacter:false,showOutline:false,showHintAfterMisses:2,strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,onLoadCharDataError:()=>{$('stroke-feedback').textContent='Không có dữ liệu luyện viết cho chữ này. Hãy thử Bishun.net.';$('stroke-start-quiz').disabled=true;}});strokeQuizWriter.quiz({showHintAfterMisses:2,onCorrectStroke:data=>{$('stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét.';},onMistake:data=>{$('stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Xem lại hoạt ảnh mẫu.';},onComplete:data=>{$('stroke-feedback').textContent='Hoàn thành chữ '+activeStrokeChar+'! Số lần viết sai: '+data.totalMistakes+'. Bấm Bắt đầu luyện để thử lại.';$('stroke-start-quiz').textContent='↻ Luyện lại';}});}catch(e){$('stroke-feedback').textContent='Không thể bắt đầu bài luyện cho chữ này.';}});
+$('stroke-start-quiz').addEventListener('click',()=>{if(typeof HanziWriter==='undefined')return;$('stroke-quiz').innerHTML='';$('stroke-feedback').textContent='Đang chờ bạn viết nét…';try{strokeQuizWriter=HanziWriter.create('stroke-quiz',activeStrokeChar,{...strokeWriterOptions('stroke-quiz'),showCharacter:false,showOutline:false,showHintAfterMisses:2,strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,onLoadCharDataError:()=>{$('stroke-feedback').textContent='Không có dữ liệu luyện viết cho chữ này. Hãy thử Bishun.net.';$('stroke-start-quiz').disabled=true;}});watchStrokeWriterSize('stroke-quiz',strokeQuizWriter);strokeQuizWriter.quiz({showHintAfterMisses:2,onCorrectStroke:data=>{$('stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét.';},onMistake:data=>{$('stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Xem lại hoạt ảnh mẫu.';},onComplete:data=>{$('stroke-feedback').textContent='Hoàn thành chữ '+activeStrokeChar+'! Số lần viết sai: '+data.totalMistakes+'. Bấm Bắt đầu luyện để thử lại.';$('stroke-start-quiz').textContent='↻ Luyện lại';}});}catch(e){$('stroke-feedback').textContent='Không thể bắt đầu bài luyện cho chữ này.';}});
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400);}
 function entryForWord(word){return dictionary.find(r=>r[0]===word||r[1]===word)||null;}
 window.__BVTMenu18OpenWriting=function(word){const values=Array.isArray(word)?word:[word];const raw=values.map(value=>String(value||'').trim()).filter(Boolean);const chars=[...new Set([...raw.join('')].filter(ch=>/[\u3400-\u9fff]/.test(ch)))];if(!chars.length){if(typeof toast==='function')toast('Không tìm thấy chữ Hán để luyện viết.');return;}const joined=chars.join('');const row=(raw.length===1?entryForWord(raw[0]):null)||[joined,joined,'Luyện viết',raw.length>1?'Các chữ cần luyện trong bài':'',''];openStrokeModal(row);if(raw.length>1){const title=document.getElementById('stroke-word-title');if(title)title.textContent='Luyện viết '+chars.length+' chữ của bài';}};
@@ -5022,7 +5060,7 @@ function preparePracticeWriting(){
  traceChar=practiceTraceChar;clearCanvas();loadPracticeStrokeCharacter(practiceTraceChar);
 }
 function loadPracticeStrokeCharacter(ch){
- try{practiceStrokeWriter?.pauseAnimation?.();}catch(_){}practiceStrokeWriter=null;$('practice-stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('practice-stroke-count').textContent='Đang tải dữ liệu thứ tự nét…';$('practice-stroke-replay').disabled=true;
+ try{practiceStrokeWriter?.pauseAnimation?.();}catch(_){}practiceStrokeWriter=null;unwatchStrokeWriterSize('practice-stroke-model');$('practice-stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('practice-stroke-count').textContent='Đang tải dữ liệu thứ tự nét…';$('practice-stroke-replay').disabled=true;
  if(typeof HanziWriter==='undefined'){$('practice-stroke-count').textContent='Không tải được thư viện nét. Có thể xem thứ tự nét trên Bishun.net.';$('practice-stroke-model').insertAdjacentHTML('beforeend','<p class="smallprint"><a target="_blank" rel="noreferrer" href="https://bishun.net/">Mở Bishun.net ↗</a></p>');return;}
  try{
   $('practice-stroke-model').innerHTML='';
@@ -5030,13 +5068,14 @@ function loadPracticeStrokeCharacter(ch){
    onLoadCharDataSuccess:data=>{$('practice-stroke-count').textContent='Chữ '+ch+' · '+(data.strokes?.length||'?')+' nét. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.';$('practice-stroke-replay').disabled=false;},
    onLoadCharDataError:()=>{$('practice-stroke-count').textContent='Nguồn nét không có dữ liệu cho chữ này hoặc đang mất kết nối.';$('practice-stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('practice-stroke-model').insertAdjacentHTML('beforeend','<p class="smallprint"><a target="_blank" rel="noreferrer" href="https://bishun.net/">Tra chữ này trên Bishun.net ↗</a></p>');$('practice-stroke-replay').disabled=true;}
   });
+  watchStrokeWriterSize('practice-stroke-model',practiceStrokeWriter);
   practiceStrokeWriter.loopCharacterAnimation?.()||practiceStrokeWriter.animateCharacter();
  }catch(err){$('practice-stroke-model').innerHTML=`<span class="stroke-fallback-char">${escapeHTML(ch)}</span>`;$('practice-stroke-count').textContent='Không thể tải nét mẫu; hãy thử Bishun.net.';$('practice-stroke-replay').disabled=true;}
 }
 $('practice-stroke-replay').addEventListener('click',()=>{const writer=practiceStrokeWriter,ch=practiceTraceChar;if(writer){if(writer._bvtRestarting)return;writer._bvtRestarting=true;writer.setCharacter(ch).then(()=>{if(practiceStrokeWriter===writer)writer.loopCharacterAnimation?.();}).catch(()=>{if(practiceStrokeWriter===writer)writer.animateCharacter?.();}).finally(()=>{writer._bvtRestarting=false;});}else{toast('Chưa có dữ liệu thứ tự nét cho chữ này.');}});
 function resetPracticeStrokeQuiz(){
  try{practiceStrokeQuizWriter?.cancelQuiz?.();}catch(e){}
- practiceStrokeQuizWriter=null;practiceStrokeCount=0;practiceStrokeMistakes=0;
+ practiceStrokeQuizWriter=null;unwatchStrokeWriterSize('practice-stroke-quiz');practiceStrokeCount=0;practiceStrokeMistakes=0;
  $('practice-grade-strokes').disabled=false;$('practice-stroke-quiz').hidden=false;
  $('practice-stroke-quiz').innerHTML='<span class="stroke-fallback-char">✍</span>';
  $('practice-free-wrap').hidden=true;$('practice-free-write').hidden=true;
@@ -5060,6 +5099,7 @@ function startPracticeStrokeQuiz(){
    onLoadCharDataSuccess:data=>{practiceStrokeCount=data.strokes?.length||0;$('practice-stroke-feedback').textContent='Chữ '+practiceTraceChar+' có '+practiceStrokeCount+' nét. Hãy viết theo thứ tự mẫu.';},
    onLoadCharDataError:()=>{$('practice-stroke-feedback').textContent='Không có dữ liệu luyện viết cho chữ này. Hãy thử chữ khác hoặc tra Bishun.net.';$('practice-grade-strokes').disabled=true;}
   });
+  watchStrokeWriterSize('practice-stroke-quiz',practiceStrokeQuizWriter);
   practiceStrokeQuizWriter.quiz({showHintAfterMisses:2,
    onCorrectStroke:data=>{$('practice-stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét. Số lần sai: '+practiceStrokeMistakes+'.';},
    onMistake:data=>{practiceStrokeMistakes++;$('practice-stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Số lần viết sai: '+practiceStrokeMistakes+'. Hãy thử lại theo mẫu.';},

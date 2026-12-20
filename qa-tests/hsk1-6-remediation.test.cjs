@@ -299,3 +299,54 @@ test('HanziWriter drawing surface exactly matches the rendered stage on touch de
   assert.ok(!stageRule.includes('calc(100% - 28px)'), 'Canvas must not be shrunk inside the pointer hit area');
   assert.ok(html.includes('#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none'));
 });;
+
+test('HanziWriter size sync updates the backing store after a stage reflow', () => {
+  const optStart = html.indexOf('function strokeWriterOptions(stageId){');
+  const syncStart = html.indexOf('function syncStrokeWriterSize(stageId){');
+  assert.ok(optStart >= 0 && syncStart > optStart, 'Stroke size sync helper must exist');
+  const optionsFn = html.slice(optStart, html.indexOf('\n}', optStart) + 2);
+  const syncFn = html.slice(syncStart, html.indexOf('\n}', syncStart) + 2);
+  const stage = {clientWidth: 195, clientHeight: 195, getBoundingClientRect(){return {width:195,height:195};}, querySelector(){return {width:233,height:233};}};
+  const calls = [];
+  const writer = {updateDimensions(options){calls.push(options);}};
+  const sandbox = {$(){return stage;}, strokeSizeWatchers: new Map([['stroke-quiz',{writer}]])};
+  vm.runInNewContext(optionsFn + '\n' + syncFn + '\nsyncStrokeWriterSize("stroke-quiz");', sandbox);
+  assert.equal(calls.length, 1, 'Resize must call HanziWriter.updateDimensions');
+  assert.equal(calls[0].width, 195);
+  assert.equal(calls[0].height, 195);
+  assert.ok(calls[0].padding >= 3 && calls[0].padding <= 8);
+});
+
+test('HanziWriter size sync is a no-op when the canvas already matches the stage', () => {
+  const optStart = html.indexOf('function strokeWriterOptions(stageId){');
+  const syncStart = html.indexOf('function syncStrokeWriterSize(stageId){');
+  const optionsFn = html.slice(optStart, html.indexOf('\n}', optStart) + 2);
+  const syncFn = html.slice(syncStart, html.indexOf('\n}', syncStart) + 2);
+  const calls = [];
+  const writer = {updateDimensions(options){calls.push(options);}};
+  for (const stage of [
+    {clientWidth: 233, clientHeight: 233, getBoundingClientRect(){return {width:233,height:233};}, querySelector(){return {width:233,height:233};}},
+    {clientWidth: 0, clientHeight: 0, getBoundingClientRect(){return {width:0,height:0};}, querySelector(){return null;}},
+  ]) {
+    vm.runInNewContext(optionsFn + '\n' + syncFn + '\nsyncStrokeWriterSize("stroke-quiz");', {$(){return stage;}, strokeSizeWatchers: new Map([['stroke-quiz',{writer}]])});
+  }
+  assert.equal(calls.length, 0, 'Sync must not resize an already matching or hidden stage');
+});
+
+test('All HanziWriter stages are watched once and released on teardown', () => {
+  for (const stageId of ['stroke-model', 'stroke-quiz', 'practice-stroke-model', 'practice-stroke-quiz']) {
+    assert.ok(html.includes(`watchStrokeWriterSize('${stageId}'`), `Missing size watcher for ${stageId}`);
+  }
+  for (const stageId of ['stroke-model', 'stroke-quiz', 'practice-stroke-model', 'practice-stroke-quiz']) {
+    assert.ok(html.includes(`unwatchStrokeWriterSize('${stageId}')`), `Missing watcher cleanup for ${stageId}`);
+  }
+  const watchStart = html.indexOf('function watchStrokeWriterSize(stageId,writer){');
+  const watchEnd = html.indexOf('\n}', watchStart) + 2;
+  const watchFn = html.slice(watchStart, watchEnd);
+  assert.ok(watchFn.includes('unwatchStrokeWriterSize(stageId)'), 'Watching a stage must release its previous observer');
+  assert.ok(watchFn.includes('new ResizeObserver(queueStrokeWriterSizeSync)'));
+  assert.ok(html.includes('writer.updateDimensions({width:options.width,height:options.height,padding:options.padding})'));
+  assert.ok(html.includes("window.addEventListener('resize',queueStrokeWriterSizeSync"));
+  assert.ok(html.includes("window.addEventListener('orientationchange',queueStrokeWriterSizeSync"));
+});
+
