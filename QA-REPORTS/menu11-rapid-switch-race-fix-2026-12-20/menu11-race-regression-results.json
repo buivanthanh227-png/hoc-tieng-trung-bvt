@@ -1,0 +1,387 @@
+{
+  "issue": "MENU11-IND-001",
+  "title": "Rapid character switch race in Menu 1.1 stroke modal",
+  "severity": "P2",
+  "generatedAt": "2026-12-20T13:02:49+00:00",
+  "repository": "buivanthanh227-png/hoc-tieng-trung-bvt",
+  "head": "bed676145cc90be256803c617262cedfeaad4493",
+  "referencedCodeCommit": "95c35688d05a6610cc515e08facd10329e35cd48",
+  "appRelease": "V43.0",
+  "environment": {
+    "browser": "Chromium 156.0.8078.129 (/usr/bin/chromium)",
+    "automation": "Playwright Python 1.66.1",
+    "node": "v24.22.3",
+    "server": "python3 -m http.server (local static server)",
+    "serviceWorkers": "blocked to keep request interception deterministic",
+    "interception": "page.route on **/*.json, stroke codepoint delays and 404 responses injected per scenario"
+  },
+  "expectedStrokes": {
+    "丁": 2,
+    "青": 8,
+    "县": 7,
+    "縣": 16,
+    "吃": 6,
+    "喫": 12,
+    "鹟": 15,
+    "鶲": 21,
+    "牂": 10,
+    "𠈌": 8
+  },
+  "beforeFix": {
+    "passed": 2,
+    "failed": 4,
+    "results": [
+      {
+        "scenario": "Test 1 - delayed old request (丁 1600ms, switch to 縣)",
+        "status": "FAIL",
+        "failedChecks": [
+          "stroke count is 16",
+          "no stale stroke-count write after selection"
+        ],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 2. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 2 - rapid chain 丁→青→县→縣→丁 with varied delays",
+        "status": "FAIL",
+        "failedChecks": [
+          "stroke count is 2",
+          "no stale stroke-count write after final selection"
+        ],
+        "active": "丁",
+        "writerChar": "丁",
+        "countText": "Tổng số nét: 8. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 3 - old request fails with 404 after switching to 縣",
+        "status": "FAIL",
+        "failedChecks": [
+          "stroke count is 16",
+          "no stale stroke-count write after selection"
+        ],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 2. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 4 - repeated rapid switching including cached characters",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 5 - character without data (丒) after rapid switching",
+        "status": "FAIL",
+        "failedChecks": [
+          "missing-data message shown",
+          "no previous character stroke count remains"
+        ],
+        "active": "丒",
+        "writerChar": "丒",
+        "countText": "Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": true,
+        "replayDisabled": true,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 6 - normal stroke counts for 10 characters",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": null,
+        "writerChar": null,
+        "countText": null,
+        "startDisabled": null,
+        "replayDisabled": null,
+        "canvases": null,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": {
+          "丁": {
+            "expected": 2,
+            "actual": 2,
+            "writerChar": "丁",
+            "canvases": 1
+          },
+          "青": {
+            "expected": 8,
+            "actual": 8,
+            "writerChar": "青",
+            "canvases": 1
+          },
+          "县": {
+            "expected": 7,
+            "actual": 7,
+            "writerChar": "县",
+            "canvases": 1
+          },
+          "縣": {
+            "expected": 16,
+            "actual": 16,
+            "writerChar": "縣",
+            "canvases": 1
+          },
+          "吃": {
+            "expected": 6,
+            "actual": 6,
+            "writerChar": "吃",
+            "canvases": 1
+          },
+          "喫": {
+            "expected": 12,
+            "actual": 12,
+            "writerChar": "喫",
+            "canvases": 1
+          },
+          "鹟": {
+            "expected": 15,
+            "actual": 15,
+            "writerChar": "鹟",
+            "canvases": 1
+          },
+          "鶲": {
+            "expected": 21,
+            "actual": 21,
+            "writerChar": "鶲",
+            "canvases": 1
+          },
+          "牂": {
+            "expected": 10,
+            "actual": 10,
+            "writerChar": "牂",
+            "canvases": 1
+          },
+          "𠈌": {
+            "expected": 8,
+            "actual": 8,
+            "writerChar": "𠈌",
+            "canvases": 1
+          }
+        }
+      }
+    ]
+  },
+  "afterFix": {
+    "passed": 6,
+    "failed": 0,
+    "results": [
+      {
+        "scenario": "Test 1 - delayed old request (丁 1600ms, switch to 縣)",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 2 - rapid chain 丁→青→县→縣→丁 with varied delays",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "丁",
+        "writerChar": "丁",
+        "countText": "Tổng số nét: 2. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 3 - old request fails with 404 after switching to 縣",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 4 - repeated rapid switching including cached characters",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "縣",
+        "writerChar": "縣",
+        "countText": "Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.",
+        "startDisabled": false,
+        "replayDisabled": false,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 5 - character without data (丒) after rapid switching",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": "丒",
+        "writerChar": "丒",
+        "countText": "Chưa có dữ liệu nét cho chữ này.",
+        "startDisabled": true,
+        "replayDisabled": true,
+        "canvases": 1,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": null
+      },
+      {
+        "scenario": "Test 6 - normal stroke counts for 10 characters",
+        "status": "PASS",
+        "failedChecks": [],
+        "active": null,
+        "writerChar": null,
+        "countText": null,
+        "startDisabled": null,
+        "replayDisabled": null,
+        "canvases": null,
+        "unhandled": [],
+        "pageErrors": [],
+        "observed": {
+          "丁": {
+            "expected": 2,
+            "actual": 2,
+            "writerChar": "丁",
+            "canvases": 1
+          },
+          "青": {
+            "expected": 8,
+            "actual": 8,
+            "writerChar": "青",
+            "canvases": 1
+          },
+          "县": {
+            "expected": 7,
+            "actual": 7,
+            "writerChar": "县",
+            "canvases": 1
+          },
+          "縣": {
+            "expected": 16,
+            "actual": 16,
+            "writerChar": "縣",
+            "canvases": 1
+          },
+          "吃": {
+            "expected": 6,
+            "actual": 6,
+            "writerChar": "吃",
+            "canvases": 1
+          },
+          "喫": {
+            "expected": 12,
+            "actual": 12,
+            "writerChar": "喫",
+            "canvases": 1
+          },
+          "鹟": {
+            "expected": 15,
+            "actual": 15,
+            "writerChar": "鹟",
+            "canvases": 1
+          },
+          "鶲": {
+            "expected": 21,
+            "actual": 21,
+            "writerChar": "鶲",
+            "canvases": 1
+          },
+          "牂": {
+            "expected": 10,
+            "actual": 10,
+            "writerChar": "牂",
+            "canvases": 1
+          },
+          "𠈌": {
+            "expected": 8,
+            "actual": 8,
+            "writerChar": "𠈌",
+            "canvases": 1
+          }
+        }
+      }
+    ]
+  },
+  "totals": {
+    "beforeFixPass": 2,
+    "beforeFixFail": 4,
+    "afterFixPass": 6,
+    "afterFixFail": 0
+  },
+  "reproducibilityRun1": {
+    "passed": 6,
+    "failed": 0,
+    "scenarios": [
+      {
+        "scenario": "Test 1 - delayed old request (丁 1600ms, switch to 縣)",
+        "status": "PASS",
+        "failedChecks": []
+      },
+      {
+        "scenario": "Test 2 - rapid chain 丁→青→县→縣→丁 with varied delays",
+        "status": "PASS",
+        "failedChecks": []
+      },
+      {
+        "scenario": "Test 3 - old request fails with 404 after switching to 縣",
+        "status": "PASS",
+        "failedChecks": []
+      },
+      {
+        "scenario": "Test 4 - repeated rapid switching including cached characters",
+        "status": "PASS",
+        "failedChecks": []
+      },
+      {
+        "scenario": "Test 5 - character without data (丒) after rapid switching",
+        "status": "PASS",
+        "failedChecks": []
+      },
+      {
+        "scenario": "Test 6 - normal stroke counts for 10 characters",
+        "status": "PASS",
+        "failedChecks": []
+      }
+    ]
+  },
+  "reproducibilityNote": "Repeated after-fix runs all yielded 6/6 PASS / 0 FAIL (three consecutive runs verified)."
+}

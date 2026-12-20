@@ -1,0 +1,7 @@
+scenario,status_before_fix,failed_checks_before_fix,status_after_fix,failed_checks_after_fix,active_after_fix,writer_after_fix,stroke_count_after_fix,canvas_count_after_fix
+"Test 1 - delayed old request (丁 1600ms, switch to 縣)",FAIL,stroke count is 16; no stale stroke-count write after selection,PASS,,縣,縣,Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.,1
+Test 2 - rapid chain 丁→青→县→縣→丁 with varied delays,FAIL,stroke count is 2; no stale stroke-count write after final selection,PASS,,丁,丁,Tổng số nét: 2. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.,1
+Test 3 - old request fails with 404 after switching to 縣,FAIL,stroke count is 16; no stale stroke-count write after selection,PASS,,縣,縣,Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.,1
+Test 4 - repeated rapid switching including cached characters,PASS,,PASS,,縣,縣,Tổng số nét: 16. Tự động chạy lại sau 3 giây; bấm nút bên dưới để chạy lại từ đầu.,1
+Test 5 - character without data (丒) after rapid switching,FAIL,missing-data message shown; no previous character stroke count remains,PASS,,丒,丒,Chưa có dữ liệu nét cho chữ này.,1
+Test 6 - normal stroke counts for 10 characters,PASS,,PASS,,,,,

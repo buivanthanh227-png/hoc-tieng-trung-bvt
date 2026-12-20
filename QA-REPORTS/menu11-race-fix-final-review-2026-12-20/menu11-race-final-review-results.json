@@ -1,0 +1,80 @@
+{
+  "issue": "MENU11-IND-001",
+  "title": "Final Code Review: Menu 1.1 rapid character switch race condition fix",
+  "severity": "P2",
+  "repository": "buivanthanh227-png/hoc-tieng-trung-bvt",
+  "branch": "main",
+  "head": "bed676145cc90be256803c617262cedfeaad4493",
+  "referencedCodeCommit": "95c35688d05a6610cc515e08facd10329e35cd48",
+  "appRelease": "V43.0",
+  "reviewType": "read-only",
+  "reviewedAt": "2026-12-20",
+  "reviewer": "OpenHands agent",
+  "gitStatus": {
+    "modified": ["index.html"],
+    "untracked": [
+      "QA-REPORTS/menu11-rapid-switch-race-fix-2026-12-20/MENU11-RACE-FIX-REPORT.md",
+      "QA-REPORTS/menu11-rapid-switch-race-fix-2026-12-20/menu11-race-browser-check.py",
+      "QA-REPORTS/menu11-rapid-switch-race-fix-2026-12-20/menu11-race-regression-results.json",
+      "QA-REPORTS/menu11-rapid-switch-race-fix-2026-12-20/menu11-race-test-results.csv",
+      "qa-tests/menu11-stroke-race.test.cjs",
+      "QA-REPORTS/menu11-race-fix-final-review-2026-12-20/MENU11-RACE-FINAL-CODE-REVIEW.md",
+      "QA-REPORTS/menu11-race-fix-final-review-2026-12-20/menu11-race-final-review-results.json"
+    ],
+    "existingAuditDirsUnchanged": true,
+    "filesOutsideScope": []
+  },
+  "codeReviewChecks": {
+    "selectionTokenIncrementedEachChange": true,
+    "callbackUsesCorrespondingToken": true,
+    "staleCallbackBlockedFromDOM": true,
+    "currentWriterCheckPlacedCorrectly": true,
+    "newWriterRegisteredConsistently": true,
+    "oldErrorCallbackDoesNotOverrideNewError": true,
+    "allFourQuizCallbacksGuarded": true,
+    "NoOtherAsyncCallbackOverwritesUI": true,
+    "OldWriterDoesNotInvalidateNewWriter": true,
+    "NoLockedOrUnlockedButtonStateIssue": true
+  },
+  "scenarioChecks": {
+    "switchWhileOldRequestPending": true,
+    "switchWhileOldWriterInitializing": true,
+    "switchWhileQuizRunning": true,
+    "oldRequestReturns404or500": true,
+    "selectNoDataCharacterAfterRapidSwitch": true,
+    "reselectCachedCharacter": true
+  },
+  "qualityGateResults": {
+    "nodeTestSuite": { "total": 498, "passed": 498, "failed": 0 },
+    "nodeCheckInlineScript": true,
+    "gitDiffCheck": true,
+    "newJsErrorsOrUnhandledRejections": false
+  },
+  "regressionHarnessResults": {
+    "beforeFix": { "passed": 2, "failed": 4, "totalScenarios": 6 },
+    "afterFix": { "passed": 6, "failed": 0, "totalScenarios": 6 },
+    "reproducibilityRunsAllSixPass": true,
+    "totalChecks": 73,
+    "failedChecksBefore": 8,
+    "failedChecksAfter": 0
+  },
+  "scopeCompliance": {
+    "noHsKDataChanged": true,
+    "noStrokeLoaderChanged": true,
+    "noServiceWorkerChanged": true,
+    "noCacheChanged": true,
+    "noMenu12Changed": true,
+    "noMenu13Changed": true,
+    "noOtherMenusChanged": true,
+    "versionUnchangedV43": true,
+    "noJsonDataChanged": true
+  },
+  "conclusion": "A. READY_FOR_COMMIT",
+  "summary": "Không phát hiện vấn đề kỹ thuật cần khắc phục. Sửa lỗi race condition Menu 1.1 bằng selection token + guard writer hiện hành cho tất cả callback. Tất cả kiểm tra chất lượng và kịch bản hồi quy đạt yêu cầu. Working tree được bảo vệ, không stage/commit/push/deploy.",
+  "limitationsNotTested": [
+    "Thu muc QA-REPORTS/menu11-independent-audit-2026-12-20 khong ton tai trong ban checkout nay.",
+    "Chua kiem tra thiet ban thuc (iOS Safari, Android Chrome) va chua chay production.",
+    "HanziWriter 3.5.0 khong co API destroy(); writer cu duoc bo tat/huy bo canvas/vo hieu hoa callback, khong giai phong bo nho tuong minh.",
+    "Harness Playwright la cong ngoai repo, khong them vao qa-tests/*.test.cjs de tranh lam hong CI."
+  ]
+}
