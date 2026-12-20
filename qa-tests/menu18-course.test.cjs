@@ -400,7 +400,7 @@ test('Menu 18 shows no more than ten vocabulary words per page', () => {
   assert.ok(words.includes('data-vocab-page="-1"'));
   assert.ok(words.includes('data-vocab-page="1"'));
   assert.ok(words.includes('Math.ceil(d.words.length/10)'));
-  assert.ok(words.includes('Mỗi trang hiển thị tối đa 10 từ'));
+  assert.ok(!words.includes('Mỗi trang hiển thị tối đa 10 từ'));
   assert.ok(script.includes("const vocabPageButton=target.closest('[data-vocab-page]')"));
   assert.ok(script.includes('Math.ceil(total/10)'));
   assert.ok(script.includes("card.hidden=index<first||index>=last"));
