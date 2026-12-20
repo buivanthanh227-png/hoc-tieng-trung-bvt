@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-12-20",
+  "scope": {
+    "description": "Unique Han characters in data/cvdict-vi-2024-tones-122523.json (Menu 1.1 CVDICT)",
+    "totalUniqueHan": 14398,
+    "pickerSimplifiedScope": 10960,
+    "traditionalOnlyScope": 3416,
+    "astralScope": 22,
+    "hskCharacters": 3088
+  },
+  "before": {
+    "localValid": 3088,
+    "localValidPct": 21.45,
+    "cdnOnlyValid": 6356,
+    "cdnOnlyValidPct": 44.15,
+    "noDataBoth": 4954,
+    "noDataBothPct": 34.41,
+    "invalidJson": 0,
+    "networkTimeoutUnverified": 0
+  },
+  "after": {
+    "localValid": 9796,
+    "localValidPct": 68.04,
+    "cdnOnlyValid": 0,
+    "cdnOnlyValidPct": 0.0,
+    "noDataBoth": 4602,
+    "noDataBothPct": 31.96,
+    "invalidJson": 0,
+    "networkTimeoutUnverified": 0
+  },
+  "imported": {
+    "total": 6708,
+    "fromHanziWriterData": 6356,
+    "fromAnimCJK": 352,
+    "hskBaselineUnchanged": 3088
+  },
+  "coverage": {
+    "pickerSimplified": {
+      "total": 10960,
+      "local": 7642,
+      "missing": 3318
+    },
+    "traditionalOnly": {
+      "total": 3416,
+      "local": 2153,
+      "missing": 1263
+    },
+    "astral": {
+      "total": 22,
+      "local": 1,
+      "missing": 21
+    },
+    "hsk": {
+      "total": 3088,
+      "local": 3088,
+      "missing": 0
+    }
+  },
+  "missingBreakdown": {
+    "pickerSimplified": 3318,
+    "traditionalOnly": 1263,
+    "astral": 21,
+    "cdn404": 4602,
+    "networkTimeoutUnverified": 0
+  },
+  "sourceFiles": {
+    "cvdict": "data/cvdict-vi-2024-tones-122523.json",
+    "hsk": "data/hsk-3.0-cti-2026-12-05.json",
+    "strokeDir": "data/stroke-data/v2.0.1/",
+    "manifest": "data/stroke-data/v2.0.1/manifest.json"
+  },
+  "outputs": {
+    "menu11-stroke-final-all.csv": "812dc11afaadc7359f066699f537b190d48ad6d7ad1d69eb6befff86f4dd3e2f",
+    "menu11-stroke-final-missing.csv": "dce284f20fca782c620ba10add6568bc85e0d914d070c7e026502d8d57c7001f",
+    "menu11-stroke-final-imported.csv": "81541ee4189ce395d2b74210c7e246c98a53bb71ff2488419b4244f440ad1edc",
+    "menu11-stroke-final-missing.md": "6b27b09fa167c65f46624c6b7f50a793772b7e6a278842ef66efdb32109ce551"
+  }
+}

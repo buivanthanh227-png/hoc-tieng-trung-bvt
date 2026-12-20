@@ -1,0 +1,40 @@
+{
+  "verifiedAt": "2026-12-20T09:25:00Z",
+  "productionUrl": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/",
+  "version": "V43.0",
+  "codeCommit": "f92a6a3bf3bff64377843b8342ee53190436dcce",
+  "mergeCommit": "95c35688d05a6610cc515e08facd10329e35cd48",
+  "buildInfo": {
+    "git_sha": "95c35688d05a6610cc515e08facd10329e35cd48",
+    "version": "V43.0"
+  },
+  "deploymentWorkflow": {
+    "runId": 50606764207,
+    "name": "Build and deploy Học Tiếng Trung",
+    "conclusion": "success"
+  },
+  "checks": [
+    {"name": "build-info.json", "url": "/build-info.json", "result": "git_sha matches merge commit; version V43.0"},
+    {"name": "sw.js", "url": "/sw.js", "result": "CACHE_NAME hoc-trung-app-shell-v43-0-stroke-local-20261220b"},
+    {"name": "index.html loader token", "url": "/index.html", "result": "stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"},
+    {"name": "manifest.json", "url": "/data/stroke-data/v2.0.1/manifest.json", "result": "characterCount=9796, package=9444, animcjk=352, checksumsSha256=7a1d6dac72093e302644a149a5a554ae247de3a2742f0b7a26562ed351f6dd15"},
+    {"name": "丁 U+4E01", "url": "/data/stroke-data/v2.0.1/4E01.json", "httpStatus": 200, "strokes": 2},
+    {"name": "县 U+53BF", "url": "/data/stroke-data/v2.0.1/53BF.json", "httpStatus": 200, "strokes": 7},
+    {"name": "縣 U+7E23", "url": "/data/stroke-data/v2.0.1/7E23.json", "httpStatus": 200, "strokes": 16},
+    {"name": "牂 U+7242", "url": "/data/stroke-data/v2.0.1/7242.json", "httpStatus": 200, "strokes": 10},
+    {"name": "𠈌 U+2020C", "url": "/data/stroke-data/v2.0.1/2020C.json", "httpStatus": 200, "strokes": 8},
+    {"name": "吃 U+5403", "url": "/data/stroke-data/v2.0.1/5403.json", "httpStatus": 200, "strokes": 6},
+    {"name": "喫 U+55AB", "url": "/data/stroke-data/v2.0.1/55AB.json", "httpStatus": 200, "strokes": 12},
+    {"name": "丒 U+4E12", "url": "/data/stroke-data/v2.0.1/4E12.json", "httpStatus": 404, "expected": "missing; UI shows no-data state"}
+  ],
+  "uiSmokeTests": [
+    {"input": "丁青县", "observed": "Picker shows 丁 (Giản/Phồn), 青 (Giản/Phồn), 县 (Giản thể), 縣 (Phồn thể).", "result": "PASS"},
+    {"input": "丁青县", "action": "Select 縣", "observed": "Tổng số nét: 16; traditional button active.", "result": "PASS"},
+    {"input": "丒", "observed": "Chưa có dữ liệu nét cho chữ này. + Bishun.net link; start button disabled.", "result": "PASS"}
+  ],
+  "limitations": [
+    "Production UI smoke tests covered representative characters, not all 9,796 local files.",
+    "The headless browser lacks a CJK UI font; HTML labels render as tofu, but HanziWriter canvas strokes render correctly.",
+    "Offline reload was not verified in the headless harness; service-worker logic is covered by unit tests and the deployment workflow."
+  ]
+}

@@ -2,6 +2,15 @@
 
 Trang này là chỉ mục kết quả QA và cách chạy regression tests. Các báo cáo trong thư mục có ngày/phạm vi riêng; không tự động suy ra kết quả của một bản ghi lịch sử là trạng thái release hiện tại.
 
+## Menu 1.1 — mở rộng dữ liệu nét viết — 20/12/2026
+
+- Độ phủ nội bộ tăng từ **3.088/14.398 (21,45%)** lên **9.796/14.398 (68,04%)**; bổ sung 6.356 chữ từ `hanzi-writer-data@2.0.1` và 352 chữ từ AnimCJK.
+- UI dùng cả cột giản thể và phồn thể, nhận chữ astral, và hiển thị trạng thái thiếu dữ liệu rõ ràng.
+- `python3 tools/vendor_stroke_data.py --check` và `sha256sum -c` đạt cho 9.796 file; `node --test qa-tests/*.test.cjs` đạt **495/495**.
+- Merge commit [`95c3568`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/95c35688d05a6610cc515e08facd10329e35cd48); workflow deploy `50606764207` thành công; production xác nhận V43.0 và manifest 9.796 chữ.
+- [Báo cáo mở rộng](menu11-stroke-expansion-2026-12-20/MENU11-STROKE-EXPANSION-REPORT.md) · [Audit gốc](menu11-stroke-audit-2026-12-20/MENU11-STROKE-AUDIT-REPORT.md)
+- Còn **4.602 chữ** chưa có nguồn nét có giấy phép; danh sách đầy đủ trong `menu11-stroke-final-missing.csv` và `.md`.
+
 ## HSK 3.0 — tích hợp và giao diện duyệt gọn — 05/12/2026
 
 - Bộ kiểm thử Node.js 22.23.4: `node --test qa-tests/*.test.cjs` — **144 đạt, 0 lỗi**; có regression cho 10 từ/trang, bố cục Hán tự–Pinyin–nghĩa cùng hàng, nút tra cứu bên dưới và ba màu chữ riêng.

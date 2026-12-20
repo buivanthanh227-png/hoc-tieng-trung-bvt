@@ -1,0 +1,204 @@
+{
+  "audit": {
+    "title": "Kiểm toán độ bao phủ dữ liệu nét viết Menu 1.1",
+    "repository": "buivanthanh227-png/hoc-tieng-trung-bvt",
+    "branch": "main",
+    "commit": "136101d",
+    "app_version": "V43.0",
+    "production_url": "https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/",
+    "audited_at": "2026-12-20T08:57:47+00:00",
+    "mode": "READ-ONLY",
+    "dictionary_file": "data/cvdict-vi-2024-tones-122523.json",
+    "dictionary_sha256": "609abad4255fa2ead68fd2c099f89d14a61432d2bda2ee1c679ded1a0066d006",
+    "local_stroke_dir": "data/stroke-data/v2.0.1/",
+    "loader": "stroke-data-loader.js",
+    "loader_version": "2.0.1",
+    "hanzi_writer": "vendor/hanzi-writer-3.5.0.min.js",
+    "cdn": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/"
+  },
+  "scope": {
+    "unique_han_chars_total": 14398,
+    "definition": "Hợp của mọi codepoint thuộc Script=Han xuất hiện trong headword giản thể (row[0]) và phồn thể (row[1]) của CVDICT; không đếm trùng theo bản ghi.",
+    "dictionary_records": 122523,
+    "merged_rows_after_mergeRows": 122636,
+    "seed_rows_added_by_mergeRows": 113,
+    "seed_added_new_han_chars": 0,
+    "simplified_unique": 10982,
+    "traditional_unique": 11869,
+    "both_unique": 8453,
+    "simplified_only_unique": 2529,
+    "traditional_only_unique": 3416,
+    "astral_unique": 22,
+    "menu11_stroke_picker_eligible_unique": 10960,
+    "menu11_stroke_picker_definition": "Chữ thuộc row[0] (giản thể) và nằm trong BMP U+3400-U+9FFF, đúng regex /[\\u3400-\\u9fff]/ trong openStrokeModal."
+  },
+  "counts": {
+    "total": 14398,
+    "local_valid": 3088,
+    "cdn_only_valid": 6356,
+    "neither": 4954,
+    "invalid_json_or_strokes": 0,
+    "network_timeout_unverified": 0,
+    "other": 0,
+    "cdn_valid_total": 9444,
+    "cdn_http_200": 9444,
+    "cdn_http_404": 4954,
+    "local_files_validated": 3088,
+    "local_files_invalid": 0,
+    "cdn_package_files_validated": 9574,
+    "cdn_package_files_invalid": 0,
+    "local_directory_files_total": 3092,
+    "local_stroke_json_valid": 3088,
+    "local_auxiliary_files": [
+      "manifest.json",
+      "SHA256SUMS",
+      "ATTRIBUTION.txt",
+      "ARPHICPL.TXT"
+    ]
+  },
+  "percentages": {
+    "local_valid": 21.45,
+    "cdn_only_valid": 44.15,
+    "neither": 34.41,
+    "invalid": 0.0,
+    "network_unverified": 0.0,
+    "any_source": 65.59
+  },
+  "menu11_stroke_picker_subset": {
+    "total": 10960,
+    "local_valid": 3088,
+    "cdn_only_valid": 4231,
+    "neither": 3641,
+    "invalid": 0,
+    "network_unverified": 0,
+    "coverage_any_source": 66.78
+  },
+  "breakdown_by_headword_form": {
+    "simplified": {
+      "total": 10982,
+      "local": 3088,
+      "cdn_only": 4231,
+      "none": 3663,
+      "invalid": 0,
+      "unverified_network": 0
+    },
+    "traditional": {
+      "total": 11869,
+      "local": 2048,
+      "cdn_only": 5120,
+      "none": 4701,
+      "invalid": 0,
+      "unverified_network": 0
+    },
+    "both": {
+      "total": 8453,
+      "local": 2048,
+      "cdn_only": 2995,
+      "none": 3410,
+      "invalid": 0,
+      "unverified_network": 0
+    },
+    "simplified_only": {
+      "total": 2529,
+      "local": 1040,
+      "cdn_only": 1236,
+      "none": 253,
+      "invalid": 0,
+      "unverified_network": 0
+    },
+    "traditional_only": {
+      "total": 3416,
+      "local": 0,
+      "cdn_only": 2125,
+      "none": 1291,
+      "invalid": 0,
+      "unverified_network": 0
+    }
+  },
+  "breakdown_by_unicode_block": {
+    "total": {
+      "CJK Extension A (U+3400-U+4DBF)": 237,
+      "CJK Unified Ideographs (U+4E00-U+9FFF)": 14139,
+      "CJK Extension B-F / Compatibility Supplement (U+20000-U+2FA1F)": 22
+    },
+    "missing_both": {
+      "CJK Extension A (U+3400-U+4DBF)": 222,
+      "CJK Unified Ideographs (U+4E00-U+9FFF)": 4710,
+      "CJK Extension B-F / Compatibility Supplement (U+20000-U+2FA1F)": 22
+    }
+  },
+  "production_checks": [
+    {
+      "word": "我",
+      "char": "我",
+      "codepoint": "U+6211",
+      "expected": "local",
+      "observed": "Modal hiển thị hoạt ảnh, Tổng số nét: 7",
+      "result": "PASS"
+    },
+    {
+      "word": "斯",
+      "char": "斯",
+      "codepoint": "U+65AF",
+      "expected": "cdn_only",
+      "observed": "Modal hiển thị hoạt ảnh, Tổng số nét: 12",
+      "result": "PASS"
+    },
+    {
+      "word": "腘",
+      "char": "腘",
+      "codepoint": "U+8158",
+      "expected": "neither",
+      "observed": "“Chưa có dữ liệu nét cho chữ này.” + liên kết Bishun.net",
+      "result": "PASS"
+    },
+    {
+      "word": "县 / 縣",
+      "char": "县",
+      "codepoint": "U+53BF",
+      "expected": "local; 縣 U+7E23 not offered",
+      "observed": "Bộ chọn nét chỉ có 县, không có 縣; Tổng số nét: 7",
+      "result": "PASS (xác nhận giới hạn UI)"
+    }
+  ],
+  "evidence": {
+    "local_files_byte_identical_to_cdn_package": true,
+    "jsdelivr_sri_hashes_verified_for_package_files": 9574,
+    "jsdelivr_sri_hash_mismatches": 0,
+    "production_dictionary_sha256_matches_repository": true,
+    "production_sample_stroke_files_http_200": [
+      "6211.json",
+      "53BF.json"
+    ],
+    "production_sample_missing_stroke_file_http_404": [
+      "8158.json",
+      "9E5F.json"
+    ],
+    "cdn_full_http_check_non_local_chars": {
+      "checked": 11310,
+      "http_200_valid": 6356,
+      "http_404": 4954,
+      "network_errors": 0
+    },
+    "cdn_full_http_check_local_chars": {
+      "checked": 3088,
+      "http_200_valid": 3088,
+      "network_errors": 0
+    }
+  },
+  "status_definitions": {
+    "local_valid": "File data/stroke-data/v2.0.1/<CODEPOINT>.json tồn tại và vượt qua validate() của stroke-data-loader.js.",
+    "cdn_only_valid": "Không có file nội bộ; HTTP 200 từ jsDelivr và JSON vượt qua validate().",
+    "neither": "Không có file nội bộ; HTTP 404 từ jsDelivr; không có dữ liệu ở cả hai nguồn.",
+    "invalid_json_or_strokes": "Có dữ liệu nhưng JSON không đọc được hoặc không vượt qua validate().",
+    "network_timeout_unverified": "Không xác minh được do lỗi mạng/timeout sau khi retry."
+  },
+  "limitations": [
+    "Kiểm tra production bằng trình duyệt headless; một số ký tự Hán trong giao diện hiển thị thành ô vuông do font của môi trường kiểm tra, nhưng SVG hoạt ảnh nét và số nét vẫn hiển thị đúng.",
+    "Chưa kiểm tra thủ công từng chữ trong 14.398 chữ trên thiết bị thật; toàn bộ dữ liệu được kiểm tra tự động, còn UI production chỉ kiểm tra 4 trường hợp đại diện.",
+    "Kết quả CDN phản ánh thời điểm kiểm toán 2026-12-20; CDN có thể thay đổi theo thời gian.",
+    "Không kết luận thiếu dữ liệu chỉ từ danh sách file: toàn bộ 11.310 chữ không có nội bộ đã được gọi HTTP trực tiếp; 6.356 trả 200 và 4.954 trả 404.",
+    "Chữ ngoài BMP (22 codepoint) không được regex /[\\u3400-\\u9fff]/ của Menu 1.1 đưa vào bộ chọn nét, nên không thể luyện viết trong UI hiện tại dù có dữ liệu hay không.",
+    "Menu 1.1 chỉ đưa row[0] (giản thể) vào bộ chọn nét; chữ chỉ có ở row[1] (phồn thể) không được luyện viết trong modal hiện tại."
+  ]
+}
