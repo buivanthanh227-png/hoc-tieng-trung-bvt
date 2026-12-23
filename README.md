@@ -194,6 +194,7 @@ Metadata của kho ghi `completedItems: 592` trên `totalItems: 593`. Cần xác
 - Tổng cộng 593 cấu trúc: HSK 1 — 70; HSK 2 — 78; HSK 3 — 96; HSK 4 — 95; HSK 5 — 70; HSK 6 — 50; HSK 7–9 — 134.
 - CTI không cung cấp bản dịch tiếng Việt cho các cấu trúc này trong dữ liệu nguồn; phần giải thích tiếng Việt là nội dung biên soạn bổ sung, không phải nguyên văn của CTI.
 - Chi tiết nguồn và quy tắc phân nhóm: [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
+- Nguồn: đề cương HSK 3.0 do CTI công bố (phát hành 11/2025, áp dụng 07/2026). Danh mục, cấu trúc và ví dụ tiếng Trung được giữ nguyên từ bảng ngữ pháp; bản dữ liệu hiện có giải thích tiếng Việt cho từng cấu trúc (trường `grammarVi`) và bản dịch tiếng Việt cho từng câu ví dụ. [Mở đề cương CTI (PDF)](https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf).
 
 ### Dữ liệu giáo trình
 
