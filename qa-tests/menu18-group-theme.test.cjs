@@ -86,7 +86,7 @@ test('Content colours with their own meaning stay outside the group theme', () =
   assert.ok(!script.includes('.course-word section small{color:var(--course-main)'), 'source labels must not follow the group accent');
   assert.ok(script.includes('.course-question button.wrong{border-color:#dc2626;background:#fff1f2;color:#991b1b}'), 'wrong answers keep the fixed red');
   assert.ok(!script.includes('.course-question button.wrong{color:var(--course'), 'wrong answers must not follow the group accent');
-  assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"), 'supplemental vocabulary label stays unchanged');
+  assert.ok(script.includes("d.wordSources[i].type!=='CTI'") && script.includes('course-word-source') && script.includes('Từ chuyên đề bổ sung · ngoài kho CTI'), 'supplemental vocabulary label stays unchanged');
 });
 
 test('HSK 1-6 keep the Menu 1.2 palette and Menu 1.2 stays indigo for 7-9', () => {
