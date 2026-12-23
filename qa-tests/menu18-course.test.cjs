@@ -35,7 +35,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -132,7 +132,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
