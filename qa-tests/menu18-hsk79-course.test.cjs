@@ -111,7 +111,7 @@ test('HSK 7-9 group buttons, neutral labels and word provenance are rendered', (
   assert.ok(read('README.md').includes('không phải ba cấp độ HSK chính thức độc lập'), 'the HSK 7-9 pedagogical context remains documented in README');
   assert.ok(!script.includes('Giai đoạn '), 'phase headings are replaced by three separate levels');
   assert.ok(script.includes("const rawLevel=String(d.level||active),level=Number(rawLevel),label=courseGroupLabel(active),display=lessonDisplay(d.n);"));
-  assert.ok(script.includes("d.wordSources[i].type!=='CTI'?'Từ chuyên đề bổ sung · ngoài kho CTI'"));
+  assert.ok(script.includes("d.wordSources[i].type!=='CTI'") && script.includes('course-word-source') && script.includes('Từ chuyên đề bổ sung · ngoài kho CTI'));
 });
 
 test('C1, C2 and C3 summaries match the grammar and exercises in each 15-lesson range', () => {
@@ -159,8 +159,8 @@ test('Menu 18 level buttons reuse the Menu 1.2 solid palette with white text', (
 });
 
 test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
   assert.ok(sw.includes("'./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261220-remediation-a'"));
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
@@ -345,7 +345,7 @@ test('Every HSK 7-9 group opens its first, middle and last lesson with all fourt
       assert.ok(ui.lesson.innerHTML.includes('DỊCH HAI CHIỀU'));
       assert.ok(ui.lesson.innerHTML.includes('LUYỆN NÓI'));
       assert.ok(ui.lesson.innerHTML.includes('data-listen-answer'));
-      assert.ok(ui.lesson.innerHTML.includes('Từ chuyên đề bổ sung · ngoài kho CTI') || ui.lesson.innerHTML.includes('ID kho HSK BVT:'));
+      assert.ok(/data-hsk-id="[^"]+"/.test(ui.lesson.innerHTML), 'vocabulary ID remains in the rendered DOM for internal matching');
     }
   }
 });
