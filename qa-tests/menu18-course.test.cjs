@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -34,7 +34,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Nghĩa tiếng Việt: '+word[3]"));
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
-  assert.ok(script.includes('grid-column:3;grid-row:3;justify-self:stretch'));
+  assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
   const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
@@ -51,10 +51,11 @@ test('Menu 18 hides learner-facing HSK IDs while preserving the internal ID mapp
   assert.ok(script.includes('font-size:42px!important'));
   assert.ok(script.includes('font-size:36px!important'));
   assert.ok(script.includes('font-size:17px;font-weight:850'));
-  assert.ok(script.includes('font-size:16px;line-height:1.5'));
+  assert.ok(script.includes('font-size:16px;line-height:1.25'));
   assert.ok(script.includes('grid-column:3;grid-row:1'));
-  assert.ok(script.includes('grid-column:3;grid-row:2'));
-  assert.ok(script.includes('grid-template-columns:minmax(70px,82px)'));
+  assert.ok(script.includes('grid-column:4;grid-row:1'));
+  assert.ok(script.includes('grid-column:5;grid-row:1'));
+  assert.ok(script.includes('grid-template-columns:minmax(64px,76px) minmax(0,1fr) 30px 30px 34px!important'));
   assert.ok(script.includes('+WORD_LAYOUT_STYLE'));
 });
 
