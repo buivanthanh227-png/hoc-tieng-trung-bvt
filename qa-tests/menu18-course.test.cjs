@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -35,9 +35,22 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-column:1/-1'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
+});
+
+test('Menu 18 hides learner-facing HSK IDs while preserving the internal ID mapping and improves vocabulary layout', () => {
+  const vocabularyRenderer = script.slice(script.indexOf("const words=part(2"), script.indexOf("const pron=part(3"));
+  assert.ok(vocabularyRenderer.includes('data-hsk-id="'));
+  assert.ok(vocabularyRenderer.includes('course-word-pinyin'));
+  assert.ok(vocabularyRenderer.indexOf('course-word-pinyin') < vocabularyRenderer.indexOf('<strong>'));
+  assert.ok(!vocabularyRenderer.includes('ID kho HSK BVT:'));
+  assert.ok(vocabularyRenderer.includes('Từ chuyên đề bổ sung · ngoài kho CTI'));
+  assert.ok(script.includes('const WORD_LAYOUT_STYLE='));
+  assert.ok(script.includes('font-size:30px!important'));
+  assert.ok(script.includes('grid-template-columns:minmax(70px,82px)'));
+  assert.ok(script.includes('+WORD_LAYOUT_STYLE'));
 });
 
 test('Nine HSK level buttons (1-6 plus three HSK 7-9 groups) and HSK 1 Lesson 01 are present', () => {
@@ -113,7 +126,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
