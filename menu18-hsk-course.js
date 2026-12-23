@@ -95,7 +95,7 @@ const HSK2_QA_STYLE='#panel-hsk-course[data-level="2"] .course-word{grid-templat
 const WORD_LAYOUT_STYLE=
 '#panel-hsk-course .course-word{grid-template-columns:minmax(92px,112px) minmax(0,1fr) 44px 44px minmax(132px,auto)!important;gap:10px;align-items:center;padding:10px 12px}'
 +'#panel-hsk-course .course-word>div{min-width:0}'
-+'#panel-hsk-course .course-word>div>b{font-size:30px!important;line-height:1.25}'
++'#panel-hsk-course .course-word>div>b{font-size:36px!important;line-height:1.25}'
 +'#panel-hsk-course .course-word>section{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;min-width:0}'
 +'#panel-hsk-course .course-word>section .course-word-pinyin{display:block;margin:0;color:var(--course-main);font-size:13px;font-weight:850;line-height:1.35}'
 +'#panel-hsk-course .course-word>section>strong{display:block;font-size:13px;line-height:1.45;overflow-wrap:anywhere}'
