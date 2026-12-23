@@ -288,12 +288,12 @@ test('service worker keeps HSK 1-6 required, HSK 7-9 optional and does not block
 });
 
 test('HTML, runtime and service worker cache versions stay synchronized and V43.0 is preserved', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
   assert.ok(html.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
   assert.ok(sw.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
   assert.ok(html.includes('sw.js?v=bvt-cache-20261220-stroke-local-b'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220b'"));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-ai-label-20261224c'"));
   assert.ok(html.includes('HỌC TIẾNG TRUNG BVT-V43.0'));
   assert.ok(read('manifest.webmanifest').includes('HỌC TIẾNG TRUNG BVT-V43.0'));
 });
