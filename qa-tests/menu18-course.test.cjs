@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -36,7 +36,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -133,7 +133,7 @@ test('Writing practice provides a return button to the preserved HSK 1 lesson', 
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -405,8 +405,8 @@ test('All HSK course loaders share one dataset validator', () => {
 });
 
 test('Service worker registration version matches the current cache release', () => {
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261220-stroke-local-b'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-stroke-local-20261220b'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261224-menu18-ai-label-c'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-ai-label-20261224c'"));
 });
 
 
