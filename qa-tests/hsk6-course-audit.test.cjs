@@ -206,8 +206,8 @@ test('Menu 18 loads the repaired HSK 6 data and packages it for Pages and offlin
   const deploy = read('.github/workflows/deploy-pages.yml');
   const html = read('index.html');
   assert.ok(runtime.includes("'6':{url:'./data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a',total:1800}"));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261220-exit-reset-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261223-vocab-layout-a'));
   assert.ok(sw.includes('data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'));
   assert.ok(deploy.includes('data/hsk6-course-lessons.json'));
   assert.ok(sw.includes('hoc-trung-app-shell-v43-0-stroke-local-20261220b'));
