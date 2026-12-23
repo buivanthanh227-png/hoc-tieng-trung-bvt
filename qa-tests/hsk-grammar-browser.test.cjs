@@ -336,7 +336,8 @@ test('Dot 5: ID 475/476 ghep dung cap vi du bi tach, progress nhat quan, note ng
   assert.equal(viData.metadata.totalItems, 593);
   assert.equal(viData.metadata.completedItems, completed.length);
   assert.ok(!indexHtml.includes('bản dữ liệu hiện có giải thích tiếng Việt cho từng cấu trúc'), 'Nguồn dữ liệu không còn hiển thị ghi chú trong giao diện');
-  assert.ok(indexHtml.includes('bản dịch tiếng Việt cho từng câu ví dụ'));
+  assert.ok(browserJs.includes('const zh = exampleZh(example), py = examplePinyin(example), vi = exampleVi(example);'));
+  assert.ok(browserJs.includes('<div class="hsk-grammar-ex-vi">'), 'Vietnamese translation is rendered for each example when available');
   assert.ok(!indexHtml.includes('chưa có bản dịch/giải thích tiếng Việt được biên soạn'));
   // Placeholder chi o file sinh luc deploy; nguon duoc xac minh qua builder + workflow, khong tu tao nguon.
   assert.equal(grammarFileText, 'PLACEHOLDER_WILL_REPLACE');
