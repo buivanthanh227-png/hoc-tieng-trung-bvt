@@ -1,261 +1,162 @@
-# HỌC TIẾNG TRUNG BVT-V43.0
+# HỌC TIẾNG TRUNG BVT — V43.0
 
-Ứng dụng web/PWA học tiếng Trung bằng tiếng Việt, phát triển theo hướng tra cứu và thực hành trực tiếp. Dự án gồm từ điển Trung–Việt, dữ liệu từ vựng và ngữ pháp HSK 3.0, giáo trình HSK 1–9 theo cấu trúc học tập của BVT, công cụ luyện Pinyin, chữ Hán, dịch thuật và nhận diện nội dung từ ảnh/giọng nói.
+**Học thêm một ngôn ngữ — Sống thêm một cuộc đời.**
 
-> Đây là công cụ hỗ trợ tự học và luyện tập. Ứng dụng không phải giáo trình hoặc hệ thống thi/chứng nhận HSK chính thức; bản dịch và giải thích cần được đối chiếu theo ngữ cảnh.
+HỌC TIẾNG TRUNG BVT là ứng dụng web/PWA hỗ trợ người Việt tự học tiếng Trung thông qua tra cứu từ điển, học từ vựng và ngữ pháp HSK 3.0, luyện nghe – đọc – viết, dịch thuật và thực hành chữ Hán.
 
-## Thông tin dự án
+Dự án được xây dựng từ góc nhìn của một người đang học tiếng Trung: tập trung vào những công cụ có thể sử dụng trực tiếp trong quá trình học, tra cứu và luyện tập hằng ngày.
 
-- **Tên ứng dụng:** HỌC TIẾNG TRUNG BVT-V43.0
-- **Phiên bản phát hành hiện tại:** **V43.0**
-- **Website:** <https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/>
-- **Mã nguồn:** <https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt>
-- **Nhánh triển khai:** `main`
-- **Nền tảng:** HTML, CSS và JavaScript; GitHub Pages; Service Worker/PWA
-- **Ngôn ngữ giao diện:** Tiếng Việt
-- **Yêu cầu:** Trình duyệt hiện đại; Python 3 để chạy máy chủ HTTP cục bộ; Node.js 22 trở lên để chạy bộ kiểm thử.
+> BVT là công cụ hỗ trợ tự học, không phải giáo trình chính thức, đơn vị tổ chức thi hoặc hệ thống cấp chứng chỉ HSK. Nội dung giải thích, bản dịch và kết quả nhận diện cần được xem xét theo ngữ cảnh.
 
----
+## Truy cập
 
-## 1. Các khu vực chức năng
+- **Website:** https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/
+- **GitHub:** https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
+- **Nhánh chính:** `main`
+- **Phiên bản ứng dụng:** `V43.0`
 
-Ứng dụng có 18 menu học tập. Menu 18 là trình duyệt giáo trình HSK 3.0, được nạp vào giao diện chính bằng `menu18-hsk-course.js`.
+## Tổng quan chức năng
 
-| Menu | Chức năng |
-|---|---|
-| **1. Từ điển tiếng Trung** | **1.1** Tra từ điển Trung–Việt; **1.2** duyệt từ vựng HSK 3.0; **1.3** tra cứu ngữ pháp HSK 3.0. Các mục từ/điểm ngữ pháp có thể mở AI chat để hỏi cách dùng theo ngữ cảnh. |
-| **2. Nhận diện chữ Hán bằng hình ảnh** | Nhận diện chữ Trung từ ảnh, tách nội dung để tra cứu và luyện tập. |
-| **3. Dịch nhanh Việt ⇄ Trung** | Hỗ trợ dịch hai chiều, đối chiếu chữ Hán và Pinyin. |
-| **4. Dịch nhanh bằng giọng nói** | Nhận diện lời nói để hỗ trợ dịch Việt/Trung. |
-| **5. Luyện viết Việt → Trung** | Luyện chuyển câu tiếng Việt thành câu tiếng Trung. |
-| **6. Luyện viết Trung → Việt** | Luyện đọc hiểu và diễn đạt nghĩa tiếng Việt từ câu tiếng Trung. |
-| **7. Luyện viết Hán tự** | Luyện thứ tự nét và thao tác viết chữ Hán trên màn hình. |
-| **8. Luyện đọc chữ Hán** | Hỗ trợ đọc và nghe phát âm chữ/câu tiếng Trung. |
-| **9. Ghép câu luyện phản xạ** | Sắp xếp thành phần câu để rèn phản xạ tạo câu. |
-| **10. Luyện tập từ vựng** | Ôn tập và thực hành từ tiếng Trung. |
-| **11. Luyện số tiếng Trung** | Học và luyện cách đọc số; có trang độc lập tại `/luyen-so/`. |
-| **12. Danh sách 214 bộ thủ** | Tra cứu bộ thủ, Pinyin, nghĩa và hình gợi nhớ. |
-| **13. Tài liệu cá nhân** | Lưu trữ và quản lý tài liệu học tập cục bộ trên trình duyệt. |
-| **14. Dịch hình ảnh đa ngôn ngữ** | Nhận diện và hỗ trợ dịch văn bản từ ảnh. |
-| **15. Dịch giọng nói đa ngôn ngữ** | Nhận diện lời nói và hỗ trợ dịch đa ngôn ngữ. |
-| **16. Luyện nghe Pinyin** | Nghe thanh mẫu, vận mẫu, âm tiết và thanh điệu. |
-| **17. Thử thách nhớ mặt chữ Hán** | Luyện nhận diện và ghi nhớ chữ Hán. |
-| **18. GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)** | Chọn cấp học HSK 1–6 hoặc nhóm học HSK 7–9; mở bài học, nghe ví dụ và luyện tập theo từng phần. |
+Ứng dụng hiện có 18 mục chức năng chính. Các chức năng từ vựng và ngữ pháp HSK được tập trung trong Menu 1; các công cụ luyện tập và xử lý nội dung được bố trí thành những menu riêng.
+
+| Menu | Chức năng | Nội dung chính |
+|---|---|---|
+| **1** | **Từ điển và ngữ pháp HSK 3.0** | Gồm ba khu vực: 1.1 Từ điển tiếng Trung; 1.2 Từ vựng HSK 3.0; 1.3 Ngữ pháp HSK 3.0. Có thể chuyển mục từ hoặc cấu trúc đang xem sang AI chat để hỏi cách dùng. |
+| **2** | Nhận diện chữ Hán bằng hình ảnh | Nhận diện nội dung tiếng Trung từ hình ảnh để hỗ trợ tra cứu và học tập. |
+| **3** | Dịch nhanh Việt ⇄ Trung | Dịch văn bản hai chiều; giao diện có khu vực dịch đoạn văn bản và nội dung từ tệp. |
+| **4** | Dịch nhanh bằng giọng nói | Nhận diện lời nói và hỗ trợ dịch Việt – Trung. |
+| **5** | Luyện viết Việt → Trung | Thực hành chuyển câu tiếng Việt sang tiếng Trung. |
+| **6** | Luyện viết Trung → Việt | Thực hành đọc hiểu và diễn đạt câu tiếng Trung bằng tiếng Việt. |
+| **7** | Luyện viết Hán tự | Quan sát thứ tự nét và luyện viết chữ Hán trên màn hình. |
+| **8** | Luyện đọc chữ Hán | Hỗ trợ đọc chữ/câu tiếng Trung và nghe phát âm. |
+| **9** | Ghép câu luyện phản xạ | Sắp xếp thành phần câu để luyện cấu trúc và phản xạ tạo câu. |
+| **10** | Luyện tập từ vựng | Tạo danh sách từ để thực hành; có thể lấy từ các nguồn từ vựng trong ứng dụng. |
+| **11** | Luyện số tiếng Trung | Học và thực hành cách đọc số tiếng Trung; có trang riêng tại `/luyen-so/`. |
+| **12** | Danh sách 214 bộ thủ | Tra cứu bộ thủ, Pinyin, nghĩa và thông tin chữ Hán liên quan. |
+| **13** | Tài liệu lưu trữ cá nhân | Lưu và quản lý tài liệu học tập trên trình duyệt đang sử dụng. |
+| **14** | Dịch hình ảnh đa ngôn ngữ | Nhận diện và hỗ trợ dịch nội dung từ hình ảnh. |
+| **15** | Dịch giọng nói đa ngôn ngữ | Nhận diện giọng nói và hỗ trợ dịch nhiều ngôn ngữ. |
+| **16** | Luyện nghe phiên âm tiếng Trung | Bảng phiên âm, luyện nghe ngẫu nhiên và bài luyện nghe nâng cao. |
+| **17** | Thử thách nhớ mặt chữ Hán | Trò chơi ghi nhớ và nhận diện chữ Hán theo nguồn từ vựng được chọn. |
+| **18** | Giáo trình HSK 3.0 (1 đến 9) | Trình duyệt bài học HSK 1–6 và ba chặng C1, C2, C3 cho nội dung HSK 7–9. |
 
 ### Menu 1 — Từ điển, từ vựng và ngữ pháp
 
-- **1.1 Tra từ điển:** Tra chữ Hán, Pinyin hoặc nghĩa tiếng Việt; hỗ trợ phát âm, xem thứ tự nét và phân tích thành phần chữ.
-- **1.2 Từ vựng HSK 3.0:** Lọc từ theo cấp độ, xem Pinyin, nghĩa tiếng Việt, từ loại và mở mục từ trong từ điển.
-- **1.3 Ngữ pháp HSK 3.0:** Tra cứu 593 cấu trúc, lọc theo cấp độ/nhóm, xem ví dụ và yêu cầu AI giải thích.
-- **Hỏi AI về cách dùng:** Các nút hỏi AI truyền mục từ hoặc cấu trúc đang chọn làm ngữ cảnh; người học không cần tự chép lại nội dung đó.
+**1.1 Từ điển tiếng Trung**
+- Tìm kiếm bằng nghĩa tiếng Việt, chữ Hán hoặc Pinyin.
+- Lọc theo thanh điệu Pinyin.
+- Xem thông tin từ vựng và sử dụng các công cụ tra cứu chữ Hán có trong giao diện.
+- Dữ liệu từ điển được đóng gói trong `data/cvdict-vi-2024-tones-122523.json`.
+
+**1.2 Từ vựng HSK 3.0**
+- Chọn HSK 1, HSK 2, HSK 3, HSK 4, HSK 5, HSK 6 hoặc HSK 7–9.
+- Tìm kiếm trong cấp độ đã chọn.
+- Xem chữ Hán, Pinyin, nghĩa tiếng Việt và thông tin từ loại.
+- Mở từ trong từ điển hoặc chuyển nội dung từ đang chọn sang AI chat để hỏi cách dùng.
+
+**1.3 Ngữ pháp HSK 3.0**
+- Tra cứu và lọc 593 bản ghi cấu trúc ngữ pháp.
+- Tìm theo ID, chữ Hán, Pinyin hoặc nội dung tiếng Việt.
+- Xem nhóm ngữ pháp và các câu ví dụ.
+- Chuyển cấu trúc đang xem sang AI chat để yêu cầu giải thích cách sử dụng.
 
 ### Menu 18 — Giáo trình HSK 3.0
 
-Menu 18 có **9 nút lựa chọn**: HSK 1–6 và ba nhóm học C1, C2, C3 tương ứng với nội dung HSK 7–9. Mỗi cấp/nhóm có **15 bài học**, tổng cộng **135 bài**.
+Menu 18 hiện được tích hợp trong ứng dụng chính, không phải một website độc lập.
 
-#### Thống kê bài học và hoạt động
+- HSK 1–6: mỗi cấp có 15 bài học.
+- HSK 7–9: được chia thành ba chặng học tập C1, C2 và C3; mỗi chặng có 15 bài.
+- Tổng cộng: **135 bài học**.
+- Mỗi bài có các phần nội dung như từ vựng, ngữ pháp, hội thoại, nghe và đọc.
+- Tổng dữ liệu giáo trình gồm 135 bài đọc, 135 bài nghe và 405 đoạn hội thoại.
 
-| Cấp/nhóm | Bài học | Bài đọc | Bài nghe | Đoạn hội thoại | Lượt lời trong hội thoại |
-|---|---:|---:|---:|---:|---:|
-| HSK 1 | 15 | 15 | 15 | 45 | 103 |
-| HSK 2 | 15 | 15 | 15 | 45 | 165 |
-| HSK 3 | 15 | 15 | 15 | 45 | 194 |
-| HSK 4 | 15 | 15 | 15 | 45 | 180 |
-| HSK 5 | 15 | 15 | 15 | 45 | 135 |
-| HSK 6 | 15 | 15 | 15 | 45 | 135 |
-| C1 (bài 1–15) | 15 | 15 | 15 | 45 | 316 |
-| C2 (bài 16–30) | 15 | 15 | 15 | 45 | 337 |
-| C3 (bài 31–45) | 15 | 15 | 15 | 45 | 315 |
-| **Tổng** | **135** | **135** | **135** | **405** | **1.880** |
+C1, C2 và C3 là cách BVT chia nội dung HSK 7–9 thành các chặng học tập; không phải ba cấp độ HSK chính thức độc lập.
 
-**Cách hiểu các số liệu:** mỗi bài học có 1 object bài đọc (`reading`), 1 object bài nghe (`listening`) và 3 object đoạn hội thoại (`dialogues`). Vì vậy, mỗi cấp có 15 bài đọc, 15 bài nghe và 45 đoạn hội thoại. “Lượt lời” là tổng số phần tử trong `dialogue.lines`, không phải số bài học hay số đoạn hội thoại. Cả 135 bài đều có đủ các trường cấu trúc chính: `words`, `grammar`, `dialogues`, `listening` và `reading`.
+## Dữ liệu học tập
 
-#### Thống kê từ vựng
+Các số liệu dưới đây mô tả dữ liệu được lưu trong repository tại thời điểm cập nhật tài liệu. Số bản ghi trong tệp dữ liệu không nhất thiết đồng nhất với số mục được giao diện hiển thị sau khi xử lý.
 
-Các số dưới đây lần lượt là **số bản ghi từ vựng / số ID duy nhất / số chữ Hán duy nhất** trong từng cấp/nhóm. “Chữ Hán duy nhất” đếm theo chuỗi chữ Hán, không thay thế số lượng bản ghi hoặc ID.
+| Nhóm dữ liệu | Quy mô | Tệp dữ liệu chính |
+|---|---:|---|
+| Từ điển Trung–Việt | 122.523 bản ghi | `data/cvdict-vi-2024-tones-122523.json` |
+| Từ vựng HSK 3.0 | 11.000 mục | `data/hsk-3.0-cti-2026-12-05.json` |
+| Ngữ pháp HSK 3.0 | 593 cấu trúc | `data/menu1-grammar-593-vi.json` |
+| Giáo trình HSK 1–6 | 90 bài | `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json` |
+| Giáo trình HSK 7–9 | 45 bài | `data/hsk7-9-course-lessons.json` |
+| Bộ thủ tiếng Trung | 214 bộ thủ | Dữ liệu bộ thủ được sử dụng trong ứng dụng |
+| Dữ liệu thứ tự nét | 9.796 tệp chữ Hán | `data/stroke-data/v2.0.1/` |
 
-| Cấp/nhóm | Bản ghi từ vựng | ID duy nhất | Chữ Hán duy nhất |
-|---|---:|---:|---:|
-| HSK 1 | 300 | 300 | 300 |
-| HSK 2 | 200 | 200 | 198 |
-| HSK 3 | 500 | 500 | 499 |
-| HSK 4 | 1.000 | 1.000 | 997 |
-| HSK 5 | 1.600 | 1.600 | 1.595 |
-| HSK 6 | 1.800 | 1.800 | 1.797 |
-| C1 | 1.868 | 1.868 | 1.865 |
-| C2 | 1.867 | 1.867 | 1.866 |
-| C3 | 1.865 | 1.865 | 1.862 |
-| **Tổng vị trí từ vựng** | **11.000** | **11.000 ID trong từng nhóm cộng lại** | — |
+### Phân bố từ vựng HSK 3.0
 
-Giá trị từ vựng mà các nút Menu 18 hiển thị là 300, 200, 500, 1.000, 1.600, 1.800, 1.868, 1.867 và 1.865 tương ứng. HSK 2 hiển thị “200 từ mới”.
+| Cấp độ | Số mục |
+|---|---:|
+| HSK 1 | 300 |
+| HSK 2 | 200 |
+| HSK 3 | 500 |
+| HSK 4 | 1.000 |
+| HSK 5 | 1.600 |
+| HSK 6 | 1.800 |
+| HSK 7–9 | 5.600 |
+| **Tổng** | **11.000** |
 
-#### Ngữ pháp: phân biệt nội dung bài học và kho chuẩn
+### Phân bố ngữ pháp HSK 3.0
 
-Có hai tập dữ liệu khác nhau, không nên cộng hoặc so sánh chúng như cùng một loại thống kê:
+| Cấp độ | Số cấu trúc |
+|---|---:|
+| HSK 1 | 70 |
+| HSK 2 | 78 |
+| HSK 3 | 96 |
+| HSK 4 | 95 |
+| HSK 5 | 70 |
+| HSK 6 | 50 |
+| HSK 7–9 | 134 |
+| **Tổng** | **593** |
 
-1. **Ngữ pháp trong bài học** là số phần tử thực tế trong các mảng `lesson.grammar` của giáo trình. Toàn bộ 135 bài có tổng cộng 572 bản ghi ngữ pháp được nhúng.
-2. **Kho chuẩn HSK 3.0** là 593 bản ghi trong `data/menu1-grammar-593-vi.json`. Các nút HSK 1–6 của Menu 18 hiển thị số cấu trúc thuộc kho chuẩn này, không phải số phần tử `lesson.grammar`.
+Dữ liệu ngữ pháp tiếng Việt được biên soạn bổ sung để hỗ trợ người học; cần phân biệt phần dữ liệu tham chiếu CTI với phần giải thích và bản dịch do BVT biên soạn. Metadata hiện tại của tệp ngữ pháp ghi nhận 592/593 mục đã hoàn thành biên soạn.
 
-| Cấp/nhóm | Bản ghi ngữ pháp trong bài học | ID / tham chiếu trong dữ liệu bài học | Tiêu đề duy nhất | Số dùng trên nút Menu 18 |
-|---|---:|---|---:|---|
-| HSK 1 | 47 | 46 bản ghi có `id`; 32 ID duy nhất | 43 | 70 cấu trúc trong kho chuẩn |
-| HSK 2 | 45 | Không có `id`; 30 bản ghi có `sourceIds`, gồm 36 lượt tham chiếu và 28 ID nguồn duy nhất | 45 | 78 cấu trúc trong kho chuẩn |
-| HSK 3 | 96 | 96 ID duy nhất | 96 | 96 cấu trúc trong kho chuẩn |
-| HSK 4 | 105 | Không có trường `id` | 95 | 95 cấu trúc trong kho chuẩn |
-| HSK 5 | 70 | 70 ID duy nhất | 70 | 70 cấu trúc trong kho chuẩn |
-| HSK 6 | 75 | 75 ID duy nhất | 75 | 50 cấu trúc trong kho chuẩn |
-| C1 | 50 | 50 ID duy nhất | 50 | 50 cấu trúc trong nhóm học |
-| C2 | 45 | 45 ID duy nhất | 45 | 45 cấu trúc trong nhóm học |
-| C3 | 39 | 39 ID duy nhất | 39 | 39 cấu trúc trong nhóm học |
+### Phân biệt dữ liệu HSK và dữ liệu giáo trình
 
-Kho chuẩn 593 cấu trúc được phân bố: HSK 1 — 70; HSK 2 — 78; HSK 3 — 96; HSK 4 — 95; HSK 5 — 70; HSK 6 — 50; HSK 7–9 — 134. Kho chuẩn chỉ ghi HSK 7–9 thành một nhóm chung, không phân bổ chính thức 134 cấu trúc thành C1, C2 và C3. Các số C1/C2/C3 trên nút Menu 18 là số cấu trúc được nhúng trong từng nhóm bài học.
+- Bộ từ vựng 11.000 mục là dữ liệu HSK 3.0 theo snapshot được lưu trong repository.
+- Kho ngữ pháp 593 cấu trúc là dữ liệu tra cứu tại Menu 1.3.
+- Các mục từ vựng và ngữ pháp được nhúng trong từng bài học giáo trình là dữ liệu phục vụ nội dung bài học; số bản ghi trong bài học không đồng nghĩa với số mục trong hai kho tra cứu nói trên.
+- C1/C2/C3 là cách tổ chức bài học của BVT đối với HSK 7–9.
 
-**Lưu ý về cấp độ:** Đề cương CTI trình bày HSK 7–9 như một nhóm năng lực chung. C1, C2 và C3 là cách BVT chia nội dung thành ba chặng học tập, không phải ba cấp độ HSK chính thức độc lập.
+## AI và các dịch vụ hỗ trợ
 
-Mỗi bài HSK 7–9 có 14 phần: mục tiêu, từ vựng, phát âm, ngữ pháp, ba hội thoại, nghe hiểu, đọc nhanh, ôn tập nhập Hán tự, luyện viết, kiểm tra, audio bài học, bài viết học thuật, dịch hai chiều và luyện nói. Từ bổ sung ngoài danh sách CTI được ghi nguồn trong dữ liệu biên soạn; không được gắn nhãn là từ chính thức của CTI.
+Ứng dụng có giao diện AI chat và các thành phần xử lý phía dịch vụ:
 
-**Nguồn và mốc kiểm toán:** Các thống kê trong phần này được đếm trực tiếp từ các JSON giáo trình và kho ngữ pháp tại commit `9d991a4db9b3761f9c8e84a27ea2af1f2e1d0161` (19/12/2026). Số HSK 5 phản ánh dữ liệu sau đợt hiệu đính HSK 5 trên `main`. README không phải nguồn tạo số liệu; các tệp JSON mới là nguồn dữ liệu gốc.
+| Thành phần | Tệp |
+|---|---|
+| Giao diện AI chat | `bvt-ai-chat-widget.js` |
+| Worker xử lý AI chat | `bvt-ai-chat-worker.js` |
+| Nhận diện giọng nói | `asr-worker.js`, `asr-voice-worker.js` và các worker liên quan |
+| Nhận diện hình ảnh | `ocr-worker.js` |
+| Cấu hình Cloudflare Worker | `wrangler.toml` |
 
+AI chat có thể được mở từ các điểm tích hợp trong ứng dụng, chẳng hạn nút hỏi cách dùng từ vựng hoặc ngữ pháp. Nội dung trả lời của AI là phần hỗ trợ tham khảo; người học nên đối chiếu với ngữ cảnh và tài liệu học tập.
 
-## Ghi chú kiểm toán chất lượng dữ liệu HSK 1–9
+Các dịch vụ bên ngoài có thể có giới hạn truy cập, hạn mức hoặc yêu cầu cấu hình riêng. Không đưa API key, token, mật khẩu hoặc thông tin bí mật vào mã nguồn frontend.
 
-Mục này ghi nhận các điểm không đồng nhất và trường hợp cần rà soát được phát hiện khi kiểm toán trực tiếp dữ liệu JSON. **Đây là ghi chú kiểm toán, không phải chỉ thị tự động sửa dữ liệu.** Các tệp JSON gốc được giữ nguyên; không xóa, đổi ID, gộp bản ghi, bổ sung trường hoặc viết lại nội dung chỉ dựa trên thống kê. Mọi xử lý sau này phải có đối chiếu ngữ cảnh, xác định nguyên nhân, phương án được duyệt và kiểm thử hồi quy riêng.
+## Công nghệ và cách hoạt động
 
-### 1. Schema bài học
+- **Frontend:** HTML, CSS và JavaScript.
+- **Kiến trúc:** ứng dụng web tĩnh, các chức năng được tổ chức theo module.
+- **Hosting:** GitHub Pages.
+- **PWA:** Web App Manifest và Service Worker để quản lý tài nguyên được cache.
+- **Xử lý dịch vụ:** một số chức năng sử dụng Cloudflare Worker hoặc API được cấu hình riêng.
+- **Dữ liệu:** JSON lưu trong repository và được tải theo nhu cầu của từng chức năng.
 
-- `data/hsk1-course-lessons.json`: bài 1 có trường `level`; 14 bài còn lại (bài 2–15) không có key `level`.
-- Các bài vẫn có đủ những trường nội dung cốt lõi được liệt kê trong phần thống kê giáo trình. Việc thiếu `level` được ghi nhận là khác biệt schema, chưa kết luận gây lỗi runtime.
-- Chưa tự động bổ sung `level`, vì cần xác minh quy ước schema và cách runtime tiêu thụ trường này trước khi thay đổi.
+Ứng dụng không sử dụng quy trình bundler riêng và không cần `npm install` để chạy giao diện cơ bản. Việc cache của PWA hỗ trợ một phần tài nguyên; không nên hiểu rằng mọi chức năng và dịch vụ bên ngoài đều hoạt động đầy đủ khi thiết bị ngoại tuyến.
 
-### 2. Từ vựng: chữ Hán trùng nhưng ID khác nhau
+## Chạy dự án trên máy tính
 
-Kiểm toán không phát hiện ID từ vựng bị thiếu hoặc trùng trong các mảng `lesson.words`. Tuy nhiên, một số chữ Hán xuất hiện ở nhiều bản ghi có ID khác nhau:
+### Yêu cầu
 
-| Cấp/nhóm | Chữ Hán trùng | Ghi chú |
-|---|---|---|
-| HSK 2 | `过`, `花` | 2 chữ, mỗi chữ có các ID riêng |
-| HSK 3 | `得` | 2 ID trong bài 15 |
-| HSK 4 | `重`, `空`, `生` | 3 chữ, các ID riêng |
-| HSK 5 | `称`, `处`, `调`, `系`, `批` | 5 chữ, các ID riêng |
-| HSK 6 | `卷`, `散`, `吐` | 3 chữ, các ID riêng |
-| HSK 7–9 | `粉丝`, `自负`, `制服`, `码`, `麻`, `担`, `挨`, `大意` | 8 cặp trên toàn tệp; có một cặp `大意` nằm chéo giữa C1 và C2 |
-
-Chữ Hán giống nhau không tự động có nghĩa là bản ghi trùng: có thể khác Pinyin, nghĩa, từ loại hoặc ngữ cảnh sử dụng. Cần đối chiếu đủ các trường của từng bản ghi trước khi quyết định giữ, gộp hay sửa.
-
-### 3. Ngữ pháp nhúng trong bài học
-
-- **HSK 1:** 47 bản ghi; 1 bản ghi thiếu key `id`; 14 giá trị ID xuất hiện lặp; 4 tiêu đề xuất hiện lặp. Một bản ghi thiếu ID nằm ở bài 1, index 2, tiêu đề `Lời chào và đáp lời`.
-- **HSK 2:** 45/45 bản ghi không có key `id`; 30 bản ghi có `sourceIds`, gồm 36 lượt tham chiếu và 28 ID nguồn duy nhất; 15 bản ghi không có `sourceIds`. Có 45 tiêu đề duy nhất.
-- **HSK 4:** 105/105 bản ghi không có key `id`; có 95 tiêu đề duy nhất, tức 10 tiêu đề xuất hiện lặp. Số bản ghi không đồng nghĩa số cấu trúc duy nhất.
-- **HSK 6:** 75 bản ghi gồm 50 cấu trúc có `sourceLevel: 6` và 25 cấu trúc ôn tập có `sourceLevel: 5`. Vì vậy, con số 50 trên nút Menu 18 là số cấu trúc thuộc kho chuẩn HSK 6, không phải tổng số bản ghi ngữ pháp được nhúng trong bài học.
-- **HSK 3, HSK 5 và C1–C3:** số ID/tiêu đề duy nhất khớp với số bản ghi theo thống kê tại mốc kiểm toán.
-
-Các ID hoặc tiêu đề lặp có thể phản ánh việc tái sử dụng cấu trúc ở nhiều bài, hoặc cách phân đoạn dữ liệu. Không xóa hay gộp chỉ vì phát hiện trùng; trước tiên cần so sánh nội dung giải thích, ví dụ, nguồn tham chiếu và vị trí bài học.
-
-### 4. Kho chuẩn ngữ pháp 593 cấu trúc
-
-Trong `data/menu1-grammar-593-vi.json`, kiểm toán ghi nhận 7 bản ghi có trường `grammar` rỗng hoặc chỉ chứa khoảng trắng. Các bản ghi này vẫn có thể có thông tin ở những trường khác như `detail`, `grammarPinyin`, `grammarVi` và `examples`; do đó không được diễn giải thành 7 cấu trúc mất toàn bộ nội dung.
-
-Metadata của kho ghi `completedItems: 592` trên `totalItems: 593`. Cần xác minh quy tắc xác định trạng thái hoàn thành và ý nghĩa của trường `grammar` trước khi chỉnh sửa nội dung hoặc metadata.
-
-### 5. Nguyên tắc xử lý và bảo toàn dữ liệu
-
-1. Giữ nguyên các tệp JSON nguồn trong thời gian ghi nhận và xác minh vấn đề.
-2. Không tự suy ra bản ghi trùng chỉ từ chữ Hán, ID hoặc tiêu đề; phải đối chiếu Pinyin, nghĩa, từ loại, giải thích, ví dụ, nguồn và ngữ cảnh bài học.
-3. Không tự thêm ID hoặc trường `level` khi chưa xác định quy ước dữ liệu và tác động đến runtime/validator.
-4. Với mỗi đề xuất sửa, lập danh sách bản ghi cụ thể, nêu nguyên nhân, phương án trước/sau và tác động dự kiến; yêu cầu kiểm tra độc lập trước khi áp dụng.
-5. Nếu được phê duyệt, sửa theo từng nhóm nhỏ, bảo toàn dữ liệu không liên quan, chạy validator và toàn bộ kiểm thử hồi quy; so sánh số lượng trước/sau và lưu báo cáo.
-6. Các con số thống kê trong README mô tả dữ liệu tại mốc kiểm toán được ghi ở phần trên. Khi dữ liệu thay đổi có kiểm soát, phải cập nhật lại thống kê và mốc nguồn tương ứng.
-
-
----
-
-## 2. Dữ liệu và cấu trúc nội dung
-
-### Từ điển CVDICT
-
-- Tệp: `data/cvdict-vi-2024-tones-122523.json`
-- Quy mô đóng gói: 122.523 mục từ Trung–Việt.
-- Dùng để tra cứu và đối chiếu nghĩa tiếng Việt cho từ vựng HSK.
-- Nghĩa chỉ được ghép khi chữ Hán và Pinyin đạt điều kiện đối chiếu; không tự suy đoán nghĩa cho mục không khớp chắc chắn.
-
-### Từ vựng HSK 3.0
-
-- Tệp nguồn: `data/hsk-3.0-cti-2026-12-05.json`.
-- Snapshot đề cương CTI gồm 11.000 mục: HSK 1 — 300; HSK 2 — 200; HSK 3 — 500; HSK 4 — 1.000; HSK 5 — 1.600; HSK 6 — 1.800; HSK 7–9 — 5.600.
-- Runtime tra cứu: `hsk-dictionary.js`.
-- Quy tắc thu thập và đối chiếu: [docs/HSK-3.0-DATA.md](docs/HSK-3.0-DATA.md).
-
-### Ngữ pháp HSK 3.0
-
-- Dữ liệu CTI: `data/hsk-grammar-3.0-cti-2026-12-10.json`.
-- Bản hiển thị/giải thích tiếng Việt: `data/menu1-grammar-593-vi.json`.
-- Runtime: `hsk-grammar-browser.js`; CSS: `hsk-grammar-browser.css`.
-- Tổng cộng 593 cấu trúc: HSK 1 — 70; HSK 2 — 78; HSK 3 — 96; HSK 4 — 95; HSK 5 — 70; HSK 6 — 50; HSK 7–9 — 134.
-- CTI không cung cấp bản dịch tiếng Việt cho các cấu trúc này trong dữ liệu nguồn; phần giải thích tiếng Việt là nội dung biên soạn bổ sung, không phải nguyên văn của CTI.
-- Chi tiết nguồn và quy tắc phân nhóm: [docs/HSK-GRAMMAR-3.0-DATA.md](docs/HSK-GRAMMAR-3.0-DATA.md).
-- Nguồn: đề cương HSK 3.0 do CTI công bố (phát hành 11/2025, áp dụng 07/2026). Danh mục, cấu trúc và ví dụ tiếng Trung được giữ nguyên từ bảng ngữ pháp; bản dữ liệu hiện có giải thích tiếng Việt cho từng cấu trúc (trường `grammarVi`) và bản dịch tiếng Việt cho từng câu ví dụ. [Mở đề cương CTI (PDF)](https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf).
-
-### Dữ liệu giáo trình
-
-- HSK 1–6: `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json`, mỗi cấp có 15 bài.
-- HSK 7–9: dữ liệu tổng hợp `data/hsk7-9-course-lessons.json` có 45 bài; giao diện chia thành C1 (bài 1–15), C2 (bài 16–30) và C3 (bài 31–45).
-- Tổng quy mô Menu 18: 135 bài học, 11.000 vị trí từ vựng, 135 bài đọc, 135 bài nghe, 405 đoạn hội thoại và 1.880 lượt lời trong hội thoại.
-- Mỗi bài có một object `reading`, một object `listening` và ba object `dialogues`; cả 135 bài đều có đủ các trường nội dung chính.
-- Runtime Menu 18: `menu18-hsk-course.js`.
-- Công cụ tạo và kiểm tra dữ liệu HSK 7–9: `scripts/build_hsk7_9_course.py`, `scripts/validate_hsk7_9_lessons.py`.
-- Dữ liệu HSK 7–9 được kiểm tra theo 45 bài, 5.600 vị trí từ vựng và 134 ID ngữ pháp. Báo cáo hiệu đính ngày 19/12/2026: [content/hsk7-9/QA-REPORT-2026-12-19.md](content/hsk7-9/QA-REPORT-2026-12-19.md).
-- Đợt kiểm toán ngôn ngữ và biên soạn HSK 1–9 ngày 19/12/2026: [QA-REPORTS/MENU18-HSK1-9-LANGUAGE-EDITORIAL-AUDIT.md](QA-REPORTS/MENU18-HSK1-9-LANGUAGE-EDITORIAL-AUDIT.md). Đợt này giữ nguyên V43.0 và ID dữ liệu CTI; chỉ sửa Pinyin, bản dịch, giải thích bài tập, gloss từ vựng và thứ tự phương án đáp án đã xác minh.
-- Sau review PR #139, đã chuẩn hóa 181 trường Pinyin (223 token chứa `一`) ở HSK 2/4/5/7–9 và 24 ví dụ ngân hàng ngữ pháp, sửa cache Menu 1.3 sang revision `20261219-editorial-b`, thêm kiểm thử hồi quy; PR #139 đã merge tại `8c1fa0d` và GitHub Pages đã triển khai. Xem mục 13 của báo cáo kiểm toán và [QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md](QA-REPORTS/FINAL-PR139-FIX-MERGE-AND-PRODUCTION-REPORT.md).
-
----
-
-## 3. AI và xử lý nội dung
-
-- Giao diện AI chat: `bvt-ai-chat-widget.js`.
-- Worker xử lý yêu cầu AI: `bvt-ai-chat-worker.js`.
-- Cấu hình triển khai Worker: `wrangler.toml`.
-- Khóa API và bí mật dịch vụ phải được lưu ở môi trường máy chủ, không đưa vào JavaScript chạy trên trình duyệt.
-- Các tính năng nhận diện ảnh/giọng nói sử dụng worker hoặc API được cấu hình riêng, gồm `ocr-worker.js`, `asr-worker.js`, `asr-voice-worker.js` và các biến thể Cloudflare Worker tương ứng.
-
-Không gửi mật khẩu, token, khóa API hoặc dữ liệu cá nhân nhạy cảm vào nội dung học tập/AI chat. Khi thay đổi cấu hình dịch vụ, cần giữ nguyên giới hạn bảo mật và quyền truy cập hiện có.
-
----
-
-## 4. Nguồn dữ liệu, tài liệu tham khảo và ghi công
-
-Thông tin nguồn và giấy phép được lưu trong repository thay vì hiển thị thành một khối dài ở chân trang website.
-
-### Từ điển và dữ liệu ngôn ngữ
-
-- **CVDICT Chinese–Vietnamese:** Dữ liệu từ điển được ghi nhận từ các đóng góp CVDICT/CC-CEDICT; repository tham chiếu: <https://github.com/ph0ngp/CVDICT>. Bộ dữ liệu đóng gói sử dụng các mục trong term bank của kho yomilens-dictionaries. Giấy phép dữ liệu: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-- **HSK 3.0 — Chinese Testing International (CTI):** Trang đề cương chính thức <https://www.chinesetest.cn/syllabus>. Snapshot từ vựng ngày 05/12/2026 được lấy qua API `POST https://www.chinesetest.cn/api/hsk/outline/glossaryPage`. Dữ liệu ngữ pháp tham chiếu đề cương HSK 3.0 công bố tháng 11/2025, có hiệu lực từ tháng 07/2026.
-- **Đối chiếu ngữ pháp:** Bảng CSV tham chiếu <https://raw.githubusercontent.com/ofou/hsk/main/语法.csv>; được dùng để đối chiếu cấu trúc, không thay thế đề cương CTI.
-- **Từ bổ sung HSK 7–9:** Nguồn được ghi trong `content/hsk7-9/extra-vocabulary.json`, gồm 《现代汉语词典》第 7 版 (商务印书馆, 2016), 《现代汉语规范词典》第 3 版 (外语教学与研究出版社, 2014) và [术语在线 — TERMONLINE](https://www.termonline.cn). CVDICT được dùng để đối chiếu nghĩa tiếng Việt, không phải nguồn xác nhận cấp độ CTI.
-- **Tham khảo giáo trình HSK 1–2:** New HSK Course 1 và New HSK Course 2 trên Bdemy; trang tham khảo <https://bdemy.co/library/new-hsk-course-1-textbook/read>. Nội dung giải thích tiếng Việt, ví dụ, hội thoại và hoạt động luyện tập trong ứng dụng được biên soạn cho BVT. Ứng dụng không rehost hoặc sao chép toàn bộ sách có bản quyền.
-
-### Thư viện, dữ liệu âm thanh và công cụ chữ Hán
-
-- **Hanzi Writer:** <https://github.com/chanind/hanzi-writer>.
-- **Hanzi Writer Data:** <https://github.com/chanind/hanzi-writer-data>.
-- **Dữ liệu nét nội bộ:** 9.796 chữ Hán trong `data/stroke-data/v2.0.1/`, gồm 9.444 chữ từ `hanzi-writer-data@2.0.1` và 352 chữ bổ sung từ AnimCJK. Độ phủ 68,04% tập 14.398 chữ CVDICT/HSK; picker giản thể Menu 1.1 đạt 7.642/10.960 = 69,73%. Chi tiết và giới hạn: [docs/STROKE-DATA.md](docs/STROKE-DATA.md).
-- **Make Me a Hanzi:** <https://github.com/skishore/makemeahanzi>; dữ liệu có liên quan đến Arphic Public License.
-- **AnimCJK:** <https://github.com/parsimonhi/animCJK>, commit `5bcfadee2ecdea8f87bea22fef6985017b116191`; 352 chữ bổ sung đã được kiểm tra số nét với Unihan và hzbishun. Giấy phép dữ liệu: Arphic Public License.
-- **Chữ hiếm chưa có dữ liệu:** 4.602 chữ CVDICT chưa có nguồn nét có giấy phép rõ ràng (3.318 chữ thuộc picker giản thể); website có liên kết dự phòng tới <https://bishun.net/>.
-- **Âm thanh Pinyin:** Bộ dữ liệu <https://github.com/hugolpz/audio-cmn>, khóa nguồn `f759a0f18f27690742957619e1248ed91e9b3f2c`, thư mục nhập `24k-abr/syllabs`; ghi công người đọc Chen Wang. Giấy phép: Creative Commons Attribution-ShareAlike (CC BY-SA). Chi tiết được lưu trong [audio/pinyin/ATTRIBUTION.txt](audio/pinyin/ATTRIBUTION.txt).
-- **Thư viện JavaScript bên thứ ba:** Một số thư viện được tải từ CDN; giấy phép phụ thuộc từng dự án và phiên bản. Xem [LICENSES.txt](LICENSES.txt) cùng thông báo trong repository nguồn.
-
-Các thông báo ghi công và giấy phép của dữ liệu/thư viện bên thứ ba phải được giữ khi cập nhật hoặc đóng gói lại tài nguyên.
-
----
-
-## 5. Chạy dự án cục bộ
-
-Dự án là ứng dụng HTML/CSS/JavaScript tĩnh, không sử dụng bundler build riêng và không cần `npm install`.
+- Trình duyệt hiện đại.
+- Python 3 để chạy máy chủ HTTP cục bộ.
+- Node.js 22 trở lên nếu muốn chạy bộ kiểm thử.
 
 ### Khởi chạy
-
-Cần Python 3 để chạy qua HTTP; Service Worker/PWA không hoạt động đầy đủ khi mở trực tiếp bằng `file://`.
 
 ```bash
 git clone https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt.git
@@ -263,17 +164,21 @@ cd hoc-tieng-trung-bvt
 python3 -m http.server 8000
 ```
 
-Mở <http://localhost:8000/>.
+Mở địa chỉ:
 
-### Kiểm thử
+```
+http://localhost:8000/
+```
 
-Cần Node.js 22 trở lên:
+Nên chạy qua HTTP thay vì mở trực tiếp `index.html` bằng `file://`, vì Service Worker và một số chức năng tải dữ liệu cần môi trường máy chủ.
+
+### Chạy kiểm thử
 
 ```bash
 node --test qa-tests/*.test.cjs
 ```
 
-Kiểm tra cú pháp JavaScript và script Python:
+Một số kiểm tra cú pháp có thể chạy riêng:
 
 ```bash
 node --check hsk-dictionary.js
@@ -281,68 +186,67 @@ node --check hsk-grammar-browser.js
 node --check menu18-hsk-course.js
 node --check bvt-ai-chat-widget.js
 node --check sw.js
-python3 -m py_compile scripts/*.py tools/*.py
 git diff --check
 ```
 
-Kiểm tra riêng dữ liệu khóa học HSK 7–9:
+Kiểm tra dữ liệu giáo trình HSK 7–9:
 
 ```bash
 python3 scripts/validate_hsk7_9_lessons.py
 ```
 
-Workflow triển khai cài `pypinyin` và chạy `scripts/build_hsk_grammar.py` để bổ sung Pinyin cho dữ liệu ngữ pháp trước khi đóng gói.
+## Cấu trúc repository
 
----
-
-## 6. Cấu trúc repository
-
-| Đường dẫn | Vai trò |
+| Đường dẫn | Nội dung |
 |---|---|
-| `index.html` | Trang chính, giao diện và các runtime nội tuyến của ứng dụng. |
-| `hsk-dictionary.js` | Tra cứu, lọc và hiển thị từ vựng HSK 3.0 tại Menu 1.2. |
-| `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Trình duyệt 593 cấu trúc ngữ pháp HSK 3.0 tại Menu 1.3. |
-| `menu18-hsk-course.js` | Runtime cho Menu 18 — GIÁO TRÌNH HSK 3.0. |
-| `data/` | Dữ liệu từ điển, từ vựng HSK, ngữ pháp và các bộ JSON bài học. |
-| `content/hsk7-9/` | Dữ liệu nguồn, phân bổ từ/grammar, nguồn từ bổ sung, ghi chú Pinyin và các bài HSK 7–9. |
-| `audio/pinyin/` | Corpus âm thanh Pinyin và tệp ghi công nguồn. |
+| `index.html` | Trang chính, giao diện và các phần xử lý nội tuyến. |
+| `hsk-dictionary.js` | Module từ vựng HSK 3.0 tại Menu 1.2. |
+| `hsk-grammar-browser.js`, `hsk-grammar-browser.css` | Module tra cứu ngữ pháp HSK 3.0 tại Menu 1.3. |
+| `menu18-hsk-course.js` | Module giáo trình HSK 3.0. |
+| `bvt-ai-chat-widget.js` | Giao diện AI chat. |
+| `bvt-ai-chat-worker.js` | Worker xử lý AI chat. |
+| `asr-*.js`, `ocr-worker.js` | Các thành phần nhận diện giọng nói và hình ảnh. |
+| `data/` | Từ điển, từ vựng, ngữ pháp, bài học và dữ liệu chữ Hán. |
+| `content/` | Tài liệu nguồn và nội dung biên soạn liên quan đến giáo trình. |
+| `audio/` | Tài nguyên âm thanh và thông tin ghi công. |
 | `luyen-so/` | Trang luyện số tiếng Trung độc lập. |
-| `bvt-ai-chat-widget.js`, `bvt-ai-chat-worker.js` | Giao diện AI chat và Worker phía máy chủ. |
-| `asr-*.js`, `ocr-worker.js` | Các worker nhận diện giọng nói và hình ảnh. |
-| `sw.js`, `manifest.webmanifest` | Service Worker, cache offline và cấu hình PWA. |
-| `qa-tests/` | Bộ kiểm thử hồi quy Node.js. |
-| `scripts/`, `tools/` | Script tạo, kiểm tra và hỗ trợ xử lý dữ liệu/mã nguồn. |
-| `.github/workflows/` | GitHub Actions kiểm thử, đóng gói và triển khai GitHub Pages. |
-| `docs/`, `QA/`, `QA-REPORTS/` | Tài liệu dữ liệu, quyết định dự án và báo cáo kiểm thử. |
-| `LICENSES.txt` | Ghi chú giấy phép và nguồn tham chiếu của tài nguyên bên thứ ba. |
+| `vendor/` | Thư viện bên thứ ba được lưu trong repository. |
+| `qa-tests/` | Kiểm thử hồi quy bằng Node.js và các bài kiểm tra liên quan. |
+| `scripts/`, `tools/` | Công cụ tạo, kiểm tra và hỗ trợ dữ liệu. |
+| `.github/workflows/` | Quy trình kiểm thử và triển khai tự động. |
+| `docs/`, `QA/`, `QA-REPORTS/` | Tài liệu dự án và báo cáo chuyên môn. |
+| `LICENSES.txt` | Thông tin giấy phép và ghi công tài nguyên bên thứ ba. |
 
----
+## Triển khai
 
-## 7. Đóng gói và triển khai
+Website được cấu hình triển khai bằng GitHub Actions lên GitHub Pages từ nhánh `main`.
 
-Website được triển khai tự động lên GitHub Pages từ nhánh `main` qua workflow `.github/workflows/deploy-pages.yml`.
+Workflow chính: `.github/workflows/deploy-pages.yml`.
 
-Quy trình chính:
+Quy trình triển khai hiện tại thực hiện các bước chính:
+1. Lấy mã nguồn từ nhánh `main`.
+2. Thiết lập Node.js và Python.
+3. Chuẩn bị dữ liệu Pinyin cho phần ngữ pháp theo quy trình build.
+4. Chạy các nhóm kiểm thử được khai báo trong workflow.
+5. Đóng gói HTML, CSS, JavaScript, dữ liệu, âm thanh, thư viện và tài nguyên PWA vào thư mục triển khai.
+6. Tạo `build-info.json` chứa commit SHA và nhãn phiên bản `V43.0`.
+7. Triển khai artifact lên GitHub Pages.
 
-1. Checkout mã nguồn và thiết lập Node.js 22/Python 3.12.
-2. Chạy `python3 tools/vendor_stroke_data.py --check` để xác minh 9.796 tệp nét, checksum và giấy phép.
-3. Tạo Pinyin chú thích cho dữ liệu ngữ pháp HSK 3.0 và kiểm tra đủ 593 bản ghi.
-4. Chạy các kiểm thử hồi quy cho Menu 18, HSK 1–6, Menu 1.1 và dữ liệu khóa học.
-5. Đóng gói trang chính, JavaScript/CSS, dữ liệu JSON, âm thanh Pinyin, trang luyện số, biểu tượng và tệp PWA vào thư mục `site/`.
-6. Tạo `build-info.json` chứa commit SHA và nhãn phát hành V43.0.
-7. Upload artifact và triển khai bằng GitHub Pages.
+## Nguồn dữ liệu và ghi công
 
-Phiên bản phát hành của ứng dụng vẫn là **V43.0**; thay đổi cache hoặc chuỗi truy vấn tài nguyên không tạo phiên bản sản phẩm mới.
+- **HSK 3.0:** Chinese Testing International (CTI), trang đề cương: https://www.chinesetest.cn/syllabus. Snapshot từ vựng và dữ liệu ngữ pháp được lưu trong thư mục `data/`.
+- **CVDICT / CC-CEDICT:** dữ liệu từ điển Trung–Việt; tham khảo https://github.com/ph0ngp/CVDICT. Giấy phép dữ liệu được ghi nhận là Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/.
+- **Hanzi Writer:** https://github.com/chanind/hanzi-writer.
+- **Hanzi Writer Data:** https://github.com/chanind/hanzi-writer-data.
+- **Make Me a Hanzi:** https://github.com/skishore/makemeahanzi.
+- **AnimCJK:** https://github.com/parsimonhi/animCJK.
+- **Âm thanh Pinyin:** https://github.com/hugolpz/audio-cmn. Thông tin người đọc và giấy phép được ghi trong `audio/pinyin/ATTRIBUTION.txt`.
+- **Thư viện bên thứ ba:** xem `LICENSES.txt` và các tệp giấy phép đi kèm trong repository.
 
----
+Dữ liệu và thư viện bên thứ ba vẫn phải giữ thông tin nguồn, giấy phép và ghi công tương ứng khi được sử dụng hoặc phân phối lại. README này không thay thế các tệp giấy phép gốc.
 
-## 8. Quy tắc bảo trì
+## Ghi chú phiên bản
 
-- Giữ nguyên nhãn phiên bản phát hành **V43.0** trừ khi có yêu cầu phát hành phiên bản mới.
-- Không đổi ID, số lượng hoặc nội dung dữ liệu JSON trong `data/` khi chưa có yêu cầu và kiểm tra đối chiếu.
-- Với dữ liệu CTI, phân biệt rõ nội dung nguồn chính thức với bản dịch/giải thích và nội dung bổ sung do BVT biên soạn.
-- Không chia HSK 7–9 thành ba cấp độ chính thức riêng; C1/C2/C3 chỉ là cách chia sư phạm của giao diện BVT.
-- Không xóa thông báo giấy phép hoặc ghi công của CVDICT, dữ liệu âm thanh Pinyin, Hanzi Writer hay tài nguyên bên thứ ba.
-- Không đưa API key, token, mật khẩu hoặc bí mật dịch vụ vào mã nguồn frontend, README, log hoặc commit.
-- Trước khi gửi thay đổi, chạy `node --test qa-tests/*.test.cjs`, các validator liên quan và `git diff --check`.
-- Khi thay đổi HTML/JavaScript được cache, cập nhật chuỗi truy vấn tài nguyên hoặc namespace cache Service Worker để trình duyệt nhận đúng bản mới.
+- Nhãn phiên bản ứng dụng hiện tại: **V43.0**.
+- Thay đổi nội dung README, mã cache hoặc chuỗi truy vấn tài nguyên không tự động tạo ra phiên bản sản phẩm mới.
+- Các thống kê trong tài liệu phản ánh những tệp dữ liệu đang có trong repository; khi dữ liệu nguồn thay đổi, số liệu mô tả cần được đối chiếu lại.
