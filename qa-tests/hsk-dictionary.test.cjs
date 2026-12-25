@@ -222,7 +222,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-listening-button-gap-20261225a'/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-study-20261225a'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
