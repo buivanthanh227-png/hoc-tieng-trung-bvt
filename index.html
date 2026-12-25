@@ -8140,7 +8140,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-a').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
