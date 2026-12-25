@@ -116,10 +116,11 @@ test('Menu 18 renders every grammar example, not only the first', async () => {
   await openLesson(ui, 9, 31);
   for (const item of target.grammar) {
     for (const example of item.examples) {
-      assert.ok(
-        ui.lesson.innerHTML.includes('data-speak="' + escapeHtml(example.zh) + '"'),
-        'grammar ' + item.id + ' example missing from lesson view: ' + example.zh
-      );
+      const grammarStart = ui.lesson.innerHTML.indexOf('data-course-part="4"');
+      const grammarEnd = ui.lesson.innerHTML.indexOf('data-course-part="5"', grammarStart);
+      const grammarHtml = ui.lesson.innerHTML.slice(grammarStart, grammarEnd);
+      assert.ok(grammarHtml.includes('course-study-line'), 'grammar examples should use compact inline rows');
+      assert.ok(!grammarHtml.includes('data-speak='), 'individual grammar example audio buttons should be removed');
       assert.ok(ui.lesson.innerHTML.includes(escapeHtml(example.zh)), 'grammar ' + item.id + ' example text missing');
       assert.ok(ui.lesson.innerHTML.includes(escapeHtml(example.vi)), 'grammar ' + item.id + ' Vietnamese example missing');
     }
@@ -178,4 +179,23 @@ test('Grammar rendering keeps a guarded implementation without schema changes', 
       assert.equal(item.zh, item.examples[0].zh, 'grammar ' + item.id + ' first example stays the lead example');
     }
   }
+});
+
+
+test('Menu 18 pronunciation, grammar and dialogue sections use compact rows without per-line audio buttons', async () => {
+  const ui = await bootRuntime();
+  await openLesson(ui, 1, 1);
+  const html = ui.lesson.innerHTML;
+  const section = n => {
+    const start = html.indexOf('data-course-part="' + n + '"');
+    const next = html.indexOf('data-course-part="' + (n + 1) + '"', start);
+    return html.slice(start, next < 0 ? html.length : next);
+  };
+  for (const n of [3, 4, 5]) {
+    assert.ok(section(n).includes('course-compact-study'), 'part ' + n + ' should use compact layout');
+    assert.ok(section(n).includes('course-study-line'), 'part ' + n + ' should group Hanzi, Pinyin and meaning');
+    assert.ok(!section(n).includes('data-speak='), 'part ' + n + ' should not show per-item audio buttons');
+  }
+  assert.ok(section(3).includes('data-course-play-text='), 'pronunciation section keeps its play-all control');
+  assert.ok(section(5).includes('data-course-play-text='), 'each dialogue keeps its play-whole-text control');
 });
