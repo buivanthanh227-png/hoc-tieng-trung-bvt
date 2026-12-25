@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
@@ -36,7 +36,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -136,7 +136,7 @@ test('Redundant lesson handwriting section is removed while vocabulary handwriti
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -203,6 +203,10 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-recall input.correct{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
   assert.ok(script.includes('.course-question button.right,#panel-hsk-course [data-listen-answer].right{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
   assert.ok(script.includes('.course-question button.wrong,#panel-hsk-course [data-listen-answer].wrong{border-color:#dc2626!important;background:#fff1f2!important;color:#991b1b!important}'));
+  assert.ok(script.includes('.course-answer-feedback{font-size:14px;font-weight:900;line-height:1.5}'));
+  assert.ok(script.includes('.course-answer-feedback.correct{color:#15803d}'));
+  assert.ok(script.includes('.course-answer-feedback.wrong{color:#dc2626}'));
+  assert.ok(script.includes("(ok?'Chính xác':'Sai')"), 'Quiz and listening feedback use clear, styled status labels.');
 });
 
 test('Menu 18 tab uses the approved fixed violet palette without changing HSK level palettes', () => {
