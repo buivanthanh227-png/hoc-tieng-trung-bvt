@@ -16,11 +16,19 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-sections-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
   assert.ok(script.includes('.course-play-all+.course-play-all{margin-left:8px}'));
 });
 
+
+test('Menu 18 omits redundant instructional notes in dialogue, listening and audio sections', () => {
+  assert.ok(!script.includes('Hội thoại được biên soạn theo tình huống giao tiếp của bài.'));
+  assert.ok(!script.includes('Nghe đoạn sau, không nhìn chữ trong lần nghe đầu tiên.'));
+  assert.ok(!script.includes('Phát lần lượt từ vựng, ví dụ phát âm, ví dụ ngữ pháp'));
+  assert.ok(!script.includes('Đối chiếu Menu 1.3 · ID'));
+  assert.ok(!script.includes('Điểm ngữ pháp trọng tâm · HSK'));
+});
 
 test('Every lesson vocabulary term can send a contextual usage question to the general AI chat', () => {
   const vocabularyRenderer = script.slice(script.indexOf("const words=part(2"), script.indexOf("const pron=part(3"));
@@ -37,7 +45,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-sections-a';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -137,7 +145,7 @@ test('Redundant lesson handwriting section is removed while vocabulary handwriti
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-sections-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -412,8 +420,8 @@ test('All HSK course loaders share one dataset validator', () => {
 });
 
 test('Service worker registration version matches the current cache release', () => {
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-compact-study-a'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-study-20261225a'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-study-notes-20261225b'"));
 });
 
 
