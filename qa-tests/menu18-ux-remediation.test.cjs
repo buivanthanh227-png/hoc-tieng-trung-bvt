@@ -277,7 +277,7 @@ test('HTML, runtime and service worker cache versions stay synchronized and V43.
   assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-listening-button-gap-a'));
   assert.ok(html.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
   assert.ok(sw.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-recall-feedback-b'));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-listening-button-gap-a'));
   assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-listening-button-gap-20261225a'"));
   assert.ok(html.includes('HỌC TIẾNG TRUNG BVT-V43.0'));
   assert.ok(read('manifest.webmanifest').includes('HỌC TIẾNG TRUNG BVT-V43.0'));
