@@ -19,6 +19,8 @@ test('Menu 18 runtime parses and is included in the main app', () => {
   assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
   assert.ok(script.includes('.course-play-all+.course-play-all{margin-left:8px}'));
+  assert.ok(script.includes('.course-compact-study .course-hanzi-text{color:#b42318;font-weight:850}'));
+  assert.ok(script.includes('.course-compact-study .course-meaning{color:#15803d;font-size:12px}'));
 });
 
 
