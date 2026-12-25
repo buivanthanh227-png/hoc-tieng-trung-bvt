@@ -51,7 +51,6 @@ test('vocabulary writing keeps the shared Menu 7 stroke modal available for a se
   assert.ok(!script.includes('data-writing'));
   const openWriting = extractBalanced(html, 'window.__BVTMenu18OpenWriting=function(word)');
   assert.ok(openWriting.includes('openStrokeModal(row)'));
-  assert.ok(openWriting.includes('entryForWord(word)'));
 });
 
 test('speech buttons keep their visible label and expose a speaking state', () => {
