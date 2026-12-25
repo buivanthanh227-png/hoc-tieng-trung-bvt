@@ -80,14 +80,14 @@ test('Menu 18 returns to the HSK level picker when leaving the menu instead of r
   assert.ok(!script.includes('function readCoursePosition'));
   assert.ok(!script.includes('savedPosition'));
   assert.ok(script.includes("window.localStorage.removeItem('bvt-menu18-last-position-v1')"));
-  assert.ok(script.includes("if(tabButton&&tabButton.dataset.tab!=='hsk-course'&&!returningFromLessonWriting)resetCourseView();"));
-  assert.ok(script.includes("const returningFromLessonWriting=!!(tabButton&&tabButton.dataset.tab==='write'&&writingReturnButton&&!writingReturnButton.hidden);"));
+  assert.ok(script.includes("if(tabButton&&tabButton.dataset.tab!=='hsk-course')resetCourseView();"));
+  assert.ok(!script.includes('writingReturnButton'));
 });
 
-test('returning to the lesson list hides the writing return button and scrolls to the top', () => {
-  assert.ok(script.includes("if(target.closest('[data-back]')){lesson.hidden=true;list.hidden=false;lesson.innerHTML='';if(writingReturnButton)writingReturnButton.hidden=true;"));
+test('returning to the lesson list scrolls to the top without a redundant writing return button', () => {
+  assert.ok(script.includes("if(target.closest('[data-back]')){lesson.hidden=true;list.hidden=false;lesson.innerHTML='';"));
   assert.ok(script.includes("requestAnimationFrame(()=>list.scrollIntoView({behavior:'smooth',block:'start'}))"));
-  assert.ok(script.includes("if(writingReturnButton&&(!tabButton||tabButton.dataset.tab!=='write'))writingReturnButton.hidden=true;"));
+  assert.ok(!script.includes('writingReturnButton'));
 });
 
 test('the AI launcher is hidden while a Menu 18 course panel is visible on mobile', () => {
@@ -104,9 +104,11 @@ test('HSK 7-9 is precached as an optional asset so first offline open works', ()
   assert.ok(!required.includes('hsk7-9-course-lessons.json'));
 });
 
-test('writing CTA switches to Menu 7 and opens the whole lesson writing list with a return button', () => {
-  assert.ok(script.includes("document.querySelector('.tab[data-tab=\"write\"]')?.click();window.setTimeout(()=>window.__BVTMenu18OpenWriting(writingWords),0);"));
-  assert.ok(script.includes("writingReturnButton.textContent='← Quay lại '+lessonDisplay(activeLessonNumber);writingReturnButton.hidden=false;"));
+test('lesson-level writing CTA is removed while vocabulary writing remains', () => {
+  assert.ok(!script.includes('data-writing'));
+  assert.ok(!script.includes('writingWords'));
+  assert.ok(script.includes('data-write-word'));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
 });
 
 test('HSK 5 and HSK 6 quizzes do not repeat an identical option set inside a lesson', () => {
