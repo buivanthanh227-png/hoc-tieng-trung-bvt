@@ -214,12 +214,12 @@ async function openLesson(ui, number) {
   await ui.settle(() => ui.lesson.innerHTML.includes(course.lessons[number - 1].title) && ui.lesson.innerHTML.includes('course-part-1'), 'lesson ' + number);
 }
 
-test('HSK 9 opens all fifteen lessons with fourteen sections and matching vocabulary counts', async () => {
+test('HSK 9 opens all fifteen lessons with thirteen sections and matching vocabulary counts', async () => {
   const ui = await bootRuntime();
   await openGroupNine(ui);
   for (const lesson of hsk9) {
     await openLesson(ui, lesson.n);
-    for (let part = 1; part <= 14; part += 1) {
+    for (let part = 1; part <= 13; part += 1) {
       assert.ok(ui.lesson.innerHTML.includes('course-part-' + part), 'lesson ' + lesson.n + ' part ' + part);
     }
     assert.equal((ui.lesson.innerHTML.match(/class="course-word"/g) || []).length, lesson.words.length, 'lesson ' + lesson.n + ' word cards');

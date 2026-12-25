@@ -45,30 +45,12 @@ test('AI launcher is hidden for an open lesson at every width and for the whole 
   assert.ok(widget.includes('@media(max-width:700px){:host(.hsk2-lesson-open) .launcher-wrap,:host(.course-panel-open) .launcher-wrap{display:none!important}}'));
 });
 
-test('writing CTA sends the whole lesson writing list and refuses an empty Hanzi payload', () => {
-  assert.ok(script.includes('const writingWords=activeLessonData&&Array.isArray(activeLessonData.writing)?activeLessonData.writing.filter(Boolean):[];'));
-  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writingWords)'));
-  assert.ok(!script.includes('const firstWriting='));
+test('vocabulary writing keeps the shared Menu 7 stroke modal available for a selected word', () => {
+  assert.ok(script.includes('data-write-word="\'+esc(w[1])+\'"'));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
+  assert.ok(!script.includes('data-writing'));
   const openWriting = extractBalanced(html, 'window.__BVTMenu18OpenWriting=function(word)');
-  assert.ok(openWriting.includes('Array.isArray(word)'));
-  assert.ok(openWriting.includes('Không tìm thấy chữ Hán để luyện viết.'));
-  assert.ok(openWriting.includes("title.textContent='Luyện viết '+chars.length+' chữ của bài'"));
-
-  const calls = [];
-  const context = {
-    window: {},
-    document: { getElementById: () => ({ textContent: '' }) },
-    entryForWord: () => null,
-    openStrokeModal: row => calls.push(row),
-    toast: message => calls.push(message)
-  };
-  vm.runInNewContext(
-    openWriting + '\nwindow.__BVTMenu18OpenWriting(["老人","邻居"]);window.__BVTMenu18OpenWriting("  ");',
-    context
-  );
-  assert.equal(calls.length, 2);
-  assert.equal(calls[0][0], '老人邻居');
-  assert.equal(calls[1], 'Không tìm thấy chữ Hán để luyện viết.');
+  assert.ok(openWriting.includes('openStrokeModal(row)'));
 });
 
 test('speech buttons keep their visible label and expose a speaking state', () => {
@@ -253,13 +235,16 @@ test('part navigation uses section names, accessible labels and optional section
   assert.equal(sections[6], 'Nghe');
   assert.equal(sections[7], 'Đọc');
   assert.equal(sections[8], 'Ôn tập');
-  assert.equal(sections[9], 'Luyện viết');
-  assert.equal(sections[10], 'Quiz');
-  assert.ok(script.includes('Array.from({length:11}'));
+  assert.equal(sections[9], 'Quiz');
+  assert.equal(sections[10], 'Audio');
+  assert.equal(sections[11], 'Viết luận');
+  assert.equal(sections[12], 'Dịch');
+  assert.equal(sections[13], 'Nói');
+  assert.ok(script.includes('Array.from({length:10}'));
   assert.ok(script.includes('data-jump-part="'));
   assert.ok(script.includes('aria-label="Mở phần '));
   assert.ok(script.includes('aria-pressed="'));
-  assert.ok(script.includes('[d.writingTask?12:0,d.translation?13:0,d.speaking?14:0]'));
+  assert.ok(script.includes('[d.writingTask?11:0,d.translation?12:0,d.speaking?13:0]'));
   assert.ok(script.includes('b.setAttribute(\'aria-pressed\',String(on));'));
 });
 
