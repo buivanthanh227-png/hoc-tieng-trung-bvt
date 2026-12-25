@@ -251,7 +251,7 @@ test('HSK 9 quiz, listening, TTS, writing and AI actions work', async () => {
   assert.match(feedback.innerHTML, /Chính xác/);
   ui.click(answers[(correctQuiz + 1) % 3]);
   assert.ok(answers[(correctQuiz + 1) % 3].classList.contains('wrong'), 'wrong quiz answer gets wrong state');
-  assert.match(feedback.innerHTML, /Chưa đúng/);
+  assert.match(feedback.innerHTML, /Sai/);
 
   const listeningFeedback = fakeElement();
   const listeningButtons = [0, 1, 2].map(index => clickTarget({ listenAnswer: String(index) }));
