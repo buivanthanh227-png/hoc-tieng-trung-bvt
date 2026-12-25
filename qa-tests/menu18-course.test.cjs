@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
   assert.ok(script.includes('.course-play-all+.course-play-all{margin-left:8px}'));
 });
@@ -45,7 +45,7 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
   assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b';
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -145,7 +145,7 @@ test('Redundant lesson handwriting section is removed while vocabulary handwriti
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -210,6 +210,10 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-part-nav button{border-color:var(--course-border);background:var(--course-light);color:var(--course-ink)}'));
   assert.ok(script.includes('.course-word>div small{color:var(--course-main)}'));
   assert.ok(script.includes('.course-recall input.correct{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
+  assert.ok(script.includes('.course-recall label>span{font-size:16px;font-weight:800;line-height:1.45;color:#1e293b;overflow-wrap:anywhere}'));
+  assert.ok(script.includes('.course-recall input{width:100%;max-width:112px;justify-self:end;min-height:44px;padding:7px 8px;font-size:16px;text-align:center}'));
+  assert.ok(script.includes('grid-template-columns:minmax(0,1fr) minmax(82px,104px)'));
+  assert.ok(script.includes("'<label><span>'+esc(x[0])+'</span><input type=\"text\" data-recall=\"'+i+'\""));
   assert.ok(script.includes('.course-question button.right,#panel-hsk-course [data-listen-answer].right{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
   assert.ok(script.includes('.course-question button.wrong,#panel-hsk-course [data-listen-answer].wrong{border-color:#dc2626!important;background:#fff1f2!important;color:#991b1b!important}'));
   assert.ok(script.includes('.course-answer-feedback{font-size:14px;font-weight:900;line-height:1.5}'));
@@ -421,7 +425,7 @@ test('All HSK course loaders share one dataset validator', () => {
 
 test('Service worker registration version matches the current cache release', () => {
   assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-compact-study-notes-20261225b'"));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-recall-meaning-20261225a'"));
 });
 
 

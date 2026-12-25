@@ -186,11 +186,11 @@ test('Menu 18 loads the repaired HSK 5 data and packages it for Pages and offlin
   const deploy = read('.github/workflows/deploy-pages.yml');
   const html = read('index.html');
   assert.ok(runtime.includes("'5':{url:'./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a',total:1600}"));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-compact-study-notes-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
   assert.ok(sw.includes('data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a'));
   assert.ok(deploy.includes('data/hsk5-course-lessons.json'));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu18-compact-study-notes-20261225b'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu18-recall-meaning-20261225a'));
 });
 
 test('HSK 1-4 protected course data keeps its audited counts', () => {
