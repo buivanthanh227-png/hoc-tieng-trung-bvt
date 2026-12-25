@@ -363,7 +363,7 @@ test('HSK 2 QA remediation regressions: pinyin, recall, writing, gloss, coverage
   assert.match(byId('357')[3], /tiêu/i);
   assert.match(byId('358')[3], /hoa/i);
   assert.match(course.sourceStatus, /404/);
-  assert.match(script, /isHsk2\?x\[0\]:x\[2\]/);
+  assert.match(script, /d\.pronunciation\.flatMap\(x=>\[x\[0\],x\[2\]\]\)/);
   assert.match(script, /normRecall/);
   assert.match(script, /HSK2_QA_STYLE/);
   assert.match(script, /Đang tải danh sách bài học/);
