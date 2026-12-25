@@ -164,7 +164,7 @@ test('quiz success and failure colours cannot be overridden by the level theme',
   assert.ok(script.includes('button.wrong{border-color:#dc2626;color:#991b1b}'));
   assert.ok(script.includes("if(!ok)node.querySelector('[data-answer=\"'+q[2]+'\"]')?.classList.add('right');"));
   assert.ok(script.includes("if(!ok)node.querySelector('[data-listen-answer=\"'+activeLessonData.listening.answer+'\"]')?.classList.add('right');"));
-  assert.ok(script.includes("(ok?'Chính xác. ':'Chưa đúng. ')"));
+  assert.ok(script.includes("(ok?'Chính xác':'Sai')"));
 });
 
 test('loading, timeout and retry states always keep a way back and a clear message', () => {
@@ -273,12 +273,12 @@ test('service worker keeps HSK 1-6 required, HSK 7-9 optional and does not block
 });
 
 test('HTML, runtime and service worker cache versions stay synchronized and V43.0 is preserved', () => {
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261224-ai-label-c'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b'));
   assert.ok(html.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
   assert.ok(sw.includes('bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a'));
-  assert.ok(html.includes('sw.js?v=bvt-cache-20261224-menu18-ai-label-c'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-ai-label-20261224c'"));
+  assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-recall-feedback-b'));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-recall-feedback-20261225b'"));
   assert.ok(html.includes('HỌC TIẾNG TRUNG BVT-V43.0'));
   assert.ok(read('manifest.webmanifest').includes('HỌC TIẾNG TRUNG BVT-V43.0'));
 });
