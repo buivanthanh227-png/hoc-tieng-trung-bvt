@@ -18,6 +18,7 @@ test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
   assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-listening-button-gap-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
+  assert.ok(script.includes('.course-play-all+.course-play-all{margin-left:8px}'));
 });
 
 
