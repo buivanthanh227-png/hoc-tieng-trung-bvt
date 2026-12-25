@@ -184,7 +184,7 @@ test('Grammar rendering keeps a guarded implementation without schema changes', 
 
 test('Menu 18 pronunciation, grammar and dialogue sections use compact rows without per-line audio buttons', async () => {
   const ui = await bootRuntime();
-  await openLesson(ui, 1, 1);
+  await openLesson(ui, 2, 1);
   const html = ui.lesson.innerHTML;
   const section = n => {
     const start = html.indexOf('data-course-part="' + n + '"');
