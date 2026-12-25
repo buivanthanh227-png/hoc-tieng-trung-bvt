@@ -389,7 +389,7 @@ test('HSK 2 lesson audio reads focus words and example sentences, not Vietnamese
 });
 
 test('Pinyin quiz questions hide the question Pinyin until after the learner answers', () => {
-  const quizLine = script.match(/const quiz=part\(10[\s\S]*?;\n/)[0];
+  const quizLine = script.match(/const quiz=part\(9[\s\S]*?;\n/)[0];
   assert.ok(quizLine.includes('hideQuestionPinyin'));
   assert.ok(quizLine.includes("py(hideQuestionPinyin?'':q[4])"));
   const hsk2 = JSON.parse(read('data/hsk2-course-lessons.json'));
