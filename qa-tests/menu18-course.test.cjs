@@ -24,6 +24,14 @@ test('Menu 18 runtime parses and is included in the main app', () => {
 });
 
 
+test('Menu 18 removes redundant instructional notes from compact study sections', () => {
+  assert.ok(!script.includes('Hội thoại được biên soạn theo tình huống giao tiếp của bài.'));
+  assert.ok(!script.includes('Nghe đoạn sau, không nhìn chữ trong lần nghe đầu tiên.'));
+  assert.ok(!script.includes('Phát lần lượt từ vựng, ví dụ phát âm, ví dụ ngữ pháp'));
+  assert.ok(!script.includes('Đối chiếu Menu 1.3 · ID'));
+  assert.ok(!script.includes('Điểm ngữ pháp trọng tâm · HSK'));
+});
+
 test('Every lesson vocabulary term can send a contextual usage question to the general AI chat', () => {
   const vocabularyRenderer = script.slice(script.indexOf("const words=part(2"), script.indexOf("const pron=part(3"));
   assert.ok(vocabularyRenderer.includes('data-course-ask-ai="1"'));
