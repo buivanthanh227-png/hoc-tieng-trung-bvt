@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-listening-button-gap-a'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
 });
 
