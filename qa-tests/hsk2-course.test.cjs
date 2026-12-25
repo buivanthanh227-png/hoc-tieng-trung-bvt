@@ -46,7 +46,7 @@ test('All 200 HSK 2 words map one-to-one to official BVT vocabulary IDs 301–50
   }
 });
 
-test('Every HSK 2 lesson contains all eleven sections and working-practice data', () => {
+test('Every HSK 2 lesson retains course data after removing the duplicate handwriting section', () => {
   for (const lesson of course.lessons) {
     assert.ok(lesson.goals.length >= 3);
     assert.ok(lesson.words.length >= 10);
@@ -95,7 +95,7 @@ test('HSK lesson rows use isolated delegated navigation for HSK 1 and HSK 2', ()
   assert.doesNotMatch(script, /lesson\.addEventListener\('click'/);
 });
 
-test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
+test('HSK 2 lesson renderer produces the ten shared lesson sections', () => {
   const posStart = script.indexOf('const COURSE_POS_MAP');
   const posFn = script.indexOf('function coursePosVi(', posStart);
   const posEnd = script.indexOf('\n', posFn);
@@ -123,7 +123,7 @@ test('HSK 2 lesson renderer produces the full 11-part lesson view', () => {
     navActions() { return '<div class="course-nav-actions"><button data-back>← Danh sách bài</button><button data-next-lesson>Bài tiếp theo →</button></div>'; }
   };
   vm.runInNewContext(helpers + script.slice(start, end) + 'renderOtherLesson();', sandbox);
-  for (const part of Array.from({length:11}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
+  for (const part of Array.from({length:10}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
     assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
   }
   assert.ok(target.innerHTML.includes('HSK 2 · Bài 1/15'));
@@ -188,14 +188,14 @@ test('Non-navigation lesson controls do not reveal the HSK lesson list', () => {
 });
 
 test('HSK 1 lesson 1 has ten sections, with external audio last and no video or English label', () => {
-  assert.match(script, /Array\.from\(\{length:11\}/);
-  assert.ok(script.includes("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
-  assert.ok(script.indexOf("const quiz=part(10") < script.indexOf("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
+  assert.match(script, /Array\.from\(\{length:10\}/);
+  assert.ok(script.includes("const audio=part(10,'NGHE – AUDIO BÀI HỌC'"));
+  assert.ok(script.indexOf("const quiz=part(9") < script.indexOf("const audio=part(10,'NGHE – AUDIO BÀI HỌC'"));
   assert.doesNotMatch(script, /VIDEO \/ HOẠT HÌNH|course-animation|TONGUE TWISTER/);
 });
 
 test('Data-driven HSK lessons put external audio after the quiz', () => {
-  assert.ok(script.indexOf('const quiz=part(10') < script.indexOf("const audio=part(11,'NGHE – AUDIO BÀI HỌC'"));
+  assert.ok(script.indexOf('const quiz=part(9') < script.indexOf("const audio=part(10,'NGHE – AUDIO BÀI HỌC'"));
   assert.ok(script.includes('quiz,audio'));
   assert.doesNotMatch(script, /VIDEO \/ HOẠT HÌNH|course-animation/);
 });
