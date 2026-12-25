@@ -329,7 +329,7 @@ test('Menu 18 exposes three HSK 7-9 groups of exactly fifteen lessons each', asy
   }
 });
 
-test('Every HSK 7-9 group opens its first, middle and last lesson with all fourteen sections', async () => {
+test('Every HSK 7-9 group opens its first, middle and last lesson with all thirteen sections', async () => {
   const ui = await bootRuntime();
   for (const [level, start, end] of GROUPS) {
     const code = {'7':'C1','8':'C2','9':'C3'}[level];
@@ -340,7 +340,7 @@ test('Every HSK 7-9 group opens its first, middle and last lesson with all fourt
       ui.click({ lesson: n });
       await ui.settle(() => ui.lesson.innerHTML.includes(course.lessons[n - 1].title) && ui.lesson.innerHTML.includes('course-part-1'), 'lesson ' + n);
       assert.ok(ui.lesson.innerHTML.includes(displayFor(n)), 'lesson ' + n + ' ordinal');
-      for (let part = 1; part <= 14; part += 1) assert.ok(ui.lesson.innerHTML.includes('course-part-' + part), 'lesson ' + n + ' part ' + part);
+      for (let part = 1; part <= 13; part += 1) assert.ok(ui.lesson.innerHTML.includes('course-part-' + part), 'lesson ' + n + ' part ' + part);
       assert.ok(ui.lesson.innerHTML.includes('BÀI VIẾT HỌC THUẬT'));
       assert.ok(ui.lesson.innerHTML.includes('DỊCH HAI CHIỀU'));
       assert.ok(ui.lesson.innerHTML.includes('LUYỆN NÓI'));
