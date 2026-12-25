@@ -1,4 +1,4 @@
-# HỌC TIẾNG TRUNG BVT — V43.0
+# HỌC TIẾNG TRUNG BVT-V43.0
 
 **Học thêm một ngôn ngữ — Sống thêm một cuộc đời.**
 
@@ -13,7 +13,7 @@ Dự án được xây dựng từ góc nhìn của một người đang học t
 - **Website:** https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/
 - **GitHub:** https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
 - **Nhánh chính:** `main`
-- **Phiên bản ứng dụng:** `V43.0`
+- **Phiên bản phát hành hiện tại:** **V43.0**
 
 ## Tổng quan chức năng
 
@@ -71,6 +71,8 @@ Menu 18 hiện được tích hợp trong ứng dụng chính, không phải m�
 - Tổng dữ liệu giáo trình gồm 135 bài đọc, 135 bài nghe và 405 đoạn hội thoại.
 
 C1, C2 và C3 là cách BVT chia nội dung HSK 7–9 thành các chặng học tập; không phải ba cấp độ HSK chính thức độc lập.
+
+- Tài liệu tham khảo cho một số nội dung HSK 1–2: **New HSK Course 1 và New HSK Course 2 trên Bdemy**: https://bdemy.co/library/new-hsk-course-1-textbook/read. Nội dung giải thích, hội thoại và hoạt động học trong ứng dụng được biên soạn cho BVT; không sao chép hoặc phân phối lại toàn bộ sách có bản quyền.
 
 ## Dữ liệu học tập
 
@@ -240,7 +242,7 @@ Quy trình triển khai hiện tại thực hiện các bước chính:
 - **Hanzi Writer Data:** https://github.com/chanind/hanzi-writer-data.
 - **Make Me a Hanzi:** https://github.com/skishore/makemeahanzi.
 - **AnimCJK:** https://github.com/parsimonhi/animCJK.
-- **Âm thanh Pinyin:** https://github.com/hugolpz/audio-cmn. Thông tin người đọc và giấy phép được ghi trong `audio/pinyin/ATTRIBUTION.txt`.
+- **Âm thanh Pinyin:** https://github.com/hugolpz/audio-cmn, commit nguồn `f759a0f18f27690742957619e1248ed91e9b3f2c`, nhập từ `24k-abr/syllabs`, người đọc Chen Wang. Giấy phép Creative Commons Attribution-ShareAlike (CC BY-SA); xem `audio/pinyin/ATTRIBUTION.txt`.
 - **Thư viện bên thứ ba:** xem `LICENSES.txt` và các tệp giấy phép đi kèm trong repository.
 
 Dữ liệu và thư viện bên thứ ba vẫn phải giữ thông tin nguồn, giấy phép và ghi công tương ứng khi được sử dụng hoặc phân phối lại. README này không thay thế các tệp giấy phép gốc.
