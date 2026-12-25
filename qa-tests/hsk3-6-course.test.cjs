@@ -39,7 +39,7 @@ test('Menu 18 exposes HSK 3–6 as data-backed levels and loads their own lesson
   assert.match(script, /function render\(\)\{renderOtherLesson\(\);\}/);
 });
 
-test('The generic renderer builds all 11 lesson sections for HSK 3, 4, 5 and 6 data', () => {
+test('The generic renderer builds ten shared lesson sections for HSK 3, 4, 5 and 6 data', () => {
     const posStart = script.indexOf('const COURSE_POS_MAP');
   const posFn = script.indexOf('function coursePosVi(', posStart);
   const posEnd = script.indexOf('\n', posFn);
@@ -63,14 +63,14 @@ const start = script.indexOf('function renderOtherLesson(){');
       SOURCE: 'https://example.test/hsk1',
       SOURCE2: 'https://example.test/hsk2',
       lesson: target,
-      COURSE_SECTIONS: {1:'Mục tiêu',2:'Từ vựng',3:'Phát âm',4:'Ngữ pháp',5:'Hội thoại',6:'Nghe',7:'Đọc',8:'Ôn tập',9:'Luyện viết',10:'Quiz',11:'Audio',12:'Viết luận',13:'Dịch',14:'Nói'},
+      COURSE_SECTIONS: {1:'Mục tiêu',2:'Từ vựng',3:'Phát âm',4:'Ngữ pháp',5:'Hội thoại',6:'Nghe',7:'Đọc',8:'Ôn tập',9:'Quiz',10:'Audio',11:'Viết luận',12:'Dịch',13:'Nói'},
       courseGroupLabel: () => 'HSK ' + level,
       lessonDisplay: () => 'HSK ' + level + ' · Bài 1/15',
       navActions: () => '<div class="course-nav-actions"><button data-next-lesson>Bài tiếp theo →</button></div>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
     vm.runInNewContext(renderer, sandbox);
-    for (let part=1;part<=11;part++) assert.ok(target.innerHTML.includes('data-course-part="'+part+'"'), 'HSK '+level+' missing part '+part);
+    for (let part=1;part<=10;part++) assert.ok(target.innerHTML.includes('data-course-part="'+part+'"'), 'HSK '+level+' missing part '+part);
     assert.ok(target.innerHTML.includes('HSK ' + level + ' · Bài 1/15'));
     assert.ok(target.innerHTML.includes('data-next-lesson'));
   }
