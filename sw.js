@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-recall-feedback-20261225b';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-listening-button-gap-20261225a';
 const STROKE_DATA_VERSION = '2.0.1';
 const STROKE_DATA_PATH = '/data/stroke-data/';
 const REQUIRED_APP_FILES = ['./index.html','./luyen-so/index.html','./manifest.webmanifest','./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204','./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e','./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a','./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b','./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-feedback-b','./data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a','./data/hsk2-course-lessons.json?v=hsk2-course-20261220-remediation-a','./data/hsk3-course-lessons.json?v=hsk3-course-20261220-remediation-a','./data/hsk4-course-lessons.json?v=hsk4-course-20261220-remediation-a','./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a','./data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'];
