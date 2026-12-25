@@ -111,7 +111,7 @@ test('Twelve lesson vocabulary terms map to exact BVT HSK IDs', () => {
   }
 });
 
-test('HSK 1 lesson 1 is data-driven and keeps all eleven sections with audio last', () => {
+test('HSK 1 lesson 1 is data-driven and keeps ten shared sections with audio last', () => {
   const first = courseData.lessons[0];
   assert.equal(first.n, 1);
   assert.equal(first.title, 'AI小语，你好！');
@@ -120,16 +120,19 @@ test('HSK 1 lesson 1 is data-driven and keeps all eleven sections with audio las
   assert.equal(first.quiz.length, 5);
   assert.equal(first.writing.length, 6);
   assert.ok(script.includes('function render(){renderOtherLesson();}'));
-  assert.ok(script.includes('Array.from({length:11}'));
+  assert.ok(script.includes('Array.from({length:10}'));
   assert.ok(!script.includes('function render(){lesson.innerHTML='));
   assert.equal(first.reading.zh, '妈种麻，我放马。马吃麻，妈骂马。');
 });
 
-test('Writing practice provides a return button to the preserved HSK 1 lesson', () => {
-  assert.ok(script.includes('course-return-btn'));
-  assert.ok(script.includes("writingReturnButton.textContent='← Quay lại '+lessonDisplay(activeLessonNumber)"));
-  assert.ok(script.includes("tab.click();list.hidden=true;lesson.hidden=false"));
-  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writingWords)'));
+test('Redundant lesson handwriting section is removed while vocabulary handwriting remains', () => {
+  assert.ok(!script.includes('LUYỆN VIẾT HÁN TỰ'));
+  assert.ok(!script.includes('Mở Menu 7 – Luyện viết Hán tự'));
+  assert.ok(!script.includes('data-writing'));
+  assert.ok(script.includes('data-write-word="\'+esc(w[1])+\'"'));
+  assert.ok(script.includes('window.__BVTMenu18OpenWriting(writeWord.dataset.writeWord)'));
+  assert.ok(script.includes("const quiz=part(9,'KIỂM TRA CUỐI BÀI'"));
+  assert.ok(script.includes("const audio=part(10,'NGHE – AUDIO BÀI HỌC'"));
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
@@ -162,10 +165,9 @@ test('Pronunciation controls are present in lesson parts 3, 5 and 7', () => {
   for (const word of ['你好','不客气','老师，您好！','大家好！','你们好！','谢谢！','再见！']) assert.ok(courseData.lessons[0].dialogues.some(d=>d.lines.some(line=>line[1].includes(word))) || courseData.lessons[0].pronunciation.some(p=>p[2].includes(word)), 'Missing lesson 1 speech text ' + word);
 });
 
-test('Lesson recall validates answers live and Menu 7 returns to the correct lesson section', () => {
+test('Lesson recall validates answers live and remains available before the quiz', () => {
   assert.ok(script.includes("panel.addEventListener('input',e=>{const input=e.target.closest('[data-recall]')"));
-  assert.ok(script.includes('const writingPart=9;'));
-  assert.ok(script.includes("lesson.querySelector('#course-part-'+writingPart)?.scrollIntoView"));
+  assert.ok(script.includes("const quiz=part(9,'KIỂM TRA CUỐI BÀI'"));
   assert.ok(script.includes('aria-live="polite"'));
   assert.ok(script.includes("window.addEventListener('click',event=>{const rawTarget=event.target;const target=rawTarget&&typeof rawTarget.closest==='function'?rawTarget:rawTarget?.parentElement;if(!target||!panel.contains(target)||typeof target.closest!=='function')return;event.stopPropagation();event.stopImmediatePropagation();"));
   assert.ok(script.includes("const openLesson=target.closest('[data-open-lesson]');if(openLesson){open(Number(openLesson.dataset.openLesson));return;}"));
@@ -175,7 +177,7 @@ test('Lesson recall validates answers live and Menu 7 returns to the correct les
 test('Lesson header is compact and part navigation is a two-row grid without horizontal scrolling', () => {
   assert.ok(script.includes('grid-template-columns:repeat(6,minmax(0,1fr))'));
   assert.ok(script.includes('overflow-wrap:anywhere'));
-  assert.ok(script.includes('Array.from({length:11}'));
+  assert.ok(script.includes('Array.from({length:10}'));
   assert.ok(script.includes("COURSE_SECTIONS[i+1]"));
   assert.ok(!script.includes('overflow-x:auto'));
 });
@@ -494,7 +496,6 @@ test('Menu 18 resets to the HSK level picker when leaving the menu', () => {
     levelBox:{hidden:true,querySelectorAll(){return buttons.map(b=>({setAttribute(name,value){b[name]=value;}}));}},
     list:{hidden:false,innerHTML:'old list'},
     lesson:{hidden:false,innerHTML:'old lesson'},
-    writingReturnButton:{hidden:false},
     window:{localStorage:{removeItem(key){removedKeys.push(key);}}},
     syncAiLauncher(){}
   });
@@ -511,7 +512,6 @@ test('Menu 18 resets to the HSK level picker when leaving the menu', () => {
   assert.equal(context.list.innerHTML,'');
   assert.equal(context.lesson.hidden,true);
   assert.equal(context.lesson.innerHTML,'');
-  assert.equal(context.writingReturnButton.hidden,true);
   assert.equal(context.lessonRequestToken,5);
   assert.deepEqual(removedKeys,['bvt-menu18-last-position-v1']);
   assert.deepEqual(buttons.map(b=>b['aria-pressed']),['false','false','false']);
@@ -522,6 +522,4 @@ test('Menu 18 resets to the HSK level picker when leaving the menu', () => {
   const navEnd = script.indexOf("panel.dataset.level=active",navStart);
   const navHandler = script.slice(navStart,navEnd);
   assert.ok(navHandler.includes("tabButton.dataset.tab!=='hsk-course'"));
-  assert.ok(navHandler.includes("tabButton.dataset.tab==='write'&&writingReturnButton&&!writingReturnButton.hidden"),
-    'In-lesson writing must preserve the lesson so the return button can restore it');
 });
