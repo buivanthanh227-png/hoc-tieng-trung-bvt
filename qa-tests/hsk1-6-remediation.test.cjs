@@ -42,7 +42,7 @@ test('HSK 1–6 lesson files retain complete lesson structures and vocabulary ma
 
 
 test('Vietnamese-to-Hanzi recall hides Pinyin in the prompt across HSK 1–6', () => {
-  assert.ok(script.includes('Chỉ hiển thị nghĩa tiếng Việt. Hãy tự nhớ và nhập chữ Hán, không có Pinyin gợi ý.'));
+  assert.ok(!script.includes('Chỉ hiển thị nghĩa tiếng Việt. Hãy tự nhớ và nhập chữ Hán, không có Pinyin gợi ý.'), 'Recall instructions should not be displayed above the answer fields.');
   assert.ok(script.includes("esc(x[0])+'</span><input"));
   assert.ok(!script.includes('esc(x[0])+py(x[2])'));
   for (const level of levels) {
