@@ -183,7 +183,7 @@ test('Menu 1.3 cache revision and service worker namespace cannot fall back to s
     assert.ok(!indexHtml.includes(value), `index.html must not reference stale cache value ${value}`);
     assert.ok(!sw.includes(value), `sw.js must not reference stale cache value ${value}`);
   }
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-ai-label-20261224c'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-recall-feedback-20261225b'"));
 });
 
 test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {
