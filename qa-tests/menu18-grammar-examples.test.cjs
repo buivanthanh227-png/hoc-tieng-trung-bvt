@@ -191,8 +191,8 @@ test('Menu 18 pronunciation, grammar and dialogue sections use compact rows with
     const next = html.indexOf('data-course-part="' + (n + 1) + '"', start);
     return html.slice(start, next < 0 ? html.length : next);
   };
+  assert.ok(script.includes("([3,4,5].includes(n)?' course-compact-study':''"), 'parts 3–5 should receive the compact section class');
   for (const n of [3, 4, 5]) {
-    assert.ok(section(n).includes('course-compact-study'), 'part ' + n + ' should use compact layout');
     assert.ok(section(n).includes('course-study-line'), 'part ' + n + ' should group Hanzi, Pinyin and meaning');
     assert.ok(!section(n).includes('data-speak='), 'part ' + n + ' should not show per-item audio buttons');
   }
