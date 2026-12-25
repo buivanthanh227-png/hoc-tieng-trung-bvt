@@ -210,6 +210,10 @@ test('Lesson sections use the selected HSK palette rather than one fixed color',
   assert.ok(script.includes('.course-part-nav button{border-color:var(--course-border);background:var(--course-light);color:var(--course-ink)}'));
   assert.ok(script.includes('.course-word>div small{color:var(--course-main)}'));
   assert.ok(script.includes('.course-recall input.correct{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
+  assert.ok(script.includes('.course-recall label>span{font-size:16px;font-weight:800;line-height:1.45;color:#1e293b;overflow-wrap:anywhere}'));
+  assert.ok(script.includes('.course-recall input{width:100%;max-width:112px;justify-self:end;min-height:44px;padding:7px 8px;font-size:16px;text-align:center}'));
+  assert.ok(script.includes('grid-template-columns:minmax(0,1fr) minmax(82px,104px)'));
+  assert.ok(script.includes("'<label><span>'+esc(x[0])+'</span><input type=\"text\" data-recall=\"'+i+'\""));
   assert.ok(script.includes('.course-question button.right,#panel-hsk-course [data-listen-answer].right{border-color:#16a34a!important;background:#f0fdf4!important;color:#166534!important}'));
   assert.ok(script.includes('.course-question button.wrong,#panel-hsk-course [data-listen-answer].wrong{border-color:#dc2626!important;background:#fff1f2!important;color:#991b1b!important}'));
   assert.ok(script.includes('.course-answer-feedback{font-size:14px;font-weight:900;line-height:1.5}'));
