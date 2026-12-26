@@ -1,0 +1,21 @@
+#stroke-cumulative-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;padding:12px 14px;border:1px solid #fecaca;border-radius:12px;background:#fff1f2;color:#b42318;font-size:14px;font-weight:800;text-align:left}
+#stroke-cumulative-toggle[hidden]{display:none!important}
+.stroke-cumulative-chevron{font-size:20px;line-height:1}
+#stroke-cumulative-section{border:1px solid #e5e7eb;border-radius:13px;padding:10px;background:#fff}
+#stroke-cumulative-section[hidden]{display:none!important}
+.stroke-cumulative-title{font-size:12px;font-weight:750;color:#475467;margin:0 0 8px}
+.stroke-cumulative-scroll{overflow-x:auto;overscroll-behavior-x:contain;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
+.stroke-cumulative-rows{display:grid;gap:10px;width:max-content;min-width:100%}
+.stroke-cumulative-row{display:grid;grid-auto-columns:58px;grid-auto-flow:column;gap:4px}
+.stroke-cumulative-column{display:grid;grid-template-rows:20px 58px;gap:3px}
+.stroke-cumulative-number{text-align:center;color:#2563eb;font-size:13px;font-weight:850;line-height:20px}
+.stroke-cumulative-cell{width:58px;height:58px;box-sizing:border-box;border:1px solid #64748b;background-color:#fff;background-image:linear-gradient(90deg,transparent calc(50% - .6px),#cbd5e1 50%,transparent calc(50% + .6px)),linear-gradient(transparent calc(50% - .6px),#cbd5e1 50%,transparent calc(50% + .6px)),linear-gradient(45deg,transparent calc(50% - .5px),#d6dce5 50%,transparent calc(50% + .5px)),linear-gradient(-45deg,transparent calc(50% - .5px),#d6dce5 50%,transparent calc(50% + .5px));}
+.stroke-cumulative-sample-cell{display:grid;place-items:center;padding:3px}
+.stroke-cumulative-sample-cell svg{width:100%;height:100%;display:block}
+.stroke-cumulative-practice-cell{overflow:hidden;touch-action:none}
+.stroke-cumulative-canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.stroke-cumulative-help{font-size:11px;line-height:1.5;color:#667085;margin:7px 0}
+.stroke-cumulative-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
+.stroke-cumulative-actions .btn{flex:1 1 110px;min-height:38px}
+#stroke-cumulative-status{min-height:18px;margin:8px 0 0;text-align:center}
+@media(max-width:420px){#stroke-cumulative-section{padding:8px}.stroke-cumulative-row{grid-auto-columns:54px;gap:3px}.stroke-cumulative-column{grid-template-rows:18px 54px}.stroke-cumulative-cell{width:54px;height:54px}.stroke-cumulative-number{font-size:12px;line-height:18px}}
