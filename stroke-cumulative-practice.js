@@ -107,11 +107,22 @@
     const status = document.getElementById('stroke-cumulative-status');
     const clear = document.getElementById('stroke-cumulative-clear');
     const check = document.getElementById('stroke-cumulative-check');
-    if (!toggle || !section || !rows || toggle.dataset.bound === '1') return;
+    if (!toggle || !section || !rows) return;
+    if (toggle.dataset.bound === '1') return toggle.__bvtCumulativePractice || null;
     toggle.dataset.bound = '1';
 
     let activeCharacter = '';
     let activeCanvases = [];
+    const reset = () => {
+      activeCharacter = '';
+      activeCanvases = [];
+      section.hidden = true;
+      toggle.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌄';
+      rows.replaceChildren();
+      if (status) status.textContent = '';
+    };
 
     toggle.addEventListener('click', () => {
       const opening = section.hidden;
@@ -193,7 +204,9 @@
       if (check) check.disabled = false;
     }
 
-    return { render, getCharacter: () => activeCharacter };
+    const instance = { render, reset, getCharacter: () => activeCharacter };
+    toggle.__bvtCumulativePractice = instance;
+    return instance;
   }
 
   return { buildCumulativeStages, init };
