@@ -117,7 +117,8 @@
       activeCharacter = '';
       activeCanvases = [];
       section.hidden = true;
-      toggle.hidden = true;
+      toggle.hidden = false;
+      toggle.querySelector('span:first-child').textContent = '✍ Đang tải ô ly…';
       toggle.setAttribute('aria-expanded', 'false');
       toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌄';
       rows.replaceChildren();
@@ -150,13 +151,20 @@
       }
     });
 
+    function showError(message) {
+      toggle.hidden = false;
+      section.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.querySelector('span:first-child').textContent = '✍ Ô ly chưa tải được';
+      title.textContent = message || 'Không tải được dữ liệu nét cho chữ này.';
+      rows.replaceChildren();
+    }
+
     function render(character, data) {
       let stages;
       try { stages = buildCumulativeStages(data); }
       catch (error) {
-        section.hidden = true;
-        toggle.hidden = true;
-        if (status) status.textContent = error.message;
+        showError(error.message);
         return;
       }
       activeCharacter = character;
@@ -204,7 +212,7 @@
       if (check) check.disabled = false;
     }
 
-    const instance = { render, reset, getCharacter: () => activeCharacter };
+    const instance = { render, reset, showError, getCharacter: () => activeCharacter };
     toggle.__bvtCumulativePractice = instance;
     return instance;
   }
