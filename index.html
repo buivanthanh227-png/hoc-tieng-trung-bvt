@@ -2697,7 +2697,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <style id="bvt-mobile-writing-alignment-fix">#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none;overscroll-behavior:contain}
 @media(max-width:520px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#stroke-modal .stroke-panel{min-width:0;padding:7px}#stroke-modal .stroke-panel h3{font-size:11px;line-height:1.25}}
 @media(max-width:370px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#stroke-modal .stroke-panel{padding:5px}#stroke-modal .stroke-panel h3{font-size:10px}}</style>
-<link rel="stylesheet" href="./stroke-cumulative-practice.css?v=v43-stroke-grid-2">
+<link rel="stylesheet" href="./stroke-cumulative-practice.css?v=v43-stroke-grid-1">
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -3428,7 +3428,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
 <!-- CVDICT is fetched on demand from the versioned JSON file; see BUNDLED_DICTIONARY_URL. -->
 <script src="./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a"></script>
 <script src="./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"></script>
-<script src="./stroke-cumulative-practice.js?v=v43-stroke-grid-2"></script>
+<script src="./stroke-cumulative-practice.js?v=v43-stroke-grid-1"></script>
 <script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.29.5/dist/index.min.js"></script>
 <script>
 'use strict';
@@ -8151,7 +8151,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b&grid=20261226a').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b&grid=20261227b').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
