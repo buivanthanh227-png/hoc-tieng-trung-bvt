@@ -3390,8 +3390,8 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
    <section class="stroke-panel"><h3>Chữ mẫu · thứ tự nét</h3><div id="stroke-model" class="stroke-stage"><span class="stroke-fallback-char">汉</span></div><p id="stroke-count" class="smallprint">Đang tải dữ liệu nét…</p><button id="stroke-replay" class="btn secondary full" type="button">▶ Chạy lại từ đầu thứ tự nét</button></section>
    <section class="stroke-panel"><h3>Bạn luyện viết</h3><div id="stroke-quiz" class="stroke-stage"><span class="stroke-fallback-char">✍</span></div><p id="stroke-feedback" class="smallprint">Bấm “Bắt đầu luyện” rồi viết từng nét theo thứ tự trên màn hình.</p><button id="stroke-start-quiz" class="btn full" type="button">✍ Bắt đầu luyện</button></section>
   </div>
-  <button id="stroke-cumulative-toggle" type="button" aria-expanded="false" aria-controls="stroke-cumulative-section" hidden><span>✍ Xem thứ tự viết – Ô ly</span><span class="stroke-cumulative-chevron" aria-hidden="true">⌄</span></button>
-  <section id="stroke-cumulative-section" hidden aria-label="Luyện viết tích lũy từng nét">
+  <button id="stroke-cumulative-toggle" type="button" aria-expanded="true" aria-controls="stroke-cumulative-section"><span>✍ Thu gọn ô ly</span><span class="stroke-cumulative-chevron" aria-hidden="true">⌄</span></button>
+  <section id="stroke-cumulative-section" aria-label="Luyện viết tích lũy từng nét">
    <p class="stroke-cumulative-title" id="stroke-cumulative-title">Các ô luyện viết theo thứ tự nét</p>
    <div class="stroke-cumulative-scroll"><div id="stroke-cumulative-rows" class="stroke-cumulative-rows"></div></div>
    <p class="stroke-cumulative-help">Mỗi ô bên trên giữ lại toàn bộ nét đã học và thêm một nét mới. Viết lại từng giai đoạn vào ô trống ngay bên dưới.</p>
@@ -8151,7 +8151,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b&grid=20261226a').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b&grid=20261227b').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });

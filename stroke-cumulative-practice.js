@@ -116,11 +116,12 @@
     const reset = () => {
       activeCharacter = '';
       activeCanvases = [];
-      section.hidden = true;
+      section.hidden = false;
       toggle.hidden = false;
       toggle.querySelector('span:first-child').textContent = '✍ Đang tải ô ly…';
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌄';
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌃';
+      if (title) title.textContent = 'Đang tải dữ liệu ô ly theo thứ tự nét…';
       rows.replaceChildren();
       if (status) status.textContent = '';
     };
@@ -155,6 +156,7 @@
       toggle.hidden = false;
       section.hidden = false;
       toggle.setAttribute('aria-expanded', 'true');
+      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌃';
       toggle.querySelector('span:first-child').textContent = '✍ Ô ly chưa tải được';
       title.textContent = message || 'Không tải được dữ liệu nét cho chữ này.';
       rows.replaceChildren();
@@ -169,9 +171,10 @@
       }
       activeCharacter = character;
       toggle.hidden = false;
-      section.hidden = true;
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌄';
+      section.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.querySelector('.stroke-cumulative-chevron').textContent = '⌃';
+      toggle.querySelector('span:first-child').textContent = '✍ Thu gọn ô ly';
       title.textContent = character + ' · ' + stages.length + ' nét · mỗi ô thêm một nét';
       rows.replaceChildren();
       activeCanvases = [];
