@@ -2697,7 +2697,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <style id="bvt-mobile-writing-alignment-fix">#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none;overscroll-behavior:contain}
 @media(max-width:520px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#stroke-modal .stroke-panel{min-width:0;padding:7px}#stroke-modal .stroke-panel h3{font-size:11px;line-height:1.25}}
 @media(max-width:370px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#stroke-modal .stroke-panel{padding:5px}#stroke-modal .stroke-panel h3{font-size:10px}}</style>
-<link rel="stylesheet" href="./stroke-cumulative-practice.css?v=v43-stroke-grid-1">
+<link rel="stylesheet" href="./stroke-cumulative-practice.css?v=v43-stroke-grid-2">
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -3390,8 +3390,8 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
    <section class="stroke-panel"><h3>Chữ mẫu · thứ tự nét</h3><div id="stroke-model" class="stroke-stage"><span class="stroke-fallback-char">汉</span></div><p id="stroke-count" class="smallprint">Đang tải dữ liệu nét…</p><button id="stroke-replay" class="btn secondary full" type="button">▶ Chạy lại từ đầu thứ tự nét</button></section>
    <section class="stroke-panel"><h3>Bạn luyện viết</h3><div id="stroke-quiz" class="stroke-stage"><span class="stroke-fallback-char">✍</span></div><p id="stroke-feedback" class="smallprint">Bấm “Bắt đầu luyện” rồi viết từng nét theo thứ tự trên màn hình.</p><button id="stroke-start-quiz" class="btn full" type="button">✍ Bắt đầu luyện</button></section>
   </div>
-  <button id="stroke-cumulative-toggle" type="button" aria-expanded="false" aria-controls="stroke-cumulative-section" hidden><span>✍ Xem thứ tự viết – Ô ly</span><span class="stroke-cumulative-chevron" aria-hidden="true">⌄</span></button>
-  <section id="stroke-cumulative-section" hidden aria-label="Luyện viết tích lũy từng nét">
+  <button id="stroke-cumulative-toggle" type="button" aria-expanded="true" aria-controls="stroke-cumulative-section"><span>✍ Thu gọn ô ly</span><span class="stroke-cumulative-chevron" aria-hidden="true">⌄</span></button>
+  <section id="stroke-cumulative-section" aria-label="Luyện viết tích lũy từng nét">
    <p class="stroke-cumulative-title" id="stroke-cumulative-title">Các ô luyện viết theo thứ tự nét</p>
    <div class="stroke-cumulative-scroll"><div id="stroke-cumulative-rows" class="stroke-cumulative-rows"></div></div>
    <p class="stroke-cumulative-help">Mỗi ô bên trên giữ lại toàn bộ nét đã học và thêm một nét mới. Viết lại từng giai đoạn vào ô trống ngay bên dưới.</p>
@@ -3428,7 +3428,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
 <!-- CVDICT is fetched on demand from the versioned JSON file; see BUNDLED_DICTIONARY_URL. -->
 <script src="./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a"></script>
 <script src="./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"></script>
-<script src="./stroke-cumulative-practice.js?v=v43-stroke-grid-1"></script>
+<script src="./stroke-cumulative-practice.js?v=v43-stroke-grid-2"></script>
 <script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.29.5/dist/index.min.js"></script>
 <script>
 'use strict';
