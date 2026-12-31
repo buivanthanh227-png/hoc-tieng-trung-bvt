@@ -10,7 +10,7 @@
     hanziWriter: root && root.HanziWriter,
     fetch: root && root.fetch ? root.fetch.bind(root) : null
   }, config || {});
-  const HANZI_RE = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\U00020000-\U0002FA1F]/gu;
+  const HANZI_RE = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2FA1F}]/gu;
   let indexPromise = null, index = null;
   let wordById = new Map(), wordByText = new Map(), characterByText = new Map();
 
