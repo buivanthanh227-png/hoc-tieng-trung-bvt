@@ -1,0 +1,30 @@
+name: Menu 1.4 HSK stroke index
+on:
+  push:
+    branches:
+      - chore/menu14-hsk-stroke-data-prep
+    paths:
+      - "data/menu14/**"
+      - "data/hsk-3.0-cti-2026-12-05.json"
+      - "data/stroke-data/v2.0.1/**"
+      - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
+      - "tools/build_menu14_hsk_stroke_index.py"
+      - ".github/workflows/menu14-stroke-index.yml"
+  pull_request:
+    paths:
+      - "data/menu14/**"
+      - "data/hsk-3.0-cti-2026-12-05.json"
+      - "data/stroke-data/v2.0.1/**"
+      - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
+      - "tools/build_menu14_hsk_stroke_index.py"
+      - ".github/workflows/menu14-stroke-index.yml"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild and verify deterministic HSK stroke index
+        run: python tools/build_menu14_hsk_stroke_index.py --check
