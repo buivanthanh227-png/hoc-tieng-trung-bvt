@@ -26,5 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Verify complete vendored stroke data (9,796 files)
+        run: python tools/vendor_stroke_data.py --check
       - name: Rebuild and verify deterministic HSK stroke index
         run: python tools/build_menu14_hsk_stroke_index.py --check
