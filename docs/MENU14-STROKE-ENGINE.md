@@ -29,3 +29,17 @@ API:
 - `createQuiz(target, char, writerOptions, quizOptions)`: creates and starts an interactive stroke-order quiz.
 
 No new stroke files are generated and no stroke geometry is duplicated. Index and character data are lazy-loaded and cached. The engine itself is a small shared runtime.
+
+
+## Menu 1.4 user interface
+
+The UI runtime is `menu14-stroke-ui.js` and is loaded after the stroke engine from `index.html`. The new 1.4 tab lives inside Menu 1 alongside 1.1–1.3.
+
+User flow:
+1. Search the local 11,000-record HSK index by Hanzi substring and optionally filter by HSK level.
+2. Select a word to reveal its characters in their original order. Repeated characters remain selectable.
+3. Select a character to load its local stroke JSON on demand.
+4. Use “Xem toàn bộ” or the previous/next controls to inspect the stroke sequence one stroke at a time.
+5. Start the touch-friendly Hanzi Writer quiz and write on the canvas with a finger or stylus.
+
+The index currently stores Hanzi and HSK level, not Pinyin or Vietnamese definitions; the 1.4 search therefore searches Hanzi text, not Pinyin/meaning. Non-index Hanzi can also be entered directly. Stroke data and the 11,000-word index are not duplicated in the UI bundle.
