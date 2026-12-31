@@ -47,7 +47,7 @@
     return payload;
   }
   async function loadIndex(force) {
-    if (force) indexPromise = null;
+    if (force) { indexPromise = null; index = null; wordById = new Map(); wordByText = new Map(); characterByText = new Map(); }
     if (index) return index;
     if (indexPromise) return indexPromise;
     if (typeof options.fetch !== 'function') throw new Error('Fetch is unavailable; cannot load Menu 1.4 stroke index.');
