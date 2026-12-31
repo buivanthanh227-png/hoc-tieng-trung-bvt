@@ -39,3 +39,4 @@ const factory = require('../menu14-stroke-engine.js');
   assert.deepEqual(engine.extractHanzi('学习 A1'), ['学', '习']);
   console.log('PASS: index caching, word/id lookup, repeated Hanzi, data loading, animation, replay, quiz, cleanup.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
+
