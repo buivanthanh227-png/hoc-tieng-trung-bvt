@@ -9,6 +9,11 @@ on:
       - "data/stroke-data/v2.0.1/**"
       - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
       - "tools/build_menu14_hsk_stroke_index.py"
+      - "menu14-stroke-engine.js"
+      - "tests/menu14-stroke-engine.test.cjs"
+      - "index.html"
+      - "sw.js"
+      - "docs/MENU14-STROKE-ENGINE.md"
       - ".github/workflows/menu14-stroke-index.yml"
   pull_request:
     paths:
