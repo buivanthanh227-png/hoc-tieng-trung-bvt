@@ -30,3 +30,7 @@ jobs:
         run: python tools/vendor_stroke_data.py --check
       - name: Rebuild and verify deterministic HSK stroke index
         run: python tools/build_menu14_hsk_stroke_index.py --check
+      - name: Check Menu 1.4 stroke engine syntax
+        run: node --check menu14-stroke-engine.js
+      - name: Test Menu 1.4 stroke engine API
+        run: node tests/menu14-stroke-engine.test.cjs
