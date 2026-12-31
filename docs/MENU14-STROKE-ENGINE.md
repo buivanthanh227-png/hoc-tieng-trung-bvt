@@ -10,7 +10,7 @@ Load order in `index.html`:
 Example:
 
 ```js
-const engine = BVTMenu14StrokeEngine({});
+const engine = BVTMenu14StrokeEngine();
 const chars = await engine.getCharacters('学习'); // ['学', '习']
 const sample = await engine.createWriter(document.querySelector('#stroke-stage'), chars[0]);
 sample.play();
