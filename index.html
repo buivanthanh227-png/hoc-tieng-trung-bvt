@@ -2715,7 +2715,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 @media(max-width:520px){#menu14-model,#menu14-quiz{width:min(100%,360px,max(260px,calc(100dvh - 180px)))}}
 </style>
 <style id="menu14-tianzige-practice-20270101">
-.menu14-practice-card{overflow:hidden}.menu14-search-meta{margin:8px 0}.menu14-workspace{margin-top:12px}
+.menu14-practice-card{overflow:hidden}.menu14-search-meta{margin:8px 0}.menu14-workspace{position:relative;z-index:0;display:block;clear:both;margin-top:12px;scroll-margin-top:calc(var(--bvt-topbar-height,52px) + 58px + env(safe-area-inset-top))}.menu14-results{position:relative;z-index:0}
 .menu14-practice-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 8px}
 .menu14-practice-heading strong{font-size:15px;letter-spacing:.04em;color:#9f2020}.menu14-practice-heading p{font-size:12px;color:#667085;margin:4px 0 0;line-height:1.45}
 .menu14-stroke-progress{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.menu14-progress-cell{width:34px;height:34px;border:1px solid #d0d5dd;border-radius:8px;background:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;color:#667085}
@@ -2726,7 +2726,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 .menu14-user-stroke{fill:none;stroke:#244d83;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.menu14-user-stroke.correct{stroke:#16834a}
 .menu14-complete-character{fill:#252b35;stroke:#252b35;stroke-width:3;stroke-linejoin:round}.menu14-board-loading{height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:#667085;font-size:14px}
 .menu14-writing-actions{gap:8px;margin:10px 0 4px}.menu14-status-success{color:#167647!important;font-weight:750}.menu14-status-error{color:#b42318!important}#menu14-quiz-status{min-height:36px;line-height:1.5}
-@media(max-width:520px){.menu14-paper-wrap{padding:7px;border-radius:12px}.menu14-writing-board{width:min(100%,390px)}.menu14-practice-heading{align-items:flex-start}.menu14-progress-cell{width:31px;height:31px}}
+@media(max-width:520px){.menu14-paper-wrap{padding:7px;border-radius:12px}.menu14-writing-board{width:min(100%,390px);max-width:100%}.menu14-practice-heading{align-items:flex-start}.menu14-workspace{width:100%;min-width:0;isolation:isolate}.menu14-word-heading,.menu14-char-picker,.menu14-practice-heading,.menu14-stroke-progress,.menu14-paper-wrap,.menu14-writing-actions,#menu14-quiz-status{position:relative;max-width:100%;min-width:0}.menu14-progress-cell{width:31px;height:31px}}
 </style>
 </head>
 <body>
@@ -2866,7 +2866,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
    <div id="menu1-panel-strokes" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-strokes" hidden>
     <section id="menu14-stroke-tool" class="card menu14-practice-card" aria-label="LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT">
      <div class="row between wrap"><h2 class="section-title" style="margin:0">LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT</h2><span class="pill">HSK 3.0</span></div>
-     <p class="subtle">Chọn cấp độ HSK để xem 20 từ mỗi trang. Chọn một từ, sau đó chạm vào chữ Hán cần luyện. Mỗi ô ly hiển thị mẫu chữ đúng theo hình dáng nét gốc và yêu cầu viết lại các nét tích lũy từ đầu.</p>
+     
      <label for="menu14-search" class="subtle">Tìm từ HSK hoặc nhập chữ Hán</label><input id="menu14-search" class="field" type="search" autocomplete="off" placeholder="Ví dụ: 学习, 中国, 爱…">
      <div class="row wrap menu14-search-meta"><label class="subtle" for="menu14-level">Cấp độ HSK</label><select id="menu14-level" class="field small" style="width:auto;min-width:130px"><option value="all">Tất cả cấp độ</option><option value="一级">HSK 1</option><option value="二级">HSK 2</option><option value="三级">HSK 3</option><option value="四级">HSK 4</option><option value="五级">HSK 5</option><option value="六级">HSK 6</option><option value="七-九级">HSK 7–9</option></select><span id="menu14-count" class="subtle" role="status">Đang tải chỉ mục…</span></div>
      <div class="menu14-pagination" aria-label="Phân trang danh sách từ HSK"><button id="menu14-prev-page" class="btn secondary tiny" type="button" disabled>← Trang trước</button><span id="menu14-page-info" class="subtle" aria-live="polite"></span><button id="menu14-next-page" class="btn secondary tiny" type="button" disabled>Trang sau →</button></div><div id="menu14-results" class="menu14-results" aria-live="polite"></div>
@@ -2876,7 +2876,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <div class="menu14-practice-heading"><div><strong id="menu14-step-title">NÉT 1 / 1</strong><p id="menu14-step-instruction">Viết từng nét vào ô ly.</p></div><button id="menu14-restart" class="btn secondary tiny" type="button">↻ Bắt đầu lại</button></div>
       <div id="menu14-stroke-progress" class="menu14-stroke-progress" aria-label="Tiến độ các nét"></div>
       <div class="menu14-paper-wrap"><div id="menu14-writing-board" class="menu14-writing-board"><div class="menu14-board-loading">Chọn một chữ để bắt đầu.</div></div></div>
-      <div class="row between wrap menu14-writing-actions"><span class="subtle">Viết theo nét mẫu mờ, đúng điểm bắt đầu và chiều nét.</span><button id="menu14-toggle-sample" class="btn secondary tiny" type="button">Ẩn nét mẫu</button></div>
+      <div class="row between wrap menu14-writing-actions"><button id="menu14-toggle-sample" class="btn secondary tiny" type="button">Ẩn nét mẫu</button></div>
       <p id="menu14-quiz-status" class="smallprint" role="status" aria-live="polite">Chọn chữ để bắt đầu luyện viết.</p>
      </div>
      <p id="menu14-status" class="smallprint" role="status" aria-live="polite">Đang khởi tạo công cụ…</p>
@@ -10517,6 +10517,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v5-yup-numbered-20270101a" defer></script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v6-mobile-clip-20270101b" defer></script>
 </body>
 </html>
