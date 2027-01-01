@@ -75,8 +75,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101n']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101n/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101o']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101o/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
@@ -93,10 +93,19 @@ test('the two squares are clones: equal size, equal position, no static Hanzi, n
  // One measured square drives both stages, so the animation and the practice grid cannot drift apart
  // and can never be taller than the dialog (which used to clip the bottom of the practice grid).
  assert.match(js,/function fitSquares\(\)\{/);
- assert.match(js,/dialog\.clientHeight-px\(dcs\.paddingTop\)-px\(dcs\.paddingBottom\)/);
- assert.match(js,/\(innerHeight-chrome\)\/2/);
+ assert.match(js,/function dialogCap\(dialog\)\{const cs=getComputedStyle\(dialog\);const cap=parseFloat\(cs\.maxHeight\)/,'the size must use the dialog height cap, which already excludes the safe areas');
+ assert.match(js,/\(available-chromeHeight\(dialog,panels\)\)\/2/);
  assert.match(js,/setProperty\('--hsk-writing-square',size\+'px'\)/);
- assert.match(js,/addEventListener\('resize',\(\)=>\{if\(!modal\.hidden\)\{fitSquares\(\);fitModelWriter\(\);\}\}/,'a resize must re-fit both squares and the writer canvas');
+ // A late-settling phone viewport used to keep a too-large square and clip the practice grid, so the fit
+ // is verified against the rendered dialog and the visual viewport and shrunk until nothing overflows.
+ assert.match(js,/const excess=Math\.max\(dialog\.scrollHeight-dialog\.clientHeight,rect\.bottom-viewport, -rect\.top\)/);
+ assert.match(js,/size-=Math\.ceil\(excess\/2\)\+1/);
+ assert.match(js,/function scheduleFit\(\)\{/);
+ assert.match(js,/new ResizeObserver\(scheduleFit\)/);
+ assert.match(js,/addEventListener\('resize',scheduleFit/);
+ assert.match(js,/addEventListener\('orientationchange',scheduleFit/);
+ assert.match(js,/visualViewport\.addEventListener\('resize',scheduleFit/);
+ assert.match(js,/setTimeout\(\(\)=>\{if\(!modal\.hidden\)fitSquares\(\);\},260\)/,'the fit must be re-run after the phone viewport settles');
  // The practice grid and the writer padding must describe one inset, or the two characters render
  // at different sizes inside identical cells.
  assert.match(js,/const GRID_INSET=36,GRID_SCALE=\(1024-GRID_INSET\*2\)\/1024/,'one inset drives the practice grid and the writer padding');

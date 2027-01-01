@@ -19,12 +19,26 @@ function writerOptions(target){
  return {width,height,padding:Math.max(3,Math.min(8,Math.round(size*.035))),renderer:'canvas',showOutline:false,strokeColor:'#b91c1c',outlineColor:'#cbd5e1',delayBetweenStrokes:360,delayBetweenLoops:3000,strokeAnimationSpeed:1.15};
 }
 function fitModelWriter(){const writer=modelWriter&&modelWriter.writer;if(!writer||typeof writer.updateDimensions!=='function'||!el.model.clientWidth)return;const options=writerOptions(el.model);const canvas=el.model.querySelector('canvas');if(canvas&&canvas.width===options.width&&canvas.height===options.height)return;try{writer.updateDimensions({width:options.width,height:options.height,padding:options.padding});}catch(_){}}
-function stopModel(){if(modelObserver){try{modelObserver.disconnect();}catch(_){}modelObserver=null;}if(modelWriter){try{modelWriter.destroy();}catch(_){}modelWriter=null;}}
+function stopModel(){if(modelWriter){try{modelWriter.destroy();}catch(_){}modelWriter=null;}}
 function tianzige(inner,clipId,label){return '<svg class="hsk-writing-svg" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" aria-label="'+label+'"><defs><clipPath id="'+clipId+'"><rect x="'+GRID_INSET+'" y="'+GRID_INSET+'" width="'+(1024-GRID_INSET*2)+'" height="'+(1024-GRID_INSET*2)+'"/></clipPath></defs><g clip-path="url(#'+clipId+')" transform="translate('+GRID_INSET+' '+GRID_INSET+') scale('+GRID_SCALE.toFixed(4)+') translate(0 1024) scale(1 -1)">'+inner+'</g></svg>';}
 function boardSvg(path){const guides=showSample?data.strokes.slice(0,practiceStage+1).map(d=>'<path class="hsk-writing-guide" d="'+d+'"/>').join(''):'',median=data.medians[currentStroke]||[],start=median[0]||[512,512],dot=showSample?'<circle class="hsk-writing-start" cx="'+start[0]+'" cy="'+start[1]+'" r="22"/>':'',prior=stageDrawings.map(d=>'<path class="hsk-writing-user correct" d="'+d+'"/>').join('');return tianzige(guides+dot+prior+'<path class="hsk-writing-user" d="'+(path||'')+'"/>','hsk-writing-grid-clip','Ô ly luyện viết chữ '+activeChar);}
-// Both squares are the same square: size them from the real dialog height so the pair plus the header
-// and controls always fit one screen instead of being clipped by the dialog.
-function fitSquares(){const dialog=modal.querySelector('.hsk-writing-dialog');if(!dialog)return;const panels=[...dialog.querySelectorAll('.hsk-writing-panel')];if(panels.length<2)return;const dcs=getComputedStyle(dialog);const innerHeight=dialog.clientHeight-px(dcs.paddingTop)-px(dcs.paddingBottom);const header=dialog.querySelector('.hsk-writing-header');let chrome=header?header.getBoundingClientRect().height:0,widthLimit=Infinity;panels.forEach(panel=>{const ps=getComputedStyle(panel);chrome+=px(ps.paddingTop)+px(ps.paddingBottom)+px(ps.borderTopWidth)+px(ps.borderBottomWidth)+px(ps.marginTop)+px(ps.marginBottom);widthLimit=Math.min(widthLimit,panel.clientWidth-px(ps.paddingLeft)-px(ps.paddingRight));[...panel.children].forEach(child=>{if(child===el.model||child===el.board)return;const ccs=getComputedStyle(child);chrome+=child.getBoundingClientRect().height+px(ccs.marginTop)+px(ccs.marginBottom);});});const size=Math.floor(Math.min(widthLimit,(innerHeight-chrome)/2));if(!(size>0))return;dialog.style.setProperty('--hsk-writing-square',size+'px');fitModelWriter();}
+// Both squares are the same square. The size comes from the real dialog cap (max-height, which already
+// excludes the safe-area insets), minus the measured header and control chrome; the result is then
+// verified against the rendered dialog and shrunk until nothing overflows, so the lower square can
+// never be clipped again on phones whose viewport settles late.
+function dialogCap(dialog){const cs=getComputedStyle(dialog);const cap=parseFloat(cs.maxHeight);if(Number.isFinite(cap)&&cap>0)return cap;const viewport=window.visualViewport&&window.visualViewport.height?window.visualViewport.height:window.innerHeight;return Math.max(0,viewport-20);}
+function chromeHeight(dialog,panels){const header=dialog.querySelector('.hsk-writing-header');let chrome=header?header.getBoundingClientRect().height:0;panels.forEach(panel=>{const ps=getComputedStyle(panel);chrome+=px(ps.paddingTop)+px(ps.paddingBottom)+px(ps.borderTopWidth)+px(ps.borderBottomWidth)+px(ps.marginTop)+px(ps.marginBottom);[...panel.children].forEach(child=>{if(child===el.model||child===el.board)return;const ccs=getComputedStyle(child);chrome+=child.getBoundingClientRect().height+px(ccs.marginTop)+px(ccs.marginBottom);});});return chrome;}
+function fitSquares(){const dialog=modal.querySelector('.hsk-writing-dialog');if(!dialog||modal.hidden)return;const panels=[...dialog.querySelectorAll('.hsk-writing-panel')];if(panels.length<2)return;const dcs=getComputedStyle(dialog);const available=dialogCap(dialog)-px(dcs.paddingTop)-px(dcs.paddingBottom);const widthLimit=Math.min(...panels.map(panel=>panel.clientWidth-px(getComputedStyle(panel).paddingLeft)-px(getComputedStyle(panel).paddingRight)));let size=Math.floor(Math.min(widthLimit,(available-chromeHeight(dialog,panels))/2));if(!(size>0))return;dialog.style.setProperty('--hsk-writing-square',size+'px');for(let guard=0;guard<4;guard++){const rect=dialog.getBoundingClientRect();const viewport=window.visualViewport&&window.visualViewport.height?window.visualViewport.height:window.innerHeight;const excess=Math.max(dialog.scrollHeight-dialog.clientHeight,rect.bottom-viewport, -rect.top);if(excess<=0)break;size-=Math.ceil(excess/2)+1;if(size<80)break;dialog.style.setProperty('--hsk-writing-square',size+'px');}fitModelWriter();}
+let fitQueued=false;
+function scheduleFit(){if(fitQueued||modal.hidden)return;fitQueued=true;const run=()=>{fitQueued=false;if(!modal.hidden)fitSquares();};if(typeof requestAnimationFrame==='function')requestAnimationFrame(run);else setTimeout(run,0);}
+function watchViewport(){
+ if(modelObserver){try{modelObserver.disconnect();}catch(_){}modelObserver=null;}
+ if(typeof ResizeObserver==='undefined')return;
+ const dialog=modal.querySelector('.hsk-writing-dialog');
+ modelObserver=new ResizeObserver(scheduleFit);
+ if(dialog)modelObserver.observe(dialog);
+ if(el.model)modelObserver.observe(el.model);
+}
 function clearTransition(){if(transitionTimer){clearTimeout(transitionTimer);transitionTimer=null;}}
 function syncCharacterButton(){if(!el.nextChar)return;const canSwitch=activeChars.length===2;el.nextChar.hidden=!canSwitch;if(canSwitch){const otherIndex=activeIndex===0?1:0;el.nextChar.textContent=activeChars[otherIndex];el.nextChar.setAttribute('aria-label','Chuyển sang luyện viết chữ '+activeChars[otherIndex]);}}
 function pathD(){return drawing.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');}
@@ -57,7 +71,7 @@ async function loadCharacter(index){
   if(token!==selectionToken){try{writer.destroy();}catch(_){}return;}
   modelWriter=writer;
   writer.play();
-  if(typeof ResizeObserver!=='undefined'){modelObserver=new ResizeObserver(fitModelWriter);modelObserver.observe(el.model);}
+  watchViewport();
   draw('');
  }catch(error){
   if(token!==selectionToken)return;
@@ -66,9 +80,11 @@ async function loadCharacter(index){
   el.board.innerHTML='<span class="hsk-writing-fallback">Không tải được dữ liệu nét</span>';
  }
 }
-function open(row){const word=String(row?.word||row?.[0]||'').trim(),chars=hanzi(word);if(!chars.length)return false;activeWord=row;activeChars=chars;activeIndex=0;syncCharacterButton();returnFocus=document.activeElement;if(modal.hidden){oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';}modal.hidden=false;fitSquares();loadCharacter(0);requestAnimationFrame(()=>el.close?.focus({preventScroll:true}));return true;}
-function close(){if(modal.hidden)return;modal.hidden=true;clearTransition();selectionToken++;stopModel();data=null;pointer=null;drawing=[];document.body.style.overflow=oldOverflow;const target=returnFocus;returnFocus=null;if(target?.isConnected)target.focus({preventScroll:true});}
+function open(row){const word=String(row?.word||row?.[0]||'').trim(),chars=hanzi(word);if(!chars.length)return false;activeWord=row;activeChars=chars;activeIndex=0;syncCharacterButton();returnFocus=document.activeElement;if(modal.hidden){oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';}modal.hidden=false;fitSquares();watchViewport();setTimeout(()=>{if(!modal.hidden)fitSquares();},260);setTimeout(()=>{if(!modal.hidden)fitSquares();},620);loadCharacter(0);requestAnimationFrame(()=>el.close?.focus({preventScroll:true}));return true;}
+function close(){if(modal.hidden)return;modal.hidden=true;clearTransition();selectionToken++;stopModel();if(modelObserver){try{modelObserver.disconnect();}catch(_){}modelObserver=null;}data=null;pointer=null;drawing=[];document.body.style.overflow=oldOverflow;const target=returnFocus;returnFocus=null;if(target?.isConnected)target.focus({preventScroll:true});}
 el.nextChar?.addEventListener('click',()=>{if(activeChars.length===2)loadCharacter(activeIndex===0?1:0);});el.restart.addEventListener('click',resetPractice);el.sample.addEventListener('click',()=>{showSample=!showSample;el.sample.textContent=showSample?'Ẩn nét vẽ mẫu':'Hiện nét vẽ mẫu';if(data&&practiceStage<data.strokes.length)draw(pathD());});el.close.addEventListener('click',close);modal.querySelectorAll('[data-hsk-writing-close]').forEach(node=>node.addEventListener('click',close));document.addEventListener('keydown',event=>{if(!modal.hidden&&event.key==='Escape'){event.preventDefault();close();}});
-window.addEventListener('resize',()=>{if(!modal.hidden){fitSquares();fitModelWriter();}},{passive:true});
+window.addEventListener('resize',scheduleFit,{passive:true});
+window.addEventListener('orientationchange',scheduleFit,{passive:true});
+if(window.visualViewport&&typeof window.visualViewport.addEventListener==='function')window.visualViewport.addEventListener('resize',scheduleFit,{passive:true});
 window.BVTHSKWriting={open,close,fitSquares};
 })();
