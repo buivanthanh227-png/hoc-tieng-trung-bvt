@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu18-recall-meaning-20261225a';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu14-ui-20270101b';
 
 function createHarness(options = {}) {
   const entries = new Map();
