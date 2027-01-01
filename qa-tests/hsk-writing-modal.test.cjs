@@ -21,11 +21,10 @@ test('modal stacks the model animation above the writing grid with separate cont
  const modelRestart=html.indexOf('id="hsk-writing-model-restart"');
  const controls=html.indexOf('class="hsk-writing-controls"');
  const board=html.indexOf('id="hsk-writing-board"');
- assert.ok(model>0&&modelRestart>model&&controls>modelRestart&&board>controls);
+ assert.ok(model>0&&modelRestart>0&&modelRestart<model&&controls>model&&board>controls);
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
  assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét mẫu<\/button>/);
  assert.match(html,/\.hsk-writing-model-panel\{[^}]*margin-bottom/);
- assert.match(html,/hsk-writing-model-stage[^}]*overflow:visible/);
  assert.match(html,/hsk-writing-model-stage\{[^}]*overflow:visible/);
  assert.match(html,/hsk-writing-model/);
  assert.match(html,/hsk-writing-board/);
