@@ -422,13 +422,13 @@
 
     function render() {
       list.replaceChildren();
-      if (!selectedLevel) {
+      if (!selectedLevel && !String(searchInput.value || '').trim()) {
         page = 1;
         count.textContent = '0 mục';
         pageLabel.textContent = '—';
         prevButtons.forEach(button => { button.disabled = true; });
         nextButtons.forEach(button => { button.disabled = true; });
-        appendText(list, 'p', 'hsk-empty', 'Nhấn một nút HSK phía trên để xem từ vựng.');
+        appendText(list, 'p', 'hsk-empty', 'Nhập chữ Hán, Pinyin hoặc nghĩa tiếng Việt để tra cứu trên toàn bộ 7 cấp HSK; hoặc chọn một cấp để xem riêng.');
         return;
       }
       if (!records) {
@@ -568,7 +568,7 @@
         list.appendChild(card);
       }
       if (!filtered.length) {
-        appendText(list, 'p', 'hsk-empty', 'Không tìm thấy từ trong cấp HSK đã chọn.');
+        appendText(list, 'p', 'hsk-empty', selectedLevel ? 'Không tìm thấy từ trong cấp HSK đã chọn.' : 'Không tìm thấy từ phù hợp trong 7 cấp HSK.');
       }
     }
 
@@ -612,7 +612,7 @@
       if (selectedLevel && typeof win.dispatchEvent === 'function' && typeof win.CustomEvent === 'function') {
         win.dispatchEvent(new win.CustomEvent('bvt:hsk-level-change', { detail: { level: selectedLevel, source: 'menu1' } }));
       }
-      searchInput.disabled = !selectedLevel;
+      searchInput.disabled = false;
       page = 1;
       if (!selectedLevel) { render(); return; }
       if (records) render();
@@ -624,7 +624,12 @@
       win.dispatchEvent(new win.CustomEvent('bvt:hsk-api-ready'));
     }
     levelButtons.forEach(button => button.addEventListener('click', () => activateLevel(button.dataset.hskLevel)));
-    searchInput.addEventListener('input', () => { page = 1; render(); });
+    searchInput.disabled = false;
+    searchInput.addEventListener('input', () => {
+      page = 1;
+      if (!records) { if (String(searchInput.value || '').trim()) loadData().catch(() => {}); else render(); return; }
+      render();
+    });
     prevButtons.forEach(button => button.addEventListener('click', () => { page = Math.max(1, page - 1); render(); }));
     nextButtons.forEach(button => button.addEventListener('click', () => { page += 1; render(); }));
     render();
