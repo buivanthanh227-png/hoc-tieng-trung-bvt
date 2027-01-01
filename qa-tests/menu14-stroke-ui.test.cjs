@@ -31,7 +31,7 @@ test('Menu 1.4 renders Hanzi Y-up stroke data upright and maps finger input to t
   assert.ok(js.includes('translate(0 1024) scale(1 -1)'));
   assert.match(js, /y:1024-Math\.max\(0,Math\.min\(1024,\(ev\.clientY-r\.top\)\/r\.height\*1024\)\)/);
   assert.ok(js.includes('p.y.toFixed(1)'));
-  assert.ok(js.includes('scale(1 -1)\">'+paths+'</g></svg>'));
+  assert.ok(js.includes("scale(1 -1)\">'+paths+'</g></svg>"));
 });
 
 test('Each HSK word tile numbers its visible position from 1 to 20 in red before the HSK level', () => {
