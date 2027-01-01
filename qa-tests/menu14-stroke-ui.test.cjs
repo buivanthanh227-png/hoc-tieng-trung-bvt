@@ -46,8 +46,26 @@ test('Each HSK word tile numbers its visible position from 1 to 20 in red before
 test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const html = read('index.html');
   const sw = read('sw.js');
-  const version = 'menu14-ui-v5-yup-numbered-20270101a';
+  const version = 'menu14-ui-v6-mobile-clip-20270101b';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-yup-numbered-20270101a'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-mobile-clip-20270101b'));
+});
+
+
+test('Menu 1.4 removes redundant helper copy and keeps the practice workspace in mobile flow', () => {
+  const html = read('index.html');
+  const js = read('menu14-stroke-ui.js');
+  assert.ok(!html.includes('Chọn cấp độ HSK để xem 20 từ mỗi trang.'));
+  assert.ok(!html.includes('Viết theo nét mẫu mờ, đúng điểm bắt đầu và chiều nét.'));
+  assert.ok(!js.includes('Chọn từ HSK hoặc nhập chữ Hán. Bài luyện hướng dẫn từng nét trên giấy ô ly.'));
+  assert.match(html, /\\.menu14-workspace\\{[^}]*scroll-margin-top:[^}]*\\}/);
+  assert.ok(js.includes("e.workspace.scrollIntoView({behavior:'smooth',block:'start'})"));
+});
+
+test('Menu 1.4 clips sample and user strokes to the inside of each Tianzige cell', () => {
+  const js = read('menu14-stroke-ui.js');
+  assert.equal((js.match(/clip-path="url\\(#menu14-grid-clip\\)"/g) || []).length, 2);
+  assert.ok(js.includes('<rect x="27" y="27" width="970" height="970"/>'));
+  assert.match(js, /Math\\.max\\(27,Math\\.min\\(997,/);
 });
