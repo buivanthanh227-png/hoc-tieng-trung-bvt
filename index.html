@@ -2697,6 +2697,37 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <style id="bvt-mobile-writing-alignment-fix">#stroke-modal .stroke-stage,#practice-stroke-quiz{touch-action:none;overscroll-behavior:contain}
 @media(max-width:520px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#stroke-modal .stroke-panel{min-width:0;padding:7px}#stroke-modal .stroke-panel h3{font-size:11px;line-height:1.25}}
 @media(max-width:370px){#stroke-modal .stroke-content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#stroke-modal .stroke-panel{padding:5px}#stroke-modal .stroke-panel h3{font-size:10px}}</style>
+<style id="menu14-stroke-workspace-css">
+.menu1-submenu-strokes{border-color:#b8d5ff;background:linear-gradient(135deg,#eff6ff,#fff)}.menu1-submenu-strokes .menu1-submenu-number{color:#1d4ed8}.menu14-results{display:grid;gap:6px;margin:8px 0 12px;max-height:260px;overflow:auto}.menu14-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:#fff;text-align:left}.menu14-result b{font-size:20px}.menu14-result small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.menu14-word-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:12px 0 5px}.menu14-word-heading strong{font-size:24px}.menu14-study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.menu14-study-grid .stroke-panel{min-width:0}.menu14-study-grid .stroke-stage{max-width:100%;touch-action:none;overscroll-behavior:contain}.menu14-step-controls{display:grid;grid-template-columns:1fr 1fr;gap:6px}.menu14-step-controls .btn:first-child{grid-column:1/-1}#menu14-quiz{touch-action:none;overscroll-behavior:contain}@media(max-width:520px){.menu14-study-grid{grid-template-columns:1fr}.menu14-study-grid .stroke-stage{max-width:min(100%,300px)}.menu14-results{max-height:220px}}
+#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#panel-dict .menu1-submenu-strokes.is-active{border-color:#1d4ed8}
+@media(max-width:700px){#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#panel-dict .menu1-submenu-strokes{min-height:92px}}
+</style>
+<style id="menu14-responsive-touch-fixes-20270101">
+#panel-dict .menu1-submenu-strokes{border-color:#b8d5ff!important}
+@media(min-width:701px) and (max-width:1024px){#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.menu14-study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1024px){.menu14-study-grid{grid-template-columns:minmax(0,1fr)!important}}
+#menu14-model,#menu14-quiz{width:min(100%,460px,max(260px,calc(100dvh - 180px)));max-width:100%;margin-left:auto;margin-right:auto;aspect-ratio:1/1}
+#menu14-model>svg,#menu14-quiz>svg{display:block;margin:auto}
+#menu14-stroke-tool .btn,#menu14-stroke-tool .field,#menu14-char-picker .stroke-char-button{min-height:44px!important}
+#menu14-char-picker .stroke-char-button{min-width:44px}
+@media(max-width:520px){#menu14-model,#menu14-quiz{width:min(100%,360px,max(260px,calc(100dvh - 180px)))}}
+</style>
+<style id="menu14-tianzige-practice-20270101">
+.menu14-practice-card{overflow:hidden}.menu14-search-meta{margin:8px 0}.menu14-workspace{margin-top:12px}
+.menu14-practice-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 8px}
+.menu14-practice-heading strong{font-size:15px;letter-spacing:.04em;color:#9f2020}.menu14-practice-heading p{font-size:12px;color:#667085;margin:4px 0 0;line-height:1.45}
+.menu14-stroke-progress{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.menu14-progress-cell{width:34px;height:34px;border:1px solid #d0d5dd;border-radius:8px;background:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;color:#667085}
+.menu14-progress-cell.current{border:2px solid #b42318;background:#fff1f0;color:#b42318}.menu14-progress-cell.done{border-color:#86c9a2;background:#ecfdf3;color:#167647}
+.menu14-paper-wrap{padding:12px;border:1px solid #e5e7eb;border-radius:16px;background:#f7f4ed}.menu14-writing-board{width:min(100%,440px);aspect-ratio:1/1;margin:auto;border:1px solid #c7bba6;border-radius:4px;background:#fffdf7;box-shadow:0 2px 8px #594b3218;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.menu14-grid-svg{display:block;width:100%;height:100%;touch-action:none}.menu14-grid-border{fill:#fffdf7;stroke:#9d8e78;stroke-width:8}.menu14-grid-lines{fill:none;stroke:#d7b9ad;stroke-width:5;stroke-dasharray:14 12}
+.menu14-guide-stroke{fill:none;stroke:#d9a3a3;stroke-width:48;stroke-linecap:round;stroke-linejoin:round;opacity:.65}.menu14-start-dot{fill:#b42318;stroke:white;stroke-width:8}
+.menu14-user-stroke{fill:none;stroke:#244d83;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.menu14-user-stroke.correct{stroke:#16834a}
+.menu14-complete-character{fill:#252b35;stroke:#252b35;stroke-width:3;stroke-linejoin:round}.menu14-board-loading{height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:#667085;font-size:14px}
+.menu14-writing-actions{gap:8px;margin:10px 0 4px}.menu14-status-success{color:#167647!important;font-weight:750}.menu14-status-error{color:#b42318!important}#menu14-quiz-status{min-height:36px;line-height:1.5}
+@media(max-width:520px){.menu14-paper-wrap{padding:7px;border-radius:12px}.menu14-writing-board{width:min(100%,390px)}.menu14-practice-heading{align-items:flex-start}.menu14-progress-cell{width:31px;height:31px}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2750,6 +2781,9 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
    <button type="button" id="menu1-tab-grammar" class="menu1-submenu-card menu1-submenu-grammar" role="tab" aria-controls="menu1-panel-grammar" aria-selected="false" data-menu1-submenu="grammar">
     <span class="menu1-submenu-number">1.3</span>
     <span class="menu1-submenu-copy"><strong>NGỮ PHÁP HSK 3.0</strong><small>593 LOẠI NGỮ PHÁP</small></span>
+   </button>
+   <button type="button" id="menu1-tab-strokes" class="menu1-submenu-card menu1-submenu-strokes" role="tab" aria-controls="menu1-panel-strokes" aria-selected="false" data-menu1-submenu="strokes">
+    <span class="menu1-submenu-number">1.4</span><span class="menu1-submenu-copy"><strong>LUYỆN VIẾT THEO THỨ TỰ NÉT</strong><small>11.000 TỪ · 3.088 CHỮ HÁN</small></span>
    </button>
   </nav>
   <div id="menu1-panel-dict" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-dict">
@@ -2829,7 +2863,26 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 
   </section>
   </div>
- </div>
+   <div id="menu1-panel-strokes" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-strokes" hidden>
+    <section id="menu14-stroke-tool" class="card menu14-practice-card" aria-label="Luyện viết Hán tự từng nét trên giấy ô ly">
+     <div class="row between wrap"><h2 class="section-title" style="margin:0">LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT</h2><span class="pill">HSK 3.0</span></div>
+     <p class="subtle">Chọn chữ cần luyện. Hệ thống cho biết tổng số nét, sau đó bạn tự viết từng nét trong ô ly như trên giấy tập viết. Viết đúng nét hiện tại mới chuyển sang nét tiếp theo.</p>
+     <label for="menu14-search" class="subtle">Tìm từ HSK hoặc nhập chữ Hán</label><input id="menu14-search" class="field" type="search" autocomplete="off" placeholder="Ví dụ: 学习, 中国, 爱…">
+     <div class="row wrap menu14-search-meta"><label class="subtle" for="menu14-level">Cấp độ HSK</label><select id="menu14-level" class="field small" style="width:auto;min-width:130px"><option value="all">Tất cả cấp độ</option><option value="一级">HSK 1</option><option value="二级">HSK 2</option><option value="三级">HSK 3</option><option value="四级">HSK 4</option><option value="五级">HSK 5</option><option value="六级">HSK 6</option><option value="七-九级">HSK 7–9</option></select><span id="menu14-count" class="subtle" role="status">Đang tải chỉ mục…</span></div>
+     <div id="menu14-results" class="menu14-results" aria-live="polite"></div>
+     <div id="menu14-workspace" class="menu14-workspace" hidden>
+      <div class="menu14-word-heading"><strong id="menu14-selected-word"></strong><span id="menu14-selected-meta" class="subtle"></span></div>
+      <div id="menu14-char-picker" class="stroke-char-picker" aria-label="Chọn chữ trong từ"></div>
+      <div class="menu14-practice-heading"><div><strong id="menu14-step-title">NÉT 1 / 1</strong><p id="menu14-step-instruction">Viết từng nét vào ô ly.</p></div><button id="menu14-restart" class="btn secondary tiny" type="button">↻ Bắt đầu lại</button></div>
+      <div id="menu14-stroke-progress" class="menu14-stroke-progress" aria-label="Tiến độ các nét"></div>
+      <div class="menu14-paper-wrap"><div id="menu14-writing-board" class="menu14-writing-board"><div class="menu14-board-loading">Chọn một chữ để bắt đầu.</div></div></div>
+      <div class="row between wrap menu14-writing-actions"><span class="subtle">Viết theo nét mẫu mờ, đúng điểm bắt đầu và chiều nét.</span><button id="menu14-toggle-sample" class="btn secondary tiny" type="button">Ẩn nét mẫu</button></div>
+      <p id="menu14-quiz-status" class="smallprint" role="status" aria-live="polite">Chọn chữ để bắt đầu luyện viết.</p>
+     </div>
+     <p id="menu14-status" class="smallprint" role="status" aria-live="polite">Đang khởi tạo công cụ…</p>
+    </section>
+   </div>
+  </div>
 </section>
 <section id="panel-ocr" class="panel">
  <div class="card ocr-card">
@@ -3419,6 +3472,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
 <!-- CVDICT is fetched on demand from the versioned JSON file; see BUNDLED_DICTIONARY_URL. -->
 <script src="./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a"></script>
 <script src="./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"></script>
+<script src="./menu14-stroke-engine.js?v=menu14-engine-v1-20270101b"></script>
 <script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.29.5/dist/index.min.js"></script>
 <script>
 'use strict';
@@ -10382,7 +10436,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 <script>
 (function(){
  const cards=Array.from(document.querySelectorAll('#panel-dict [data-menu1-submenu]'));
- const panels={dict:'menu1-panel-dict',hsk:'menu1-panel-hsk',grammar:'menu1-panel-grammar'};
+ const panels={dict:'menu1-panel-dict',hsk:'menu1-panel-hsk',grammar:'menu1-panel-grammar',strokes:'menu1-panel-strokes'};
  const backRow=document.getElementById('hsk-lookup-back-row');
  let capturedDictState=null;
  let returnFocusKey=null;
@@ -10463,5 +10517,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v1-20270101d" defer></script>
 </body>
 </html>

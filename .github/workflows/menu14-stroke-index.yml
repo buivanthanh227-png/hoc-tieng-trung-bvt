@@ -1,0 +1,45 @@
+name: Menu 1.4 HSK stroke index
+on:
+  push:
+    branches:
+      - chore/menu14-hsk-stroke-data-prep
+    paths:
+      - "data/menu14/**"
+      - "data/hsk-3.0-cti-2026-12-05.json"
+      - "data/stroke-data/v2.0.1/**"
+      - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
+      - "tools/build_menu14_hsk_stroke_index.py"
+      - "menu14-stroke-engine.js"
+      - "menu14-stroke-ui.js"
+      - "tests/menu14-stroke-engine.test.cjs"
+      - "index.html"
+      - "sw.js"
+      - "docs/MENU14-STROKE-ENGINE.md"
+      - ".github/workflows/menu14-stroke-index.yml"
+  pull_request:
+    paths:
+      - "data/menu14/**"
+      - "data/hsk-3.0-cti-2026-12-05.json"
+      - "data/stroke-data/v2.0.1/**"
+      - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
+      - "tools/build_menu14_hsk_stroke_index.py"
+      - ".github/workflows/menu14-stroke-index.yml"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify complete vendored stroke data (9,796 files)
+        run: python tools/vendor_stroke_data.py --check
+      - name: Rebuild and verify deterministic HSK stroke index
+        run: python tools/build_menu14_hsk_stroke_index.py --check
+      - name: Check Menu 1.4 stroke engine syntax
+        run: node --check menu14-stroke-engine.js
+      - name: Check Menu 1.4 UI syntax
+        run: node --check menu14-stroke-ui.js
+      - name: Test Menu 1.4 stroke engine API
+        run: node tests/menu14-stroke-engine.test.cjs
+          node tests/menu14-stroke-browser-global.test.cjs
