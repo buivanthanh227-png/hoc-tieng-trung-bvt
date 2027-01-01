@@ -561,6 +561,22 @@ test('Menu 1.2 init chua du DOM khong danh dau bound va gan lai duoc', async () 
   assert.equal(h.elements['hsk-status'].textContent, '');
 });
 
+
+test('Menu 1.2 cho phep tra cuu tren toan bo HSK truoc khi chon cap', async () => {
+  const h = menu12Sandbox(async () => ({ ok: true, status: 200, json: async () => ({ records: menu12Records() }) }), false);
+  assert.doesNotThrow(() => vm.runInNewContext(h.runtime, h.sandbox, { filename: 'hsk-dictionary.js' }));
+  const search = h.elements['hsk-search'];
+  assert.equal(search.disabled, false, 'search must be enabled without a selected HSK level');
+  search.value = '爱';
+  assert.equal((search.listeners.input || []).length, 1);
+  search.listeners.input[0]();
+  await new Promise(r => setTimeout(r, 40));
+  const cards = h.elements['hsk-vocabulary-list'].children;
+  assert.equal(cards.length, 1, 'the Hanzi lookup should search all HSK levels');
+  assert.equal(cards[0].children[0].children[0].textContent, '爱');
+  assert.equal(cards[0].children[1].children[0].textContent, 'HSK 1 · 一级');
+});
+
 test('Menu 1.2 tai that bai co nut Thu tai lai hoat dong', async () => {
   let calls = 0;
   const h = menu12Sandbox(async () => {
