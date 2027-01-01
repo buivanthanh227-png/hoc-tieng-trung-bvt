@@ -17,21 +17,27 @@ test('HSK writing is a modal in Menu 1.2; the separate Menu 1.4 tab and page are
 
 test('modal contains only the two practice squares and puts both controls together above them',()=>{
  const html=read('index.html');
+ const model=html.indexOf('id="hsk-writing-model"');
+ const modelRestart=html.indexOf('id="hsk-writing-model-restart"');
  const controls=html.indexOf('class="hsk-writing-controls"');
- const grid=html.indexOf('class="hsk-writing-grid"');
- assert.ok(controls>0&&grid>controls);
+ const board=html.indexOf('id="hsk-writing-board"');
+ assert.ok(model>0&&modelRestart>model&&controls>modelRestart&&board>controls);
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
  assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét mẫu<\/button>/);
- assert.match(html,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
+ assert.match(html,/grid-template-columns:1fr/);
+ assert.match(html,/hsk-writing-model-stage[^}]*overflow:visible/);
+ assert.match(html,/hsk-writing-model-restart/);
  assert.match(html,/hsk-writing-model/);
  assert.match(html,/hsk-writing-board/);
 });
 
-test('left square loops stroke-order animation with a three-second pause',()=>{
+test('top model animation loops without a forced three-second wait and can be replayed immediately',()=>{
  const js=read('hsk-writing-modal.js');
- assert.match(js,/delayBetweenLoops:3000/);
+ assert.match(js,/delayBetweenLoops:0/);
+ assert.match(js,/modelWriter\.replay\(\)/);
  assert.match(js,/writer\.play\(\)/);
  assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
+ assert.match(html,/id="hsk-writing-model-restart"/);
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
