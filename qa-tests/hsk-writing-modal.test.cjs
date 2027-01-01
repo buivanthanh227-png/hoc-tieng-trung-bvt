@@ -23,7 +23,7 @@ test('modal stacks the model animation above the writing grid with separate cont
  const board=html.indexOf('id="hsk-writing-board"');
  assert.ok(model>0&&modelRestart>0&&modelRestart<model&&controls>model&&board>controls);
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
- assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét mẫu<\/button>/);
+ assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét vẽ mẫu<\/button>/);
  assert.match(html,/\.hsk-writing-model-panel\{[^}]*margin-bottom/);
  assert.match(html,/hsk-writing-model-stage\{[^}]*overflow:visible/);
  assert.match(html,/hsk-writing-model/);
@@ -59,6 +59,6 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
  for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101d']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-vertical-20270101d/);
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101c/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c/);
 });
