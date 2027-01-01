@@ -38,7 +38,7 @@ jobs:
       - name: Stroke data regression
         run: |
           node --check stroke-data-loader.js
-          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs qa-tests/menu11-stroke-picker.test.cjs qa-tests/sw.test.cjs
+          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs qa-tests/menu11-stroke-picker.test.cjs qa-tests/menu14-stroke-ui.test.cjs qa-tests/sw.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
