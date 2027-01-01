@@ -14,7 +14,7 @@
     status: $('menu14-status'), play: $('menu14-play'), prev: $('menu14-prev'),
     next: $('menu14-next'), startQuiz: $('menu14-start-quiz')
   };
-  let words = [], activeWord = null, activeChars = [], activeCharIndex = 0;
+  let words = [], activeWord = null, activeChars = [], activeCharIndex = 0, initialized = false;
   let writerHandle = null, quizHandle = null, strokeCount = 0, shownStroke = -1;
   let searchTimer = null, selectionToken = 0;
   function setStatus(message, kind) {
@@ -163,15 +163,22 @@
   els.search.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer=setTimeout(()=>renderResults(els.search.value),100); });
   els.level.addEventListener('change', () => renderResults(els.search.value));
   async function init() {
+    if (initialized) return;
+    initialized = true;
     try {
       const index = await engine.loadIndex(); words = index.words || [];
       els.count.textContent = words.length.toLocaleString('vi-VN') + ' từ · ' + (index.characters||[]).length.toLocaleString('vi-VN') + ' chữ Hán';
       setStatus('Sẵn sàng. Dữ liệu thứ tự nét sẽ được tải theo từng chữ để tiết kiệm dung lượng.');
       renderResults('');
     } catch (error) {
+      initialized = false;
       setStatus('Không tải được chỉ mục HSK: ' + (error.message||'lỗi không xác định'), 'error');
       els.count.textContent = 'Lỗi tải dữ liệu';
     }
   }
-  init();
+  const strokesTab = $('menu1-tab-strokes');
+  const strokesPanel = $('menu1-panel-strokes');
+  if (strokesPanel && !strokesPanel.hidden) init();
+  else if (strokesTab) strokesTab.addEventListener('click', init);
+  else init();
 })();
