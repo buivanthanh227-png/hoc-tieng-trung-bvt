@@ -23,10 +23,13 @@ test('modal stacks the model animation above the writing grid with separate cont
  const controls=html.indexOf('class="hsk-writing-controls"');
  const board=html.indexOf('id="hsk-writing-board"');
  assert.ok(model>0&&modelRestart===-1&&picker===-1&&controls>model&&board>controls);
+ assert.match(html,/id="hsk-writing-next-char"[^>]*hidden/);
+ assert.match(html,/id="hsk-writing-model" class="hsk-writing-stage hsk-writing-board hsk-writing-model-stage"/);
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
  assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét vẽ mẫu<\/button>/);
  assert.match(html,/\.hsk-writing-model-panel\{[^}]*margin-bottom/);
- assert.match(html,/hsk-writing-model-stage\{[^}]*overflow:visible/);
+ assert.match(html,/hsk-writing-model-stage\{[^}]*aspect-ratio:1\/1/);
+ assert.match(html,/\.hsk-writing-model-stage\{[^}]*height:auto;min-height:0;aspect-ratio:1\/1/);
  assert.match(html,/hsk-writing-model/);
  assert.match(html,/hsk-writing-board/);
 });
@@ -39,7 +42,9 @@ test('top model animation loops automatically without a restart button or forced
  assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
  assert.doesNotMatch(html,/id="hsk-writing-char-picker"/);
- assert.match(js,/activeChars=\[chars\[0\]\]/);
+ assert.match(js,/activeChars=chars\.length===2\?chars:\[chars\[0\]\]/);
+ assert.match(js,/function syncCharacterButton\(\)/);
+ assert.match(js,/el\.nextChar\?\.addEventListener\('click'/);
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -61,7 +66,7 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101d']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101c/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101e']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101e/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c/);
 });
