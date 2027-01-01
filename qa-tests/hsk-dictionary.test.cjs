@@ -136,7 +136,7 @@ test('HSK cards show an enlarged upper-left ordinal with balanced desktop, table
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
   assert.match(styles, /\.hsk-speak-button,#panel-dict \.hsk-write-button\{[^}]*min-height:38px/);
   assert.match(mobileStyles, /#panel-dict \.hsk-word-actions\{grid-column:2\/ -1|grid-column:2\/\-1/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-ask-ai-button\{/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-ask-ai-button\{min-height:44px/);
 });
 
 test('practice set includes only exact Hanzi-plus-Pinyin matches from the selected HSK level', () => {
@@ -372,8 +372,8 @@ test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact
   const thirdCard = cards[2];
   assert.match(thirdCard.children[1].children[2].textContent, /phía sau.*sau đó/);
   const thirdCardActions = thirdCard.children[3];
-  assert.equal(thirdCardActions.children[0].getAttribute('aria-label'), 'Phát âm 后');
-  assert.equal(thirdCardActions.children[1].getAttribute('aria-label'), 'Luyện viết 后');
+  assert.equal(thirdCardActions.children[0].attributes['aria-label'], 'Phát âm 后');
+  assert.equal(thirdCardActions.children[1].attributes['aria-label'], 'Luyện viết 后');
   thirdCardActions.children[2].listeners.click[0]();
   assert.equal(openedPrompts.length, 2);
   assert.match(openedPrompts[1], /- Chữ Hán: 后/);
