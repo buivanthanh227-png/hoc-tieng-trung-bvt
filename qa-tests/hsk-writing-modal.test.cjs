@@ -24,22 +24,24 @@ test('modal stacks the model animation above the writing grid with separate cont
  const board=html.indexOf('id="hsk-writing-board"');
  assert.ok(model>0&&modelRestart===-1&&picker===-1&&controls>model&&board>controls);
  assert.match(html,/id="hsk-writing-next-char"[^>]*hidden/);
- assert.match(html,/id="hsk-writing-model" class="hsk-writing-stage hsk-writing-board hsk-writing-model-stage"/);
+ const modelClass=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1];
+ const boardClass=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1];
+ assert.equal(modelClass,boardClass,'the model cell must be a copy of the practice grid');
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
  assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét vẽ mẫu<\/button>/);
  assert.match(html,/\.hsk-writing-model-panel\{[^}]*margin-bottom/);
- assert.match(html,/hsk-writing-model-stage\{[^}]*aspect-ratio:1\/1/);
- assert.match(html,/\.hsk-writing-model-stage\{[^}]*height:auto;min-height:0;aspect-ratio:1\/1/);
+ assert.doesNotMatch(html,/hsk-writing-model-stage/,'no rule may override the shared square sizing');
  assert.match(html,/hsk-writing-model/);
  assert.match(html,/hsk-writing-board/);
 });
 
 test('top model animation loops automatically without a restart button or forced three-second wait',()=>{
  const html=read('index.html'),js=read('hsk-writing-modal.js');
- assert.match(js,/delayBetweenLoops:0/);
- assert.doesNotMatch(js,/modelWriter\.replay\(\)/);
- assert.match(js,/writer\.play\(\)/);
- assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
+ assert.match(js,/function playModel\(\)\{/);
+ assert.match(js,/el\.model\.innerHTML=modelSvg\(shown\)/);
+ assert.match(js,/modelTimer=setTimeout\(tick,shown<total\?step:1500\)/);
+ assert.match(js,/engine\.loadCharacterData\(activeChar\)/);
+ assert.doesNotMatch(js,/delayBetweenLoops|loopCharacterAnimation/,'the model square reuses the practice renderer instead of Hanzi Writer');
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
  assert.doesNotMatch(html,/hsk-writing-char-picker/);
  assert.match(js,/activeChars=chars;/);
@@ -68,8 +70,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101k']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101k/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101l']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101l/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
@@ -92,10 +94,13 @@ test('the two squares are clones: equal size, equal position, no static Hanzi, n
  assert.match(js,/addEventListener\('resize',\(\)=>\{if\(!modal\.hidden\)fitSquares\(\);\}/);
  // The practice SVG draws at .88 scale with a 61/1024 inset, so the writer padding must use the
  // same ratio or the two characters render at different sizes.
- assert.match(js,/GLYPH_INSET_RATIO=\.06/);
- assert.match(js,/padding:Math\.round\(size\*GLYPH_INSET_RATIO\)/);
- assert.match(js,/translate\(61 61\) scale\(\.88\)/);
- assert.ok(Math.abs(61/1024-.06)<.001,'the model padding ratio must match the practice SVG inset');
+ assert.match(js,/function tianzige\(inner,clipId,label\)\{/,'one renderer must feed both squares');
+ assert.equal(js.match(/viewBox="0 0 1024 1024"/g).length,1);
+ assert.equal(js.match(/translate\(61 61\) scale\(\.88\)/g).length,1);
+ assert.match(js,/return tianzige\(guides\+dot\+prior/,'the practice grid is the template');
+ assert.match(js,/return tianzige\(strokes,/,'the model cell renders the same template');
+ assert.match(html,/\.hsk-writing-model-stroke\{[^}]*fill:#b91c1c/);
+ assert.match(html,/\.hsk-writing-guide\{[^}]*opacity:\.62/,'only the practice glyph stays faint');
  const model=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1].split(' ');
  const board=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1].split(' ');
  for(const shared of ['hsk-writing-stage','hsk-writing-board']){
