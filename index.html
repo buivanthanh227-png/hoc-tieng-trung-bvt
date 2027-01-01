@@ -2703,6 +2703,17 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 #panel-dict .menu1-submenu-strokes.is-active{border-color:#1d4ed8}
 @media(max-width:700px){#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#panel-dict .menu1-submenu-strokes{min-height:92px}}
 </style>
+<style id="menu14-responsive-touch-fixes-20270101">
+#panel-dict .menu1-submenu-strokes{border-color:#b8d5ff!important}
+@media(min-width:701px) and (max-width:1024px){#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.menu14-study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1024px){.menu14-study-grid{grid-template-columns:minmax(0,1fr)!important}}
+#menu14-model,#menu14-quiz{width:min(100%,460px,max(260px,calc(100dvh - 180px)));max-width:100%;margin-left:auto;margin-right:auto;aspect-ratio:1/1}
+#menu14-model>svg,#menu14-quiz>svg{display:block;margin:auto}
+#menu14-stroke-tool .btn,#menu14-stroke-tool .field,#menu14-char-picker .stroke-char-button{min-height:44px!important}
+#menu14-char-picker .stroke-char-button{min-width:44px}
+@media(max-width:520px){#menu14-model,#menu14-quiz{width:min(100%,360px,max(260px,calc(100dvh - 180px)))}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -3443,7 +3454,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
 <!-- CVDICT is fetched on demand from the versioned JSON file; see BUNDLED_DICTIONARY_URL. -->
 <script src="./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a"></script>
 <script src="./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"></script>
-<script src="./menu14-stroke-engine.js?v=menu14-engine-v1-20261231a"></script>
+<script src="./menu14-stroke-engine.js?v=menu14-engine-v1-20270101b"></script>
 <script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.29.5/dist/index.min.js"></script>
 <script>
 'use strict';
@@ -10488,6 +10499,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v1-20261231a" defer></script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v1-20270101b" defer></script>
 </body>
 </html>
