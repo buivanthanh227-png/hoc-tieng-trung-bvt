@@ -22,6 +22,33 @@
     els.status.className = 'smallprint' + (kind ? ' menu14-status-' + kind : '');
   }
   function hanziChars(value) { return engine.extractHanzi(value); }
+  const levelDigit = { '一':1, '二':2, '三':3, '四':4, '五':5, '六':6, '七':7, '八':8, '九':9 };
+  function levelNumbers(value) {
+    const text = String(value || '');
+    const range = text.match(/([七])\s*[-–—~～至]\s*([九])级/);
+    if (range) return [7, 8, 9];
+    return [...text.matchAll(/([一二三四五六七八九])级/g)].map(match => levelDigit[match[1]]);
+  }
+  function levelLabel(value) {
+    const text = String(value || '');
+    if (/七\s*[-–—~～至]\s*九级/.test(text)) return 'HSK 7–9';
+    const numbers = levelNumbers(text);
+    return numbers.length ? 'HSK ' + numbers.join(' · ') : text;
+  }
+  function levelMatches(row, selected) {
+    if (selected === 'all') return true;
+    const wanted = levelNumbers(selected), actual = levelNumbers(row && row.level);
+    return wanted.length && actual.length ? wanted.some(level => actual.includes(level)) : String(row && row.level) === String(selected);
+  }
+  function fitActiveWriters() {
+    try { writerHandle && writerHandle.fit(); } catch (_) {}
+    try { quizHandle && quizHandle.fit(); } catch (_) {}
+  }
+  if (typeof ResizeObserver === 'function') {
+    const fitObserver = new ResizeObserver(fitActiveWriters);
+    fitObserver.observe(els.model); fitObserver.observe(els.quiz);
+  }
+  window.addEventListener('resize', fitActiveWriters, { passive: true });
   function makeButton(label, className, action) {
     const button = document.createElement('button');
     button.type = 'button'; button.className = className; button.textContent = label;
@@ -31,12 +58,12 @@
     const q = String(query || '').trim(); els.results.replaceChildren();
     if (!q) { els.count.textContent = words.length.toLocaleString('vi-VN') + ' từ trong chỉ mục HSK'; return; }
     const level = els.level.value;
-    const matches = words.filter(row => (level === 'all' || row.level === level) && row.word.includes(q)).slice(0, 24);
+    const matches = words.filter(row => levelMatches(row, level) && row.word.includes(q)).slice(0, 24);
     els.count.textContent = matches.length ? 'Hiển thị ' + matches.length + ' kết quả phù hợp' : 'Không tìm thấy từ trong cấp độ đang chọn';
     matches.forEach(row => {
       const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'menu14-result';
       const left = document.createElement('span'), word = document.createElement('b'), detail = document.createElement('small');
-      word.textContent = row.word; detail.textContent = 'HSK ' + row.level.replace('级',''); left.append(word, detail);
+      word.textContent = row.word; detail.textContent = levelLabel(row.level); left.append(word, detail);
       const action = document.createElement('span'); action.className = 'suggestion-add'; action.textContent = 'Chọn →';
       btn.append(left, action); btn.addEventListener('click', () => selectWord(row)); els.results.appendChild(btn);
     });
@@ -70,11 +97,11 @@
         delayBetweenStrokes:260,strokeColor:'#b91c1c',outlineColor:'#cbd5e1'
       });
       if (token !== selectionToken) { handle.destroy(); return; }
-      writerHandle = handle; strokeCount = handle.data.strokes.length; shownStroke = -1;
+      writerHandle = handle; handle.fit(); strokeCount = handle.data.strokes.length; shownStroke = -1;
       els.step.textContent = char + ' · ' + strokeCount + ' nét · Chưa phát nét nào';
       els.play.disabled = false; els.next.disabled = strokeCount === 0;
       els.prev.disabled = true; els.startQuiz.disabled = false;
-      els.meta.textContent = (activeWord.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : 'HSK ' + activeWord.level.replace('级','')) +
+      els.meta.textContent = (activeWord.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : levelLabel(activeWord.level)) +
         (info ? ' · ' + info.strokeCount + ' nét theo chỉ mục' : '');
     } catch (error) {
       if (token !== selectionToken) return;
@@ -88,7 +115,7 @@
     if (!chars.length) { setStatus('Không tìm thấy chữ Hán trong mục đã chọn.', 'error'); return; }
     activeWord = row; activeChars = chars; activeCharIndex = 0;
     els.workspace.hidden = false; els.word.textContent = row.word;
-    els.meta.textContent = row.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : 'HSK ' + row.level.replace('级','');
+    els.meta.textContent = row.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : levelLabel(row.level);
     renderCharacterPicker(); await loadCharacter(0);
     els.workspace.scrollIntoView({behavior:'smooth',block:'nearest'});
   }
@@ -129,7 +156,7 @@
         onComplete:data => { if(token===selectionToken) { els.quizStatus.textContent='Hoàn thành chữ '+char+'! Số lần viết sai: '+data.totalMistakes+'.'; els.startQuiz.textContent='↻ Luyện lại'; } }
       });
       if (token !== selectionToken) { handle.destroy(); return; }
-      quizHandle = handle; els.quizStatus.textContent = 'Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.';
+      quizHandle = handle; handle.fit(); els.quizStatus.textContent = 'Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.';
       els.startQuiz.textContent = '↻ Bắt đầu lại';
     } catch (error) { if(token===selectionToken) els.quizStatus.textContent=error.message||'Không thể bắt đầu luyện viết.'; }
   });
