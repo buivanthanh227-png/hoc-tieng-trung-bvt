@@ -68,7 +68,23 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101i']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101i/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101j']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101j/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
+});
+
+test('the animated model area holds no static Hanzi and both squares grow to one screen',()=>{
+ const html=read('index.html'),js=read('hsk-writing-modal.js'),engine=read('hsk-stroke-engine.js');
+ assert.doesNotMatch(html,/<span class="hsk-writing-fallback"[^>]*>[\u3400-\u9FFF]/,'the model stage must not ship a static Hanzi placeholder');
+ assert.match(engine,/function clearHost\(target\)/);
+ assert.match(engine,/options\.hanziWriter\.create\(clearHost\(target\), char, writerConfig\)/);
+ assert.match(html,/\.hsk-writing-dialog\{[^}]*--hsk-writing-square:min\(100%,calc\(\(100vh - 250px\)\/2\)\)/);
+ assert.match(html,/\.hsk-writing-stage\{width:var\(--hsk-writing-square,min\(100%,calc\(\(100vh - 250px\)\/2\)\)\);max-width:420px;aspect-ratio:1\/1/);
+ assert.match(html,/@supports\(height:100dvh\)\{\.hsk-writing-dialog\{--hsk-writing-square:min\(100%,calc\(\(100dvh - 250px\)\/2\)\)/);
+ assert.doesNotMatch(html,/\.hsk-writing-stage\{width:clamp\(136px,42vw,168px\)\}/,'both squares must not fall back to the small fixed size');
+ const model=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1].split(' ');
+ const board=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1].split(' ');
+ for(const shared of ['hsk-writing-stage','hsk-writing-board']){
+  assert.ok(model.includes(shared)&&board.includes(shared),'model animation and practice board must share '+shared);
+ }
 });

@@ -88,6 +88,13 @@
     if (invalid) throw new Error('Invalid stroke data for ' + char + ': ' + invalid);
     return data;
   }
+  // Hanzi Writer appends its canvas/svg without clearing the host, so a loading
+  // placeholder would stay visible next to the animated character.
+  function clearHost(target) {
+    if (target && typeof target.replaceChildren === 'function') target.replaceChildren();
+    else if (target && typeof target.innerHTML === 'string') target.innerHTML = '';
+    return target;
+  }
   async function createWriter(target, char, writerOptions) {
     assertCharacter(char);
     if (!options.hanziWriter || typeof options.hanziWriter.create !== 'function') {
@@ -108,7 +115,7 @@
       onLoadCharDataSuccess: function (loaded) { if (typeof userSuccess === 'function') userSuccess(loaded); },
       onLoadCharDataError: function (error) { if (typeof userError === 'function') userError(error); }
     });
-    const writer = options.hanziWriter.create(target, char, writerConfig);
+    const writer = options.hanziWriter.create(clearHost(target), char, writerConfig);
     let disposed = false;
     const handle = {
       char, data, writer,
