@@ -41,12 +41,12 @@ test('top model animation loops automatically without a restart button or forced
  assert.match(js,/writer\.play\(\)/);
  assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
- assert.doesNotMatch(html,/id="hsk-writing-char-picker"/);
+ assert.doesNotMatch(html,/hsk-writing-char-picker/);
  assert.match(js,/activeChars=chars;/);
- assert.match(js,/activeChars\.forEach\(\(ch,index\)=>\{if\(index===activeIndex\)return;/);
- assert.match(js,/button\.addEventListener\('click',\(\)=>loadCharacter\(index\)\)/);
+ assert.match(js,/const canSwitch=activeChars\.length===2/);
+ assert.match(js,/el\.nextChar\.textContent=activeChars\[otherIndex\]/);
  assert.match(js,/function syncCharacterButton\(\)/);
- assert.match(js,/el\.nextChar\?\.addEventListener\('click'/);
+ assert.match(js,/el\.nextChar\?\.addEventListener\('click',\(\)=>\{if\(activeChars\.length===2\)loadCharacter\(activeIndex===0\?1:0\);\}\)/);
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
