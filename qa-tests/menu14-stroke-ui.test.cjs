@@ -49,7 +49,7 @@ test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const version = 'menu14-ui-v9-inline-hsk-writing-20270101b';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-hsk-word-actions-20270101a'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-inline-hsk-writing-20270101b'));
 });
 
 
