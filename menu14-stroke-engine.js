@@ -1,9 +1,10 @@
 /* BVT Menu 1.4 stroke engine — reuses the canonical Hanzi Writer data and renderer. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else root.BVTMenu14StrokeEngine = factory(root);
+  else root.BVTMenu14StrokeEngine = factory;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function createBVTMenu14StrokeEngine(root, config) {
   'use strict';
+  root = root || (typeof globalThis !== 'undefined' ? globalThis : {});
   const options = Object.assign({
     indexUrl: './data/menu14/hsk-stroke-index.v1.json',
     strokeData: root && root.BVTStrokeData,
@@ -76,7 +77,13 @@
     if (!options.strokeData || typeof options.strokeData.load !== 'function') {
       throw new Error('BVTStrokeData is not available. Load stroke-data-loader.js first.');
     }
-    const data = await options.strokeData.load(char);
+    let data;
+    try {
+      data = await options.strokeData.load(char);
+    } catch (error) {
+      const described = typeof options.strokeData.describeError === 'function' ? options.strokeData.describeError(error) : error;
+      throw new Error(described && described.message ? described.message : 'Không tải được dữ liệu nét cho chữ này.');
+    }
     const invalid = typeof options.strokeData.validate === 'function' ? options.strokeData.validate(data) : null;
     if (invalid) throw new Error('Invalid stroke data for ' + char + ': ' + invalid);
     return data;
@@ -105,6 +112,14 @@
     let disposed = false;
     const handle = {
       char, data, writer,
+      fit: function () {
+        if (disposed || !target || typeof target.getBoundingClientRect !== 'function' || typeof writer.updateDimensions !== 'function') return null;
+        const rect = target.getBoundingClientRect();
+        const size = Math.floor(Math.min(rect.width || 0, rect.height || 0));
+        if (!Number.isFinite(size) || size < 1) return null;
+        writer.updateDimensions({ width: size, height: size, padding: 8 });
+        return size;
+      },
       play: function () {
         if (disposed) return;
         if (typeof writer.loopCharacterAnimation === 'function') writer.loopCharacterAnimation();
