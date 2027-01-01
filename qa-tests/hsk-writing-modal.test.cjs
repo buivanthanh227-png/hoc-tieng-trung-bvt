@@ -75,8 +75,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101o']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101o/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101p']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101p/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
@@ -106,15 +106,21 @@ test('the two squares are clones: equal size, equal position, no static Hanzi, n
  assert.match(js,/addEventListener\('orientationchange',scheduleFit/);
  assert.match(js,/visualViewport\.addEventListener\('resize',scheduleFit/);
  assert.match(js,/setTimeout\(\(\)=>\{if\(!modal\.hidden\)fitSquares\(\);\},260\)/,'the fit must be re-run after the phone viewport settles');
- // The practice grid and the writer padding must describe one inset, or the two characters render
- // at different sizes inside identical cells.
- assert.match(js,/const GRID_INSET=36,GRID_SCALE=\(1024-GRID_INSET\*2\)\/1024/,'one inset drives the practice grid and the writer padding');
- assert.equal(js.match(/viewBox="0 0 1024 1024"/g).length,1);
- assert.equal(js.match(/scale\('\+GRID_SCALE\.toFixed\(4\)\+'\)/g).length,1);
- assert.match(js,/return tianzige\(guides\+dot\+prior/,'the practice grid is the template');
- assert.match(js,/padding:Math\.max\(3,Math\.min\(8,Math\.round\(size\*\.035\)\)\)/,'the writer padding must mirror the 3.5% grid inset');
- assert.ok(Math.abs(36/1024-.035)<.001,'the grid inset and the writer padding must describe the same inset');
- assert.match(js,/Math\.max\(0,Math\.min\(1024,\(sx-GRID_INSET\)\/GRID_SCALE\)\)/,'pointer mapping must use the same transform as the drawn glyph');
+ // One padding function feeds the writer and the grid: two different insets used to render the same
+ // character at two different sizes (the writer clamps its padding, the grid used a fixed ratio).
+ assert.match(js,/function glyphPadding\(size\)\{return Math\.max\(3,Math\.min\(8,Math\.round\(size\*\.035\)\)\);\}/);
+ assert.match(js,/padding:glyphPadding\(size\)/,'the writer padding must come from the shared helper');
+ assert.match(js,/const padding=glyphPadding\(size\)/,'the grid padding must come from the shared helper');
+ assert.match(js,/const CHAR_TOP=-124,CHAR_BOTTOM=900,CHAR_SIZE=1024;/,'the stroke data shares Hanzi Writer\'s character box');
+ // Hanzi Writer flips the data around y=900, not around 1024; flipping around 1024 pushed the practice
+ // character 124 data units (about 38px) below the animated one.
+ assert.match(js,/translate\('\+padding\+' '\+padding\+'\) scale\('\+scale\.toFixed\(6\)\+'\) translate\(0 '\+CHAR_BOTTOM\+'\) scale\(1 -1\)/);
+ assert.equal(js.match(/translate\(0 1024\) scale\(1 -1\)/g),null,'nothing may flip around 1024');
+ assert.match(js,/viewBox="0 0 '\+size\+' '\+size\+'"/,'the grid viewBox is the cell size in pixels so one number drives both cells');
+ // The clip rect lives in viewBox units, so it must wrap the glyph transform; on the transformed group
+ // it would be read in stroke-data units and clip the character away.
+ assert.match(js,/clip-path="url\(#'\+clipId\+'\)"><g transform="translate\('/,'the clip must wrap the glyph transform');
+ assert.match(js,/y:CHAR_BOTTOM-Math\.max\(CHAR_TOP,Math\.min\(CHAR_BOTTOM,\(sy-g\.padding\)\/g\.scale\)\)/,'pointer mapping must invert the glyph transform');
  assert.match(html,/\.hsk-writing-guide\{[^}]*opacity:\.62/,'only the practice glyph stays faint');
  const model=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1].split(' ');
  const board=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1].split(' ');
