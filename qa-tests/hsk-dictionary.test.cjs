@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v8-word-actions-20270101a'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v9-inline-stroke-20270101b'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -221,12 +221,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v8-word-actions-20270101a"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-word-actions-20270101a'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v9-inline-stroke-20270101b"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-inline-hsk-writing-20270101b'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v8-word-actions-20270101a/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v9-inline-stroke-20270101b/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -235,11 +235,15 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.match(runtime, /hsk-write-button/);
   assert.match(runtime, /speechSynthesis\.speak/);
   assert.match(runtime, /BVTMenu14StrokeUI/);
-  assert.match(runtime, /<span>Hỏi<\/span><span>AI<\/span>/);
+  assert.match(runtime, /askAiBtn\.textContent = 'HỎI AI'/);
   assert.match(html, /\.hsk-word-actions\{[^}]*display:flex/);
   assert.match(html, /\.hsk-ask-ai-button\{/);
   assert.match(html, /\.hsk-speak-button/);
   assert.match(html, /\.hsk-write-button/);
+  assert.match(html, /hsk-writing-practice-host/);
+  assert.match(runtime, /writingHost\.appendChild\(strokeTool\)/);
+  assert.match(runtime, /strokeTool\.classList\.add\('hsk-embedded-writing'\)/);
+  assert.match(html, /\.hsk-speak-button,#panel-dict \.hsk-write-button,#panel-dict \.hsk-ask-ai-button\{[^}]*flex:0 0 48px[^}]*width:48px[^}]*height:48px/);
 });
 
 test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact word context', async () => {
@@ -359,7 +363,7 @@ test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact
   assert.equal(secondCardActions.className, 'hsk-word-actions');
   assert.equal(secondCardActions.children[0].textContent, '🔊');
   assert.equal(secondCardActions.children[1].textContent, '✍️');
-  assert.equal(secondCardActions.children[2].innerHTML, '<span>Hỏi</span><span>AI</span>');
+  assert.equal(secondCardActions.children[2].textContent, 'HỎI AI');
 
   secondCardActions.children[2].listeners.click[0]();
   assert.equal(openedPrompts.length, 1);

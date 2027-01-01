@@ -46,12 +46,22 @@ test('Each HSK word tile numbers its visible position from 1 to 20 in red before
 test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const html = read('index.html');
   const sw = read('sw.js');
-  const version = 'menu14-ui-v8-hsk-word-actions-20270101a';
+  const version = 'menu14-ui-v9-inline-hsk-writing-20270101b';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
   assert.ok(sw.includes('hoc-trung-app-shell-v43-0-hsk-word-actions-20270101a'));
 });
 
+
+test('Menu 1.4 writing UI is mounted from Menu 1.2 while the 1.4 tab remains present', () => {
+  const html = read('index.html');
+  const runtime = read('hsk-dictionary.js');
+  assert.ok(html.includes('id="hsk-writing-practice-host"'));
+  assert.ok(html.includes('id="menu1-tab-strokes"'));
+  assert.ok(html.includes('đã được tích hợp vào nút ✍️'));
+  assert.ok(runtime.includes('writingHost.appendChild(strokeTool)'));
+  assert.ok(runtime.includes("api.selectWord({ word: hanzi, level: record.levelName || '' })"));
+});
 
 test('Menu 1.4 removes redundant helper copy and keeps the practice workspace in mobile flow', () => {
   const html = read('index.html');
@@ -61,6 +71,9 @@ test('Menu 1.4 removes redundant helper copy and keeps the practice workspace in
   assert.ok(!js.includes('Chọn từ HSK hoặc nhập chữ Hán. Bài luyện hướng dẫn từng nét trên giấy ô ly.'));
   assert.ok(html.includes('.menu14-workspace{position:relative;z-index:0;display:block;clear:both;margin-top:12px;scroll-margin-top:'));
   assert.ok(js.includes("e.workspace.scrollIntoView({behavior:'smooth',block:'start'})"));
+  assert.ok(js.includes("status('Hoàn thành!','success')"));
+  assert.ok(!js.includes('Mỗi ô đã được luyện lại đầy đủ các nét tích lũy.'));
+  assert.ok(!js.includes('đã luyện đủ'));
 });
 
 test('Menu 1.4 clips sample and user strokes to the inside of each Tianzige cell', () => {

@@ -2730,6 +2730,19 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 .menu14-writing-actions{gap:8px;margin:10px 0 4px}.menu14-status-success{color:#167647!important;font-weight:750}.menu14-status-error{color:#b42318!important}#menu14-quiz-status{min-height:36px;line-height:1.5}
 @media(max-width:520px){.menu14-paper-wrap{padding:7px;border-radius:12px}.menu14-writing-board{width:min(100%,390px);max-width:100%}.menu14-practice-heading{align-items:flex-start}.menu14-workspace{width:100%;min-width:0;isolation:isolate}.menu14-word-heading,.menu14-char-picker,.menu14-practice-heading,.menu14-stroke-progress,.menu14-paper-wrap,.menu14-writing-actions,#menu14-quiz-status{position:relative;max-width:100%;min-width:0}.menu14-progress-cell{width:31px;height:31px}.menu14-results{max-height:none;overflow:visible;grid-template-rows:repeat(4,minmax(56px,auto));touch-action:pan-y}.menu14-result{touch-action:pan-y;position:relative;z-index:1}
 </style>
+
+<style id="bvt-menu12-equal-actions-inline-writing-20270101">
+#panel-dict .hsk-word-actions{display:flex;align-items:center;gap:7px;flex-wrap:nowrap}
+#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button,#panel-dict .hsk-ask-ai-button{box-sizing:border-box;display:inline-flex;flex:0 0 48px;align-items:center;justify-content:center;width:48px;min-width:48px;max-width:48px;height:48px;min-height:48px;max-height:48px;padding:0;border-radius:10px;line-height:1;cursor:pointer;touch-action:manipulation}
+#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{font-size:21px}
+#panel-dict .hsk-ask-ai-button{font-size:11.5px;font-weight:900;letter-spacing:-.25px;white-space:nowrap;gap:0}
+#panel-dict .hsk-ask-ai-button::before{display:none}
+#panel-dict .hsk-writing-practice-host{margin-top:12px}
+#panel-dict .hsk-embedded-writing>label[for="menu14-search"],#panel-dict .hsk-embedded-writing>#menu14-search,#panel-dict .hsk-embedded-writing>.menu14-search-meta,#panel-dict .hsk-embedded-writing>.menu14-pagination,#panel-dict .hsk-embedded-writing>#menu14-results{display:none!important}
+#panel-dict .hsk-embedded-writing .hsk-writing-close{margin-left:auto;min-height:38px}
+#panel-dict .hsk-embedded-writing .menu14-practice-heading{margin-top:8px}
+@media(max-width:560px){#panel-dict .hsk-word-actions{gap:7px;flex-wrap:nowrap}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button,#panel-dict .hsk-ask-ai-button{width:48px;min-width:48px;max-width:48px;height:48px;min-height:48px;max-height:48px;padding:0}#panel-dict .hsk-ask-ai-button{font-size:11.5px}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2831,6 +2844,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span></div>
     <div class="hsk-pagination hsk-pagination-top"><button type="button" class="btn secondary tiny" id="hsk-prev-page-top" data-hsk-prev disabled>← Trước</button><span class="subtle" id="hsk-page-label">Trang 0/0</span><button type="button" class="btn secondary tiny" id="hsk-next-page-top" data-hsk-next disabled>Tiếp →</button></div>
     <div id="hsk-vocabulary-list" class="hsk-list" aria-live="polite"></div>
+    <div id="hsk-writing-practice-host" class="hsk-writing-practice-host" aria-live="polite"></div>
     <div class="hsk-pagination hsk-pagination-bottom"><button type="button" class="btn secondary tiny" id="hsk-prev-page" data-hsk-prev disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" data-hsk-next disabled>Tiếp →</button></div>
    </div>
   </section>
@@ -2866,7 +2880,8 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
   </section>
   </div>
    <div id="menu1-panel-strokes" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-strokes" hidden>
-    <section id="menu14-stroke-tool" class="card menu14-practice-card" aria-label="LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT">
+    <p class="smallprint">Công cụ luyện viết từng nét đã được tích hợp vào nút ✍️ trên từng từ vựng trong Menu 1.2.</p>
+    <section id="menu14-stroke-tool" class="card menu14-practice-card" aria-label="LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT" hidden>
      <div class="row between wrap"><h2 class="section-title" style="margin:0">LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT</h2><span class="pill">HSK 3.0</span></div>
      
      <label for="menu14-search" class="subtle">Tìm từ HSK hoặc nhập chữ Hán</label><input id="menu14-search" class="field" type="search" autocomplete="off" placeholder="Ví dụ: 学习, 中国, 爱…">
@@ -10494,7 +10509,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v8-word-actions-20270101a" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v9-inline-stroke-20270101b" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 
@@ -10519,6 +10534,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v8-hsk-word-actions-20270101a" defer></script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v9-inline-hsk-writing-20270101b" defer></script>
 </body>
 </html>

@@ -504,12 +504,28 @@
         writeBtn.title = 'Luyện viết từng nét';
         writeBtn.addEventListener('click', async () => {
           const api = win.BVTMenu14StrokeUI;
-          if (!api || typeof api.selectWord !== 'function') {
+          const strokeTool = doc.getElementById('menu14-stroke-tool');
+          const writingHost = doc.getElementById('hsk-writing-practice-host');
+          if (!api || typeof api.selectWord !== 'function' || !strokeTool || !writingHost) {
             if (status) { status.hidden = false; status.textContent = 'Chức năng luyện viết đang tải. Hãy thử lại.'; }
             return;
           }
-          const tab = doc.getElementById('menu1-tab-strokes');
-          if (tab) tab.click();
+          if (strokeTool.parentNode !== writingHost) writingHost.appendChild(strokeTool);
+          strokeTool.classList.add('hsk-embedded-writing');
+          strokeTool.hidden = false;
+          if (!strokeTool.dataset.hskCloseBound) {
+            const header = strokeTool.firstElementChild;
+            if (header) {
+              const close = doc.createElement('button');
+              close.type = 'button';
+              close.className = 'btn secondary tiny hsk-writing-close';
+              close.textContent = 'Đóng ×';
+              close.setAttribute('aria-label', 'Đóng khu vực luyện viết');
+              close.addEventListener('click', () => { strokeTool.hidden = true; });
+              header.appendChild(close);
+            }
+            strokeTool.dataset.hskCloseBound = 'true';
+          }
           try { await api.selectWord({ word: hanzi, level: record.levelName || '' }); }
           catch (_) { if (status) { status.hidden = false; status.textContent = 'Không mở được bài luyện viết. Hãy thử lại.'; } }
         });
@@ -517,7 +533,7 @@
         askAiBtn.type = 'button';
         askAiBtn.className = 'hsk-ask-ai-button';
         askAiBtn.dataset.hskAskAi = hanzi;
-        askAiBtn.innerHTML = '<span>Hỏi</span><span>AI</span>';
+        askAiBtn.textContent = 'HỎI AI';
         askAiBtn.addEventListener('click', () => {
           const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
           const pinyin = String(record.pinyin || '');
