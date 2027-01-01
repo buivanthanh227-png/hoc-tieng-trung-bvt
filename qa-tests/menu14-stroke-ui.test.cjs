@@ -46,10 +46,10 @@ test('Each HSK word tile numbers its visible position from 1 to 20 in red before
 test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const html = read('index.html');
   const sw = read('sw.js');
-  const version = 'menu14-ui-v7-inset-touch-20270101c';
+  const version = 'menu14-ui-v8-hsk-word-actions-20270101a';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-inset-touch-20270101c'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-hsk-word-actions-20270101a'));
 });
 
 
