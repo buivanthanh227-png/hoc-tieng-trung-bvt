@@ -2806,7 +2806,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
      </div>
-     <label for="hsk-search"><span>Tra cứu từ vựng trong toàn bộ HSK 1–9</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, Pinyin hoặc nghĩa tiếng Việt"></label>
+     <label for="hsk-search"><span>Tra cứu từ vựng trong toàn bộ HSK 1–9</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"></label>
     </div>
     <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span></div>
     <div class="hsk-pagination hsk-pagination-top"><button type="button" class="btn secondary tiny" id="hsk-prev-page-top" data-hsk-prev disabled>← Trước</button><span class="subtle" id="hsk-page-label">Trang 0/0</span><button type="button" class="btn secondary tiny" id="hsk-next-page-top" data-hsk-next disabled>Tiếp →</button></div>
@@ -3409,7 +3409,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
   <p class="smallprint" style="margin:12px 0 0">Dữ liệu nét được tải theo từng chữ từ Hanzi Writer Data. Nếu không có dữ liệu cho chữ hiếm, bạn có thể tra bổ sung tại <a href="https://bishun.net/" target="_blank" rel="noreferrer">Bishun.net ↗</a>.</p>
  </div>
 </div>
-<div id="hsk-writing-modal" class="hsk-writing-modal" hidden><div class="hsk-writing-backdrop" data-hsk-writing-close></div><section class="hsk-writing-dialog" role="dialog" aria-modal="true" aria-labelledby="hsk-writing-title"><header class="hsk-writing-header"><div class="grow"><div class="hsk-writing-title-row"><h2 id="hsk-writing-title">Luyện viết</h2><button id="hsk-writing-next-char" class="hsk-writing-next-char" type="button" hidden aria-label="Chuyển sang chữ Hán tiếp theo"></button></div><p id="hsk-writing-detail"></p></div><button id="hsk-writing-close" type="button" aria-label="Đóng cửa sổ luyện viết">✕</button></header><section class="hsk-writing-panel hsk-writing-model-panel"><div id="hsk-writing-model" class="hsk-writing-stage hsk-writing-board hsk-writing-model-stage"><span class="hsk-writing-fallback">汉</span></div></section><section class="hsk-writing-panel"><div class="hsk-writing-model-heading"><h3>Ô ly luyện viết</h3></div><div class="hsk-writing-controls"><button id="hsk-writing-restart" class="btn secondary" type="button">↻ Bắt đầu lại</button><button id="hsk-writing-toggle-sample" class="btn secondary" type="button">Ẩn nét vẽ mẫu</button></div><div id="hsk-writing-board" class="hsk-writing-stage hsk-writing-board"><span class="hsk-writing-fallback">✍</span></div></section></section></div>
+<div id="hsk-writing-modal" class="hsk-writing-modal" hidden><div class="hsk-writing-backdrop" data-hsk-writing-close></div><section class="hsk-writing-dialog" role="dialog" aria-modal="true" aria-labelledby="hsk-writing-title"><header class="hsk-writing-header"><div class="grow"><div class="hsk-writing-title-row"><h2 id="hsk-writing-title">Luyện viết</h2><button id="hsk-writing-next-char" class="hsk-writing-next-char" type="button" hidden aria-label="Chuyển sang chữ Hán tiếp theo"></button></div><p id="hsk-writing-detail"></p></div><button id="hsk-writing-close" type="button" aria-label="Đóng cửa sổ luyện viết">✕</button></header><section class="hsk-writing-panel hsk-writing-model-panel"><div id="hsk-writing-model" class="hsk-writing-stage hsk-writing-board hsk-writing-model-stage"><span class="hsk-writing-fallback" aria-hidden="true"></span></div></section><section class="hsk-writing-panel"><div class="hsk-writing-model-heading"><h3>Ô ly luyện viết</h3></div><div class="hsk-writing-controls"><button id="hsk-writing-restart" class="btn secondary" type="button">↻ Bắt đầu lại</button><button id="hsk-writing-toggle-sample" class="btn secondary" type="button">Ẩn nét vẽ mẫu</button></div><div id="hsk-writing-board" class="hsk-writing-stage hsk-writing-board"><span class="hsk-writing-fallback">✍</span></div></section></section></div>
 <div id="radical-stroke-modal" class="stroke-modal" hidden>
  <div class="stroke-backdrop" data-close-radical-modal></div>
  <div class="stroke-dialog" role="dialog" aria-modal="true" aria-labelledby="radical-modal-title">
@@ -10457,7 +10457,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270101c" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270101d" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 
@@ -10482,6 +10482,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101h" defer></script>
+<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101i" defer></script>
 </body>
 </html>

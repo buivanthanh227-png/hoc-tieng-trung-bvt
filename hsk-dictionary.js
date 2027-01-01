@@ -428,7 +428,7 @@
         pageLabel.textContent = '—';
         prevButtons.forEach(button => { button.disabled = true; });
         nextButtons.forEach(button => { button.disabled = true; });
-        appendText(list, 'p', 'hsk-empty', 'Nhập chữ Hán, Pinyin hoặc nghĩa tiếng Việt để tra cứu trên toàn bộ 7 cấp HSK; hoặc chọn một cấp để xem riêng.');
+        appendText(list, 'p', 'hsk-empty', 'Nhập chữ Hán, Pinyin hoặc nghĩa tiếng Việt để tra cứu trên toàn bộ HSK 1–9; hoặc chọn một cấp để xem riêng.');
         return;
       }
       if (!records) {
@@ -568,7 +568,7 @@
         list.appendChild(card);
       }
       if (!filtered.length) {
-        appendText(list, 'p', 'hsk-empty', selectedLevel ? 'Không tìm thấy từ trong cấp HSK đã chọn.' : 'Không tìm thấy từ phù hợp trong 7 cấp HSK.');
+        appendText(list, 'p', 'hsk-empty', selectedLevel ? 'Không tìm thấy từ trong cấp HSK đã chọn.' : 'Không tìm thấy từ phù hợp trong HSK 1–9.');
       }
     }
 

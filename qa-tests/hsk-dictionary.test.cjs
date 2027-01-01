@@ -201,7 +201,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.ok(!html.includes('Duyệt từ vựng HSK 3.0'));
   assert.doesNotMatch(html, /<details id="hsk-vocabulary-browser"|<summary>Duyệt từ vựng HSK/);
   assert.doesNotMatch(html, /id="hsk-level-select"/, 'legacy level select should be removed');
-  assert.match(html, /id="hsk-search"[^>]*disabled/);
+  assert.doesNotMatch(html, /id="hsk-search"[^>]*disabled/, 'search must stay enabled before a level is chosen');
   assert.match(html, /placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"/);
   assert.match(html, /id="hsk-prev-page-top" data-hsk-prev/);
   assert.match(html, /id="hsk-next-page-top" data-hsk-next/);
@@ -211,8 +211,9 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
   assert.match(runtime, /querySelectorAll\('\[data-hsk-level\]'\)/);
   assert.match(runtime, /button\.addEventListener\('click', \(\) => activateLevel\(button\.dataset\.hskLevel\)\)/);
-  assert.match(runtime, /if \(!selectedLevel\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
+  assert.match(runtime, /if \(!selectedLevel && !String\(searchInput\.value \|\| ''\)\.trim\(\)\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
+  assert.match(runtime, /searchInput\.disabled = false;/);
   assert.match(runtime, /data-hsk-prev/);
   assert.match(runtime, /data-hsk-next/);
   assert.match(runtime, /buildOrdinalMap\(records\)/);
@@ -563,7 +564,15 @@ test('Menu 1.2 init chua du DOM khong danh dau bound va gan lai duoc', async () 
 
 
 test('Menu 1.2 cho phep tra cuu tren toan bo HSK truoc khi chon cap', async () => {
-  const h = menu12Sandbox(async () => ({ ok: true, status: 200, json: async () => ({ records: menu12Records() }) }), false);
+  const levels = ['一级', '二级', '三级'];
+  const records = Array.from({ length: 11000 }, (_, i) => ({
+    id: String(i + 1),
+    word: ['爱', '爱好', '爱人'][i] || '词' + i,
+    pinyin: ['ài', 'àihào', 'àiren'][i] || 'cí',
+    cixing: '动',
+    levelName: levels[i] || '一级'
+  }));
+  const h = menu12Sandbox(async () => ({ ok: true, status: 200, json: async () => ({ records }) }), false);
   assert.doesNotThrow(() => vm.runInNewContext(h.runtime, h.sandbox, { filename: 'hsk-dictionary.js' }));
   const search = h.elements['hsk-search'];
   assert.equal(search.disabled, false, 'search must be enabled without a selected HSK level');
@@ -572,9 +581,14 @@ test('Menu 1.2 cho phep tra cuu tren toan bo HSK truoc khi chon cap', async () =
   search.listeners.input[0]();
   await new Promise(r => setTimeout(r, 40));
   const cards = h.elements['hsk-vocabulary-list'].children;
-  assert.equal(cards.length, 1, 'the Hanzi lookup should search all HSK levels');
-  assert.equal(cards[0].children[0].children[0].textContent, '爱');
-  assert.equal(cards[0].children[1].children[0].textContent, 'HSK 1 · 一级');
+  assert.equal(cards.length, 3, 'the Hanzi lookup should search all HSK levels');
+  assert.deepEqual(cards.map(card => card.children[1].children[0].textContent), ['爱', '爱好', '爱人']);
+  assert.deepEqual(cards.map(card => card.children[2].children[0].textContent), ['HSK 1 · 一级', 'HSK 2 · 二级', 'HSK 3 · 三级']);
+  h.levelBtn.listeners.click[0]();
+  await new Promise(r => setTimeout(r, 40));
+  const scoped = h.elements['hsk-vocabulary-list'].children;
+  assert.equal(scoped.length, 1, 'a chosen HSK level must scope the search');
+  assert.equal(scoped[0].children[1].children[0].textContent, '爱');
 });
 
 test('Menu 1.2 tai that bai co nut Thu tai lai hoat dong', async () => {
