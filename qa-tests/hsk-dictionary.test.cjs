@@ -230,11 +230,16 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
-  assert.match(runtime, /lookupInTab11/);
-  assert.match(runtime, /TRA TRONG TỪ ĐIỂN/);
-  assert.match(runtime, /Hỏi AI về cách dùng/);
+  assert.doesNotMatch(runtime, /TRA TRONG TỪ ĐIỂN/);
+  assert.match(runtime, /hsk-speak-button/);
+  assert.match(runtime, /hsk-write-button/);
+  assert.match(runtime, /speechSynthesis\.speak/);
+  assert.match(runtime, /BVTMenu14StrokeUI/);
+  assert.match(runtime, /<span>Hỏi<\/span><span>AI<\/span>/);
   assert.match(html, /\.hsk-word-actions\{[^}]*display:flex/);
   assert.match(html, /\.hsk-ask-ai-button\{/);
+  assert.match(html, /\.hsk-speak-button/);
+  assert.match(html, /\.hsk-write-button/);
 });
 
 test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pass exact word context', async () => {
