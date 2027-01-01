@@ -1,0 +1,118 @@
+{
+  "label": "before",
+  "normal": {
+    "firstVisit": {
+      "domContentLoadedMs": 280,
+      "menu14ReadyAfterDomMs": 106,
+      "index": {
+        "name": "/data/menu14/hsk-stroke-index.v1.json",
+        "start": 275,
+        "duration": 73,
+        "transferSize": 2280847,
+        "encodedBodySize": 2280547,
+        "decodedBodySize": 2280547,
+        "initiator": "fetch"
+      },
+      "nav": {
+        "dcl": 277,
+        "load": 365
+      }
+    },
+    "firstStrokeDataMs": 281,
+    "strokeDataFirst": {
+      "name": "/data/stroke-data/v2.0.1/5B66.json",
+      "start": 2727,
+      "duration": 3,
+      "transferSize": 2696,
+      "encodedBodySize": 2396,
+      "decodedBodySize": 2396,
+      "initiator": "fetch"
+    },
+    "sameCharAgainMs": 594,
+    "strokeDataRequestsForXue": 1,
+    "allRequests": 36,
+    "httpErrors": [],
+    "failed": [
+      {
+        "url": "http://127.0.0.1:8765/data/cvdict-vi-2024-tones-122523.json",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "pageErrors": []
+  },
+  "slow": {
+    "fast3g": {
+      "domContentLoadedMs": 9539,
+      "menu14ReadyAfterDomMs": 33625,
+      "index": {
+        "name": "/data/menu14/hsk-stroke-index.v1.json",
+        "start": 9535,
+        "duration": 33584,
+        "transferSize": 2280847,
+        "encodedBodySize": 2280547,
+        "decodedBodySize": 2280547,
+        "initiator": "fetch"
+      },
+      "firstStrokeDataMs": 433
+    },
+    "slow3g": {
+      "domContentLoadedMs": 20891,
+      "menu14ReadyAfterDomMs": 73219,
+      "index": {
+        "name": "/data/menu14/hsk-stroke-index.v1.json",
+        "start": 20885,
+        "duration": 73177,
+        "transferSize": 2280847,
+        "encodedBodySize": 2280547,
+        "decodedBodySize": 2280547,
+        "initiator": "fetch"
+      },
+      "firstStrokeDataMs": 432
+    }
+  },
+  "failures": {
+    "strokeDataDown": {
+      "step": "Không tải được dữ liệu nét cho chữ 大.",
+      "quizStatus": "Hãy thử lại hoặc kiểm tra kết nối.",
+      "status": "Lỗi tải dữ liệu nét.",
+      "playDisabled": true,
+      "startQuizDisabled": true
+    },
+    "recoveryAfterOutage": "口 · 3 nét · Chưa phát nét nào",
+    "local404CdnFallback": {
+      "step": "大 · 3 nét · Chưa phát nét nào",
+      "cdnRequested": true
+    },
+    "indexDown": {
+      "status": "Không tải được chỉ mục HSK: Failed to fetch",
+      "count": "Lỗi tải dữ liệu",
+      "searchStillWorks": 1
+    },
+    "badIndex": {
+      "status": "Không tải được chỉ mục HSK: Menu 1.4 stroke index has an unsupported format.",
+      "count": "Lỗi tải dữ liệu"
+    }
+  },
+  "serviceWorker": {
+    "indexRequestsFirstVisit": [
+      {
+        "initiator": "fetch",
+        "transferSize": 2280847
+      }
+    ],
+    "swActive": true,
+    "readyAfterReloadMs": 258,
+    "indexSecondVisit": {
+      "name": "/data/menu14/hsk-stroke-index.v1.json",
+      "start": 1765,
+      "duration": 67,
+      "transferSize": 0,
+      "encodedBodySize": 2280547,
+      "decodedBodySize": 2280547,
+      "initiator": "fetch"
+    },
+    "cacheKeys": [
+      "hoc-trung-app-shell-v43-0-menu14-ui-20261231b"
+    ]
+  }
+}

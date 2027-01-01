@@ -1,0 +1,316 @@
+{
+  "label": "before",
+  "engine": "chromium",
+  "compoundLevelWords": 102,
+  "viewports": {
+    "iphone": {
+      "levelOptions": [
+        {
+          "value": "all",
+          "text": "Tất cả cấp độ"
+        },
+        {
+          "value": "一级",
+          "text": "HSK 1"
+        },
+        {
+          "value": "二级",
+          "text": "HSK 2"
+        },
+        {
+          "value": "三级",
+          "text": "HSK 3"
+        },
+        {
+          "value": "四级",
+          "text": "HSK 4"
+        },
+        {
+          "value": "五级",
+          "text": "HSK 5"
+        },
+        {
+          "value": "六级",
+          "text": "HSK 6"
+        },
+        {
+          "value": "七-九级",
+          "text": "HSK 7–9"
+        }
+      ],
+      "searchXue": {
+        "count": "Hiển thị 24 kết quả phù hợp",
+        "returned": 24,
+        "allContain": true,
+        "sampleLabels": [
+          "HSK 一",
+          "HSK 二",
+          "HSK 三",
+          "HSK 四"
+        ]
+      },
+      "filterHsk1Xue": {
+        "count": "Hiển thị 12 kết quả phù hợp",
+        "returned": 12,
+        "labels": [
+          "HSK 一"
+        ],
+        "words": [
+          "大学",
+          "大学生",
+          "上学",
+          "同学",
+          "小学",
+          "小学生"
+        ]
+      },
+      "compoundWord": {
+        "word": "棒",
+        "indexLevel": "四级（五级）",
+        "shownLabelAllLevels": "HSK 四（五级）",
+        "foundUnderHsk4": false,
+        "foundUnderHsk5": false
+      },
+      "noResults": {
+        "count": "Không tìm thấy từ trong cấp độ đang chọn",
+        "buttons": 0
+      },
+      "directEntryButtonForIndexedChar": false,
+      "directEntryButtonForUnknownChar": true,
+      "repeatedCharPicker": {
+        "buttons": [
+          "爸",
+          "爸"
+        ],
+        "word": "爸爸",
+        "step": "爸 · 8 nét · Chưa phát nét nào"
+      },
+      "wordPicker": {
+        "buttons": 2,
+        "afterSecond": "习 · 3 nét · Chưa phát nét nào",
+        "active": true
+      },
+      "resultsList": {
+        "returned": 24,
+        "container": {
+          "clientH": 220,
+          "scrollH": 1746,
+          "overflowY": "auto",
+          "clientW": 310,
+          "scrollW": 310
+        },
+        "minRowH": 67,
+        "docOverflow": false
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "httpErrors": []
+    },
+    "tablet": {
+      "levelOptions": [
+        {
+          "value": "all",
+          "text": "Tất cả cấp độ"
+        },
+        {
+          "value": "一级",
+          "text": "HSK 1"
+        },
+        {
+          "value": "二级",
+          "text": "HSK 2"
+        },
+        {
+          "value": "三级",
+          "text": "HSK 3"
+        },
+        {
+          "value": "四级",
+          "text": "HSK 4"
+        },
+        {
+          "value": "五级",
+          "text": "HSK 5"
+        },
+        {
+          "value": "六级",
+          "text": "HSK 6"
+        },
+        {
+          "value": "七-九级",
+          "text": "HSK 7–9"
+        }
+      ],
+      "searchXue": {
+        "count": "Hiển thị 24 kết quả phù hợp",
+        "returned": 24,
+        "allContain": true,
+        "sampleLabels": [
+          "HSK 一",
+          "HSK 二",
+          "HSK 三",
+          "HSK 四"
+        ]
+      },
+      "filterHsk1Xue": {
+        "count": "Hiển thị 12 kết quả phù hợp",
+        "returned": 12,
+        "labels": [
+          "HSK 一"
+        ],
+        "words": [
+          "大学",
+          "大学生",
+          "上学",
+          "同学",
+          "小学",
+          "小学生"
+        ]
+      },
+      "compoundWord": {
+        "word": "棒",
+        "indexLevel": "四级（五级）",
+        "shownLabelAllLevels": "HSK 四（五级）",
+        "foundUnderHsk4": false,
+        "foundUnderHsk5": false
+      },
+      "noResults": {
+        "count": "Không tìm thấy từ trong cấp độ đang chọn",
+        "buttons": 0
+      },
+      "directEntryButtonForIndexedChar": false,
+      "directEntryButtonForUnknownChar": true,
+      "repeatedCharPicker": {
+        "buttons": [
+          "爸",
+          "爸"
+        ],
+        "word": "爸爸",
+        "step": "爸 · 8 nét · Chưa phát nét nào"
+      },
+      "wordPicker": {
+        "buttons": 2,
+        "afterSecond": "习 · 3 nét · Chưa phát nét nào",
+        "active": true
+      },
+      "resultsList": {
+        "returned": 24,
+        "container": {
+          "clientH": 260,
+          "scrollH": 1746,
+          "overflowY": "auto",
+          "clientW": 402,
+          "scrollW": 402
+        },
+        "minRowH": 67,
+        "docOverflow": false
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "httpErrors": []
+    },
+    "desktop": {
+      "levelOptions": [
+        {
+          "value": "all",
+          "text": "Tất cả cấp độ"
+        },
+        {
+          "value": "一级",
+          "text": "HSK 1"
+        },
+        {
+          "value": "二级",
+          "text": "HSK 2"
+        },
+        {
+          "value": "三级",
+          "text": "HSK 3"
+        },
+        {
+          "value": "四级",
+          "text": "HSK 4"
+        },
+        {
+          "value": "五级",
+          "text": "HSK 5"
+        },
+        {
+          "value": "六级",
+          "text": "HSK 6"
+        },
+        {
+          "value": "七-九级",
+          "text": "HSK 7–9"
+        }
+      ],
+      "searchXue": {
+        "count": "Hiển thị 24 kết quả phù hợp",
+        "returned": 24,
+        "allContain": true,
+        "sampleLabels": [
+          "HSK 一",
+          "HSK 二",
+          "HSK 三",
+          "HSK 四"
+        ]
+      },
+      "filterHsk1Xue": {
+        "count": "Hiển thị 12 kết quả phù hợp",
+        "returned": 12,
+        "labels": [
+          "HSK 一"
+        ],
+        "words": [
+          "大学",
+          "大学生",
+          "上学",
+          "同学",
+          "小学",
+          "小学生"
+        ]
+      },
+      "compoundWord": {
+        "word": "棒",
+        "indexLevel": "四级（五级）",
+        "shownLabelAllLevels": "HSK 四（五级）",
+        "foundUnderHsk4": false,
+        "foundUnderHsk5": false
+      },
+      "noResults": {
+        "count": "Không tìm thấy từ trong cấp độ đang chọn",
+        "buttons": 0
+      },
+      "directEntryButtonForIndexedChar": false,
+      "directEntryButtonForUnknownChar": true,
+      "repeatedCharPicker": {
+        "buttons": [
+          "爸",
+          "爸"
+        ],
+        "word": "爸爸",
+        "step": "爸 · 8 nét · Chưa phát nét nào"
+      },
+      "wordPicker": {
+        "buttons": 2,
+        "afterSecond": "习 · 3 nét · Chưa phát nét nào",
+        "active": true
+      },
+      "resultsList": {
+        "returned": 24,
+        "container": {
+          "clientH": 260,
+          "scrollH": 1746,
+          "overflowY": "auto",
+          "clientW": 970,
+          "scrollW": 970
+        },
+        "minRowH": 67,
+        "docOverflow": false
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "httpErrors": []
+    }
+  }
+}
