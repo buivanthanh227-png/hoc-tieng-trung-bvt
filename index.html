@@ -2714,6 +2714,20 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 #menu14-char-picker .stroke-char-button{min-width:44px}
 @media(max-width:520px){#menu14-model,#menu14-quiz{width:min(100%,360px,max(260px,calc(100dvh - 180px)))}}
 </style>
+<style id="menu14-tianzige-practice-20270101">
+.menu14-practice-card{overflow:hidden}.menu14-search-meta{margin:8px 0}.menu14-workspace{margin-top:12px}
+.menu14-practice-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 8px}
+.menu14-practice-heading strong{font-size:15px;letter-spacing:.04em;color:#9f2020}.menu14-practice-heading p{font-size:12px;color:#667085;margin:4px 0 0;line-height:1.45}
+.menu14-stroke-progress{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.menu14-progress-cell{width:34px;height:34px;border:1px solid #d0d5dd;border-radius:8px;background:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;color:#667085}
+.menu14-progress-cell.current{border:2px solid #b42318;background:#fff1f0;color:#b42318}.menu14-progress-cell.done{border-color:#86c9a2;background:#ecfdf3;color:#167647}
+.menu14-paper-wrap{padding:12px;border:1px solid #e5e7eb;border-radius:16px;background:#f7f4ed}.menu14-writing-board{width:min(100%,440px);aspect-ratio:1/1;margin:auto;border:1px solid #c7bba6;border-radius:4px;background:#fffdf7;box-shadow:0 2px 8px #594b3218;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.menu14-grid-svg{display:block;width:100%;height:100%;touch-action:none}.menu14-grid-border{fill:#fffdf7;stroke:#9d8e78;stroke-width:8}.menu14-grid-lines{fill:none;stroke:#d7b9ad;stroke-width:5;stroke-dasharray:14 12}
+.menu14-guide-stroke{fill:none;stroke:#d9a3a3;stroke-width:48;stroke-linecap:round;stroke-linejoin:round;opacity:.65}.menu14-start-dot{fill:#b42318;stroke:white;stroke-width:8}
+.menu14-user-stroke{fill:none;stroke:#244d83;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.menu14-user-stroke.correct{stroke:#16834a}
+.menu14-complete-character{fill:#252b35;stroke:#252b35;stroke-width:3;stroke-linejoin:round}.menu14-board-loading{height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:#667085;font-size:14px}
+.menu14-writing-actions{gap:8px;margin:10px 0 4px}.menu14-status-success{color:#167647!important;font-weight:750}.menu14-status-error{color:#b42318!important}#menu14-quiz-status{min-height:36px;line-height:1.5}
+@media(max-width:520px){.menu14-paper-wrap{padding:7px;border-radius:12px}.menu14-writing-board{width:min(100%,390px)}.menu14-practice-heading{align-items:flex-start}.menu14-progress-cell{width:31px;height:31px}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
@@ -2850,21 +2864,25 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
   </section>
   </div>
    <div id="menu1-panel-strokes" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-strokes" hidden>
-    <section id="menu14-stroke-tool" class="card" aria-label="Công cụ luyện viết theo thứ tự nét">
-     <div class="row between wrap"><h2 class="section-title" style="margin:0">LUYỆN VIẾT THEO THỨ TỰ NÉT</h2><span class="pill">HSK 3.0 · 11.000 từ</span></div>
-     <p class="subtle">Tìm từ trong danh sách HSK hoặc nhập trực tiếp chữ Hán. Chọn từng chữ để xem từng nét và luyện viết bằng ngón tay.</p>
-     <label for="menu14-search" class="subtle">Tìm từ vựng / chữ Hán</label><input id="menu14-search" class="field" type="search" autocomplete="off" placeholder="Ví dụ: 学习, 中国, 爱…">
-     <div class="row wrap" style="margin:8px 0"><label class="subtle" for="menu14-level">Cấp độ HSK</label><select id="menu14-level" class="field small" style="width:auto;min-width:130px"><option value="all">Tất cả cấp độ</option><option value="一级">HSK 1</option><option value="二级">HSK 2</option><option value="三级">HSK 3</option><option value="四级">HSK 4</option><option value="五级">HSK 5</option><option value="六级">HSK 6</option><option value="七-九级">HSK 7–9</option></select><span id="menu14-count" class="subtle" role="status">Đang tải chỉ mục…</span></div>
+    <section id="menu14-stroke-tool" class="card menu14-practice-card" aria-label="Luyện viết Hán tự từng nét trên giấy ô ly">
+     <div class="row between wrap"><h2 class="section-title" style="margin:0">LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT</h2><span class="pill">HSK 3.0</span></div>
+     <p class="subtle">Chọn chữ cần luyện. Hệ thống cho biết tổng số nét, sau đó bạn tự viết từng nét trong ô ly như trên giấy tập viết. Viết đúng nét hiện tại mới chuyển sang nét tiếp theo.</p>
+     <label for="menu14-search" class="subtle">Tìm từ HSK hoặc nhập chữ Hán</label><input id="menu14-search" class="field" type="search" autocomplete="off" placeholder="Ví dụ: 学习, 中国, 爱…">
+     <div class="row wrap menu14-search-meta"><label class="subtle" for="menu14-level">Cấp độ HSK</label><select id="menu14-level" class="field small" style="width:auto;min-width:130px"><option value="all">Tất cả cấp độ</option><option value="一级">HSK 1</option><option value="二级">HSK 2</option><option value="三级">HSK 3</option><option value="四级">HSK 4</option><option value="五级">HSK 5</option><option value="六级">HSK 6</option><option value="七-九级">HSK 7–9</option></select><span id="menu14-count" class="subtle" role="status">Đang tải chỉ mục…</span></div>
      <div id="menu14-results" class="menu14-results" aria-live="polite"></div>
-     <div id="menu14-workspace" hidden><div class="menu14-word-heading"><strong id="menu14-selected-word"></strong><span id="menu14-selected-meta" class="subtle"></span></div><div id="menu14-char-picker" class="stroke-char-picker" aria-label="Chọn chữ trong từ"></div>
-      <div class="menu14-study-grid">
-       <section class="stroke-panel"><h3>Chữ mẫu · thứ tự nét</h3><div id="menu14-model" class="stroke-stage"><span class="stroke-fallback-char">汉</span></div><p id="menu14-step-status" class="smallprint" role="status" aria-live="polite">Chọn một từ để bắt đầu.</p><div class="menu14-step-controls"><button id="menu14-play" class="btn secondary" type="button" disabled>▶ Xem toàn bộ</button><button id="menu14-prev" class="btn secondary" type="button" disabled>← Nét trước</button><button id="menu14-next" class="btn" type="button" disabled>Nét tiếp theo →</button></div></section>
-       <section class="stroke-panel"><h3>Bạn luyện viết · dùng ngón tay</h3><div id="menu14-quiz" class="stroke-stage"><span class="stroke-fallback-char">✍</span></div><p id="menu14-quiz-status" class="smallprint" role="status" aria-live="polite">Bắt đầu luyện để viết từng nét đúng thứ tự.</p><button id="menu14-start-quiz" class="btn full" type="button" disabled>✍ Bắt đầu luyện</button></section>
-      </div>
-     </div><p id="menu14-status" class="smallprint" role="status" aria-live="polite">Đang khởi tạo công cụ…</p>
+     <div id="menu14-workspace" class="menu14-workspace" hidden>
+      <div class="menu14-word-heading"><strong id="menu14-selected-word"></strong><span id="menu14-selected-meta" class="subtle"></span></div>
+      <div id="menu14-char-picker" class="stroke-char-picker" aria-label="Chọn chữ trong từ"></div>
+      <div class="menu14-practice-heading"><div><strong id="menu14-step-title">NÉT 1 / 1</strong><p id="menu14-step-instruction">Viết từng nét vào ô ly.</p></div><button id="menu14-restart" class="btn secondary tiny" type="button">↻ Bắt đầu lại</button></div>
+      <div id="menu14-stroke-progress" class="menu14-stroke-progress" aria-label="Tiến độ các nét"></div>
+      <div class="menu14-paper-wrap"><div id="menu14-writing-board" class="menu14-writing-board"><div class="menu14-board-loading">Chọn một chữ để bắt đầu.</div></div></div>
+      <div class="row between wrap menu14-writing-actions"><span class="subtle">Viết theo nét mẫu mờ, đúng điểm bắt đầu và chiều nét.</span><button id="menu14-toggle-sample" class="btn secondary tiny" type="button">Ẩn nét mẫu</button></div>
+      <p id="menu14-quiz-status" class="smallprint" role="status" aria-live="polite">Chọn chữ để bắt đầu luyện viết.</p>
+     </div>
+     <p id="menu14-status" class="smallprint" role="status" aria-live="polite">Đang khởi tạo công cụ…</p>
     </section>
    </div>
- </div>
+  </div>
 </section>
 <section id="panel-ocr" class="panel">
  <div class="card ocr-card">
@@ -10499,6 +10517,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v1-20270101c" defer></script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v1-20270101d" defer></script>
 </body>
 </html>
