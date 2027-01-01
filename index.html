@@ -2442,12 +2442,14 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-word-meaning{display:-webkit-box;min-width:0;margin:0;padding:3px 6px;border-radius:6px;background:#ecfdf3;color:var(--hsk-meaning);font-size:12.5px;font-weight:600;line-height:1.4;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 #panel-dict .hsk-word-meta{grid-column:2;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;color:#667085;font-size:11px}
 #panel-dict .hsk-level-badge{padding:3px 7px;border-radius:999px;background:#eaf2ff;color:#174ea6;font-weight:750}
-#panel-dict .hsk-word-actions{grid-column:3;grid-row:2;justify-self:end;align-self:center;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:100%}
-#panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;justify-self:end;align-self:center;min-height:24px;border:0;border-radius:6px;background:#334155;color:#fff;padding:3px 8px;font-size:10px;font-weight:750;line-height:1.2;white-space:nowrap;cursor:pointer}
-#panel-dict .hsk-lookup-button:hover{background:#1e293b}
-#panel-dict .hsk-ask-ai-button{min-height:24px;border:0;border-radius:6px;background:#0f766e;color:#fff;padding:3px 8px;font-size:10px;font-weight:750;line-height:1.2;white-space:nowrap;cursor:pointer}
-#panel-dict .hsk-ask-ai-button:hover{background:#115e59}
-#panel-dict .hsk-ask-ai-button:active,#panel-dict .hsk-lookup-button:active{transform:scale(.97)}
+#panel-dict .hsk-word-actions{grid-column:2/-1;grid-row:3;justify-self:start;align-self:center;display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:flex-start;max-width:100%}
+#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{display:inline-flex;align-items:center;justify-content:center;width:38px;min-width:38px;min-height:38px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1e293b;font-size:18px;cursor:pointer;touch-action:manipulation}
+#panel-dict .hsk-speak-button:hover,#panel-dict .hsk-write-button:hover{background:#f1f5f9}
+#panel-dict .hsk-ask-ai-button{display:inline-flex;align-items:center;justify-content:center;gap:3px;width:78px;min-width:0;min-height:38px;height:auto;padding:5px 6px;border:1px solid #6d28d9;border-radius:9px;background:linear-gradient(135deg,#7c3aed 0%,#4f46e5 100%);color:#fff;font-size:11px;font-weight:900;line-height:1.2;text-align:center;white-space:normal;box-shadow:0 2px 0 #4c1d95,0 4px 10px rgba(79,70,229,.18);cursor:pointer}
+#panel-dict .hsk-ask-ai-button::before{content:"✦";display:inline-block;flex:0 0 auto;color:#fde68a;font-size:13px;line-height:1}
+#panel-dict .hsk-ask-ai-button:hover{filter:brightness(1.07);transform:translateY(-1px)}
+#panel-dict .hsk-ask-ai-button:active,#panel-dict .hsk-speak-button:active,#panel-dict .hsk-write-button:active{transform:scale(.97)}
+#panel-dict .hsk-ask-ai-button:focus-visible,#panel-dict .hsk-speak-button:focus-visible,#panel-dict .hsk-write-button:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
 #panel-dict .hsk-empty{margin:8px 0;color:#667085}
 #panel-dict .hsk-pagination{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
 #panel-dict .hsk-pagination-top{justify-content:space-between;margin:8px 0}
@@ -10492,7 +10494,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v8-word-actions-20270101a" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 
@@ -10517,6 +10519,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v7-inset-touch-20270101c" defer></script>
+<script id="bvt-menu14-stroke-ui" src="./menu14-stroke-ui.js?v=menu14-ui-v8-hsk-word-actions-20270101a" defer></script>
 </body>
 </html>
