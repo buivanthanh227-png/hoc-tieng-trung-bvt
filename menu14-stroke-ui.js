@@ -1,184 +1,44 @@
-/* Menu 1.4 UI: HSK search, character selection, stroke-by-stroke playback and touch quiz. */
-(function () {
-  'use strict';
-  const $ = id => document.getElementById(id);
-  const root = $('menu14-stroke-tool');
-  if (!root || !window.BVTMenu14StrokeEngine) return;
-  const engine = window.BVTMenu14StrokeEngine();
-  const els = {
-    search: $('menu14-search'), level: $('menu14-level'), count: $('menu14-count'),
-    results: $('menu14-results'), workspace: $('menu14-workspace'),
-    word: $('menu14-selected-word'), meta: $('menu14-selected-meta'),
-    picker: $('menu14-char-picker'), model: $('menu14-model'), quiz: $('menu14-quiz'),
-    step: $('menu14-step-status'), quizStatus: $('menu14-quiz-status'),
-    status: $('menu14-status'), play: $('menu14-play'), prev: $('menu14-prev'),
-    next: $('menu14-next'), startQuiz: $('menu14-start-quiz')
-  };
-  let words = [], activeWord = null, activeChars = [], activeCharIndex = 0, initialized = false;
-  let writerHandle = null, quizHandle = null, strokeCount = 0, shownStroke = -1;
-  let searchTimer = null, selectionToken = 0;
-  function setStatus(message, kind) {
-    els.status.textContent = message;
-    els.status.className = 'smallprint' + (kind ? ' menu14-status-' + kind : '');
-  }
-  function hanziChars(value) { return engine.extractHanzi(value); }
-  const levelDigit = { '一':1, '二':2, '三':3, '四':4, '五':5, '六':6, '七':7, '八':8, '九':9 };
-  function levelNumbers(value) {
-    const text = String(value || '');
-    const range = text.match(/([七])\s*[-–—~～至]\s*([九])级/);
-    if (range) return [7, 8, 9];
-    return [...text.matchAll(/([一二三四五六七八九])级/g)].map(match => levelDigit[match[1]]);
-  }
-  function levelLabel(value) {
-    const text = String(value || '');
-    if (/七\s*[-–—~～至]\s*九级/.test(text)) return 'HSK 7–9';
-    const numbers = levelNumbers(text);
-    return numbers.length ? 'HSK ' + numbers.join(' · ') : text;
-  }
-  function levelMatches(row, selected) {
-    if (selected === 'all') return true;
-    const wanted = levelNumbers(selected), actual = levelNumbers(row && row.level);
-    return wanted.length && actual.length ? wanted.some(level => actual.includes(level)) : String(row && row.level) === String(selected);
-  }
-  function fitActiveWriters() {
-    try { writerHandle && writerHandle.fit(); } catch (_) {}
-    try { quizHandle && quizHandle.fit(); } catch (_) {}
-  }
-  if (typeof ResizeObserver === 'function') {
-    const fitObserver = new ResizeObserver(fitActiveWriters);
-    fitObserver.observe(els.model); fitObserver.observe(els.quiz);
-  }
-  window.addEventListener('resize', fitActiveWriters, { passive: true });
-  function makeButton(label, className, action) {
-    const button = document.createElement('button');
-    button.type = 'button'; button.className = className; button.textContent = label;
-    button.addEventListener('click', action); return button;
-  }
-  function renderResults(query) {
-    const q = String(query || '').trim(); els.results.replaceChildren();
-    if (!q) { els.count.textContent = words.length.toLocaleString('vi-VN') + ' từ trong chỉ mục HSK'; return; }
-    const level = els.level.value;
-    const matches = words.filter(row => levelMatches(row, level) && row.word.includes(q)).slice(0, 24);
-    els.count.textContent = matches.length ? 'Hiển thị ' + matches.length + ' kết quả phù hợp' : 'Không tìm thấy từ trong cấp độ đang chọn';
-    matches.forEach(row => {
-      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'menu14-result';
-      const left = document.createElement('span'), word = document.createElement('b'), detail = document.createElement('small');
-      word.textContent = row.word; detail.textContent = levelLabel(row.level); left.append(word, detail);
-      const action = document.createElement('span'); action.className = 'suggestion-add'; action.textContent = 'Chọn →';
-      btn.append(left, action); btn.addEventListener('click', () => selectWord(row)); els.results.appendChild(btn);
-    });
-    if (!matches.length && hanziChars(q).length) els.results.appendChild(makeButton('Luyện chữ nhập trực tiếp: ' + q, 'menu14-result', () => selectWord({ word:q, level:'Tự nhập', id:null })));
-  }
-  function stopWriters() {
-    try { writerHandle?.pause(); } catch (_) {}
-    try { quizHandle?.cancelQuiz(); } catch (_) {}
-    writerHandle?.destroy(); quizHandle?.destroy(); writerHandle = null; quizHandle = null;
-  }
-  function renderCharacterPicker() {
-    els.picker.replaceChildren();
-    activeChars.forEach((char, index) => {
-      const btn = makeButton(char, 'stroke-char-button' + (index === activeCharIndex ? ' active' : ''), () => loadCharacter(index));
-      btn.setAttribute('aria-pressed', index === activeCharIndex ? 'true' : 'false');
-      btn.setAttribute('aria-label', 'Chữ ' + char + ', vị trí ' + (index + 1)); els.picker.appendChild(btn);
-    });
-  }
-  async function loadCharacter(index) {
-    const token = ++selectionToken, char = activeChars[index]; activeCharIndex = index;
-    stopWriters(); renderCharacterPicker(); els.model.replaceChildren();
-    els.quiz.innerHTML = '<span class="stroke-fallback-char">✍</span>';
-    els.play.disabled = els.prev.disabled = els.next.disabled = els.startQuiz.disabled = true;
-    els.step.textContent = 'Đang tải dữ liệu chữ ' + char + '…';
-    els.quizStatus.textContent = 'Bắt đầu luyện để viết từng nét bằng ngón tay.';
-    try {
-      const info = await engine.getCharacterInfo(char), rect = els.model.getBoundingClientRect();
-      const size = Math.max(150, Math.floor(Math.min(rect.width || 240, 280)));
-      const handle = await engine.createWriter(els.model, char, {
-        width:size,height:size,padding:8,showOutline:true,strokeAnimationSpeed:1,
-        delayBetweenStrokes:260,strokeColor:'#b91c1c',outlineColor:'#cbd5e1'
-      });
-      if (token !== selectionToken) { handle.destroy(); return; }
-      writerHandle = handle; handle.fit(); strokeCount = handle.data.strokes.length; shownStroke = -1;
-      els.step.textContent = char + ' · ' + strokeCount + ' nét · Chưa phát nét nào';
-      els.play.disabled = false; els.next.disabled = strokeCount === 0;
-      els.prev.disabled = true; els.startQuiz.disabled = false;
-      els.meta.textContent = (activeWord.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : levelLabel(activeWord.level)) +
-        (info ? ' · ' + info.strokeCount + ' nét theo chỉ mục' : '');
-    } catch (error) {
-      if (token !== selectionToken) return;
-      els.model.textContent = char; els.step.textContent = 'Không tải được dữ liệu nét cho chữ ' + char + '.';
-      els.quizStatus.textContent = 'Hãy thử lại hoặc kiểm tra kết nối.';
-      setStatus(error && error.message ? error.message : 'Lỗi tải dữ liệu nét.', 'error');
-    }
-  }
-  async function selectWord(row) {
-    const chars = hanziChars(row.word);
-    if (!chars.length) { setStatus('Không tìm thấy chữ Hán trong mục đã chọn.', 'error'); return; }
-    activeWord = row; activeChars = chars; activeCharIndex = 0;
-    els.workspace.hidden = false; els.word.textContent = row.word;
-    els.meta.textContent = row.level === 'Tự nhập' ? 'Chữ nhập trực tiếp' : levelLabel(row.level);
-    renderCharacterPicker(); await loadCharacter(0);
-    els.workspace.scrollIntoView({behavior:'smooth',block:'nearest'});
-  }
-  function playAll() {
-    if (!writerHandle) return;
-    shownStroke = strokeCount - 1;
-    els.step.textContent = activeChars[activeCharIndex] + ' · Đang phát toàn bộ ' + strokeCount + ' nét theo thứ tự.';
-    writerHandle.replay(); els.prev.disabled = false; els.next.disabled = true;
-  }
-  function showStroke(index) {
-    if (!writerHandle || index < 0 || index >= strokeCount) return;
-    shownStroke = index; const writer = writerHandle.writer;
-    try {
-      writer.animateStroke(index, { onComplete: function () {
-        if (writerHandle && shownStroke === index) els.step.textContent = activeChars[activeCharIndex] + ' · Nét ' + (index + 1) + '/' + strokeCount;
-      }});
-    } catch (_) { els.step.textContent = 'Không thể phát riêng nét này. Hãy dùng nút Xem toàn bộ.'; return; }
-    els.step.textContent = activeChars[activeCharIndex] + ' · Đang xem nét ' + (index + 1) + '/' + strokeCount;
-    els.prev.disabled = index === 0; els.next.disabled = index >= strokeCount - 1;
-  }
-  els.play.addEventListener('click', playAll);
-  els.prev.addEventListener('click', () => showStroke(shownStroke - 1));
-  els.next.addEventListener('click', () => showStroke(shownStroke + 1));
-  els.startQuiz.addEventListener('click', async () => {
-    if (!activeChars[activeCharIndex]) return;
-    const token = selectionToken, char = activeChars[activeCharIndex];
-    try {
-      quizHandle?.destroy(); quizHandle = null; els.quiz.replaceChildren();
-      els.quizStatus.textContent = 'Đang chuẩn bị vùng luyện viết…';
-      const rect = els.quiz.getBoundingClientRect(), size = Math.max(150, Math.floor(Math.min(rect.width || 240, 280)));
-      const handle = await engine.createQuiz(els.quiz, char, {
-        width:size,height:size,padding:8,showCharacter:false,showOutline:false,
-        strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,strokeAnimationSpeed:1
-      }, {
-        showHintAfterMisses:2,
-        onCorrectStroke:data => { if(token===selectionToken) els.quizStatus.textContent='Chính xác nét '+(data.strokeNum+1)+'. Còn '+data.strokesRemaining+' nét.'; },
-        onMistake:data => { if(token===selectionToken) els.quizStatus.textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Thử lại theo hướng dẫn.'; },
-        onComplete:data => { if(token===selectionToken) { els.quizStatus.textContent='Hoàn thành chữ '+char+'! Số lần viết sai: '+data.totalMistakes+'.'; els.startQuiz.textContent='↻ Luyện lại'; } }
-      });
-      if (token !== selectionToken) { handle.destroy(); return; }
-      quizHandle = handle; handle.fit(); els.quizStatus.textContent = 'Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.';
-      els.startQuiz.textContent = '↻ Bắt đầu lại';
-    } catch (error) { if(token===selectionToken) els.quizStatus.textContent=error.message||'Không thể bắt đầu luyện viết.'; }
-  });
-  els.search.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer=setTimeout(()=>renderResults(els.search.value),100); });
-  els.level.addEventListener('change', () => renderResults(els.search.value));
-  async function init() {
-    if (initialized) return;
-    initialized = true;
-    try {
-      const index = await engine.loadIndex(); words = index.words || [];
-      els.count.textContent = words.length.toLocaleString('vi-VN') + ' từ · ' + (index.characters||[]).length.toLocaleString('vi-VN') + ' chữ Hán';
-      setStatus('Sẵn sàng. Dữ liệu thứ tự nét sẽ được tải theo từng chữ để tiết kiệm dung lượng.');
-      renderResults('');
-    } catch (error) {
-      initialized = false;
-      setStatus('Không tải được chỉ mục HSK: ' + (error.message||'lỗi không xác định'), 'error');
-      els.count.textContent = 'Lỗi tải dữ liệu';
-    }
-  }
-  const strokesTab = $('menu1-tab-strokes');
-  const strokesPanel = $('menu1-panel-strokes');
-  if (strokesPanel && !strokesPanel.hidden) init();
-  else if (strokesTab) strokesTab.addEventListener('click', init);
-  else init();
+/* Menu 1.4 — guided Hanzi handwriting, one stroke per Tianzige grid cell. */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id),root=$('menu14-stroke-tool');
+if(!root||!window.BVTMenu14StrokeEngine)return;
+const engine=window.BVTMenu14StrokeEngine();
+const e={search:$('menu14-search'),level:$('menu14-level'),count:$('menu14-count'),results:$('menu14-results'),workspace:$('menu14-workspace'),word:$('menu14-selected-word'),meta:$('menu14-selected-meta'),picker:$('menu14-char-picker'),board:$('menu14-writing-board'),progress:$('menu14-stroke-progress'),step:$('menu14-step-title'),instruction:$('menu14-step-instruction'),status:$('menu14-quiz-status'),sample:$('menu14-toggle-sample'),restart:$('menu14-restart'),statusLine:$('menu14-status')};
+let words=[],activeWord=null,activeChars=[],activeCharIndex=0,data=null,currentStroke=0,completed=false,showSample=true,pointer=null,drawing=[],searchTimer=null,selectionToken=0,initialized=false,transitionTimer=null;
+const digit={'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9};
+function levels(v){const s=String(v||'');if(/七\s*[-–—~～至]\s*九级/.test(s))return[7,8,9];return[...s.matchAll(/([一二三四五六七八九])级/g)].map(m=>digit[m[1]]);}
+function label(v){const a=levels(v);return a.length?'HSK '+a.join(' · '):String(v||'');}
+function matches(row,selected){if(selected==='all')return true;const a=levels(selected),b=levels(row&&row.level);return a.length&&b.length?a.some(n=>b.includes(n)):String(row&&row.level)===String(selected);}
+function chars(v){return engine.extractHanzi(v);}
+function status(s,kind){e.status.textContent=s;e.status.className='smallprint'+(kind?' menu14-status-'+kind:'');}
+function clearTimer(){if(transitionTimer)clearTimeout(transitionTimer);transitionTimer=null;}
+function button(text,cls,fn){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=text;b.addEventListener('click',fn);return b;}
+function renderResults(q){q=String(q||'').trim();e.results.replaceChildren();if(!q){e.count.textContent=words.length.toLocaleString('vi-VN')+' từ HSK · nhập từ hoặc chữ Hán để bắt đầu';return;}const found=words.filter(r=>matches(r,e.level.value)&&r.word.includes(q)).slice(0,24);e.count.textContent=found.length?'Có '+found.length+' kết quả · chọn từ để luyện':'Không tìm thấy trong cấp độ đã chọn';found.forEach(r=>{const b=button('','menu14-result',()=>selectWord(r)),left=document.createElement('span'),w=document.createElement('b'),d=document.createElement('small'),a=document.createElement('span');w.textContent=r.word;d.textContent=label(r.level);left.append(w,d);a.className='suggestion-add';a.textContent='Luyện viết →';b.append(left,a);e.results.append(b);});if(!found.length&&chars(q).length)e.results.append(button('Luyện chữ '+q,'menu14-result',()=>selectWord({word:q,level:'Tự nhập'})));}
+function renderPicker(){e.picker.replaceChildren();activeChars.forEach((c,i)=>{const b=button(c,'stroke-char-button'+(i===activeCharIndex?' active':''),()=>loadCharacter(i));b.setAttribute('aria-pressed',i===activeCharIndex?'true':'false');b.setAttribute('aria-label','Chọn chữ '+c);e.picker.append(b);});}
+function poly(points,cls){const p=(points||[]).map(x=>[Number(x[0]),Number(x[1])]).filter(x=>x.every(Number.isFinite));return p.length?'<polyline class="'+cls+'" points="'+p.map(x=>x.join(',')).join(' ')+'"/>':'';}
+function boardSvg(path){const med=data.medians[currentStroke]||[],start=med[0]||[512,512],guide=showSample?poly(med,'menu14-guide-stroke'):'',dot=showSample?'<circle class="menu14-start-dot" cx="'+start[0]+'" cy="'+start[1]+'" r="22"/>':'';return'<svg class="menu14-grid-svg" viewBox="0 0 1024 1024" aria-label="Ô ly luyện nét '+(currentStroke+1)+'"><rect x="8" y="8" width="1008" height="1008" class="menu14-grid-border"/><path d="M512 8V1016 M8 512H1016 M8 8L1016 1016 M1016 8L8 1016" class="menu14-grid-lines"/>'+guide+dot+'<path class="menu14-user-stroke" d="'+(path||'')+'"/></svg>';}
+function progress(){e.progress.replaceChildren();for(let i=0;i<data.strokes.length;i++){const x=document.createElement('span');x.className='menu14-progress-cell'+(i<currentStroke?' done':i===currentStroke&&!completed?' current':'');x.textContent=i<currentStroke?'✓':String(i+1);x.setAttribute('aria-label','Nét '+(i+1));e.progress.append(x);}}
+function draw(path){e.board.innerHTML=boardSvg(path);const svg=e.board.querySelector('svg');if(!svg||completed)return;for(const ev of ['pointerdown','pointermove','pointerup','pointercancel'])svg.addEventListener(ev,handlers[ev]);}
+function point(ev,svg){const r=svg.getBoundingClientRect();return{x:Math.max(0,Math.min(1024,(ev.clientX-r.left)/r.width*1024)),y:Math.max(0,Math.min(1024,(ev.clientY-r.top)/r.height*1024))};}
+function pathD(){return drawing.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');}
+function redraw(){const p=e.board.querySelector('.menu14-user-stroke');if(p)p.setAttribute('d',pathD());}
+function resample(points,n){if(!points||points.length<2)return[];const lens=[0];for(let i=1;i<points.length;i++)lens.push(lens[i-1]+Math.hypot(points[i][0]-points[i-1][0],points[i][1]-points[i-1][1]));const total=lens.at(-1);if(total<1)return[];const out=[];let j=1;for(let i=0;i<n;i++){const t=total*i/(n-1);while(j<lens.length-1&&lens[j]<t)j++;const a=lens[j-1],b=lens[j],k=b===a?0:(t-a)/(b-a);out.push([points[j-1][0]+(points[j][0]-points[j-1][0])*k,points[j-1][1]+(points[j][1]-points[j-1][1])*k]);}return out;}
+function score(){const u=resample(drawing.map(p=>[p.x,p.y]),32),g=resample(data.medians[currentStroke]||[],32);if(u.length<24||g.length<2)return false;let sum=0,near=0;for(let i=0;i<32;i++){const d=Math.hypot(u[i][0]-g[i][0],u[i][1]-g[i][1]);sum+=d;if(d<190)near++;}const start=Math.hypot(u[0][0]-g[0][0],u[0][1]-g[0][1]),end=Math.hypot(u[31][0]-g[31][0],u[31][1]-g[31][1]);return sum/32<155&&near/32>=.72&&start<230&&end<230;}
+function down(ev){if(completed||pointer!==null)return;pointer=ev.pointerId;try{ev.currentTarget.setPointerCapture(pointer);}catch(_){}drawing=[point(ev,ev.currentTarget)];redraw();ev.preventDefault();}
+function move(ev){if(pointer!==ev.pointerId)return;drawing.push(point(ev,ev.currentTarget));redraw();ev.preventDefault();}
+function up(ev){if(pointer!==ev.pointerId)return;move(ev);pointer=null;if(score()){status('Đúng rồi! Bạn đã viết đúng nét '+(currentStroke+1)+'.','success');e.board.querySelector('.menu14-user-stroke')?.classList.add('correct');clearTimer();transitionTimer=setTimeout(()=>{transitionTimer=null;currentStroke++;if(currentStroke>=data.strokes.length)finish();else renderStroke();},650);}else{status('Chưa khớp nét mẫu. Hãy thử lại, chú ý điểm bắt đầu và hướng viết.','error');clearTimer();transitionTimer=setTimeout(()=>{transitionTimer=null;drawing=[];draw('');},500);}}
+function cancel(ev){if(pointer!==ev.pointerId)return;pointer=null;drawing=[];draw('');}
+const handlers={pointerdown:down,pointermove:move,pointerup:up,pointercancel:cancel};
+function renderStroke(){drawing=[];pointer=null;completed=false;e.step.textContent='NÉT '+(currentStroke+1)+' / '+data.strokes.length;e.instruction.textContent='Quan sát nét mờ trong ô ly, sau đó dùng ngón tay viết lại theo đúng chiều.';status('Đặt ngón tay vào ô ly để bắt đầu viết nét '+(currentStroke+1)+'.');e.sample.textContent=showSample?'Ẩn nét mẫu':'Hiện nét mẫu';e.restart.hidden=false;progress();draw('');}
+function finish(){completed=true;drawing=[];pointer=null;e.step.textContent='HOÀN THÀNH · '+data.strokes.length+' NÉT';e.instruction.textContent='Bạn đã viết xong chữ '+activeChars[activeCharIndex]+'. Các nét đã ghép thành chữ hoàn chỉnh.';status('Hoàn thành '+activeChars[activeCharIndex]+' với '+data.strokes.length+' nét. Chọn chữ tiếp theo phía trên để luyện tiếp.','success');const paths=data.strokes.map(d=>'<path d="'+d+'" class="menu14-complete-character"/>').join('');e.board.innerHTML='<svg class="menu14-grid-svg" viewBox="0 0 1024 1024"><rect x="8" y="8" width="1008" height="1008" class="menu14-grid-border"/><path d="M512 8V1016 M8 512H1016 M8 8L1016 1016 M1016 8L8 1016" class="menu14-grid-lines"/>'+paths+'</svg>';e.sample.hidden=true;e.restart.textContent='↻ Luyện lại chữ này';progress();}
+async function loadCharacter(i){const token=++selectionToken;clearTimer();activeCharIndex=i;currentStroke=0;completed=false;data=null;renderPicker();e.board.innerHTML='<div class="menu14-board-loading">Đang chuẩn bị giấy ô ly…</div>';e.step.textContent='ĐANG TẢI CHỮ…';e.instruction.textContent='Đang tải dữ liệu thứ tự nét.';e.status.textContent='';e.sample.hidden=false;e.restart.hidden=false;try{const c=activeChars[i],[info,d]=await Promise.all([engine.getCharacterInfo(c),engine.loadCharacterData(c)]);if(token!==selectionToken)return;data=d;if(!Array.isArray(d.strokes)||!Array.isArray(d.medians)||d.strokes.length!==d.medians.length)throw Error('Dữ liệu nét của chữ này chưa đầy đủ.');e.meta.textContent=(activeWord.level==='Tự nhập'?'Chữ nhập trực tiếp':label(activeWord.level))+' · '+d.strokes.length+' nét'+(info&&info.strokeCount!==d.strokes.length?' · Cần kiểm tra số nét':'');e.instruction.textContent='Mỗi lần chỉ luyện một nét. Viết đúng nét hiện tại để mở nét tiếp theo.';renderStroke();}catch(err){if(token!==selectionToken)return;e.board.innerHTML='<div class="menu14-board-loading">Không tải được dữ liệu nét.</div>';e.step.textContent='CHƯA THỂ LUYỆN CHỮ NÀY';status(err.message||'Lỗi tải dữ liệu nét.','error');}}
+async function selectWord(row){const list=chars(row.word);if(!list.length){setStatusLine('Không tìm thấy chữ Hán trong từ đã chọn.');return;}activeWord=row;activeChars=list;activeCharIndex=0;e.workspace.hidden=false;e.word.textContent=row.word;e.meta.textContent=row.level==='Tự nhập'?'Chữ nhập trực tiếp':label(row.level);e.restart.textContent='↻ Bắt đầu lại';renderPicker();await loadCharacter(0);e.workspace.scrollIntoView({behavior:'smooth',block:'nearest'});}
+function setStatusLine(s){e.statusLine.textContent=s;}
+e.search.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>renderResults(e.search.value),100);});
+e.level.addEventListener('change',()=>renderResults(e.search.value));
+e.sample.addEventListener('click',()=>{showSample=!showSample;if(!completed)draw(pathD());e.sample.textContent=showSample?'Ẩn nét mẫu':'Hiện nét mẫu';});
+e.restart.addEventListener('click',()=>{if(!data)return;clearTimer();currentStroke=0;completed=false;e.sample.hidden=false;e.restart.textContent='↻ Bắt đầu lại';renderStroke();});
+async function init(){if(initialized)return;initialized=true;try{const ix=await engine.loadIndex();words=ix.words||[];e.count.textContent=words.length.toLocaleString('vi-VN')+' từ · '+(ix.characters||[]).length.toLocaleString('vi-VN')+' chữ Hán';setStatusLine('Chọn từ HSK hoặc nhập chữ Hán. Bài luyện hướng dẫn từng nét trên giấy ô ly.');renderResults('');}catch(err){initialized=false;setStatusLine('Không tải được chỉ mục HSK: '+(err.message||'lỗi không xác định'));e.count.textContent='Lỗi tải dữ liệu';}}
+const tab=$('menu1-tab-strokes'),panel=$('menu1-panel-strokes');if(panel&&!panel.hidden)init();else if(tab)tab.addEventListener('click',init);else init();
 })();
