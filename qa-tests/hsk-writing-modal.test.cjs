@@ -19,9 +19,10 @@ test('modal stacks the model animation above the writing grid with separate cont
  const html=read('index.html');
  const model=html.indexOf('id="hsk-writing-model"');
  const modelRestart=html.indexOf('id="hsk-writing-model-restart"');
+ const picker=html.indexOf('id="hsk-writing-char-picker"');
  const controls=html.indexOf('class="hsk-writing-controls"');
  const board=html.indexOf('id="hsk-writing-board"');
- assert.ok(model>0&&modelRestart>0&&modelRestart<model&&controls>model&&board>controls);
+ assert.ok(model>0&&modelRestart===-1&&picker===-1&&controls>model&&board>controls);
  assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
  assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét vẽ mẫu<\/button>/);
  assert.match(html,/\.hsk-writing-model-panel\{[^}]*margin-bottom/);
@@ -30,13 +31,15 @@ test('modal stacks the model animation above the writing grid with separate cont
  assert.match(html,/hsk-writing-board/);
 });
 
-test('top model animation loops without a forced three-second wait and can be replayed immediately',()=>{
+test('top model animation loops automatically without a restart button or forced three-second wait',()=>{
  const html=read('index.html'),js=read('hsk-writing-modal.js');
  assert.match(js,/delayBetweenLoops:0/);
- assert.match(js,/modelWriter\.replay\(\)/);
+ assert.doesNotMatch(js,/modelWriter\.replay\(\)/);
  assert.match(js,/writer\.play\(\)/);
  assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
- assert.match(html,/id="hsk-writing-model-restart"/);
+ assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
+ assert.doesNotMatch(html,/id="hsk-writing-char-picker"/);
+ assert.match(js,/activeChars=\[chars\[0\]\]/);
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
