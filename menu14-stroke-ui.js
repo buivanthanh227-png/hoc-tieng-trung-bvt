@@ -62,5 +62,6 @@ e.next?.addEventListener('click',()=>{currentPage++;renderResults(e.search.value
 e.sample.addEventListener('click',()=>{showSample=!showSample;if(!completed)draw(pathD());e.sample.textContent=showSample?'Ẩn nét mẫu':'Hiện nét mẫu';});
 e.restart.addEventListener('click',()=>{if(!data)return;clearTimer();currentStroke=0;practiceStage=0;stageDrawings=[];completed=false;e.sample.hidden=false;e.restart.textContent='↻ Bắt đầu lại';renderStroke();});
 async function init(){if(initialized)return;initialized=true;try{const ix=await engine.loadIndex();words=ix.words||[];e.count.textContent=words.length.toLocaleString('vi-VN')+' từ · '+(ix.characters||[]).length.toLocaleString('vi-VN')+' chữ Hán';setStatusLine('');renderResults('');}catch(err){initialized=false;setStatusLine('Không tải được chỉ mục HSK: '+(err.message||'lỗi không xác định'));e.count.textContent='Lỗi tải dữ liệu';}}
+window.BVTMenu14StrokeUI={selectWord:async function(row){await init();await selectWord(row);}};
 const tab=$('menu1-tab-strokes'),panel=$('menu1-panel-strokes');if(panel&&!panel.hidden)init();else if(tab)tab.addEventListener('click',init);else init();
 })();
