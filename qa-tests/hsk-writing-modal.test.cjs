@@ -68,20 +68,34 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101j']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101j/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101k']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101k/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
-test('the animated model area holds no static Hanzi and both squares grow to one screen',()=>{
+test('the two squares are clones: equal size, equal position, no static Hanzi, no clipped grid',()=>{
  const html=read('index.html'),js=read('hsk-writing-modal.js'),engine=read('hsk-stroke-engine.js');
  assert.doesNotMatch(html,/<span class="hsk-writing-fallback"[^>]*>[\u3400-\u9FFF]/,'the model stage must not ship a static Hanzi placeholder');
  assert.match(engine,/function clearHost\(target\)/);
  assert.match(engine,/options\.hanziWriter\.create\(clearHost\(target\), char, writerConfig\)/);
- assert.match(html,/\.hsk-writing-dialog\{[^}]*--hsk-writing-square:min\(100%,calc\(\(100vh - 250px\)\/2\)\)/);
- assert.match(html,/\.hsk-writing-stage\{width:var\(--hsk-writing-square,min\(100%,calc\(\(100vh - 250px\)\/2\)\)\);max-width:420px;aspect-ratio:1\/1/);
+ const square='var\\(--hsk-writing-square,min\\(100%,calc\\(\\(100vh - 250px\\)\\/2\\)\\)\\)';
+ assert.match(html,new RegExp('\\.hsk-writing-dialog\\{[^}]*--hsk-writing-square:min\\(100%,calc\\(\\(100vh - 250px\\)\\/2\\)\\)'));
+ assert.match(html,new RegExp('\\.hsk-writing-stage\\{width:'+square+';height:'+square+';max-width:420px;max-height:420px;aspect-ratio:1\\/1'));
  assert.match(html,/@supports\(height:100dvh\)\{\.hsk-writing-dialog\{--hsk-writing-square:min\(100%,calc\(\(100dvh - 250px\)\/2\)\)/);
  assert.doesNotMatch(html,/\.hsk-writing-stage\{width:clamp\(136px,42vw,168px\)\}/,'both squares must not fall back to the small fixed size');
+ // One measured square drives both stages, so the animation and the practice grid cannot drift apart
+ // and can never be taller than the dialog (which used to clip the bottom of the practice grid).
+ assert.match(js,/function fitSquares\(\)\{/);
+ assert.match(js,/dialog\.clientHeight-px\(dcs\.paddingTop\)-px\(dcs\.paddingBottom\)/);
+ assert.match(js,/\(innerHeight-chrome\)\/2/);
+ assert.match(js,/setProperty\('--hsk-writing-square',size\+'px'\)/);
+ assert.match(js,/addEventListener\('resize',\(\)=>\{if\(!modal\.hidden\)fitSquares\(\);\}/);
+ // The practice SVG draws at .88 scale with a 61/1024 inset, so the writer padding must use the
+ // same ratio or the two characters render at different sizes.
+ assert.match(js,/GLYPH_INSET_RATIO=\.06/);
+ assert.match(js,/padding:Math\.round\(size\*GLYPH_INSET_RATIO\)/);
+ assert.match(js,/translate\(61 61\) scale\(\.88\)/);
+ assert.ok(Math.abs(61/1024-.06)<.001,'the model padding ratio must match the practice SVG inset');
  const model=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1].split(' ');
  const board=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1].split(' ');
  for(const shared of ['hsk-writing-stage','hsk-writing-board']){
