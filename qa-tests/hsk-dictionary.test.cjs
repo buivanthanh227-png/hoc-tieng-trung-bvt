@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v7-dual-source-20261211e'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v8-word-actions-20270101a'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -134,9 +134,9 @@ test('HSK cards show an enlarged upper-left ordinal with balanced desktop, table
   assert.match(styles, /\.hsk-word-pinyin\{[^}]*color:var\(--hsk-pinyin\)/);
   assert.match(styles, /\.hsk-word-meaning\{[^}]*color:var\(--hsk-meaning\)[^}]*-webkit-line-clamp:2/);
   assert.match(styles, /--hsk-hanzi:#b42318;--hsk-pinyin:#1d4ed8;--hsk-meaning:#047857/);
-  assert.match(styles, /\.hsk-lookup-button\{[^}]*grid-column:3;grid-row:2;[^}]*min-height:24px/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-lookup-button\{grid-column:3;grid-row:2;min-height:44px/);
-  assert.match(mobileStyles, /#panel-dict \.hsk-ask-ai-button\{min-height:44px/);
+  assert.match(styles, /\.hsk-speak-button,#panel-dict \.hsk-write-button\{[^}]*min-height:38px/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-word-actions\{grid-column:2\/ -1|grid-column:2\/\-1/);
+  assert.match(mobileStyles, /#panel-dict \.hsk-ask-ai-button\{/);
 });
 
 test('practice set includes only exact Hanzi-plus-Pinyin matches from the selected HSK level', () => {
@@ -221,12 +221,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-menu14-inset-touch-20270101c'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v8-word-actions-20270101a"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-word-actions-20270101a'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v7-dual-source-20261211e/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v8-word-actions-20270101a/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -242,7 +242,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.match(html, /\.hsk-write-button/);
 });
 
-test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pass exact word context', async () => {
+test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact word context', async () => {
   const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
   function createEl(tag) {
     const el = {
@@ -357,10 +357,11 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   assert.equal(cards.length, 10);
   const secondCardActions = cards[1].children[3];
   assert.equal(secondCardActions.className, 'hsk-word-actions');
-  assert.equal(secondCardActions.children[0].textContent, 'TRA TRONG TỪ ĐIỂN');
-  assert.equal(secondCardActions.children[1].textContent, 'Hỏi AI về cách dùng');
+  assert.equal(secondCardActions.children[0].textContent, '🔊');
+  assert.equal(secondCardActions.children[1].textContent, '✍️');
+  assert.equal(secondCardActions.children[2].innerHTML, '<span>Hỏi</span><span>AI</span>');
 
-  secondCardActions.children[1].listeners.click[0]();
+  secondCardActions.children[2].listeners.click[0]();
   assert.equal(openedPrompts.length, 1);
   assert.match(openedPrompts[0], /- Chữ Hán: 本/);
   assert.match(openedPrompts[0], /- Pinyin: běn/);
@@ -371,15 +372,9 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   const thirdCard = cards[2];
   assert.match(thirdCard.children[1].children[2].textContent, /phía sau.*sau đó/);
   const thirdCardActions = thirdCard.children[3];
-  assert.equal(thirdCardActions.children[0].dataset.hskLookup, '后');
-  assert.equal(thirdCardActions.children[0].dataset.hskLookupPinyin, 'hòu');
-  elements['hsk-vocabulary-list'].listeners.click[0]({
-    target: { closest: selector => selector === '[data-hsk-lookup]' ? thirdCardActions.children[0] : null }
-  });
-  assert.equal(elements['dict-search-hanzi'].value, '后');
-  assert.equal(elements['dict-search-pinyin'].value, '');
-  assert.equal(elements['dict-search-meaning'].value, '');
-  thirdCardActions.children[1].listeners.click[0]();
+  assert.equal(thirdCardActions.children[0].getAttribute('aria-label'), 'Phát âm 后');
+  assert.equal(thirdCardActions.children[1].getAttribute('aria-label'), 'Luyện viết 后');
+  thirdCardActions.children[2].listeners.click[0]();
   assert.equal(openedPrompts.length, 2);
   assert.match(openedPrompts[1], /- Chữ Hán: 后/);
   assert.match(openedPrompts[1], /- Pinyin: hòu/);
@@ -388,7 +383,7 @@ test('Menu 1.2 HSK cards render Ask AI button alongside dictionary lookup and pa
   delete sandbox.BVTAiChat;
   sandbox.parent = sandbox;
   const firstCardActions = cards[0].children[3];
-  firstCardActions.children[1].listeners.click[0]();
+  firstCardActions.children[2].listeners.click[0]();
   // Không còn fallback ghi đè textarea: khi chưa có BVTAiChat.ask thì chỉ báo trạng thái.
   assert.equal(shadowPanel.classList.contains('open'), false);
   assert.equal(shadowInput.value, '');
