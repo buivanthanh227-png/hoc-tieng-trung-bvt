@@ -1,0 +1,1183 @@
+{
+  "schema": "bvt-menu14-qa-results/1",
+  "generatedAt": "2027-01-01T00:15:34+00:00",
+  "repository": "https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt",
+  "testedBranch": "chore/menu14-hsk-stroke-data-prep",
+  "commits": {
+    "tested": "f50068a3f6f41973ff776186cbcbb611a2bb9916",
+    "fixed": "968786877f113c52854344c6d777bca2249247db"
+  },
+  "environment": {
+    "os": "Linux x86_64 (Debian 13) sandbox, no GPU",
+    "node": "v24.24.0",
+    "playwright": "1.66.1",
+    "chromium": "HeadlessChrome 161.0.8219.4 (primary engine)",
+    "firefox": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0",
+    "webkit": "NOT AVAILABLE (EGL display could not be created in the sandbox) – Safari/iOS NOT TESTED",
+    "physicalDevice": "NONE – all results are browser emulation",
+    "server": "python3 http.server on 127.0.0.1:8765 (no gzip)",
+    "viewports": {
+      "iphone": "390x844 isMobile hasTouch dpr2",
+      "tablet": "768x1024 isMobile hasTouch dpr2",
+      "desktop": "1366x768 hasTouch dpr1"
+    },
+    "touchInput": "Chromium CDP Input.dispatchTouchEvent (single touch) following stroke medians; Firefox: synthetic TouchEvents"
+  },
+  "summary": {
+    "pass": 232,
+    "fail": 0,
+    "notTested": [
+      "Safari/iOS WebKit (WebKit could not run)",
+      "Physical iPhone/iPad (no device)"
+    ],
+    "breakdown": {
+      "ui": {
+        "pass": 33,
+        "total": 33
+      },
+      "characters": {
+        "pass": 144,
+        "total": 144
+      },
+      "touchAccuracy": {
+        "pass": 30,
+        "total": 30
+      },
+      "search": {
+        "pass": 8,
+        "total": 8
+      },
+      "performanceAndFailureModes": {
+        "pass": 12,
+        "total": 12
+      },
+      "controlButtons": {
+        "pass": 5,
+        "total": 5
+      }
+    },
+    "countingNote": "Mỗi hạng mục giao diện/cảm ứng được tính riêng cho 3 viewport; bảng theo chữ tính 8 hạng mục × 6 chữ × 3 viewport. Trước khi sửa: xem ui[].beforeFix, p0BeforeFix và bugs[].",
+    "verdict": {
+      "commit_f50068a": "NEEDS FIX",
+      "after_fix_9687868": "READY FOR MERGE (proposed; Safari/physical device not verified)"
+    }
+  },
+  "ui": [
+    {
+      "id": "B1",
+      "item": "Menu 1 hiển thị đủ 4 mục 1.1–1.4",
+      "iphone390": "PASS – thẻ 167×92–95 px",
+      "tablet768": "PASS – thẻ 211×82–91 px (lưới 2×2)",
+      "desktop1366": "PASS – thẻ 243×82 px",
+      "beforeFix": "PASS (768 px: thẻ 101 px, tiêu đề 14–15 dòng – BUG-06)"
+    },
+    {
+      "id": "B2",
+      "item": "Menu 1.4 mở đúng nội dung",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL – BUG-01"
+    },
+    {
+      "id": "B3",
+      "item": "Không tràn ngang",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "PASS"
+    },
+    {
+      "id": "B4",
+      "item": "Không có nội dung bị che khuất",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL desktop (BUG-04)"
+    },
+    {
+      "id": "B5",
+      "item": "Kích thước chạm ≥ 44 px",
+      "iphone390": "PASS – nút/ô nhập 44 px, dòng kết quả 66–67 px",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL – nút 38 px, ô nhập 42 px (BUG-09)"
+    },
+    {
+      "id": "B6",
+      "item": "Ô tìm kiếm và bộ lọc HSK hoạt động",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL – BUG-01, BUG-03"
+    },
+    {
+      "id": "B7",
+      "item": "Danh sách kết quả không làm vỡ bố cục",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "không đo được trước khi sửa"
+    },
+    {
+      "id": "B8",
+      "item": "Khu vực mẫu/luyện viết cân đối",
+      "iphone390": "PASS – ô 292 px",
+      "tablet768": "PASS – ô 378 px",
+      "desktop1366": "PASS – ô 457 px",
+      "beforeFix": "FAIL (BUG-04)"
+    },
+    {
+      "id": "B9",
+      "item": "Xem toàn bộ / Nét trước / Nét tiếp theo",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL – BUG-01"
+    },
+    {
+      "id": "B10",
+      "item": "Không có lỗi JavaScript trong Console",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "FAIL – TypeError (BUG-01)"
+    },
+    {
+      "id": "B11",
+      "item": "Không có lỗi tải JSON/thư viện/tài nguyên",
+      "iphone390": "PASS",
+      "tablet768": "PASS",
+      "desktop1366": "PASS",
+      "beforeFix": "PASS"
+    }
+  ],
+  "characters": [
+    {
+      "char": "人",
+      "strokeCount": {
+        "strokeFile": 2,
+        "index": 2,
+        "ui": 2,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "2/2 nét hiển thị",
+        "tablet": "2/2 nét hiển thị",
+        "desktop": "2/2 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/2",
+        "Nét 2/2"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "人 · Nét 1/2",
+        "prevEnabled": false,
+        "expectedStrokeIndex": 1
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 1 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 人! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 122,
+        "p95": 16.7,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "char": "口",
+      "strokeCount": {
+        "strokeFile": 3,
+        "index": 3,
+        "ui": 3,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "3/3 nét hiển thị",
+        "tablet": "3/3 nét hiển thị",
+        "desktop": "3/3 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/3",
+        "Nét 2/3",
+        "Nét 3/3"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "口 · Nét 2/3",
+        "prevEnabled": true,
+        "expectedStrokeIndex": 2
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 2 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 口! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 165,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "char": "大",
+      "strokeCount": {
+        "strokeFile": 3,
+        "index": 3,
+        "ui": 3,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "3/3 nét hiển thị",
+        "tablet": "3/3 nét hiển thị",
+        "desktop": "3/3 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/3",
+        "Nét 2/3",
+        "Nét 3/3"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "大 · Nét 2/3",
+        "prevEnabled": true,
+        "expectedStrokeIndex": 2
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 2 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 大! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 164,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "char": "学",
+      "strokeCount": {
+        "strokeFile": 8,
+        "index": 8,
+        "ui": 8,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "8/8 nét hiển thị",
+        "tablet": "8/8 nét hiển thị",
+        "desktop": "8/8 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/8",
+        "Nét 2/8",
+        "Nét 3/8",
+        "Nét 4/8",
+        "Nét 5/8",
+        "Nét 6/8",
+        "Nét 7/8",
+        "Nét 8/8"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "学 · Nét 7/8",
+        "prevEnabled": true,
+        "expectedStrokeIndex": 7
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 7 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 学! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 362,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "char": "好",
+      "strokeCount": {
+        "strokeFile": 6,
+        "index": 6,
+        "ui": 6,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "6/6 nét hiển thị",
+        "tablet": "6/6 nét hiển thị",
+        "desktop": "6/6 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/6",
+        "Nét 2/6",
+        "Nét 3/6",
+        "Nét 4/6",
+        "Nét 5/6",
+        "Nét 6/6"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "好 · Nét 5/6",
+        "prevEnabled": true,
+        "expectedStrokeIndex": 5
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 5 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 好! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 290,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "char": "你",
+      "strokeCount": {
+        "strokeFile": 7,
+        "index": 7,
+        "ui": 7,
+        "match": true
+      },
+      "loadData": "PASS",
+      "playAll": {
+        "iphone": "7/7 nét hiển thị",
+        "tablet": "7/7 nét hiển thị",
+        "desktop": "7/7 nét hiển thị"
+      },
+      "nextSequence": [
+        "Nét 1/7",
+        "Nét 2/7",
+        "Nét 3/7",
+        "Nét 4/7",
+        "Nét 5/7",
+        "Nét 6/7",
+        "Nét 7/7"
+      ],
+      "nextDisabledAtLastStroke": true,
+      "prevFromLastStroke": {
+        "status": "你 · Nét 6/7",
+        "prevEnabled": true,
+        "expectedStrokeIndex": 6
+      },
+      "wrongStrokeFeedback": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+      "hintAfterTwoMisses": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "correctStrokeFeedback": "Chính xác nét 1. Còn 6 nét.",
+      "completed": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "replayCompleted": {
+        "iphone": true,
+        "tablet": true,
+        "desktop": true
+      },
+      "finalStatus": "Hoàn thành chữ 你! Số lần viết sai: 2.",
+      "animationFrames": {
+        "frames": 332,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    }
+  ],
+  "touchAccuracy": [
+    {
+      "id": "T1",
+      "item": "Chạm xuống nhận đúng điểm bắt đầu",
+      "status": "PASS",
+      "detail": "sai số 0 px tại 5 điểm/viewport (touch-final.json mapping)"
+    },
+    {
+      "id": "T2",
+      "item": "Kéo tạo nét liên tục",
+      "status": "PASS",
+      "detail": "16 điểm chạm/nét theo trung tuyến nét gốc"
+    },
+    {
+      "id": "T3",
+      "item": "Nhấc ngón tay kết thúc nét chính xác",
+      "status": "PASS",
+      "detail": "touchEnd kết thúc nét, nét được đối chiếu"
+    },
+    {
+      "id": "T4",
+      "item": "Tọa độ nét không lệch so với ngón tay",
+      "status": "PASS",
+      "detail": {
+        "iphone": {
+          "maxErrorPx": 0,
+          "points": 5
+        },
+        "tablet": {
+          "maxErrorPx": 0,
+          "points": 5
+        },
+        "desktop": {
+          "maxErrorPx": 0,
+          "points": 5
+        }
+      }
+    },
+    {
+      "id": "T5",
+      "item": "Viết gần 4 cạnh không bị cắt",
+      "status": "PASS",
+      "detail": {
+        "inside": [
+          {
+            "edge": "left",
+            "touch": {
+              "x": 52,
+              "y": 606.2
+            },
+            "recordedData": {
+              "x": -19,
+              "y": 388
+            }
+          },
+          {
+            "edge": "right",
+            "touch": {
+              "x": 338,
+              "y": 606.2
+            },
+            "recordedData": {
+              "x": 1043,
+              "y": 388
+            }
+          },
+          {
+            "edge": "top",
+            "touch": {
+              "x": 195,
+              "y": 463.2
+            },
+            "recordedData": {
+              "x": 512,
+              "y": 919
+            }
+          },
+          {
+            "edge": "bottom",
+            "touch": {
+              "x": 195,
+              "y": 749.2
+            },
+            "recordedData": {
+              "x": 512,
+              "y": -143
+            }
+          }
+        ],
+        "statusAfter": "Chưa đúng nét 1. Thử lại theo hướng dẫn."
+      }
+    },
+    {
+      "id": "T6",
+      "item": "Nét không đứt khi di chuyển nhanh",
+      "status": "PASS",
+      "detail": {
+        "renStroke1TwoPoints": "Chính xác nét 1. Còn 1 nét.",
+        "kouStroke1TwoPoints": "Chính xác nét 1. Còn 2 nét."
+      }
+    },
+    {
+      "id": "T7",
+      "item": "Trang không cuộn ngoài ý muốn khi viết",
+      "status": "PASS",
+      "detail": {
+        "computedTouchAction": "none"
+      }
+    },
+    {
+      "id": "T8",
+      "item": "Không nhầm vuốt trang thành viết",
+      "status": "PASS",
+      "detail": {
+        "backgroundDragScrolled": true,
+        "backgroundDragAddedMistake": false
+      }
+    },
+    {
+      "id": "T9",
+      "item": "Nhận nhiều nét liên tiếp",
+      "status": "PASS",
+      "detail": {
+        "iphone": {
+          "人": {
+            "accepted": 2,
+            "strokes": 2,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+          },
+          "口": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+          },
+          "大": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+          },
+          "学": {
+            "accepted": 8,
+            "strokes": 8,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+          },
+          "好": {
+            "accepted": 6,
+            "strokes": 6,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+          },
+          "你": {
+            "accepted": 7,
+            "strokes": 7,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+          }
+        },
+        "tablet": {
+          "人": {
+            "accepted": 2,
+            "strokes": 2,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+          },
+          "口": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+          },
+          "大": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+          },
+          "学": {
+            "accepted": 8,
+            "strokes": 8,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+          },
+          "好": {
+            "accepted": 6,
+            "strokes": 6,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+          },
+          "你": {
+            "accepted": 7,
+            "strokes": 7,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+          }
+        },
+        "desktop": {
+          "人": {
+            "accepted": 2,
+            "strokes": 2,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+          },
+          "口": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+          },
+          "大": {
+            "accepted": 3,
+            "strokes": 3,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+          },
+          "学": {
+            "accepted": 8,
+            "strokes": 8,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+          },
+          "好": {
+            "accepted": 6,
+            "strokes": 6,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+          },
+          "你": {
+            "accepted": 7,
+            "strokes": 7,
+            "firstTry": true,
+            "finalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+          }
+        }
+      }
+    },
+    {
+      "id": "T10",
+      "item": "Xoay màn hình / thay đổi kích thước",
+      "status": "PASS",
+      "detail": {
+        "landscape-844x390": {
+          "renderedVsConfigured": 1,
+          "strokeAfterResize": "Chính xác nét 2. Còn 4 nét."
+        },
+        "tablet-768x1024": {
+          "renderedVsConfigured": 1,
+          "strokeAfterResize": "Chính xác nét 2. Còn 4 nét."
+        }
+      }
+    }
+  ],
+  "search": [
+    {
+      "id": "S1",
+      "item": "Tìm theo chữ Hán",
+      "status": "PASS",
+      "detail": {
+        "iphone": [
+          "HSK 1",
+          "HSK 2",
+          "HSK 3",
+          "HSK 4"
+        ],
+        "tablet": [
+          "HSK 1",
+          "HSK 2",
+          "HSK 3",
+          "HSK 4"
+        ],
+        "desktop": [
+          "HSK 1",
+          "HSK 2",
+          "HSK 3",
+          "HSK 4"
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "item": "Lọc HSK 1",
+      "status": "PASS",
+      "detail": {
+        "iphone": [
+          "HSK 1"
+        ],
+        "tablet": [
+          "HSK 1"
+        ],
+        "desktop": [
+          "HSK 1"
+        ]
+      }
+    },
+    {
+      "id": "S3",
+      "item": "Từ nhiều cấp độ (棒, 四级（五级）) tìm thấy ở HSK 4 và HSK 5",
+      "status": "PASS",
+      "detail": {
+        "word": "棒",
+        "indexLevel": "四级（五级）",
+        "shownLabelAllLevels": "HSK 4 · 5",
+        "foundUnderHsk4": true,
+        "foundUnderHsk5": true
+      }
+    },
+    {
+      "id": "S4",
+      "item": "Không có kết quả",
+      "status": "PASS",
+      "detail": {
+        "count": "Không tìm thấy từ trong cấp độ đang chọn",
+        "buttons": 0
+      }
+    },
+    {
+      "id": "S5",
+      "item": "Nhập trực tiếp chữ ngoài chỉ mục",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "id": "S6",
+      "item": "Từ có chữ lặp (爸爸)",
+      "status": "PASS",
+      "detail": {
+        "buttons": [
+          "爸",
+          "爸"
+        ],
+        "word": "爸爸",
+        "step": "爸 · 8 nét · Chưa phát nét nào"
+      }
+    },
+    {
+      "id": "S7",
+      "item": "Từ nhiều chữ (学习)",
+      "status": "PASS",
+      "detail": {
+        "buttons": 2,
+        "afterSecond": "习 · 3 nét · Chưa phát nét nào",
+        "active": true
+      }
+    },
+    {
+      "id": "S8",
+      "item": "Danh sách kết quả không vỡ bố cục",
+      "status": "PASS",
+      "detail": {
+        "returned": 24,
+        "container": {
+          "clientH": 220,
+          "scrollH": 1746,
+          "overflowY": "auto",
+          "clientW": 310,
+          "scrollW": 310
+        },
+        "minRowH": 67,
+        "docOverflow": false
+      }
+    }
+  ],
+  "controlButtons": [
+    {
+      "button": "▶ Xem toàn bộ",
+      "status": "PASS"
+    },
+    {
+      "button": "Nét tiếp theo →",
+      "status": "PASS"
+    },
+    {
+      "button": "← Nét trước",
+      "status": "PASS"
+    },
+    {
+      "button": "✍ Bắt đầu luyện",
+      "status": "PASS"
+    },
+    {
+      "button": "↻ Luyện lại",
+      "status": "PASS"
+    }
+  ],
+  "performanceAndFailureModes": [
+    {
+      "id": "P1",
+      "item": "Thời gian tải chỉ mục (local, không gzip)",
+      "status": "PASS",
+      "detail": {
+        "name": "/data/menu14/hsk-stroke-index.v1.json",
+        "start": 267,
+        "duration": 49,
+        "transferSize": 2280847,
+        "encodedBodySize": 2280547,
+        "decodedBodySize": 2280547,
+        "initiator": "fetch"
+      }
+    },
+    {
+      "id": "P2",
+      "item": "Thời gian tải dữ liệu nét lần đầu",
+      "status": "PASS",
+      "detail": {
+        "fetchMs": 2,
+        "uiMs": 268
+      }
+    },
+    {
+      "id": "P3",
+      "item": "Cache dữ liệu nét",
+      "status": "PASS",
+      "detail": {
+        "requestsForXue": 1
+      }
+    },
+    {
+      "id": "P4",
+      "item": "Cache chỉ mục bởi service worker",
+      "status": "PASS",
+      "detail": {
+        "transferSizeSecondVisit": 0,
+        "readyAfterReloadMs": 117
+      }
+    },
+    {
+      "id": "P5",
+      "item": "Mạng chậm (mô phỏng, local không gzip)",
+      "status": "PASS",
+      "detail": {
+        "fast3g": {
+          "readyAfterDomMs": 33653,
+          "firstStrokeDataMs": 433
+        },
+        "slow3g": {
+          "readyAfterDomMs": 73263,
+          "firstStrokeDataMs": 427
+        }
+      }
+    },
+    {
+      "id": "P6",
+      "item": "HTTP 404/500",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "id": "P7",
+      "item": "Lỗi JavaScript",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "id": "P8",
+      "item": "Khung hình hoạt ảnh",
+      "status": "PASS",
+      "detail": {
+        "frames": 362,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "P9",
+      "item": "Mất dữ liệu nét → thông báo, khóa nút, phục hồi được",
+      "status": "PASS",
+      "detail": {
+        "step": "Không tải được dữ liệu nét cho chữ 大.",
+        "quizStatus": "Hãy thử lại hoặc kiểm tra kết nối.",
+        "status": "Không tải được dữ liệu nét do mất kết nối mạng và chữ này chưa có trong bộ nhớ đệm.",
+        "playDisabled": true,
+        "startQuizDisabled": true
+      }
+    },
+    {
+      "id": "P10",
+      "item": "File nội bộ 404 → fallback CDN",
+      "status": "PASS",
+      "detail": {
+        "step": "大 · 3 nét · Chưa phát nét nào",
+        "cdnRequested": true
+      }
+    },
+    {
+      "id": "P11",
+      "item": "Mất chỉ mục → thông báo lỗi, vẫn nhập trực tiếp",
+      "status": "PASS",
+      "detail": {
+        "status": "Không tải được chỉ mục HSK: Failed to fetch",
+        "count": "Lỗi tải dữ liệu",
+        "searchStillWorks": 1
+      }
+    },
+    {
+      "id": "P12",
+      "item": "Chỉ mục sai định dạng → báo lỗi",
+      "status": "PASS",
+      "detail": {
+        "status": "Không tải được chỉ mục HSK: Menu 1.4 stroke index has an unsupported format.",
+        "count": "Lỗi tải dữ liệu"
+      }
+    }
+  ],
+  "layoutAfterFix": {
+    "iphone": {
+      "cards": [
+        {
+          "num": "1.1",
+          "w": 167,
+          "h": 92
+        },
+        {
+          "num": "1.2",
+          "w": 167,
+          "h": 92
+        },
+        {
+          "num": "1.3",
+          "w": 167,
+          "h": 95
+        },
+        {
+          "num": "1.4",
+          "w": 167,
+          "h": 95
+        }
+      ],
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    "tablet": {
+      "cards": [
+        {
+          "num": "1.1",
+          "w": 211,
+          "h": 82
+        },
+        {
+          "num": "1.2",
+          "w": 211,
+          "h": 82
+        },
+        {
+          "num": "1.3",
+          "w": 211,
+          "h": 91
+        },
+        {
+          "num": "1.4",
+          "w": 211,
+          "h": 91
+        }
+      ],
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    "desktop": {
+      "cards": [
+        {
+          "num": "1.1",
+          "w": 243,
+          "h": 82
+        },
+        {
+          "num": "1.2",
+          "w": 243,
+          "h": 82
+        },
+        {
+          "num": "1.3",
+          "w": 243,
+          "h": 82
+        },
+        {
+          "num": "1.4",
+          "w": 243,
+          "h": 82
+        }
+      ],
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "httpErrors": []
+    }
+  },
+  "p0BeforeFix": {
+    "iphone": {
+      "pageErrors": [
+        "TypeError: window.BVTMenu14StrokeEngine is not a function"
+      ],
+      "status": "Đang khởi tạo công cụ…"
+    },
+    "tablet": {
+      "pageErrors": [
+        "TypeError: window.BVTMenu14StrokeEngine is not a function"
+      ],
+      "status": "Đang khởi tạo công cụ…"
+    },
+    "desktop": {
+      "pageErrors": [
+        "TypeError: window.BVTMenu14StrokeEngine is not a function"
+      ],
+      "status": "Đang khởi tạo công cụ…"
+    }
+  },
+  "p0AfterFix": {
+    "iphone": {
+      "pageErrors": [],
+      "status": "Sẵn sàng. Dữ liệu thứ tự nét sẽ được tải"
+    },
+    "tablet": {
+      "pageErrors": [],
+      "status": "Sẵn sàng. Dữ liệu thứ tự nét sẽ được tải"
+    },
+    "desktop": {
+      "pageErrors": [],
+      "status": "Sẵn sàng. Dữ liệu thứ tự nét sẽ được tải"
+    }
+  },
+  "firefox": {
+    "iphone": {
+      "overflow": false,
+      "step": "人 · 2 nét · Chưa phát nét nào",
+      "afterSyntheticTouch": "Chính xác nét 1. Còn 1 nét.",
+      "pageErrors": []
+    },
+    "tablet": {
+      "overflow": false,
+      "step": "人 · 2 nét · Chưa phát nét nào",
+      "afterSyntheticTouch": "Chính xác nét 1. Còn 1 nét.",
+      "pageErrors": []
+    },
+    "desktop": {
+      "overflow": false,
+      "step": "人 · 2 nét · Chưa phát nét nào",
+      "afterSyntheticTouch": "Chính xác nét 1. Còn 1 nét.",
+      "pageErrors": []
+    }
+  },
+  "bugs": [
+    {
+      "id": "BUG-01",
+      "severity": "P0",
+      "title": "Menu 1.4 không khởi tạo trong trình duyệt (engine export instance thay vì factory)",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-02",
+      "severity": "P1",
+      "title": "qa-tests/sw.test.cjs fail trên branch (deploy workflow sẽ đỏ)",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-03",
+      "severity": "P2",
+      "title": "Bộ lọc HSK bỏ sót từ có nhiều cấp độ",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-04",
+      "severity": "P2",
+      "title": "Chữ mẫu lệch góc trên desktop; ô viết quá nhỏ trên tablet",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-05",
+      "severity": "P2",
+      "title": "Xoay/đổi kích thước làm chữ bị cắt cụt",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-06",
+      "severity": "P2",
+      "title": "Bốn thẻ 1.1–1.4 bị ép 4 cột hẹp ở 701–1024 px",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-07",
+      "severity": "P3",
+      "title": "Nhãn cấp độ hiển thị số Trung Quốc",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-08",
+      "severity": "P3",
+      "title": "Thông báo khi mất dữ liệu nét chung chung",
+      "status": "fixed"
+    },
+    {
+      "id": "BUG-09",
+      "severity": "P3",
+      "title": "Nút/ô nhập nhỏ hơn 44 px; thẻ 1.4 mất viền",
+      "status": "fixed"
+    },
+    {
+      "id": "OBS-01",
+      "severity": "P3",
+      "title": "Chỉ mục HSK tải ngay khi mở trang (không lazy)",
+      "status": "open – recommendation"
+    },
+    {
+      "id": "OBS-02",
+      "severity": "info",
+      "title": "Request từ điển Menu 1.1 bị hủy (có sẵn trên main, ngoài phạm vi)",
+      "status": "out of scope"
+    }
+  ]
+}
