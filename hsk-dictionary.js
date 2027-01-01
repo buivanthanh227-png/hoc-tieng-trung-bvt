@@ -478,17 +478,46 @@
         if (record.cixing) appendText(meta, 'span', 'hsk-pos', 'Từ loại: ' + formatPartOfSpeech(record.cixing));
         const actions = doc.createElement('div');
         actions.className = 'hsk-word-actions';
-        const lookup = doc.createElement('button');
-        lookup.type = 'button';
-        lookup.className = 'hsk-lookup-button';
-        lookup.dataset.hskLookup = String(record.word || '').replace(/[0-9]+$/, '');
-        lookup.dataset.hskLookupPinyin = String(record.pinyin || '');
-        lookup.textContent = 'TRA TRONG TỪ ĐIỂN';
+        const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
+        const speakBtn = doc.createElement('button');
+        speakBtn.type = 'button';
+        speakBtn.className = 'hsk-speak-button';
+        speakBtn.textContent = '🔊';
+        speakBtn.setAttribute('aria-label', 'Phát âm ' + hanzi);
+        speakBtn.title = 'Nghe phát âm';
+        speakBtn.addEventListener('click', () => {
+          if (!win.speechSynthesis || typeof win.SpeechSynthesisUtterance !== 'function') {
+            if (status) { status.hidden = false; status.textContent = 'Trình duyệt chưa hỗ trợ phát âm.'; }
+            return;
+          }
+          win.speechSynthesis.cancel();
+          const utterance = new win.SpeechSynthesisUtterance(hanzi);
+          utterance.lang = 'zh-CN';
+          utterance.rate = 0.82;
+          win.speechSynthesis.speak(utterance);
+        });
+        const writeBtn = doc.createElement('button');
+        writeBtn.type = 'button';
+        writeBtn.className = 'hsk-write-button';
+        writeBtn.textContent = '✍️';
+        writeBtn.setAttribute('aria-label', 'Luyện viết ' + hanzi);
+        writeBtn.title = 'Luyện viết từng nét';
+        writeBtn.addEventListener('click', async () => {
+          const api = win.BVTMenu14StrokeUI;
+          if (!api || typeof api.selectWord !== 'function') {
+            if (status) { status.hidden = false; status.textContent = 'Chức năng luyện viết đang tải. Hãy thử lại.'; }
+            return;
+          }
+          const tab = doc.getElementById('menu1-tab-strokes');
+          if (tab) tab.click();
+          try { await api.selectWord({ word: hanzi, level: record.levelName || '' }); }
+          catch (_) { if (status) { status.hidden = false; status.textContent = 'Không mở được bài luyện viết. Hãy thử lại.'; } }
+        });
         const askAiBtn = doc.createElement('button');
         askAiBtn.type = 'button';
         askAiBtn.className = 'hsk-ask-ai-button';
-        askAiBtn.dataset.hskAskAi = String(record.word || '').replace(/[0-9]+$/, '');
-        askAiBtn.textContent = 'Hỏi AI về cách dùng';
+        askAiBtn.dataset.hskAskAi = hanzi;
+        askAiBtn.innerHTML = '<span>Hỏi</span><span>AI</span>';
         askAiBtn.addEventListener('click', () => {
           const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
           const pinyin = String(record.pinyin || '');
@@ -536,7 +565,7 @@
           };
           setTimeout(poll, 100);
         });
-        actions.append(lookup, askAiBtn);
+        actions.append(speakBtn, writeBtn, askAiBtn);
         card.append(main, meta, actions);
         list.appendChild(card);
       }
@@ -602,9 +631,7 @@
     nextButtons.forEach(button => button.addEventListener('click', () => { page += 1; render(); }));
     render();
     list.addEventListener('click', event => {
-      const button = event.target.closest('[data-hsk-lookup]');
-      if (!button) return;
-      lookupInTab11(button.dataset.hskLookup || '', button);
+      return;
     });
     win.__hskDictionaryLoaded = () => {
       dictionaryIndex = null;
