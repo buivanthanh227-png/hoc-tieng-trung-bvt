@@ -38,8 +38,14 @@ test('modal stacks the model animation above the writing grid with separate cont
 test('top model animation loops automatically without a restart button or forced three-second wait',()=>{
  const html=read('index.html'),js=read('hsk-writing-modal.js');
  assert.match(js,/function playModel\(\)\{/);
- assert.match(js,/el\.model\.innerHTML=modelSvg\(shown\)/);
- assert.match(js,/modelTimer=setTimeout\(tick,shown<total\?step:1500\)/);
+ assert.match(js,/el\.model\.innerHTML=modelSvg\(\)/);
+ // Each stroke is written along its median, then the clip is dropped: no pop-in, no clipped glyph.
+ assert.match(js,/class="hsk-writing-model-reveal"/);
+ assert.match(js,/typeof node\.getTotalLength==='function'\?node\.getTotalLength\(\):0/);
+ assert.match(js,/node\.style\.strokeDashoffset=String\(parseFloat\(node\.dataset\.length\)\*\(1-progress\)\)/);
+ assert.match(js,/if\(progress>=1\)glyphs\[index\]\.removeAttribute\('clip-path'\)/);
+ assert.match(js,/modelTimer=setInterval\(/);
+ assert.match(js,/if\(elapsed>=cycle\)\{clearInterval\(modelTimer\);modelTimer=null;playModel\(\);return;\}/,'the stroke order must loop');
  assert.match(js,/engine\.loadCharacterData\(activeChar\)/);
  assert.doesNotMatch(js,/delayBetweenLoops|loopCharacterAnimation/,'the model square reuses the practice renderer instead of Hanzi Writer');
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
@@ -70,8 +76,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101l']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101l/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101m']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101m/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
@@ -94,11 +100,11 @@ test('the two squares are clones: equal size, equal position, no static Hanzi, n
  assert.match(js,/addEventListener\('resize',\(\)=>\{if\(!modal\.hidden\)fitSquares\(\);\}/);
  // The practice SVG draws at .88 scale with a 61/1024 inset, so the writer padding must use the
  // same ratio or the two characters render at different sizes.
- assert.match(js,/function tianzige\(inner,clipId,label\)\{/,'one renderer must feed both squares');
+ assert.match(js,/function tianzige\(inner,clipId,label,extraDefs\)\{/,'one renderer must feed both squares');
  assert.equal(js.match(/viewBox="0 0 1024 1024"/g).length,1);
  assert.equal(js.match(/translate\(61 61\) scale\(\.88\)/g).length,1);
  assert.match(js,/return tianzige\(guides\+dot\+prior/,'the practice grid is the template');
- assert.match(js,/return tianzige\(strokes,/,'the model cell renders the same template');
+ assert.match(js,/return tianzige\(paths,'hsk-writing-model-grid-clip','Chữ mẫu '\+activeChar,defs\)/,'the model cell renders the same template');
  assert.match(html,/\.hsk-writing-model-stroke\{[^}]*fill:#b91c1c/);
  assert.match(html,/\.hsk-writing-guide\{[^}]*opacity:\.62/,'only the practice glyph stays faint');
  const model=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1].split(' ');

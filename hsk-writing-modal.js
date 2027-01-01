@@ -5,23 +5,40 @@ const $=id=>document.getElementById(id),modal=$('hsk-writing-modal');
 if(!modal||!window.BVTHSKStrokeEngine)return;
 const engine=window.BVTHSKStrokeEngine();
 const el={title:$('hsk-writing-title'),nextChar:$('hsk-writing-next-char'),detail:$('hsk-writing-detail'),model:$('hsk-writing-model'),board:$('hsk-writing-board'),restart:$('hsk-writing-restart'),sample:$('hsk-writing-toggle-sample'),close:$('hsk-writing-close')};
-let activeWord=null,activeChars=[],activeIndex=0,activeChar='',data=null,modelTimer=null,practiceStage=0,currentStroke=0,stageDrawings=[],drawing=[],pointer=null,showSample=true,transitionTimer=null,selectionToken=0,returnFocus=null,oldOverflow='';
+let activeWord=null,activeChars=[],activeIndex=0,activeChar='',data=null,modelTimer=null,modelRun=0,practiceStage=0,currentStroke=0,stageDrawings=[],drawing=[],pointer=null,showSample=true,transitionTimer=null,selectionToken=0,returnFocus=null,oldOverflow='';
 const HANZI_RE=/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2FA1F}]/u;
 const hanzi=value=>[...String(value||'')].filter(ch=>HANZI_RE.test(ch));
 const px=value=>{const n=parseFloat(value);return Number.isFinite(n)?n:0;};
 // One Tianzige renderer feeds both squares, so the animation cell and the practice cell stay clones.
-function tianzige(inner,clipId,label){return '<svg class="hsk-writing-svg" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" aria-label="'+label+'"><defs><clipPath id="'+clipId+'"><rect x="27" y="27" width="970" height="970"/></clipPath></defs><g clip-path="url(#'+clipId+')" transform="translate(61 61) scale(.88) translate(0 1024) scale(1 -1)">'+inner+'</g></svg>';}
+function tianzige(inner,clipId,label,extraDefs){return '<svg class="hsk-writing-svg" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" aria-label="'+label+'"><defs><clipPath id="'+clipId+'"><rect x="27" y="27" width="970" height="970"/></clipPath>'+(extraDefs||'')+'</defs><g clip-path="url(#'+clipId+')" transform="translate(61 61) scale(.88) translate(0 1024) scale(1 -1)">'+inner+'</g></svg>';}
 function boardSvg(path){const guides=showSample?data.strokes.slice(0,practiceStage+1).map(d=>'<path class="hsk-writing-guide" d="'+d+'"/>').join(''):'',median=data.medians[currentStroke]||[],start=median[0]||[512,512],dot=showSample?'<circle class="hsk-writing-start" cx="'+start[0]+'" cy="'+start[1]+'" r="22"/>':'',prior=stageDrawings.map(d=>'<path class="hsk-writing-user correct" d="'+d+'"/>').join('');return tianzige(guides+dot+prior+'<path class="hsk-writing-user" d="'+(path||'')+'"/>','hsk-writing-grid-clip','Ô ly luyện viết chữ '+activeChar);}
-function modelSvg(visible){const strokes=data.strokes.slice(0,Math.max(0,visible)).map(d=>'<path class="hsk-writing-model-stroke" d="'+d+'"/>').join('');return tianzige(strokes,'hsk-writing-model-grid-clip','Chữ mẫu '+activeChar);}
-function stopModel(){if(modelTimer){clearTimeout(modelTimer);modelTimer=null;}}
-// Replays the stroke order on a loop; only the newest stroke fades in, finished strokes stay visible.
+function medianPath(median){return 'M'+median.map(p=>p[0]+' '+p[1]).join(' L');}
+function modelSvg(){const defs=data.medians.map((m,i)=>'<clipPath id="hsk-writing-model-clip-'+i+'"><path class="hsk-writing-model-reveal" d="'+medianPath(m||[])+'"/></clipPath>').join(''),paths=data.strokes.map((d,i)=>'<path class="hsk-writing-model-stroke" d="'+d+'" clip-path="url(#hsk-writing-model-clip-'+i+')"/>').join('');return tianzige(paths,'hsk-writing-model-grid-clip','Chữ mẫu '+activeChar,defs);}
+function stopModel(){modelRun++;if(modelTimer){clearInterval(modelTimer);modelTimer=null;}}
+// Replays the stroke order on a loop. Every frame recomputes the schedule from the elapsed time,
+// so the reveal stays correct even when a frame is dropped; each stroke is written along its median
+// and its clip is dropped once complete so the finished glyph keeps full weight.
 function playModel(){
  stopModel();
  if(!data||!data.strokes.length)return;
- const total=data.strokes.length,step=Math.max(140,Math.min(600,Math.round(1200/total)));
- let shown=0;
- const tick=()=>{shown=shown<total?shown+1:1;el.model.innerHTML=modelSvg(shown);modelTimer=setTimeout(tick,shown<total?step:1500);};
- tick();
+ const run=modelRun,total=data.strokes.length;
+ const strokeMs=Math.max(220,Math.min(420,Math.round(1400/total))),gapMs=70,holdMs=1500;
+ const cycle=total*(strokeMs+gapMs)+holdMs;
+ el.model.innerHTML=modelSvg();
+ const clips=[...el.model.querySelectorAll('.hsk-writing-model-reveal')],glyphs=[...el.model.querySelectorAll('.hsk-writing-model-stroke')];
+ clips.forEach(node=>{const length=typeof node.getTotalLength==='function'?node.getTotalLength():0;node.style.strokeDasharray=String(length||1);node.style.strokeDashoffset=String(length||1);node.dataset.length=String(length||1);});
+ const started=performance.now();
+ modelTimer=setInterval(()=>{
+  if(run!==modelRun){clearInterval(modelTimer);modelTimer=null;return;}
+  const elapsed=performance.now()-started;
+  if(elapsed>=cycle){clearInterval(modelTimer);modelTimer=null;playModel();return;}
+  clips.forEach((node,index)=>{
+   const local=elapsed-index*(strokeMs+gapMs);
+   const progress=local<=0?0:Math.min(1,local/strokeMs);
+   node.style.strokeDashoffset=String(parseFloat(node.dataset.length)*(1-progress));
+   if(progress>=1)glyphs[index].removeAttribute('clip-path');
+  });
+ },16);
 }
 // Both squares are the same square: size them from the real dialog height so the pair plus the header
 // and controls always fit one screen instead of being clipped by the dialog.
