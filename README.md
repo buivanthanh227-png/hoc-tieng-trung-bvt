@@ -60,6 +60,14 @@ Dự án được xây dựng từ góc nhìn của một người đang học t
 - Xem nhóm ngữ pháp và các câu ví dụ.
 - Chuyển cấu trúc đang xem sang AI chat để yêu cầu giải thích cách sử dụng.
 
+
+**1.4 LUYỆN VIẾT HÁN TỰ THEO TỪNG NÉT**
+- Chọn cấp độ HSK 1–9 để duyệt danh sách từ vựng.
+- Danh sách hiển thị 20 từ mỗi trang, bố trí 4 hàng × 5 cột; có nút chuyển trang trước/sau.
+- Chọn từ rồi chọn chữ Hán để mở bài luyện viết trên giấy ô ly.
+- Mẫu nét sử dụng trực tiếp đường nét gốc của bộ dữ liệu Hanzi Writer, giữ đúng hình dáng và hướng chữ.
+- Bài luyện tích lũy: ô thứ nhất viết nét 1; ô thứ hai viết lại nét 1–2; các ô tiếp theo tiếp tục tăng dần đến hết chữ.
+
 ### Menu 18 — Giáo trình HSK 3.0
 
 Menu 18 hiện được tích hợp trong ứng dụng chính, không phải một website độc lập.
