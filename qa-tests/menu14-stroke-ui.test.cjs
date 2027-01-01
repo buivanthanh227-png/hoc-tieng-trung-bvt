@@ -28,8 +28,8 @@ test('HSK word picker shows 20 words per page in a five-column grid', () => {
 test('Menu 1.4 renders Hanzi Y-up stroke data upright and maps finger input to the same coordinates', () => {
   const js = read('menu14-stroke-ui.js');
   assert.ok(js.includes('data.strokes.slice(0,practiceStage+1)'));
-  assert.ok(js.includes('translate(0 1024) scale(1 -1)'));
-  assert.match(js, /y:1024-Math\.max\(27,Math\.min\(997,\(ev\.clientY-r\.top\)\/r\.height\*1024\)\)/);
+  assert.ok(js.includes('translate(61 61) scale(.88) translate(0 1024) scale(1 -1)'));
+  assert.ok(js.includes('y:1024-Math.max(0,Math.min(1024,(sy-61)/.88))'));
   assert.ok(js.includes('p.y.toFixed(1)'));
   assert.ok(js.includes("scale(1 -1)\">'+paths+'</g></svg>"));
 });
@@ -46,10 +46,10 @@ test('Each HSK word tile numbers its visible position from 1 to 20 in red before
 test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const html = read('index.html');
   const sw = read('sw.js');
-  const version = 'menu14-ui-v6-mobile-clip-20270101b';
+  const version = 'menu14-ui-v7-inset-touch-20270101c';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-mobile-clip-20270101b'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-inset-touch-20270101c'));
 });
 
 
@@ -68,4 +68,18 @@ test('Menu 1.4 clips sample and user strokes to the inside of each Tianzige cell
   assert.equal(js.split('clip-path="url(#menu14-grid-clip)"').length - 1, 2);
   assert.ok(js.includes('<rect x="27" y="27" width="970" height="970"/>'));
   assert.ok(js.includes('Math.max(27,Math.min(997,'));
+});
+
+
+test('Menu 1.4 mobile word list keeps all four rows tappable', () => {
+  const html = read('index.html');
+  assert.ok(html.includes('.menu14-results{max-height:none;overflow:visible;grid-template-rows:repeat(4,minmax(56px,auto));touch-action:pan-y}'));
+  assert.ok(html.includes('.menu14-result{touch-action:pan-y;position:relative;z-index:1}'));
+});
+
+test('Menu 1.4 scales glyphs inward and inversely maps touch coordinates', () => {
+  const js = read('menu14-stroke-ui.js');
+  assert.equal(js.split('translate(61 61) scale(.88) translate(0 1024) scale(1 -1)').length - 1, 2);
+  assert.ok(js.includes('(sx-61)/.88'));
+  assert.ok(js.includes('(sy-61)/.88'));
 });
