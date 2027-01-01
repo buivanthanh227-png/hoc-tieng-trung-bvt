@@ -1,0 +1,2154 @@
+{
+  "label": "before",
+  "engine": "chromium",
+  "truth": {
+    "人": {
+      "file": 2,
+      "index": 2,
+      "medians": [
+        [
+          [
+            483,
+            736
+          ],
+          [
+            508,
+            702
+          ],
+          [
+            511,
+            678
+          ],
+          [
+            473,
+            552
+          ],
+          [
+            408,
+            416
+          ],
+          [
+            328,
+            303
+          ],
+          [
+            271,
+            244
+          ],
+          [
+            144,
+            139
+          ],
+          [
+            72,
+            95
+          ]
+        ],
+        [
+          [
+            474,
+            477
+          ],
+          [
+            477,
+            459
+          ],
+          [
+            490,
+            439
+          ],
+          [
+            571,
+            333
+          ],
+          [
+            691,
+            200
+          ],
+          [
+            753,
+            145
+          ],
+          [
+            798,
+            119
+          ],
+          [
+            986,
+            90
+          ]
+        ]
+      ]
+    },
+    "口": {
+      "file": 3,
+      "index": 3,
+      "medians": [
+        [
+          [
+            229,
+            584
+          ],
+          [
+            272,
+            548
+          ],
+          [
+            287,
+            517
+          ],
+          [
+            330,
+            203
+          ],
+          [
+            348,
+            152
+          ]
+        ],
+        [
+          [
+            304,
+            569
+          ],
+          [
+            333,
+            552
+          ],
+          [
+            488,
+            574
+          ],
+          [
+            663,
+            608
+          ],
+          [
+            700,
+            607
+          ],
+          [
+            720,
+            598
+          ],
+          [
+            759,
+            559
+          ],
+          [
+            758,
+            552
+          ],
+          [
+            694,
+            295
+          ],
+          [
+            661,
+            273
+          ]
+        ],
+        [
+          [
+            369,
+            185
+          ],
+          [
+            394,
+            203
+          ],
+          [
+            651,
+            238
+          ],
+          [
+            710,
+            236
+          ],
+          [
+            744,
+            224
+          ]
+        ]
+      ]
+    },
+    "大": {
+      "file": 3,
+      "index": 3,
+      "medians": [
+        [
+          [
+            210,
+            458
+          ],
+          [
+            268,
+            453
+          ],
+          [
+            514,
+            503
+          ],
+          [
+            719,
+            534
+          ],
+          [
+            770,
+            529
+          ],
+          [
+            810,
+            517
+          ]
+        ],
+        [
+          [
+            416,
+            810
+          ],
+          [
+            444,
+            799
+          ],
+          [
+            482,
+            759
+          ],
+          [
+            469,
+            518
+          ],
+          [
+            448,
+            394
+          ],
+          [
+            426,
+            320
+          ],
+          [
+            386,
+            231
+          ],
+          [
+            361,
+            196
+          ],
+          [
+            307,
+            140
+          ],
+          [
+            202,
+            67
+          ],
+          [
+            138,
+            41
+          ]
+        ],
+        [
+          [
+            486,
+            430
+          ],
+          [
+            500,
+            393
+          ],
+          [
+            576,
+            284
+          ],
+          [
+            660,
+            182
+          ],
+          [
+            722,
+            118
+          ],
+          [
+            774,
+            77
+          ],
+          [
+            953,
+            42
+          ]
+        ]
+      ]
+    },
+    "学": {
+      "file": 8,
+      "index": 8,
+      "medians": [
+        [
+          [
+            296,
+            725
+          ],
+          [
+            307,
+            710
+          ],
+          [
+            358,
+            671
+          ],
+          [
+            381,
+            628
+          ]
+        ],
+        [
+          [
+            447,
+            782
+          ],
+          [
+            500,
+            728
+          ],
+          [
+            518,
+            686
+          ]
+        ],
+        [
+          [
+            690,
+            808
+          ],
+          [
+            712,
+            774
+          ],
+          [
+            619,
+            668
+          ],
+          [
+            590,
+            643
+          ]
+        ],
+        [
+          [
+            212,
+            568
+          ],
+          [
+            221,
+            546
+          ],
+          [
+            220,
+            525
+          ],
+          [
+            175,
+            444
+          ],
+          [
+            171,
+            391
+          ]
+        ],
+        [
+          [
+            245,
+            544
+          ],
+          [
+            279,
+            532
+          ],
+          [
+            586,
+            582
+          ],
+          [
+            759,
+            597
+          ],
+          [
+            800,
+            586
+          ],
+          [
+            821,
+            553
+          ],
+          [
+            730,
+            469
+          ]
+        ],
+        [
+          [
+            334,
+            430
+          ],
+          [
+            355,
+            420
+          ],
+          [
+            383,
+            417
+          ],
+          [
+            557,
+            471
+          ],
+          [
+            593,
+            467
+          ],
+          [
+            617,
+            442
+          ],
+          [
+            615,
+            437
+          ],
+          [
+            577,
+            388
+          ],
+          [
+            514,
+            326
+          ]
+        ],
+        [
+          [
+            491,
+            326
+          ],
+          [
+            514,
+            296
+          ],
+          [
+            534,
+            237
+          ],
+          [
+            540,
+            136
+          ],
+          [
+            528,
+            53
+          ],
+          [
+            504,
+            17
+          ],
+          [
+            396,
+            71
+          ]
+        ],
+        [
+          [
+            168,
+            251
+          ],
+          [
+            231,
+            233
+          ],
+          [
+            449,
+            265
+          ],
+          [
+            815,
+            296
+          ],
+          [
+            896,
+            268
+          ]
+        ]
+      ]
+    },
+    "好": {
+      "file": 6,
+      "index": 6,
+      "medians": [
+        [
+          [
+            282,
+            788
+          ],
+          [
+            307,
+            769
+          ],
+          [
+            327,
+            733
+          ],
+          [
+            264,
+            465
+          ],
+          [
+            216,
+            321
+          ],
+          [
+            235,
+            298
+          ],
+          [
+            386,
+            194
+          ],
+          [
+            411,
+            166
+          ],
+          [
+            424,
+            133
+          ]
+        ],
+        [
+          [
+            390,
+            556
+          ],
+          [
+            417,
+            530
+          ],
+          [
+            424,
+            516
+          ],
+          [
+            422,
+            504
+          ],
+          [
+            387,
+            361
+          ],
+          [
+            338,
+            255
+          ],
+          [
+            304,
+            207
+          ],
+          [
+            260,
+            165
+          ],
+          [
+            206,
+            127
+          ],
+          [
+            137,
+            97
+          ]
+        ],
+        [
+          [
+            59,
+            457
+          ],
+          [
+            107,
+            434
+          ],
+          [
+            373,
+            491
+          ],
+          [
+            380,
+            501
+          ]
+        ],
+        [
+          [
+            493,
+            656
+          ],
+          [
+            517,
+            646
+          ],
+          [
+            550,
+            644
+          ],
+          [
+            680,
+            692
+          ],
+          [
+            706,
+            699
+          ],
+          [
+            743,
+            696
+          ],
+          [
+            771,
+            669
+          ],
+          [
+            765,
+            657
+          ],
+          [
+            677,
+            546
+          ],
+          [
+            674,
+            535
+          ],
+          [
+            663,
+            536
+          ]
+        ],
+        [
+          [
+            613,
+            530
+          ],
+          [
+            637,
+            519
+          ],
+          [
+            659,
+            499
+          ],
+          [
+            674,
+            474
+          ],
+          [
+            687,
+            432
+          ],
+          [
+            711,
+            289
+          ],
+          [
+            709,
+            166
+          ],
+          [
+            692,
+            92
+          ],
+          [
+            672,
+            59
+          ],
+          [
+            648,
+            41
+          ],
+          [
+            551,
+            85
+          ]
+        ],
+        [
+          [
+            449,
+            384
+          ],
+          [
+            504,
+            377
+          ],
+          [
+            860,
+            427
+          ],
+          [
+            906,
+            426
+          ],
+          [
+            960,
+            412
+          ]
+        ]
+      ]
+    },
+    "你": {
+      "file": 7,
+      "index": 7,
+      "medians": [
+        [
+          [
+            317,
+            812
+          ],
+          [
+            342,
+            786
+          ],
+          [
+            353,
+            759
+          ],
+          [
+            303,
+            663
+          ],
+          [
+            249,
+            577
+          ],
+          [
+            181,
+            485
+          ],
+          [
+            93,
+            386
+          ],
+          [
+            68,
+            367
+          ]
+        ],
+        [
+          [
+            273,
+            558
+          ],
+          [
+            274,
+            525
+          ],
+          [
+            285,
+            495
+          ],
+          [
+            284,
+            441
+          ],
+          [
+            273,
+            243
+          ],
+          [
+            256,
+            123
+          ],
+          [
+            260,
+            41
+          ]
+        ],
+        [
+          [
+            556,
+            828
+          ],
+          [
+            574,
+            817
+          ],
+          [
+            595,
+            783
+          ],
+          [
+            584,
+            746
+          ],
+          [
+            539,
+            640
+          ],
+          [
+            481,
+            531
+          ],
+          [
+            428,
+            453
+          ],
+          [
+            406,
+            431
+          ]
+        ],
+        [
+          [
+            513,
+            532
+          ],
+          [
+            704,
+            585
+          ],
+          [
+            796,
+            597
+          ],
+          [
+            813,
+            585
+          ],
+          [
+            827,
+            563
+          ],
+          [
+            798,
+            519
+          ],
+          [
+            746,
+            460
+          ]
+        ],
+        [
+          [
+            586,
+            463
+          ],
+          [
+            615,
+            438
+          ],
+          [
+            632,
+            412
+          ],
+          [
+            627,
+            73
+          ],
+          [
+            616,
+            41
+          ],
+          [
+            604,
+            30
+          ],
+          [
+            558,
+            47
+          ],
+          [
+            490,
+            85
+          ]
+        ],
+        [
+          [
+            455,
+            316
+          ],
+          [
+            437,
+            243
+          ],
+          [
+            397,
+            151
+          ]
+        ],
+        [
+          [
+            742,
+            326
+          ],
+          [
+            812,
+            265
+          ],
+          [
+            856,
+            216
+          ],
+          [
+            871,
+            190
+          ],
+          [
+            878,
+            154
+          ]
+        ]
+      ]
+    }
+  },
+  "viewportResults": {
+    "iphone": {
+      "人": {
+        "loadMs": 291,
+        "stepStatus": "人 · 2 nét · Chưa phát nét nào",
+        "uiStrokeCount": 2,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 2 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 236,
+          "charH": 187,
+          "offsetLeft": 28,
+          "offsetTop": 31,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/2",
+          "Nét 2/2"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "人 · Nét 1/2",
+        "prevEnabledAfterPrev": false,
+        "playAllStatus": "人 · Đang phát toàn bộ 2 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 122,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 2,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 1 nét.",
+          "Hoàn thành chữ 人! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 311,
+          "charH": 493,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 2
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+      },
+      "口": {
+        "loadMs": 1143,
+        "stepStatus": "口 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 156,
+          "charH": 134,
+          "offsetLeft": 48,
+          "offsetTop": 74,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "口 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "口 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 165,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 口! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 253,
+          "charH": 484,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+      },
+      "大": {
+        "loadMs": 1144,
+        "stepStatus": "大 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 217,
+          "charH": 208,
+          "offsetLeft": 37,
+          "offsetTop": 23,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "大 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "大 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 164,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 大! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 303,
+          "charH": 506,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+      },
+      "学": {
+        "loadMs": 1142,
+        "stepStatus": "学 · 8 nét · Chưa phát nét nào",
+        "uiStrokeCount": 8,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 8 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 212,
+          "charH": 226,
+          "offsetLeft": 28,
+          "offsetTop": 11,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/8",
+          "Nét 2/8",
+          "Nét 3/8",
+          "Nét 4/8",
+          "Nét 5/8",
+          "Nét 6/8",
+          "Nét 7/8",
+          "Nét 8/8"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "学 · Nét 7/8",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "学 · Đang phát toàn bộ 8 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 362,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 8,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 7 nét.",
+          "Chính xác nét 2. Còn 6 nét.",
+          "Chính xác nét 3. Còn 5 nét.",
+          "Chính xác nét 4. Còn 4 nét.",
+          "Chính xác nét 5. Còn 3 nét.",
+          "Chính xác nét 6. Còn 2 nét.",
+          "Chính xác nét 7. Còn 1 nét.",
+          "Hoàn thành chữ 学! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 288,
+          "charH": 512,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 8
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+      },
+      "好": {
+        "loadMs": 1143,
+        "stepStatus": "好 · 6 nét · Chưa phát nét nào",
+        "uiStrokeCount": 6,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一（二级）（四级） · 6 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 256,
+          "charH": 208,
+          "offsetLeft": 1,
+          "offsetTop": 22,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/6",
+          "Nét 2/6",
+          "Nét 3/6",
+          "Nét 4/6",
+          "Nét 5/6",
+          "Nét 6/6"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "好 · Nét 5/6",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "好 · Đang phát toàn bộ 6 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 290,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 6,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 5 nét.",
+          "Chính xác nét 2. Còn 4 nét.",
+          "Chính xác nét 3. Còn 3 nét.",
+          "Chính xác nét 4. Còn 2 nét.",
+          "Chính xác nét 5. Còn 1 nét.",
+          "Hoàn thành chữ 好! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 305,
+          "charH": 506,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 6
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+      },
+      "你": {
+        "loadMs": 1144,
+        "stepStatus": "你 · 7 nét · Chưa phát nét nào",
+        "uiStrokeCount": 7,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 7 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 294,
+          "charW": 209,
+          "charH": 220,
+          "offsetLeft": 27,
+          "offsetTop": 13,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/7",
+          "Nét 2/7",
+          "Nét 3/7",
+          "Nét 4/7",
+          "Nét 5/7",
+          "Nét 6/7",
+          "Nét 7/7"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "你 · Nét 6/7",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "你 · Đang phát toàn bộ 7 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 332,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 7,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 6 nét.",
+          "Chính xác nét 2. Còn 5 nét.",
+          "Chính xác nét 3. Còn 4 nét.",
+          "Chính xác nét 4. Còn 3 nét.",
+          "Chính xác nét 5. Còn 2 nét.",
+          "Chính xác nét 6. Còn 1 nét.",
+          "Hoàn thành chữ 你! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 294,
+          "charW": 283,
+          "charH": 509,
+          "offsetLeft": -48,
+          "offsetTop": -275,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 7
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+      },
+      "_strokeDataRequestsForRen": {
+        "total": 1,
+        "refetchedOnSecondLoad": false
+      },
+      "_pageErrors": [],
+      "_consoleErrors": [],
+      "_httpErrors": [],
+      "_failedRequests": []
+    },
+    "tablet": {
+      "人": {
+        "loadMs": 280,
+        "stepStatus": "人 · 2 nét · Chưa phát nét nào",
+        "uiStrokeCount": 2,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 2 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 141,
+          "charH": 112,
+          "offsetLeft": 20,
+          "offsetTop": 22,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/2",
+          "Nét 2/2"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "人 · Nét 1/2",
+        "prevEnabledAfterPrev": false,
+        "playAllStatus": "人 · Đang phát toàn bộ 2 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 122,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 2,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 1 nét.",
+          "Hoàn thành chữ 人! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 696,
+          "charH": 562,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 2
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+      },
+      "口": {
+        "loadMs": 323,
+        "stepStatus": "口 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 94,
+          "charH": 80,
+          "offsetLeft": 32,
+          "offsetTop": 48,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "口 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "口 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 164,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 口! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 661,
+          "charH": 557,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+      },
+      "大": {
+        "loadMs": 309,
+        "stepStatus": "大 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 130,
+          "charH": 124,
+          "offsetLeft": 26,
+          "offsetTop": 17,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "大 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "大 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 164,
+          "p95": 16.8,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 大! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 691,
+          "charH": 570,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+      },
+      "学": {
+        "loadMs": 277,
+        "stepStatus": "学 · 8 nét · Chưa phát nét nào",
+        "uiStrokeCount": 8,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 8 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 127,
+          "charH": 135,
+          "offsetLeft": 20,
+          "offsetTop": 10,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/8",
+          "Nét 2/8",
+          "Nét 3/8",
+          "Nét 4/8",
+          "Nét 5/8",
+          "Nét 6/8",
+          "Nét 7/8",
+          "Nét 8/8"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "学 · Nét 7/8",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "学 · Đang phát toàn bộ 8 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 362,
+          "p95": 16.8,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 8,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 7 nét.",
+          "Chính xác nét 2. Còn 6 nét.",
+          "Chính xác nét 3. Còn 5 nét.",
+          "Chính xác nét 4. Còn 4 nét.",
+          "Chính xác nét 5. Còn 3 nét.",
+          "Chính xác nét 6. Còn 2 nét.",
+          "Chính xác nét 7. Còn 1 nét.",
+          "Hoàn thành chữ 学! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 682,
+          "charH": 574,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 8
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+      },
+      "好": {
+        "loadMs": 311,
+        "stepStatus": "好 · 6 nét · Chưa phát nét nào",
+        "uiStrokeCount": 6,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一（二级）（四级） · 6 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 153,
+          "charH": 125,
+          "offsetLeft": 4,
+          "offsetTop": 17,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/6",
+          "Nét 2/6",
+          "Nét 3/6",
+          "Nét 4/6",
+          "Nét 5/6",
+          "Nét 6/6"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "好 · Nét 5/6",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "好 · Đang phát toàn bộ 6 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 290,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 6,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 5 nét.",
+          "Chính xác nét 2. Còn 4 nét.",
+          "Chính xác nét 3. Còn 3 nét.",
+          "Chính xác nét 4. Còn 2 nét.",
+          "Chính xác nét 5. Còn 1 nét.",
+          "Hoàn thành chữ 好! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 692,
+          "charH": 570,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 6
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+      },
+      "你": {
+        "loadMs": 310,
+        "stepStatus": "你 · 7 nét · Chưa phát nét nào",
+        "uiStrokeCount": 7,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 7 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 175,
+          "charW": 125,
+          "charH": 132,
+          "offsetLeft": 19,
+          "offsetTop": 11,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/7",
+          "Nét 2/7",
+          "Nét 3/7",
+          "Nét 4/7",
+          "Nét 5/7",
+          "Nét 6/7",
+          "Nét 7/7"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "你 · Nét 6/7",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "你 · Đang phát toàn bộ 7 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 332,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 7,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 6 nét.",
+          "Chính xác nét 2. Còn 5 nét.",
+          "Chính xác nét 3. Còn 4 nét.",
+          "Chính xác nét 4. Còn 3 nét.",
+          "Chính xác nét 5. Còn 2 nét.",
+          "Chính xác nét 6. Còn 1 nét.",
+          "Hoàn thành chữ 你! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 175,
+          "charW": 679,
+          "charH": 572,
+          "offsetLeft": -535,
+          "offsetTop": -429,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 7
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+      },
+      "_strokeDataRequestsForRen": {
+        "total": 1,
+        "refetchedOnSecondLoad": false
+      },
+      "_pageErrors": [],
+      "_consoleErrors": [],
+      "_httpErrors": [],
+      "_failedRequests": []
+    },
+    "desktop": {
+      "人": {
+        "loadMs": 276,
+        "stepStatus": "人 · 2 nét · Chưa phát nét nào",
+        "uiStrokeCount": 2,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 2 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 236,
+          "charH": 187,
+          "offsetLeft": 28,
+          "offsetTop": 31,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/2",
+          "Nét 2/2"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "人 · Nét 1/2",
+        "prevEnabledAfterPrev": false,
+        "playAllStatus": "人 · Đang phát toàn bộ 2 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 122,
+          "p95": 16.8,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 2,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 1 nét.",
+          "Hoàn thành chữ 人! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1112,
+          "charH": 373,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 2
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 人! Số lần viết sai: 0."
+      },
+      "口": {
+        "loadMs": 388,
+        "stepStatus": "口 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 156,
+          "charH": 134,
+          "offsetLeft": 48,
+          "offsetTop": 74,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "口 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "口 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 164,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 口! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1053,
+          "charH": 363,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 口! Số lần viết sai: 0."
+      },
+      "大": {
+        "loadMs": 360,
+        "stepStatus": "大 · 3 nét · Chưa phát nét nào",
+        "uiStrokeCount": 3,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 3 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 217,
+          "charH": 208,
+          "offsetLeft": 37,
+          "offsetTop": 23,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/3",
+          "Nét 2/3",
+          "Nét 3/3"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "大 · Nét 2/3",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "大 · Đang phát toàn bộ 3 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 164,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 3,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 2 nét.",
+          "Chính xác nét 2. Còn 1 nét.",
+          "Hoàn thành chữ 大! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1103,
+          "charH": 385,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 3
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 大! Số lần viết sai: 0."
+      },
+      "学": {
+        "loadMs": 361,
+        "stepStatus": "学 · 8 nét · Chưa phát nét nào",
+        "uiStrokeCount": 8,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 8 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 212,
+          "charH": 226,
+          "offsetLeft": 28,
+          "offsetTop": 11,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/8",
+          "Nét 2/8",
+          "Nét 3/8",
+          "Nét 4/8",
+          "Nét 5/8",
+          "Nét 6/8",
+          "Nét 7/8",
+          "Nét 8/8"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "学 · Nét 7/8",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "学 · Đang phát toàn bộ 8 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 362,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 8,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 7 nét.",
+          "Chính xác nét 2. Còn 6 nét.",
+          "Chính xác nét 3. Còn 5 nét.",
+          "Chính xác nét 4. Còn 4 nét.",
+          "Chính xác nét 5. Còn 3 nét.",
+          "Chính xác nét 6. Còn 2 nét.",
+          "Chính xác nét 7. Còn 1 nét.",
+          "Hoàn thành chữ 学! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1089,
+          "charH": 392,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 8
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 学! Số lần viết sai: 0."
+      },
+      "好": {
+        "loadMs": 360,
+        "stepStatus": "好 · 6 nét · Chưa phát nét nào",
+        "uiStrokeCount": 6,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一（二级）（四级） · 6 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 256,
+          "charH": 208,
+          "offsetLeft": 1,
+          "offsetTop": 22,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/6",
+          "Nét 2/6",
+          "Nét 3/6",
+          "Nét 4/6",
+          "Nét 5/6",
+          "Nét 6/6"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "好 · Nét 5/6",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "好 · Đang phát toàn bộ 6 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 290,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 6,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 5 nét.",
+          "Chính xác nét 2. Còn 4 nét.",
+          "Chính xác nét 3. Còn 3 nét.",
+          "Chính xác nét 4. Còn 2 nét.",
+          "Chính xác nét 5. Còn 1 nét.",
+          "Hoàn thành chữ 好! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1105,
+          "charH": 385,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 6
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 好! Số lần viết sai: 0."
+      },
+      "你": {
+        "loadMs": 359,
+        "stepStatus": "你 · 7 nét · Chưa phát nét nào",
+        "uiStrokeCount": 7,
+        "strokeCountMatchesData": true,
+        "meta": "HSK 一 · 7 nét theo chỉ mục",
+        "modelClipping": {
+          "stageW": 459,
+          "charW": 209,
+          "charH": 220,
+          "offsetLeft": 27,
+          "offsetTop": 13,
+          "clipped": false
+        },
+        "buttonsEnabledAfterLoad": {
+          "play": true,
+          "next": true,
+          "prev": true,
+          "startQuiz": true
+        },
+        "nextSequence": [
+          "Nét 1/7",
+          "Nét 2/7",
+          "Nét 3/7",
+          "Nét 4/7",
+          "Nét 5/7",
+          "Nét 6/7",
+          "Nét 7/7"
+        ],
+        "nextDisabledAtEnd": true,
+        "afterPrev": "你 · Nét 6/7",
+        "prevEnabledAfterPrev": true,
+        "playAllStatus": "你 · Đang phát toàn bộ 7 nét theo thứ tự.",
+        "framesDuringPlayAll": {
+          "frames": 332,
+          "p95": 16.7,
+          "max": 16.8,
+          "over50ms": 0
+        },
+        "visibleStrokesAfterPlayAll": 7,
+        "quizStartStatus": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+        "quizStatusStartText": "↻ Bắt đầu lại",
+        "wrong1": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "wrong2": "Chưa đúng nét 1. Thử lại theo hướng dẫn.",
+        "hintVisibleAfter2Misses": true,
+        "correctSequence": [
+          "Chính xác nét 1. Còn 6 nét.",
+          "Chính xác nét 2. Còn 5 nét.",
+          "Chính xác nét 3. Còn 4 nét.",
+          "Chính xác nét 4. Còn 3 nét.",
+          "Chính xác nét 5. Còn 2 nét.",
+          "Chính xác nét 6. Còn 1 nét.",
+          "Hoàn thành chữ 你! Số lần viết sai: 2."
+        ],
+        "completed": true,
+        "quizClipping": {
+          "stageW": 459,
+          "charW": 1084,
+          "charH": 388,
+          "offsetLeft": -849,
+          "offsetTop": -155,
+          "clipped": true
+        },
+        "replayButtonText": "↻ Luyện lại",
+        "afterReplayClick": {
+          "status": "Bắt đầu viết nét đầu tiên bằng ngón tay hoặc bút cảm ứng.",
+          "button": "↻ Bắt đầu lại",
+          "strokesVisible": 7
+        },
+        "replayCompleted": true,
+        "replayFinalStatus": "Hoàn thành chữ 你! Số lần viết sai: 0."
+      },
+      "_strokeDataRequestsForRen": {
+        "total": 1,
+        "refetchedOnSecondLoad": false
+      },
+      "_pageErrors": [],
+      "_consoleErrors": [],
+      "_httpErrors": [],
+      "_failedRequests": []
+    }
+  }
+}
