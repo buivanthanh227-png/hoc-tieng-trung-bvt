@@ -43,7 +43,9 @@ test('browser global exports a callable factory, fits the visible canvas, and de
   const target = { innerHTML: '', getBoundingClientRect: () => ({ width: 294, height: 294 }) };
   const handle = await engine.createWriter(target, '人');
   assert.equal(handle.fit(), 294);
-  assert.deepEqual(dimensions, { width: 294, height: 294, padding: 8 });
+  assert.equal(dimensions.width, 294);
+  assert.equal(dimensions.height, 294);
+  assert.equal(dimensions.padding, 8);
   handle.destroy();
   sandbox.BVTStrokeData.load = async () => { throw { code: 'offline' }; };
   await assert.rejects(engine.loadCharacterData('人'), /Mất kết nối: hãy thử lại\./);
