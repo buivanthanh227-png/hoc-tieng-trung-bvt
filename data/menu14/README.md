@@ -1,4 +1,4 @@
-# Menu 1.4 – HSK stroke data
+# HSK stroke data
 
 Generated index: `hsk-stroke-index.v1.json`.
 

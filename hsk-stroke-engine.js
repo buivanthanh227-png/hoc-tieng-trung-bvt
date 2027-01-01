@@ -1,8 +1,8 @@
-/* BVT Menu 1.4 stroke engine — reuses the canonical Hanzi Writer data and renderer. */
+/* BVT HSK stroke engine — reuses the canonical Hanzi Writer data and renderer. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else root.BVTMenu14StrokeEngine = factory;
-})(typeof globalThis !== 'undefined' ? globalThis : this, function createBVTMenu14StrokeEngine(root, config) {
+  else root.BVTHSKStrokeEngine = factory;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function createBVTHSKStrokeEngine(root, config) {
   'use strict';
   root = root || (typeof globalThis !== 'undefined' ? globalThis : {});
   const options = Object.assign({
@@ -23,23 +23,23 @@
   }
   function validateIndex(payload) {
     if (!payload || payload.schemaVersion !== 1 || !Array.isArray(payload.words) || !Array.isArray(payload.characters)) {
-      throw new Error('Menu 1.4 stroke index has an unsupported format.');
+      throw new Error('HSK stroke index has an unsupported format.');
     }
     if (payload.coverage && (payload.coverage.missingHanzi !== 0 || payload.coverage.invalidHanzi !== 0)) {
-      throw new Error('Menu 1.4 stroke index reports missing or invalid Hanzi.');
+      throw new Error('HSK stroke index reports missing or invalid Hanzi.');
     }
     const chars = new Map();
     payload.characters.forEach(row => {
       if (!row || !row.char || !row.dataFile || !Number.isInteger(row.strokeCount) || row.strokeCount < 1) {
-        throw new Error('Menu 1.4 stroke index contains an invalid character entry.');
+        throw new Error('HSK stroke index contains an invalid character entry.');
       }
-      if (chars.has(row.char)) throw new Error('Duplicate Hanzi in Menu 1.4 stroke index: ' + row.char);
+      if (chars.has(row.char)) throw new Error('Duplicate Hanzi in HSK stroke index: ' + row.char);
       chars.set(row.char, row);
     });
     const ids = new Map(), words = new Map();
     payload.words.forEach(row => {
       if (!row || row.id == null || typeof row.word !== 'string' || !extractHanzi(row.word).length) {
-        throw new Error('Menu 1.4 stroke index contains an invalid word entry.');
+        throw new Error('HSK stroke index contains an invalid word entry.');
       }
       ids.set(String(row.id), row);
       if (!words.has(row.word)) words.set(row.word, row);
@@ -51,9 +51,9 @@
     if (force) { indexPromise = null; index = null; wordById = new Map(); wordByText = new Map(); characterByText = new Map(); }
     if (index) return index;
     if (indexPromise) return indexPromise;
-    if (typeof options.fetch !== 'function') throw new Error('Fetch is unavailable; cannot load Menu 1.4 stroke index.');
+    if (typeof options.fetch !== 'function') throw new Error('Fetch is unavailable; cannot load HSK stroke index.');
     indexPromise = options.fetch(options.indexUrl, { cache: 'no-cache' }).then(response => {
-      if (!response || !response.ok) throw new Error('Cannot load Menu 1.4 stroke index (' + (response && response.status || 'network') + ').');
+      if (!response || !response.ok) throw new Error('Cannot load HSK stroke index (' + (response && response.status || 'network') + ').');
       return response.json();
     }).then(validateIndex).catch(error => { indexPromise = null; throw error; });
     return indexPromise;

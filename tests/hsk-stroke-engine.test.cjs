@@ -1,6 +1,6 @@
 'use strict';
 const assert = require('node:assert/strict');
-const factory = require('../menu14-stroke-engine.js');
+const factory = require('../hsk-stroke-engine.js');
 (async () => {
   let fetchCount = 0, createCount = 0, loadedData = null, quizOptions = null, played = 0, replayed = 0;
   const data = { strokes: ['M 0 0 L 1 1'], medians: [[[0, 0], [1, 1]]] };

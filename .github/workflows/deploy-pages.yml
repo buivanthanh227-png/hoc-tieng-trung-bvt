@@ -38,7 +38,7 @@ jobs:
       - name: Stroke data regression
         run: |
           node --check stroke-data-loader.js
-          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs qa-tests/menu11-stroke-picker.test.cjs qa-tests/menu14-stroke-ui.test.cjs qa-tests/sw.test.cjs
+          node --test qa-tests/stroke-data-integrity.test.cjs qa-tests/stroke-data-loader.test.cjs qa-tests/menu11-stroke-picker.test.cjs qa-tests/hsk-writing-modal.test.cjs qa-tests/sw.test.cjs
       - name: Package site
         run: |
           set -euo pipefail
@@ -47,7 +47,7 @@ jobs:
           cp manifest.webmanifest sw.js site/
           cp robots.txt sitemap.xml site/
           cp hsk-dictionary.js site/
-          cp stroke-data-loader.js menu14-stroke-engine.js menu14-stroke-ui.js site/
+          cp stroke-data-loader.js hsk-stroke-engine.js hsk-writing-modal.js site/
           cp LICENSES.txt site/
           cp vendor/hanzi-writer-3.5.0.min.js site/vendor/
           cp vendor/hanzi-writer-3.5.0.LICENSE.txt site/vendor/
@@ -86,8 +86,8 @@ jobs:
           test -f site/data/hsk2-course-lessons.json && echo "HSK 2 lesson data OK"
           for level in 3 4 5 6; do test -f "site/data/hsk${level}-course-lessons.json" && echo "HSK ${level} lesson data OK"; done
           test -f site/data/hsk7-9-course-lessons.json && echo "HSK 7-9 lesson data OK"
-          test -f site/menu14-stroke-engine.js && test -f site/menu14-stroke-ui.js && echo "Menu 1.4 scripts OK"
-          test -f site/data/menu14/hsk-stroke-index.v1.json && echo "Menu 1.4 HSK index OK"
+          test -f site/hsk-stroke-engine.js && test -f site/hsk-writing-modal.js && echo "HSK writing scripts OK"
+          test -f site/data/menu14/hsk-stroke-index.v1.json && echo "HSK stroke index OK"
           test -f site/data/hsk2-course-lessons.json && echo "HSK 2 lesson data OK"
           for level in 3 4 5 6; do test -f "site/data/hsk${level}-course-lessons.json" && echo "HSK ${level} lesson data OK"; done
           test -f site/data/hsk7-9-course-lessons.json && echo "HSK 7-9 lesson data OK"

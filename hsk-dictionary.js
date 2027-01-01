@@ -503,31 +503,13 @@
         writeBtn.setAttribute('aria-label', 'Luyện viết ' + hanzi);
         writeBtn.title = 'Luyện viết từng nét';
         writeBtn.addEventListener('click', async () => {
-          const api = win.BVTMenu14StrokeUI;
-          const strokeTool = doc.getElementById('menu14-stroke-tool');
-          const writingHost = doc.getElementById('hsk-writing-practice-host');
-          if (!api || typeof api.selectWord !== 'function' || !strokeTool || !writingHost) {
+          const api = win.BVTHSKWriting;
+          if (!api || typeof api.open !== 'function') {
             if (status) { status.hidden = false; status.textContent = 'Chức năng luyện viết đang tải. Hãy thử lại.'; }
             return;
           }
-          if (strokeTool.parentNode !== writingHost) writingHost.appendChild(strokeTool);
-          strokeTool.classList.add('hsk-embedded-writing');
-          strokeTool.hidden = false;
-          if (!strokeTool.dataset.hskCloseBound) {
-            const header = strokeTool.firstElementChild;
-            if (header) {
-              const close = doc.createElement('button');
-              close.type = 'button';
-              close.className = 'btn secondary tiny hsk-writing-close';
-              close.textContent = 'Đóng ×';
-              close.setAttribute('aria-label', 'Đóng khu vực luyện viết');
-              close.addEventListener('click', () => { strokeTool.hidden = true; });
-              header.appendChild(close);
-            }
-            strokeTool.dataset.hskCloseBound = 'true';
-          }
-          try { await api.selectWord({ word: hanzi, level: record.levelName || '' }); }
-          catch (_) { if (status) { status.hidden = false; status.textContent = 'Không mở được bài luyện viết. Hãy thử lại.'; } }
+          try { api.open({ word: hanzi, level: record.levelName || '' }); }
+          catch (_) { if (status) { status.hidden = false; status.textContent = 'Không mở được cửa sổ luyện viết. Hãy thử lại.'; } }
         });
         const askAiBtn = doc.createElement('button');
         askAiBtn.type = 'button';

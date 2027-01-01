@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'menu14-stroke-engine.js'), 'utf8');
+const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'hsk-stroke-engine.js'), 'utf8');
 
 test('browser global exports a callable factory, fits the visible canvas, and describes loader errors', async () => {
   const data = { strokes: ['M 0 0 L 1 1'], medians: [[[0, 0], [1, 1]]] };
@@ -36,9 +36,9 @@ test('browser global exports a callable factory, fits the visible canvas, and de
       })
     }
   };
-  vm.runInNewContext(SOURCE, sandbox, { filename: 'menu14-stroke-engine.js' });
-  assert.equal(typeof sandbox.BVTMenu14StrokeEngine, 'function', 'browser global must expose the factory, not an already-created object');
-  const engine = sandbox.BVTMenu14StrokeEngine();
+  vm.runInNewContext(SOURCE, sandbox, { filename: 'hsk-stroke-engine.js' });
+  assert.equal(typeof sandbox.BVTHSKStrokeEngine, 'function', 'browser global must expose the factory, not an already-created object');
+  const engine = sandbox.BVTHSKStrokeEngine();
   assert.equal((await engine.getCharacterInfo('人')).strokeCount, 1);
   const target = { innerHTML: '', getBoundingClientRect: () => ({ width: 294, height: 294 }) };
   const handle = await engine.createWriter(target, '人');

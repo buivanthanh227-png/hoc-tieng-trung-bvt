@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v9-inline-stroke-20270101b'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v10-writing-modal-20270101c'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -221,12 +221,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v9-inline-stroke-20270101b"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-inline-hsk-writing-20270101b'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101c'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v9-inline-stroke-20270101b/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -234,15 +234,15 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.match(runtime, /hsk-speak-button/);
   assert.match(runtime, /hsk-write-button/);
   assert.match(runtime, /speechSynthesis\.speak/);
-  assert.match(runtime, /BVTMenu14StrokeUI/);
+  assert.match(runtime, /BVTHSKWriting/);
   assert.match(runtime, /askAiBtn\.textContent = 'HỎI AI'/);
   assert.match(html, /\.hsk-word-actions\{[^}]*display:flex/);
   assert.match(html, /\.hsk-ask-ai-button\{/);
   assert.match(html, /\.hsk-speak-button/);
   assert.match(html, /\.hsk-write-button/);
-  assert.match(html, /hsk-writing-practice-host/);
-  assert.match(runtime, /writingHost\.appendChild\(strokeTool\)/);
-  assert.match(runtime, /strokeTool\.classList\.add\('hsk-embedded-writing'\)/);
+  assert.match(html, /id="hsk-writing-modal"/);
+  assert.match(runtime, /api\.open\(\{ word: hanzi, level: record\.levelName \|\| '' \}\)/);
+  assert.doesNotMatch(html, /menu1-tab-strokes|menu1-panel-strokes|menu14-stroke-tool/);
   assert.match(html, /\.hsk-speak-button,#panel-dict \.hsk-write-button,#panel-dict \.hsk-ask-ai-button\{[^}]*flex:0 0 48px[^}]*width:48px[^}]*height:48px/);
 });
 

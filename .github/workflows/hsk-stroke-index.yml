@@ -1,4 +1,4 @@
-name: Menu 1.4 HSK stroke index
+name: HSK stroke index
 on:
   push:
     branches:
@@ -9,12 +9,12 @@ on:
       - "data/stroke-data/v2.0.1/**"
       - "QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json"
       - "tools/build_menu14_hsk_stroke_index.py"
-      - "menu14-stroke-engine.js"
-      - "menu14-stroke-ui.js"
-      - "tests/menu14-stroke-engine.test.cjs"
+      - "hsk-stroke-engine.js"
+      - "hsk-writing-modal.js"
+      - "tests/hsk-stroke-engine.test.cjs"
       - "index.html"
       - "sw.js"
-      - "docs/MENU14-STROKE-ENGINE.md"
+      - "docs/HSK-STROKE-ENGINE.md"
       - ".github/workflows/menu14-stroke-index.yml"
   pull_request:
     paths:
@@ -36,11 +36,11 @@ jobs:
         run: python tools/vendor_stroke_data.py --check
       - name: Rebuild and verify deterministic HSK stroke index
         run: python tools/build_menu14_hsk_stroke_index.py --check
-      - name: Check Menu 1.4 stroke engine syntax
-        run: node --check menu14-stroke-engine.js
-      - name: Check Menu 1.4 UI syntax
-        run: node --check menu14-stroke-ui.js
-      - name: Test Menu 1.4 stroke engine API
+      - name: Check HSK stroke engine syntax
+        run: node --check hsk-stroke-engine.js
+      - name: Check HSK writing modal syntax
+        run: node --check hsk-writing-modal.js
+      - name: Test HSK stroke engine API
         run: |
-          node tests/menu14-stroke-engine.test.cjs
-          node tests/menu14-stroke-browser-global.test.cjs
+          node tests/hsk-stroke-engine.test.cjs
+          node tests/hsk-stroke-browser-global.test.cjs

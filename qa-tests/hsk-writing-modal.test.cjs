@@ -1,0 +1,59 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const read=file=>fs.readFileSync(path.join(root,file),'utf8');
+
+test('HSK writing is a modal in Menu 1.2; the separate Menu 1.4 tab and page are removed',()=>{
+ const html=read('index.html');
+ assert.ok(html.includes('id="hsk-writing-modal"'));
+ assert.ok(html.includes('id="hsk-writing-model"'));
+ assert.ok(html.includes('id="hsk-writing-board"'));
+ assert.doesNotMatch(html,/menu1-tab-strokes|menu1-panel-strokes|menu14-stroke-tool|menu14-stroke-ui\.js/);
+ assert.doesNotMatch(html,/hsk-writing-practice-host|hsk-embedded-writing/);
+});
+
+test('modal contains only the two practice squares and puts both controls together above them',()=>{
+ const html=read('index.html');
+ const controls=html.indexOf('class="hsk-writing-controls"');
+ const grid=html.indexOf('class="hsk-writing-grid"');
+ assert.ok(controls>0&&grid>controls);
+ assert.match(html,/id="hsk-writing-restart"[^>]*>↻ Bắt đầu lại<\/button>/);
+ assert.match(html,/id="hsk-writing-toggle-sample"[^>]*>Ẩn nét mẫu<\/button>/);
+ assert.match(html,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
+ assert.match(html,/hsk-writing-model/);
+ assert.match(html,/hsk-writing-board/);
+});
+
+test('left square loops stroke-order animation with a three-second pause',()=>{
+ const js=read('hsk-writing-modal.js');
+ assert.match(js,/delayBetweenLoops:3000/);
+ assert.match(js,/writer\.play\(\)/);
+ assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
+});
+
+test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
+ const js=read('hsk-writing-modal.js');
+ assert.match(js,/data\.strokes\.slice\(0,practiceStage\+1\)/);
+ assert.match(js,/if\(currentStroke>=practiceStage\)\{practiceStage\+\+;currentStroke=0;stageDrawings=\[\];\}else currentStroke\+\+/);
+ assert.match(js,/data\.medians\[currentStroke\]/);
+ assert.match(js,/pointerdown/);
+ assert.match(js,/matchesStroke\(\)/);
+});
+
+test('redundant instructions, progress cells and mismatch messages are absent',()=>{
+ const html=read('index.html'),js=read('hsk-writing-modal.js');
+ for(const copy of ['Ô 1 / 10','Ô này gồm 1 nét','Hãy viết lại từ nét 1','Chưa khớp nét mẫu','menu14-stroke-progress','menu14-step-instruction','menu14-quiz-status']) {
+  assert.ok(!html.includes(copy), 'obsolete interface copy remains: '+copy);
+  assert.ok(!js.includes(copy), 'obsolete UI copy remains in runtime: '+copy);
+ }
+});
+
+test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
+ const html=read('index.html'),sw=read('sw.js');
+ for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101c']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101c/);
+ assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c/);
+});
