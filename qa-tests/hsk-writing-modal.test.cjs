@@ -42,7 +42,9 @@ test('top model animation loops automatically without a restart button or forced
  assert.match(js,/engine\.createWriter\(el\.model,activeChar/);
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
  assert.doesNotMatch(html,/id="hsk-writing-char-picker"/);
- assert.match(js,/activeChars=chars\.length===2\?chars:\[chars\[0\]\]/);
+ assert.match(js,/activeChars=chars;/);
+ assert.match(js,/activeChars\.forEach\(\(ch,index\)=>\{if\(index===activeIndex\)return;/);
+ assert.match(js,/button\.addEventListener\('click',\(\)=>loadCharacter\(index\)\)/);
  assert.match(js,/function syncCharacterButton\(\)/);
  assert.match(js,/el\.nextChar\?\.addEventListener\('click'/);
 });
@@ -66,7 +68,7 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101e']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101e/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101c','hsk-writing-modal-v1-20270101g']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101g/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101c/);
 });
