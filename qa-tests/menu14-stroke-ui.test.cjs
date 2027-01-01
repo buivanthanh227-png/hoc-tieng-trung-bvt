@@ -25,20 +25,29 @@ test('HSK word picker shows 20 words per page in a five-column grid', () => {
   assert.match(html, /grid-template-rows:repeat\(4,minmax\(56px,auto\)\)/);
 });
 
-test('Menu 1.4 renders canonical Hanzi stroke outlines without vertical inversion', () => {
+test('Menu 1.4 renders Hanzi Y-up stroke data upright and maps finger input to the same coordinates', () => {
   const js = read('menu14-stroke-ui.js');
   assert.ok(js.includes('data.strokes.slice(0,practiceStage+1)'));
-  assert.ok(js.includes('drawing.map(p=>[p.x,p.y])'));
-  assert.ok(js.includes("p.y.toFixed(1)"));
-  assert.ok(!js.includes('translate(0 1024) scale(1 -1)'));
-  assert.ok(!js.includes('1024-p.y'));
+  assert.ok(js.includes('translate(0 1024) scale(1 -1)'));
+  assert.match(js, /y:1024-Math\.max\(0,Math\.min\(1024,\(ev\.clientY-r\.top\)\/r\.height\*1024\)\)/);
+  assert.ok(js.includes('p.y.toFixed(1)'));
+  assert.match(js, /<g transform="translate\(0 1024\) scale\(1 -1\)">\'+paths\+'<\/g>/);
+});
+
+test('Each HSK word tile numbers its visible position from 1 to 20 in red before the HSK level', () => {
+  const js = read('menu14-stroke-ui.js');
+  const html = read('index.html');
+  assert.match(js, /num\.className='menu14-index'/);
+  assert.match(js, /num\.textContent=String\(from\+i\+1\)/);
+  assert.match(js, /meta\.append\(num,level\)/);
+  assert.match(html, /\.menu14-result \.menu14-index\{[^}]*color:#b42318/);
 });
 
 test('Menu 1.4 script and service-worker cache versions are aligned', () => {
   const html = read('index.html');
   const sw = read('sw.js');
-  const version = 'menu14-ui-v4-canonical-grid-pagination-20270101a';
+  const version = 'menu14-ui-v5-yup-numbered-20270101a';
   assert.ok(html.includes(version));
   assert.ok(sw.includes(version));
-  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-grid-canonical-20270101a'));
+  assert.ok(sw.includes('hoc-trung-app-shell-v43-0-menu14-yup-numbered-20270101a'));
 });
