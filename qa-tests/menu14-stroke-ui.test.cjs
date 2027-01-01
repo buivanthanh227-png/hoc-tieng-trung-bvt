@@ -67,7 +67,7 @@ test('Menu 1.4 clips sample and user strokes to the inside of each Tianzige cell
   const js = read('menu14-stroke-ui.js');
   assert.equal(js.split('clip-path="url(#menu14-grid-clip)"').length - 1, 2);
   assert.ok(js.includes('<rect x="27" y="27" width="970" height="970"/>'));
-  assert.ok(js.includes('Math.max(27,Math.min(997,'));
+  assert.ok(js.includes('Math.max(0,Math.min(1024,(sx-61)/.88))'));
 });
 
 
