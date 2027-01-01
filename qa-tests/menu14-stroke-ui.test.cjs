@@ -59,13 +59,13 @@ test('Menu 1.4 removes redundant helper copy and keeps the practice workspace in
   assert.ok(!html.includes('Chọn cấp độ HSK để xem 20 từ mỗi trang.'));
   assert.ok(!html.includes('Viết theo nét mẫu mờ, đúng điểm bắt đầu và chiều nét.'));
   assert.ok(!js.includes('Chọn từ HSK hoặc nhập chữ Hán. Bài luyện hướng dẫn từng nét trên giấy ô ly.'));
-  assert.match(html, /\\.menu14-workspace\\{[^}]*scroll-margin-top:[^}]*\\}/);
+  assert.ok(html.includes('.menu14-workspace{position:relative;z-index:0;display:block;clear:both;margin-top:12px;scroll-margin-top:'));
   assert.ok(js.includes("e.workspace.scrollIntoView({behavior:'smooth',block:'start'})"));
 });
 
 test('Menu 1.4 clips sample and user strokes to the inside of each Tianzige cell', () => {
   const js = read('menu14-stroke-ui.js');
-  assert.equal((js.match(/clip-path="url\\(#menu14-grid-clip\\)"/g) || []).length, 2);
+  assert.equal(js.split('clip-path="url(#menu14-grid-clip)"').length - 1, 2);
   assert.ok(js.includes('<rect x="27" y="27" width="970" height="970"/>'));
-  assert.match(js, /Math\\.max\\(27,Math\\.min\\(997,/);
+  assert.ok(js.includes('Math.max(27,Math.min(997,'));
 });
