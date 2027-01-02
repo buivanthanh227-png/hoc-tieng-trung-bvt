@@ -99,8 +99,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101v']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101v/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101w']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101w/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101f/);
 });
 
@@ -151,4 +151,14 @@ test('the two squares are clones: equal size, equal position, no static Hanzi, n
  for(const shared of ['hsk-writing-stage','hsk-writing-board']){
   assert.ok(model.includes(shared)&&board.includes(shared),'model animation and practice board must share '+shared);
  }
+});
+test('the dialog header names the character and how many strokes it has',()=>{
+ const js=read('hsk-writing-modal.js'),html=read('index.html');
+ assert.match(html,/<p id="hsk-writing-detail"><\/p>/,'the line under the title must exist');
+ assert.match(js,/function showStrokeCount\(char,count\)\{/);
+ assert.match(js,/span\.className='hsk-writing-detail-hanzi'/);
+ assert.match(js,/' có '\+count\+' nét'/,'the wording must read "<character> có <n> nét"');
+ assert.match(js,/showStrokeCount\(activeChar,data\.strokes\.length\)/,'the count must come from the loaded stroke data of the current character');
+ assert.match(html,/#hsk-writing-detail\{[^}]*color:#0f766e/,'the line keeps the teal of the title');
+ assert.match(html,/#hsk-writing-detail \.hsk-writing-detail-hanzi\{[^}]*color:#b42318/,'the character itself must be red');
 });

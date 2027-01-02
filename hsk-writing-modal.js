@@ -51,6 +51,7 @@ function clearTransition(){if(transitionTimer){clearTimeout(transitionTimer);tra
 // Every character of the word gets a button, so words of three or more characters can be switched
 // just like two character words; a single character word shows no picker at all.
 function syncCharacterPicker(){if(!el.charList)return;el.charList.hidden=activeChars.length<2;el.charList.replaceChildren(...activeChars.map((char,index)=>{const button=document.createElement('button');button.type='button';button.className='hsk-writing-char';button.dataset.index=String(index);button.textContent=char;button.setAttribute('aria-label','Luyện viết chữ '+char);if(index===activeIndex)button.setAttribute('aria-current','true');return button;}));}
+function showStrokeCount(char,count){const span=document.createElement('span');span.className='hsk-writing-detail-hanzi';span.textContent=char;el.detail.replaceChildren(span,document.createTextNode(' có '+count+' nét'));}
 function pathD(){return drawing.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');}
 function draw(path){el.board.innerHTML=boardSvg(path);const svg=el.board.querySelector('svg');if(!svg||practiceStage>=data.strokes.length)return;for(const name of ['pointerdown','pointermove','pointerup','pointercancel'])svg.addEventListener(name,handlers[name]);}
 function point(event,svg){const r=svg.getBoundingClientRect(),g=boardGeometry(),sx=(event.clientX-r.left),sy=(event.clientY-r.top);return{x:Math.max(0,Math.min(CHAR_SIZE,(sx-g.padding)/g.scale)),y:CHAR_BOTTOM-Math.max(CHAR_TOP,Math.min(CHAR_BOTTOM,(sy-g.padding)/g.scale))};}
@@ -76,6 +77,7 @@ async function loadCharacter(index){
   if(token!==selectionToken)return;
   data=loaded;
   if(!Array.isArray(data.strokes)||!Array.isArray(data.medians)||!data.strokes.length||data.strokes.length!==data.medians.length)throw new Error('Stroke data is incomplete');
+  showStrokeCount(activeChar,data.strokes.length);
   fitSquares();
   const writer=await engine.createWriter(el.model,activeChar,writerOptions(el.model));
   if(token!==selectionToken){try{writer.destroy();}catch(_){}return;}
