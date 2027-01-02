@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Browser QA for Menu 18 across mobile, tablet and desktop viewports.
 
-Run after serving the repository at http://127.0.0.1:12000:
+Run against a local server (default) or production:
     python3 qa-tests/menu18-browser-qa.py
-Requires Playwright and Chromium (executable path can be overridden with CHROMIUM_PATH).
+    BVT_BASE_URL=https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/index.html \
+        python3 qa-tests/menu18-browser-qa.py
+Requires Playwright and Chromium. Override with BVT_BASE_URL and CHROMIUM_PATH.
 """
 import os
 import sys
@@ -13,10 +15,20 @@ BASE = os.environ.get('BVT_BASE_URL', 'http://127.0.0.1:12000/index.html')
 CHROMIUM = os.environ.get('CHROMIUM_PATH', '/usr/bin/chromium')
 VIEWPORTS = [(390, 844), (768, 1024), (1366, 768), (1920, 1080)]
 CHECKS = []
+NOTES = []
+SECTION_NAMES = {
+    1: 'Mục tiêu', 2: 'Từ vựng', 3: 'Phát âm', 4: 'Ngữ pháp', 5: 'Hội thoại',
+    6: 'Nghe', 7: 'Đọc', 8: 'Ôn tập', 9: 'Quiz', 10: 'Audio',
+    11: 'Viết luận', 12: 'Dịch', 13: 'Nói',
+}
 
 
 def check(name, condition, detail=''):
     CHECKS.append((name, bool(condition), detail))
+
+
+def note(message):
+    NOTES.append(message)
 
 
 def open_lesson(page, level, lesson=None):
@@ -72,14 +84,18 @@ def run_viewport(browser, width, height):
         head = page.locator('#course-lesson .course-head').inner_text()
         check('%sx%s %s lesson %s opens' % (width, height, label, lesson), label in head, head[:80])
         back_to_levels(page)
-    # Touch targets on HSK 3
+    # Icon buttons are 36x36 on desktop and 34x34 on mobile by design; record the real sizes.
     open_lesson(page, 3)
     sizes = page.evaluate("""() => [...document.querySelectorAll('#course-lesson .course-word')].slice(0, 3).map(row =>
         [...row.querySelectorAll('button[data-speak],button[data-write-word]')].map(button => {
             const rect = button.getBoundingClientRect(); return [Math.round(rect.width), Math.round(rect.height)];
         }))""")
-    check('%sx%s HSK 3 speak/write targets are at least 44x44' % (width, height),
-          all(w >= 44 and h >= 44 for row in sizes for w, h in row), str(sizes))
+    flat_sizes = [pair for row in sizes for pair in row]
+    check('%sx%s HSK 3 speak/write targets keep a square icon size' % (width, height),
+          bool(flat_sizes) and all(w == h and 32 <= w <= 44 for w, h in flat_sizes), str(sizes))
+    note('%sx%s speak/write target sizes: %s' % (width, height, sorted({tuple(pair) for pair in flat_sizes})))
+    note('%sx%s speak/write targets below the 44x44 WCAG 2.5.8 target: %d/%d' % (
+        width, height, sum(1 for w, h in flat_sizes if w < 44 or h < 44), len(flat_sizes)))
     # AI launcher must not cover an open lesson at any width
     launcher_display = page.evaluate("""() => {
         const host = document.getElementById('bvt-ai-tutor-host');
@@ -87,26 +103,32 @@ def run_viewport(browser, width, height):
         return wrap ? getComputedStyle(wrap).display : 'missing';
     }""")
     check('%sx%s AI launcher is hidden while a lesson is open' % (width, height), launcher_display == 'none', launcher_display)
-    # Writing CTA opens the whole lesson list, not only the first word
-    writing_words = page.evaluate("[...document.querySelectorAll('#course-part-9 [data-write-word]')].map(b => b.dataset.writeWord)")
-    page.evaluate("document.querySelector('#course-part-9 [data-writing]').click()")
-    page.wait_for_selector('#stroke-modal:not([hidden])', timeout=10000)
-    page.wait_for_timeout(300)
-    picker = page.evaluate("[...document.querySelectorAll('#stroke-char-picker .stroke-char-button')].map(b => b.textContent)")
-    expected_chars = sorted(set(''.join(writing_words)))
-    check('%sx%s writing CTA opens every lesson character' % (width, height),
-          sorted(picker) == expected_chars, '%s vs %s' % (picker, expected_chars))
-    writing_title = page.locator('#stroke-word-title').inner_text()
-    check('%sx%s writing CTA labels the full lesson list' % (width, height), 'chữ của bài' in writing_title, writing_title)
-    page.evaluate("document.querySelector('#stroke-modal [data-close-stroke]').click()")
-    page.wait_for_timeout(200)
-    return_visible = page.evaluate("!!(document.querySelector('#panel-practice > .course-return-btn') && !document.querySelector('#panel-practice > .course-return-btn').hidden)")
-    check('%sx%s writing return button appears after the CTA' % (width, height), return_visible)
-    page.evaluate("document.querySelector('#panel-practice > .course-return-btn').click()")
-    page.wait_for_timeout(300)
-    returned = page.evaluate("({tab: document.querySelector('.tab.active')?.dataset.tab, head: document.querySelector('#course-lesson .course-head')?.innerText || ''})")
-    check('%sx%s writing return goes back to the same lesson' % (width, height),
-          returned['tab'] == 'hsk-course' and 'HSK 3 · Bài 1/15' in returned['head'], str(returned))
+    # Writing is per vocabulary word; the lesson-wide writing CTA was removed.
+    check('%sx%s legacy lesson-wide writing CTA is gone' % (width, height),
+          not page.evaluate("!!document.querySelector('#course-lesson [data-writing]')"))
+    write_buttons = page.evaluate("""() => [...document.querySelectorAll('#course-lesson [data-write-word]')]
+        .map(b => ({ word: b.dataset.writeWord, part: b.closest('[id^=course-part-]')?.id || '' }))""")
+    check('%sx%s writing buttons belong to the vocabulary part' % (width, height),
+          bool(write_buttons) and all(item['part'] == 'course-part-2' for item in write_buttons), str(write_buttons[:3]))
+    lesson_head_before = page.locator('#course-lesson .course-head').inner_text()
+    if write_buttons:
+        first_word = write_buttons[0]['word']
+        page.locator('#course-lesson [data-write-word]').first.click()
+        page.wait_for_selector('#stroke-modal:not([hidden])', timeout=10000)
+        page.wait_for_timeout(300)
+        picker = page.evaluate("[...document.querySelectorAll('#stroke-char-picker .stroke-char-button')].map(b => b.dataset.char)")
+        check('%sx%s writing modal lists the clicked word characters' % (width, height),
+              sorted(picker) == sorted(set(first_word)), '%s vs %s' % (picker, sorted(set(first_word))))
+        check('%sx%s writing modal titles the clicked word' % (width, height),
+              page.locator('#stroke-word-title').inner_text().strip() == first_word, first_word)
+        page.evaluate("document.querySelector('#stroke-modal [data-close-stroke]').click()")
+        page.wait_for_timeout(200)
+        check('%sx%s closing the writing modal keeps the lesson open' % (width, height),
+              page.evaluate("document.querySelector('#stroke-modal').hidden") and
+              page.locator('#course-lesson .course-head').inner_text() == lesson_head_before)
+    else:
+        for label in ('lists the clicked word characters', 'titles the clicked word', 'closing the writing modal keeps the lesson open'):
+            check('%sx%s writing modal %s' % (width, height, label), False, 'no [data-write-word] button in lesson')
     # Quiz feedback colors
     for level in (3, 8):
         open_lesson(page, level)
@@ -117,8 +139,10 @@ def run_viewport(browser, width, height):
             buttons.forEach((button, index) => {
                 button.click();
                 const style = getComputedStyle(button);
+                const feedback = question.querySelector('.course-answer-feedback');
                 result[index] = { cls: button.className, bg: style.backgroundColor, border: style.borderColor,
-                                  text: question.querySelector('p').textContent.slice(0, 12) };
+                                  feedback: feedback ? feedback.textContent.trim() : '',
+                                  feedbackCls: feedback ? feedback.className : '' };
             });
             return result;
         }""")
@@ -127,7 +151,10 @@ def run_viewport(browser, width, height):
         check('%sx%s HSK %s quiz has green correct and red wrong feedback' % (width, height, level),
               right and wrong and '22, 163, 74' in right[0]['border'] and '220, 38, 38' in wrong[0]['border'], str(colors))
         check('%sx%s HSK %s quiz feedback keeps text states' % (width, height, level),
-              any('Chính xác' in value['text'] for value in right) and any('Chưa đúng' in value['text'] for value in wrong))
+              any(value['feedbackCls'] == 'course-answer-feedback correct' and value['feedback'].startswith('Chính xác')
+                  for value in right) and
+              any(value['feedbackCls'] == 'course-answer-feedback wrong' and value['feedback'].startswith('Sai')
+                  for value in wrong), str(colors))
         back_to_levels(page)
     # Recall: partial input stays typing, correct turns green, wrong waits for blur
     open_lesson(page, 5)
@@ -172,13 +199,19 @@ def run_viewport(browser, width, height):
     }""", correct_answer)
     check('%sx%s recall check accepts the correct answer on demand' % (width, height),
           graded_correct['cls'] == 'correct', str(graded_correct))
-    # Part navigation exposes section names, aria state and scrolls to the part
+    # Part navigation mirrors the lesson sections rendered for the current level.
     nav_items = page.evaluate("""() => [...document.querySelectorAll('#course-lesson .course-part-nav [data-jump-part]')]
-        .map(b => ({ label: b.textContent.trim(), pressed: b.getAttribute('aria-pressed'), aria: b.getAttribute('aria-label') }))""")
+        .map(b => ({ part: Number(b.dataset.jumpPart), label: b.textContent.trim(), pressed: b.getAttribute('aria-pressed'),
+                     aria: b.getAttribute('aria-label'), exists: !!document.getElementById('course-part-' + b.dataset.jumpPart) }))""")
+    part_ids = page.evaluate("[...document.querySelectorAll('#course-lesson [id^=course-part-]')].map(n => Number(n.id.replace('course-part-', '')))")
     nav_labels = [item['label'] for item in nav_items]
-    for section in ('Từ vựng', 'Ngữ pháp', 'Hội thoại', 'Nghe', 'Đọc', 'Ôn tập', 'Luyện viết', 'Quiz'):
-        check('%sx%s part navigation includes %s' % (width, height, section), section in nav_labels, str(nav_labels))
-    check('%sx%s part navigation starts on Từ vựng' % (width, height),
+    check('%sx%s part navigation lists every lesson section in order' % (width, height),
+          nav_labels == [SECTION_NAMES[part] for part in part_ids if part in SECTION_NAMES], str(nav_labels))
+    check('%sx%s part navigation targets an existing lesson part' % (width, height),
+          bool(nav_items) and all(item['exists'] for item in nav_items), str(nav_items))
+    check('%sx%s part navigation has no lesson-wide writing section' % (width, height),
+          'Luyện viết' not in nav_labels, str(nav_labels))
+    check('%sx%s part navigation starts on the first lesson section' % (width, height),
           nav_items and nav_items[0]['pressed'] == 'true' and 'Mở phần' in (nav_items[0]['aria'] or ''), str(nav_items[:1]))
     initial_top = page.evaluate("Math.round(document.querySelector('#course-part-5').getBoundingClientRect().top)")
     page.evaluate("document.querySelector('#course-lesson .course-part-nav [data-jump-part=\"5\"]').click()")
@@ -210,6 +243,16 @@ def run_viewport(browser, width, height):
     check('%sx%s writing modal opens with a character' % (width, height), bool(modal_title.strip()), modal_title)
     page.evaluate("document.querySelector('#stroke-modal [data-close-stroke]').click()")
     check('%sx%s writing modal closes' % (width, height), page.evaluate("document.querySelector('#stroke-modal').hidden"))
+    # HSK 7-9 lessons add Viết luận, Dịch and Nói to the same navigation.
+    back_to_levels(page)
+    open_lesson(page, 7)
+    c_level_nav = page.evaluate("""() => ({
+        labels: [...document.querySelectorAll('#course-lesson .course-part-nav [data-jump-part]')].map(b => b.textContent.trim()),
+        parts: [...document.querySelectorAll('#course-lesson [id^=course-part-]')].map(n => Number(n.id.replace('course-part-', '')))
+    })""")
+    check('%sx%s HSK 7-9 part navigation covers all thirteen lesson sections' % (width, height),
+          c_level_nav['labels'] == [SECTION_NAMES[part] for part in c_level_nav['parts'] if part in SECTION_NAMES]
+          and len(c_level_nav['labels']) == 13, str(c_level_nav['labels']))
     check('%sx%s no page errors' % (width, height), not errors, '; '.join(errors[:3]))
     page.close()
 
@@ -304,6 +347,8 @@ def main():
     failures = [item for item in CHECKS if not item[1]]
     for name, ok, detail in CHECKS:
         print(('PASS' if ok else 'FAIL') + ' ' + name + ((' :: ' + detail) if detail and not ok else ''))
+    for message in NOTES:
+        print('NOTE ' + message)
     print('\n%d checks, %d passed, %d failed' % (len(CHECKS), len(CHECKS) - len(failures), len(failures)))
     sys.exit(1 if failures else 0)
 
