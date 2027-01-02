@@ -9,18 +9,20 @@
   'use strict';
 
   const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b';
-  // White robot mark for the ask-AI action; the eyes and mouth are punched out so the button shows through.
+  // White robot mark for the ask-AI action. The head, the two round eyes and the smile
+  // live in one evenodd path, so the eyes and mouth punch through to the button gradient.
   const ASK_AI_ICON = '<svg class="hsk-ask-ai-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-    + '<g fill="currentColor" fill-rule="evenodd">'
-    + '<path d="M8.2 5.7h7.6a4 4 0 0 1 4 4v5.3a4 4 0 0 1-4 4H8.2a4 4 0 0 1-4-4V9.7a4 4 0 0 1 4-4Z"/>'
-    + '<path d="M9.4 10.5a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1Z"/>'
-    + '<path d="M14.6 10.5a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1Z"/>'
-    + '<path d="M9.9 15.3h4.2a.9.9 0 0 1 0 1.8H9.9a.9.9 0 0 1 0-1.8Z"/>'
-    + '<path d="M2.6 10.4a1.1 1.1 0 0 1 1.1 1.1v2.6a1.1 1.1 0 0 1-2.2 0v-2.6a1.1 1.1 0 0 1 1.1-1.1Z"/>'
-    + '<path d="M21.4 10.4a1.1 1.1 0 0 1 1.1 1.1v2.6a1.1 1.1 0 0 1-2.2 0v-2.6a1.1 1.1 0 0 1 1.1-1.1Z"/>'
+    + '<path fill="currentColor" fill-rule="evenodd" d="'
+    + 'M7.8 6.2h8.4a4.2 4.2 0 0 1 4.2 4.2v3.8a4.2 4.2 0 0 1-4.2 4.2H7.8a4.2 4.2 0 0 1-4.2-4.2v-3.8a4.2 4.2 0 0 1 4.2-4.2Z'
+    + 'M9 8.9a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z'
+    + 'M15 8.9a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z'
+    + 'M8.9 13.9h6.2a3.1 3.1 0 0 1-6.2 0Z"/>'
+    + '<g fill="currentColor">'
+    + '<path d="M2.4 9.8a1.2 1.2 0 0 1 1.2 1.2v2a1.2 1.2 0 0 1-2.4 0v-2a1.2 1.2 0 0 1 1.2-1.2Z"/>'
+    + '<path d="M21.6 9.8a1.2 1.2 0 0 1 1.2 1.2v2a1.2 1.2 0 0 1-2.4 0v-2a1.2 1.2 0 0 1 1.2-1.2Z"/>'
     + '</g>'
-    + '<path d="M12 5.7V3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>'
-    + '<circle cx="12" cy="2.6" r="1.3" fill="currentColor"/>'
+    + '<path d="M12 6.2V3.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
+    + '<circle cx="12" cy="2.6" r="1.6" fill="currentColor"/>'
     + '</svg>';
   const PAGE_SIZE = 10;
   const LEVELS = [

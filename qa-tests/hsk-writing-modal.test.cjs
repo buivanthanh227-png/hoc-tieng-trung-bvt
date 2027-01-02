@@ -69,8 +69,8 @@ test('top model animation loops automatically without a restart button or forced
  // Both cells share one tianzige background: two diagonals plus a centred horizontal and vertical line.
  const boardRule=html.match(/\.hsk-writing-board\{background-color:[^}]*\}/)[0];
  assert.equal((boardRule.match(/linear-gradient\(/g)||[]).length,4,'the grid must paint two diagonals and a centred cross');
- assert.match(boardRule,/linear-gradient\(90deg,transparent calc\(50% - \.5px\),#d6bfa1 50%/,'the vertical centre line must be drawn');
- assert.match(boardRule,/linear-gradient\(transparent calc\(50% - \.5px\),#d6bfa1 50%/,'the horizontal centre line must be drawn');
+ assert.match(boardRule,/linear-gradient\(90deg,transparent calc\(50% - 1px\),#c8ae8b calc\(50% - 1px\),#c8ae8b calc\(50% \+ 1px\)/,'the vertical centre line must be a 2px solid band');
+ assert.match(boardRule,/linear-gradient\(transparent calc\(50% - 1px\),#c8ae8b calc\(50% - 1px\),#c8ae8b calc\(50% \+ 1px\)/,'the horizontal centre line must be a 2px solid band');
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -92,9 +92,9 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101s']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101s/);
- assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101e/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101t']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101t/);
+ assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101f/);
 });
 
 test('the two squares are clones: equal size, equal position, no static Hanzi, no clipped grid',()=>{
