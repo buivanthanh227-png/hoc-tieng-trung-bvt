@@ -84,11 +84,11 @@ Worker phân biệt nguyên nhân từ thông báo lỗi gốc của Gemini thay
 - Kiểm tra iPhone Safari, Android Chrome, tablet và desktop.
 - Kiểm tra lỗi 400/403/429/502/503, mất mạng và timeout.
 - Xác nhận API key không xuất hiện trong HTML, JS tải về hoặc DevTools Network.
-- Kiểm tra chatbot không chặn thao tác hoặc thay đổi CSS của 17 menu.
+- Kiểm tra chatbot không chặn thao tác hoặc thay đổi CSS của các menu đang có.
 
 ## Tích hợp GitHub Pages
 
-Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint mặc định của Worker trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.buivanthanh227.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của 17 menu.
+Service Worker của nhánh tính năng chèn widget vào trang chính và cache asset riêng. Widget dùng Shadow DOM để cách ly CSS/DOM khỏi ứng dụng hiện tại. Endpoint mặc định của Worker trong `bvt-ai-chat-widget.js` là `https://bvt-ai-tutor.buivanthanh227.workers.dev`; API key chỉ nằm trong Cloudflare Secret. Trước khi phát hành, chạy regression tests trên nhánh tính năng, đồng bộ nhánh với `main` mới nhất, rồi mới triển khai GitHub Pages. Không sửa trực tiếp logic của các menu đang có.
 
 
 ## Dữ liệu và quyền riêng tư
@@ -99,16 +99,10 @@ Service Worker của nhánh tính năng chèn widget vào trang chính và cache
 - CORS chỉ kiểm soát trình duyệt; nó không phải xác thực người dùng và không ngăn được gọi API trực tiếp bằng script. Rate limit theo IP giảm spam nhưng có tính gần đúng và có thể gom nhiều người dùng chung mạng di động vào cùng một hạn mức. Có thể bổ sung Turnstile hoặc Durable Objects nếu lưu lượng tăng.
 
 
-## Menu 18 authenticated chat and persistent history
+## Phạm vi hiện tại: chỉ chat khách dùng chung
 
-The embedded Menu 18 → Trò Chuyện Với AI Bot now uses the same Gemini Cloudflare Worker with a separate authenticated mode:
-
-- The browser sends the current Supabase access token in the HTTP Authorization header; it never sends a service-role key.
-- The Worker verifies that token against Supabase Auth before accepting the Menu 18 conversation ID.
-- Conversation ownership and message reads/writes are enforced by Supabase RLS using that same user JWT. The Worker retrieves prior completed turns from that conversation; it does not trust a client-supplied history for authenticated requests.
-- User messages are first saved as pending, then marked complete or failed. The Worker saves the assistant reply to menu18_messages. Conversations can be created, opened, searched by title, renamed and deleted from the Menu 18 chat panel.
-- The existing floating chatbot remains a separate guest/local-history experience and continues to use the unauthenticated Worker path; it does not read or write Menu 18 private conversations.
-- SUPABASE_URL and the Supabase publishable key are public configuration values in wrangler.toml; they are not service-role credentials. GEMINI_API_KEY remains a Cloudflare Secret only.
-- Authenticated Menu 18 chat does not automatically fetch RSS or Internet sources. If no learner-confirmed material has been supplied, the AI must not label its background answer as ĐÃ HỌC; it should label supplementary knowledge MỞ RỘNG and ask before any external lookup.
-
-Deployment remains split: GitHub Pages publishes the embedded interface; .github/workflows/deploy-cloudflare-worker.yml publishes the Worker when Cloudflare GitHub Actions secrets and rate-limit namespace variable are configured. A green Pages deployment alone does not prove the Worker has been updated. The floating widget and Menu 18 chat also have separate history behavior.
+- `bvt-ai-chat-widget.js` và `bvt-ai-chat-worker.js` phục vụ một luồng duy nhất: chat khách, lịch sử lưu trong `localStorage` của trình duyệt, không đăng nhập và không đồng bộ giữa thiết bị.
+- Worker không có nhánh xác thực Supabase, không gọi `/auth/v1/user`, không đọc bảng `menu18_*` hoặc `documents`, và không lưu câu trả lời vào database. `wrangler.toml` không còn biến `SUPABASE_URL` hay `SUPABASE_PUBLISHABLE_KEY`.
+- Menu 18 (GIÁO TRÌNH HSK 3.0) chỉ mở widget dùng chung qua các nút hỏi AI; không có chat riêng hay lịch sử hội thoại theo tài khoản.
+- Phần chat xác thực, hồ sơ người học, kho tài liệu và OCR cá nhân của Menu 18 AI Bot cũ đã bị xóa ngày 2027-01-02. Bảng và bucket Supabase production vẫn tồn tại nhưng không còn caller; xem `docs/PROJECT_CONTEXT_MENU18.md` mục 5 trước khi đề xuất xóa tài nguyên.
+- Deployment vẫn tách riêng: GitHub Pages phát hành giao diện; `.github/workflows/deploy-cloudflare-worker.yml` phát hành Worker khi đã cấu hình GitHub Actions secrets của Cloudflare và biến namespace rate limit. Pages xanh không chứng minh Worker đã được cập nhật.

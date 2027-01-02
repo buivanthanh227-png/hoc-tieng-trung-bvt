@@ -72,6 +72,7 @@ Dự án được xây dựng từ góc nhìn của một người đang học t
 
 Menu 18 hiện được tích hợp trong ứng dụng chính, không phải một website độc lập.
 
+- Menu 18 chỉ là trình duyệt giáo trình HSK 1–9. Không có đăng nhập, hồ sơ người học, kho tài liệu riêng, OCR tài liệu cá nhân hay lịch sử hội thoại trên Supabase. Sản phẩm AI Bot cũ đã được loại bỏ khỏi mã nguồn ngày 2027-01-02.
 - HSK 1–6: mỗi cấp có 15 bài học.
 - HSK 7–9: được chia thành ba chặng học tập C1, C2 và C3; mỗi chặng có 15 bài.
 - Tổng cộng: **135 bài học**.

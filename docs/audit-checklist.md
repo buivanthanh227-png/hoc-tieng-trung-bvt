@@ -1,5 +1,7 @@
 # Checklist kiểm toán Học Tiếng Trung BVT — baseline V42.10.24
 
+> **Ghi chú lịch sử (2027-01-02):** đây là bản kiểm toán baseline ngày 2026-12-10, giữ nguyên để tra cứu. Menu 18 khi đó là AI Bot; sản phẩm này đã bị thay bằng **GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)** và toàn bộ mã AI Bot đã bị xóa ngày 2027-01-02. Mục 2 và mục 3 dưới đây chỉ còn giá trị lịch sử, không mô tả hành vi hiện tại. Xem `docs/PROJECT_CONTEXT_MENU18.md`.
+
 - Repository: https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt
 - Nhánh: `main`
 - Commit đầu vào: `04b7c908e0e5f7aa02e4c6bf5215b21b88f5372b`
@@ -30,7 +32,7 @@
 | M17 | Menu 17 – Thử thách nhớ mặt chữ | `index.html`, `hm-*` | Có nguồn từ Menu 2/9/10/từ điển, cài đặt thử thách và bộ từ. Chưa chạy lượt chơi. | P2 | Test nguồn rỗng, số từ/thời gian ngoài giới hạn, chấm điểm và reset. | Chỉ đọc code |
 | M18 | Menu 18 – AI Bot | HTML nhúng Base64 trong `index.html`, `sendMenu18ChatMessage()`, `bvt-ai-chat-worker.js` | Đã chuyển khóa busy lên trước await đầu tiên, thêm timeout 50 giây và thông báo tiếng Việt. | P1 | Đã có regression tests; còn cần browser test Worker, bàn phím và cuộn trên thiết bị thật. | Đã sửa (CI) |
 
-## 2. Menu 18 – AI Bot
+## 2. Menu 18 – AI Bot (đã gỡ bỏ 2027-01-02, chỉ còn giá trị lịch sử)
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|
@@ -44,7 +46,7 @@
 | AI08 | Nội dung trả lời | Worker system instruction và `MAX_OUTPUT_TOKENS` | Có chỉ dẫn đầu ra tiếng Trung kèm Hán tự/Pinyin/nghĩa; giới hạn đầu ra 900 tokens. Không thấy xử lý riêng `finishReason=MAX_TOKENS`, nên câu trả lời dài có nguy cơ bị cắt. | P2 | Kiểm tra câu trả lời dài; cân nhắc thông báo/tiếp tục có kiểm soát nếu bị cắt. | Chỉ đọc code |
 | AI09 | Secret | Worker `env.GEMINI_API_KEY`, `wrangler.toml` | Không tìm thấy API key thật trong frontend/repo qua rà soát chuỗi phổ biến. Worker chỉ đọc secret từ env; test có chuỗi giả lập TEST-ONLY. | P0 | Không thay đổi secret; tiếp tục giữ key ở Cloudflare Secret. | Đã rà soát code |
 
-## 3. Ngữ pháp Menu 18
+## 3. Ngữ pháp Menu 18 AI Bot (đã gỡ bỏ 2027-01-02, chỉ còn giá trị lịch sử)
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|

@@ -11,15 +11,15 @@ Before inspecting or changing application code, read:
 - Treat the project brief as the durable source of product intent and constraints. If repository code contradicts the brief, inspect and explain the discrepancy before changing behavior.
 - The repository's production branch is `main`; the live app is GitHub Pages at https://buivanthanh227-png.github.io/hoc-tieng-trung-bvt/.
 - This is an existing static HTML/CSS/JavaScript application. The main entry point is `index.html`. Do not create a separate website, standalone Menu 18 app, or parallel replacement page.
-- Preserve the existing 17 learning menus. Make the smallest targeted change possible and do not refactor unrelated features.
+- Preserve the 17 original learning menus and Menu 18 (HSK 3.0 course). Make the smallest targeted change possible and do not refactor unrelated features.
 - Menu 18 is part of the main app. Its current scope, intended workflows, security rules, and unresolved work are documented in `docs/PROJECT_CONTEXT_MENU18.md`.
 - Never fabricate sample user records, learning statistics, documents, OCR results, progress, or mistake history. Show zero/empty states when there is no real data; distinguish unavailable/error states from a true zero.
 - Do not expose passwords, service-role keys, private tokens, signed URLs, or other secrets in frontend code, logs, commits, or responses.
-- Private learner documents must remain owner-scoped. Do not weaken JWT verification, RLS, Storage privacy, or server-side authorization to make a feature work.
+- If any feature stores learner documents, they must remain owner-scoped. Do not weaken JWT verification, RLS, Storage privacy, or server-side authorization to make a feature work.
 - The user requires a strictly zero-cost solution. Do not enable paid plans, billing, paid APIs, subscriptions, or automatic charges. Verify free-tier limits before proposing a service. If the free quota is exhausted, stop and report; do not silently switch to paid services.
 - Do not connect production AI models or start paid services without explicit authorization.
 - Do not change Supabase schema, Edge Functions, authentication settings, storage policies, or production data unless the user explicitly authorizes that scope.
-- Do not alter release/version identifiers casually. The app release noted in the project brief is V42.10.24; verify the current repository before changing version strings. Menu 18 does not receive an independent release version.
+- Do not alter release/version identifiers casually. The current app release is **V43.0**; verify `build-info.json`, `sw.js`, `manifest.webmanifest` and `index.html` before changing version strings. Menu 18 does not receive an independent release version.
 - Keep documentation accurate. Mark assumptions, unverified behavior, and incomplete work explicitly.
 - Add or update regression tests for every meaningful change. Do not disable, weaken, or delete tests merely to obtain a green workflow.
 - After changes, run the relevant local tests and inspect all related GitHub Actions. Verify the exact deployed production commit and requested behavior before reporting completion.
@@ -37,13 +37,25 @@ Before inspecting or changing application code, read:
 ## Current Menu 18 display identity
 
 - Exact public-facing name: **GIÁO TRÌNH HSK 3.0 (1 ĐẾN 9)**.
-- Menu 18 is now a course/lesson browser, replacing the older AI BOT/private knowledge-base concept. This decision dated 2026-12-17 supersedes the old sections in `docs/PROJECT_CONTEXT_MENU18.md`.
+- Menu 18 is a course/lesson browser, replacing the older AI BOT/private knowledge-base concept. This decision dated 2026-12-17 supersedes the old sections in `docs/PROJECT_CONTEXT_MENU18.md`.
 - Keep app release **V43.0**; Menu 18 has no independent version.
 - Use deep teal `#0F766E` / `#115E59` / pale `#ECFDF5`; do not recolor the other 17 menus.
 - Preserve all existing menus. Menu 18 has data-backed HSK 1–6 courses with 15 lessons per level, plus HSK 7–9 with 45 lessons from `data/hsk7-9-course-lessons.json` (5.600 word slots, 134 grammar IDs). Do not describe HSK 2–9 as unprepared.
 - Lesson title `AI小语，你好！` – `Xin chào, AI Tiểu Ngữ!`; map vocabulary to exact IDs in `data/hsk-3.0-cti-2026-12-05.json` and never change that dataset for this feature.
 - Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook/read` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
 - Distinguish audio from the future animation placeholder. Reuse the Menu 7 writing tool.
+- Menu 18 has **no login, learner profile, private document hub, personal OCR storage or Supabase conversation history**. Those belonged to the removed AI Bot product. Do not reintroduce them.
+- Menu 18 reuses the shared AI chat (`bvt-ai-chat-widget.js` + `bvt-ai-chat-worker.js`) through its ask-AI buttons. The floating widget keeps its history in `localStorage`; the Worker has no authenticated/personal-data branch.
+- Keep `window.__BVTMenu18Speak` and `window.__BVTMenu18OpenWriting`; the course runtime and shared Menu 7 writing tool depend on them.
+- Never delete `menu18-hsk-course.js`, the HSK 1–9 course JSON files, `qa-tests/menu18-*`, `.github/workflows/qa-hsk-menu18.yml`, or any HSK vocabulary/grammar dataset just because a filename or comment says `menu18`.
+
+## Legacy Menu 18 removal (2027-01-02)
+
+- Removed the unused AI Bot backend source: `supabase/functions/document-hub/`, `supabase/functions/list-documents/`, `supabase/functions/save-ocr/`.
+- Removed the Supabase authentication, JWT verification, learner-knowledge retrieval and conversation persistence branch from `bvt-ai-chat-worker.js`; removed `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` from `wrangler.toml`.
+- Kept `supabase/migrations/20261209120000_menu18_saved_vocabulary.sql` and `supabase/migrations/20261209150206_menu18_personal_data_foundation.sql` as historical migrations. Do not delete or rewrite applied migrations.
+- Supabase production tables `menu18_saved_vocabulary`, `menu18_profiles`, `menu18_conversations`, `menu18_messages`, the shared `documents` table, the private `documents` bucket and the three deployed Edge Functions still exist. The current app has no caller. Do not drop tables, delete buckets/objects, remove RLS policies, change Auth or run destructive migrations without explicit owner authorization and a data backup plan.
+- `qa-tests/menu18-legacy-cleanup.test.cjs` guards this removal. Update it with the code, do not weaken it.
 
 ## Menu 1.2 vocabulary-data independence (2027-01-02)
 

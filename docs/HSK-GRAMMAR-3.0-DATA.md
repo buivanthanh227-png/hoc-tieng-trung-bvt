@@ -21,7 +21,7 @@ Dữ liệu giữ nguyên tên nhóm, cấu trúc ngữ pháp, nội dung và c�
 
 CTI trình bày 134 mục nâng cao ở một nhóm HSK 7–9 chung. Ứng dụng giữ đúng nhóm đó, không tự chia 134 mục thành HSK 7, HSK 8 và HSK 9 khi bảng nguồn không cung cấp cách chia riêng.
 
-## Hai cách sử dụng trong ứng dụng
+## Cách sử dụng trong ứng dụng
 
 ### Menu 1 — Tra cứu công khai
 
@@ -31,21 +31,18 @@ CTI trình bày 134 mục nâng cao ở một nhóm HSK 7–9 chung. Ứng dụn
 - Tìm trong cấu trúc, nhóm và câu ví dụ gốc; lọc theo nhóm ngữ pháp; phân trang.
 - Không ghi dữ liệu vào hồ sơ cá nhân.
 
-### Menu 18 — Kho ngữ pháp học tập cá nhân
+### Menu 18 — Giáo trình HSK 3.0
 
-- Chỉ xuất hiện trong workspace sau khi đăng nhập.
-- Người dùng chọn cấp HSK rồi chọn **chỉ cấp đã chọn** hoặc **gồm cấp thấp hơn**.
-- Ví dụ: HSK 4 riêng = 95 mục; HSK 1–4 tích lũy = 339 mục.
-- HSK 7–9 riêng = 134 mục; chọn tích lũy HSK 1–9 = 593 mục.
-- Tài khoản lưu cấu hình ở `menu18_profiles.preferences.hskGrammarBank`; không sao chép 593 mục vào từng tài khoản và không tạo bảng mới.
-- Danh sách hiển thị được tính từ cùng tệp nguồn; AI Chat nhận cấp độ/phạm vi từ hồ sơ, và nút “Hỏi AI về mục này” gửi nguyên cấu trúc cùng câu ví dụ của mục đang xem để người học yêu cầu giải thích.
+- Menu 18 dùng ID ngữ pháp đã kiểm chứng trong tệp dữ liệu để mở đúng mục ngữ pháp của bài học.
+- Không còn kho ngữ pháp cá nhân, không lưu cấu hình `hskGrammarBank` theo tài khoản. Phần này thuộc Menu 18 AI Bot cũ và đã bị xóa ngày 2027-01-02.
+- Nút “Hỏi AI về mục này” trên trang ngữ pháp gửi nguyên cấu trúc cùng câu ví dụ của mục đang xem vào AI chat dùng chung để người học yêu cầu giải thích.
 
 ## Tệp và kiểm thử
 
 - Nguồn dữ liệu: `data/hsk-grammar-3.0-cti-2026-12-10.json`
 - Menu 1 runtime: `hsk-grammar-browser.js`
 - Menu 1 style: `hsk-grammar-browser.css`
-- Kiểm thử dữ liệu và hai luồng: `qa-tests/hsk-grammar-browser.test.cjs`
+- Kiểm thử dữ liệu và luồng tra cứu: `qa-tests/hsk-grammar-browser.test.cjs`
 - Kiểm thử cache/offline của Service Worker: `qa-tests/sw.test.cjs`
 
 ## Nguồn tham khảo
