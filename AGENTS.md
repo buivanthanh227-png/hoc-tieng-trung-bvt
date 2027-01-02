@@ -53,3 +53,11 @@ Before inspecting or changing application code, read:
 - Never let Menu 1.2 depend on the CVDICT rows (`window.dictionary`) or on Menu 1.1 again; `findExactGloss` survives only as a fallback for a failed gloss fetch.
 - Regenerate the gloss file (`node tools/build_hsk_gloss.cjs`) whenever the CVDICT snapshot or the HSK snapshot changes, then run `qa-tests/menu12-standalone-gloss.test.cjs`.
 - Still coupled to CVDICT and to be decoupled before Menu 1.1 is deleted: the "Nguồn: HSK" practice pool (`buildPracticeSet` in `hsk-dictionary.js`, `ensureStudyHskRows`/`studyForEachDictionaryIndex`/`searchScoreForRow` in `index.html`). Blocking the CVDICT request drops the HSK 1 pool from 295 to 126 words.
+
+## Menu 1.2 controls (2027-01-02)
+
+- The level row ends with a full-width `Tất cả` chip (`data-hsk-level=""`, `data-hsk-all="true"`, colour `#334155`). Pressing it clears the stored level and lists all 11.000 words, so a search can continue across HSK 1–9 without picking each level.
+- Card actions, left to right: `Phát Âm` (speech), `Viết Cơ Bản`, `Viết Nâng Cao`, `HỎI AI`. Labels are visible text under the icon; keep `.hsk-action-icon` / `.hsk-action-label`.
+- `Viết Cơ Bản` calls `window.__bvtOpenBasicWriting({word, pinyin, meaning})` defined in `index.html`, which reuses the Menu 1.1 stroke dialog (`openStrokeModal`): one pass per stroke, so a 4-stroke character is written 4 times and the exercise ends.
+- `Viết Nâng Cao` keeps the cumulative dialog `window.BVTHSKWriting.open({word, level})`: every round repeats the previous strokes and adds one more.
+- CSS for these buttons is owned by the block at the end of the `<style id="hsk-writing-modal-css">` tag plus `#panel-dict .hsk-level-button-all`; the older 48x48 icon-only rule must not come back.

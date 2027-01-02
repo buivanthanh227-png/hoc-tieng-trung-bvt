@@ -2412,6 +2412,9 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-level-button[data-hsk-level="五级"]{background:#a21caf}
 #panel-dict .hsk-level-button[data-hsk-level="六级"]{background:#854d0e}
 #panel-dict .hsk-level-button[data-hsk-level="七-九级"]{background:#3730a3}
+#panel-dict .hsk-level-button-all{grid-column:1/-1;flex-direction:row;gap:8px;background:#334155;letter-spacing:.2px}
+#panel-dict .hsk-level-button-all>span{font-size:12.5px}
+#panel-dict .hsk-level-button-all>small{font-size:10px}
 #panel-dict .hsk-level-button[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.25);outline-offset:1px;filter:brightness(.82);transform:translateY(-1px)}
 #panel-dict .hsk-level-button:focus-visible{outline:3px solid #111827;outline-offset:2px}
 #panel-dict .hsk-controls input{width:100%;min-width:0;min-height:42px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:9px 11px;font:inherit}
@@ -2427,7 +2430,12 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-word-meta{grid-column:2;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;color:#667085;font-size:11px}
 #panel-dict .hsk-level-badge{padding:3px 7px;border-radius:999px;background:#eaf2ff;color:#174ea6;font-weight:750}
 #panel-dict .hsk-word-actions{grid-column:2/-1;grid-row:3;justify-self:start;align-self:center;display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:flex-start;max-width:100%}
-#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{display:inline-flex;align-items:center;justify-content:center;width:38px;min-width:38px;min-height:38px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1e293b;font-size:18px;cursor:pointer;touch-action:manipulation}
+#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:auto;min-width:62px;min-height:38px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1e293b;font-size:9.5px;font-weight:750;line-height:1.15;cursor:pointer;touch-action:manipulation}
+#panel-dict .hsk-action-icon{font-size:15px;line-height:1}
+#panel-dict .hsk-action-label{font-size:9.5px;font-weight:800;line-height:1.1;white-space:nowrap}
+#panel-dict .hsk-write-basic{border-color:#0f766e;background:#f0fdfa;color:#0f766e}
+#panel-dict .hsk-write-advanced{border-color:#7c3aed;background:#f5f3ff;color:#7c3aed}
+#panel-dict .hsk-ask-ai-button{min-width:62px}
 #panel-dict .hsk-speak-button:hover,#panel-dict .hsk-write-button:hover{background:#f1f5f9}
 #panel-dict .hsk-ask-ai-button{display:inline-flex;align-items:center;justify-content:center;gap:3px;width:78px;min-width:0;min-height:38px;height:auto;padding:5px 6px;border:1px solid #6d28d9;border-radius:9px;background:linear-gradient(135deg,#7c3aed 0%,#4f46e5 100%);color:#fff;font-size:11px;font-weight:900;line-height:1.2;text-align:center;white-space:normal;box-shadow:0 2px 0 #4c1d95,0 4px 10px rgba(79,70,229,.18);cursor:pointer}
 #panel-dict .hsk-ask-ai-button::before{content:none;display:none}#panel-dict .hsk-ask-ai-icon{display:block;flex:0 0 auto;width:20px;height:20px;color:#fff}#panel-dict .hsk-ask-ai-button{flex-direction:column;gap:2px}#panel-dict .hsk-ask-ai-label{font-size:9.5px;font-weight:900;line-height:1;letter-spacing:-.2px;white-space:nowrap}
@@ -2453,7 +2461,7 @@ body .panel .section-title * { color: inherit !important; }
  #panel-dict .hsk-lookup-button{grid-column:3;grid-row:2;min-height:44px;padding:10px 14px;font-size:12px}
  #panel-dict .hsk-ask-ai-button{min-height:44px;padding:10px 14px;font-size:12px}
 }
-@media(max-width:360px){#panel-dict .hsk-word-card{grid-template-columns:32px minmax(0,1fr) auto}#panel-dict .hsk-word-number{width:28px;min-width:28px;min-height:23px;font-size:10.5px}#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}#panel-dict .hsk-word-actions{gap:4px}}
+@media(max-width:360px){#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{min-width:56px;padding:3px 5px}#panel-dict .hsk-word-card{grid-template-columns:32px minmax(0,1fr) auto}#panel-dict .hsk-word-number{width:28px;min-width:28px;min-height:23px;font-size:10.5px}#panel-dict .hsk-word-main{grid-template-columns:minmax(36px,.65fr) minmax(50px,.9fr) minmax(0,1.8fr);gap:4px}#panel-dict .hsk-word-hanzi{font-size:15px}#panel-dict .hsk-word-actions{gap:4px}}
 </style>
 
 
@@ -2661,12 +2669,12 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
   #panel-dict .hsk-word-actions .hsk-ask-ai-button{
     box-sizing:border-box;
     display:flex;
-    flex:1 1 0;
+    flex:1 1 100%;
     grid-column:auto !important;
     grid-row:auto !important;
     align-items:center;
     justify-content:center;
-    width:0;
+    width:auto;
     min-width:0;
     min-height:44px;
     margin:0;
@@ -2677,6 +2685,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     white-space:normal;
     overflow-wrap:anywhere;
   }
+  #panel-dict .hsk-word-actions .hsk-ask-ai-button{flex-direction:row;gap:6px}
 }
 </style>
 
@@ -2696,7 +2705,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 .hsk-writing-controls{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 8px}.hsk-writing-controls .btn{min-height:36px;padding:7px 13px;font-size:11px;font-weight:800;border-radius:999px;border:1px solid #99f6e4;background:linear-gradient(180deg,#ffffff,#eefbf8);color:#0f766e;box-shadow:0 4px 12px -8px rgba(15,118,110,.9)}#hsk-writing-restart{border-color:#0f766e;background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;box-shadow:0 8px 18px -10px rgba(15,118,110,1)}
 .hsk-writing-board{background-color:#fffdf5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M50 0V100M0 50H100M0 0L100 100M100 0L0 100' fill='none' stroke='%23e7d7c2' stroke-width='0.3'/%3E%3C/svg%3E");background-size:100% 100%;background-repeat:no-repeat;touch-action:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none}
 .hsk-writing-svg{width:100%;height:100%;touch-action:none}.hsk-writing-grid-border{fill:#fffdf7;stroke:#9d8e78;stroke-width:8}.hsk-writing-grid-lines{fill:none;stroke:#d7b9ad;stroke-width:5;stroke-dasharray:14 12}.hsk-writing-guide{fill:#c9cdd3;stroke:#aeb4bd;stroke-width:2;stroke-linejoin:round;opacity:.62}.hsk-writing-start{fill:#b42318;stroke:white;stroke-width:8}.hsk-writing-user{fill:none;stroke:#244d83;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.hsk-writing-user.correct{stroke:#16834a}.hsk-writing-complete{fill:#252b35;stroke:#252b35;stroke-width:3;stroke-linejoin:round}
-#panel-dict .hsk-word-actions{display:flex;align-items:center;gap:7px;flex-wrap:nowrap}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button,#panel-dict .hsk-ask-ai-button{box-sizing:border-box;display:inline-flex;flex:0 0 48px;align-items:center;justify-content:center;width:48px;min-width:48px;max-width:48px;height:48px;min-height:48px;max-height:48px;padding:0;border-radius:10px;line-height:1;cursor:pointer;touch-action:manipulation}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{font-size:21px}#panel-dict .hsk-ask-ai-button{font-size:11.5px;font-weight:900;letter-spacing:-.25px;white-space:nowrap;gap:0}#panel-dict .hsk-ask-ai-button::before{display:none}
+#panel-dict .hsk-word-actions{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button,#panel-dict .hsk-ask-ai-button{box-sizing:border-box;display:inline-flex;flex:0 1 auto;align-items:center;justify-content:center;width:auto;min-width:56px;max-width:100%;height:auto;min-height:48px;max-height:none;padding:3px 6px;border-radius:10px;line-height:1.1;cursor:pointer;touch-action:manipulation}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{flex-direction:column;gap:2px;font-size:11px}#panel-dict .hsk-action-icon{font-size:16px;line-height:1}#panel-dict .hsk-action-label{font-size:10px;font-weight:800;line-height:1.1;white-space:nowrap}@media(min-width:561px){#panel-dict .hsk-word-actions .hsk-ask-ai-button{flex:0 1 auto;width:auto;min-width:56px;padding:3px 6px;font-size:10px}}#panel-dict .hsk-ask-ai-button{font-size:11.5px;font-weight:900;letter-spacing:-.25px;white-space:nowrap;gap:0}#panel-dict .hsk-ask-ai-button::before{display:none}
 @media(max-width:520px){.hsk-writing-dialog{--hsk-writing-square:min(100%,calc((100vh - 236px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))/2));padding:9px;border-radius:14px}.hsk-writing-panel{padding:6px}.hsk-writing-stage{width:var(--hsk-writing-square);height:var(--hsk-writing-square);max-width:420px;max-height:420px}.hsk-writing-controls{gap:6px}.hsk-writing-controls .btn{min-height:34px;padding:6px 9px;font-size:10px}.hsk-writing-fallback{font-size:48px}}
 </style>
 </head>
@@ -2791,6 +2800,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <button class="hsk-level-button" type="button" data-hsk-level="五级" aria-label="HSK 5 · 1.600 từ" aria-pressed="false"><span>HSK 5</span><small>1.600 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
+      <button class="hsk-level-button hsk-level-button-all" type="button" data-hsk-level="" data-hsk-all="true" aria-label="Tất cả · 11.000 từ HSK 1 đến 9" aria-pressed="false"><span>Tất cả</span><small>11.000 từ</small></button>
      </div>
      <label for="hsk-search"><span>Tra cứu từ vựng trong toàn bộ HSK 1–9</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"></label>
     </div>
@@ -4259,6 +4269,12 @@ $('stroke-replay').addEventListener('click',()=>{const writer=strokeModelWriter,
 $('stroke-start-quiz').addEventListener('click',()=>{if(typeof HanziWriter==='undefined')return;const token=strokeSelectionToken,quizChar=activeStrokeChar;let quizWriter=null;$('stroke-quiz').innerHTML='';$('stroke-feedback').textContent='Đang chờ bạn viết nét…';try{quizWriter=HanziWriter.create('stroke-quiz',quizChar,{...strokeWriterOptions('stroke-quiz'),charDataLoader:strokeDataLoader,showCharacter:false,showOutline:false,showHintAfterMisses:2,strokeColor:'#15803d',drawingColor:'#202938',drawingWidth:5,onLoadCharDataError:err=>{if(token!==strokeSelectionToken||strokeQuizWriter!==quizWriter)return;$('stroke-feedback').textContent=strokeDataErrorMessage(err)+' Hãy thử Bishun.net.';$('stroke-start-quiz').disabled=true;}});strokeQuizWriter=quizWriter;watchStrokeWriterSize('stroke-quiz',quizWriter);quizWriter.quiz({showHintAfterMisses:2,onCorrectStroke:data=>{if(token!==strokeSelectionToken||strokeQuizWriter!==quizWriter)return;$('stroke-feedback').textContent='Đúng nét '+(data.strokeNum+1)+'; còn '+data.strokesRemaining+' nét.';},onMistake:data=>{if(token!==strokeSelectionToken||strokeQuizWriter!==quizWriter)return;$('stroke-feedback').textContent='Chưa đúng nét '+(data.strokeNum+1)+'. Xem lại hoạt ảnh mẫu.';},onComplete:data=>{if(token!==strokeSelectionToken||strokeQuizWriter!==quizWriter)return;$('stroke-feedback').textContent='Hoàn thành chữ '+quizChar+'! Số lần viết sai: '+data.totalMistakes+'. Bấm Bắt đầu luyện để thử lại.';$('stroke-start-quiz').textContent='↻ Luyện lại';}});}catch(e){if(token!==strokeSelectionToken)return;$('stroke-feedback').textContent='Không thể bắt đầu bài luyện cho chữ này.';}});
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400);}
 function entryForWord(word){return dictionary.find(r=>r[0]===word||r[1]===word)||null;}
+window.__bvtOpenBasicWriting=function(entry){
+ const word=String(entry&&entry.word||'').trim();
+ if(!/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/.test(word))return false;
+ openStrokeModal([word,word,String(entry.pinyin||''),String(entry.meaning||'')]);
+ return true;
+};
 window.__BVTMenu18OpenWriting=function(word){const values=Array.isArray(word)?word:[word];const raw=values.map(value=>String(value||'').trim()).filter(Boolean);const chars=[...new Set([...raw.join('')].filter(ch=>/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2FA1F}]/u.test(ch)))];if(!chars.length){if(typeof toast==='function')toast('Không tìm thấy chữ Hán để luyện viết.');return;}const joined=chars.join('');const row=(raw.length===1?entryForWord(raw[0]):null)||[joined,joined,'Luyện viết',raw.length>1?'Các chữ cần luyện trong bài':'',''];openStrokeModal(row);if(raw.length>1){const title=document.getElementById('stroke-word-title');if(title)title.textContent='Luyện viết '+chars.length+' chữ của bài';}};
 function defaultRole(simp){return roleHints[simp]||'auto';}
 function addToCombine(index){const row=dictionary[index];if(!row)return;addCombineRow(row);}
@@ -10329,7 +10345,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102a" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102b" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 

@@ -401,6 +401,7 @@
     let loadPromise = null;
     let page = 1;
     let selectedLevel = '';
+    let showAllLevels = false;
     let dictionaryIndex = null;
     let glossMap = new Map();
     let bakedGlossReady = false;
@@ -468,7 +469,7 @@
 
     function render() {
       list.replaceChildren();
-      if (!selectedLevel && !String(searchInput.value || '').trim()) {
+      if (!selectedLevel && !showAllLevels && !String(searchInput.value || '').trim()) {
         page = 1;
         count.textContent = '0 mục';
         pageLabel.textContent = '—';
@@ -528,7 +529,7 @@
         const speakBtn = doc.createElement('button');
         speakBtn.type = 'button';
         speakBtn.className = 'hsk-speak-button';
-        speakBtn.textContent = '🔊';
+        speakBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">🔊</span><span class="hsk-action-label">Phát Âm</span>';
         speakBtn.setAttribute('aria-label', 'Phát âm ' + hanzi);
         speakBtn.title = 'Nghe phát âm';
         speakBtn.addEventListener('click', () => {
@@ -542,12 +543,26 @@
           utterance.rate = 0.82;
           win.speechSynthesis.speak(utterance);
         });
+        const basicWriteBtn = doc.createElement('button');
+        basicWriteBtn.type = 'button';
+        basicWriteBtn.className = 'hsk-write-button hsk-write-basic';
+        basicWriteBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">✍</span><span class="hsk-action-label">Viết Cơ Bản</span>';
+        basicWriteBtn.setAttribute('aria-label', 'Viết cơ bản ' + hanzi);
+        basicWriteBtn.title = 'Viết cơ bản: viết đủ số nét là xong';
+        basicWriteBtn.addEventListener('click', () => {
+          if (typeof win.__bvtOpenBasicWriting !== 'function') {
+            if (status) { status.hidden = false; status.textContent = 'Chức năng viết cơ bản đang tải. Hãy thử lại.'; }
+            return;
+          }
+          try { win.__bvtOpenBasicWriting({ word: hanzi, pinyin: String(record.pinyin || ''), meaning: String(gloss.vi || '') }); }
+          catch (_) { if (status) { status.hidden = false; status.textContent = 'Không mở được cửa sổ viết cơ bản. Hãy thử lại.'; } }
+        });
         const writeBtn = doc.createElement('button');
         writeBtn.type = 'button';
-        writeBtn.className = 'hsk-write-button';
-        writeBtn.textContent = '✍️';
-        writeBtn.setAttribute('aria-label', 'Luyện viết ' + hanzi);
-        writeBtn.title = 'Luyện viết từng nét';
+        writeBtn.className = 'hsk-write-button hsk-write-advanced';
+        writeBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">✍</span><span class="hsk-action-label">Viết Nâng Cao</span>';
+        writeBtn.setAttribute('aria-label', 'Viết nâng cao ' + hanzi);
+        writeBtn.title = 'Viết nâng cao: lặp lại và cộng dồn từng nét';
         writeBtn.addEventListener('click', async () => {
           const api = win.BVTHSKWriting;
           if (!api || typeof api.open !== 'function') {
@@ -609,7 +624,7 @@
           };
           setTimeout(poll, 100);
         });
-        actions.append(speakBtn, writeBtn, askAiBtn);
+        actions.append(speakBtn, basicWriteBtn, writeBtn, askAiBtn);
         card.append(main, meta, actions);
         list.appendChild(card);
       }
@@ -652,18 +667,25 @@
 
     function activateLevel(level) {
       selectedLevel = LEVELS.some(item => item.key === level) ? level : '';
+      showAllLevels = !selectedLevel;
       try {
         if (selectedLevel) win.localStorage.setItem('bvt-study-hsk-level-v1', selectedLevel);
+        else win.localStorage.removeItem('bvt-study-hsk-level-v1');
       } catch (_) {}
       levelButtons.forEach(button => {
-        button.setAttribute('aria-pressed', String(button.dataset.hskLevel === selectedLevel));
+        const isAllButton = !button.dataset.hskLevel;
+        button.setAttribute('aria-pressed', String(isAllButton ? showAllLevels : button.dataset.hskLevel === selectedLevel));
       });
       if (selectedLevel && typeof win.dispatchEvent === 'function' && typeof win.CustomEvent === 'function') {
         win.dispatchEvent(new win.CustomEvent('bvt:hsk-level-change', { detail: { level: selectedLevel, source: 'menu1' } }));
       }
       searchInput.disabled = false;
       page = 1;
-      if (!selectedLevel) { render(); return; }
+      if (!selectedLevel) {
+        if (records) render();
+        else loadData().catch(() => {});
+        return;
+      }
       if (records) render();
       else loadData().catch(() => {});
     }

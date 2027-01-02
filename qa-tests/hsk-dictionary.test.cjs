@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102a'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102b'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -211,7 +211,7 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
   assert.match(runtime, /querySelectorAll\('\[data-hsk-level\]'\)/);
   assert.match(runtime, /button\.addEventListener\('click', \(\) => activateLevel\(button\.dataset\.hskLevel\)\)/);
-  assert.match(runtime, /if \(!selectedLevel && !String\(searchInput\.value \|\| ''\)\.trim\(\)\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
+  assert.match(runtime, /if \(!selectedLevel && !showAllLevels && !String\(searchInput\.value \|\| ''\)\.trim\(\)\) \{[\s\S]*?hsk-empty[\s\S]*?return;/);
   assert.match(runtime, /if \(records\) render\(\);\s*else loadData\(\)\.catch/);
   assert.match(runtime, /searchInput\.disabled = false;/);
   assert.match(runtime, /data-hsk-prev/);
@@ -222,12 +222,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102a"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102a'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102b"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102b'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102a/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102b/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -253,7 +253,10 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.match(html, /id="hsk-writing-modal"/);
   assert.match(runtime, /api\.open\(\{ word: hanzi, level: record\.levelName \|\| '' \}\)/);
   assert.doesNotMatch(html, /menu1-tab-strokes|menu1-panel-strokes|menu14-stroke-tool/);
-  assert.match(html, /\.hsk-speak-button,#panel-dict \.hsk-write-button,#panel-dict \.hsk-ask-ai-button\{[^}]*flex:0 0 48px[^}]*width:48px[^}]*height:48px/);
+  // Action buttons carry an icon and a Vietnamese label, so they size to their content
+  // instead of the old fixed 48x48 icon box, and they stay at least 48px tall for touch.
+  assert.match(html, /\.hsk-speak-button,#panel-dict \.hsk-write-button,#panel-dict \.hsk-ask-ai-button\{[^}]*min-height:48px[^}]*\}/);
+  assert.match(html, /#panel-dict \.hsk-action-label\{[^}]*font-size:10px/);
 });
 
 test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact word context', async () => {
@@ -371,13 +374,18 @@ test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact
   assert.equal(cards.length, 10);
   const secondCardActions = cards[1].children[3];
   assert.equal(secondCardActions.className, 'hsk-word-actions');
-  assert.equal(secondCardActions.children[0].textContent, '🔊');
-  assert.equal(secondCardActions.children[1].textContent, '✍️');
-  // The ask-AI button carries the robot mark plus the label; the sandbox DOM stores markup, not children.
-  assert.match(secondCardActions.children[2].innerHTML, /class="hsk-ask-ai-icon"/);
-  assert.match(secondCardActions.children[2].innerHTML, /<span class="hsk-ask-ai-label">HỎI AI<\/span>/);
+  assert.equal(secondCardActions.children.length, 4, 'each card offers speak, basic writing, advanced writing and AI');
+  // Buttons carry an icon plus a visible Vietnamese label; the sandbox DOM stores markup, not children.
+  assert.match(secondCardActions.children[0].innerHTML, /<span class="hsk-action-icon"[^>]*>🔊<\/span>/);
+  assert.match(secondCardActions.children[0].innerHTML, /<span class="hsk-action-label">Phát Âm<\/span>/);
+  assert.match(secondCardActions.children[1].innerHTML, /<span class="hsk-action-label">Viết Cơ Bản<\/span>/);
+  assert.equal(secondCardActions.children[1].className, 'hsk-write-button hsk-write-basic');
+  assert.match(secondCardActions.children[2].innerHTML, /<span class="hsk-action-label">Viết Nâng Cao<\/span>/);
+  assert.equal(secondCardActions.children[2].className, 'hsk-write-button hsk-write-advanced');
+  assert.match(secondCardActions.children[3].innerHTML, /class="hsk-ask-ai-icon"/);
+  assert.match(secondCardActions.children[3].innerHTML, /<span class="hsk-ask-ai-label">HỎI AI<\/span>/);
 
-  secondCardActions.children[2].listeners.click[0]();
+  secondCardActions.children[3].listeners.click[0]();
   assert.equal(openedPrompts.length, 1);
   assert.match(openedPrompts[0], /- Chữ Hán: 本/);
   assert.match(openedPrompts[0], /- Pinyin: běn/);
@@ -389,8 +397,9 @@ test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact
   assert.match(thirdCard.children[1].children[2].textContent, /phía sau.*sau đó/);
   const thirdCardActions = thirdCard.children[3];
   assert.equal(thirdCardActions.children[0].attributes['aria-label'], 'Phát âm 后');
-  assert.equal(thirdCardActions.children[1].attributes['aria-label'], 'Luyện viết 后');
-  thirdCardActions.children[2].listeners.click[0]();
+  assert.equal(thirdCardActions.children[1].attributes['aria-label'], 'Viết cơ bản 后');
+  assert.equal(thirdCardActions.children[2].attributes['aria-label'], 'Viết nâng cao 后');
+  thirdCardActions.children[3].listeners.click[0]();
   assert.equal(openedPrompts.length, 2);
   assert.match(openedPrompts[1], /- Chữ Hán: 后/);
   assert.match(openedPrompts[1], /- Pinyin: hòu/);
@@ -399,7 +408,7 @@ test('Menu 1.2 HSK cards render pronunciation, writing and AI actions with exact
   delete sandbox.BVTAiChat;
   sandbox.parent = sandbox;
   const firstCardActions = cards[0].children[3];
-  firstCardActions.children[2].listeners.click[0]();
+  firstCardActions.children[3].listeners.click[0]();
   // Không còn fallback ghi đè textarea: khi chưa có BVTAiChat.ask thì chỉ báo trạng thái.
   assert.equal(shadowPanel.classList.contains('open'), false);
   assert.equal(shadowInput.value, '');
