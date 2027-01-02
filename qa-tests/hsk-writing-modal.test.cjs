@@ -66,6 +66,11 @@ test('top model animation loops automatically without a restart button or forced
  assert.doesNotMatch(html,/Ô ly luyện viết<\/h3>/,'the practice heading row must be gone');
  assert.doesNotMatch(html,/hsk-writing-model-heading/);
  assert.match(html,/\.hsk-writing-controls\{[^}]*justify-content:center/,'the practice buttons must be centred');
+ // Both cells share one tianzige background: two diagonals plus a centred horizontal and vertical line.
+ const boardRule=html.match(/\.hsk-writing-board\{background-color:[^}]*\}/)[0];
+ assert.equal((boardRule.match(/linear-gradient\(/g)||[]).length,4,'the grid must paint two diagonals and a centred cross');
+ assert.match(boardRule,/linear-gradient\(90deg,transparent calc\(50% - \.5px\),#d6bfa1 50%/,'the vertical centre line must be drawn');
+ assert.match(boardRule,/linear-gradient\(transparent calc\(50% - \.5px\),#d6bfa1 50%/,'the horizontal centre line must be drawn');
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -87,9 +92,9 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101r']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101r/);
- assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101s']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101s/);
+ assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101e/);
 });
 
 test('the two squares are clones: equal size, equal position, no static Hanzi, no clipped grid',()=>{
