@@ -61,7 +61,7 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-c'));
   assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
@@ -155,8 +155,8 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
     assert.ok(browserCss.includes('.hsk-grammar-level[data-grammar-level="' + grammarLevel + '"]{background:' + color + '}'), 'Menu 1.3 button does not reuse Menu 1.2 color for HSK ' + grammarLevel);
     assert.ok(browserCss.includes('.hsk-grammar-level-tag[data-grammar-level-tag="' + grammarLevel + '"]{background:' + color + ';color:#fff}'), 'Menu 1.3 card tag does not reuse Menu 1.2 color for HSK ' + grammarLevel);
   }
-  assert.ok(browserCss.includes('.hsk-grammar-level[data-grammar-level="all"]{background:#c2410c}'), 'All button must use its own distinct color');
-  assert.ok(!palette.some(([, , color]) => color === '#c2410c'), 'All color must differ from every HSK level color');
+  assert.ok(browserCss.includes('.hsk-grammar-level[data-grammar-level="all"]{background:#fbbf24'), 'All button must reuse the Menu 1.2 Tất cả amber');
+  assert.ok(!palette.some(([, , color]) => color === '#fbbf24'), 'All color must differ from every HSK level color');
   assert.ok(browserJs.includes('data-grammar-level-tag="'), 'Each grammar card tag must carry its HSK level for coloring');
   assert.ok(indexHtml.includes('TÌM NGỮ PHÁP HSK 3.0'), 'Menu 1.3 search label must be renamed');
   assert.ok(!indexHtml.includes('<label for="hsk-grammar-structure-search">CẤU TRÚC NGỮ PHÁP'), 'Old Menu 1.3 search label must be gone');
@@ -165,7 +165,7 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
   assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-b'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-c'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a'));
 });
 
