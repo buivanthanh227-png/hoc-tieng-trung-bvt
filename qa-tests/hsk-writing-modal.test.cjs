@@ -61,7 +61,11 @@ test('top model animation loops automatically without a restart button or forced
  assert.match(js,/if\(!Number\.isInteger\(index\)\|\|index===activeIndex\|\|index>=activeChars\.length\)return;loadCharacter\(index\);/);
  assert.doesNotMatch(js,/length===2/,'no path may limit character switching to two character words');
  assert.doesNotMatch(js,/nextChar/);
- assert.match(html,/\.hsk-writing-char\[aria-current="true"\]\{[^}]*border-color:#b42318/,'the active character must be marked');
+ assert.match(html,/\.hsk-writing-char\[aria-current="true"\]\{[^}]*border-color:#115e59[^}]*color:#fff/,'the active character must stand out from the idle buttons');
+ // The practice panel carries no heading row of its own, and its two buttons sit in the middle.
+ assert.doesNotMatch(html,/Ô ly luyện viết<\/h3>/,'the practice heading row must be gone');
+ assert.doesNotMatch(html,/hsk-writing-model-heading/);
+ assert.match(html,/\.hsk-writing-controls\{[^}]*justify-content:center/,'the practice buttons must be centred');
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -83,8 +87,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101q']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101q/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101r']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101r/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 
