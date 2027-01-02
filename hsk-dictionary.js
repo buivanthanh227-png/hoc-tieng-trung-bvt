@@ -533,33 +533,6 @@
       });
     }
 
-    function lookupInTab11(hanzi, trigger) {
-      const word = String(hanzi || '').trim();
-      if (!word) return;
-      if (trigger) {
-        trigger.dataset.hskFocusKey = word + '|' + String(trigger.dataset.hskLookupPinyin || '');
-        if (typeof win.__menu1SetHskReturnFocus === 'function') win.__menu1SetHskReturnFocus(trigger.dataset.hskFocusKey);
-      }
-      if (typeof win.__menu1PrepareHskLookup === 'function') win.__menu1PrepareHskLookup();
-      const dictTab = doc.getElementById('menu1-tab-dict');
-      if (dictTab) dictTab.click();
-      const hanziInput = doc.getElementById('dict-search-hanzi');
-      const pinyinInput = doc.getElementById('dict-search-pinyin');
-      const meaningInput = doc.getElementById('dict-search-meaning');
-      if (hanziInput) hanziInput.value = word;
-      if (pinyinInput) pinyinInput.value = '';
-      if (meaningInput) meaningInput.value = '';
-      doc.querySelectorAll('[data-dict-tone]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-      if (typeof win.__menu1RestoreDictState === 'function') {
-        try { win.__menu1RestoreDictState({ hanzi: word, pinyin: '', meaning: '', tone: null, page: 1 }); } catch (_) {}
-      } else if (typeof win.applyFilter === 'function') {
-        win.applyFilter();
-      }
-      const backRow = doc.getElementById('hsk-lookup-back-row');
-      if (backRow) backRow.hidden = false;
-      if (typeof win.scrollTo === 'function') win.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
     function render() {
       list.replaceChildren();
       if (!selectedLevel && !showAllLevels && !String(searchInput.value || '').trim()) {

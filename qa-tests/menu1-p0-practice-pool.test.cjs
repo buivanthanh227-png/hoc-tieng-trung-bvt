@@ -9,8 +9,8 @@ const hsk = require('../hsk-dictionary.js');
 
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const cvdict = JSON.parse(fs.readFileSync(path.join(root, 'data/cvdict-vi-2024-tones-122523.json'), 'utf8'));
 const hskData = JSON.parse(fs.readFileSync(path.join(root, 'data/hsk-3.0-cti-2026-12-05.json'), 'utf8'));
+const hskGloss = JSON.parse(fs.readFileSync(path.join(root, 'data/hsk-3.0-vi-gloss-20270101.json'), 'utf8'));
 
 function sliceBetween(startMarker, endMarker) {
   const start = html.indexOf(startMarker);
@@ -20,8 +20,13 @@ function sliceBetween(startMarker, endMarker) {
 }
 
 const practicePoolSource = sliceBetween('function practicePool(){', '\nfunction updatePracticeLengthFilter()');
-const dictionaryLoaderSource = sliceBetween('function setDictSourceBadge(', '\nasync function init(){');
-const preparedRows = hsk.buildPracticeSet(hskData.records, '一级', cvdict).rows
+const dictionaryLoaderSource = sliceBetween('function buildDictionaryFromHsk(', '\nasync function init(){');
+const mapper = {};
+vm.createContext(mapper);
+vm.runInContext(sliceBetween('function buildDictionaryFromHsk(', '\nasync function loadHskDictionary(){'), mapper);
+// Menu 1.1 is hidden: every menu now reads the same 11.000 HSK rows the app builds at boot.
+const hskRows = mapper.buildDictionaryFromHsk(hskData, hskGloss);
+const preparedRows = hsk.buildPracticeSet(hskData.records, '一级', hskRows).rows
   .map((row) => [row[0], row[1], row[2], row[3], 'HSK1']);
 
 function patternFromPool(name) {
@@ -37,7 +42,7 @@ function makePracticeContext() {
     studySourceFor: () => 'hsk',
     practicePoolCache: new Map(),
     hskPracticeCache: new Map([['一级', { rows: preparedRows }]]),
-    dictionary: cvdict,
+    dictionary: hskRows,
     buildSeed: () => []
   };
   vm.createContext(context);
@@ -56,67 +61,66 @@ function poolWords(context, length) {
   return words;
 }
 
-function makeDictionaryLoaderContext({ fetchImpl, fetchTextImpl, protocol = 'https:' }) {
+function makeDictionaryLoaderContext({ rowsPayload, glossPayload, fetchImpl } = {}) {
   const status = { hidden: true, className: '', textContent: '' };
-  const updateButton = { disabled: false, addEventListener() {} };
-  const elements = { 'dict-status': status, 'update-dict': updateButton };
   const context = {
-    console, Error, Array, Promise, setTimeout, clearTimeout, AbortController,
-    location: { protocol },
-    dictionary: [['你', '你', 'nǐ', 'bạn']],
-    BUNDLED_DICTIONARY_VERSION: 'cedict-vi-2024-tones-122523',
-    BUNDLED_DICTIONARY_URL: './data/cvdict-vi-2024-tones-122523.json',
-    DATA_URLS: ['https://example.test/CVDICT.u8'],
-    $: (id) => elements[id] || null,
+    console, Error, Array, Promise, Map, Set, String, JSON,
+    dictionary: [['你', '', 'nǐ', 'bạn', '一级']],
+    HSK_DICTIONARY_ROWS_URL: './data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b',
+    HSK_DICTIONARY_GLOSS_URL: './data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a',
+    $: (id) => (id === 'dict-status' ? status : null),
     fetch: fetchImpl,
-    fetchDictionaryText: fetchTextImpl,
-    parseCVDICT: () => Array.from({ length: 50000 }, () => ['漢', '漢', 'hàn', 'chữ Hán']),
-    mergeRows: (rows) => rows,
-    buildSeed: () => [['你', '你', 'nǐ', 'bạn']],
-    setDictionary(rows) { context.dictionary = rows; },
-    setTopStatus(value) { context.topStatus = value; },
-    idbPut: async () => true,
-    localStorage: { getItem: () => null, setItem() {} }
+    buildSeed: () => [['你', '', 'nǐ', 'bạn', '一级']],
+    setDictionary(rows, source) { context.dictionary = rows; context.source = source; },
+    setTopStatus(value) { context.topStatus = value; }
   };
   vm.createContext(context);
   vm.runInContext(dictionaryLoaderSource, context);
-  return { context, status, updateButton };
+  context.rowsPayload = rowsPayload;
+  context.glossPayload = glossPayload;
+  return { context, status };
 }
 
-test('Menu 1.2 dictionary loaders tolerate the absent dict-source-badge element', async () => {
-  assert.doesNotMatch(html, /\$\('dict-source-badge'\)\.textContent\s*=/);
-  assert.match(html, /function setDictSourceBadge\(text\)\{const badge=\$\('dict-source-badge'\);if\(badge\)badge\.textContent=text;\}/);
+test('the boot dictionary is the HSK 3.0 dataset, never the retired 122k CVDICT file', async () => {
+  assert.doesNotMatch(html, /cvdict-vi-2024-tones-122523\.json/i, 'the app must not request the retired dictionary');
+  assert.match(html, /const HSK_DICTIONARY_ROWS_URL='\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
+  assert.match(html, /const HSK_DICTIONARY_GLOSS_URL='\.\/data\/hsk-3\.0-vi-gloss-20270101\.json\?v=hsk-gloss-20270101a'/);
 
-  const bundledRow = ['漢', '漢', 'hàn', 'chữ Hán'];
-  const bundled = makeDictionaryLoaderContext({
-    fetchImpl: async () => ({ ok: true, json: async () => Array.from({ length: 120000 }, () => bundledRow) })
-  });
-  assert.equal(await bundled.context.loadBundledDictionary({ forceRefresh: true }), true);
-  assert.equal(bundled.context.topStatus, 'Từ điển đầy đủ đã sẵn sàng');
+  assert.equal(typeof mapper.buildDictionaryFromHsk, 'function');
 
-  const bundledFailure = makeDictionaryLoaderContext({
-    fetchImpl: async () => { throw new Error('offline'); }
-  });
-  assert.equal(await bundledFailure.context.loadBundledDictionary({ forceRefresh: true }), false);
-  assert.match(bundledFailure.status.textContent, /Chưa tải được bộ từ điển đầy đủ/);
+  const rows = hskRows;
+  assert.equal(rows.length, 11000, 'all HSK rows stay available to every menu');
+  assert.equal(rows[0][0], '爱');
+  assert.equal(rows[0][2], 'ài');
+  assert.equal(rows[0][4], '一级');
+  assert.ok(String(rows[0][3]).length > 0, 'the Vietnamese gloss comes from the audited gloss file');
+  assert.equal(rows[0][1], '', 'the dataset holds no traditional form, so none is invented');
+
+  const unglossed = mapper.buildDictionaryFromHsk({ records: [{ id: 'x', word: '測', pinyin: 'cè', levelName: '七-九级' }] }, { records: [] });
+  assert.equal(unglossed.length, 1);
+  assert.equal(unglossed[0].join('|'), '測||cè||七-九级', 'a missing gloss stays empty instead of being invented');
 });
 
-test('downloadDictionary re-enables the update button after success and failure without a badge element', async () => {
-  const success = makeDictionaryLoaderContext({
-    fetchImpl: async () => { throw new Error('not used'); },
-    fetchTextImpl: async () => '漢 hàn chữ Hán'.repeat(1000)
+test('the HSK loader reports success and keeps the fallback rows when the network fails', async () => {
+  const ok = makeDictionaryLoaderContext({
+    rowsPayload: hskData,
+    glossPayload: hskGloss,
+    fetchImpl: async (url) => ({ ok: true, json: async () => (String(url).includes('gloss') ? hskGloss : hskData) })
   });
-  await success.context.downloadDictionary();
-  assert.equal(success.updateButton.disabled, false);
-  assert.equal(success.context.topStatus, 'Đã nạp từ điển CVDICT');
+  assert.equal(await ok.context.loadHskDictionary(), true);
+  assert.equal(ok.context.dictionary.length, 11000);
+  assert.equal(ok.context.source, 'HSK 3.0 · 11.000 từ');
+  assert.equal(ok.status.hidden, true);
 
-  const failure = makeDictionaryLoaderContext({
-    fetchImpl: async () => { throw new Error('not used'); },
-    fetchTextImpl: async () => { throw new Error('offline'); }
-  });
-  await failure.context.downloadDictionary();
-  assert.equal(failure.updateButton.disabled, false);
-  assert.match(failure.status.textContent, /Chưa tải được bộ từ điển lớn/);
+  const failed = makeDictionaryLoaderContext({ fetchImpl: async () => { throw new Error('offline'); } });
+  assert.equal(await failed.context.loadHskDictionary(), false);
+  assert.equal(failed.context.dictionary.length, 1, 'the fallback rows stay in place');
+  assert.match(failed.status.textContent, /Chưa tải được danh sách HSK 3\.0/);
+  assert.equal(failed.status.hidden, false);
+
+  const httpError = makeDictionaryLoaderContext({ fetchImpl: async () => ({ ok: false, status: 503 }) });
+  assert.equal(await httpError.context.loadHskDictionary(), false);
+  assert.match(httpError.status.textContent, /HTTP 503/);
 });
 
 test('practicePool keeps học words while still filtering a standalone họ meaning', () => {

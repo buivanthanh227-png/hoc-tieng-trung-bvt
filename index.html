@@ -2637,6 +2637,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 #panel-dict .menu1-submenu-copy strong{font-size:12px;line-height:1.35;overflow-wrap:anywhere}
 #panel-dict .menu1-submenu-copy small{font-size:10.5px;line-height:1.35;font-weight:800;opacity:.78}
 #panel-dict .menu1-submenu-panel[hidden]{display:none!important}
+#panel-dict .menu1-submenu-card[hidden]{display:none!important}
 #panel-dict .hsk-lookup-back-row{display:flex;margin:0 0 10px}
 #panel-dict .hsk-lookup-back-row[hidden]{display:none!important}
 #panel-dict .hsk-lookup-back{min-height:40px;border:1px solid #047857;border-radius:10px;background:#047857;color:#fff;padding:8px 14px;font-size:12.5px;font-weight:850;cursor:pointer}
@@ -2654,6 +2655,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  #panel-dict .menu1-submenu-copy strong{font-size:10.5px}
  #panel-dict .menu1-submenu-copy small{font-size:9px}
 }
+#panel-dict .menu1-submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 </style>
 
 
@@ -2761,11 +2763,13 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <section id="panel-dict" class="panel active">
  <div class="card">
   <nav class="menu1-submenu-grid" role="tablist" aria-label="Ba chức năng trong Menu 1">
-   <button type="button" id="menu1-tab-dict" class="menu1-submenu-card menu1-submenu-dict is-active" role="tab" aria-controls="menu1-panel-dict" aria-selected="true" data-menu1-submenu="dict">
+   <!-- 1.1 TỪ ĐIỂN TIẾNG TRUNG (122.523 mục CVDICT) đang ẩn khỏi giao diện; mã và dữ liệu được giữ làm dự phòng.
+     Bật lại: bỏ thuộc tính hidden ở nút này và ở #menu1-panel-dict. -->
+   <button type="button" id="menu1-tab-dict" class="menu1-submenu-card menu1-submenu-dict" role="tab" aria-controls="menu1-panel-dict" aria-selected="false" data-menu1-submenu="dict" hidden aria-hidden="true" tabindex="-1">
     <span class="menu1-submenu-number">1.1</span>
     <span class="menu1-submenu-copy"><strong>TỪ ĐIỂN TIẾNG TRUNG</strong><small>120.827 TỪ</small></span>
    </button>
-   <button type="button" id="menu1-tab-hsk" class="menu1-submenu-card menu1-submenu-hsk" role="tab" aria-controls="menu1-panel-hsk" aria-selected="false" data-menu1-submenu="hsk">
+   <button type="button" id="menu1-tab-hsk" class="menu1-submenu-card menu1-submenu-hsk is-active" role="tab" aria-controls="menu1-panel-hsk" aria-selected="true" data-menu1-submenu="hsk">
     <span class="menu1-submenu-number">1.2</span>
     <span class="menu1-submenu-copy"><strong>TỪ ĐIỂN HSK 1 ĐẾN 9</strong><small>11.000 TỪ HSK 3.0</small></span>
    </button>
@@ -2774,7 +2778,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     <span class="menu1-submenu-copy"><strong>NGỮ PHÁP HSK 3.0</strong><small>593 LOẠI NGỮ PHÁP</small></span>
    </button>
    </nav>
-  <div id="menu1-panel-dict" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-dict">
+  <div id="menu1-panel-dict" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-dict" hidden>
    <div class="hsk-lookup-back-row" id="hsk-lookup-back-row" hidden><button type="button" class="hsk-lookup-back" id="hsk-lookup-back">← QUAY LẠI TỪ ĐIỂN HSK 1.2</button></div>
   <div class="dict-advanced-search" id="dict-advanced-search">
    <label class="dict-search-field dict-search-field-meaning" id="dict-search-field-meaning"><span>1. Tìm bằng nghĩa tiếng Việt</span><input id="dict-search-meaning" class="field" type="search" autocomplete="off" placeholder="Vui lòng nhập"></label>
@@ -2792,13 +2796,13 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
    </div>
   </div>
   <input id="dict-search" class="dict-legacy-search" type="search" tabindex="-1" aria-hidden="true" autocomplete="off">
-  <div class="row between wrap"><span class="subtle" id="dict-result-count" hidden>Bộ từ cơ bản sẵn sàng</span><button class="btn secondary tiny" id="update-dict">Thông tin dữ liệu</button></div>
+  <div class="row between wrap"><span class="subtle" id="dict-result-count" hidden>Bộ từ dự phòng</span></div>
   <div id="dict-status" class="source-status" hidden></div>
   <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page-top">← Trước</button><span id="page-info-top">Trang 1</span><button class="btn secondary tiny" id="next-page-top">Sau →</button></div>
   <div id="dict-list" class="list"></div>
   <div class="pagination dict-pagination"><button class="btn secondary tiny" id="prev-page">← Trước</button><span id="page-info">Trang 1</span><button class="btn secondary tiny" id="next-page">Sau →</button></div>
   </div>
-  <div id="menu1-panel-hsk" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-hsk" hidden>
+  <div id="menu1-panel-hsk" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-hsk">
   <section id="hsk-vocabulary-browser" class="hsk-browser">
    <div class="hsk-browser-content">
     <p class="hsk-status" id="hsk-status">Nhấn nút HSK bên dưới để mở danh sách từ vựng.</p>
@@ -3451,7 +3455,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
   <p class="smallprint" style="text-align:center;margin:10px 0 0">Hoạt ảnh tự chạy lại sau khi hoàn thành một lượt và nghỉ 3 giây.</p>
  </div>
 </div>
-<!-- CVDICT is fetched on demand from the versioned JSON file; see BUNDLED_DICTIONARY_URL. -->
+<!-- Bộ từ 122.523 mục CVDICT của Menu 1.1 không còn được phát hành; xem buildDictionaryFromHsk(). -->
 <script src="./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a"></script>
 <script src="./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b"></script>
 <script src="./hsk-stroke-engine.js?v=hsk-stroke-engine-v1-20270101d"></script>
@@ -3615,7 +3619,7 @@ let reflexAutoSpeakTimer = null;
 let reflexSpeakWatchdog = null;
 
 
-// Curated, genuine common vocabulary used immediately before the full CVDICT data loads.
+// Curated, genuine common vocabulary used immediately before the HSK 3.0 rows load.
 const seed = [
 ['你好','你好','nǐ hǎo','Xin chào','HSK1'],['您好','您好','nín hǎo','Xin chào (lịch sự)','HSK1'],['谢谢','謝謝','xièxie','Cảm ơn','HSK1'],['不客气','不客氣','bú kèqi','Không có gì','HSK1'],['再见','再見','zàijiàn','Tạm biệt','HSK1'],['对不起','對不起','duìbuqǐ','Xin lỗi','HSK1'],['没关系','沒關係','méi guānxi','Không sao','HSK1'],['请','請','qǐng','Mời; xin vui lòng','HSK1'],['是','是','shì','Là; đúng','HSK1'],['不','不','bù','Không; chẳng','HSK1'],['有','有','yǒu','Có','HSK1'],['没有','沒有','méiyǒu','Không có','HSK1'],['我','我','wǒ','Tôi; mình','HSK1'],['你','你','nǐ','Bạn; cậu','HSK1'],['您','您','nín','Ngài; ông/bà (lịch sự)','HSK1'],['他','他','tā','Anh ấy; ông ấy','HSK1'],['她','她','tā','Cô ấy; bà ấy','HSK1'],['我们','我們','wǒmen','Chúng tôi; chúng ta','HSK1'],['你们','你們','nǐmen','Các bạn','HSK1'],['他们','他們','tāmen','Họ; bọn họ','HSK1'],['这','這','zhè','Này; đây','HSK1'],['那','那','nà','Kia; đó','HSK1'],['什么','什麼','shénme','Cái gì; gì','HSK1'],['谁','誰','shéi','Ai','HSK1'],['哪里','哪裡','nǎlǐ','Ở đâu','HSK1'],['哪儿','哪兒','nǎr','Ở đâu','HSK1'],['怎么','怎麼','zěnme','Thế nào; làm sao','HSK1'],['吗','嗎','ma','Trợ từ nghi vấn','HSK1'],['呢','呢','ne','Trợ từ nghi vấn/ngữ khí','HSK1'],['的','的','de','Trợ từ sở hữu/định ngữ','HSK1'],['了','了','le','Trợ từ chỉ sự hoàn thành/thay đổi','HSK1'],['很','很','hěn','Rất','HSK1'],['也','也','yě','Cũng','HSK1'],['都','都','dōu','Đều; tất cả','HSK1'],['和','和','hé','Và; với','HSK1'],['在','在','zài','Ở; tại; đang','HSK1'],['今天','今天','jīntiān','Hôm nay','HSK1'],['明天','明天','míngtiān','Ngày mai','HSK1'],['昨天','昨天','zuótiān','Hôm qua','HSK1'],['现在','現在','xiànzài','Bây giờ; hiện tại','HSK1'],['时间','時間','shíjiān','Thời gian','HSK2'],['年','年','nián','Năm','HSK1'],['月','月','yuè','Tháng; mặt trăng','HSK1'],['星期','星期','xīngqī','Tuần; thứ (trong tuần)','HSK1'],['点','點','diǎn','Giờ; điểm; một chút','HSK1'],['人','人','rén','Người','HSK1'],['朋友','朋友','péngyou','Bạn bè','HSK1'],['家','家','jiā','Nhà; gia đình','HSK1'],['爸爸','爸爸','bàba','Bố; ba','HSK1'],['妈妈','媽媽','māma','Mẹ; má','HSK1'],['老师','老師','lǎoshī','Giáo viên','HSK1'],['学生','學生','xuésheng','Học sinh; sinh viên','HSK1'],['同学','同學','tóngxué','Bạn học','HSK1'],['医生','醫生','yīshēng','Bác sĩ','HSK1'],['中国','中國','Zhōngguó','Trung Quốc','HSK1'],['中文','中文','Zhōngwén','Tiếng Trung','HSK1'],['汉语','漢語','Hànyǔ','Tiếng Hán; tiếng Trung','HSK1'],['学校','學校','xuéxiào','Trường học','HSK1'],['医院','醫院','yīyuàn','Bệnh viện','HSK2'],['商店','商店','shāngdiàn','Cửa hàng','HSK1'],['饭店','飯店','fàndiàn','Nhà hàng; khách sạn','HSK2'],['北京','北京','Běijīng','Bắc Kinh','HSK1'],['水','水','shuǐ','Nước','HSK1'],['茶','茶','chá','Trà; chè','HSK1'],['咖啡','咖啡','kāfēi','Cà phê','HSK2'],['米饭','米飯','mǐfàn','Cơm','HSK1'],['苹果','蘋果','píngguǒ','Quả táo','HSK1'],['水果','水果','shuǐguǒ','Trái cây','HSK1'],['菜','菜','cài','Món ăn; rau','HSK1'],['东西','東西','dōngxi','Đồ vật; thứ','HSK1'],['钱','錢','qián','Tiền','HSK1'],['书','書','shū','Sách','HSK1'],['手机','手機','shǒujī','Điện thoại di động','HSK2'],['电脑','電腦','diànnǎo','Máy tính','HSK1'],['衣服','衣服','yīfu','Quần áo','HSK1'],['天气','天氣','tiānqì','Thời tiết','HSK1'],['工作','工作','gōngzuò','Công việc; làm việc','HSK2'],['学习','學習','xuéxí','Học tập','HSK1'],['说','說','shuō','Nói','HSK1'],['听','聽','tīng','Nghe','HSK1'],['看','看','kàn','Nhìn; xem; đọc','HSK1'],['读','讀','dú','Đọc','HSK1'],['写','寫','xiě','Viết','HSK1'],['吃','吃','chī','Ăn','HSK1'],['喝','喝','hē','Uống','HSK1'],['买','買','mǎi','Mua','HSK1'],['卖','賣','mài','Bán','HSK2'],['去','去','qù','Đi','HSK1'],['来','來','lái','Đến','HSK1'],['回','回','huí','Trở về','HSK1'],['做','做','zuò','Làm','HSK1'],['住','住','zhù','Sống; ở','HSK1'],['坐','坐','zuò','Ngồi; đi (phương tiện)','HSK1'],['喜欢','喜歡','xǐhuan','Thích','HSK2'],['爱','愛','ài','Yêu; thích','HSK1'],['想','想','xiǎng','Muốn; nghĩ; nhớ','HSK1'],['要','要','yào','Muốn; cần; sẽ','HSK1'],['会','會','huì','Biết; có thể; sẽ','HSK1'],['能','能','néng','Có thể; có khả năng','HSK2'],['可以','可以','kěyǐ','Có thể; được phép','HSK2'],['觉得','覺得','juéde','Cảm thấy; cho rằng','HSK2'],['认识','認識','rènshi','Quen biết; nhận biết','HSK1'],['知道','知道','zhīdào','Biết','HSK2'],['帮助','幫助','bāngzhù','Giúp đỡ','HSK2'],['问','問','wèn','Hỏi','HSK1'],['回答','回答','huídá','Trả lời','HSK2'],['告诉','告訴','gàosu','Nói cho biết; kể','HSK2'],['给','給','gěi','Cho; đưa; dành cho','HSK2'],['找','找','zhǎo','Tìm','HSK1'],['等','等','děng','Đợi; chờ','HSK2'],['开','開','kāi','Mở; lái; bắt đầu','HSK1'],['关','關','guān','Đóng; tắt','HSK2'],['好','好','hǎo','Tốt; khỏe; được','HSK1'],['大','大','dà','To; lớn','HSK1'],['小','小','xiǎo','Nhỏ; bé','HSK1'],['多','多','duō','Nhiều','HSK1'],['少','少','shǎo','Ít','HSK1'],['忙','忙','máng','Bận','HSK2'],['累','累','lèi','Mệt','HSK2'],['高兴','高興','gāoxìng','Vui; vui vẻ','HSK1'],['漂亮','漂亮','piàoliang','Đẹp; xinh','HSK1'],['贵','貴','guì','Đắt; quý','HSK2'],['便宜','便宜','piányi','Rẻ','HSK2'],['快','快','kuài','Nhanh','HSK1'],['慢','慢','màn','Chậm','HSK2'],['热','熱','rè','Nóng','HSK1'],['冷','冷','lěng','Lạnh','HSK1'],['好吃','好吃','hǎochī','Ngon','HSK2'],['累了','累了','lèi le','Mệt rồi',''],['书店','書店','shūdiàn','Hiệu sách','HSK2'],['飞机','飛機','fēijī','Máy bay','HSK2'],['机场','機場','jīchǎng','Sân bay','HSK3'],['旅游','旅遊','lǚyóu','Du lịch','HSK3'],['因为','因為','yīnwèi','Bởi vì','HSK2'],['所以','所以','suǒyǐ','Cho nên; vì vậy','HSK2'],['但是','但是','dànshì','Nhưng; tuy nhiên','HSK2'],['如果','如果','rúguǒ','Nếu','HSK3'],['已经','已經','yǐjīng','Đã','HSK2'],['一起','一起','yìqǐ','Cùng nhau','HSK2'],['每天','每天','měitiān','Mỗi ngày','HSK2'],['可能','可能','kěnéng','Có thể; có khả năng','HSK2'],['准备','準備','zhǔnbèi','Chuẩn bị','HSK3'],['开始','開始','kāishǐ','Bắt đầu','HSK2'],['结束','結束','jiéshù','Kết thúc','HSK3'],['问题','問題','wèntí','Câu hỏi; vấn đề','HSK2'],['意思','意思','yìsi','Ý nghĩa; ý','HSK2'],['名字','名字','míngzi','Tên','HSK1'],['先生','先生','xiānsheng','Ông; ngài; thầy','HSK1'],['小姐','小姐','xiǎojiě','Cô; tiểu thư','HSK1'],['孩子','孩子','háizi','Trẻ em; con','HSK2'],['猫','貓','māo','Mèo','HSK1'],['狗','狗','gǒu','Chó','HSK1'],['决定','決定','juédìng','Quyết định','HSK4+'],['影响','影響','yǐngxiǎng','Ảnh hưởng','HSK4+'],['经验','經驗','jīngyàn','Kinh nghiệm','HSK4+'],['负责','負責','fùzé','Chịu trách nhiệm','HSK4+'],['发展','發展','fāzhǎn','Phát triển','HSK4+'],['环境','環境','huánjìng','Môi trường','HSK4+'],['社会','社會','shèhuì','Xã hội','HSK4+'],['经济','經濟','jīngjì','Kinh tế','HSK4+'],['文化','文化','wénhuà','Văn hóa','HSK4+'],['管理','管理','guǎnlǐ','Quản lý','HSK4+'],['提高','提高','tígāo','Nâng cao','HSK4+'],['减少','減少','jiǎnshǎo','Giảm bớt','HSK4+'],['增加','增加','zēngjiā','Tăng thêm','HSK4+'],['继续','繼續','jìxù','Tiếp tục','HSK4+'],['完成','完成','wánchéng','Hoàn thành','HSK4+'],['条件','條件','tiáojiàn','Điều kiện','HSK4+'],['情况','情況','qíngkuàng','Tình hình','HSK4+'],['方法','方法','fāngfǎ','Phương pháp','HSK4+'],['内容','內容','nèiróng','Nội dung','HSK4+'],['需要','需要','xūyào','Cần; cần thiết','HSK3']
 ];
@@ -3691,7 +3695,6 @@ const sentenceDeck = [
 {zh:'我想喝水。',py:'Wǒ xiǎng hē shuǐ.',vi:'Tôi muốn uống nước.'},
 {zh:'请问，你叫什么名字？',py:'Qǐngwèn, nǐ jiào shénme míngzi?',vi:'Xin hỏi, bạn tên là gì？'}
 ];
-function hskFromSeed(word){const row=seed.find(x=>x[0]===word||x[1]===word);return row?row[4]:'';}
 const extraSeed = [
  ['懂','懂','dǒng','Hiểu; hiểu được; biết','HSK2'],['懂得','懂得','dǒngde','Hiểu; biết cách','HSK3'],['明白','明白','míngbai','Hiểu; hiểu rõ; rõ ràng','HSK2'],['理解','理解','lǐjiě','Hiểu; lý giải','HSK3'],['了解','了解','liǎojiě','Tìm hiểu; hiểu biết về','HSK3'],
  ['怕','怕','pà','Sợ; e ngại','HSK2'],['害怕','害怕','hàipà','Sợ hãi; sợ','HSK3'],['担心','擔心','dānxīn','Lo lắng; lo','HSK2'],['寒冷','寒冷','hánlěng','Lạnh; giá rét','HSK3'],['疲劳','疲勞','píláo','Mệt mỏi; mệt nhọc','HSK3'],['疲倦','疲倦','píjuàn','Mệt mỏi; mệt','HSK3'],['困','困','kùn','Buồn ngủ; mệt ngủ','HSK2'],
@@ -3699,19 +3702,6 @@ const extraSeed = [
 ];
 function buildSeed(){const seen=new Set();const out=[];for(const r of [...seed,...extraSeed]){const row=[r[0],r[1],r[2],r[3],r[4]||''];const k=row[0]+'|'+row[1]+'|'+row[2]+'|'+row[3];if(!seen.has(k)){seen.add(k);out.push(row);}}return out;}
 function pinyinTone(raw){return String(raw||'').replace(/u:/gi,'ü').split(/\s+/).map(token=>{const m=token.match(/^([a-züvê]+)([0-5])$/i);if(!m)return token.replace(/v/g,'ü');let s=m[1].toLowerCase().replace(/v/g,'ü'),tone=Number(m[2]);if(tone===5||tone===0)return s;const marks={a:['ā','á','ǎ','à'],e:['ē','é','ě','è'],i:['ī','í','ǐ','ì'],o:['ō','ó','ǒ','ò'],u:['ū','ú','ǔ','ù'],'ü':['ǖ','ǘ','ǚ','ǜ']};let idx=s.indexOf('a');if(idx<0)idx=s.indexOf('e');if(idx<0&&s.includes('ou'))idx=s.indexOf('o');if(idx<0){for(let i=s.length-1;i>=0;i--){if('aeiouü'.includes(s[i])){idx=i;break;}}}if(idx<0)return s;const ch=s[idx];return s.slice(0,idx)+(marks[ch]?.[tone-1]||ch)+s.slice(idx+1);}).join(' ');}
-function parseCVDICT(text){
- const result=[];const lines=String(text||'').replace(/^\uFEFF/,'').split(/\r?\n/);
- for(const rawLine of lines){const line=rawLine.trim();if(!line||line.startsWith('#'))continue;
-  // CEDICT/CVDICT entries: Traditional Simplified [pinyin] /meaning 1/meaning 2/
-  // Greedy meaning capture preserves definitions that contain additional slash separators.
-  const m=line.match(/^(\S+)\s+(\S+)\s+\[([^\]]+)\]\s+\/(.+)\/\s*(?:#.*)?$/);
-  if(!m)continue;const trad=m[1],simp=m[2];const py=pinyinTone(m[3]);
-  const meaning=m[4].split('/').map(x=>x.trim()).filter(Boolean).join('；').replace(/\s+/g,' ').trim();
-  if(!simp||!meaning)continue;result.push([simp,trad,py,meaning,hskFromSeed(simp)||'']);
- }
- return result;
-}
-function mergeRows(rows){const out=Array.isArray(rows)?rows:[];const seen=new Set();let write=0;for(let read=0;read<out.length;read++){const raw=out[read];if(!Array.isArray(raw)||raw.length<4||!raw[0]||!raw[3])continue;raw[0]=String(raw[0]);raw[1]=String(raw[1]||raw[0]);raw[2]=String(raw[2]||'');raw[3]=String(raw[3]);raw[4]=String(raw[4]||hskFromSeed(raw[0])||'');const key=raw[0]+'|'+raw[1]+'|'+raw[2]+'|'+raw[3];if(seen.has(key))continue;seen.add(key);out[write++]=raw;}out.length=write;const headKeys=new Set(out.slice(0,write).map(r=>r[0]+'|'+r[1]+'|'+r[2]));for(const raw of buildSeed()){const headKey=raw[0]+'|'+raw[1]+'|'+raw[2];const key=headKey+'|'+raw[3];if(!headKeys.has(headKey)&&!seen.has(key)){headKeys.add(headKey);seen.add(key);out.push(raw);}}return out;}
 function makeSearchRecord(r){const simp=norm(r[0]);return {simp,trad:r[0]===r[1]?simp:norm(r[1]),py:norm(r[2]),meaning:norm(r[3])};}
 function searchScoreForRow(i,q){
  if(!q)return 1;const f=searchIndex[i];if(!f)return 0;let best=0;
@@ -3745,123 +3735,74 @@ function setDictionary(rows,sourceName){
  const dictSourceBadge=$('dict-source-badge');
  if(dictSourceBadge)dictSourceBadge.textContent=sourceName;
  const topStatus=$('top-status');
- if(topStatus)topStatus.textContent=sourceName==='CVDICT đã lưu'?'Từ điển đã lưu trên thiết bị':'Tra từ · học ngữ pháp · luyện đọc';
+ if(topStatus)topStatus.textContent='Tra từ · học ngữ pháp · luyện đọc';
  if(typeof applyFilter==='function')applyFilter();
  if(typeof window.__menu1DictionaryLoaded==='function')window.__menu1DictionaryLoaded(dictionary.length,sourceName);
  if(typeof renderCombineChoices==='function')renderCombineChoices();
  if(studyDictionaryReady&&studyAnyHskSource()&&typeof window.__loadHskRecords==='function')ensureStudyHskRows(studyHskLevel);
  if(typeof updatePracticeLengthFilter==='function')updatePracticeLengthFilter();
 }
-function idbOpen(){return new Promise((resolve,reject)=>{if(!('indexedDB'in window))return reject(Error('IndexedDB không khả dụng'));const req=indexedDB.open('trung-viet-study',1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains('dictionary'))db.createObjectStore('dictionary');};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||Error('Không mở được IndexedDB'));req.onblocked=()=>reject(Error('IndexedDB đang bị một tab khác giữ mở'));});}
-async function idbGet(){const db=await idbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction('dictionary','readonly'),req=tx.objectStore('dictionary').get('rows');req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error);tx.oncomplete=()=>db.close();});}
-async function idbPut(rows){const db=await idbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction('dictionary','readwrite');tx.objectStore('dictionary').put(rows,'rows');tx.oncomplete=()=>{db.close();resolve(true);};tx.onerror=()=>{const e=tx.error;db.close();reject(e||Error('Không lưu được dữ liệu'));};});}
-const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523-mergerfix1';
-const BUNDLED_DICTIONARY_URL='./data/cvdict-vi-2024-tones-122523.json';
-const DATA_URLS=[
- './CVDICT.u8',
- 'https://raw.githubusercontent.com/ph0ngp/CVDICT/main/CVDICT.u8',
- 'https://cdn.jsdelivr.net/gh/ph0ngp/CVDICT@main/CVDICT.u8'
-];
-async function fetchDictionaryText(url,timeoutMs=10000){
- const controller=typeof AbortController!=='undefined'?new AbortController():null;
- let timer=null;
- const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{controller?.abort();reject(Error('Quá '+Math.round(timeoutMs/1000)+' giây chờ phản hồi'));},timeoutMs);});
- const request=(async()=>{
-  const resp=await fetch(url,{cache:'no-store',...(controller?{signal:controller.signal}:{})});
-  if(!resp.ok)throw Error('HTTP '+resp.status);
-  const text=await resp.text();
-  if(text.length<500000)throw Error('Tệp trả về quá nhỏ ('+text.length+' ký tự)');
-  return text;
- })();
- try{return await Promise.race([request,timeout]);}
- finally{if(timer)clearTimeout(timer);}
+// Menu 1.1 (bộ 122.523 mục CVDICT) đã ẩn khỏi giao diện và tệp CVDICT không còn được phát
+// hành. Mọi menu từng đọc `dictionary` nay đọc đúng 11.000 mục HSK 3.0, giữ nguyên dạng
+// hàng [chữ Hán, phồn thể, pinyin, nghĩa tiếng Việt, cấp HSK].
+const HSK_DICTIONARY_ROWS_URL='./data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b';
+const HSK_DICTIONARY_GLOSS_URL='./data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a';
+function buildDictionaryFromHsk(payload,glossPayload){
+ const glossById=new Map();
+ const glossRecords=glossPayload&&Array.isArray(glossPayload.records)?glossPayload.records:[];
+ glossRecords.forEach(entry=>{
+  if(!entry||entry.id===undefined||entry.id===null)return;
+  const vi=String(entry.vi||'').trim();
+  if(vi)glossById.set(String(entry.id),vi);
+ });
+ const records=payload&&Array.isArray(payload.records)?payload.records:[];
+ const seen=new Set(),rows=[];
+ records.forEach(record=>{
+  if(!record||!record.word)return;
+  const word=String(record.word).normalize('NFKC').trim();
+  if(!word)return;
+  // The HSK snapshot mixes typographic apostrophes ("nǚ’ér") and alternate readings
+  // ("shéi/shuí"). Rows keep one plain ASCII reading, the shape every menu already expects.
+  const pinyin=String(record.pinyin||'').split('/')[0].replace(/[\u2018\u2019]/g,"'").replace(/\s+/g,' ').trim();
+  const key=word+'|'+pinyin;
+  if(seen.has(key))return;
+  seen.add(key);
+  rows.push([word,'',pinyin,glossById.get(String(record.id||''))||'',String(record.levelName||'')]);
+ });
+ return rows;
 }
-function setDictSourceBadge(text){const badge=$('dict-source-badge');if(badge)badge.textContent=text;}
-async function downloadDictionary(){
- const status=$('dict-status');const updateDictBtn=$('update-dict');if(updateDictBtn)updateDictBtn.disabled=true;status.className='source-status';
- try{
- if(location.protocol==='file:'){
-  status.className='source-status error';
-  status.textContent='📱 Bạn đang mở index.html như tệp cục bộ. Safari trên iPhone có thể chặn tải từ điển khác nguồn trong chế độ này, nên ứng dụng đang dùng bộ từ tích hợp sẵn ('+dictionary.length.toLocaleString('vi-VN')+' từ vựng). Để nạp đủ 120.000+ từ vựng: mở ứng dụng qua HTTPS hoặc chọn file CVDICT.u8 bằng nút “Nạp file CVDICT.u8 từ máy”.';
-  setDictSourceBadge('Bản cơ bản');setTopStatus('Đang dùng từ điển có sẵn');if(updateDictBtn)updateDictBtn.disabled=false;return;
- }
- status.textContent='⏳ Đang tìm dữ liệu từ điển. Ứng dụng vẫn dùng được trong lúc chờ; mỗi nguồn chỉ được thử tối đa 10 giây…';
- const failures=[];
- for(const [idx,url] of DATA_URLS.entries()){
-  const label=idx===0?'tệp CVDICT.u8 cùng thư mục':idx===1?'GitHub':'CDN dự phòng';
-  try{
-   status.textContent='⏳ Đang thử '+label+'…';
-   const txt=await fetchDictionaryText(url,10000);const parsed=parseCVDICT(txt);
-   if(parsed.length<50000)throw Error('Không đọc đủ từ vựng ('+parsed.length+')');
-   const rows=mergeRows(parsed);setDictionary(rows,'CVDICT mới tải');status.hidden=true;
-   try{await idbPut(rows);}
-   catch(e){}
-   setDictSourceBadge('CVDICT thật');setTopStatus('Đã nạp từ điển CVDICT');if(updateDictBtn)updateDictBtn.disabled=false;return;
-  }catch(e){failures.push(label+': '+(e?.message||String(e)));}
- }
- status.className='source-status error';
- status.textContent='⚠️ Chưa tải được bộ từ điển lớn. Ứng dụng vẫn hoạt động với '+dictionary.length.toLocaleString('vi-VN')+' từ vựng tích hợp sẵn. '+failures.join(' · ')+'. Bạn có thể nạp CVDICT.u8 từ máy hoặc đặt file đó cùng thư mục với index.html trên máy chủ để không phụ thuộc đường dẫn CDN.';
- setDictSourceBadge(dictionary.length>1000?'Từ điển đã lưu':'Bản cơ bản');setTopStatus('Từ điển sẵn sàng · nguồn lớn chưa khả dụng');if(updateDictBtn)updateDictBtn.disabled=false;
- }finally{if(updateDictBtn)updateDictBtn.disabled=false;}
-}
-$('update-dict').addEventListener('click',()=>{loadBundledDictionary({forceRefresh:true});});
-async function loadBundledDictionary({forceRefresh=false}={}){
+async function loadHskDictionary(){
  const status=$('dict-status');
- if(status){status.hidden=false;status.className='source-status';status.textContent='⏳ Đang tải từ điển đầy đủ ở chế độ nền… Có thể tra cứu ngay sau khi dữ liệu sẵn sàng.';}
+ if(status){status.hidden=false;status.className='source-status';status.textContent='⏳ Đang tải 11.000 từ HSK 3.0…';}
  try{
-  const response=await fetch(BUNDLED_DICTIONARY_URL,{cache:forceRefresh?'reload':'default'});
-  if(!response.ok)throw Error('HTTP '+response.status);
-  const parsed=await response.json();
-  if(!Array.isArray(parsed)||parsed.length<120000)throw Error('Tệp từ điển không hợp lệ hoặc thiếu mục từ.');
-  const rows=mergeRows(parsed);
-  setDictionary(rows,'CVDICT bản dữ liệu riêng');
+  const [rowsResponse,glossResponse]=await Promise.all([
+   fetch(HSK_DICTIONARY_ROWS_URL,{cache:'default'}),
+   fetch(HSK_DICTIONARY_GLOSS_URL,{cache:'default'})
+  ]);
+  if(!rowsResponse.ok)throw Error('HTTP '+rowsResponse.status+' (danh sách HSK)');
+  if(!glossResponse.ok)throw Error('HTTP '+glossResponse.status+' (nghĩa tiếng Việt)');
+  const rows=buildDictionaryFromHsk(await rowsResponse.json(),await glossResponse.json());
+  if(rows.length<10000)throw Error('chỉ đọc được '+rows.length+' mục từ');
+  setDictionary(rows,'HSK 3.0 · 11.000 từ');
   if(status)status.hidden=true;
-  try{
-   await idbPut(rows);
-   try{localStorage.setItem('cn-dictionary-version',BUNDLED_DICTIONARY_VERSION);}catch(_){ }
-  }catch(error){}
-  setDictSourceBadge('CVDICT bản dữ liệu riêng');
-  setTopStatus('Từ điển đầy đủ đã sẵn sàng');
   return true;
  }catch(error){
-  const retainedFullDictionary=Array.isArray(dictionary)&&dictionary.length>=120000;
-  if(!retainedFullDictionary){
-   setDictionary(buildSeed(),'Bộ từ cơ bản dự phòng');
-   setDictSourceBadge('Bản cơ bản');
-   setTopStatus('Từ điển cơ bản · chưa tải được dữ liệu đầy đủ');
-  }else{
-   setTopStatus('Từ điển đầy đủ vẫn sẵn sàng');
-  }
-  if(status){status.hidden=false;status.className='source-status error';status.textContent='⚠️ Chưa tải được bộ từ điển đầy đủ ('+(error?.message||String(error))+'). '+(retainedFullDictionary?'Dữ liệu đang dùng vẫn được giữ nguyên; hãy kết nối mạng và thử lại.':'Ứng dụng vẫn có bộ từ cơ bản; hãy kết nối mạng và thử tải lại.');}
+  const message=String((error&&error.message)||error||'');
+  if(status){status.hidden=false;status.className='source-status error';status.textContent='⚠️ Chưa tải được danh sách HSK 3.0 ('+message+'). Đang dùng '+dictionary.length.toLocaleString('vi-VN')+' từ dự phòng.';}
+  setTopStatus('Chưa tải được dữ liệu HSK 3.0 · đang dùng bộ từ dự phòng');
   return false;
  }
 }
 async function init(){
- setDictionary(buildSeed(),'Từ điển cơ bản');
- let cachedVersion='';
- try{cachedVersion=localStorage.getItem('cn-dictionary-version')||'';}catch(_){ }
- const status=$('dict-status');
- if(status){status.hidden=false;status.className='source-status';status.textContent='📚 Đang kiểm tra từ điển đã lưu trên thiết bị…';}
- if(cachedVersion===BUNDLED_DICTIONARY_VERSION){
-  try{
-   const cached=await Promise.race([idbGet(),new Promise((_,reject)=>setTimeout(()=>reject(Error('Quá thời gian đọc bộ nhớ cục bộ')),2500))]);
-   if(Array.isArray(cached)&&cached.length>=120000){
-    const rows=mergeRows(cached);
-    setDictionary(rows,'CVDICT đã lưu');
-    if(status)status.hidden=true;
-    return;
-   }
-  }catch(_){ }
- }
- if(status)status.textContent='📚 Bản cơ bản đã sẵn sàng; bộ từ điển đầy đủ sẽ được tải nền sau khi giao diện hiện.';
- // Let the first paint happen before fetching/parsing the 12 MB dataset.
+ setDictionary(buildSeed(),'Bộ từ dự phòng');
+ // Let the first paint happen before fetching the HSK dataset.
  await new Promise(resolve=>{
   if(typeof requestIdleCallback==='function')requestIdleCallback(()=>resolve(),{timeout:1200});
   else setTimeout(resolve,250);
  });
- const loaded=await loadBundledDictionary();
- if(!loaded&&location.protocol==='file:')await downloadDictionary();
-}function applyFilter(){const q=norm($('dict-search').value);filteredIndices=[];if(!q){filteredIndices=Array.from({length:dictionary.length},(_,i)=>i);}else{const found=[];for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});}found.sort((a,b)=>b.score-a.score||a.i-b.i);filteredIndices=found.map(x=>x.i);}currentPage=1;renderDictionary();}
+ await loadHskDictionary();
+}
+function applyFilter(){const q=norm($('dict-search').value);filteredIndices=[];if(!q){filteredIndices=Array.from({length:dictionary.length},(_,i)=>i);}else{const found=[];for(let i=0;i<dictionary.length;i++){const score=searchScoreForRow(i,q);if(score>0)found.push({i,score});}found.sort((a,b)=>b.score-a.score||a.i-b.i);filteredIndices=found.map(x=>x.i);}currentPage=1;renderDictionary();}
 function relatedWordIndices(index){
  const base=dictionary[index];if(!base)return[];
  const simp=String(base[0]||''),trad=String(base[1]||simp),baseMeaning=String(base[3]||'');
@@ -5584,8 +5525,8 @@ function getPinyin18SourceIndex(){
   if(seen.has(identity))return;
   seen.add(identity);
   const sourceRow=Array.isArray(record)?record:[zh,trad,py,String(record.vi||''),''];
-  const sourcePosition=source==='CVDICT'?rowIndex+1:rowIndex-rows.length+1;
-  const item={zh,trad,py,vi,source,sourceRows:[sourceRow],rowIndex,sourcePosition,sourceLabel:source+' · mục '+sourcePosition,priority:source==='CVDICT'?100:50};
+  const sourcePosition=source==='HSK 3.0'?rowIndex+1:rowIndex-rows.length+1;
+  const item={zh,trad,py,vi,source,sourceRows:[sourceRow],rowIndex,sourcePosition,sourceLabel:source+' · mục '+sourcePosition,priority:source==='HSK 3.0'?100:50};
   const sequenceKey=bases.join(' '),compactKey=bases.join('');
   if(!bySyllables.has(sequenceKey))bySyllables.set(sequenceKey,[]);
   if(!byCompact.has(compactKey))byCompact.set(compactKey,[]);
@@ -5593,7 +5534,7 @@ function getPinyin18SourceIndex(){
   byCompact.get(compactKey).push(item);
   entries.push(item);
  };
- rows.forEach((row,index)=>add(row,'CVDICT',index));
+ rows.forEach((row,index)=>add(row,'HSK 3.0',index));
  const sentenceSources=[
   ...(Array.isArray(MENU18_VERIFIED_SENTENCES)?MENU18_VERIFIED_SENTENCES:[]),
   ...(Array.isArray(sentenceDeck)?sentenceDeck:[]),
@@ -8179,7 +8120,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20270103-hsk-only').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10366,7 +10307,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102g" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v11-hsk-only-20270103a" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 

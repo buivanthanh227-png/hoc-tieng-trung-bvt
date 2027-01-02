@@ -43,43 +43,36 @@ test('visible app version remains synchronized with the manifest and README', ()
   assert.ok(html.includes('menu3-pinyin-fix-v42.10.24.js'), 'the separately versioned Menu 3 runtime path must remain pinned');
 });
 
-test('dictionary is an external versioned asset and not embedded in the HTML', () => {
-  const url = './data/cvdict-vi-2024-tones-122523.json';
-  assert.ok(html.includes("const BUNDLED_DICTIONARY_VERSION='cedict-vi-2024-tones-122523-mergerfix1'"));
-  assert.ok(html.includes(`const BUNDLED_DICTIONARY_URL='${url}'`));
-  assert.ok(html.includes('await new Promise(resolve=>'));
-  assert.ok(html.includes('requestIdleCallback(()=>resolve(),{timeout:1200})'));
-  assert.ok(html.includes('if(cachedVersion===BUNDLED_DICTIONARY_VERSION)'));
-  assert.ok(html.includes('CVDICT đã lưu'));
-  assert.ok(html.includes('Ứng dụng vẫn có bộ từ cơ bản'));
-  assert.ok(fs.existsSync(datasetPath), 'versioned dictionary asset must exist');
+test('the retired 122k CVDICT dictionary stays in the repo as a backup but is never shipped', () => {
+  assert.doesNotMatch(html, /cvdict-vi-2024-tones-122523\.json/i, 'the HTML must not request the retired dictionary');
+  assert.doesNotMatch(sw, /cvdict/i, 'the service worker must not cache the retired dictionary');
+  assert.ok(!workflow.includes('cp data/cvdict-vi-2024-tones-122523.json site/data/'), 'Pages must stop copying the 12 MB file');
+  assert.ok(workflow.includes('CVDICT must not be published'), 'packaging must fail loudly if the file reappears in site/');
+  assert.ok(html.includes("const HSK_DICTIONARY_ROWS_URL='./data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b'"));
+  assert.ok(html.includes("const HSK_DICTIONARY_GLOSS_URL='./data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a'"));
+  assert.ok(fs.existsSync(datasetPath), 'the CVDICT file remains available on disk as the documented backup');
   assert.ok(fs.statSync(path.join(ROOT, 'index.html')).size < 1_500_000, 'HTML shell should stay below 1.5 MB');
 
   const entries = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
   assert.ok(Array.isArray(entries));
-  assert.ok(entries.length >= 120_000, `expected full dictionary, got ${entries.length}`);
-  assert.ok(entries.every(row => Array.isArray(row) && row.length >= 4 && row.slice(0, 4).every(value => typeof value === 'string')));
-  assert.ok(entries.some(row => row[0] === '你好'), 'common lookup sample should remain in the extracted dataset');
-  assert.ok(workflow.includes('cp data/cvdict-vi-2024-tones-122523.json site/data/'));
+  assert.ok(entries.length >= 120_000, `expected the backup dictionary, got ${entries.length}`);
 });
 
-test('failed forced dictionary refresh preserves a previously loaded full dictionary', async () => {
-  const start = html.indexOf('async function loadBundledDictionary(');
+test('a failed HSK boot keeps the fallback rows and says so instead of pretending to have data', async () => {
+  const start = html.indexOf('async function loadHskDictionary(');
   const end = html.indexOf('\nasync function init(){', start);
-  assert.ok(start >= 0 && end > start, 'dictionary loader function must be present');
+  assert.ok(start >= 0 && end > start, 'the HSK loader must be present');
 
   const status = { hidden: true, className: '', textContent: '' };
-  const badge = { textContent: 'CVDICT bản dữ liệu riêng' };
   const context = {
-    dictionary: Array.from({ length: 120_000 }, () => ['漢', '漢', 'hàn', 'chữ Hán']),
-    BUNDLED_DICTIONARY_VERSION: 'cedict-vi-2024-tones-122523',
-    BUNDLED_DICTIONARY_URL: './data/cvdict-vi-2024-tones-122523.json',
-    $: id => ({ 'dict-status': status, 'dict-source-badge': badge })[id],
+    dictionary: [['你', '', 'nǐ', 'bạn', '一级']],
+    HSK_DICTIONARY_ROWS_URL: './data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b',
+    HSK_DICTIONARY_GLOSS_URL: './data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a',
+    $: id => (id === 'dict-status' ? status : null),
     fetch: async () => { throw new Error('offline'); },
-    mergeRows: rows => rows,
-    buildSeed: () => [['你', '你', 'nǐ', 'bạn']],
-    setDictionary() { throw new Error('must retain the already-loaded dictionary'); },
+    setDictionary() { throw new Error('must not install rows when the download fails'); },
     setTopStatus(value) { context.topStatus = value; },
+    buildDictionaryFromHsk: () => { throw new Error('must not map rows when the download fails'); },
     Error,
     Array,
     Promise
@@ -87,12 +80,10 @@ test('failed forced dictionary refresh preserves a previously loaded full dictio
   vm.createContext(context);
   vm.runInContext(html.slice(start, end), context);
 
-  const loaded = await context.loadBundledDictionary({ forceRefresh: true });
-  assert.equal(loaded, false);
-  assert.equal(context.dictionary.length, 120_000);
-  assert.match(status.textContent, /Dữ liệu đang dùng vẫn được giữ nguyên/);
-  assert.equal(badge.textContent, 'CVDICT bản dữ liệu riêng');
-  assert.equal(context.topStatus, 'Từ điển đầy đủ vẫn sẵn sàng');
+  assert.equal(await context.loadHskDictionary(), false);
+  assert.equal(context.dictionary.length, 1);
+  assert.match(status.textContent, /Chưa tải được danh sách HSK 3\.0 \(offline\)/);
+  assert.equal(context.topStatus, 'Chưa tải được dữ liệu HSK 3.0 · đang dùng bộ từ dự phòng');
 });
 
 test('share and search metadata have canonical URL, descriptions, image assets and crawler files', () => {

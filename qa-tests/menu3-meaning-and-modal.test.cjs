@@ -41,7 +41,7 @@ function boot() {
   vm.createContext(context);
   vm.runInContext([
     sliceBetween('const seed = [', 'const roleHints'),
-    sliceBetween('const sentenceDeck = [', 'function hskFromSeed'),
+    sliceBetween('const sentenceDeck = [', 'const extraSeed = ['),
     sliceBetween('const extraSeed = [', 'function buildSeed'),
     sliceBetween('function pinyin18ToneFromInput(value){', 'async function machineTranslate(text,source,target){'),
     sliceBetween('function looksLikeVietnamese3x(raw){', 'async function machineTranslate3x(text,source,target,options={}){'),

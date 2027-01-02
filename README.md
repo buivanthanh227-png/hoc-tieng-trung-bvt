@@ -21,7 +21,7 @@ Dự án được xây dựng từ góc nhìn của một người đang học t
 
 | Menu | Chức năng | Nội dung chính |
 |---|---|---|
-| **1** | **Từ điển và ngữ pháp HSK 3.0** | Gồm ba khu vực: 1.1 Từ điển tiếng Trung; 1.2 Từ vựng HSK 3.0; 1.3 Ngữ pháp HSK 3.0. Có thể chuyển mục từ hoặc cấu trúc đang xem sang AI chat để hỏi cách dùng. |
+| **1** | **Từ điển và ngữ pháp HSK 3.0** | Gồm hai khu vực đang hiển thị: 1.2 Từ vựng HSK 3.0; 1.3 Ngữ pháp HSK 3.0 (1.1 Từ điển tiếng Trung đã ẩn, giữ mã và dữ liệu làm dự phòng). Có thể chuyển mục từ hoặc cấu trúc đang xem sang AI chat để hỏi cách dùng. |
 | **2** | Nhận diện chữ Hán bằng hình ảnh | Nhận diện nội dung tiếng Trung từ hình ảnh để hỗ trợ tra cứu và học tập. |
 | **3** | Dịch nhanh Việt ⇄ Trung | Dịch văn bản hai chiều; giao diện có khu vực dịch đoạn văn bản và nội dung từ tệp. |
 | **4** | Dịch nhanh bằng giọng nói | Nhận diện lời nói và hỗ trợ dịch Việt – Trung. |
@@ -42,11 +42,10 @@ Dự án được xây dựng từ góc nhìn của một người đang học t
 
 ### Menu 1 — Từ điển, từ vựng và ngữ pháp
 
-**1.1 Từ điển tiếng Trung**
-- Tìm kiếm bằng nghĩa tiếng Việt, chữ Hán hoặc Pinyin.
-- Lọc theo thanh điệu Pinyin.
-- Xem thông tin từ vựng và sử dụng các công cụ tra cứu chữ Hán có trong giao diện.
-- Dữ liệu từ điển được đóng gói trong `data/cvdict-vi-2024-tones-122523.json`.
+**1.1 Từ điển tiếng Trung (đang ẩn)**
+- Khu vực này đã ẩn khỏi giao diện từ 2027-01-03. Mã giao diện, công cụ tra cứu và tệp `data/cvdict-vi-2024-tones-122523.json` vẫn nằm trong repo làm dự phòng.
+- Website không tải và không phát hành tệp CVDICT nữa; các menu từng dùng dữ liệu này nay đọc chung 11.000 mục HSK 3.0.
+- Bật lại: bỏ thuộc tính `hidden` ở `#menu1-tab-dict` và `#menu1-panel-dict`.
 
 **1.2 Từ vựng HSK 3.0**
 - Chọn HSK 1, HSK 2, HSK 3, HSK 4, HSK 5, HSK 6 hoặc HSK 7–9.
@@ -87,9 +86,12 @@ C1, C2 và C3 là cách BVT chia nội dung HSK 7–9 thành các chặng học 
 
 Các số liệu dưới đây mô tả dữ liệu được lưu trong repository tại thời điểm cập nhật tài liệu. Số bản ghi trong tệp dữ liệu không nhất thiết đồng nhất với số mục được giao diện hiển thị sau khi xử lý.
 
+
+Menu 1.1 (từ điển 122.523 mục) đã ẩn khỏi giao diện từ 2027-01-03. Mã và tệp dữ liệu vẫn nằm trong repo làm dự phòng, nhưng website không tải và không phát hành tệp CVDICT; mọi menu đọc chung 11.000 mục HSK 3.0 (kèm nghĩa tiếng Việt đã kiểm).
 | Nhóm dữ liệu | Quy mô | Tệp dữ liệu chính |
 |---|---:|---|
-| Từ điển Trung–Việt | 122.523 bản ghi | `data/cvdict-vi-2024-tones-122523.json` |
+| Từ điển Trung–Việt (Menu 1.1, đang ẩn) | 122.523 bản ghi — chỉ giữ trong repo làm dự phòng, **không phát hành** | `data/cvdict-vi-2024-tones-122523.json` |
+| Nghĩa tiếng Việt cho 11.000 từ HSK | 11.000 mục | `data/hsk-3.0-vi-gloss-20270101.json` |
 | Từ vựng HSK 3.0 | 11.000 mục | `data/hsk-3.0-cti-2026-12-05.json` |
 | Ngữ pháp HSK 3.0 | 593 cấu trúc | `data/menu1-grammar-593-vi.json` |
 | Giáo trình HSK 1–6 | 90 bài | `data/hsk1-course-lessons.json` đến `data/hsk6-course-lessons.json` |

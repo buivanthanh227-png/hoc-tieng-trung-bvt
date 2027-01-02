@@ -1,12 +1,12 @@
 'use strict';
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102g';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-only-20270103a';
 const STROKE_DATA_VERSION = '2.0.1';
 const STROKE_DATA_PATH = '/data/stroke-data/';
-const REQUIRED_APP_FILES = ['./index.html','./luyen-so/index.html','./manifest.webmanifest','./hsk-stroke-engine.js?v=hsk-stroke-engine-v1-20270101d','./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101z','./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204','./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102g','./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a','./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b','./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b','./data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a','./data/hsk2-course-lessons.json?v=hsk2-course-20261220-remediation-a','./data/hsk3-course-lessons.json?v=hsk3-course-20261220-remediation-a','./data/hsk4-course-lessons.json?v=hsk4-course-20261220-remediation-a','./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a','./data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'];
+const REQUIRED_APP_FILES = ['./index.html','./luyen-so/index.html','./manifest.webmanifest','./hsk-stroke-engine.js?v=hsk-stroke-engine-v1-20270101d','./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101z','./menu3-pinyin-fix-v42.10.24.js?v=42.10.24-a11y-20261204','./hsk-dictionary.js?v=hsk-v11-hsk-only-20270103a','./vendor/hanzi-writer-3.5.0.min.js?v=hw-3-5-0-20261220a','./stroke-data-loader.js?v=stroke-local-v2-0-1-20261220b','./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b','./data/hsk1-course-lessons.json?v=hsk1-course-20261220-remediation-a','./data/hsk2-course-lessons.json?v=hsk2-course-20261220-remediation-a','./data/hsk3-course-lessons.json?v=hsk3-course-20261220-remediation-a','./data/hsk4-course-lessons.json?v=hsk4-course-20261220-remediation-a','./data/hsk5-course-lessons.json?v=hsk5-course-20261220-remediation-a','./data/hsk6-course-lessons.json?v=hsk6-course-20261220-remediation-a'];
 // HSK 7-9 is a large (~2.7 MB) course file. It is precached as optional so the
 // first offline open of C1/C2/C3 works without blocking the required app shell.
 const OPTIONAL_APP_FILES = ['./icon.svg','./icon-v41-192.png','./icon-v41-512.png','./apple-touch-icon-v41.png','./asr-worker.js','./asr-voice-worker.js','./asr-cloudflare-worker.js','./ocr-worker.js','./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a','./assets/bvt-ai-chat-widget-logo-transparent.webp?v=ai-chat-v17-20261219a','./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a','./hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-e','./data/hsk7-9-course-lessons.json?v=hsk7-9-course-20261220-remediation-a'];
-const RUNTIME_CACHE_FILES = ['./data/cvdict-vi-2024-tones-122523.json','./data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b','./data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a','./data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b','./data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a','./data/menu14/hsk-stroke-index.v1.json'];
+const RUNTIME_CACHE_FILES = ['./data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b','./data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a','./data/hsk-grammar-3.0-cti-2026-12-10.json?v=hsk-grammar-data-20261211b','./data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a','./data/menu14/hsk-stroke-index.v1.json'];
 // The 2026-12-10 grammar file is a build-time placeholder in the repository and is
 // replaced by scripts/build_hsk_grammar.py during Pages deployment. Runtime code reads
 // menu1-grammar-593-vi.json, so this entry is retained only for lazy compatibility.
@@ -87,7 +87,6 @@ self.addEventListener('fetch', event => {
       const response = await fetch(request);
       if (response.ok) {
         const isKnownAsset = APP_FILES.some(file => new URL(file, self.registration.scope).href === url.href)
-          || url.pathname.includes('/data/cvdict-vi-2024-tones-122523.json')
           || url.pathname.includes('/data/menu14/hsk-stroke-index.v1.json')
           || url.pathname.includes('/data/hsk-3.0-cti-2026-12-05.json')
           || url.pathname.includes('/data/hsk-3.0-vi-gloss-20270101.json')

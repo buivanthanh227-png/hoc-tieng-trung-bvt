@@ -13,7 +13,7 @@
 
 | ID | Khu vực | Vị trí (file/hàm) | Hiện tượng / kết quả đọc code | Mức độ | Cách sửa / kiểm tra tiếp | Trạng thái |
 |---|---|---|---|---|---|---|
-| M01 | Menu 1 – Từ điển/HSK | `index.html`, `hsk-dictionary.js`, `data/*.json` | Có từ điển CVDICT và trình duyệt HSK 3.0 tải lười; dữ liệu HSK khai báo 11.000 mục. Chưa thao tác tra cứu trên browser. | P2 | Chạy tra Hán tự/Pinyin/nghĩa, lọc thanh điệu/số chữ, offline và trạng thái lỗi. | Chỉ đọc code |
+| M01 | Menu 1 – Từ điển/HSK | `index.html`, `hsk-dictionary.js`, `data/*.json` | Menu 1.1 (CVDICT) đã ẩn từ 2027-01-03; mọi menu đọc 11.000 mục HSK 3.0 và trình duyệt HSK 3.0 tải lười; dữ liệu HSK khai báo 11.000 mục. Chưa thao tác tra cứu trên browser. | P2 | Chạy tra Hán tự/Pinyin/nghĩa, lọc thanh điệu/số chữ, offline và trạng thái lỗi. | Chỉ đọc code |
 | M02 | Menu 2 – Nhận diện chữ Hán bằng ảnh | `index.html`, OCR runtime/worker | Có luồng chọn ảnh, OCR và xử lý kết quả; chưa kiểm tra camera/ảnh thật, lỗi mạng hoặc quyền truy cập. | P2 | Test ảnh rõ/mờ, ảnh không có chữ, mất mạng, quyền camera và lưu kết quả. | Chỉ đọc code |
 | M03 | Menu 3 – Dịch nhanh Việt ⇄ Trung | `index.html`, `menu3-pinyin-fix-v42.10.24.js` | Có runtime riêng được nạp qua Service Worker; CI mapping validation gần nhất thành công. Chưa test nhập liệu trên browser. | P2 | Test câu Việt, Hán tự, Pinyin, nhiều kết quả, sao chép và phát âm. | Chỉ đọc code |
 | M04 | Menu 4 – Dịch bằng giọng nói | `index.html`, ASR runtime | Có vùng chức năng dịch bằng giọng nói; chưa xác minh microphone và nhận diện trên từng trình duyệt. | P2 | Test quyền mic, im lặng, tiếng ồn, tiếng Việt/Trung và mất mạng. | Chỉ đọc code |

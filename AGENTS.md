@@ -64,7 +64,14 @@ Before inspecting or changing application code, read:
   - `data/hsk-3.0-vi-gloss-20270101.json` — one Vietnamese gloss per record id, baked by `tools/build_hsk_gloss.cjs`.
 - Never let Menu 1.2 depend on the CVDICT rows (`window.dictionary`) or on Menu 1.1 again; `findExactGloss` survives only as a fallback for a failed gloss fetch.
 - Regenerate the gloss file (`node tools/build_hsk_gloss.cjs`) whenever the CVDICT snapshot or the HSK snapshot changes, then run `qa-tests/menu12-standalone-gloss.test.cjs`.
-- Still coupled to CVDICT and to be decoupled before Menu 1.1 is deleted: the "Nguồn: HSK" practice pool (`buildPracticeSet` in `hsk-dictionary.js`, `ensureStudyHskRows`/`studyForEachDictionaryIndex`/`searchScoreForRow` in `index.html`). Blocking the CVDICT request drops the HSK 1 pool from 295 to 126 words.
+- Decoupled on 2027-01-03: Menu 1.1 is hidden and `window.dictionary` is built from the HSK rows by `buildDictionaryFromHsk()` in `index.html`, so the practice pool, the Pinyin-18 index, the OCR lexicon and related-word lookup all read the 11.000 HSK words. `data/cvdict-vi-2024-tones-122523.json` stays in the repo as a documented backup only: never re-add it to `deploy-pages.yml`, to `sw.js` or to any runtime `fetch`.
+
+## Menu 1.1 hidden, one HSK-based dictionary (2027-01-03)
+
+- `menu1-tab-dict` and `menu1-panel-dict` carry `hidden`; the markup, the CVDICT file and the 1.1 code stay in the repo as a backup. Turn it back on by removing those two attributes.
+- `init()` calls `setDictionary(buildSeed(), 'Bộ từ dự phòng')` and then `loadHskDictionary()`, which reads `data/hsk-3.0-cti-2026-12-05.json` + `data/hsk-3.0-vi-gloss-20270101.json` into rows of `[chữ Hán, '', pinyin, nghĩa tiếng Việt, cấp HSK]`. No traditional column is invented; a missing gloss stays empty (20 rows today).
+- Rows normalise the snapshot's typographic apostrophes to ASCII (`nǚ’ér` → `nǚ'ér`) and keep the first alternative of a `a/b` reading, because the practice pool's pinyin pattern rejects the raw forms.
+- `qa-tests/menu1-hide-1-1.test.cjs` guards the hiding, the removal of the 12 MB download and the HSK row mapping. `qa-tests/menu1-p0-practice-pool.test.cjs`, `qa-tests/release-packaging.test.cjs` and `qa-tests/sw.test.cjs` were rewritten for the new contract — update them with the code, never weaken them.
 
 ## Menu 1.2 controls (2027-01-02)
 

@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102g';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-only-20270103a';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -199,27 +199,17 @@ test('offline navigation serves the matching document and never substitutes home
 });
 
 
-test('large bundled dictionary is lazy-cached, refresh bypasses stale cache, and latest data works offline', async () => {
+test('the retired 122k CVDICT file is never precached, cached or served by the service worker', async () => {
   const dictionaryUrl = new URL('data/cvdict-vi-2024-tones-122523.json', SCOPE).href;
   const harness = createHarness();
 
   await harness.install();
-  assert.equal(harness.entries.has(dictionaryUrl), false, 'large dictionary must not delay app-shell installation');
+  assert.equal(harness.entries.has(dictionaryUrl), false, 'the retired dictionary must not be precached');
+  assert.doesNotMatch(SOURCE, /cvdict/i, 'no service-worker branch may handle the retired dictionary');
 
-  const onlineResponse = await harness.requestAsset(dictionaryUrl);
-  assert.equal(onlineResponse.status, 200);
-  assert.equal(await onlineResponse.text(), '["old-dictionary"]');
-  assert.equal(harness.entries.has(dictionaryUrl), true, 'requested dictionary should be saved to runtime cache');
-
-  harness.setDictionaryBody('["new-dictionary"]');
-  const refreshedResponse = await harness.requestAsset(dictionaryUrl, 'reload');
-  assert.equal(refreshedResponse.status, 200);
-  assert.equal(await refreshedResponse.text(), '["new-dictionary"]', 'cache: reload should fetch the versioned asset from network');
-
-  harness.setOffline(true);
-  const offlineResponse = await harness.requestAsset(dictionaryUrl);
-  assert.equal(offlineResponse.status, 200);
-  assert.equal(await offlineResponse.text(), '["new-dictionary"]');
+  const response = await harness.requestAsset(dictionaryUrl);
+  assert.equal(harness.entries.has(dictionaryUrl), false, 'a request must not write it into the runtime cache');
+  assert.ok(response.status === 0 || response.status === 200, 'the worker passes the retired URL straight to the network');
 });
 
 test('HSK vocabulary dataset is lazy-cached and remains available offline after first use', async () => {
@@ -241,8 +231,8 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102g/);
-  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102g'/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-hsk-only-20270103a/);
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v11-hsk-only-20270103a'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261220-remediation-a'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
   for (const [level,suffix] of [[3,"20261220-remediation-a"],[4,"20261220-remediation-a"],[5,"20261220-remediation-a"],[6,"20261220-remediation-a"]]) {
@@ -254,9 +244,10 @@ test('Application assets are versioned and cache update is controlled', () => {
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102g/);
-  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \[\s*'\.\/data\/cvdict-vi-2024-tones-122523\.json',[\s\S]*?'\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
-  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102g'/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-hsk-only-20270103a/);
+  assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \['\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
+  assert.doesNotMatch(SOURCE, /cvdict/i, 'the retired 122k dictionary leaves the offline manifest');
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v11-hsk-only-20270103a'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261220-remediation-a/);
