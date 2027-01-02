@@ -81,7 +81,12 @@ test('the level row starts with a bright "Tất cả · 11.000 từ" tile the sa
   assert.doesNotMatch(allRule[1], /grid-column/, 'Tất cả is one tile, not a full-width bar');
   assert.match(allRule[1], /background:#fbbf24/, 'the tile uses a bright amber nobody else uses');
   assert.match(allRule[1], /color:#fff/, 'white letters match the other seven tiles');
-  assert.match(allRule[1], /text-shadow:0 1px 2px/, 'a soft shadow keeps white letters readable on bright amber');
+  assert.match(allRule[1], /text-shadow:none/, 'plain white letters, no brown halo');
+  assert.doesNotMatch(allRule[1], /rgba\(120,63,4/, 'no brown shadow may come back');
+  assert.match(html, /\.hsk-level-button-all\[aria-pressed="true"\]\{[^}]*filter:none[^}]*\}/, 'pressing the amber tile must not darken it to olive');
+  const pressedBase = html.indexOf('#panel-dict .hsk-level-button[aria-pressed="true"]{');
+  const pressedAll = html.indexOf('.hsk-level-button-all[aria-pressed="true"]{');
+  assert.ok(pressedAll > pressedBase && pressedBase >= 0, 'the amber override must come after the generic pressed rule');
   for (const colour of ['#6b21a8', '#0f766e', '#be185d', '#4d7c0f', '#a21caf', '#854d0e', '#3730a3']) {
     assert.doesNotMatch(allRule[1], new RegExp(colour), 'the tile must not reuse a level colour: ' + colour);
   }

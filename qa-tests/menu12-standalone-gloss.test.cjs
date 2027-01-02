@@ -157,7 +157,7 @@ test('the gloss dataset is shipped and precached like the other Menu 1.2 data fi
   assert.ok(fs.existsSync(path.join(root, 'data/hsk-3.0-vi-gloss-20270101.json')));
   assert.ok(hsk.GLOSS_URL.includes('data/hsk-3.0-vi-gloss-20270101.json'));
   assert.ok(serviceWorker.includes('hsk-3.0-vi-gloss-20270101.json'), 'the service worker must cache the gloss file');
-  assert.ok(html.includes(`src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102c"`));
+  assert.ok(html.includes(`src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102f"`));
   // The Pages job copies an explicit allow-list; a missing entry ships a 404 and silently
   // sends Menu 1.2 back to CVDICT.
   assert.match(deployWorkflow, /cp data\/hsk-3\.0-vi-gloss-20270101\.json site\/data\//);
