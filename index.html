@@ -1016,13 +1016,6 @@
     overflow-wrap: anywhere;
     word-break: break-word;
   }
-  #panel-dict .word-traditional {
-    display: inline-block;
-    margin-left: 5px;
-    color: #98a2b3;
-    font-size: 14px;
-    font-weight: 650;
-  }
   #panel-dict .pinyin {
     min-width: 0;
     margin: 0;
@@ -1073,7 +1066,6 @@
   #panel-dict .word { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: stretch; padding: 11px 12px; }
   #panel-dict .word-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; min-width: 0; }
   #panel-dict .hanzi { font-size: 24px; line-height: 1.35; overflow-wrap: anywhere; word-break: break-word; }
-  #panel-dict .word-traditional { display: inline-block; margin-left: 4px; color: #98a2b3; font-size: 12px; font-weight: 650; }
   #panel-dict .pinyin { margin: 0; font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
   #panel-dict .meaning { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; word-break: break-word; }
   #panel-dict .word-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; width: 100%; }
@@ -3866,8 +3858,8 @@ function relatedWordIndices(index){
 }
 function renderDictionary(){
  const container=$('dict-list');container.innerHTML='';const total=filteredIndices.length;const pages=Math.max(1,Math.ceil(total/pageSize));currentPage=Math.min(currentPage,pages);const start=(currentPage-1)*pageSize;const ids=filteredIndices.slice(start,start+pageSize);
- if(!ids.length){container.innerHTML='<div class="empty">Không tìm thấy từ phù hợp. Thử Pinyin, chữ phồn thể hoặc một nghĩa gần đúng.</div>';}
- else{for(const i of ids){const [simp,trad,py,meaning,hsk]=dictionary[i];const card=document.createElement('article');card.className='word';card.innerHTML=`<div class="word-main"><div class="hanzi">${escapeHTML(simp)}${simp!==trad?` <span class="word-traditional">${escapeHTML(trad)}</span>`:''}</div><div class="pinyin">${escapeHTML(py)}</div><div class="meaning" title="${escapeHTML(meaning)}">${escapeHTML(meaning)}</div></div><div class="word-actions"><button type="button" class="dict-action-btn" title="Nghe phát âm tiếng Trung" aria-label="Nghe phát âm" data-speak="${escapeHTML(simp)}"><span class="dict-action-icon" aria-hidden="true">🔊</span><span class="dict-action-label">Nghe phát âm</span></button><button type="button" class="dict-action-btn" title="Xem thứ tự nét và luyện viết" aria-label="Luyện viết" data-write="${i}"><span class="dict-action-icon" aria-hidden="true">✍️</span><span class="dict-action-label">Luyện viết</span></button><button type="button" class="dict-action-btn" title="Phân tích bộ thủ và cấu tạo từng chữ" aria-label="Phân tích bộ thủ" aria-expanded="false" data-radical-word="${i}"><span class="dict-action-icon" aria-hidden="true">部</span><span class="dict-action-label">Phân tích bộ thủ</span></button><button type="button" class="dict-action-btn" title="Thêm vào ghép câu" aria-label="Thêm vào ghép câu" data-add="${i}"><span class="dict-action-icon" aria-hidden="true">＋</span><span class="dict-action-label">Thêm vào ghép câu</span></button><button type="button" class="dict-action-btn related-word-button" title="Hiện các từ có liên quan" aria-label="Liên kết từ vựng" data-related="${i}"><span class="dict-action-icon" aria-hidden="true">🔗</span><span class="dict-action-label">Liên kết từ vựng</span></button><button type="button" class="dict-action-btn dict-ask-ai-button" title="Hỏi AI về cách dùng từ này" aria-label="Hỏi AI về cách dùng" data-dict-ask-ai="${i}"><span class="dict-action-icon" aria-hidden="true">✨</span><span class="dict-action-label">Hỏi AI về cách dùng</span></button></div><div class="related-words" data-related-panel="${i}" hidden></div><div class="related-words radical-word-panel" data-radical-panel="${i}" aria-label="Phân tích bộ thủ cho ${escapeHTML(simp)}" hidden></div>`;container.appendChild(card);}}
+ if(!ids.length){container.innerHTML='<div class="empty">Không tìm thấy từ phù hợp. Thử Pinyin hoặc một nghĩa gần đúng.</div>';}
+ else{for(const i of ids){const [simp,,py,meaning,hsk]=dictionary[i];const card=document.createElement('article');card.className='word';card.innerHTML=`<div class="word-main"><div class="hanzi">${escapeHTML(simp)}</div><div class="pinyin">${escapeHTML(py)}</div><div class="meaning" title="${escapeHTML(meaning)}">${escapeHTML(meaning)}</div></div><div class="word-actions"><button type="button" class="dict-action-btn" title="Nghe phát âm tiếng Trung" aria-label="Nghe phát âm" data-speak="${escapeHTML(simp)}"><span class="dict-action-icon" aria-hidden="true">🔊</span><span class="dict-action-label">Nghe phát âm</span></button><button type="button" class="dict-action-btn" title="Xem thứ tự nét và luyện viết" aria-label="Luyện viết" data-write="${i}"><span class="dict-action-icon" aria-hidden="true">✍️</span><span class="dict-action-label">Luyện viết</span></button><button type="button" class="dict-action-btn" title="Phân tích bộ thủ và cấu tạo từng chữ" aria-label="Phân tích bộ thủ" aria-expanded="false" data-radical-word="${i}"><span class="dict-action-icon" aria-hidden="true">部</span><span class="dict-action-label">Phân tích bộ thủ</span></button><button type="button" class="dict-action-btn" title="Thêm vào ghép câu" aria-label="Thêm vào ghép câu" data-add="${i}"><span class="dict-action-icon" aria-hidden="true">＋</span><span class="dict-action-label">Thêm vào ghép câu</span></button><button type="button" class="dict-action-btn related-word-button" title="Hiện các từ có liên quan" aria-label="Liên kết từ vựng" data-related="${i}"><span class="dict-action-icon" aria-hidden="true">🔗</span><span class="dict-action-label">Liên kết từ vựng</span></button><button type="button" class="dict-action-btn dict-ask-ai-button" title="Hỏi AI về cách dùng từ này" aria-label="Hỏi AI về cách dùng" data-dict-ask-ai="${i}"><span class="dict-action-icon" aria-hidden="true">✨</span><span class="dict-action-label">Hỏi AI về cách dùng</span></button></div><div class="related-words" data-related-panel="${i}" hidden></div><div class="related-words radical-word-panel" data-radical-panel="${i}" aria-label="Phân tích bộ thủ cho ${escapeHTML(simp)}" hidden></div>`;container.appendChild(card);}}
  const info=`Trang ${total?currentPage:0}/${total?pages:0}`;
  ['page-info','page-info-top'].forEach(id=>{const el=$(id);if(el)el.textContent=info;});
  ['prev-page','prev-page-top'].forEach(id=>{const el=$(id);if(el)el.disabled=currentPage<=1;});
@@ -4115,11 +4107,11 @@ document.addEventListener('click',e=>{
  const askAiBtn=e.target.closest('[data-dict-ask-ai]');
   if(askAiBtn){const row=dictionary[Number(askAiBtn.dataset.dictAskAi)];if(row)askDictionaryAi(row);return;}
   const retryWord=e.target.closest('[data-radical-retry-word]');
- if(retryWord){const i=Number(retryWord.dataset.radicalRetryWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(row&&panel)renderWordRadicals(row[0],panel,row[1],i,true);return;}
+ if(retryWord){const i=Number(retryWord.dataset.radicalRetryWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(row&&panel)renderWordRadicals(row[0],panel,i,true);return;}
  const retryStroke=e.target.closest('[data-radical-retry-stroke]');
  if(retryStroke){if(activeStrokeChar)updateStrokeRadicalInfo(activeStrokeChar,true);return;}
  const rw=e.target.closest('[data-radical-word]');
- if(rw){const i=Number(rw.dataset.radicalWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(!row||!panel)return;if(!panel.hidden){panel.hidden=true;panel.dataset.radicalRequest=String((Number(panel.dataset.radicalRequest)||0)+1);rw.setAttribute('aria-expanded','false');return;}rw.setAttribute('aria-expanded','true');renderWordRadicals(row[0],panel,row[1],i);return;}
+ if(rw){const i=Number(rw.dataset.radicalWord),row=dictionary[i],panel=document.querySelector(`[data-radical-panel="${i}"]`);if(!row||!panel)return;if(!panel.hidden){panel.hidden=true;panel.dataset.radicalRequest=String((Number(panel.dataset.radicalRequest)||0)+1);rw.setAttribute('aria-expanded','false');return;}rw.setAttribute('aria-expanded','true');renderWordRadicals(row[0],panel,i);return;}
  const ro=e.target.closest('[data-open-radical]');
  if(ro){const number=Number(ro.dataset.openRadical);const fromStrokeModal=!!ro.closest('#stroke-modal')&&!$('stroke-modal')?.hidden;const sourceRow=ro.dataset.returnWordIndex!==undefined?dictionary[Number(ro.dataset.returnWordIndex)]:null;const returnContext=fromStrokeModal&&activeStrokeRow?{row:activeStrokeRow,char:activeStrokeChar}:sourceRow?{row:sourceRow,char:ro.dataset.returnChar||''}:null;window.setRadicalModalOriginTab?.(activeTab,window.scrollY);if(!$('stroke-modal')?.hidden){$('stroke-modal').hidden=true;document.body.style.overflow='';}document.querySelector('.tab[data-tab="radicals"]')?.click();window.setRadicalReturnContext?.(returnContext);window.selectRadical?.(number);return;}
  const relatedOpen=e.target.closest('[data-related-open]');if(relatedOpen){const row=dictionary[Number(relatedOpen.dataset.relatedOpen)];if(row){$('dict-search').value=row[0];applyFilter();window.scrollTo({top:0,behavior:'smooth'});}return;}
@@ -4131,12 +4123,11 @@ document.addEventListener('click',e=>{
 });
 function askDictionaryAi(row){
  if(!Array.isArray(row)||!row[0])return;
- const hanzi=String(row[0]||'').trim(),traditional=String(row[1]||'').trim(),pinyin=String(row[2]||'').trim(),meaning=String(row[3]||'').trim(),hsk=String(row[4]||'').trim();
+ const hanzi=String(row[0]||'').trim(),pinyin=String(row[2]||'').trim(),meaning=String(row[3]||'').trim(),hsk=String(row[4]||'').trim();
  const prompt=[
   'Hãy giải thích chi tiết cách sử dụng từ trong từ điển tiếng Trung sau:',
   '',
-  '- Chữ Hán giản thể: '+hanzi,
-  '- Chữ Hán phồn thể: '+(traditional||hanzi),
+  '- Chữ Hán: '+hanzi,
   '- Pinyin: '+(pinyin||'Chưa có dữ liệu'),
   '- Nghĩa tiếng Việt: '+(meaning||'Chưa có dữ liệu'),
   '- Thông tin HSK: '+(hsk||'Không ghi trong mục từ điển'),
@@ -4181,10 +4172,8 @@ const STROKE_HAN_RE=/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2FA1F}
 function isStrokeHanChar(ch){return STROKE_HAN_RE.test(ch);}
 function strokePickerEntries(row){
  const simp=[...String(row[0]||'')].filter(isStrokeHanChar);
- const trad=[...String(row[1]||'')].filter(isStrokeHanChar);
- const tradSet=new Set(trad);const entries=[];const seen=new Set();
- for(const ch of simp){if(seen.has(ch))continue;seen.add(ch);entries.push({char:ch,label:tradSet.has(ch)?'Giản/Phồn':'Giản thể',script:tradSet.has(ch)?'both':'simp'});}
- for(const ch of trad){if(seen.has(ch))continue;seen.add(ch);entries.push({char:ch,label:'Phồn thể',script:'trad'});}
+ const entries=[];const seen=new Set();
+ for(const ch of simp){if(seen.has(ch))continue;seen.add(ch);entries.push({char:ch,label:'Giản thể',script:'simp'});}
  return entries;
 }
 function renderStrokePicker(entries,active){
@@ -4202,8 +4191,8 @@ function openStrokeModal(row,preferredChar=''){
  strokeModalReturnFocus=document.activeElement;activeStrokeRow=row;
  const entries=strokePickerEntries(row);const chars=entries.map(e=>e.char);
  activeStrokeChar=(preferredChar&&chars.includes(preferredChar)?preferredChar:chars[0])||'汉';
- const simp=String(row[0]||'');const trad=String(row[1]||'');
- $('stroke-word-title').textContent=(simp||'Luyện viết chữ Hán')+(trad&&trad!==simp?' / '+trad:'');
+ const simp=String(row[0]||'');
+ $('stroke-word-title').textContent=simp||'Luyện viết chữ Hán';
  $('stroke-word-detail').textContent=(row[2]?row[2]+' · ':'')+(row[3]||'');
  renderStrokePicker(entries,activeStrokeChar);$('stroke-modal').hidden=false;document.body.style.overflow='hidden';
  requestAnimationFrame(()=>document.querySelector('#stroke-modal .stroke-dialog [data-close-stroke]')?.focus());
@@ -8762,15 +8751,13 @@ async function updateStrokeRadicalInfo(ch,retry=false){
  if(!el.isConnected||activeStrokeChar!==ch||token!==strokeRadicalInfoToken)return;
  el.innerHTML=radicalAnalysisHtml(info,true)+(characterRadicalSource.startsWith('dữ liệu dự phòng')?'<button type="button" class="btn secondary tiny radical-retry-button" data-radical-retry-stroke="1">Thử tải lại dữ liệu phân tích</button>':'');
 }
-function radicalWordForms(simplified,traditional=''){
- const simp=String(simplified||''),trad=String(traditional||'');
- if(simp&&trad&&simp!==trad)return [{label:'Giản thể',text:simp},{label:'Phồn thể',text:trad}];
- const text=simp||trad;if(!text)return [];
- return [{label:simp&&trad?'Giản thể và phồn thể':'Chữ Hán',text}];
+function radicalWordForms(simplified){
+ const text=String(simplified||'').trim();
+ return text?[{label:'Giản thể',text}]:[];
 }
-async function renderWordRadicals(simplified,panel,traditional='',wordIndex='',retry=false){
+async function renderWordRadicals(simplified,panel,wordIndex='',retry=false){
  const token=String((Number(panel.dataset.radicalRequest)||0)+1);panel.dataset.radicalRequest=token;
- const groups=radicalWordForms(simplified,traditional);
+ const groups=radicalWordForms(simplified);
  panel.hidden=false;panel.setAttribute('aria-busy','true');panel.innerHTML='<div class="related-heading">Đang phân tích bộ thủ từng chữ Hán…</div>';
  const map=await loadCharacterRadicalMap({forceRefresh:retry});
  const rendered=await Promise.all(groups.map(async group=>{
@@ -10367,6 +10354,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101y" defer></script>
+<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101z" defer></script>
 </body>
 </html>

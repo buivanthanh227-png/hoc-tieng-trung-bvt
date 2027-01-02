@@ -21,27 +21,26 @@ function pickerEntries() {
 test('stroke picker accepts BMP, compatibility and astral Han characters', () => {
   const entries = pickerEntries();
   assert.deepEqual(JSON.parse(JSON.stringify(entries(['我', '我']).map(entry => [entry.char, entry.label, entry.script]))), [
-    ['我', 'Giản/Phồn', 'both']
+    ['我', 'Giản thể', 'simp']
   ]);
   assert.deepEqual(JSON.parse(JSON.stringify(entries(['县', '縣']).map(entry => [entry.char, entry.label, entry.script]))), [
-    ['县', 'Giản thể', 'simp'],
-    ['縣', 'Phồn thể', 'trad']
+    ['县', 'Giản thể', 'simp']
   ]);
-  assert.deepEqual(JSON.parse(JSON.stringify(entries(['鹟', '鶲']).map(entry => entry.char))), ['鹟', '鶲']);
+  assert.deepEqual(JSON.parse(JSON.stringify(entries(['鹟', '鶲']).map(entry => entry.char))), ['鹟']);
   assert.deepEqual(JSON.parse(JSON.stringify(entries(['𠈌', '𠈌']).map(entry => [entry.char, entry.script]))), [
-    ['𠈌', 'both']
+    ['𠈌', 'simp']
   ]);
 });
 
-test('the stroke modal renders both row[0] and row[1] without substituting one form for the other', () => {
+test('the stroke modal practises the simplified headword only', () => {
   const start = html.indexOf('function openStrokeModal');
   const end = html.indexOf('function closeStrokeModal', start);
   const source = html.slice(start, end);
   assert.match(source, /strokePickerEntries\(row\)/);
-  assert.match(source, /String\(row\[1\]/);
+  assert.match(source, /const simp=String\(row\[0\]\|\|''\);/);
+  assert.doesNotMatch(source, /row\[1\]/, 'the traditional form must not reach the writing dialog');
+  assert.match(source, /\$\('stroke-word-title'\)\.textContent=simp\|\|'Luyện viết chữ Hán'/);
   assert.match(source, /renderStrokePicker\(entries,activeStrokeChar\)/);
-  assert.match(source, /trad&&trad!==simp/);
-  assert.doesNotMatch(source, /row\[0\]\|\|row\[1\]/);
 });
 
 test('active picker state uses the exact character, not the button label text', () => {

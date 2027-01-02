@@ -23,8 +23,8 @@ test('Menu 1.1 dictionary cards add an Ask AI action that sends the selected ent
  assert.ok(html.includes('function askDictionaryAi(row)'));
  assert.ok(html.includes("e.target.closest('[data-dict-ask-ai]')"));
  assert.ok(html.includes('target.BVTAiChat.ask(prompt)'));
- assert.ok(html.includes('Chữ Hán giản thể:'));
- assert.ok(html.includes('Chữ Hán phồn thể:'));
+ assert.ok(html.includes("'- Chữ Hán: '+hanzi"));
+ assert.ok(!html.includes('Chữ Hán phồn thể:'), 'the dictionary no longer asks about traditional characters');
  assert.ok(html.includes('Pinyin:'));
  assert.ok(html.includes('Nghĩa tiếng Việt:'));
  assert.ok(html.includes('Đã gửi câu hỏi cách dùng từ sang AI chat.'));

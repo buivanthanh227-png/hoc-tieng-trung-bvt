@@ -111,14 +111,12 @@ test('Menu 1 dictionary card renders a reachable analysis action and passes simp
   assert.match(html, /data-radical-word="\$\{i\}"/);
   assert.match(html, /data-radical-panel="\$\{i\}"[^>]*hidden/);
   assert.match(html, /aria-expanded="false" data-radical-word="\$\{i\}"/);
-  assert.match(html, /renderWordRadicals\(row\[0\],panel,row\[1\],i\)/);
+  assert.match(html, /renderWordRadicals\(row\[0\],panel,i\)/);
   assert.match(html, /rw\.setAttribute\('aria-expanded','true'\)/);
   assert.match(html, /panel\.dataset\.radicalRequest=String\(\(Number\(panel\.dataset\.radicalRequest\)\|\|0\)\+1\)/);
   const { api } = createHarness();
-  assert.deepEqual(Array.from(api.radicalWordForms('银行', '銀行'), group => [group.label, group.text]), [
-    ['Giản thể', '银行'], ['Phồn thể', '銀行']
-  ]);
-  assert.deepEqual(Array.from(api.radicalWordForms('银行', '银行'), group => group.text), ['银行']);
+  assert.deepEqual(Array.from(api.radicalWordForms('银行'), group => [group.label, group.text]), [['Giản thể', '银行']]);
+  assert.deepEqual(Array.from(api.radicalWordForms(''), group => group.text), []);
 });
 
 test('radical analysis UI shows only the classified radical result', () => {
