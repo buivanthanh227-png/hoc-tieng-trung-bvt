@@ -15,6 +15,7 @@ const root = path.join(__dirname, '..');
 const hskData = JSON.parse(fs.readFileSync(path.join(root, 'data/hsk-3.0-cti-2026-12-05.json'), 'utf8'));
 const gloss = JSON.parse(fs.readFileSync(path.join(root, 'data/hsk-3.0-vi-gloss-20270101.json'), 'utf8'));
 const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+const deployWorkflow = fs.readFileSync(path.join(root, '.github/workflows/deploy-pages.yml'), 'utf8');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 
 test('the baked gloss file covers every official HSK record by id', () => {
@@ -157,4 +158,8 @@ test('the gloss dataset is shipped and precached like the other Menu 1.2 data fi
   assert.ok(hsk.GLOSS_URL.includes('data/hsk-3.0-vi-gloss-20270101.json'));
   assert.ok(serviceWorker.includes('hsk-3.0-vi-gloss-20270101.json'), 'the service worker must cache the gloss file');
   assert.ok(html.includes(`src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102a"`));
+  // The Pages job copies an explicit allow-list; a missing entry ships a 404 and silently
+  // sends Menu 1.2 back to CVDICT.
+  assert.match(deployWorkflow, /cp data\/hsk-3\.0-vi-gloss-20270101\.json site\/data\//);
+  assert.match(deployWorkflow, /test -f site\/data\/hsk-3\.0-vi-gloss-20270101\.json/);
 });
