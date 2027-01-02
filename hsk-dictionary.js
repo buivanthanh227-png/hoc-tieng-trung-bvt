@@ -493,7 +493,7 @@
     let loadPromise = null;
     let page = 1;
     let selectedLevel = '';
-    let showAllLevels = false;
+    let showAllLevels = true;
     let selectedTone = null;
     let dictionaryIndex = null;
     let glossMap = new Map();
@@ -867,7 +867,10 @@
     if (typeof win.dispatchEvent === 'function' && typeof win.CustomEvent === 'function') {
       win.dispatchEvent(new win.CustomEvent('bvt:hsk-api-ready'));
     }
-    levelButtons.forEach(button => button.addEventListener('click', () => activateLevel(button.dataset.hskLevel)));
+    levelButtons.forEach(button => {
+      if (!button.dataset.hskLevel) button.setAttribute('aria-pressed', 'true');
+      button.addEventListener('click', () => activateLevel(button.dataset.hskLevel));
+    });
     searchInput.disabled = false;
     searchInput.addEventListener('input', () => {
       page = 1;
@@ -885,6 +888,9 @@
     prevButtons.forEach(button => button.addEventListener('click', () => { page = Math.max(1, page - 1); render(); }));
     nextButtons.forEach(button => button.addEventListener('click', () => { page += 1; render(); }));
     render();
+    // The panel is visible on load, so fetch the list right away; the empty state above is only
+    // for a browser opened inside a hidden submenu.
+    if (!(details.closest && details.closest('[hidden]'))) loadData().catch(() => {});
     list.addEventListener('click', event => {
       return;
     });

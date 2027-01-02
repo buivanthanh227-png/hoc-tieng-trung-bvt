@@ -30,6 +30,21 @@
   const escapeHtml = (value) => String(value == null ? '' : value)
     .replace(/&/g, '&'+'amp;').replace(/</g, '&'+'lt;').replace(/>/g, '&'+'gt;')
     .replace(/\"/g, '&'+'quot;').replace(/'/g, '&#39;');
+  const TONE_MARKS = { '\u0304': 1, '\u0301': 2, '\u030C': 3, '\u0300': 4 };
+  function firstSyllableTone(pinyin) {
+    const text = String(pinyin == null ? '' : pinyin).normalize('NFD');
+    const syllable = text.split(/[^\p{L}\u0300-\u036f]+/u).find(Boolean);
+    if (!syllable) return 0;
+    for (const ch of syllable) {
+      const tone = TONE_MARKS[ch];
+      if (tone) return tone;
+    }
+    return /\p{L}/u.test(syllable) ? 5 : 0;
+  }
+  function toneMatches(record, tone) {
+    if (tone === null || tone === undefined) return true;
+    return firstSyllableTone(record && record.grammarPinyin) === Number(tone);
+  }
   function normalize(value) {
     return String(value == null ? '' : value).normalize('NFKC').toLocaleLowerCase('vi').normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim();
@@ -131,7 +146,7 @@
     };
     setTimeout(poll, 100);
   }
-  let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', selectedStructure = 'all', query = '', page = 1, loadPromise = null;
+  let records = [], filtered = [], selectedLevel = 'all', includeLower = false, selectedCategory = 'all', selectedStructure = 'all', query = '', selectedTone = null, page = 1, loadPromise = null;
   const list = $('#hsk-grammar-results'), status = $('#hsk-grammar-status'), count = $('#hsk-grammar-count');
   const pageLabel = $('#hsk-grammar-page'), search = $('#hsk-grammar-search'), category = $('#hsk-grammar-category'), structure = $('#hsk-grammar-structure'), scopeHost = $('#hsk-grammar-scope');
   const structureSearch = $('#hsk-grammar-structure-search'), structureList = $('#hsk-grammar-structure-list'), structureClear = $('#hsk-grammar-structure-clear'), changeSearch = $('#hsk-grammar-change-search');
@@ -254,6 +269,7 @@
       if (levels && !levels.map(String).includes(String(record.level))) return false;
       if (!categoryMatches(record, selectedCategory)) return false;
       if (selectedStructure !== 'all' && String(record.id) !== String(selectedStructure)) return false;
+      if (!toneMatches(record, selectedTone)) return false;
       if (q) {
         if (/^\d+$/.test(q) && String(record.id) !== String(Number(q))) return false;
         if (!/^\d+$/.test(q) && !searchText(record).includes(q)) return false;
@@ -331,6 +347,19 @@
     if (t && t.id === 'hsk-grammar-category') { selectedCategory = t.value || 'all'; applyFilters(); }
     if (t && t.id === 'hsk-grammar-structure') { selectedStructure = t.value || 'all'; applyFilters(); }
   });
+  const tonePicker = $('#hsk-grammar-tone-picker');
+  const toneButtons = tonePicker ? Array.from(tonePicker.querySelectorAll('[data-hsk-tone]')) : [];
+  function syncToneButtons() {
+    toneButtons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(Number(button.dataset.hskTone) === selectedTone));
+    });
+  }
+  toneButtons.forEach((button) => button.addEventListener('click', () => {
+    const next = Number(button.dataset.hskTone);
+    selectedTone = selectedTone === next ? null : next;
+    syncToneButtons();
+    applyFilters();
+  }));
   if (search) search.addEventListener('input', () => { query = search.value || ''; applyFilters(); });
   if (structureSearch) {
     structureSearch.addEventListener('focus', () => { if (structureList) structureList.hidden = false; });
@@ -368,6 +397,7 @@
     if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all';
     if (structureSearch) structureSearch.value = ''; if (structureList) structureList.hidden = true; if (structureClear) structureClear.hidden = true;
     root.classList.remove('has-selected-grammar'); if (changeSearch) changeSearch.hidden = true;
+    selectedTone = null; syncToneButtons();
     applyFilters();
   });
   renderLevelButtons(); loadData();
@@ -387,7 +417,10 @@
     setQuery: (value) => { query = String(value || ''); if (structureSearch) structureSearch.value = query; if (search) search.value = query; page = 1; applyFilters(); },
     setLevel: (value) => { selectedLevel = value || 'all'; includeLower = false; selectedStructure = 'all'; query = ''; if (structureSearch) structureSearch.value = ''; page = 1; applyFilters(); renderScopeControls(); },
     setIncludeLower: (value) => { includeLower = !!value; page = 1; applyFilters(); },
-    reset: () => { selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; selectedStructure = 'all'; query = ''; if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all'; if (structureSearch) structureSearch.value = ''; if (structureList) structureList.hidden = true; if (structureClear) structureClear.hidden = true; page = 1; applyFilters(); },
-    getRecordCount: () => records.length
+    reset: () => { selectedLevel = 'all'; includeLower = false; selectedCategory = 'all'; selectedStructure = 'all'; query = ''; selectedTone = null; syncToneButtons(); if (search) search.value = ''; if (category) category.value = 'all'; if (structure) structure.value = 'all'; if (structureSearch) structureSearch.value = ''; if (structureList) structureList.hidden = true; if (structureClear) structureClear.hidden = true; page = 1; applyFilters(); },
+    getRecordCount: () => records.length,
+    setTone: (value) => { selectedTone = value === null || value === undefined || value === '' ? null : Number(value); syncToneButtons(); page = 1; applyFilters(); },
+    getTone: () => selectedTone,
+    firstSyllableTone
   };
 })(window, document);

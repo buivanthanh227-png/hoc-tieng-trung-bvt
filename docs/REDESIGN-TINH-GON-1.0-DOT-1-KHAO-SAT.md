@@ -300,7 +300,7 @@ Hoạt động nào cần panel cũ thì mở panel đó; panel đó luôn có �
 ## 19. Phiên bản và cache
 
 - Bản phát hành vẫn là **V43.0**; "Giao diện tinh gọn 1.0" chỉ là nhãn giao diện, không phải phiên bản phát hành.
-- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b`.
+- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c`.
 - Tệp mới được khai báo trong `deploy-pages.yml` và trong danh sách precache của `sw.js`.
 
 ## 20. Bằng chứng kiểm thử (Đợt 2)
@@ -325,5 +325,13 @@ Hoạt động nào cần panel cũ thì mở panel đó; panel đó luôn có �
 - Trạng thái nhãn do một hàm duy nhất `setMicLabel(btn, state)` quyết định qua bảng `MIC_VIEWS`:
   `idle` → 🎙️ Thu âm · `recording` → ⏹️ Dừng thu · `opening` → 🎙️ Đang mở micro · `busy` → ⏳ Đang xử lý.
   Trước đây mã ghi thẳng `textContent` ở 8 chỗ; nay không còn chỗ nào, nên nhãn không thể bị xóa mất hai lớp icon/chữ.
-- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b`.
+- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c`.
 - Kiểm thử: **579 test, 579 pass, 0 fail**; thêm 3 test hồi quy (không còn huy hiệu số, hai nút thu âm có icon trên chữ dưới, nhãn chỉ đổi qua `setMicLabel`).
+
+## 23. Thanh điệu cho Menu 1.3 và trạng thái mở đầu của Menu 1.2 (2027-01-03, bản c)
+
+- **Menu 1.3 (Ngữ pháp) có thêm 5 nút thanh điệu** ngay dưới ô tìm kiếm, dùng lại đúng lớp `hsk-tone-picker` / `hsk-tone-buttons` của Menu 1.2 nên kích thước, màu (Thanh 1 xanh dương, Thanh 2 xanh lá, Thanh 3 cam, Thanh 4 đỏ, Khinh thanh xám) và thứ tự giống hệt, không có CSS màu mới.
+- Cách lọc: mỗi mục ngữ pháp được xét theo **âm tiết đầu** của `grammarPinyin`. Bảng phân bố hiện tại: Thanh 1 = 81, Thanh 2 = 119, Thanh 3 = 122, Thanh 4 = 221, Khinh thanh = 50 (tổng 593). Bấm lại cùng một thanh để bỏ lọc; nút "Xóa lựa chọn" cũng xóa thanh điệu.
+- **Lỗi mở web thấy Menu 1.2 trống:** `hsk-dictionary.js` khởi tạo `showAllLevels = false` và chỉ tải 11.000 từ khi người dùng gõ phím, nên lần đầu mở app khung từ vựng rỗng ("0 mục", "Trang 0/0") trong khi Menu 1.3 lại liệt kê sẵn 593 mục — hai menu lệch nhau. Nay Menu 1.2 mở ra là thấy toàn bộ HSK 1–9: `showAllLevels = true`, ô "Tất cả" ở trạng thái đã chọn, và danh sách được tải ngay khi panel hiển thị. Dòng gợi ý cũ chỉ còn dùng cho trường hợp panel nằm trong menu con đang ẩn.
+- Cache và phiên bản tệp: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c`, `hsk-dictionary.js?v=hsk-v12-tinh-gon-1-0-20270103c`, `hsk-grammar-browser.js?v=hsk-grammar-593-20270103c`, `hsk-grammar-browser.css?v=hsk-grammar-3.0-20270103c`.
+- Kiểm thử: **582 test, 582 pass, 0 fail**; thêm 3 test hồi quy (bộ nút thanh điệu của Menu 1.3 trùng Menu 1.2; lọc thanh điệu ngữ pháp ra đúng 81/119/122/221/50 mục; Menu 1.2 mở ra là có danh sách đầy đủ).

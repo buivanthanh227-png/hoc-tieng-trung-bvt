@@ -61,8 +61,8 @@ test('Menu 1 grammar lookup is public and does not depend on Menu 18 authenticat
   assert.ok(!indexHtml.includes('hsk-grammar-intro'));
   assert.ok(!indexHtml.includes('Đã nạp 593 mục'));
   assert.ok(!indexHtml.includes('593 mục ngữ pháp · 10 mục/trang'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-e'));
-  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20270103c'));
+  assert.ok(indexHtml.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20270103c'));
   assert.ok(browserJs.includes("const DATA_URL = './data/menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a'"))
   assert.ok(browserJs.includes('function scopeLevels(selected, includeLower)'));
   assert.ok(browserJs.includes('function renderScopeControls()'));
@@ -165,8 +165,8 @@ test('HSK grammar level buttons and tags reuse the Menu 1.2 palette, All gets it
 
 test('Service worker caches the public grammar assets with the updated revision', () => {
   const sw = require('node:fs').readFileSync(require('node:path').join(ROOT, 'sw.js'), 'utf8');
-  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a'));
-  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20261219-editorial-e'));
+  assert.ok(sw.includes('hsk-grammar-browser.js?v=hsk-grammar-593-20270103c'));
+  assert.ok(sw.includes('hsk-grammar-browser.css?v=hsk-grammar-3.0-20270103c'));
   assert.ok(sw.includes('menu1-grammar-593-vi.json?v=hsk-grammar-vi-20261220-remediation-a'));
 });
 
@@ -184,7 +184,7 @@ test('Menu 1.3 cache revision and service worker namespace cannot fall back to s
     assert.ok(!indexHtml.includes(value), `index.html must not reference stale cache value ${value}`);
     assert.ok(!sw.includes(value), `sw.js must not reference stale cache value ${value}`);
   }
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c'"));
 });
 
 test('Menu 1 uses the Vietnamese 593-record data for category and search combinations', async () => {
@@ -362,4 +362,64 @@ test('Grammar pattern 532 stays corrected in every shipped source', () => {
   assert.ok(allocation.includes('不知……才好') && !allocation.includes('不知X是/才好'));
   const builder = fs.readFileSync(path.join(ROOT, 'scripts/build_hsk_grammar.py'), 'utf8');
   assert.ok(builder.includes('532: {"grammar": "不知……才好"'), 'deploy-time grammar build must apply the corrected pattern');
+});
+
+test('the grammar panel repeats the five tone buttons of the vocabulary panel', () => {
+  const panel = indexHtml.slice(indexHtml.indexOf('id="menu1-panel-grammar"'), indexHtml.indexOf('id="menu1-panel-grammar"') + 3000);
+  const picker = panel.slice(panel.indexOf('id="hsk-grammar-tone-picker"'));
+  const pickerHtml = picker.slice(0, picker.indexOf('</div>\n    <button type="button" id="hsk-grammar-change-search"'));
+  assert.ok(pickerHtml.length > 0, 'the tone picker sits under the grammar search field');
+  assert.ok(panel.indexOf('id="hsk-grammar-structure-search"') < panel.indexOf('id="hsk-grammar-tone-picker"'),
+    'the picker comes after the search field');
+  const tones = [...pickerHtml.matchAll(/data-hsk-tone="(\d)" aria-pressed="false">([^<]+)</g)].map(m => [m[1], m[2]]);
+  assert.deepEqual(tones, [['1','Thanh 1'],['2','Thanh 2'],['3','Thanh 3'],['4','Thanh 4'],['5','Khinh thanh']]);
+  // Same classes as the vocabulary picker, so size, colour and order cannot drift apart.
+  assert.match(panel, /<div class="hsk-tone-picker" id="hsk-grammar-tone-picker"/);
+  assert.match(pickerHtml, /class="hsk-tone-buttons"/);
+  assert.match(indexHtml, /#panel-dict \.hsk-tone-buttons button\[data-hsk-tone="5"\]\{background:#475569\}/);
+  assert.match(browserCss, /#hsk-grammar-browser \.hsk-grammar-filters \.hsk-tone-picker\{grid-column:1\/-1/);
+});
+
+test('the grammar tone filter keeps only entries whose first Pinyin syllable carries that tone', async () => {
+  const viData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/menu1-grammar-593-vi.json'), 'utf8'));
+  const elements = new Map();
+  const makeElement = (id = '') => ({
+    id, hidden: false, value: '', name: '', innerHTML: '', textContent: '',
+    classList: { toggle() {}, add() {}, remove() {} },
+    addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, closest() { return null }
+  });
+  for (const id of ['hsk-grammar-results','hsk-grammar-status','hsk-grammar-count','hsk-grammar-page','hsk-grammar-search','hsk-grammar-category','hsk-grammar-structure','hsk-grammar-structure-search','hsk-grammar-structure-list','hsk-grammar-structure-clear','hsk-grammar-scope','hsk-grammar-levels','hsk-grammar-reset']) elements.set(id, makeElement(id));
+  const root = makeElement('hsk-grammar-browser');
+  root.querySelector = (selector) => elements.get(selector.replace(/^#/, '')) || null;
+  root.dataset = { aiTarget: 'menu1' };
+  const sandbox = {
+    window: null,
+    document: { getElementById: id => (id === 'hsk-grammar-browser' ? root : elements.get(id) || null) },
+    fetch: async () => ({ ok: true, status: 200, json: async () => viData }),
+    Response, Request, Headers, URL, console
+  };
+  sandbox.window = sandbox;
+  vm.runInNewContext(browserJs, sandbox, { filename: 'hsk-grammar-browser.js' });
+  const api = sandbox.BVTHskGrammarBrowser;
+  for (let attempt = 0; attempt < 20 && api.getRecordCount() !== 593; attempt += 1) await new Promise(resolve => setTimeout(resolve, 5));
+  assert.equal(api.getRecordCount(), 593);
+
+  const expected = { 1: 81, 2: 119, 3: 122, 4: 221, 5: 50 };
+  for (const [tone, count] of Object.entries(expected)) {
+    api.reset();
+    api.setTone(Number(tone));
+    assert.equal(api.getTone(), Number(tone));
+    const ids = api.getFilteredIds();
+    assert.equal(ids.length, count, 'tone ' + tone + ' keeps ' + count + ' grammar entries');
+    ids.forEach(id => {
+      const record = viData.records.find(item => String(item.id) === String(id));
+      assert.equal(api.firstSyllableTone(record.grammarPinyin), Number(tone));
+    });
+  }
+  api.setTone(2);
+  api.setTone(2);
+  assert.equal(api.getFilteredIds().length, 119, 'pressing the same tone twice is a toggle, handled by the buttons');
+  api.reset();
+  assert.equal(api.getTone(), null);
+  assert.equal(api.getFilteredIds().length, 593);
 });

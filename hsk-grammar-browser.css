@@ -18,6 +18,7 @@
 #hsk-grammar-browser .hsk-grammar-level.is-active{outline:3px solid rgba(15,23,42,.25);outline-offset:1px;filter:brightness(.82);transform:translateY(-1px)}
 #hsk-grammar-browser .hsk-grammar-level:focus-visible{outline:3px solid #111827;outline-offset:2px}
 #hsk-grammar-browser .hsk-grammar-filters{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px;margin:10px 0}
+#hsk-grammar-browser .hsk-grammar-filters .hsk-tone-picker{grid-column:1/-1;margin-top:0}
 #hsk-grammar-browser .hsk-grammar-filters label{display:grid;gap:5px;min-width:0;color:#475569;font-size:11px;font-weight:750}
 #hsk-grammar-browser .hsk-grammar-filters input,#hsk-grammar-browser .hsk-grammar-filters select{width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1f2937;font:13px system-ui}
 #hsk-grammar-browser .hsk-grammar-structure-picker{position:relative}

@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v12-tinh-gon-1-0-20270103b'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v12-tinh-gon-1-0-20270103c'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -222,12 +222,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103b"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b'/);
-  assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
-  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-e/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103c"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c'/);
+  assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20270103c/);
+  assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20270103c/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103b/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103c/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -641,4 +641,14 @@ test('Menu 1.2 tai that bai co nut Thu tai lai hoat dong', async () => {
   assert.equal(h.elements['hsk-vocabulary-list'].children.length, 10);
   assert.equal(h.elements['hsk-status'].hidden, true);
   assert.equal(h.elements['hsk-status'].textContent, '');
+});
+
+test('Menu 1.2 opens on the full HSK 1–9 list instead of an empty panel', () => {
+  const runtime = fs.readFileSync(path.join(root, 'hsk-dictionary.js'), 'utf8');
+  assert.match(runtime, /let showAllLevels = true;/, 'the first render must list every level');
+  assert.match(runtime, /if \(!button\.dataset\.hskLevel\) button\.setAttribute\('aria-pressed', 'true'\)/);
+  assert.match(runtime, /if \(!\(details\.closest && details\.closest\('\[hidden\]'\)\)\) loadData\(\)\.catch\(\(\) => \{\}\);/,
+    'the words are fetched on open, not on the first keystroke');
+  // The empty hint stays for the case where the browser is mounted inside a hidden submenu.
+  assert.match(runtime, /Nhập chữ Hán, Pinyin hoặc nghĩa tiếng Việt để tra cứu trên toàn bộ HSK 1–9; hoặc chọn một cấp để xem riêng\./);
 });

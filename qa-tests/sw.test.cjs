@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const SOURCE = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8');
 const SCOPE = 'https://pages.example.test/hoc-tieng-trung-bvt/';
 const WORKER_URL = new URL('sw.js', SCOPE).href;
-const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b';
+const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c';
 
 function createHarness(options = {}) {
   const entries = new Map();
@@ -231,8 +231,8 @@ test('HSK vocabulary dataset is lazy-cached and remains available offline after 
 
 test('Application assets are versioned and cache update is controlled', () => {
   assert.match(SOURCE, /menu3-pinyin-fix-v42\.10\.24\.js\?v=42\.10\.24-a11y-20261204/);
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b/);
-  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103b'/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c/);
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103c'/);
   assert.match(SOURCE, /const REQUIRED_APP_FILES = \[[\s\S]*?'\.\/data\/hsk1-course-lessons\.json\?v=hsk1-course-20261220-remediation-a'/);
   assert.match(SOURCE, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
   for (const [level,suffix] of [[3,"20261220-remediation-a"],[4,"20261220-remediation-a"],[5,"20261220-remediation-a"],[6,"20261220-remediation-a"]]) {
@@ -244,10 +244,10 @@ test('Application assets are versioned and cache update is controlled', () => {
 });
 
 test('Service Worker cache namespace and lazy assets include HSK and the AI tutor widget', () => {
-  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b/);
+  assert.match(SOURCE, /hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103c/);
   assert.match(SOURCE, /const RUNTIME_CACHE_FILES = \['\.\/data\/hsk-3\.0-cti-2026-12-05\.json\?v=hsk-vocabulary-20261211b'/);
   assert.doesNotMatch(SOURCE, /cvdict/i, 'the retired 122k dictionary leaves the offline manifest');
-  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103b'/);
+  assert.match(SOURCE, /'\.\/hsk-dictionary\.js\?v=hsk-v12-tinh-gon-1-0-20270103c'/);
   assert.match(SOURCE, /REQUIRED_APP_FILES\.concat\(OPTIONAL_APP_FILES, RUNTIME_CACHE_FILES\)/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js/);
   assert.match(SOURCE, /bvt-ai-chat-widget\.js\?v=ai-chat-v17-20261220-remediation-a/);
