@@ -66,11 +66,18 @@ test('top model animation loops automatically without a restart button or forced
  assert.doesNotMatch(html,/Ô ly luyện viết<\/h3>/,'the practice heading row must be gone');
  assert.doesNotMatch(html,/hsk-writing-model-heading/);
  assert.match(html,/\.hsk-writing-controls\{[^}]*justify-content:center/,'the practice buttons must be centred');
- // Both cells share one tianzige background: two diagonals plus a centred horizontal and vertical line.
+ // Both cells share one tianzige background: two diagonals plus a centred horizontal and vertical line,
+ // drawn as a single SVG stroke so all four lines keep the same colour and weight on every screen.
  const boardRule=html.match(/\.hsk-writing-board\{background-color:[^}]*\}/)[0];
- assert.equal((boardRule.match(/linear-gradient\(/g)||[]).length,4,'the grid must paint two diagonals and a centred cross');
- assert.match(boardRule,/linear-gradient\(90deg,transparent calc\(50% - 1px\),#c8ae8b calc\(50% - 1px\),#c8ae8b calc\(50% \+ 1px\)/,'the vertical centre line must be a 2px solid band');
- assert.match(boardRule,/linear-gradient\(transparent calc\(50% - 1px\),#c8ae8b calc\(50% - 1px\),#c8ae8b calc\(50% \+ 1px\)/,'the horizontal centre line must be a 2px solid band');
+ const gridSvg=decodeURIComponent(boardRule.match(/data:image\/svg\+xml,([^")]*)/)[1]);
+ assert.match(gridSvg,/M50 0V100/,'the grid needs the vertical centre line');
+ assert.match(gridSvg,/M0 50H100/,'the grid needs the horizontal centre line');
+ assert.match(gridSvg,/M0 0L100 100/,'the grid needs the first diagonal');
+ assert.match(gridSvg,/M100 0L0 100/,'the grid needs the second diagonal');
+ assert.equal((gridSvg.match(/stroke='/g)||[]).length,1,'all four lines must share one stroke colour');
+ assert.equal((gridSvg.match(/stroke-width='/g)||[]).length,1,'all four lines must share one stroke width');
+ assert.match(gridSvg,/stroke='#e7d7c2'/,'the grid keeps the soft pencil tone');
+ assert.doesNotMatch(boardRule,/linear-gradient/,'the grid must not fall back to uneven gradients');
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -92,8 +99,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101t']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101t/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101v']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101v/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101f/);
 });
 
