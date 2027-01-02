@@ -2402,7 +2402,7 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-browser-content{padding:12px}
 #panel-dict .hsk-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0}
 #panel-dict .hsk-controls label{display:grid;gap:5px;font-size:13px;font-weight:700;color:#344054}
-#panel-dict .hsk-level-buttons{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+#panel-dict .hsk-level-buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 #panel-dict .hsk-level-button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:48px;padding:6px 4px;border:1px solid transparent;border-radius:8px;color:#fff;font-size:12px;font-weight:850;line-height:1.15;cursor:pointer;box-shadow:0 2px 5px rgba(16,24,40,.13);transition:filter .15s,transform .15s,outline-color .15s}
 #panel-dict .hsk-level-button>small{font-size:9px;font-weight:700;line-height:1.1;opacity:.94}
 #panel-dict .hsk-level-button[data-hsk-level="一级"]{background:#6b21a8}
@@ -2412,9 +2412,9 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-level-button[data-hsk-level="五级"]{background:#a21caf}
 #panel-dict .hsk-level-button[data-hsk-level="六级"]{background:#854d0e}
 #panel-dict .hsk-level-button[data-hsk-level="七-九级"]{background:#3730a3}
-#panel-dict .hsk-level-button-all{grid-column:1/-1;flex-direction:row;gap:8px;background:#334155;letter-spacing:.2px}
-#panel-dict .hsk-level-button-all>span{font-size:12.5px}
-#panel-dict .hsk-level-button-all>small{font-size:10px}
+#panel-dict .hsk-level-button-all{background:#fbbf24;color:#3f2d00;box-shadow:0 2px 5px rgba(180,120,0,.35)}
+#panel-dict .hsk-level-button-all>small{color:#5b3d00;opacity:1}
+#panel-dict .hsk-level-button-all[aria-pressed="true"]{outline:3px solid rgba(120,63,4,.35)}
 #panel-dict .hsk-level-button[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.25);outline-offset:1px;filter:brightness(.82);transform:translateY(-1px)}
 #panel-dict .hsk-level-button:focus-visible{outline:3px solid #111827;outline-offset:2px}
 #panel-dict .hsk-controls input{width:100%;min-width:0;min-height:42px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:9px 11px;font:inherit}
@@ -2793,6 +2793,7 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     <p class="hsk-status" id="hsk-status">Nhấn nút HSK bên dưới để mở danh sách từ vựng.</p>
     <div class="hsk-controls">
      <div class="hsk-level-buttons" role="group" aria-label="Chọn cấp độ HSK">
+      <button class="hsk-level-button hsk-level-button-all" type="button" data-hsk-level="" data-hsk-all="true" aria-label="Tất cả · 11.000 từ HSK 1 đến 9" aria-pressed="false"><span>Tất cả</span><small>11.000 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="一级" aria-label="HSK 1 · 300 từ" aria-pressed="false"><span>HSK 1</span><small>300 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="二级" aria-label="HSK 2 · 200 từ" aria-pressed="false"><span>HSK 2</span><small>200 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="三级" aria-label="HSK 3 · 500 từ" aria-pressed="false"><span>HSK 3</span><small>500 từ</small></button>
@@ -2800,7 +2801,6 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <button class="hsk-level-button" type="button" data-hsk-level="五级" aria-label="HSK 5 · 1.600 từ" aria-pressed="false"><span>HSK 5</span><small>1.600 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="六级" aria-label="HSK 6 · 1.800 từ" aria-pressed="false"><span>HSK 6</span><small>1.800 từ</small></button>
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
-      <button class="hsk-level-button hsk-level-button-all" type="button" data-hsk-level="" data-hsk-all="true" aria-label="Tất cả · 11.000 từ HSK 1 đến 9" aria-pressed="false"><span>Tất cả</span><small>11.000 từ</small></button>
      </div>
      <label for="hsk-search"><span>Tra cứu từ vựng trong toàn bộ HSK 1–9</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"></label>
     </div>
@@ -10345,7 +10345,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102b" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102c" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 

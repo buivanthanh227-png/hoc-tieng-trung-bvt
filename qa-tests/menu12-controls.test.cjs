@@ -32,7 +32,7 @@ function sandbox(extra) {
     'hsk-prev-page-top': createEl('button'), 'hsk-next-page-top': createEl('button'),
     'hsk-prev-page': createEl('button'), 'hsk-next-page': createEl('button'), 'hsk-vocabulary-list': createEl('div')
   };
-  const levelButtons = ['一级', '二级', '三级', '四级', '五级', '六级', '七-九级', ''].map(level => {
+  const levelButtons = ['', '一级', '二级', '三级', '四级', '五级', '六级', '七-九级'].map(level => {
     const button = createEl('button');
     button.dataset.hskLevel = level;
     if (level === '') button.dataset.hskAll = 'true';
@@ -62,27 +62,37 @@ function sandbox(extra) {
   return { elements, levelButtons, box, stored };
 }
 
-test('the level row offers a "Tất cả · 11.000 từ" chip in its own colour', () => {
-  assert.match(html, /class="hsk-level-button hsk-level-button-all"[^>]*data-hsk-level=""[^>]*data-hsk-all="true"/);
-  const chip = html.match(/<button class="hsk-level-button hsk-level-button-all"[\s\S]*?<\/button>/);
-  assert.ok(chip, 'the all chip must exist');
-  assert.match(chip[0], /<span>Tất cả<\/span>/);
-  assert.match(chip[0], /<small>11\.000 từ<\/small>/);
-  assert.match(chip[0], /aria-label="Tất cả · 11\.000 từ HSK 1 đến 9"/);
+test('the level row starts with a bright "Tất cả · 11.000 từ" tile the same size as the rest', () => {
+  const row = html.match(/<div class="hsk-level-buttons"[\s\S]*?<\/div>/);
+  assert.ok(row, 'the level row must exist');
+  const tiles = [...row[0].matchAll(/<button class="hsk-level-button[^"]*"[\s\S]*?<\/button>/g)].map(m => m[0]);
+  assert.equal(tiles.length, 8, 'seven HSK levels plus Tất cả make two rows of four');
+  assert.match(tiles[0], /data-hsk-all="true"/, 'Tất cả comes before HSK 1');
+  assert.match(tiles[0], /<span>Tất cả<\/span>/);
+  assert.match(tiles[0], /<small>11\.000 từ<\/small>/);
+  assert.match(tiles[0], /aria-label="Tất cả · 11\.000 từ HSK 1 đến 9"/);
+  assert.match(tiles[1], /data-hsk-level="一级"/);
+  for (const tile of tiles) {
+    assert.equal(tile.includes('hsk-level-button-all'), tile === tiles[0], 'only the first tile carries the all-level class');
+  }
 
   const allRule = html.match(/#panel-dict \.hsk-level-button-all\{([^}]*)\}/);
-  assert.ok(allRule, 'the chip needs its own style block');
-  assert.equal(/background:#334155/.test(allRule[1]), true, 'the chip uses one palette colour no HSK level uses');
+  assert.ok(allRule, 'the tile needs its own style block');
+  assert.doesNotMatch(allRule[1], /grid-column/, 'Tất cả is one tile, not a full-width bar');
+  assert.match(allRule[1], /background:#fbbf24/, 'the tile uses a bright amber nobody else uses');
+  assert.match(allRule[1], /color:#3f2d00/, 'dark ink keeps the bright tile readable');
   for (const colour of ['#6b21a8', '#0f766e', '#be185d', '#4d7c0f', '#a21caf', '#854d0e', '#3730a3']) {
-    assert.doesNotMatch(allRule[1], new RegExp(colour), 'the chip must not reuse a level colour: ' + colour);
+    assert.doesNotMatch(allRule[1], new RegExp(colour), 'the tile must not reuse a level colour: ' + colour);
   }
-  assert.match(allRule[1], /grid-column:1\/-1/, 'the chip spans the whole level row so it is always reachable');
+
+  const grid = html.match(/#panel-dict \.hsk-level-buttons\{([^}]*)\}/);
+  assert.match(grid[1], /grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/, 'four columns give two rows of four tiles');
 });
 
 test('pressing "Tất cả" lists every HSK word instead of the start hint', async () => {
   const h = sandbox();
   h.box.BVT_HSK_DICTIONARY.init(h.box);
-  const allButton = h.levelButtons[h.levelButtons.length - 1];
+  const allButton = h.levelButtons[0];
   assert.equal(allButton.dataset.hskAll, 'true');
   allButton.listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
@@ -96,8 +106,8 @@ test('pressing "Tất cả" lists every HSK word instead of the start hint', asy
 test('"Tất cả" keeps working after the learner searched inside one level', async () => {
   const h = sandbox();
   h.box.BVT_HSK_DICTIONARY.init(h.box);
-  const level1 = h.levelButtons[0];
-  const allButton = h.levelButtons[h.levelButtons.length - 1];
+  const level1 = h.levelButtons[1];
+  const allButton = h.levelButtons[0];
   level1.listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
   assert.equal(level1.attributes['aria-pressed'], 'true');
@@ -125,7 +135,7 @@ test('cards label every action in Vietnamese and expose both writing modes', asy
     BVTHSKWriting: { open: row => { openedAdvanced.push(row); return true; } }
   });
   h.box.BVT_HSK_DICTIONARY.init(h.box);
-  h.levelButtons[0].listeners.click[0]();
+  h.levelButtons[1].listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
   const actions = h.elements['hsk-vocabulary-list'].children[0].children[3];
   assert.equal(actions.children.length, 4);
@@ -149,7 +159,7 @@ test('cards label every action in Vietnamese and expose both writing modes', asy
 test('a failed basic-writing bridge reports a state instead of doing nothing', async () => {
   const h = sandbox();
   h.box.BVT_HSK_DICTIONARY.init(h.box);
-  h.levelButtons[0].listeners.click[0]();
+  h.levelButtons[1].listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
   const actions = h.elements['hsk-vocabulary-list'].children[0].children[3];
   actions.children[1].listeners.click[0]();

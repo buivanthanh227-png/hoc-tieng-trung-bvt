@@ -56,7 +56,7 @@ Before inspecting or changing application code, read:
 
 ## Menu 1.2 controls (2027-01-02)
 
-- The level row ends with a full-width `Tất cả` chip (`data-hsk-level=""`, `data-hsk-all="true"`, colour `#334155`). Pressing it clears the stored level and lists all 11.000 words, so a search can continue across HSK 1–9 without picking each level.
+- The level row is four columns of tiles: `Tất cả` (`data-hsk-level=""`, `data-hsk-all="true"`, bright amber `#fbbf24` with `#3f2d00` ink) comes first, then HSK 1–9, so eight tiles fill two rows. Pressing it clears the stored level and lists all 11.000 words, so a search can continue across HSK 1–9 without picking each level.
 - Card actions, left to right: `Phát Âm` (speech), `Viết Cơ Bản`, `Viết Nâng Cao`, `HỎI AI`. Labels are visible text under the icon; keep `.hsk-action-icon` / `.hsk-action-label`.
 - `Viết Cơ Bản` calls `window.__bvtOpenBasicWriting({word, pinyin, meaning})` defined in `index.html`, which reuses the Menu 1.1 stroke dialog (`openStrokeModal`): one pass per stroke, so a 4-stroke character is written 4 times and the exercise ends.
 - `Viết Nâng Cao` keeps the cumulative dialog `window.BVTHSKWriting.open({word, level})`: every round repeats the previous strokes and adds one more.
