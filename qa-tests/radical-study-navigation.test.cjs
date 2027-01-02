@@ -32,15 +32,15 @@ test('radical navigation follows the adjacent Kangxi sequence and stops at both 
 
 test('radical art caption only appears for a vocabulary example or the special stroke note', () => {
   assert.doesNotMatch(html, /Chữ bộ thủ được đặt nổi bật phía trên hình gợi nghĩa\./);
-  const start = html.indexOf('function radicalModalArtCaption(r){');
+  const start = html.indexOf('function radicalModalNote(r){');
   const end = html.indexOf('\nfunction openRadicalStrokeModal(', start);
   assert.ok(start >= 0 && end > start, 'radical art caption helper must exist');
   const context = vm.createContext({ RADICAL_EXAMPLES: { 1: '一心', 167: '' } });
-  vm.runInContext(html.slice(start, end) + '\nthis.radicalModalArtCaption=radicalModalArtCaption;', context);
-  assert.equal(context.radicalModalArtCaption({ no: 1 }), 'Ví dụ từ vựng: 一心');
-  assert.equal(context.radicalModalArtCaption({ no: 2 }), '');
-  assert.equal(context.radicalModalArtCaption({ no: 167 }), 'Dạng giản thể 钅 có 5 nét; dạng chuẩn 金 có 8 nét.');
-  assert.match(html, /artCaption\.hidden=!artCaption\.textContent/);
+  vm.runInContext(html.slice(start, end) + '\nthis.radicalModalNote=radicalModalNote;', context);
+  assert.equal(context.radicalModalNote({ no: 1 }), 'Ví dụ từ vựng: 一心');
+  assert.equal(context.radicalModalNote({ no: 2 }), '');
+  assert.equal(context.radicalModalNote({ no: 167 }), 'Dạng giản thể 钅 có 5 nét; dạng chuẩn 金 có 8 nét.');
+  assert.match(html, /note\.hidden=!note\.textContent/);
 });
 
 test('radical modal binds pronunciation and Vietnamese meaning separately and exposes accessible navigation', () => {
