@@ -258,3 +258,62 @@ Không xóa hay làm yếu test cũ. Nếu test cũ mâu thuẫn với yêu cầ
 - [x] Kết luận trung thực về công nghệ chấm phát âm.
 - [x] Kế hoạch file thay đổi theo 6 đợt và kế hoạch kiểm thử.
 - [x] Không sửa mã ứng dụng, không xóa menu, không chạm `main`.
+
+---
+
+# Đợt 2 — Bản triển khai (2027-01-03)
+
+Phần này ghi lại đúng những gì đã làm trong mã nguồn, kèm bằng chứng kiểm thử. Những mục chưa xong được ghi rõ là chưa xong.
+
+## 15. Menu hiển thị
+
+Ẩn 7 tab (không đánh số lại, không xóa mã): 5 `vi-zh`, 6 `zh-vi`, 7 `write`, 8 `read`, 9 `combine`, 10 `vocab-training`, 13 `library`.
+Danh mục còn lại: 1, 2, 3, 4, 11, 12, 14, 15, 16, 17, 18.
+
+- Mỗi tab ẩn dùng thuộc tính `hidden` + `aria-hidden="true"`.
+- `.app-shell` ép `display` cho mọi tab nên luật `[hidden]` thường bị đè; đã thêm luật riêng
+  `html body .app-shell #main-tabs .tab[hidden]{display:none!important}`.
+- Bốn panel chứa chức năng của tab ẩn (`panel-practice`, `panel-combine`, `panel-vocab-training`,
+  `panel-library`) đều có nút `← Về Menu 1.2` (`[data-menu12-back]`).
+
+## 16. Menu 1.2 — tìm kiếm và thẻ từ
+
+- Ô tìm kiếm bật sẵn khi chưa chọn cấp; tra trên toàn bộ HSK 1–9 theo chữ Hán, Pinyin (có/không dấu) và nghĩa tiếng Việt.
+- Chọn cấp thì giới hạn trong cấp đó. Kết quả in đúng cấp HSK của từng từ (dữ liệu CTI, không suy đoán).
+- Thẻ từ có 7 nút theo thứ tự: Phát âm · Luyện đọc · Viết cơ bản · Viết nâng cao · Hỏi AI · Thêm vào so sánh · Thêm vào để nhớ.
+- Nút "Hỏi AI" giữ nguyên vị trí cũ (con thứ 5) để không phá vỡ các test và thói quen dùng.
+
+## 17. Hai vùng mới nằm trong Menu 1.2
+
+- **So sánh Hán tự** (`hanzi-compare.js`): tối đa 8 mục, bộ thủ và số nét lấy từ `data/hanzi-structure-unihan.json`
+  (Unihan), so khớp hình học nét vẽ có dung sai độ dài 15%. Từ nhiều chữ được tách thành từng chữ;
+  phần chưa có dữ liệu ghi rõ "Chưa có dữ liệu", không bịa thành phần cấu tạo.
+- **Từ để nhớ** (`vocab-stores.js`): lưu cục bộ (localStorage), tìm theo Hán/Pinyin/nghĩa, xuất và nhập tệp JSON.
+- Hai danh sách dùng khóa lưu trữ riêng: `bvt-hanzi-compare-v1`, `bvt-saved-words-v1`.
+
+## 18. Khu luyện tập trong Menu 1.2
+
+9 hoạt động: So sánh Hán tự · Luyện viết · Luyện đọc · Phản xạ hỏi–đáp · Luyện gõ từ ·
+Luyện dịch Việt → Trung · Luyện dịch Trung → Việt · Từ để nhớ · Kho tài liệu.
+Hoạt động nào cần panel cũ thì mở panel đó; panel đó luôn có đường quay lại 1.2.
+
+## 19. Phiên bản và cache
+
+- Bản phát hành vẫn là **V43.0**; "Giao diện tinh gọn 1.0" chỉ là nhãn giao diện, không phải phiên bản phát hành.
+- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103a`.
+- Tệp mới được khai báo trong `deploy-pages.yml` và trong danh sách precache của `sw.js`.
+
+## 20. Bằng chứng kiểm thử (Đợt 2)
+
+- `node --test qa-tests/*.test.cjs` → **576 test, 576 pass, 0 fail**.
+- Bộ mới: `qa-tests/menu12-tinh-gon.test.cjs` (13), `qa-tests/vocab-stores.test.cjs` (15), `qa-tests/hanzi-compare.test.cjs` (7).
+- Kiểm tra tay bằng trình duyệt thật (Chromium, server tĩnh cục bộ): danh mục còn đúng 11 tab;
+  tìm "未" khi chưa chọn cấp trả 10 mục thuộc nhiều cấp; thẻ từ hiện đủ 7 nút;
+  "Thêm vào so sánh" ghi đúng `bvt-hanzi-compare-v1` với từ `未来 / wèilái / 五级`.
+
+## 21. Việc còn lại (chưa xong, ghi rõ)
+
+- [ ] Chưa kiểm tra tay trên iPhone/tablet thật; mới kiểm tra bằng khung nhìn desktop và CSS responsive.
+- [ ] Chưa có ảnh chụp đối chiếu trước/sau cho từng màn hình.
+- [ ] Menu 18 giữ nguyên như cũ, chưa rà lại toàn bộ nội dung khóa học trong đợt này.
+- [ ] Chưa chạy Lighthouse; mục tiêu hiệu năng chưa được đo.

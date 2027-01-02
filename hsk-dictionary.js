@@ -533,6 +533,32 @@
       });
     }
 
+    if (typeof win.addEventListener === 'function' && !win.__hskCardStateBound) {
+      win.__hskCardStateBound = true;
+      win.addEventListener('bvt:store-change', () => {
+        const list = doc.getElementById('hsk-word-list');
+        if (!list) return;
+        list.querySelectorAll('.hsk-word-card').forEach(card => {
+          const compareBtn = card.querySelector('[data-hsk-action="compare"]');
+          const savedBtn = card.querySelector('[data-hsk-action="saved"]');
+          const api = win.BVTStores;
+          if (!api) return;
+          const hanzi = String(card.dataset.hanzi || '');
+          const pinyin = String(card.dataset.pinyin || '');
+          if (compareBtn) {
+            const active = api.compare.has(hanzi);
+            compareBtn.classList.toggle('is-active', active);
+            compareBtn.setAttribute('aria-pressed', String(active));
+          }
+          if (savedBtn) {
+            const active = api.saved.has(hanzi, pinyin);
+            savedBtn.classList.toggle('is-active', active);
+            savedBtn.setAttribute('aria-pressed', String(active));
+          }
+        });
+      });
+    }
+
     function render() {
       list.replaceChildren();
       if (!selectedLevel && !showAllLevels && !String(searchInput.value || '').trim()) {
@@ -597,6 +623,8 @@
         const actions = doc.createElement('div');
         actions.className = 'hsk-word-actions';
         const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
+        card.dataset.hanzi = hanzi;
+        card.dataset.pinyin = String(record.pinyin || '');
         const speakBtn = doc.createElement('button');
         speakBtn.type = 'button';
         speakBtn.className = 'hsk-speak-button';
@@ -695,7 +723,81 @@
           };
           setTimeout(poll, 100);
         });
-        actions.append(speakBtn, basicWriteBtn, writeBtn, askAiBtn);
+        const readBtn = doc.createElement('button');
+        readBtn.type = 'button';
+        readBtn.className = 'hsk-read-button hsk-card-action';
+        readBtn.dataset.hskAction = 'read';
+        readBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">🎙️</span><span class="hsk-action-label">Luyện Đọc</span>';
+        readBtn.setAttribute('aria-label', 'Luyện đọc từ ' + hanzi);
+        readBtn.title = 'Thu âm và nhận diện lời đọc (không phải điểm phát âm)';
+        readBtn.addEventListener('click', () => {
+          if (typeof win.__bvtReadPractice !== 'function') {
+            if (status) { status.hidden = false; status.textContent = 'Chức năng luyện đọc đang tải. Hãy thử lại.'; }
+            return;
+          }
+          try {
+            win.__bvtReadPractice({ word: hanzi, pinyin: String(record.pinyin || ''), vi: String(gloss.vi || ''), level: String(record.levelName || '') });
+          } catch (_) {
+            if (status) { status.hidden = false; status.textContent = 'Không mở được cửa sổ luyện đọc. Hãy thử lại.'; }
+          }
+        });
+        const compareBtn = doc.createElement('button');
+        compareBtn.type = 'button';
+        compareBtn.className = 'hsk-compare-button hsk-card-action';
+        compareBtn.dataset.hskAction = 'compare';
+        compareBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">🆚</span><span class="hsk-action-label">Thêm Vào So Sánh</span>';
+        compareBtn.setAttribute('aria-label', 'Thêm ' + hanzi + ' vào danh sách so sánh Hán tự');
+        compareBtn.title = 'Thêm vào danh sách so sánh (tối đa 8 chữ)';
+        compareBtn.addEventListener('click', () => {
+          const api = win.BVTHanziCompare;
+          if (!api || typeof api.add !== 'function') {
+            if (status) { status.hidden = false; status.textContent = 'Chức năng so sánh đang tải. Hãy thử lại.'; }
+            return;
+          }
+          api.add({ word: hanzi, pinyin: String(record.pinyin || ''), vi: String(gloss.vi || ''), level: String(record.levelName || ''), cixing: String(record.cixing || '') });
+          syncCardState();
+        });
+        const savedBtn = doc.createElement('button');
+        savedBtn.type = 'button';
+        savedBtn.className = 'hsk-saved-button hsk-card-action';
+        savedBtn.dataset.hskAction = 'saved';
+        savedBtn.innerHTML = '<span class="hsk-action-icon" aria-hidden="true">⭐</span><span class="hsk-action-label">Thêm Vào Để Nhớ</span>';
+        savedBtn.setAttribute('aria-label', 'Lưu ' + hanzi + ' vào danh sách từ để nhớ');
+        savedBtn.title = 'Lưu từ vào danh sách “Từ để nhớ” trên trình duyệt này';
+        savedBtn.addEventListener('click', () => {
+          const api = win.BVTStores;
+          if (!api) {
+            if (status) { status.hidden = false; status.textContent = 'Chức năng lưu từ đang tải. Hãy thử lại.'; }
+            return;
+          }
+          const pinyin = String(record.pinyin || '');
+          if (api.saved.has(hanzi, pinyin)) {
+            api.saved.remove(hanzi, pinyin);
+            if (typeof win.toast === 'function') win.toast('Đã bỏ ' + hanzi + ' khỏi danh sách để nhớ.');
+          } else {
+            const result = api.saved.add({ word: hanzi, pinyin: pinyin, vi: String(gloss.vi || ''), level: String(record.levelName || ''), cixing: String(record.cixing || '') });
+            if (result.status === 'added' && typeof win.toast === 'function') win.toast('Đã lưu ' + hanzi + ' vào danh sách để nhớ.');
+            else if (result.status === 'full' && typeof win.toast === 'function') win.toast('Danh sách để nhớ đã đầy.');
+          }
+          syncCardState();
+        });
+        function syncCardState() {
+          const compareApi = win.BVTStores;
+          if (compareApi) {
+            const inCompare = compareApi.compare.has(hanzi);
+            compareBtn.classList.toggle('is-active', inCompare);
+            compareBtn.setAttribute('aria-pressed', String(inCompare));
+            compareBtn.title = inCompare ? hanzi + ' đã có trong danh sách so sánh' : 'Thêm vào danh sách so sánh (tối đa 8 chữ)';
+            const isSaved = compareApi.saved.has(hanzi, String(record.pinyin || ''));
+            savedBtn.classList.toggle('is-active', isSaved);
+            savedBtn.setAttribute('aria-pressed', String(isSaved));
+            savedBtn.title = isSaved ? hanzi + ' đã có trong danh sách để nhớ, bấm để bỏ' : 'Lưu từ vào danh sách “Từ để nhớ” trên trình duyệt này';
+          }
+          card.dataset.compareState = compareBtn.classList.contains('is-active') ? 'in-list' : 'not-in-list';
+          card.dataset.savedState = savedBtn.classList.contains('is-active') ? 'saved' : 'not-saved';
+        }
+        syncCardState();
+        actions.append(speakBtn, readBtn, basicWriteBtn, writeBtn, askAiBtn, compareBtn, savedBtn);
         card.append(main, meta, actions);
         list.appendChild(card);
       }

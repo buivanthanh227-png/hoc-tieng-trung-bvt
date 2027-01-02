@@ -2721,13 +2721,96 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 #panel-dict .hsk-word-actions{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button,#panel-dict .hsk-ask-ai-button{box-sizing:border-box;display:inline-flex;flex:0 1 auto;align-items:center;justify-content:center;width:auto;min-width:56px;max-width:100%;height:auto;min-height:48px;max-height:none;padding:3px 6px;border-radius:10px;line-height:1.1;cursor:pointer;touch-action:manipulation}#panel-dict .hsk-speak-button,#panel-dict .hsk-write-button{flex-direction:column;gap:2px;font-size:11px}#panel-dict .hsk-action-icon{font-size:16px;line-height:1}#panel-dict .hsk-action-label{font-size:10px;font-weight:800;line-height:1.1;white-space:nowrap}@media(min-width:561px){#panel-dict .hsk-word-actions .hsk-ask-ai-button{flex:0 1 auto;width:auto;min-width:56px;padding:3px 6px;font-size:10px}}#panel-dict .hsk-ask-ai-button{font-size:11.5px;font-weight:900;letter-spacing:-.25px;white-space:nowrap;gap:0}#panel-dict .hsk-ask-ai-button::before{display:none}
 @media(max-width:520px){.hsk-writing-dialog{--hsk-writing-square:min(100%,calc((100vh - 236px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))/2));padding:9px;border-radius:14px}.hsk-writing-panel{padding:6px}.hsk-writing-stage{width:var(--hsk-writing-square);height:var(--hsk-writing-square);max-width:420px;max-height:420px}.hsk-writing-controls{gap:6px}.hsk-writing-controls .btn{min-height:34px;padding:6px 9px;font-size:10px}.hsk-writing-fallback{font-size:48px}}
 </style>
+<script src="./vocab-stores.js?v=tinh-gon-1-0-20270103a"></script>
+<style id="bvt-tinh-gon-1-0-css">
+/* Giao diện tinh gọn 1.0 – layered on top of the existing palette; no other menu is recolored. */
+/* The shell forces display on every tab, so a plain [hidden] rule cannot win here. */
+html body .app-shell #main-tabs .tab[hidden]{display:none!important}
+.bvt-redesign-badge{display:inline-flex;align-items:center;gap:4px;margin-top:3px;padding:1px 7px;border-radius:999px;background:#ecfdf5;border:1px solid #a7f3d0;color:#0f766e;font-size:9.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;width:max-content;max-width:max-content;justify-self:center;align-self:start}
+.tab[hidden]{display:none!important}
+.menu12-back-row{display:flex;justify-content:flex-end;margin:0 0 8px}
+.menu12-back{white-space:nowrap}
+.menu12-hub{margin:14px 0 0;padding:12px;border:1px solid #d9ece7;border-radius:14px;background:linear-gradient(180deg,#ffffff,#f6fefb)}
+.menu12-hub-head h3{margin:0 0 4px;font-size:13px;font-weight:900;color:#0f766e;letter-spacing:.04em}
+.menu12-hub-head p{margin:0 0 10px}
+.menu12-hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px}
+.menu12-hub-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;padding:8px 6px;border:1px solid #cdeae3;border-radius:12px;background:#fff;color:#0f172a;font-size:11.5px;font-weight:800;line-height:1.25;text-align:center;cursor:pointer}
+.menu12-hub-btn:hover{border-color:#0f766e;background:#f0fdf9}
+.menu12-hub-btn small{font-size:9.5px;font-weight:700;color:#0f766e}
+.menu12-card{margin:14px 0 0;padding:12px;border:1px solid #d9ece7;border-radius:14px;background:#fff}
+.menu12-card[hidden]{display:none!important}
+.menu12-card-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.menu12-card-head h3{margin:0;font-size:13px;font-weight:900;color:#0f766e;letter-spacing:.04em;display:flex;align-items:center;gap:6px}
+.menu12-badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;background:#ecfdf5;border:1px solid #a7f3d0;color:#0f766e;font-size:9.5px;font-weight:800}
+.menu12-card-tools{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.menu12-card-tools .btn{min-height:32px;padding:5px 10px;font-size:10.5px}
+.bvt-back-to-12{display:flex;margin:0 0 10px}
+.bvt-back-to-12 button{min-height:38px;border:1px solid #0f766e;border-radius:10px;background:#0f766e;color:#fff;padding:7px 13px;font-size:11.5px;font-weight:800;cursor:pointer}
+.hanzi-compare-body{display:flex;flex-direction:column;gap:12px}
+.hanzi-compare-empty,.hanzi-compare-muted,.hanzi-compare-note,.hanzi-compare-warning{margin:0;font-size:11.5px;color:#475569}
+.hanzi-compare-warning{color:#b45309;font-weight:700}
+.hanzi-compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px}
+.hanzi-compare-card{position:relative;display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid #dbeafe;border-radius:12px;background:#f8fbff;min-width:0}
+.hanzi-compare-card.is-reference{border-color:#0f766e;background:#f0fdf9}
+.hanzi-compare-glyph{font-family:"KaiTi","STKaiti","Noto Serif SC","Songti SC",system-ui,sans-serif;font-size:var(--hanzi-compare-zoom,74px);font-weight:700;line-height:1.05;text-align:center;color:#0f172a;word-break:break-all}
+.hanzi-compare-facts{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:0;font-size:11px}
+.hanzi-compare-facts dt{color:#64748b;font-weight:700}
+.hanzi-compare-facts dd{margin:0;color:#0f172a;font-weight:700;word-break:break-word}
+.hanzi-compare-diagram{display:flex;justify-content:center}
+.hanzi-compare-strokes{width:104px;height:104px;border:1px solid #e2e8f0;border-radius:8px;background:#fffdf5}
+.hanzi-compare-stroke{fill:none;stroke:#94a3b8;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}
+.hanzi-compare-stroke.is-different{stroke:#dc2626;stroke-width:18}
+.hanzi-compare-remove{align-self:flex-start;min-height:30px;padding:4px 9px;border:1px solid #fecaca;border-radius:8px;background:#fff5f5;color:#b91c1c;font-size:10.5px;font-weight:800;cursor:pointer}
+.hanzi-compare-analysis{display:grid;gap:10px}
+.hanzi-compare-block h4{margin:0 0 4px;font-size:12px;font-weight:900;color:#0f766e}
+.hanzi-compare-block ul{margin:0;padding-left:18px;font-size:11.5px;color:#334155}
+.hanzi-compare-block li{margin:2px 0}
+.saved-words-list{display:flex;flex-direction:column;gap:6px;max-height:460px;overflow:auto}
+.saved-word{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:7px 9px;border:1px solid #e2e8f0;border-radius:10px;background:#fff}
+.saved-word-hanzi{font-size:20px;font-weight:800;color:#0f172a;line-height:1.1}
+.saved-word-meta{min-width:0;font-size:11px;color:#475569;display:flex;flex-direction:column;gap:1px}
+.saved-word-meta b{color:#0f766e;font-weight:800}
+.saved-word-remove{min-height:30px;padding:4px 9px;border:1px solid #fecaca;border-radius:8px;background:#fff5f5;color:#b91c1c;font-size:10.5px;font-weight:800;cursor:pointer}
+.hsk-read-modal[hidden]{display:none!important}
+.hsk-read-modal{position:fixed;inset:0;z-index:170;display:flex;align-items:center;justify-content:center;padding:12px}
+.hsk-read-backdrop{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,38,.74),rgba(15,23,42,.72))}
+.hsk-read-dialog{position:relative;width:min(460px,100%);max-height:92vh;overflow:auto;padding:14px;border-radius:16px;background:#fff;box-shadow:0 24px 60px -24px rgba(15,23,42,.6)}
+.hsk-read-dialog header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.hsk-read-dialog h2{margin:0;font-size:15px;font-weight:900;color:#0f766e}
+.hsk-read-dialog header button{width:34px;height:34px;border:1px solid #99f6e4;border-radius:10px;background:#f0fdfa;color:#0f766e;font-weight:900;cursor:pointer}
+.hsk-read-target{display:flex;align-items:baseline;gap:8px;margin:0 0 2px}
+.hsk-read-target b{font-size:30px;font-weight:800;color:#0f172a}
+.hsk-read-target span{font-size:14px;font-weight:700;color:#0f766e}
+.hsk-read-meaning{margin:0 0 10px;font-size:12.5px;color:#334155}
+.hsk-read-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.hsk-read-actions .btn{min-height:40px;padding:8px 14px;font-size:12px}
+.hsk-read-status{margin:0 0 6px;font-size:12px;color:#0f766e;font-weight:700;min-height:16px}
+.hsk-read-result{margin:0 0 8px;padding:9px 11px;border-radius:10px;font-size:12px;font-weight:700;background:#f1f5f9;color:#0f172a}
+.hsk-read-result.is-match{background:#ecfdf5;color:#047857}
+.hsk-read-result.is-miss{background:#fef2f2;color:#b91c1c}
+.hsk-read-note{margin:0;font-size:10.5px;color:#64748b;line-height:1.5}
+#panel-dict .hsk-card-action{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:38px;padding:4px 9px;border:1px solid #dbeafe;border-radius:9px;background:#f8fbff;color:#1e3a8a;font-size:10px;font-weight:800;cursor:pointer}
+#panel-dict .hsk-card-action .hsk-action-label{white-space:normal;text-align:center;line-height:1.1}
+#panel-dict .hsk-card-action:hover{border-color:#0f766e;color:#0f766e}
+#panel-dict .hsk-card-action.is-active{border-color:#0f766e;background:#ecfdf5;color:#0f766e;box-shadow:inset 0 0 0 1px #0f766e}
+@media(max-width:700px){
+ .menu12-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hanzi-compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panel-dict .hsk-word-actions{flex-flow:row wrap}
+ #panel-dict .hsk-card-action{flex:1 1 calc(50% - 6px);min-width:calc(50% - 6px)}
+}
+@media(max-width:400px){
+ .hanzi-compare-grid{grid-template-columns:minmax(0,1fr)}
+ #panel-dict .hsk-card-action{flex:1 1 100%;min-width:100%}
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="toprow"><div class="brand">
  <div class="brand-flag" role="img" aria-label="Quốc kỳ Việt Nam">
   <svg viewBox="0 0 60 40" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#da251d"/><polygon fill="#ffde00" points="30,7 33.1,16.2 42.8,16.2 35,21.8 38,31 30,25.3 22,31 25,21.8 17.2,16.2 26.9,16.2"/></svg>
  </div>
- <div class="brand-copy"><h1>HỌC TIẾNG TRUNG</h1><p class="brand-slogan"><span>HỌC THÊM MỘT NGÔN NGỮ</span> <span>SỐNG THÊM MỘT CUỘC ĐỜI</span></p><span id="top-status" hidden aria-hidden="true"></span></div>
+ <div class="brand-copy"><h1>HỌC TIẾNG TRUNG</h1><p class="brand-slogan"><span>HỌC THÊM MỘT NGÔN NGỮ</span> <span>SỐNG THÊM MỘT CUỘC ĐỜI</span></p><span class="bvt-redesign-badge" id="bvt-redesign-badge">Giao diện tinh gọn 1.0</span><span id="top-status" hidden aria-hidden="true"></span></div>
  <div class="brand-flag" role="img" aria-label="Quốc kỳ Trung Quốc">
   <svg viewBox="0 0 60 40" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#de2910"/><polygon fill="#ffde00" points="12,4 13.8,9.4 19.5,9.4 14.9,12.8 16.7,18.2 12,14.8 7.3,18.2 9.1,12.8 4.5,9.4 10.2,9.4"/><polygon fill="#ffde00" points="24,3.3 25.2,6.3 28.4,6.1 25.9,8.1 26.8,11.1 24,9.3 21.3,11.2 22.1,8.1 19.7,6.2 22.8,6.2"/><polygon fill="#ffde00" points="29.5,9 30.7,12 33.9,11.8 31.4,13.8 32.3,16.8 29.5,15 26.8,16.9 27.6,13.8 25.2,11.9 28.3,11.9"/><polygon fill="#ffde00" points="29.5,17 30.7,20 33.9,19.8 31.4,21.8 32.3,24.8 29.5,23 26.8,24.9 27.6,21.8 25.2,19.9 28.3,19.9"/><polygon fill="#ffde00" points="24,24 25.2,27 28.4,26.8 25.9,28.8 26.8,31.8 24,30 21.3,31.9 22.1,28.8 19.7,26.9 22.8,26.9"/></svg>
  </div>
@@ -2740,17 +2823,17 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
 <button class="tab" data-tab="ocr" type="button"><span class="tab-number" aria-hidden="true">2</span><span class="tab-main"><span class="tab-label" aria-label="NHẬN DIỆN CHỮ HÁN BẰNG HÌNH ẢNH"><span class="tab-label-line">NHẬN DIỆN CHỮ HÁN</span> <span class="tab-label-line">BẰNG HÌNH ẢNH</span></span></span></button>
 <button class="tab" data-tab="translate3" type="button"><span class="tab-number" aria-hidden="true">3</span><span class="tab-main"> <span class="tab-label" aria-label="DỊCH NHANH VIỆT ⇄ TRUNG"><span class="tab-label-line">DỊCH NHANH VIỆT ⇄</span> <span class="tab-label-line">TRUNG</span></span></span></button>
 <button class="tab" data-tab="voice-translate" type="button"><span class="tab-number" aria-hidden="true">4</span><span class="tab-main"><span class="tab-label" aria-label="DỊCH NHANH VIỆT ⇄ TRUNG BẰNG GIỌNG NÓI"><span class="tab-label-line">DỊCH NHANH VIỆT ⇄</span> <span class="tab-label-line squeeze">TRUNG BẰNG GIỌNG NÓI</span></span></span></button>
-<button class="tab" data-tab="vi-zh" type="button"><span class="tab-number" aria-hidden="true">5</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT VIỆT → TRUNG"><span class="tab-label-line">LUYỆN VIẾT VIỆT →</span> <span class="tab-label-line">TRUNG</span></span></span></button>
-<button class="tab" data-tab="zh-vi" type="button"><span class="tab-number" aria-hidden="true">6</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT TRUNG → VIỆT"><span class="tab-label-line">LUYỆN VIẾT TRUNG →</span> <span class="tab-label-line">VIỆT</span></span></span></button>
-<button class="tab" data-tab="write" type="button"><span class="tab-number" aria-hidden="true">7</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT HÁN TỰ"><span class="tab-label-line">LUYỆN VIẾT HÁN TỰ</span></span></span></button>
-<button class="tab" data-tab="read" type="button"><span class="tab-number" aria-hidden="true">8</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN ĐỌC CHỮ HÁN"><span class="tab-label-line">LUYỆN ĐỌC CHỮ HÁN</span></span></span></button>
-<button class="tab" data-tab="combine" type="button"><span class="tab-number" aria-hidden="true">9</span><span class="tab-main"><span class="tab-label" aria-label="GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG"><span class="tab-label-line">GHÉP CÂU LUYỆN</span> <span class="tab-label-line squeeze">PHẢN XẠ TIẾNG TRUNG</span></span></span></button>
+<button class="tab" data-tab="vi-zh" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">5</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT VIỆT → TRUNG"><span class="tab-label-line">LUYỆN VIẾT VIỆT →</span> <span class="tab-label-line">TRUNG</span></span></span></button>
+<button class="tab" data-tab="zh-vi" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">6</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT TRUNG → VIỆT"><span class="tab-label-line">LUYỆN VIẾT TRUNG →</span> <span class="tab-label-line">VIỆT</span></span></span></button>
+<button class="tab" data-tab="write" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">7</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN VIẾT HÁN TỰ"><span class="tab-label-line">LUYỆN VIẾT HÁN TỰ</span></span></span></button>
+<button class="tab" data-tab="read" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">8</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN ĐỌC CHỮ HÁN"><span class="tab-label-line">LUYỆN ĐỌC CHỮ HÁN</span></span></span></button>
+<button class="tab" data-tab="combine" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">9</span><span class="tab-main"><span class="tab-label" aria-label="GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG"><span class="tab-label-line">GHÉP CÂU LUYỆN</span> <span class="tab-label-line squeeze">PHẢN XẠ TIẾNG TRUNG</span></span></span></button>
 </div>
 <div class="menu-col menu-col-right">
-<button class="tab" data-tab="vocab-training" type="button"><span class="tab-number" aria-hidden="true">10</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG"><span class="tab-label-line">LUYỆN TẬP TỪ VỰNG</span> <span class="tab-label-line">TIẾNG TRUNG</span></span></span></button>
+<button class="tab" data-tab="vocab-training" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">10</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG"><span class="tab-label-line">LUYỆN TẬP TỪ VỰNG</span> <span class="tab-label-line">TIẾNG TRUNG</span></span></span></button>
 <button class="tab" data-tab="number" type="button"><span class="tab-number" aria-hidden="true">11</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN SỐ TIẾNG TRUNG"><span class="tab-label-line">LUYỆN SỐ TIẾNG</span> <span class="tab-label-line">TRUNG</span></span></span></button>
 <button class="tab" data-tab="radicals" type="button"><span class="tab-number" aria-hidden="true">12</span><span class="tab-main"><span class="tab-label" aria-label="DANH SÁCH BỘ THỦ TIẾNG TRUNG"><span class="tab-label-line">DANH SÁCH BỘ THỦ</span> <span class="tab-label-line">TIẾNG TRUNG</span></span></span></button>
-<button class="tab" data-tab="library" type="button"><span class="tab-number" aria-hidden="true">13</span><span class="tab-main"><span class="tab-label" aria-label="TÀI LIỆU LƯU TRỮ CỦA RIÊNG BẠN"><span class="tab-label-line">TÀI LIỆU LƯU TRỮ</span> <span class="tab-label-line">CỦA RIÊNG BẠN</span></span></span></button>
+<button class="tab" data-tab="library" type="button" hidden aria-hidden="true"><span class="tab-number" aria-hidden="true">13</span><span class="tab-main"><span class="tab-label" aria-label="TÀI LIỆU LƯU TRỮ CỦA RIÊNG BẠN"><span class="tab-label-line">TÀI LIỆU LƯU TRỮ</span> <span class="tab-label-line">CỦA RIÊNG BẠN</span></span></span></button>
 <button class="tab" data-tab="multilingual-image" type="button"><span class="tab-number" aria-hidden="true">14</span><span class="tab-main"><span class="tab-label" aria-label="DỊCH HÌNH ẢNH ĐA NGÔN NGỮ"><span class="tab-label-line">DỊCH HÌNH ẢNH ĐA</span> <span class="tab-label-line">NGÔN NGỮ</span></span></span></button>
 <button class="tab" data-tab="multilingual-voice" type="button"><span class="tab-number" aria-hidden="true">15</span><span class="tab-main"><span class="tab-label" aria-label="DỊCH GIỌNG NÓI ĐA NGÔN NGỮ"><span class="tab-label-line">DỊCH GIỌNG NÓI ĐA</span> <span class="tab-label-line">NGÔN NGỮ</span></span></span></button>
 <button class="tab" data-tab="pinyin-audio" type="button"><span class="tab-number" aria-hidden="true">16</span><span class="tab-main"><span class="tab-label" aria-label="LUYỆN NGHE PHIÊN ÂM TIẾNG TRUNG"><span class="tab-label-line squeeze">LUYỆN NGHE PHIÊN ÂM</span> <span class="tab-label-line">TIẾNG TRUNG</span></span></span></button>
@@ -2835,6 +2918,55 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
     
     <div class="hsk-pagination hsk-pagination-bottom"><button type="button" class="btn secondary tiny" id="hsk-prev-page" data-hsk-prev disabled>← Trước</button><button type="button" class="btn secondary tiny" id="hsk-next-page" data-hsk-next disabled>Tiếp →</button></div>
    </div>
+  </section>
+  <section id="menu12-practice-hub" class="menu12-hub" aria-labelledby="menu12-practice-title">
+   <div class="menu12-hub-head">
+    <h3 id="menu12-practice-title">KHU LUYỆN TẬP</h3>
+    <p class="smallprint">Chọn hoạt động bên dưới. Không cần chọn từ trước: mỗi hoạt động tự lấy dữ liệu từ HSK 1–9.</p>
+   </div>
+   <div class="menu12-hub-grid" role="group" aria-label="Hoạt động luyện tập Menu 1.2">
+    <button type="button" class="menu12-hub-btn" data-menu12-action="compare" aria-label="Mở khu so sánh Hán tự"><span aria-hidden="true">🆚</span><span>So sánh Hán tự</span><small id="menu12-compare-badge">0/8 chữ</small></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="write"><span aria-hidden="true">✍️</span><span>Luyện viết</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="read"><span aria-hidden="true">🎙️</span><span>Luyện đọc</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="reflex"><span aria-hidden="true">🗣️</span><span>Phản xạ hỏi – đáp</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="typing"><span aria-hidden="true">⌨️</span><span>Luyện gõ từ</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="vi-zh"><span aria-hidden="true">🇻🇳</span><span>Luyện dịch Việt → Trung</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="zh-vi"><span aria-hidden="true">🇨🇳</span><span>Luyện dịch Trung → Việt</span></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="saved"><span aria-hidden="true">⭐</span><span>Từ để nhớ</span><small id="menu12-saved-badge">0 từ</small></button>
+    <button type="button" class="menu12-hub-btn" data-menu12-action="library"><span aria-hidden="true">📁</span><span>Kho tài liệu</span></button>
+   </div>
+  </section>
+  <section id="hanzi-compare-card" class="menu12-card" hidden aria-labelledby="hanzi-compare-title">
+   <div class="menu12-card-head">
+    <h3 id="hanzi-compare-title">SO SÁNH HÁN TỰ <span class="menu12-badge" id="hanzi-compare-count">0/8</span></h3>
+    <div class="menu12-card-tools">
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-add-more">＋ Thêm chữ</button>
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-zoom-out" aria-label="Thu nhỏ chữ">A−</button>
+     <span class="subtle" id="hanzi-compare-zoom-label">74px</span>
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-zoom-in" aria-label="Phóng to chữ">A＋</button>
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-ask-ai">🤖 Hỏi AI</button>
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-clear">Xóa toàn bộ</button>
+     <button type="button" class="btn secondary tiny" id="hanzi-compare-close">Đóng</button>
+    </div>
+   </div>
+   <p class="smallprint">Tối đa 8 chữ mỗi lượt. Ví dụ cần thử: 未 – 末 – 朱. Bộ thủ và số nét lấy từ dữ liệu có sẵn; phần chưa có dữ liệu sẽ ghi rõ.</p>
+   <p class="source-status" id="hanzi-compare-status" hidden></p>
+   <div id="hanzi-compare-body" class="hanzi-compare-body" aria-live="polite"></div>
+  </section>
+  <section id="saved-words-card" class="menu12-card" hidden aria-labelledby="saved-words-title">
+   <div class="menu12-card-head">
+    <h3 id="saved-words-title">TỪ ĐỂ NHỚ <span class="menu12-badge" id="saved-words-count">0</span></h3>
+    <div class="menu12-card-tools">
+     <button type="button" class="btn secondary tiny" id="saved-words-export">⬇️ Xuất tệp</button>
+     <button type="button" class="btn secondary tiny" id="saved-words-import">⬆️ Nhập tệp</button>
+     <input id="saved-words-import-file" type="file" accept="application/json,.json" hidden>
+     <button type="button" class="btn secondary tiny" id="saved-words-clear">Xóa toàn bộ</button>
+     <button type="button" class="btn secondary tiny" id="saved-words-close">Đóng</button>
+    </div>
+   </div>
+   <label for="saved-words-search"><span>Tìm trong danh sách đã lưu</span><input id="saved-words-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt"></label>
+   <p class="source-status" id="saved-words-status" hidden></p>
+   <div id="saved-words-list" class="saved-words-list" aria-live="polite"></div>
   </section>
   </div>
   <div id="menu1-panel-grammar" class="menu1-submenu-panel" role="tabpanel" aria-labelledby="menu1-tab-grammar" hidden>
@@ -2939,6 +3071,8 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  </div>
 </section>
 <section id="panel-practice" class="panel">
+<div class="menu12-back-row"><button type="button" class="btn secondary tiny menu12-back" data-menu12-back>← Về Menu 1.2</button></div>
+
  <div class="card homework-card" id="quick-translate-card">
   <section class="quick-translate-main">
    <h2 class="section-title" data-function-number="3">Dịch nhanh Việt ⇄ Trung</h2>
@@ -3049,6 +3183,8 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  </div>
 </section>
 <section id="panel-vocab-training" class="panel">
+<div class="menu12-back-row"><button type="button" class="btn secondary tiny menu12-back" data-menu12-back>← Về Menu 1.2</button></div>
+
  <div class="card vocab-training-card">
   <div class="row between wrap"><h2 class="section-title vocab-training-heading" data-function-number="10" style="margin:0">LUYỆN TẬP TỪ VỰNG TIẾNG TRUNG</h2><span class="pill" id="vocab-training-count">0 từ đã nạp</span></div>
 
@@ -3111,6 +3247,8 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  </div>
 </section>
 <section id="panel-combine" class="panel">
+<div class="menu12-back-row"><button type="button" class="btn secondary tiny menu12-back" data-menu12-back>← Về Menu 1.2</button></div>
+
  <div class="card combine-card">
   <h2 class="section-title" data-function-number="9">GHÉP CÂU LUYỆN PHẢN XẠ TIẾNG TRUNG</h2>
 
@@ -3193,6 +3331,8 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
  </div>
 </section>
 <section id="panel-library" class="panel">
+<div class="menu12-back-row"><button type="button" class="btn secondary tiny menu12-back" data-menu12-back>← Về Menu 1.2</button></div>
+
  <div class="library-top-layout">
   <div class="card library-card">
    <div class="row between wrap library-card-heading"><h2 class="section-title" data-function-number="13" style="margin:0">TÀI LIỆU LƯU TRỮ CỦA RIÊNG BẠN</h2><span class="pill" id="library-count">0 tài liệu</span></div>
@@ -3392,7 +3532,7 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
  <div class="hm-wrap">
   <div class="hm-hero"><div><h2 class="section-title" data-function-number="17">THỬ THÁCH NHỚ MẶT CHỮ HÁN</h2></div></div>
   <div class="hm-card"><h3>17.1 · CHỌN NGUỒN TỪ VỰNG</h3>
-   <div class="hm-source-actions"><button type="button" id="hm-add-ocr" class="hm-source-btn">＋ NHẬN DIỆN ẢNH (MENU 2)</button><button type="button" id="hm-add-translation" class="hm-source-btn">＋ KẾT QUẢ DỊCH</button><button type="button" id="hm-add-bank" class="hm-source-btn">＋ BỘ TỪ VỰNG (MENU 10)</button><button type="button" id="hm-add-combine" class="hm-source-btn">＋ GHÉP CÂU (MENU 9)</button></div>
+   <div class="hm-source-actions"><button type="button" id="hm-add-ocr" class="hm-source-btn">＋ NHẬN DIỆN ẢNH (MENU 2)</button><button type="button" id="hm-add-translation" class="hm-source-btn">＋ KẾT QUẢ DỊCH</button><button type="button" id="hm-add-bank" class="hm-source-btn">＋ BỘ TỪ LUYỆN GÕ (MENU 1.2)</button><button type="button" id="hm-add-combine" class="hm-source-btn">＋ TỪ ĐANG LUYỆN TẬP (MENU 1.2)</button></div>
    <div class="hm-search-row"><input id="hm-dict-search" class="field" type="search" autocomplete="off" aria-label="Tìm từ trong từ điển" placeholder="Nhập chữ Hán / pinyin / nghĩa – danh sách gợi ý hiện tự động…"></div><div id="hm-search-results" class="hm-search-results" hidden></div>
    <div class="hm-bank-head"><strong id="hm-bank-count">0 từ đã chọn</strong><button type="button" id="hm-clear-bank" class="hm-clear">XÓA BỘ TỪ</button></div><div id="hm-bank-list" class="hm-bank-list"><div class="hm-empty">Chưa có từ. Hãy chọn nguồn ở trên hoặc tìm trong từ điển.</div></div><div id="hm-source-status" class="hm-status" role="status"></div>
   </div>
@@ -3431,6 +3571,21 @@ body.p16-fullscreen-lock>.app-footer-meta{display:none!important;visibility:hidd
  </div>
 </div>
 <div id="hsk-writing-modal" class="hsk-writing-modal" hidden><div class="hsk-writing-backdrop" data-hsk-writing-close></div><section class="hsk-writing-dialog" role="dialog" aria-modal="true" aria-labelledby="hsk-writing-title"><header class="hsk-writing-header"><div class="grow"><div class="hsk-writing-title-row"><h2 id="hsk-writing-title">Luyện viết</h2><div id="hsk-writing-char-list" class="hsk-writing-char-list" role="group" aria-label="Chọn chữ để luyện viết" hidden></div></div><p id="hsk-writing-detail"></p></div><button id="hsk-writing-close" type="button" aria-label="Đóng cửa sổ luyện viết">✕</button></header><section class="hsk-writing-panel hsk-writing-model-panel"><div id="hsk-writing-model" class="hsk-writing-stage hsk-writing-board"><span class="hsk-writing-fallback" aria-hidden="true"></span></div></section><section class="hsk-writing-panel"><div class="hsk-writing-controls"><button id="hsk-writing-restart" class="btn secondary" type="button">↻ Bắt đầu lại</button><button id="hsk-writing-toggle-sample" class="btn secondary" type="button">Ẩn nét vẽ mẫu</button></div><div id="hsk-writing-board" class="hsk-writing-stage hsk-writing-board"><span class="hsk-writing-fallback">✍</span></div></section></section></div>
+<div id="hsk-read-modal" class="hsk-read-modal" hidden>
+<div class="hsk-read-backdrop" data-hsk-read-close></div>
+<section class="hsk-read-dialog" role="dialog" aria-modal="true" aria-labelledby="hsk-read-title">
+<header><h2 id="hsk-read-title">Luyện đọc</h2><button id="hsk-read-close" type="button" aria-label="Đóng cửa sổ luyện đọc">✕</button></header>
+<p class="hsk-read-target"><b id="hsk-read-word"></b><span id="hsk-read-pinyin"></span></p>
+<p class="hsk-read-meaning" id="hsk-read-meaning"></p>
+<div class="hsk-read-actions">
+<button id="hsk-read-play" class="btn secondary" type="button">🔊 Nghe mẫu</button>
+<button id="hsk-read-record" class="btn" type="button">🎙️ Bắt đầu thu</button>
+</div>
+<p class="hsk-read-status" id="hsk-read-status" aria-live="polite"></p>
+<p class="hsk-read-result" id="hsk-read-result" hidden></p>
+<p class="hsk-read-note">Máy chỉ nhận diện lời nói thành chữ Hán rồi so với từ đích. Đây không phải điểm phát âm và không chấm thanh điệu: ứng dụng chưa có công cụ đánh giá thanh điệu, nên “khớp” chỉ nghĩa là máy nghe ra đúng từ.</p>
+</section>
+</div>
 <div id="radical-stroke-modal" class="stroke-modal" hidden>
  <div class="stroke-backdrop" data-close-radical-modal></div>
  <div class="stroke-dialog" role="dialog" aria-modal="true" aria-labelledby="radical-modal-title">
@@ -3906,7 +4061,7 @@ function switchTab(tab){if(typeof clearReadAsrStatus==='function'&&arguments[0]!
  else if(tab==='translate')bvtSyncFunctionHeading($('quick-translate-card').querySelector('.section-title'),'translate');
  else if(tab==='translate3')bvtSyncFunctionHeading($('quick-translate-card3').querySelector('.section-title'),'translate');
  else bvtSyncActiveFunctionHeading(tab);
- $('practice-back').hidden=!(PRACTICE_NAV_MODES.has(tab)&&practiceReturnTab==='combine');
+ $('practice-back').hidden=!(PRACTICE_NAV_MODES.has(tab)&&(practiceReturnTab==='combine'||practiceReturnTab==='hsk12'));
  if(window.matchMedia('(min-width:701px)').matches)window.scrollTo({top:0,behavior:'instant'});
  else window.scrollTo({top:0,behavior:'smooth'});
  if(tab==='combine'){renderCombineChoices();renderSelected();}
@@ -4848,7 +5003,7 @@ window.addEventListener('bvt:hsk-level-change',event=>{
 });
 
 document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{const nextMode=b.dataset.mode;if(nextMode==='read'&&practiceMode!=='read'&&!(practiceReturnTab==='combine'&&(currentCustomSentence||currentSentencePracticeDeck.length)))selectedReadTarget=null;practiceMode=nextMode;if(practiceReturnTab!=='combine'||nextMode==='write'){currentCustomSentence=null;currentSentencePracticeDeck=[];}forcedPracticeRow=null;practiceIndex=0;practiceChecked=false;if(typeof clearReadAsrStatus==='function')clearReadAsrStatus();updateModeButtons();loadPractice();}));
-$('practice-back').addEventListener('click',()=>switchTab('combine'));
+$('practice-back').addEventListener('click',()=>{if(practiceReturnTab==='hsk12'){window.__bvtBackToMenu12&&window.__bvtBackToMenu12();return;}switchTab('combine');});
 $('practice-word-length').addEventListener('change',e=>{
  const next=String(e.target.value||'1');
  if(!/^[1-6]$/.test(next)&&next!=='7+')return;
@@ -4999,7 +5154,7 @@ function randomPractice(){
  return bag.byKey.get(key)||null;
 }
 function loadPractice(){
- resetPracticeStrokeQuiz();$('practice-back').hidden=practiceReturnTab!=='combine';practiceChecked=false;$('practice-result').hidden=true;$('next-question').hidden=true;$('submit-answer').hidden=false;$('submit-answer').disabled=false;$('user-answer').value='';
+ resetPracticeStrokeQuiz();$('practice-back').hidden=!(practiceReturnTab==='combine'||practiceReturnTab==='hsk12');practiceChecked=false;$('practice-result').hidden=true;$('next-question').hidden=true;$('submit-answer').hidden=false;$('submit-answer').disabled=false;$('user-answer').value='';
  updateModeButtons();
  if(currentSentencePracticeDeck.length){
   if(practiceIndex>=currentSentencePracticeDeck.length)practiceIndex=0;
@@ -8377,6 +8532,438 @@ window.BVT_MENU17_CONTEXT={
  get reflexRecognitionSession(){return reflexRecognitionSession;},
  set reflexRecognitionSession(value){reflexRecognitionSession=value;}
 };
+
+/* Giao diện tinh gọn 1.0 – Menu 1.2 practice hub, saved words and read practice.
+   Appended inside the main app script so the existing switchTab/practice helpers are in scope. */
+(function () {
+  'use strict';
+  const stores = window.BVTStores || null;
+  const el = id => document.getElementById(id);
+  const say = msg => { try { if (typeof toast === 'function') toast(msg); } catch (_) {} };
+
+  function updateMenu12Badges() {
+    if (!stores) return;
+    const compareCount = stores.compare.list().length;
+    const savedCount = stores.saved.list().length;
+    const compareBadge = el('menu12-compare-badge');
+    if (compareBadge) compareBadge.textContent = compareCount + '/' + stores.compare.max + ' chữ';
+    const savedBadge = el('menu12-saved-badge');
+    if (savedBadge) savedBadge.textContent = savedCount + ' từ';
+    const savedCountNode = el('saved-words-count');
+    if (savedCountNode) savedCountNode.textContent = String(savedCount);
+    const compareCountNode = el('hanzi-compare-count');
+    if (compareCountNode) compareCountNode.textContent = compareCount + '/' + stores.compare.max;
+  }
+
+  function openMenu12Hsk() {
+    switchTab('dict');
+    const card = document.querySelector('#panel-dict [data-menu1-submenu="hsk"]');
+    if (card) card.click();
+  }
+
+  function backToMenu12() {
+    openMenu12Hsk();
+    const browser = el('hsk-vocabulary-browser');
+    if (browser && typeof browser.scrollIntoView === 'function') {
+      try { browser.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+    }
+  }
+  window.__bvtBackToMenu12 = backToMenu12;
+
+  function ensureBackBar(panelId) {
+    const panel = el(panelId);
+    if (!panel || panel.querySelector('.bvt-back-to-12')) return;
+    const row = document.createElement('div');
+    row.className = 'bvt-back-to-12';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = '← Quay lại Từ vựng HSK 1.2';
+    btn.addEventListener('click', backToMenu12);
+    row.appendChild(btn);
+    panel.prepend(row);
+  }
+  ['panel-practice', 'panel-combine', 'panel-vocab-training', 'panel-library'].forEach(ensureBackBar);
+
+  function startPracticeMode(mode) {
+    practiceReturnTab = 'hsk12';
+    practiceMode = mode;
+    try { if (typeof updateModeButtons === 'function') updateModeButtons(); } catch (_) {}
+    switchTab(mode);
+    try { if (typeof loadPractice === 'function') loadPractice(); } catch (_) {}
+  }
+
+  function openHiddenPanel(tab, options) {
+    practiceReturnTab = 'hsk12';
+    switchTab(tab);
+    if (tab === 'combine') {
+      try { renderCombineChoices(); renderSelected(); } catch (_) {}
+      if (options && options.reflex) {
+        const reflex = document.querySelector('[data-reflex-mode="dialogue"]') || el('read-generated-dialogue');
+        if (reflex && typeof reflex.scrollIntoView === 'function') {
+          try { reflex.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (_) {}
+        }
+      }
+    }
+  }
+
+  function scrollToCard(id) {
+    const card = el(id);
+    if (!card) return;
+    card.hidden = false;
+    if (typeof card.scrollIntoView === 'function') {
+      try { card.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+    }
+  }
+
+  document.querySelectorAll('[data-menu12-back]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      openMenu12Hsk();
+      const hub = el('menu12-practice-hub');
+      if (hub && typeof hub.scrollIntoView === 'function') {
+        try { hub.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-menu12-action]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const action = btn.dataset.menu12Action;
+      if (action === 'compare') {
+        scrollToCard('hanzi-compare-card');
+        if (window.BVTHanziCompare) window.BVTHanziCompare.open();
+        return;
+      }
+      if (action === 'saved') {
+        scrollToCard('saved-words-card');
+        renderSavedWords();
+        return;
+      }
+      if (action === 'read') { openMenu12Hsk(); startPracticeMode('read'); return; }
+      if (action === 'write') { openMenu12Hsk(); startPracticeMode('write'); return; }
+      if (action === 'reflex') { openHiddenPanel('combine', { reflex: true }); return; }
+      if (action === 'typing') { openHiddenPanel('vocab-training'); return; }
+      if (action === 'library') { openHiddenPanel('library'); return; }
+      if (action === 'vi-zh' || action === 'zh-vi') { openMenu12Hsk(); startPracticeMode(action); }
+    });
+  });
+
+  function savedWordsStatus(message) {
+    const node = el('saved-words-status');
+    if (!node) return;
+    node.hidden = !message;
+    node.textContent = message || '';
+  }
+
+  function renderSavedWords() {
+    const list = el('saved-words-list');
+    if (!list || !stores) return;
+    const searchInput = el('saved-words-search');
+    const query = searchInput ? searchInput.value : '';
+    const total = stores.saved.list().length;
+    const words = stores.saved.search(query);
+    const countNode = el('saved-words-count');
+    if (countNode) countNode.textContent = String(total);
+    list.replaceChildren();
+    if (!total) {
+      const empty = document.createElement('p');
+      empty.className = 'smallprint';
+      empty.textContent = 'Chưa lưu từ nào. Bấm “Thêm Vào Để Nhớ” trên thẻ từ ở Menu 1.2 để lưu.';
+      list.appendChild(empty);
+      updateMenu12Badges();
+      return;
+    }
+    if (!words.length) {
+      const empty = document.createElement('p');
+      empty.className = 'smallprint';
+      empty.textContent = 'Không có từ nào khớp “' + query + '”.';
+      list.appendChild(empty);
+      return;
+    }
+    words.forEach(item => {
+      const row = document.createElement('div');
+      row.className = 'saved-word';
+      row.dataset.savedWord = item.word;
+      const hanzi = document.createElement('div');
+      hanzi.className = 'saved-word-hanzi';
+      hanzi.textContent = item.word;
+      const meta = document.createElement('div');
+      meta.className = 'saved-word-meta';
+      const pinyin = document.createElement('b');
+      pinyin.textContent = item.pinyin || 'Chưa có pinyin';
+      const vi = document.createElement('span');
+      vi.textContent = item.vi || 'Chưa có nghĩa tiếng Việt trong dữ liệu';
+      const level = document.createElement('span');
+      level.className = 'subtle';
+      level.textContent = [item.level || '', item.cixing || ''].filter(Boolean).join(' · ');
+      meta.append(pinyin, vi, level);
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'saved-word-remove';
+      remove.textContent = '✕ Bỏ';
+      remove.setAttribute('aria-label', 'Bỏ lưu từ ' + item.word);
+      remove.addEventListener('click', () => {
+        stores.saved.remove(item.word, item.pinyin);
+        renderSavedWords();
+        say('Đã bỏ ' + item.word + ' khỏi danh sách để nhớ.');
+      });
+      row.append(hanzi, meta, remove);
+      list.appendChild(row);
+    });
+    updateMenu12Badges();
+  }
+
+  const savedSearch = el('saved-words-search');
+  if (savedSearch) savedSearch.addEventListener('input', renderSavedWords);
+  const savedClose = el('saved-words-close');
+  if (savedClose) savedClose.addEventListener('click', () => { const card = el('saved-words-card'); if (card) card.hidden = true; });
+  const savedClear = el('saved-words-clear');
+  if (savedClear) {
+    savedClear.addEventListener('click', () => {
+      if (!stores) return;
+      const total = stores.saved.list().length;
+      if (!total) { savedWordsStatus('Danh sách đang trống.'); return; }
+      if (!window.confirm('Xóa toàn bộ ' + total + ' từ đã lưu? Thao tác này không thể hoàn tác.')) return;
+      stores.saved.clear();
+      renderSavedWords();
+      savedWordsStatus('Đã xóa toàn bộ danh sách để nhớ.');
+    });
+  }
+  const savedExport = el('saved-words-export');
+  if (savedExport) {
+    savedExport.addEventListener('click', () => {
+      if (!stores) return;
+      const blob = new Blob([stores.saved.exportText()], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'bvt-tu-de-nho-' + new Date().toISOString().slice(0, 10) + '.json';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      savedWordsStatus('Đã xuất ' + stores.saved.list().length + ' từ ra tệp JSON.');
+    });
+  }
+  const savedImportButton = el('saved-words-import');
+  const savedImportFile = el('saved-words-import-file');
+  if (savedImportButton && savedImportFile) savedImportButton.addEventListener('click', () => savedImportFile.click());
+  if (savedImportFile) {
+    savedImportFile.addEventListener('change', () => {
+      const file = savedImportFile.files && savedImportFile.files[0];
+      if (!file || !stores) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const result = stores.saved.importText(String(reader.result || ''));
+        renderSavedWords();
+        savedWordsStatus(result.status === 'ok'
+          ? ('Đã nhập thêm ' + result.added + ' từ từ tệp.')
+          : 'Tệp không hợp lệ. Cần tệp JSON do chức năng “Xuất tệp” tạo ra.');
+        savedImportFile.value = '';
+      };
+      reader.onerror = () => savedWordsStatus('Không đọc được tệp đã chọn.');
+      reader.readAsText(file);
+    });
+  }
+
+  /* ---- LUYỆN ĐỌC: nhận diện lời nói bằng Whisper, so khớp chuỗi (không chấm thanh điệu) ---- */
+  const readState = { row: null, worker: null, recorder: null, stream: null, chunks: [], session: 0, busy: false };
+
+  function readStatus(message) {
+    const node = el('hsk-read-status');
+    if (node) node.textContent = message || '';
+  }
+  function readResult(html, kind) {
+    const node = el('hsk-read-result');
+    if (!node) return;
+    node.hidden = !html;
+    node.className = 'hsk-read-result' + (kind === 'match' ? ' is-match' : kind === 'miss' ? ' is-miss' : '');
+    node.innerHTML = html || '';
+  }
+  function speakText(text) {
+    try {
+      if (!('speechSynthesis' in window)) return false;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'zh-CN';
+      utter.rate = 0.85;
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utter);
+      return true;
+    } catch (_) { return false; }
+  }
+  function readBusy(state) {
+    readState.busy = !!state;
+    const record = el('hsk-read-record');
+    if (record) {
+      record.disabled = !!state;
+      record.textContent = state ? '⏳ Đang xử lý…' : '🎙️ Thu lại';
+    }
+  }
+  function hanziOnly(text) {
+    return [...String(text || '').normalize('NFKC')]
+      .filter(ch => /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/u.test(ch))
+      .join('');
+  }
+  function finishReadRecognition(text) {
+    readBusy(false);
+    const target = hanziOnly(readState.row && readState.row.word || '');
+    const heard = hanziOnly(text);
+    const spoken = String(text || '').trim();
+    readStatus('');
+    if (!spoken) {
+      readResult('Hệ thống không nghe được nội dung nào. Hãy thử lại ở nơi yên tĩnh và đọc rõ hơn.', 'miss');
+      return;
+    }
+    if (!heard) {
+      readResult('Máy nghe được: “' + spoken + '” nhưng không nhận ra chữ Hán nào. Hãy đọc to và rõ hơn.', 'miss');
+      return;
+    }
+    if (heard === target) {
+      readResult('Máy nghe được: <b>' + heard + '</b> — khớp với từ đích <b>' + target + '</b>. Đây là kết quả nhận diện lời nói, không phải điểm phát âm hay thanh điệu.', 'match');
+      return;
+    }
+    readResult('Máy nghe được: <b>' + heard + '</b> — chưa khớp từ đích <b>' + target + '</b>. Nghe lại mẫu rồi đọc chậm hơn. Đây là kết quả nhận diện lời nói, không phải điểm phát âm.', 'miss');
+  }
+  function readWorker() {
+    if (readState.worker) return readState.worker;
+    const worker = new Worker(new URL('./asr-worker.js', document.baseURI));
+    worker.onmessage = event => {
+      const data = event.data || {};
+      if (data.type === 'error') {
+        readStatus('Bộ nhận diện báo lỗi: ' + (data.message || 'không rõ'));
+        readBusy(false);
+        return;
+      }
+      if (data.type !== 'result') return;
+      if (data.session !== readState.session) return;
+      finishReadRecognition(String(data.text || ''));
+    };
+    worker.onerror = () => {
+      readStatus('Không tải được bộ nhận diện lời nói. Kiểm tra kết nối mạng rồi thử lại.');
+      readBusy(false);
+    };
+    readState.worker = worker;
+    return worker;
+  }
+  function stopReadStream() {
+    if (readState.stream) {
+      readState.stream.getTracks().forEach(track => { try { track.stop(); } catch (_) {} });
+      readState.stream = null;
+    }
+    const record = el('hsk-read-record');
+    if (record && !readState.busy) record.textContent = '🎙️ Bắt đầu thu';
+  }
+  async function startReadRecording() {
+    if (!readState.row || readState.busy) return;
+    if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== 'function') {
+      readStatus('Trình duyệt này không cho phép ghi âm. Hãy dùng Chrome hoặc Safari bản mới trên HTTPS.');
+      return;
+    }
+    readResult('');
+    readStatus('Đang mở micro…');
+    try {
+      readState.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    } catch (error) {
+      readStatus('Không mở được micro (' + ((error && error.name) || 'lỗi') + '). Hãy cấp quyền micro cho trang rồi thử lại.');
+      return;
+    }
+    readState.chunks = [];
+    readState.session += 1;
+    const session = readState.session;
+    let recorder;
+    try { recorder = new MediaRecorder(readState.stream); } catch (_) {
+      readStatus('Trình duyệt không hỗ trợ ghi âm. Hãy dùng Chrome bản mới.');
+      return;
+    }
+    readState.recorder = recorder;
+    recorder.ondataavailable = event => { if (event.data && event.data.size) readState.chunks.push(event.data); };
+    recorder.onstop = async () => {
+      readState.recorder = null;
+      stopReadStream();
+      const blob = new Blob(readState.chunks, { type: (readState.chunks[0] && readState.chunks[0].type) || 'audio/webm' });
+      readState.chunks = [];
+      if (!blob.size) { readStatus('Không thu được âm thanh. Hãy thử lại.'); return; }
+      readBusy(true);
+      readStatus('Đang nhận diện lời đọc…');
+      try {
+        const samples = await decodePracticeReadBlob(blob, session);
+        if (session !== readState.session) return;
+        readWorker().postMessage({ type: 'transcribe', session, audio: samples, language: 'chinese' });
+      } catch (error) {
+        readBusy(false);
+        readStatus('Không xử lý được đoạn ghi âm (' + String((error && error.message) || error) + '). Hãy thử lại.');
+      }
+    };
+    recorder.start();
+    const record = el('hsk-read-record');
+    if (record) record.textContent = '⏹️ Dừng và nhận diện';
+    readStatus('Đang thu âm… đọc từ rồi bấm dừng (tự dừng sau 8 giây).');
+    setTimeout(() => {
+      if (readState.recorder === recorder && recorder.state === 'recording') {
+        try { recorder.stop(); } catch (_) {}
+      }
+    }, 8000);
+  }
+
+  window.__bvtReadPractice = function (row) {
+    const modal = el('hsk-read-modal');
+    if (!modal || !row || !row.word) return;
+    readState.row = row;
+    el('hsk-read-word').textContent = row.word;
+    el('hsk-read-pinyin').textContent = row.pinyin || '';
+    el('hsk-read-meaning').textContent = row.vi ? ('Nghĩa: ' + row.vi) : 'Chưa có nghĩa tiếng Việt trong dữ liệu';
+    readStatus('');
+    readResult('');
+    const record = el('hsk-read-record');
+    if (record) { record.disabled = false; record.textContent = '🎙️ Bắt đầu thu'; }
+    modal.hidden = false;
+    const close = el('hsk-read-close');
+    if (close && typeof close.focus === 'function') close.focus();
+  };
+
+  function closeReadModal() {
+    const modal = el('hsk-read-modal');
+    if (!modal) return;
+    modal.hidden = true;
+    if (readState.recorder && readState.recorder.state !== 'inactive') {
+      try { readState.recorder.stop(); } catch (_) {}
+    }
+    readState.recorder = null;
+    stopReadStream();
+  }
+
+  const readRecordBtn = el('hsk-read-record');
+  if (readRecordBtn) {
+    readRecordBtn.addEventListener('click', () => {
+      if (readState.recorder && readState.recorder.state === 'recording') {
+        readStatus('Đang xử lý đoạn ghi âm…');
+        try { readState.recorder.stop(); } catch (_) {}
+        return;
+      }
+      startReadRecording();
+    });
+  }
+  const readPlayBtn = el('hsk-read-play');
+  if (readPlayBtn) {
+    readPlayBtn.addEventListener('click', () => {
+      if (!readState.row) return;
+      if (!speakText(readState.row.word)) {
+        readStatus('Trình duyệt không hỗ trợ đọc mẫu. Nghe mẫu âm tiết ở Menu 16 – Luyện nghe phiên âm.');
+      }
+    });
+  }
+  const readCloseBtn = el('hsk-read-close');
+  if (readCloseBtn) readCloseBtn.addEventListener('click', closeReadModal);
+  document.querySelectorAll('[data-hsk-read-close]').forEach(node => node.addEventListener('click', closeReadModal));
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const modal = el('hsk-read-modal');
+    if (modal && !modal.hidden) closeReadModal();
+  });
+
+  document.addEventListener('bvt:store-change', updateMenu12Badges);
+  updateMenu12Badges();
+  renderSavedWords();
+})();
 </script>
 
 <script>
@@ -10307,7 +10894,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v11-hsk-only-20270103a" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v12-tinh-gon-1-0-20270103a" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 
@@ -10333,5 +10920,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
 <script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v2-20270103a" defer></script>
+<script id="bvt-hanzi-compare-runtime" src="./hanzi-compare.js?v=tinh-gon-1-0-20270103a" defer></script>
 </body>
 </html>

@@ -144,19 +144,22 @@ test('cards label every action in Vietnamese and expose both writing modes', asy
   h.levelButtons[1].listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
   const actions = h.elements['hsk-vocabulary-list'].children[0].children[3];
-  assert.equal(actions.children.length, 4);
+  assert.equal(actions.children.length, 7);
   assert.match(actions.children[0].innerHTML, /Phát Âm/);
-  assert.match(actions.children[1].innerHTML, /Viết Cơ Bản/);
-  assert.match(actions.children[2].innerHTML, /Viết Nâng Cao/);
-  assert.match(actions.children[3].innerHTML, /HỎI AI/);
+  assert.match(actions.children[1].innerHTML, /Luyện Đọc/);
+  assert.match(actions.children[2].innerHTML, /Viết Cơ Bản/);
+  assert.match(actions.children[3].innerHTML, /Viết Nâng Cao/);
+  assert.match(actions.children[4].innerHTML, /HỎI AI/);
+  assert.match(actions.children[5].innerHTML, /Thêm Vào So Sánh/);
+  assert.match(actions.children[6].innerHTML, /Thêm Vào Để Nhớ/);
 
-  actions.children[1].listeners.click[0]();
+  actions.children[2].listeners.click[0]();
   assert.equal(openedBasic.length, 1, 'Viết Cơ Bản opens the single-pass dialog');
   assert.equal(openedBasic[0].word, String(hskData.records[0].word));
   assert.equal(openedBasic[0].pinyin, String(hskData.records[0].pinyin));
   assert.ok(openedBasic[0].meaning.length > 0, 'the basic dialog receives the Vietnamese meaning');
 
-  actions.children[2].listeners.click[0]();
+  actions.children[3].listeners.click[0]();
   assert.equal(openedAdvanced.length, 1, 'Viết Nâng Cao opens the cumulative dialog');
   assert.equal(openedAdvanced[0].word, String(hskData.records[0].word));
   assert.equal(openedBasic.length, 1, 'the two writing modes are separate buttons');
@@ -168,7 +171,7 @@ test('a failed basic-writing bridge reports a state instead of doing nothing', a
   h.levelButtons[1].listeners.click[0]();
   await new Promise(r => setTimeout(r, 60));
   const actions = h.elements['hsk-vocabulary-list'].children[0].children[3];
-  actions.children[1].listeners.click[0]();
+  actions.children[2].listeners.click[0]();
   assert.equal(h.elements['hsk-status'].hidden, false);
   assert.match(h.elements['hsk-status'].textContent, /viết cơ bản/i);
 });
