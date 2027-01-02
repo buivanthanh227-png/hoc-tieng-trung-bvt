@@ -73,6 +73,7 @@ Before inspecting or changing application code, read:
 - Rows normalise the snapshot's typographic apostrophes to ASCII (`nǚ’ér` → `nǚ'ér`) and keep the first alternative of a `a/b` reading, because the practice pool's pinyin pattern rejects the raw forms.
 - `qa-tests/menu1-hide-1-1.test.cjs` guards the hiding, the removal of the 12 MB download and the HSK row mapping. `qa-tests/menu1-p0-practice-pool.test.cjs`, `qa-tests/release-packaging.test.cjs` and `qa-tests/sw.test.cjs` were rewritten for the new contract — update them with the code, never weaken them.
 
+- Character picker rule (2027-01-03): `syncCharacterPicker()` in `hsk-writing-modal.js` shows `#hsk-writing-char-list` only when the word has exactly two Hanzi characters (`activeChars.length!==2` keeps it hidden). One character and three-or-more characters show no picker; the practice square then stays on the first character.
 ## Menu 1.2 controls (2027-01-02)
 
 - The level row is four columns of tiles: `Tất cả` (`data-hsk-level=""`, `data-hsk-all="true"`, bright amber `#fbbf24` with `#3f2d00` ink) comes first, then HSK 1–9, so eight tiles fill two rows. Pressing it clears the stored level and lists all 11.000 words, so a search can continue across HSK 1–9 without picking each level.

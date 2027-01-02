@@ -50,16 +50,17 @@ test('top model animation loops automatically without a restart button or forced
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
  assert.doesNotMatch(html,/hsk-writing-char-picker/);
  assert.match(js,/activeChars=chars;/);
- // Words of three or more characters must expose every character: the picker is built from the whole
- // word and only a single character word hides it.
+ // The product rule: the character picker appears only when the word has exactly two Hanzi
+ // characters; one character or three or more characters keep it hidden.
  assert.match(js,/function syncCharacterPicker\(\)\{/);
- assert.match(js,/el\.charList\.hidden=activeChars\.length<2/);
+ assert.match(js,/el\.charList\.hidden=activeChars\.length!==2/);
  assert.match(js,/activeChars\.map\(\(char,index\)=>\{/);
  assert.match(js,/button\.dataset\.index=String\(index\)/);
  assert.match(js,/if\(index===activeIndex\)button\.setAttribute\('aria-current','true'\)/);
  assert.match(js,/el\.charList\?\.addEventListener\('click',event=>\{const button=event\.target\.closest\('\.hsk-writing-char'\);if\(!button\)return;/);
  assert.match(js,/if\(!Number\.isInteger\(index\)\|\|index===activeIndex\|\|index>=activeChars\.length\)return;loadCharacter\(index\);/);
- assert.doesNotMatch(js,/length===2/,'no path may limit character switching to two character words');
+ assert.doesNotMatch(js,/el\.charList\.hidden=activeChars\.length<2/,'a three character word must not expose the picker');
+ assert.match(js,/activeChars\.length!==2/,'exactly two Hanzi characters is the only case that shows the picker');
  assert.doesNotMatch(js,/nextChar/);
  assert.match(html,/\.hsk-writing-char\[aria-current="true"\]\{[^}]*border-color:#115e59[^}]*color:#fff/,'the active character must stand out from the idle buttons');
  // The practice panel carries no heading row of its own, and its two buttons sit in the middle.
@@ -99,8 +100,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101z']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-only-20270103a/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v2-20270103a']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-only-20270103b/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v11-hsk-only-20270103a/);
 });
 

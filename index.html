@@ -8120,7 +8120,7 @@ switchTab=function(tab){if(tab!=='vocab-training'&&vocabTrainingRunning)stopVoca
 // Offline app shell caching is available when hosted on HTTPS (not when opened as a file:// URL).
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20270103-hsk-only').then(registration=>{
+    navigator.serviceWorker.register('./sw.js?v=bvt-cache-20270103b-hsk-only').then(registration=>{
       if(registration.update) registration.update();
     }).catch(()=>{});
   });
@@ -10332,6 +10332,6 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
 </script>
 <script id="bvt-menu18-hsk-course-runtime" src="./menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b" defer></script>
 <script id="bvt-dynamic-topbar-offset">(()=>{const bar=document.querySelector('.topbar');if(!bar)return;const sync=()=>document.documentElement.style.setProperty('--bvt-topbar-height',Math.ceil(bar.getBoundingClientRect().height)+'px');sync();if(typeof ResizeObserver!=='undefined')new ResizeObserver(sync).observe(bar);window.addEventListener('resize',sync,{passive:true});})();</script>
-<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v1-20270101z" defer></script>
+<script id="bvt-hsk-writing-modal" src="./hsk-writing-modal.js?v=hsk-writing-modal-v2-20270103a" defer></script>
 </body>
 </html>

@@ -48,9 +48,9 @@ function watchViewport(){
  if(el.model)modelObserver.observe(el.model);
 }
 function clearTransition(){if(transitionTimer){clearTimeout(transitionTimer);transitionTimer=null;}}
-// Every character of the word gets a button, so words of three or more characters can be switched
-// just like two character words; a single character word shows no picker at all.
-function syncCharacterPicker(){if(!el.charList)return;el.charList.hidden=activeChars.length<2;el.charList.replaceChildren(...activeChars.map((char,index)=>{const button=document.createElement('button');button.type='button';button.className='hsk-writing-char';button.dataset.index=String(index);button.textContent=char;button.setAttribute('aria-label','Luyện viết chữ '+char);if(index===activeIndex)button.setAttribute('aria-current','true');return button;}));}
+// The picker appears only for a word of exactly two Hanzi characters; one character or three or more
+// characters show no picker.
+function syncCharacterPicker(){if(!el.charList)return;el.charList.hidden=activeChars.length!==2;el.charList.replaceChildren(...activeChars.map((char,index)=>{const button=document.createElement('button');button.type='button';button.className='hsk-writing-char';button.dataset.index=String(index);button.textContent=char;button.setAttribute('aria-label','Luyện viết chữ '+char);if(index===activeIndex)button.setAttribute('aria-current','true');return button;}));}
 function showStrokeCount(char,count){const span=document.createElement('span');span.className='hsk-writing-detail-hanzi';span.textContent=char;el.detail.replaceChildren(span,document.createTextNode(' có '+count+' nét'));}
 function pathD(){return drawing.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');}
 function draw(path){el.board.innerHTML=boardSvg(path);const svg=el.board.querySelector('svg');if(!svg||practiceStage>=data.strokes.length)return;for(const name of ['pointerdown','pointermove','pointerup','pointercancel'])svg.addEventListener(name,handlers[name]);}
