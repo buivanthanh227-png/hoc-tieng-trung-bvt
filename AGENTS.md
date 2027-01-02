@@ -61,3 +61,9 @@ Before inspecting or changing application code, read:
 - `Viết Cơ Bản` calls `window.__bvtOpenBasicWriting({word, pinyin, meaning})` defined in `index.html`, which reuses the Menu 1.1 stroke dialog (`openStrokeModal`): one pass per stroke, so a 4-stroke character is written 4 times and the exercise ends.
 - `Viết Nâng Cao` keeps the cumulative dialog `window.BVTHSKWriting.open({word, level})`: every round repeats the previous strokes and adds one more.
 - CSS for these buttons is owned by the block at the end of the `<style id="hsk-writing-modal-css">` tag plus `#panel-dict .hsk-level-button-all`; the older 48x48 icon-only rule must not come back.
+
+## Repository hygiene (2027-01-02)
+
+- Removed QA screenshot folders (`QA-REPORTS/evidence-final-pr139/`, `evidence-pinyin-remediation/`, `evidence-menu16-attribution-removal/`, `archive/2026-11-18-V42.9.3/QA-EVIDENCE/`, `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/`), the six `menu11-stroke-*-*.csv` audit dumps and nine retired one-off scripts. The reports keep their conclusions and state where the removed evidence used to live.
+- Still load-bearing, never delete: `QA-REPORTS/stroke-data-audit-2026-12-20/stroke-char-inventory.json` (read by `tools/build_menu14_hsk_stroke_index.py` and `.github/workflows/hsk-stroke-index.yml`), `menu3-pinyin-fix-v42.10.24.js` with `tools/patch_v421024_menu3_runtime.py` (Menu 3 runtime), and `menu11-stroke-final-missing.md` (the 4.602-character list).
+- `qa-tests/menu3-pinyin-hotfix.test.cjs` mentions `menu3-pinyin-fix-v42.10.23.js` only as text inside a simulated stale `<html>`; the file itself is gone on purpose and the test proves the deploy patcher rewrites that tag.

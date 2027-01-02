@@ -125,7 +125,7 @@ Chi tiết máy đọc được nằm trong `menu11-stroke-production-verificati
 
 Đầy đủ **4.602 chữ** nằm trong:
 
-- `menu11-stroke-final-missing.csv` — đầy đủ trường: ký tự, codepoint, tên Unicode, giản thể/phồn thể, picker, tần suất, trạng thái nội bộ/CDN, HTTP status, lý do.
+- `menu11-stroke-final-missing.csv` — đầy đủ trường: ký tự, codepoint, tên Unicode, giản thể/phồn thể, picker, tần suất, trạng thái nội bộ/CDN, HTTP status, lý do (đã được dọn khỏi repository ngày 2027-01-02).
 - `menu11-stroke-final-missing.md` — bảng Markdown đầy đủ 4.602 dòng để đọc trực tiếp.
 
 Phân bố:
@@ -191,10 +191,10 @@ Danh sách đầy đủ không chỉ 30 chữ này; xem hai file ở trên.
 | Tệp | Nội dung |
 |---|---|
 | `menu11-stroke-final-coverage.json` | Tổng hợp máy đọc được: trước/sau, nguồn, độ phủ, phân bố thiếu |
-| `menu11-stroke-final-all.csv` | 14.398 dòng, mỗi chữ một dòng, đầy đủ trạng thái nội bộ/CDN |
-| `menu11-stroke-final-missing.csv` | 4.602 chữ còn thiếu, kèm lý do và HTTP status |
+| `menu11-stroke-final-all.csv` | 14.398 dòng, mỗi chữ một dòng, đầy đủ trạng thái nội bộ/CDN (đã được dọn khỏi repository ngày 2027-01-02) |
+| `menu11-stroke-final-missing.csv` | 4.602 chữ còn thiếu, kèm lý do và HTTP status (đã được dọn khỏi repository ngày 2027-01-02) |
 | `menu11-stroke-final-missing.md` | Danh sách Markdown đầy đủ 4.602 chữ |
-| `menu11-stroke-final-imported.csv` | 6.708 chữ đã bổ sung, kèm nguồn và số nét |
+| `menu11-stroke-final-imported.csv` | 6.708 chữ đã bổ sung, kèm nguồn và số nét (đã được dọn khỏi repository ngày 2027-01-02) |
 | `menu11-stroke-production-verification.json` | Bằng chứng kiểm tra production |
 | `MENU11-STROKE-EXPANSION-REPORT.md` | Báo cáo này |
 

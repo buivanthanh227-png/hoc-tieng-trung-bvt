@@ -190,8 +190,8 @@ Tổng hợp theo cấp (10 chuỗi sai; 2 P1 chắc chắn + 8 chuỗi `一般`
 
 - Menu 1.3, bộ lọc `Tất cả`, tìm `一般`: kết quả hiển thị record 190 với `yì bān lái shuō` và hai ví dụ `Yìbān lái shuō...`.
 - Menu 1.3, bộ lọc `Tất cả`, tìm `统一`: kết quả hiển thị record 474 với `tǒngyì`, `dì yí xiàn`, và `yìbān`.
-- Ảnh: `QA-REPORTS/evidence-final-pr139/menu13-yiban-issue-1366.png`.
-- Dữ liệu thô: `QA-REPORTS/evidence-final-pr139/grammar-ui-check.json`.
+- Ảnh: `menu13-yiban-issue-1366.png` (ảnh minh chứng đã được dọn khỏi repository ngày 2027-01-02).
+- Dữ liệu thô: `grammar-ui-check.json` (đã được dọn khỏi repository ngày 2027-01-02).
 
 **Ảnh hưởng:** người học thấy Pinyin sai ngay trong phần ngữ pháp/ ví dụ; đây là lỗi Pinyin theo phân loại của yêu cầu, không phải lỗi trình bày P3.
 
@@ -262,7 +262,7 @@ Mở bài đầu tiên của từng cấp trên production:
 
 ### D.4. Ảnh chụp
 
-Đã lưu tại `QA-REPORTS/evidence-final-pr139/`:
+Thư mục `QA-REPORTS/evidence-final-pr139/` đã được dọn khỏi repository ngày 2027-01-02. Danh sách ảnh đã chụp:
 
 - `mobile-390x844-menu18.png`, `mobile-390x844-menu12.png`, `mobile-390x844-menu13.png`
 - `tablet-768x1024-menu18.png`, `tablet-768x1024-menu12.png`, `tablet-768x1024-menu13.png`
@@ -333,6 +333,6 @@ Lưu ý: test tự động pass **không** chứng minh toàn bộ 593 cấu tr�
 Chỉ tạo file bằng chứng, không sửa file ứng dụng/dữ liệu:
 
 - `QA-REPORTS/FINAL-PRODUCTION-ACCEPTANCE-PR139.md` — báo cáo này.
-- `QA-REPORTS/evidence-final-pr139/` — 16 ảnh chụp, JSON Playwright, JSON kiểm tra UI, log test.
+- Thư mục `QA-REPORTS/evidence-final-pr139/` (16 ảnh chụp, JSON Playwright, JSON kiểm tra UI, log test) đã được dọn khỏi repository ngày 2027-01-02; kết luận QA ở trên không thay đổi.
 - Không có file nào trong `data/`, `content/`, `index.html`, `sw.js`, `*.js`, `*.css`, `.github/` bị sửa.
 - Trạng thái Git tại thời điểm báo cáo: nhánh `audit/menu18-pr139-final-report` @ `fc2faa14db5f326a018c30fa3f5efebed0161839`; các file trên là untracked; chưa commit/push.

@@ -179,7 +179,7 @@
 | HSK 1 spot check | Audio vẫn đọc câu ví dụ `你好！`; nhãn ôn tập HSK 1 không đổi |
 | Lỗi console | 0 |
 
-Ảnh bằng chứng nằm trong `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/`:
+Thư mục `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/` đã được dọn khỏi repository ngày 2027-01-02. Danh sách ảnh bằng chứng:
 
 - `01-hsk2-lesson-list-source-note-search.png`
 - `02-hsk2-search-filter-xian.png`
@@ -237,7 +237,7 @@
 | `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_REPORT.md` | Báo cáo này. |
 | `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_STATUS.json` | Trạng thái 31 lỗi dạng máy đọc. |
 | `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_TEST_LOG.md` | Nhật ký lệnh kiểm thử. |
-| `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/` | 9 ảnh bằng chứng. |
+| `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/` | Đã được dọn khỏi repository ngày 2027-01-02 (9 ảnh bằng chứng). |
 
 ## 9. Xác nhận phạm vi
 

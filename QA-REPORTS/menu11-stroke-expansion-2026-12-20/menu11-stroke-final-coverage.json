@@ -70,9 +70,15 @@
     "manifest": "data/stroke-data/v2.0.1/manifest.json"
   },
   "outputs": {
-    "menu11-stroke-final-all.csv": "812dc11afaadc7359f066699f537b190d48ad6d7ad1d69eb6befff86f4dd3e2f",
-    "menu11-stroke-final-missing.csv": "dce284f20fca782c620ba10add6568bc85e0d914d070c7e026502d8d57c7001f",
-    "menu11-stroke-final-imported.csv": "81541ee4189ce395d2b74210c7e246c98a53bb71ff2488419b4244f440ad1edc",
     "menu11-stroke-final-missing.md": "6b27b09fa167c65f46624c6b7f50a793772b7e6a278842ef66efdb32109ce551"
+  },
+  "removedOutputs": {
+    "removedAt": "2027-01-02",
+    "note": "Các tệp CSV kiểm toán đã được dọn khỏi repository; số liệu tổng hợp giữ nguyên trong tệp này.",
+    "files": [
+      "menu11-stroke-final-all.csv",
+      "menu11-stroke-final-missing.csv",
+      "menu11-stroke-final-imported.csv"
+    ]
   }
 }

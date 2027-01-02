@@ -128,7 +128,7 @@ Không có `Chen Wang` hoặc `Pinyin.la` trong nội dung panel Menu 16.
 
 ## 8. Bằng chứng
 
-Thư mục: `QA-REPORTS/evidence-menu16-attribution-removal/`.
+Thư mục `QA-REPORTS/evidence-menu16-attribution-removal/` đã được dọn khỏi repository ngày 2027-01-02. Danh sách ảnh đã chụp:
 
 - `mobile-390x844-menu16.png`
 - `tablet-768x1024-menu16.png`

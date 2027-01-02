@@ -98,7 +98,7 @@ Ngoài ra:
 
 ## 8. Danh sách chữ còn thiếu nét
 
-Đầy đủ **4.954 chữ** không có dữ liệu ở cả hai nguồn nằm trong `menu11-stroke-audit-missing.csv` (kèm codepoint, trạng thái nội bộ/CDN, số nét nếu có, lý do). Dưới đây là danh sách ưu tiên: chữ **thuộc bộ chọn nét Menu 1.1** và không có dữ liệu.
+Đầy đủ **4.954 chữ** không có dữ liệu ở cả hai nguồn nằm trong `menu11-stroke-audit-missing.csv` (kèm codepoint, trạng thái nội bộ/CDN, số nét nếu có, lý do); tệp CSV này đã được dọn khỏi repository ngày 2027-01-02, số liệu tổng hợp giữ nguyên trong `menu11-stroke-audit-summary.json`. Dưới đây là danh sách ưu tiên: chữ **thuộc bộ chọn nét Menu 1.1** và không có dữ liệu.
 
 - Tổng chữ thiếu nét và eligible: **3.641**.
 - Tổng chữ thiếu nét nhưng không được Menu 1.1 đưa vào bộ chọn nét (phồn thể/ngoài BMP): **1.313**.
@@ -419,9 +419,9 @@ Bao gồm chữ chỉ có dạng phồn thể và 22 chữ ngoài BMP. Menu 1.1 
 ## 9. Tệp kết quả
 
 - `menu11-stroke-audit-summary.json` — tổng hợp số liệu, định nghĩa trạng thái, bằng chứng và giới hạn.
-- `menu11-stroke-audit-all.csv` — toàn bộ 14.398 chữ, mỗi chữ một dòng.
-- `menu11-stroke-audit-missing.csv` — 4.954 chữ không có dữ liệu ở cả hai nguồn.
-- `menu11-stroke-audit-cdn-only.csv` — 6.356 chữ chỉ có dữ liệu CDN.
+- `menu11-stroke-audit-all.csv` — toàn bộ 14.398 chữ, mỗi chữ một dòng (đã được dọn khỏi repository ngày 2027-01-02).
+- `menu11-stroke-audit-missing.csv` — 4.954 chữ không có dữ liệu ở cả hai nguồn (đã được dọn khỏi repository ngày 2027-01-02).
+- `menu11-stroke-audit-cdn-only.csv` — 6.356 chữ chỉ có dữ liệu CDN (đã được dọn khỏi repository ngày 2027-01-02).
 - `MENU11-STROKE-AUDIT-REPORT.md` — báo cáo này.
 
 ## 10. Giới hạn và phần chưa xác minh

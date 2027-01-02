@@ -30,7 +30,7 @@ Thư mục `QA-REPORTS/menu11-independent-audit-2026-12-20/` **không tồn tạ
 - `QA-REPORTS/menu11-stroke-expansion-2026-12-20/`
 - `QA-REPORTS/stroke-data-audit-2026-12-20/`
 
-Không thư mục nào trong số này bị sửa, xóa, di chuyển hay đưa vào staging. Số nét kỳ vọng của Test 6 được đối chiếu với `QA-REPORTS/menu11-stroke-expansion-2026-12-20/menu11-stroke-final-all.csv` và với chính các file dữ liệu nét nội bộ (không thay đổi). Lưu ý: CSV của `menu11-stroke-audit-2026-12-20` được lập **trước** đợt mở rộng, nên một số chữ như 喫, 鹟, 鶲, 牂, 𠈌 được ghi "absent" ở đó nhưng hiện đã có dữ liệu nội bộ sau đợt mở rộng.
+Không thư mục nào trong số này bị sửa, xóa, di chuyển hay đưa vào staging. Số nét kỳ vọng của Test 6 được đối chiếu với `QA-REPORTS/menu11-stroke-expansion-2026-12-20/MENU11-STROKE-EXPANSION-REPORT.md` (tệp CSV đối chiếu `menu11-stroke-final-all.csv` đã được dọn khỏi repository ngày 2027-01-02) và với chính các file dữ liệu nét nội bộ (không thay đổi). Lưu ý: CSV của `menu11-stroke-audit-2026-12-20` được lập **trước** đợt mở rộng, nên một số chữ như 喫, 鹟, 鶲, 牂, 𠈌 được ghi "absent" ở đó nhưng hiện đã có dữ liệu nội bộ sau đợt mở rộng.
 
 ## 2. Phạm vi
 

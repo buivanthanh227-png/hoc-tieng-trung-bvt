@@ -133,7 +133,7 @@ Test:
 6. Báo lỗi kèm grammar ID, example index, câu tiếng Trung, Pinyin thực tế và Pinyin kỳ vọng.
 7. Không hardcode kết quả PASS.
 
-Đã chạy test trên dữ liệu trước sửa: **fail 2 test** (`ID 190 grammarPinyin`, và test tổng hợp), chứng minh test thực sự bắt lỗi. Log: `QA-REPORTS/evidence-pinyin-remediation/regression-red.log`.
+Đã chạy test trên dữ liệu trước sửa: **fail 2 test** (`ID 190 grammarPinyin`, và test tổng hợp), chứng minh test thực sự bắt lỗi. Log `regression-red.log` (đã được dọn khỏi repository ngày 2027-01-02).
 
 Sau sửa: **3/3 test PASS**.
 
@@ -240,7 +240,7 @@ Kiểm tra thêm:
 
 ## 12. Ảnh chụp và bằng chứng
 
-Thư mục: `QA-REPORTS/evidence-pinyin-remediation/`.
+Thư mục `QA-REPORTS/evidence-pinyin-remediation/` đã được dọn khỏi repository ngày 2027-01-02. Danh sách ảnh đã chụp:
 
 - `mobile-390x844-menu13-tongyi.png`
 - `mobile-390x844-menu13-yiban.png`

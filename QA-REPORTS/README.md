@@ -9,7 +9,7 @@ Trang này là chỉ mục kết quả QA và cách chạy regression tests. Cá
 - `python3 tools/vendor_stroke_data.py --check` và `sha256sum -c` đạt cho 9.796 file; `node --test qa-tests/*.test.cjs` đạt **495/495**.
 - Merge commit [`95c3568`](https://github.com/buivanthanh227-png/hoc-tieng-trung-bvt/commit/95c35688d05a6610cc515e08facd10329e35cd48); workflow deploy `50606764207` thành công; production xác nhận V43.0 và manifest 9.796 chữ.
 - [Báo cáo mở rộng](menu11-stroke-expansion-2026-12-20/MENU11-STROKE-EXPANSION-REPORT.md) · [Audit gốc](menu11-stroke-audit-2026-12-20/MENU11-STROKE-AUDIT-REPORT.md)
-- Còn **4.602 chữ** chưa có nguồn nét có giấy phép; danh sách đầy đủ trong `menu11-stroke-final-missing.csv` và `.md`.
+- Còn **4.602 chữ** chưa có nguồn nét có giấy phép; danh sách đầy đủ trong `menu11-stroke-final-missing.md`. Các tệp CSV kiểm toán của đợt này đã được dọn khỏi repository ngày 2027-01-02; số liệu tổng hợp vẫn còn trong các báo cáo và `menu11-stroke-final-coverage.json`.
 
 ## HSK 3.0 — tích hợp và giao diện duyệt gọn — 05/12/2026
 

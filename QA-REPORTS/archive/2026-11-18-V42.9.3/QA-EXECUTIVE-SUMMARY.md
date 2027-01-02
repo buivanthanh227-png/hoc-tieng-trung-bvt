@@ -156,4 +156,4 @@ cho người dùng về các lỗi còn lại, và **chưa hoàn thành việc d
 - `QA-FIX-PROMPT-FOR-CHATGPT.md` — prompt sửa cho ChatGPT.
 - `QA-MENU-COVERAGE.xlsx` — coverage từng menu.
 - `QA-TEST-CASES.xlsx` — bảng test case.
-- `QA-EVIDENCE/` — bằng chứng.
+- `QA-EVIDENCE/` — bằng chứng (đã được dọn khỏi repository ngày 2027-01-02).

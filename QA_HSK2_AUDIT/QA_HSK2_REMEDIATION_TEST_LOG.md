@@ -118,7 +118,7 @@ Server: `python3 -m http.server 12000` tại thư mục dự án.
 
 ## 5. Ảnh bằng chứng
 
-Xem `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/`:
+Thư mục `QA_HSK2_AUDIT/QA_HSK2_REMEDIATION_SCREENSHOTS/` đã được dọn khỏi repository ngày 2027-01-02. Danh sách ảnh:
 
 1. `01-hsk2-lesson-list-source-note-search.png`
 2. `02-hsk2-search-filter-xian.png`
