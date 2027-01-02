@@ -132,3 +132,31 @@ test('every panel whose tab is hidden still offers a way back to Menu 1.2', () =
 test('a hidden tab stays hidden even though the shell forces a display value on tabs', () => {
   assert.match(html, /html body \.app-shell #main-tabs \.tab\[hidden\]\{display:none!important\}/);
 });
+
+test('Menu 1 submenus show their names only, without 1.1/1.2/1.3 badges', () => {
+  const grid = html.slice(html.indexOf('menu1-submenu-grid'), html.indexOf('id="menu1-panel-dict"'));
+  assert.doesNotMatch(grid, /menu1-submenu-number/);
+  assert.doesNotMatch(grid, /<span class="menu1-submenu-number">/);
+  assert.match(grid, /<strong>TỪ ĐIỂN HSK 1 ĐẾN 9<\/strong>|TỪ ĐIỂN HSK 1 ĐẾN 9/);
+  assert.match(grid, /NGỮ PHÁP HSK 3\.0/);
+  assert.doesNotMatch(html, /#panel-dict \.menu1-submenu-number/);
+});
+
+test('the record buttons put the icon above the label "Thu âm"', () => {
+  ['mic-btn', 'hsk-read-record'].forEach(id => {
+    const tag = html.slice(html.indexOf('id="' + id + '"'));
+    const button = tag.slice(0, tag.indexOf('</button>'));
+    assert.match(button, /class="[^"]*hsk-mic[^"]*"/, id + ' must use the stacked mic style');
+    assert.match(button, /class="hsk-mic-icon"/, id + ' needs an icon element');
+    assert.match(button, /class="hsk-mic-label">Thu âm</, id + ' needs the label under the icon');
+    assert.match(button, /aria-label="Thu âm"/);
+  });
+  assert.match(html, /\.hsk-mic\{display:inline-flex;flex-direction:column/);
+});
+
+test('the record label is updated through setMicLabel, never by overwriting the button text', () => {
+  assert.match(html, /const MIC_VIEWS=\{/);
+  assert.match(html, /function setMicLabel\(btn,state\)\{/);
+  assert.doesNotMatch(html, /record\.textContent\s*=\s*'🎙️/);
+  assert.doesNotMatch(html, /\$\('mic-btn'\)\.textContent/);
+});

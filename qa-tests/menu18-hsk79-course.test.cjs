@@ -165,7 +165,7 @@ test('Pages packaging and service worker ship the HSK 7-9 aggregate', () => {
   assert.ok(sw.includes("url.pathname.includes('/data/hsk7-9-course-lessons.json')"));
   assert.ok(deploy.includes('cp data/hsk7-9-course-lessons.json site/data/'));
   assert.ok(deploy.includes('test -f site/data/hsk7-9-course-lessons.json'));
-  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103a'"));
+  assert.ok(sw.includes("const CACHE_NAME = 'hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b'"));
 });
 
 test('HSK 1-6 course data and configuration stay unchanged', () => {

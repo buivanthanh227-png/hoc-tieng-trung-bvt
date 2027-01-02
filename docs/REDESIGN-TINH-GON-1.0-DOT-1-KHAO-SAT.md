@@ -300,7 +300,7 @@ Hoạt động nào cần panel cũ thì mở panel đó; panel đó luôn có �
 ## 19. Phiên bản và cache
 
 - Bản phát hành vẫn là **V43.0**; "Giao diện tinh gọn 1.0" chỉ là nhãn giao diện, không phải phiên bản phát hành.
-- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103a`.
+- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b`.
 - Tệp mới được khai báo trong `deploy-pages.yml` và trong danh sách precache của `sw.js`.
 
 ## 20. Bằng chứng kiểm thử (Đợt 2)
@@ -317,3 +317,13 @@ Hoạt động nào cần panel cũ thì mở panel đó; panel đó luôn có �
 - [ ] Chưa có ảnh chụp đối chiếu trước/sau cho từng màn hình.
 - [ ] Menu 18 giữ nguyên như cũ, chưa rà lại toàn bộ nội dung khóa học trong đợt này.
 - [ ] Chưa chạy Lighthouse; mục tiêu hiệu năng chưa được đo.
+
+## 22. Chỉnh giao diện theo yêu cầu chủ dự án (2027-01-03, bản b)
+
+- Bỏ huy hiệu số **1.1 / 1.2 / 1.3** trên ba thẻ menu con của Menu 1; chỉ còn tên và dòng mô tả. Đã xóa cả CSS `.menu1-submenu-number` (không còn phần tử nào dùng) và tăng cỡ chữ tên từ 12 lên 13px vì có thêm chỗ.
+- Nút thu âm đổi sang bố cục **icon ở trên, chữ ở dưới**, nhãn là "Thu âm": áp dụng cho nút trong cửa sổ Luyện đọc (`#hsk-read-record`) và nút trong khu luyện đọc của panel (`#mic-btn`).
+- Trạng thái nhãn do một hàm duy nhất `setMicLabel(btn, state)` quyết định qua bảng `MIC_VIEWS`:
+  `idle` → 🎙️ Thu âm · `recording` → ⏹️ Dừng thu · `opening` → 🎙️ Đang mở micro · `busy` → ⏳ Đang xử lý.
+  Trước đây mã ghi thẳng `textContent` ở 8 chỗ; nay không còn chỗ nào, nên nhãn không thể bị xóa mất hai lớp icon/chữ.
+- Cache Service Worker: `hoc-trung-app-shell-v43-0-tinh-gon-1-0-20270103b`.
+- Kiểm thử: **579 test, 579 pass, 0 fail**; thêm 3 test hồi quy (không còn huy hiệu số, hai nút thu âm có icon trên chữ dưới, nhãn chỉ đổi qua `setMicLabel`).
