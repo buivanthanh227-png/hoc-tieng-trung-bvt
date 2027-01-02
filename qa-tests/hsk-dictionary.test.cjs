@@ -90,7 +90,7 @@ test('dictionary page exposes button-based lazy HSK 3.0 browsing and passes asse
   assert.ok(workflow.includes('cp hsk-dictionary.js site/'));
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(serviceWorker.includes('data/hsk-3.0-cti-2026-12-05.json'));
-  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v10-writing-modal-20270101f'"));
+  assert.ok(serviceWorker.includes("'./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102a'"));
 });
 
 test('practice HSK selectors reuse all seven Menu 1 colors with a visible selected state', () => {
@@ -222,12 +222,12 @@ test('HSK browser is permanently visible, starts without a selected level and pa
   assert.doesNotMatch(runtime, /Nguồn CTI · snapshot/);
 
   const serviceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101f"/);
-  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101z'/);
+  assert.match(html, /bvt-hsk-dictionary-runtime" src="\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102a"/);
+  assert.match(serviceWorker, /const CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270102a'/);
   assert.match(serviceWorker, /hsk-grammar-browser\.js\?v=hsk-grammar-593-20261220-remediation-a/);
   assert.match(serviceWorker, /hsk-grammar-browser\.css\?v=hsk-grammar-3.0-20261219-editorial-b/);
   assert.match(serviceWorker, /\.\/data\/hsk-grammar-3\.0-cti-2026-12-10\.json/);
-  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101f/);
+  assert.match(serviceWorker, /\.\/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270102a/);
   assert.ok(!html.includes('hsk-dictionary-modal'));
   assert.ok(!html.includes('data-hsk-modal-close'));
   assert.doesNotMatch(runtime, /hsk-dictionary-modal|openHskDictionaryModal|closeHskDictionaryModal|renderHskDictionaryModal/);
@@ -604,7 +604,8 @@ test('Menu 1.2 cho phep tra cuu tren toan bo HSK truoc khi chon cap', async () =
 
 test('Menu 1.2 tai that bai co nut Thu tai lai hoat dong', async () => {
   let calls = 0;
-  const h = menu12Sandbox(async () => {
+  const h = menu12Sandbox(async url => {
+    if (String(url).includes('hsk-3.0-vi-gloss')) return { ok: true, status: 200, json: async () => ({ records: [] }) };
     calls++;
     if (calls === 1) return { ok: false, status: 500, json: async () => ({}) };
     return { ok: true, status: 200, json: async () => ({ records: menu12Records() }) };

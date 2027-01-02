@@ -44,3 +44,12 @@ Before inspecting or changing application code, read:
 - Lesson title `AI小语，你好！` – `Xin chào, AI Tiểu Ngữ!`; map vocabulary to exact IDs in `data/hsk-3.0-cti-2026-12-05.json` and never change that dataset for this feature.
 - Use Bdemy reader `https://bdemy.co/library/new-hsk-course-1-textbook/read` as external reference/audio. Do not rehost or reproduce the complete copyrighted book. Vietnamese explanations and dialogues must be original.
 - Distinguish audio from the future animation placeholder. Reuse the Menu 7 writing tool.
+
+## Menu 1.2 vocabulary-data independence (2027-01-02)
+
+- Menu 1.2 (`hsk-dictionary.js`) reads two files only:
+  - `data/hsk-3.0-cti-2026-12-05.json` — official HSK 3.0 word list, Pinyin, part of speech, level.
+  - `data/hsk-3.0-vi-gloss-20270101.json` — one Vietnamese gloss per record id, baked by `tools/build_hsk_gloss.cjs`.
+- Never let Menu 1.2 depend on the CVDICT rows (`window.dictionary`) or on Menu 1.1 again; `findExactGloss` survives only as a fallback for a failed gloss fetch.
+- Regenerate the gloss file (`node tools/build_hsk_gloss.cjs`) whenever the CVDICT snapshot or the HSK snapshot changes, then run `qa-tests/menu12-standalone-gloss.test.cjs`.
+- Still coupled to CVDICT and to be decoupled before Menu 1.1 is deleted: the "Nguồn: HSK" practice pool (`buildPracticeSet` in `hsk-dictionary.js`, `ensureStudyHskRows`/`studyForEachDictionaryIndex`/`searchScoreForRow` in `index.html`). Blocking the CVDICT request drops the HSK 1 pool from 295 to 126 words.

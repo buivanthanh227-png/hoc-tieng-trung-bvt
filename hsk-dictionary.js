@@ -9,6 +9,9 @@
   'use strict';
 
   const DATA_URL = './data/hsk-3.0-cti-2026-12-05.json?v=hsk-vocabulary-20261211b';
+  // Vietnamese glosses baked per HSK record by tools/build_hsk_gloss.cjs. Menu 1.2 reads
+  // this file instead of the 122k-row CVDICT dataset so the vocabulary browser stands alone.
+  const GLOSS_URL = './data/hsk-3.0-vi-gloss-20270101.json?v=hsk-gloss-20270101a';
   // White robot mark for the ask-AI action. The head, the two round eyes and the smile
   // live in one evenodd path, so the eyes and mouth punch through to the button gradient.
   const ASK_AI_ICON = '<svg class="hsk-ask-ai-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
@@ -303,13 +306,36 @@
     return tied[0];
   }
 
-  function filterRecords(records, level, query, dictionaryIndex) {
+  function buildGlossMap(payload) {
+    const map = new Map();
+    const rows = payload && Array.isArray(payload.records) ? payload.records : [];
+    rows.forEach(entry => {
+      if (!entry || entry.id === undefined || entry.id === null) return;
+      const vi = String(entry.vi || '');
+      map.set(String(entry.id), { vi, status: String(entry.status || (vi ? 'ok' : 'missing')) });
+    });
+    return map;
+  }
+
+  // Baked gloss first; the CVDICT lookup stays only as a transition fallback for an
+  // environment where the gloss file could not be fetched.
+  function glossFor(record, dictionaryIndex, glossMap) {
+    const baked = glossMap && glossMap.get(String((record && record.id) || ''));
+    if (baked && baked.vi) return { vi: baked.vi, status: 'ok', source: 'gloss' };
+    if (dictionaryIndex) {
+      const row = findExactGloss(record, dictionaryIndex);
+      if (row && row[3]) return { vi: String(row[3]), status: 'ok', source: 'cvdict' };
+    }
+    return { vi: '', status: baked ? baked.status : '', source: 'none' };
+  }
+
+  function filterRecords(records, level, query, dictionaryIndex, glossMap) {
     const q = normalizeSearch(query);
     return (Array.isArray(records) ? records : []).filter(record => {
       if (level && level !== 'all' && primaryLevel(record.levelName) !== level) return false;
       if (!q) return true;
       const fields = [record.word, record.pinyin, record.cixing, record.levelName].map(normalizeSearch);
-      return fields.some(value => value.includes(q)) || normalizeSearch(findExactGloss(record, dictionaryIndex)?.[3]).includes(q);
+      return fields.some(value => value.includes(q)) || normalizeSearch(glossFor(record, dictionaryIndex, glossMap).vi).includes(q);
     });
   }
 
@@ -376,8 +402,13 @@
     let page = 1;
     let selectedLevel = '';
     let dictionaryIndex = null;
+    let glossMap = new Map();
+    let bakedGlossReady = false;
 
+    // The baked gloss file answers every record, so the 122k-row CVDICT index is only
+    // built when that file is unavailable.
     function ensureDictionaryIndex() {
+      if (bakedGlossReady) return null;
       const rows = getDictionaryRows(win);
       if (!dictionaryIndex || (!dictionaryIndex.size && rows.length)) dictionaryIndex = buildDictionaryIndex(rows);
       return dictionaryIndex;
@@ -463,7 +494,7 @@
         return;
       }
       const index = ensureDictionaryIndex();
-      const filtered = filterRecords(records, selectedLevel, searchInput.value, index);
+      const filtered = filterRecords(records, selectedLevel, searchInput.value, index, glossMap);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
       page = Math.max(1, Math.min(page, pages));
       count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
@@ -481,11 +512,11 @@
         main.className = 'hsk-word-main';
         appendText(main, 'div', 'hsk-word-hanzi', record.word);
         appendText(main, 'div', 'hsk-word-pinyin', record.pinyin);
-        const gloss = findExactGloss(record, index);
-        const needsReview = !gloss && record.glossStatus === 'needs_review';
-        const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss?.[3] || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa khớp nghĩa'));
-        meaning.title = gloss?.[3] || (needsReview ? 'Có nhiều nghĩa khớp chính xác, cần rà soát trước khi chọn nghĩa chính.' : 'Chưa có nghĩa khớp chính xác trong CVDICT.');
-        if (!gloss) meaning.setAttribute('aria-label', needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa khớp chính xác trong CVDICT');
+        const gloss = glossFor(record, index, glossMap);
+        const needsReview = !gloss.vi && gloss.status === 'needs_review';
+        const meaning = appendText(main, 'div', 'hsk-word-meaning', gloss.vi || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa khớp nghĩa'));
+        meaning.title = gloss.vi || (needsReview ? 'Có nhiều nghĩa khớp chính xác, cần rà soát trước khi chọn nghĩa chính.' : 'Chưa có nghĩa khớp chính xác trong dữ liệu HSK.');
+        if (!gloss.vi) meaning.setAttribute('aria-label', needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa khớp chính xác trong dữ liệu HSK');
         const meta = doc.createElement('div');
         meta.className = 'hsk-word-meta';
         const level = LEVELS.find(item => item.key === primaryLevel(record.levelName));
@@ -534,7 +565,7 @@
         askAiBtn.addEventListener('click', () => {
           const hanzi = String(record.word || '').replace(/[0-9]+$/, '');
           const pinyin = String(record.pinyin || '');
-          const meaningVi = String(gloss?.[3] || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa tiếng Việt trong dữ liệu'));
+          const meaningVi = String(gloss.vi || (needsReview ? 'Cần rà soát nghĩa' : 'Chưa có nghĩa tiếng Việt trong dữ liệu'));
           const hskLevel = String(record.levelName || '');
           const prompt = [
             'Hãy giải thích chi tiết cách sử dụng từ vựng tiếng Trung sau:',
@@ -592,14 +623,17 @@
       if (!loadPromise) {
         status.hidden = false;
         status.textContent = 'Đang tải danh sách HSK 3.0…';
-        loadPromise = win.fetch(DATA_URL).then(response => {
+        const readJson = url => win.fetch(url).then(response => {
           if (!response.ok) throw new Error('HTTP ' + response.status);
           return response.json();
-        }).then(data => {
+        });
+        loadPromise = Promise.all([readJson(DATA_URL), readJson(GLOSS_URL).catch(() => null)]).then(([data, glossPayload]) => {
           if (!data || !Array.isArray(data.records) || data.records.length !== 11000) {
             throw new Error('Dữ liệu HSK không đầy đủ');
           }
           records = data.records;
+          glossMap = buildGlossMap(glossPayload);
+          bakedGlossReady = Array.from(glossMap.values()).some(entry => entry.vi);
           ordinalByRecord = buildOrdinalMap(records);
           status.textContent = '';
           status.hidden = true;
@@ -658,5 +692,5 @@
     win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
   }
 
-  return { DATA_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, buildPracticeSet, pageRecords, buildOrdinalMap, init };
+  return { DATA_URL, GLOSS_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, buildGlossMap, glossFor, filterRecords, buildPracticeSet, pageRecords, buildOrdinalMap, init };
 });
