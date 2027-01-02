@@ -7,6 +7,7 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
+const askAiIconSource = script.match(/const ASK_AI_ICON[\s\S]*?<\/svg>';/)[0];
 const sw = read('sw.js');
 const deploy = read('.github/workflows/deploy-pages.yml');
 const expected = {3:{words:500,grammar:96,uniqueGrammar:96},4:{words:1000,grammar:105,uniqueGrammar:95},5:{words:1600,grammar:70,uniqueGrammar:70},6:{words:1800,grammar:75,uniqueGrammar:75}};
@@ -69,7 +70,7 @@ const start = script.indexOf('function renderOtherLesson(){');
       navActions: () => '<div class="course-nav-actions"><button data-next-lesson>Bài tiếp theo →</button></div>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
-    vm.runInNewContext(renderer, sandbox);
+    vm.runInNewContext(askAiIconSource + renderer, sandbox);
     for (let part=1;part<=10;part++) assert.ok(target.innerHTML.includes('data-course-part="'+part+'"'), 'HSK '+level+' missing part '+part);
     assert.ok(target.innerHTML.includes('HSK ' + level + ' · Bài 1/15'));
     assert.ok(target.innerHTML.includes('data-next-lesson'));
@@ -85,7 +86,7 @@ test('HSK 3–6 assets are included in Pages packaging and the offline shell', (
   ];
   for (const asset of expectedAssets) assert.ok(sw.includes(asset), 'Missing offline asset '+asset);
   for (const level of [3,4,5,6]) assert.ok(deploy.includes('data/hsk'+level+'-course-lessons.json'));
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101w/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101x/);
 });
 
 

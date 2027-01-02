@@ -7,6 +7,7 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
+const askAiIconSource = script.match(/const ASK_AI_ICON[\s\S]*?<\/svg>';/)[0];
 const html = read('index.html');
 const sw = read('sw.js');
 const levels = [1,2,3,4,5,6];
@@ -144,7 +145,7 @@ const start = script.indexOf('function renderOtherLesson(){');
       navActions: () => '<button data-next-lesson>Bài tiếp theo</button>',
       esc: value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     };
-    vm.runInNewContext(renderer, sandbox);
+    vm.runInNewContext(askAiIconSource + renderer, sandbox);
     assert.ok(target.innerHTML.includes('Nghe toàn bộ phần phát âm'));
     assert.ok(target.innerHTML.includes('Nghe toàn bộ ví dụ ngữ pháp'));
     assert.ok(target.innerHTML.includes('Nghe toàn bộ bài học'));

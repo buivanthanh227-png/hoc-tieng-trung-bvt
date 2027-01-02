@@ -7,6 +7,7 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const script = read('menu18-hsk-course.js');
+const askAiIconSource = script.match(/const ASK_AI_ICON[\s\S]*?<\/svg>';/)[0];
 const sw = read('sw.js');
 const deploy = read('.github/workflows/deploy-pages.yml');
 const vocab = JSON.parse(read('data/hsk-3.0-cti-2026-12-05.json'));
@@ -122,7 +123,7 @@ test('HSK 2 lesson renderer produces the ten shared lesson sections', () => {
     lessonDisplay() { return 'HSK 2 · Bài 1/15'; },
     navActions() { return '<div class="course-nav-actions"><button data-back>← Danh sách bài</button><button data-next-lesson>Bài tiếp theo →</button></div>'; }
   };
-  vm.runInNewContext(helpers + script.slice(start, end) + 'renderOtherLesson();', sandbox);
+  vm.runInNewContext(askAiIconSource + helpers + script.slice(start, end) + 'renderOtherLesson();', sandbox);
   for (const part of Array.from({length:10}, (_,i)=>'data-course-part="'+(i+1)+'"')) {
     assert.ok(target.innerHTML.includes(part), 'Missing HSK 2 lesson part '+part);
   }
@@ -201,7 +202,7 @@ test('Data-driven HSK lessons put external audio after the quiz', () => {
 });
 
 test('HSK 2 is packaged and precached for first-load and offline use', () => {
-  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101w/);
+  assert.match(sw, /hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101x/);
   assert.match(sw, /'\.\/data\/hsk2-course-lessons\.json\?v=hsk2-course-20261220-remediation-a'/);
   assert.match(deploy, /cp data\/hsk2-course-lessons\.json site\/data\//);
   assert.match(deploy, /test -f site\/data\/hsk2-course-lessons\.json/);

@@ -16,7 +16,7 @@ const grammarData = JSON.parse(read('data/menu1-grammar-593-vi.json'));
 
 test('Menu 18 runtime parses and is included in the main app', () => {
   assert.doesNotThrow(() => new vm.Script(script));
-  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
+  assert.ok(html.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b'));
   assert.ok(script.includes("tab.dataset.tab='hsk-course'"));
   assert.ok(script.includes('.course-play-all+.course-play-all{margin-left:8px}'));
 });
@@ -33,7 +33,8 @@ test('Menu 18 omits redundant instructional notes in dialogue, listening and aud
 test('Every lesson vocabulary term can send a contextual usage question to the general AI chat', () => {
   const vocabularyRenderer = script.slice(script.indexOf("const words=part(2"), script.indexOf("const pron=part(3"));
   assert.ok(vocabularyRenderer.includes('data-course-ask-ai="1"'));
-  assert.ok(vocabularyRenderer.includes('<span>Hỏi</span><span>AI</span>'));
+  assert.ok(vocabularyRenderer.includes('+ASK_AI_ICON+'), 'the button must draw the shared robot mark');
+  assert.ok(vocabularyRenderer.includes('<span class="hsk-ask-ai-label">HỎI AI</span>'));
   assert.ok(vocabularyRenderer.includes('aria-label="Hỏi AI về cách dùng '));
   assert.ok(script.includes("target.closest('[data-course-ask-ai]')"));
   assert.ok(script.includes('askAiAboutCourseWord(askAiButton)'));
@@ -44,8 +45,8 @@ test('Every lesson vocabulary term can send a contextual usage question to the g
   assert.ok(script.includes("'- Nghĩa tiếng Việt: '+word[3]"));
   assert.ok(script.includes("'- Bài học: '+activeLessonData.n+' · '+activeLessonData.title"));
   assert.ok(script.includes('+COURSE_AI_STYLE'));
-  assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 42px!important'));
-  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a';
+  assert.ok(script.includes('grid-template-columns:minmax(88px,120px) minmax(0,1fr) 36px 36px 48px!important'));
+  const runtimeUrl = './menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b';
   assert.ok(html.includes(runtimeUrl));
   assert.ok(sw.includes(runtimeUrl));
 });
@@ -65,7 +66,7 @@ test('Menu 18 hides learner-facing HSK IDs while preserving the internal ID mapp
   assert.ok(script.includes('grid-column:3;grid-row:1'));
   assert.ok(script.includes('grid-column:4;grid-row:1'));
   assert.ok(script.includes('grid-column:5;grid-row:1'));
-  assert.ok(script.includes('grid-template-columns:minmax(64px,76px) minmax(0,1fr) 30px 30px 34px!important'));
+  assert.ok(script.includes('grid-template-columns:minmax(64px,76px) minmax(0,1fr) 30px 30px 48px!important'), 'the ask-AI column must hold the 48px button on small phones');
   assert.ok(script.includes('+WORD_LAYOUT_STYLE'));
 });
 
@@ -145,7 +146,7 @@ test('Redundant lesson handwriting section is removed while vocabulary handwriti
 });
 
 test('Service Worker and Pages packaging include the Menu 18 runtime', () => {
-  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-a'));
+  assert.ok(sw.includes('menu18-hsk-course.js?v=menu18-hsk-course-20261225-recall-meaning-priority-b'));
   assert.ok(deploy.includes('cp menu18-hsk-course.js site/'));
   assert.ok(deploy.includes('test -f site/menu18-hsk-course.js'));
   assert.ok(deploy.includes('cp data/hsk1-course-lessons.json site/data/'));
@@ -425,7 +426,7 @@ test('All HSK course loaders share one dataset validator', () => {
 
 test('Service worker registration version matches the current cache release', () => {
   assert.ok(html.includes('sw.js?v=bvt-cache-20261225-menu18-compact-study-notes-b'));
-  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101w'"));
+  assert.ok(sw.includes("CACHE_NAME = 'hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101x'"));
 });
 
 
@@ -539,4 +540,27 @@ test('Menu 18 resets to the HSK level picker when leaving the menu', () => {
   const navEnd = script.indexOf("panel.dataset.level=active",navStart);
   const navHandler = script.slice(navStart,navEnd);
   assert.ok(navHandler.includes("tabButton.dataset.tab!=='hsk-course'"));
+});
+
+test('the Menu 18 ask-AI button is the same robot button as Menu 1.2',()=>{
+ const course=read('menu18-hsk-course.js'),dict=read('hsk-dictionary.js');
+ const icon=src=>{
+   const found=src.match(/const ASK_AI_ICON\s*=([\s\S]*?);\n/);
+   assert.ok(found,'ASK_AI_ICON must be declared');
+   return (found[1].match(/'[^']*'/g)||[]).map(chunk=>chunk.slice(1,-1)).join('');
+ };
+ const courseSvg=icon(course);
+ assert.equal(courseSvg,icon(dict),'both buttons must draw the exact same robot mark');
+ assert.match(courseSvg,/fill-rule="evenodd"/);
+ assert.match(courseSvg,/M9 8\.9/,'left eye');
+ assert.match(courseSvg,/M15 8\.9/,'right eye');
+ assert.match(courseSvg,/M8\.9 13\.9h6\.2/,'smile');
+ assert.match(course,/<span class="hsk-ask-ai-label">HỎI AI<\/span>/);
+ assert.doesNotMatch(course,/<span>Hỏi<\/span><span>AI<\/span>/,'the old two word label must be gone');
+ const rule=course.match(/#panel-hsk-course \.course-word>button\[data-course-ask-ai\]\{[^}]*\}/)[0];
+ assert.match(rule,/width:48px/);assert.match(rule,/height:48px/);
+ assert.match(rule,/border-radius:10px/);assert.match(rule,/padding:7px 5px/);
+ assert.match(rule,/font-size:11px/);assert.match(rule,/letter-spacing:-\.25px/);
+ assert.match(course,/\.hsk-ask-ai-icon\{display:block;flex:0 0 auto;width:20px;height:20px;color:#fff\}/);
+ assert.match(course,/\.hsk-ask-ai-label\{font-size:9\.5px;font-weight:900;line-height:1;letter-spacing:-\.2px;white-space:nowrap\}/);
 });
