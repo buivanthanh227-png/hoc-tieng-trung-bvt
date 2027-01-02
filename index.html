@@ -2416,6 +2416,17 @@ body .panel .section-title * { color: inherit !important; }
 #panel-dict .hsk-level-button-all>small{color:#fff;opacity:1;text-shadow:none}
 #panel-dict .hsk-level-button[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.25);outline-offset:1px;filter:brightness(.82);transform:translateY(-1px)}
 #panel-dict .hsk-level-button.hsk-level-button-all[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.35);filter:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.9),0 2px 5px rgba(180,120,0,.35)}
+#panel-dict .hsk-tone-picker{display:grid;gap:6px;margin-top:9px;padding:9px 10px;border:1px solid var(--line,#d0d5dd);border-radius:12px;background:var(--surface-soft,#f8fafc)}
+#panel-dict .hsk-tone-label{font-size:12px;font-weight:800;color:var(--ink,#182230)}
+#panel-dict .hsk-tone-buttons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#panel-dict .hsk-tone-buttons button{min-width:0;padding:9px 4px;border:1px solid transparent;border-radius:8px;color:#fff;font-size:11px;font-weight:850;cursor:pointer;box-shadow:0 2px 5px rgba(16,24,40,.13)}
+#panel-dict .hsk-tone-buttons button[data-hsk-tone="1"]{background:#1d4ed8}
+#panel-dict .hsk-tone-buttons button[data-hsk-tone="2"]{background:#15803d}
+#panel-dict .hsk-tone-buttons button[data-hsk-tone="3"]{background:#c2410c}
+#panel-dict .hsk-tone-buttons button[data-hsk-tone="4"]{background:#b91c1c}
+#panel-dict .hsk-tone-buttons button[data-hsk-tone="5"]{background:#475569}
+#panel-dict .hsk-tone-buttons button[aria-pressed="true"]{outline:3px solid rgba(15,23,42,.35);outline-offset:1px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.9)}
+@media(max-width:520px){#panel-dict .hsk-tone-buttons{gap:4px}#panel-dict .hsk-tone-buttons button{font-size:10px;padding:9px 2px}}
 #panel-dict .hsk-level-button:focus-visible{outline:3px solid #111827;outline-offset:2px}
 #panel-dict .hsk-controls input{width:100%;min-width:0;min-height:42px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:9px 11px;font:inherit}
 #panel-dict .hsk-controls input:disabled{background:#f2f4f7;color:#98a2b3;cursor:not-allowed}
@@ -2803,6 +2814,16 @@ html body .app-shell #main-tabs .tab[data-tab="multilingual-voice"] .tab-number{
       <button class="hsk-level-button" type="button" data-hsk-level="七-九级" aria-label="HSK 7 đến 9 · 5.600 từ" aria-pressed="false"><span>HSK 7–9</span><small>5.600 từ</small></button>
      </div>
      <label for="hsk-search"><span>Tra cứu từ vựng trong toàn bộ HSK 1–9</span><input id="hsk-search" type="search" autocomplete="off" placeholder="Nhập chữ Hán, phiên âm hoặc nghĩa tiếng Việt"></label>
+     <div class="hsk-tone-picker" id="hsk-tone-picker" role="group" aria-label="Lọc phiên âm Pinyin theo thanh điệu">
+      <span class="hsk-tone-label">Chọn thanh điệu</span>
+      <div class="hsk-tone-buttons">
+       <button type="button" data-hsk-tone="1" aria-pressed="false">Thanh 1</button>
+       <button type="button" data-hsk-tone="2" aria-pressed="false">Thanh 2</button>
+       <button type="button" data-hsk-tone="3" aria-pressed="false">Thanh 3</button>
+       <button type="button" data-hsk-tone="4" aria-pressed="false">Thanh 4</button>
+       <button type="button" data-hsk-tone="5" aria-pressed="false">Khinh thanh</button>
+      </div>
+     </div>
     </div>
     <div class="row between wrap"><span class="subtle" id="hsk-result-count">0 mục</span></div>
     <div class="hsk-pagination hsk-pagination-top"><button type="button" class="btn secondary tiny" id="hsk-prev-page-top" data-hsk-prev disabled>← Trước</button><span class="subtle" id="hsk-page-label">Trang 0/0</span><button type="button" class="btn secondary tiny" id="hsk-next-page-top" data-hsk-next disabled>Tiếp →</button></div>
@@ -10345,7 +10366,7 @@ html body .app-shell #main-tabs .tab .tab-label-line.squeeze{--menu-label-x-scal
  syncBackRow();
 })();
 </script>
-<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102f" defer></script>
+<script id="bvt-hsk-dictionary-runtime" src="./hsk-dictionary.js?v=hsk-v10-writing-modal-20270102g" defer></script>
 <script id="bvt-hsk-grammar-browser-runtime" src="./hsk-grammar-browser.js?v=hsk-grammar-593-20261220-remediation-a" defer></script>
 <script id="bvt-ai-chat-widget-runtime" src="./bvt-ai-chat-widget.js?v=ai-chat-v17-20261220-remediation-a" defer></script>
 

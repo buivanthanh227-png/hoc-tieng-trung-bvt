@@ -163,6 +163,95 @@
     return m ? toneMarkValue(m[0]) : 5;
   }
 
+  // The tone picker only narrows the Pinyin reading of a query, the same way the Menu 1.1
+  // picker does: every syllable the query covers must carry the selected tone.
+  function pinyinBaseOf(syllable) {
+    return stripToneMarks(syllable).replace(/[0-9]+$/, '');
+  }
+
+  function isPinyinVowel(letter) {
+    return 'aeiouv'.includes(String(letter || '').toLowerCase());
+  }
+
+  function tonedLetters(value) {
+    const letters = [];
+    const source = String(value || '').toLowerCase()
+      .replace(/u:/g, 'v').replace(/ü/g, 'v')
+      .normalize('NFD').replace(/u\u0308/g, 'v');
+    for (const ch of source) {
+      if (/[\u0300-\u036f]/.test(ch)) {
+        if (letters.length) letters[letters.length - 1].mark = ch;
+        continue;
+      }
+      if (/[\p{L}\p{N}]/u.test(ch)) letters.push({ letter: ch, mark: '' });
+    }
+    return letters;
+  }
+
+  // Vowels that open a syllable inside letters[from..to). "gui" is one syllable, "yiban" two.
+  function syllableStarts(letters, from, to) {
+    const starts = [];
+    let expectStart = true;
+    let seenVowel = false;
+    for (let i = from; i < to; i += 1) {
+      if (isPinyinVowel(letters[i].letter)) {
+        if (expectStart) { starts.push(i); expectStart = false; }
+        seenVowel = true;
+      } else if (seenVowel) {
+        expectStart = true;
+        seenVowel = false;
+      }
+    }
+    return starts;
+  }
+
+  function syllableToneAt(letters, start) {
+    let first = letters.length;
+    for (let i = start; i < letters.length; i += 1) {
+      if (isPinyinVowel(letters[i].letter)) { first = i; break; }
+    }
+    if (first >= letters.length) return 5;
+    let next = letters.length;
+    for (let i = first + 1; i < letters.length; i += 1) {
+      if (isPinyinVowel(letters[i].letter)) { next = i; break; }
+    }
+    for (let i = first; i < next; i += 1) {
+      if (letters[i].mark) return toneMarkValue(letters[i].mark);
+    }
+    // "gui", "shuo": the mark sits on the second vowel of the same cluster.
+    if (next === first + 1 && letters[next] && letters[next].mark) return toneMarkValue(letters[next].mark);
+    return 5;
+  }
+
+  function typedTones(query) {
+    return pinyinSyllables(query).map(syl => {
+      const digit = /([1-5])$/.exec(syl);
+      if (digit) return Number(digit[1]);
+      if (!/[\u0300-\u036f]/.test(syl.normalize('NFD'))) return null;
+      return syllableTone(syl);
+    });
+  }
+
+  function pinyinToneMatches(recordPinyin, query, tone) {
+    if (tone === null || tone === undefined) return true;
+    const selected = Number(tone);
+    if (typedTones(query).some(value => value !== null && value !== selected)) return false;
+    const letters = tonedLetters(recordPinyin);
+    const toneless = letters.map(item => item.letter).join('');
+    const bases = pinyinSyllables(query).map(pinyinBaseOf).filter(Boolean);
+    if (!letters.length || !bases.length) return false;
+    let from = 0;
+    for (const base of bases) {
+      const at = toneless.indexOf(base, from);
+      if (at < 0) return false;
+      const starts = syllableStarts(letters, at, Math.min(letters.length, at + base.length));
+      if (!starts.length) return false;
+      if (starts.some(index => syllableToneAt(letters, index) !== selected)) return false;
+      from = at + 1;
+    }
+    return true;
+  }
+
   function pinyinLetterTokens(value) {
     const s = String(value || '').toLowerCase()
       .replace(/u:/g, 'v').replace(/ü/g, 'v')
@@ -329,11 +418,13 @@
     return { vi: '', status: baked ? baked.status : '', source: 'none' };
   }
 
-  function filterRecords(records, level, query, dictionaryIndex, glossMap) {
+  function filterRecords(records, level, query, dictionaryIndex, glossMap, tone) {
     const q = normalizeSearch(query);
+    const toneActive = tone !== null && tone !== undefined && tone !== '' && !/[\u3400-\u9fff]/.test(String(query || ''));
     return (Array.isArray(records) ? records : []).filter(record => {
       if (level && level !== 'all' && primaryLevel(record.levelName) !== level) return false;
       if (!q) return true;
+      if (toneActive) return pinyinToneMatches(record.pinyin, query, tone);
       const fields = [record.word, record.pinyin, record.cixing, record.levelName].map(normalizeSearch);
       return fields.some(value => value.includes(q)) || normalizeSearch(glossFor(record, dictionaryIndex, glossMap).vi).includes(q);
     });
@@ -392,6 +483,7 @@
     const prevButtons = Array.from(details.querySelectorAll('[data-hsk-prev]'));
     const nextButtons = Array.from(details.querySelectorAll('[data-hsk-next]'));
     const pageLabel = doc.getElementById('hsk-page-label');
+    const toneButtons = Array.from(details.querySelectorAll('[data-hsk-tone]'));
     // Không đánh dấu đã bound khi DOM chưa đủ: lần gọi init() sau phải có cơ hội gắn lại.
     if (![searchInput, status, count, list, pageLabel].every(Boolean) || !levelButtons.length || !prevButtons.length || !nextButtons.length) return;
     details.dataset.hskBound = 'true';
@@ -402,6 +494,7 @@
     let page = 1;
     let selectedLevel = '';
     let showAllLevels = false;
+    let selectedTone = null;
     let dictionaryIndex = null;
     let glossMap = new Map();
     let bakedGlossReady = false;
@@ -495,10 +588,15 @@
         return;
       }
       const index = ensureDictionaryIndex();
-      const filtered = filterRecords(records, selectedLevel, searchInput.value, index, glossMap);
+      const filtered = filterRecords(records, selectedLevel, searchInput.value, index, glossMap, selectedTone);
       const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
       page = Math.max(1, Math.min(page, pages));
       count.textContent = filtered.length.toLocaleString('vi-VN') + ' mục';
+      if (selectedTone !== null && String(searchInput.value || '').trim()) count.title = 'Đã lọc Pinyin theo thanh ' + (selectedTone === 5 ? 'nhẹ' : selectedTone);
+      else count.title = '';
+      if (selectedTone !== null && !filtered.length) {
+        appendText(list, 'p', 'hsk-empty', 'Không có từ nào mang thanh ' + (selectedTone === 5 ? 'nhẹ' : selectedTone) + ' cho phiên âm này. Bỏ chọn thanh để xem lại.');
+      }
       pageLabel.textContent = 'Trang ' + page + '/' + pages;
       prevButtons.forEach(button => { button.disabled = page <= 1; });
       nextButtons.forEach(button => { button.disabled = page >= pages; });
@@ -701,6 +799,14 @@
       if (!records) { if (String(searchInput.value || '').trim()) loadData().catch(() => {}); else render(); return; }
       render();
     });
+    toneButtons.forEach(button => button.addEventListener('click', () => {
+      const next = Number(button.dataset.hskTone);
+      selectedTone = selectedTone === next ? null : next;
+      toneButtons.forEach(item => item.setAttribute('aria-pressed', Number(item.dataset.hskTone) === selectedTone ? 'true' : 'false'));
+      page = 1;
+      if (!records) { if (String(searchInput.value || '').trim()) loadData().catch(() => {}); else render(); return; }
+      render();
+    }));
     prevButtons.forEach(button => button.addEventListener('click', () => { page = Math.max(1, page - 1); render(); }));
     nextButtons.forEach(button => button.addEventListener('click', () => { page += 1; render(); }));
     render();
@@ -714,5 +820,5 @@
     win.__hskDictionaryTest = { primaryLevel, normalizeWord, normalizePinyin, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, filterRecords, levels: LEVELS };
   }
 
-  return { DATA_URL, GLOSS_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, buildGlossMap, glossFor, filterRecords, buildPracticeSet, pageRecords, buildOrdinalMap, init };
+  return { DATA_URL, GLOSS_URL, PAGE_SIZE, LEVELS, primaryLevel, normalizeWord, normalizePinyin, normalizeSearch, formatPartOfSpeech, buildDictionaryIndex, findExactGloss, buildGlossMap, glossFor, filterRecords, buildPracticeSet, pageRecords, buildOrdinalMap, pinyinToneMatches, init };
 });
