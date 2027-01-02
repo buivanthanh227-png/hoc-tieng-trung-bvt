@@ -23,7 +23,7 @@ test('modal stacks the model animation above the writing grid with separate cont
  const controls=html.indexOf('class="hsk-writing-controls"');
  const board=html.indexOf('id="hsk-writing-board"');
  assert.ok(model>0&&modelRestart===-1&&picker===-1&&controls>model&&board>controls);
- assert.match(html,/id="hsk-writing-next-char"[^>]*hidden/);
+ assert.match(html,/id="hsk-writing-char-list"[^>]*hidden/,'the character picker starts hidden');
  const modelClass=html.match(/id="hsk-writing-model" class="([^"]+)"/)[1];
  const boardClass=html.match(/id="hsk-writing-board" class="([^"]+)"/)[1];
  assert.equal(modelClass,boardClass,'the model cell must be a copy of the practice grid');
@@ -50,10 +50,18 @@ test('top model animation loops automatically without a restart button or forced
  assert.doesNotMatch(html,/id="hsk-writing-model-restart"/);
  assert.doesNotMatch(html,/hsk-writing-char-picker/);
  assert.match(js,/activeChars=chars;/);
- assert.match(js,/const canSwitch=activeChars\.length===2/);
- assert.match(js,/el\.nextChar\.textContent=activeChars\[otherIndex\]/);
- assert.match(js,/function syncCharacterButton\(\)/);
- assert.match(js,/el\.nextChar\?\.addEventListener\('click',\(\)=>\{if\(activeChars\.length===2\)loadCharacter\(activeIndex===0\?1:0\);\}\)/);
+ // Words of three or more characters must expose every character: the picker is built from the whole
+ // word and only a single character word hides it.
+ assert.match(js,/function syncCharacterPicker\(\)\{/);
+ assert.match(js,/el\.charList\.hidden=activeChars\.length<2/);
+ assert.match(js,/activeChars\.map\(\(char,index\)=>\{/);
+ assert.match(js,/button\.dataset\.index=String\(index\)/);
+ assert.match(js,/if\(index===activeIndex\)button\.setAttribute\('aria-current','true'\)/);
+ assert.match(js,/el\.charList\?\.addEventListener\('click',event=>\{const button=event\.target\.closest\('\.hsk-writing-char'\);if\(!button\)return;/);
+ assert.match(js,/if\(!Number\.isInteger\(index\)\|\|index===activeIndex\|\|index>=activeChars\.length\)return;loadCharacter\(index\);/);
+ assert.doesNotMatch(js,/length===2/,'no path may limit character switching to two character words');
+ assert.doesNotMatch(js,/nextChar/);
+ assert.match(html,/\.hsk-writing-char\[aria-current="true"\]\{[^}]*border-color:#b42318/,'the active character must be marked');
 });
 
 test('right square keeps cumulative stroke practice: the fifth stage requires five strokes',()=>{
@@ -75,8 +83,8 @@ test('redundant instructions, progress cells and mismatch messages are absent',(
 
 test('HSK modal and stroke engine assets use matching versioned URLs and app shell cache',()=>{
  const html=read('index.html'),sw=read('sw.js');
- for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101p']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
- assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101p/);
+ for(const marker of ['hsk-stroke-engine-v1-20270101d','hsk-writing-modal-v1-20270101q']){assert.ok(html.includes(marker));assert.ok(sw.includes(marker));}
+ assert.match(sw,/hoc-trung-app-shell-v43-0-hsk-writing-modal-20270101q/);
  assert.match(html,/hsk-dictionary\.js\?v=hsk-v10-writing-modal-20270101d/);
 });
 

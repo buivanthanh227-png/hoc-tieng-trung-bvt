@@ -4,7 +4,7 @@
 const $=id=>document.getElementById(id),modal=$('hsk-writing-modal');
 if(!modal||!window.BVTHSKStrokeEngine)return;
 const engine=window.BVTHSKStrokeEngine();
-const el={title:$('hsk-writing-title'),nextChar:$('hsk-writing-next-char'),detail:$('hsk-writing-detail'),model:$('hsk-writing-model'),board:$('hsk-writing-board'),restart:$('hsk-writing-restart'),sample:$('hsk-writing-toggle-sample'),close:$('hsk-writing-close')};
+const el={title:$('hsk-writing-title'),charList:$('hsk-writing-char-list'),detail:$('hsk-writing-detail'),model:$('hsk-writing-model'),board:$('hsk-writing-board'),restart:$('hsk-writing-restart'),sample:$('hsk-writing-toggle-sample'),close:$('hsk-writing-close')};
 let activeWord=null,activeChars=[],activeIndex=0,activeChar='',data=null,modelWriter=null,modelObserver=null,practiceStage=0,currentStroke=0,stageDrawings=[],drawing=[],pointer=null,showSample=true,transitionTimer=null,selectionToken=0,returnFocus=null,oldOverflow='';
 const HANZI_RE=/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2FA1F}]/u;
 const hanzi=value=>[...String(value||'')].filter(ch=>HANZI_RE.test(ch));
@@ -48,7 +48,9 @@ function watchViewport(){
  if(el.model)modelObserver.observe(el.model);
 }
 function clearTransition(){if(transitionTimer){clearTimeout(transitionTimer);transitionTimer=null;}}
-function syncCharacterButton(){if(!el.nextChar)return;const canSwitch=activeChars.length===2;el.nextChar.hidden=!canSwitch;if(canSwitch){const otherIndex=activeIndex===0?1:0;el.nextChar.textContent=activeChars[otherIndex];el.nextChar.setAttribute('aria-label','Chuyển sang luyện viết chữ '+activeChars[otherIndex]);}}
+// Every character of the word gets a button, so words of three or more characters can be switched
+// just like two character words; a single character word shows no picker at all.
+function syncCharacterPicker(){if(!el.charList)return;el.charList.hidden=activeChars.length<2;el.charList.replaceChildren(...activeChars.map((char,index)=>{const button=document.createElement('button');button.type='button';button.className='hsk-writing-char';button.dataset.index=String(index);button.textContent=char;button.setAttribute('aria-label','Luyện viết chữ '+char);if(index===activeIndex)button.setAttribute('aria-current','true');return button;}));}
 function pathD(){return drawing.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');}
 function draw(path){el.board.innerHTML=boardSvg(path);const svg=el.board.querySelector('svg');if(!svg||practiceStage>=data.strokes.length)return;for(const name of ['pointerdown','pointermove','pointerup','pointercancel'])svg.addEventListener(name,handlers[name]);}
 function point(event,svg){const r=svg.getBoundingClientRect(),g=boardGeometry(),sx=(event.clientX-r.left),sy=(event.clientY-r.top);return{x:Math.max(0,Math.min(CHAR_SIZE,(sx-g.padding)/g.scale)),y:CHAR_BOTTOM-Math.max(CHAR_TOP,Math.min(CHAR_BOTTOM,(sy-g.padding)/g.scale))};}
@@ -66,7 +68,7 @@ async function loadCharacter(index){
  const token=++selectionToken;
  clearTransition();stopModel();
  activeIndex=index;activeChar=activeChars[index];practiceStage=0;currentStroke=0;stageDrawings=[];drawing=[];pointer=null;data=null;
- el.title.textContent='Luyện viết';el.detail.textContent='';syncCharacterButton();
+ el.title.textContent='Luyện viết';el.detail.textContent='';syncCharacterPicker();
  el.model.innerHTML='<span class="hsk-writing-fallback" aria-hidden="true"></span>';
  el.board.innerHTML='<span class="hsk-writing-fallback">✍</span>';
  try{
@@ -88,9 +90,9 @@ async function loadCharacter(index){
   el.board.innerHTML='<span class="hsk-writing-fallback">Không tải được dữ liệu nét</span>';
  }
 }
-function open(row){const word=String(row?.word||row?.[0]||'').trim(),chars=hanzi(word);if(!chars.length)return false;activeWord=row;activeChars=chars;activeIndex=0;syncCharacterButton();returnFocus=document.activeElement;if(modal.hidden){oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';}modal.hidden=false;fitSquares();watchViewport();setTimeout(()=>{if(!modal.hidden)fitSquares();},260);setTimeout(()=>{if(!modal.hidden)fitSquares();},620);loadCharacter(0);requestAnimationFrame(()=>el.close?.focus({preventScroll:true}));return true;}
+function open(row){const word=String(row?.word||row?.[0]||'').trim(),chars=hanzi(word);if(!chars.length)return false;activeWord=row;activeChars=chars;activeIndex=0;syncCharacterPicker();returnFocus=document.activeElement;if(modal.hidden){oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';}modal.hidden=false;fitSquares();watchViewport();setTimeout(()=>{if(!modal.hidden)fitSquares();},260);setTimeout(()=>{if(!modal.hidden)fitSquares();},620);loadCharacter(0);requestAnimationFrame(()=>el.close?.focus({preventScroll:true}));return true;}
 function close(){if(modal.hidden)return;modal.hidden=true;clearTransition();selectionToken++;stopModel();if(modelObserver){try{modelObserver.disconnect();}catch(_){}modelObserver=null;}data=null;pointer=null;drawing=[];document.body.style.overflow=oldOverflow;const target=returnFocus;returnFocus=null;if(target?.isConnected)target.focus({preventScroll:true});}
-el.nextChar?.addEventListener('click',()=>{if(activeChars.length===2)loadCharacter(activeIndex===0?1:0);});el.restart.addEventListener('click',resetPractice);el.sample.addEventListener('click',()=>{showSample=!showSample;el.sample.textContent=showSample?'Ẩn nét vẽ mẫu':'Hiện nét vẽ mẫu';if(data&&practiceStage<data.strokes.length)draw(pathD());});el.close.addEventListener('click',close);modal.querySelectorAll('[data-hsk-writing-close]').forEach(node=>node.addEventListener('click',close));document.addEventListener('keydown',event=>{if(!modal.hidden&&event.key==='Escape'){event.preventDefault();close();}});
+el.charList?.addEventListener('click',event=>{const button=event.target.closest('.hsk-writing-char');if(!button)return;const index=Number(button.dataset.index);if(!Number.isInteger(index)||index===activeIndex||index>=activeChars.length)return;loadCharacter(index);});el.restart.addEventListener('click',resetPractice);el.sample.addEventListener('click',()=>{showSample=!showSample;el.sample.textContent=showSample?'Ẩn nét vẽ mẫu':'Hiện nét vẽ mẫu';if(data&&practiceStage<data.strokes.length)draw(pathD());});el.close.addEventListener('click',close);modal.querySelectorAll('[data-hsk-writing-close]').forEach(node=>node.addEventListener('click',close));document.addEventListener('keydown',event=>{if(!modal.hidden&&event.key==='Escape'){event.preventDefault();close();}});
 window.addEventListener('resize',scheduleFit,{passive:true});
 window.addEventListener('orientationchange',scheduleFit,{passive:true});
 if(window.visualViewport&&typeof window.visualViewport.addEventListener==='function')window.visualViewport.addEventListener('resize',scheduleFit,{passive:true});
